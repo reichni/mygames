@@ -1,0 +1,381 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Civolution",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Civolution steuert man eine Zivilisation über mehrere Epochen, erkundet eine modulare Welt, entwickelt Technologien, produziert Güter und verfolgt wechselnde Wertungsziele. Das Aktionssystem verlangt, Würfel als Schlüssel für Module einer grossen Steuerkonsole einzusetzen, wodurch langfristiger Aufbau ständig mit kurzfristiger Improvisation kollidiert. Das Erlebnis ist ein dichtes, überwiegend indirekt kompetitives Optimierungsspiel mit vielen verzahnten Wegen und hoher mentaler Auslastung.",
+    "core_hook": "Die eigene Zivilisation wird über eine modulare Steuerkonsole gelenkt, deren Aktionen nur mit passenden Würfelkombinationen aktiviert werden können und dadurch aus einem langfristigen Entwicklungsplan ein fortlaufendes Anpassungspuzzle machen.",
+    "player_mindset": "Welche meiner verfügbaren Würfelkombinationen bringt meinen langfristigen Zielen jetzt den grössten Fortschritt, welche Module sollte ich verbessern, und welche Wertungen oder knappen Gelegenheiten darf ich den anderen nicht überlassen?",
+    "one_paragraph_summary": "Civolution verbindet ein weit verzweigtes Zivilisationsspiel mit einem anspruchsvollen Würfel-Aktionssystem. Man baut die eigene Präsenz auf einer gemeinsamen Landschaft aus, sammelt und verarbeitet Ressourcen, entwickelt die persönliche Steuerkonsole und richtet sich auf öffentliche sowie persönliche Wertungsbedingungen aus. Die Würfel bestimmen nicht direkt Erfolg oder Misserfolg, sondern begrenzen, welche Module gerade zugänglich sind; Manipulationsmöglichkeiten und Verbesserungen schaffen dennoch beträchtliche Kontrolle. Konkurrenz entsteht vor allem über Raum, Mehrheiten, knappe Angebote und Wertungsrennen, während grosse Teile der eigenen Entwicklung individuell optimiert werden. Das Spiel belohnt flexible Planung, Systemverständnis und das Erkennen von Synergien, kann aber durch seine enorme Optionsbreite, lange Denkphasen und kleinteilige Verwaltung fordernd wirken."
+  },
+  "core_experience": {
+    "what_you_do": "Man würfelt Aktionswürfel, kombiniert passende Werte zur Aktivierung von Modulen auf der persönlichen Konsole und nutzt diese Aktionen, um die gemeinsame Welt zu erkunden, Bevölkerung auszubreiten, Ressourcen zu gewinnen, Güter zu erzeugen, Technologien und Eigenschaften zu entwickeln sowie Wertungsbedingungen vorzubereiten. Gleichzeitig verbessert man die Konsole selbst, um Aktionen effizienter, flexibler oder wirkungsvoller zu machen. Über mehrere Epochen muss aus situativ verfügbaren Aktionen eine zusammenhängende Zivilisationsstrategie entstehen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Vielschichtiges Aktionspuzzle",
+        "explanation": "Jeder Würfelwurf eröffnet andere Modulpaare. Der Reiz liegt darin, aus den verfügbaren Kombinationen effiziente Aktionsfolgen zu bauen, ohne die übergeordneten Ziele aus den Augen zu verlieren."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Langfristige Zivilisationsentwicklung",
+        "explanation": "Verbesserungen an Konsole, Technologien und Fähigkeiten zahlen oft erst später aus. Man entscheidet fortlaufend, welche Entwicklungsachsen die eigene Wertungsstrategie tragen sollen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Kontrollierte Improvisation",
+        "explanation": "Würfel, Ereignisse, die Entwicklung der Landschaft und gegnerische Entscheidungen verhindern einen vollständig festen Ablauf. Gute Planung besteht deshalb auch darin, mehrere brauchbare Anschlusszüge offenzuhalten."
+      },
+      {
+        "type": "combo_building",
+        "label": "Verzahnte Fortschrittssysteme",
+        "explanation": "Module, Ressourcen, Technologien, Eigenschaften und Wertungsziele greifen ineinander. Befriedigende Momente entstehen, wenn eine Aktion mehrere Entwicklungsbereiche zugleich voranbringt."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Ausbreitung auf einer entstehenden Welt",
+        "explanation": "Die gemeinsame Landschaft wird im Verlauf erschlossen. Positionierung beeinflusst Zugang, Mehrheiten und weitere Entwicklungsmöglichkeiten, ohne das Spiel zu einem primär militärischen Konflikt zu machen."
+      }
+    ],
+    "distinctive_traits": [
+      "Eine grosse persönliche Steuerkonsole übersetzt Zivilisationsentwicklung in ein modulares Aktionssystem, das selbst ausgebaut und effizienter gemacht wird.",
+      "Zwei passend gewählte Würfel aktivieren jeweils ein Modul; dadurch ist die Aktionsauswahl zugleich Ressourcenpuzzle, Wahrscheinlichkeitsproblem und Timingfrage.",
+      "Die gemeinsame Welt entsteht und verändert sich während der Partie, sodass räumliche Planung nicht vollständig im Voraus festgelegt werden kann.",
+      "Zahlreiche Entwicklungswege sind mechanisch eng gekoppelt, wodurch Spezialisierung möglich ist, aber selten völlig isoliert funktioniert.",
+      "Die Konkurrenz bleibt meist indirekt: Man ringt um Positionen, Mehrheiten, Angebote und Wertungsgelegenheiten, statt gegnerische Aufbauten regelmässig zu zerstören.",
+      "Das Spiel erzeugt seine Tiefe weniger durch geheime Tricks als durch die ungewöhnlich grosse Zahl gleichzeitig relevanter Systeme und Opportunitätskosten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 7,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 9,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Karte, Mehrheiten, begrenzte Angebote und öffentliche Wertungsanreize sorgen dafür, dass fremde Entscheidungen relevant bleiben. Der Schwerpunkt liegt dennoch auf der Optimierung der eigenen Konsole und Entwicklung, weshalb die Interaktion deutlich, aber nicht permanent direkt ist.",
+    "tension": "Druck entsteht aus begrenzten Aktionsmöglichkeiten, dem Ablauf der Epochen, konkurrierenden Wertungen und der Frage, ob die eigene Entwicklungsmaschine rechtzeitig Ertrag liefert. Die Spannung ist überwiegend analytisch und kumulativ statt dramatisch-konfrontativ.",
+    "confrontation": "Räumliche Konkurrenz und Mehrheiten können Pläne beeinträchtigen, doch offene Angriffe und die Zerstörung gegnerischer Systeme stehen nicht im Zentrum. Konflikt fühlt sich meist wie Verdrängung, Überholen oder Wegnehmen einer Gelegenheit an.",
+    "planning_vs_reacting": "Eine tragfähige langfristige Ausrichtung ist wichtig, besonders bei Modulverbesserungen und Wertungszielen. Gleichzeitig erzwingen Würfelergebnisse, wechselnde Ereignisse und die gemeinsame Welt häufig taktische Umwege; starres Abarbeiten eines Plans ist weniger erfolgreich als vorbereitete Flexibilität.",
+    "uncertainty_and_luck": "Würfel bestimmen die aktuell verfügbaren Modulzugänge, und variable Auslagen, Ereignisse sowie die Aktionen der Konkurrenz verändern den Kontext. Da Würfel manipuliert und die Konsole verbessert werden kann, erzeugt Zufall vor allem Anpassungsdruck und selten einen einzelnen unkontrollierbaren Erfolgstest.",
+    "communication": "Verbale Absprachen sind mechanisch kaum erforderlich. Gespräche drehen sich eher um Beobachtungen, Regelfragen und Reaktionen auf Entwicklungen als um Verhandlung, Bluff oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Eigene Möglichkeiten lassen sich während fremder Züge teilweise vorberechnen, doch gegnerische Aktionen können Karte, Angebote und Wertungspositionen verändern. Wegen der grossen Entscheidungsbäume können einzelne Züge lange dauern; bei gründlichen oder grübelnden Gruppen ist die wahrgenommene Wartezeit erheblich.",
+    "humor": "Das System zielt auf konzentrierte Optimierung und erzeugt nur selten von selbst komische Situationen. Humor entsteht hauptsächlich aus der Gruppe und nicht aus dem Spieldesign.",
+    "emotional_intensity": "Erfolgreiche Kettenzüge und langfristig vorbereitete Wertungen erzeugen starke Befriedigung, während unpassende Würfel, übersehene Voraussetzungen oder verlorene Mehrheiten frustrieren können. Die Emotionen bleiben meist kontrolliert und denkspielorientiert.",
+    "theme": "Erkundung, Ausbreitung, technologische Entwicklung und Anpassung vermitteln nachvollziehbar den Aufbau einer Zivilisation. Die abstrakte Steuerkonsole und viele konvertierende Systeme lassen das Thema jedoch eher als gut gestützte Systemmetapher denn als konkrete historische Erzählung wirken.",
+    "player_agency": "Trotz Würfeln bestehen viele Möglichkeiten zur Manipulation, Verbesserung und alternativen Nutzung. Ergebnisse hängen stark davon ab, wie gut man Optionen vorbereitet, Synergien erkennt und knappe Aktionen priorisiert.",
+    "mistakes_and_recovery": "Frühe Fehlentwicklungen, ineffiziente Modulverbesserungen oder versäumte Wertungsvorbereitung können lange nachwirken. Die Vielzahl alternativer Punktequellen erlaubt Kurswechsel, doch verlorene Effizienz und Tempo lassen sich gegen erfahrene Konkurrenz nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "area_control",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler entwickeln weitgehend eigene Aktionssysteme, treffen aber auf einer gemeinsamen Welt und bei mehreren knappen Gelegenheiten aufeinander. Positionen, Mehrheiten, verfügbare Elemente und Wertungsfortschritte können umkämpft sein. Man muss deshalb beobachten, wo andere expandieren und welche Ziele sie verfolgen, ohne dass jeder Zug unmittelbar gegen einen Gegner gerichtet wäre.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "probability_assessment",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "spatial_reasoning",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Die zentrale Entscheidung ist nicht nur, welche Aktion nützlich wäre, sondern welche mit den vorhandenen Würfeln erreichbar ist, welche Manipulation sich lohnt und wie sie in eine längere Kette passt. Hinzu kommen Entscheidungen über räumliche Ausbreitung, Modulverbesserungen, Ressourcenverwendung und die Auswahl lohnender Wertungsachsen. Viele Optionen sind grundsätzlich brauchbar, unterscheiden sich aber stark in Timing und Synergie.",
+    "interesting_dilemmas": "Man wägt unmittelbaren Ertrag gegen Investitionen in eine leistungsfähigere Konsole ab, Spezialisierung gegen flexible Absicherung und persönliche Entwicklung gegen den rechtzeitigen Zugriff auf umkämpfte Positionen. Häufig ist eine gute Aktion verfügbar, aber ihre Nutzung verbraucht genau die Würfel oder Ressourcen, die eine noch stärkere Folgeaktion ermöglichen würden.",
+    "mistake_impact": "high",
+    "mistake_description": "Ineffiziente frühe Investitionen und schlecht abgestimmte Entwicklungswege kosten über viele spätere Aktionen hinweg Ertrag. Einzelne taktische Fehler sind meist verkraftbar, doch wiederholte Tempoverluste oder eine zu späte Ausrichtung auf Wertungen führen zu schwer aufholbaren Rückständen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "variable_market",
+      "random_events",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Würfel begrenzen den unmittelbaren Aktionszugang, während Ereignisse, wechselnde Angebote und die fortschreitende Erkundung neue Rahmenbedingungen schaffen. Gegner verändern vor allem räumliche und wertungsbezogene Chancen. Ein grosser Teil dieser Unsicherheit kann durch flexible Entwicklung und Würfelkontrolle abgefedert, aber nicht vollständig beseitigt werden.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Die Leitung und evolutionäre Entwicklung einer Zivilisation in einer simulierten, sich erschliessenden Welt.",
+    "integration_level": "supported",
+    "description": "Ausbreitung, Ressourcennutzung, technologische Entwicklung und Anpassung an Umweltbedingungen passen schlüssig zum Zivilisationsthema. Die persönliche Konsole vermittelt allerdings bewusst die Perspektive einer übergeordneten Steuerinstanz; viele Vorgänge bleiben abstrakte Optimierungs- und Umwandlungsprozesse statt konkrete historische Handlungen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man prüft mögliche Würfelpaare, plant Aktionsketten, beobachtet Veränderungen auf der Karte und kontrolliert, ob andere bei Mehrheiten oder Wertungszielen gefährlich nahekommen. Vorausplanung ist sinnvoll, muss nach relevanten gegnerischen Aktionen aber gelegentlich neu begonnen werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment",
+      "pressure"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "pride",
+      "uncertainty",
+      "rivalry"
+    ],
+    "description": "Das prägende Gefühl ist die Befriedigung, aus sperrigen Würfelmöglichkeiten eine effiziente Kette zu formen und langfristige Investitionen aufgehen zu sehen. Druck entsteht durch knappe Zeit, konkurrierende Ziele und die Gefahr, sich in zu vielen Entwicklungspfaden zu verzetteln. Frustration richtet sich eher gegen eigene Fehlplanung oder unpassende Optionen als gegen direkte Angriffe."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Komik ist kein tragender Bestandteil. Gelegentliche Lacher entstehen durch besonders unpassende Würfel, überambitionierte Pläne oder Kommentare der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "area_control",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich vor allem im Wettbewerb um Raum, Mehrheiten, knappe Angebote und rechtzeitige Wertungen. Gegnerische Entwicklungen können eigene Pläne verteuern oder entwerten, doch der persönliche Aufbau wird selten direkt beschädigt. Das Spiel bleibt kompetitiv, ohne dauerhaft aggressiv zu wirken.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in wiederkehrenden Zyklen aus Würfelzugang, Modulaktivierung, Ausbau und Wertungsvorbereitung. Innerhalb eines eigenen Zuges können Aktionen befriedigend ineinandergreifen, auf Tischebene wird der Rhythmus jedoch durch umfangreiche Abwägungen und Verwaltungsdetails gebremst. Mit wachsender Vertrautheit werden Abläufe flüssiger, die Entscheidungsdichte bleibt aber hoch.",
+    "turn_structure_feeling": "stop_and_go",
+    "downtime_description": "Da ein Zug viele mögliche Würfelpaare, Manipulationen und Folgewirkungen umfasst, können gründliche Entscheidungen lange dauern. Andere können parallel planen, müssen nach Veränderungen an Karte oder Auslagen jedoch nachjustieren. Besonders bei unterschiedlich schnellen Denkern ist merkliche Wartezeit wahrscheinlich.",
+    "analysis_paralysis": "very_likely",
+    "rules_vs_mastery": "Die Grundlogik des Würfeleinsatzes ist klarer als die Gesamtwirkung aller Systeme. Meisterschaft entsteht durch das Verständnis von Aktionsökonomie, Modulsynergien, Wertungstiming und der Frage, welche der vielen möglichen Entwicklungen tatsächlich effizient zusammenpassen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Grundlagen gelegt: erste Erkundung, Ressourcenbasis und die Richtung der Konsolenentwicklung. Die vielen möglichen Pfade machen frühe Entscheidungen offen, aber auch schwer einzuschätzen.",
+    "midgame": "Die eigene Konsole gewinnt an Leistungsfähigkeit, Spezialisierungen werden sichtbar und die Konkurrenz um Karte, Mehrheiten und Wertungsgelegenheiten nimmt zu. Aktionsketten werden stärker, zugleich steigen die Opportunitätskosten.",
+    "endgame": "Die letzten Zyklen sind von Verdichtung geprägt: vorbereitete Wertungen müssen abgeschlossen, ungenutzte Potenziale umgewandelt und letzte Positionskämpfe entschieden werden. Der Abschluss wirkt eher wie ein anspruchsvoller Effizienzspurt als wie ein einzelner dramatischer Showdown.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "medium",
+    "description": "Variable Weltstrukturen, Ereignisse, Ziele, Auslagen und Würfelergebnisse verändern die taktischen Bedingungen deutlich. Die grosse Zahl an Modulen und Entwicklungsachsen ermöglicht unterschiedliche Spezialisierungen und Kombinationen. Das Grundgefühl des dichten Optimierungspuzzles bleibt konstant, doch konkrete Prioritäten und effiziente Wege variieren stark."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr grosser Entscheidungsraum",
+      "why_it_may_bother_some_players": "Viele Würfelpaare, Manipulationen, Modulwirkungen und langfristige Folgen müssen gleichzeitig verglichen werden. Gründliche Spieler können dadurch einzelne Züge stark verlängern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange fremde Denkphasen",
+      "why_it_may_bother_some_players": "Vorausplanung ist möglich, aber Veränderungen an gemeinsamen Elementen können sie entwerten. Bei langsamem Spieltempo entstehen Phasen mit wenig unmittelbarer Beteiligung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Kleinteilige Verwaltung vieler Systeme",
+      "why_it_may_bother_some_players": "Ressourcen, Fortschritte, Module, Karten- und Wertungseffekte verlangen kontinuierliche Aufmerksamkeit. Wer elegante Reduktion bevorzugt, kann den Ablauf als administrativ empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Entwicklungsentscheidungen",
+      "why_it_may_bother_some_players": "Eine ineffiziente Konsolenentwicklung oder schlecht abgestimmte Spezialisierung kann über viele spätere Aktionen hinweg Tempo kosten, bevor ihre Schwäche vollständig erkennbar wird.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Starker Fokus auf die eigene Optimierungsmaschine",
+      "why_it_may_bother_some_players": "Obwohl Karte, Mehrheiten und Angebote umkämpft sind, verbringt man viel mentale Energie mit der eigenen Konsole. Spieler, die permanente direkte Wechselwirkung suchen, könnten die Konkurrenz als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Würfelabhängiger Aktionszugang",
+      "why_it_may_bother_some_players": "Manipulationsmöglichkeiten schaffen viel Kontrolle, dennoch sind gewünschte Module nicht immer zum idealen Zeitpunkt zugänglich. Wer langfristige Pläne ohne taktische Umwege ausführen möchte, kann dies als störend erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Hohe Systemdichte und schwer lesbare Gesamtfolgen",
+      "why_it_may_bother_some_players": "Die zahlreichen miteinander verbundenen Entwicklungs- und Wertungssysteme erschweren es besonders in frühen Partien, die tatsächliche Qualität einer Option zuverlässig einzuschätzen.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Freude an sehr dichten Optimierungspuzzles mit vielen gleichzeitig relevanten Systemen haben",
+      "langfristige Entwicklung planen, aber auf wechselnde Würfelmöglichkeiten flexibel reagieren möchten",
+      "gerne persönliche Aktionssysteme ausbauen und Synergien zwischen mehreren Fortschrittsleisten entdecken",
+      "indirekte Konkurrenz um Raum, Mehrheiten und Wertungsgelegenheiten mögen",
+      "hohe Entscheidungsfreiheit und selten offensichtliche Züge schätzen",
+      "variable Aufbauten und viele strategische Experimente als wichtigen Wiederspielreiz ansehen"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Züge mit geringem Grübelpotenzial bevorzugen",
+      "permanente direkte Konfrontation oder intensive Verhandlungen erwarten",
+      "Würfel als Zugangsbeschränkung für geplante Aktionen grundsätzlich ablehnen",
+      "kleinteilige Verwaltung und zahlreiche miteinander verzahnte Teilsysteme ermüdend finden",
+      "während fremder Züge möglichst wenig warten möchten",
+      "ein stark erzählerisches oder historisch konkretes Zivilisationserlebnis suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "puzzle_like",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "highly_variable",
+      "high_downtime",
+      "spatial",
+      "indirect_competition"
+    ],
+    "similar_experience_tags": [
+      "heavy_dice_action_euro",
+      "civilization_optimization_game",
+      "modular_action_engine_builder",
+      "spatial_development_euro",
+      "high_variability_strategy_puzzle"
+    ],
+    "primary_experience_family": "Komplexes strategisch-taktisches Optimierungsspiel mit würfelgesteuerter Aktionsauswahl",
+    "secondary_experience_families": [
+      "Zivilisationsentwicklung",
+      "Modularer Aktionsausbau",
+      "Räumliche Expansion und Mehrheiten",
+      "Ressourcen- und Kombinationspuzzle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Civolution ist ein dichtes Zivilisations- und Optimierungsspiel, in dem Würfelpaare Module einer persönlichen Steuerkonsole aktivieren. Man erkundet eine gemeinsame Welt, breitet sich aus, gewinnt und verarbeitet Ressourcen, entwickelt Technologien und verbessert die Konsole, um wechselnde Wertungsziele effizient zu bedienen. Langfristige Spezialisierung ist wichtig, doch Würfelergebnisse, Ereignisse, Auslagen und gegnerische Positionierung verlangen laufende Anpassung. Die Interaktion ist mittelstark und überwiegend indirekt: Konkurrenz entsteht über Raum, Mehrheiten, knappe Angebote und Rennen, nicht durch häufige Angriffe. Umfangreiche Manipulationsmöglichkeiten sorgen trotz Zufall für hohe Entscheidungsfreiheit. Das Spiel fühlt sich analytisch, methodisch und mental fordernd an; seine enorme Optionsbreite schafft strategische Vielfalt, aber auch erhebliches Grübel- und Downtime-Potenzial. Es passt besonders zu Spielern, die komplexe Systeme, Aktionsökonomie und flexible Langzeitplanung mögen.",
+    "preference_match_signals": [
+      "mag komplexe Optimierung",
+      "mag langfristige Entwicklung",
+      "mag taktische Anpassung",
+      "mag hohe Entscheidungsfreiheit",
+      "mag variable Spielaufbauten",
+      "mag indirekte Konkurrenz",
+      "mag räumliche Expansion",
+      "mag verzahnte Fortschrittssysteme"
+    ],
+    "preference_mismatch_signals": [
+      "möchte wenig Downtime",
+      "mag keine hohe Systemdichte",
+      "mag keine würfelabhängige Aktionsauswahl",
+      "sucht starke direkte Konfrontation",
+      "möchte intuitive und schnelle Züge",
+      "mag keine kleinteilige Verwaltung",
+      "sucht stark erzählerisches Zivilisationsspiel"
+    ],
+    "comparison_keywords": [
+      "civilization",
+      "dice_action_selection",
+      "optimization",
+      "strategic",
+      "tactical",
+      "modular_action_board",
+      "spatial_expansion",
+      "majorities",
+      "resource_management",
+      "high_agency",
+      "high_variability",
+      "indirect_interaction",
+      "analysis_paralysis",
+      "engine_development"
+    ],
+    "embedding_text": "Civolution ist ein komplexes Zivilisations- und Optimierungsspiel, dessen Kern eine persönliche modulare Steuerkonsole bildet. Würfel werden paarweise eingesetzt, um bestimmte Module zu aktivieren; dadurch muss man aus wechselnden Aktionszugängen effiziente Folgen konstruieren. Man erkundet eine entstehende gemeinsame Welt, breitet Bevölkerung aus, nutzt Ressourcen, produziert Güter, entwickelt Technologien und Eigenschaften und verbessert die Konsole selbst. Die wichtigsten Entscheidungen betreffen langfristige Spezialisierung, Aktionsökonomie, räumliche Positionierung, Wertungstiming und die Frage, wann unmittelbarer Ertrag wichtiger ist als weiterer Ausbau. Würfel, Ereignisse, variable Angebote und gegnerische Aktionen erzeugen Unsicherheit, doch Manipulationsmöglichkeiten und alternative Wege vermitteln hohe Kontrolle. Interaktion entsteht vor allem indirekt über Raum, Mehrheiten, knappe Elemente und Wertungsrennen; direkte Angriffe, Verhandlungen und Tischgespräche sind nebensächlich. Das Spielgefühl ist analytisch, methodisch, puzzleartig und zunehmend angespannt, wenn Investitionen rechtzeitig in Punkte umgewandelt werden müssen. Das Thema der gesteuerten Zivilisationsentwicklung wird durch Erkundung, Anpassung und Fortschritt unterstützt, bleibt wegen vieler abstrakter Umwandlungen aber eher systemisch als erzählerisch. Erfolgreiche Aktionsketten erzeugen Befriedigung und ein Gefühl von Cleverness; Fehlplanung, unpassende Würfel und verlorenes Tempo können frustrieren. Die enorme Optionsbreite bietet hohe Variabilität, verursacht jedoch starkes Analyseparalyse-Risiko, merkliche Downtime und Verwaltungsaufwand. Besonders passend ist das Spiel für Menschen, die verzahnte Systeme, flexible Langzeitplanung und indirekte Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktionsstärke und Downtime schwanken deutlich mit Gruppengrösse, Erfahrung und individuellem Denktempo.",
+      "Die thematische Integration kann je nach Akzeptanz der abstrakten Simulations- und Steuerkonsolenperspektive unterschiedlich stark empfunden werden."
+    ]
+  }
+}

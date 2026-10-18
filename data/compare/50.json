@@ -1,0 +1,119 @@
+{
+  "id": 50,
+  "name": "Lost Cities: Das Duell",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1999,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.47,
+  "rating": 7.26,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag taktisches Handmanagement",
+    "mag kalkuliertes Risiko",
+    "mag indirekte Spielerinteraktion",
+    "mag kurze und flüssige Züge",
+    "mag das Lesen gegnerischer Signale",
+    "mag einfache Regeln mit strategischer Tiefe",
+    "mag eskalierende Endspielspannung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen spürbaren Kartenziehzufall",
+    "mag keine unumkehrbaren Timingfehler",
+    "sucht direkte Konfrontation",
+    "sucht starke soziale Kommunikation",
+    "sucht immersive Geschichten",
+    "möchte den Zwischenstand jederzeit exakt überblicken"
+  ],
+  "comparison_keywords": [
+    "card_duel",
+    "hand_management",
+    "risk_management",
+    "ascending_sequences",
+    "indirect_interaction",
+    "shared_discard_piles",
+    "timing",
+    "tempo_control",
+    "push_or_delay_ending",
+    "investment_multipliers",
+    "low_downtime",
+    "tactical_adaptation"
+  ],
+  "short_profile": {
+    "elevator_description": "Man spielt farbige Expeditionskarten in aufsteigender Reihenfolge aus und entscheidet dabei, welche Expeditionen man überhaupt beginnt. Jede begonnene Reihe muss zunächst ihre Grundkosten einspielen; Investitionskarten erhöhen sowohl mögliche Gewinne als auch Verluste. Das Duell fühlt sich ruhig und übersichtlich an, erzeugt aber durch Handmanagement, offene Ablagen und das nahende Ende beständigen Druck.",
+    "core_hook": "Jede begonnene Expedition startet im Minus, sodass frühe Investitionen und das Zurückhalten passender Karten zu einem präzisen Duell aus Hoffnung, Risiko und Timing werden.",
+    "player_mindset": "Welche Expedition lohnt den Einstieg, welche Karte darf ich jetzt spielen oder abwerfen, und welche Information oder Vorlage gebe ich meinem Gegenüber damit?"
+  },
+  "compact_summary": "Lost Cities: Das Duell ist ein fokussiertes Karten-Duell, in dem farbige Expeditionen als aufsteigende Zahlenreihen aufgebaut werden. Jede begonnene Reihe startet wegen ihrer Grundkosten im Minus; vorgeschaltete Investitionskarten vervielfachen Gewinn und Verlust. Der Kernreiz liegt im Handmanagement: niedrige Karten lange genug halten, hohe Werte nicht zu früh spielen und unbrauchbare Karten abwerfen, ohne sie der Gegenseite zu schenken. Die Interaktion ist indirekt, aber relevant, weil offene Ablagen, gegnerische Signale und das Tempo des gemeinsamen Nachziehstapels ständig beobachtet werden. Zufälliger Nachzug beeinflusst einzelne Expeditionen deutlich, wird jedoch durch selektives Engagement und flexible Planung abgefedert. Das Spiel wirkt ruhig, analytisch und zunehmend angespannt. Es passt besonders zu Spielern, die einfache Regeln, irreversible Timingentscheidungen, kalkuliertes Risiko und kurze Züge mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "knappe Duelle mit indirekter, aber ständig relevanter Interaktion mögen",
+      "gerne Hände verwalten und den richtigen Zeitpunkt zum Ausspielen suchen",
+      "Risiko lieber durch selektive Verpflichtungen und Wahrscheinlichkeiten steuern als durch Würfelwürfe",
+      "Freude an einfachen Regeln mit langfristig lernbaren Feinheiten haben",
+      "gegnerische Signale und offene Ablagen aufmerksam beobachten",
+      "kurze, flüssige Züge und eine stetig anziehende Endspielspannung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst vollständige Planbarkeit und nur geringen Einfluss des Kartennachzugs wünschen",
+      "direkte Angriffe, Verhandlungen oder starke soziale Interaktion als Kern eines Duells erwarten",
+      "unumkehrbare Timingfehler und negative Wertungen frustrierend finden",
+      "ein stark erzählerisches oder immersives Expeditionserlebnis suchen",
+      "vor allem komplexe Komboketten oder stark unterschiedliche strategische Rollen bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Spürbare Abhängigkeit vom Kartennachzug",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine sorgfältig begonnene Expedition kann unprofitabel bleiben, wenn benötigte Werte nicht erscheinen, während die Gegenseite passende Folgen zieht. Über mehrere Partien relativiert sich dies eher als innerhalb einer einzelnen Runde."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Unumkehrbare Ausspiel- und Investitionsentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine zu hohe Karte schließt niedrigere Werte dauerhaft aus, und eine unnötig begonnene oder vervielfachte Expedition kann bis zur Wertung belastend bleiben."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstrakte Umsetzung des Expeditionsthemas",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer erzählerische Entdeckungen oder ein starkes Rollenempfinden erwartet, findet hauptsächlich ein mathematisches Karten- und Timingduell."
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Zwischenstand ist nicht immer intuitiv erfassbar",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Grundkosten, Multiplikatoren und mögliche Boni machen es während der Partie aufwendiger, den exakten Vorsprung beider Seiten ohne Nachrechnen einzuschätzen."
+    }
+  ]
+}

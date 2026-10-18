@@ -1,0 +1,132 @@
+{
+  "id": 552,
+  "name": "Bus (EN)",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1999,
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 120,
+  "maxPlaytime": 120,
+  "complexity": 3.03,
+  "rating": 7.71,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag hohe Spielerinteraktion",
+    "mag deterministische Strategiespiele",
+    "mag räumliche Netzwerkplanung",
+    "mag taktische Anpassung",
+    "mag knappe Aktionsökonomie",
+    "mag Blockaden und indirekte Konfrontation",
+    "mag hohe Entscheidungsfolgen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine gezielte Sabotage",
+    "möchte frühe Fehler leicht korrigieren können",
+    "mag keine geringe Aufholchance",
+    "möchte weitgehend ungestört eigene Pläne verfolgen",
+    "möchte wenig Risiko für Analyseparalyse",
+    "erwartet starke narrative Immersion"
+  ],
+  "comparison_keywords": [
+    "network_building",
+    "worker_placement",
+    "high_interaction",
+    "blocking",
+    "spatial",
+    "deterministic",
+    "action_economy",
+    "timing",
+    "shared_board",
+    "time_manipulation",
+    "unforgiving",
+    "tactical_adaptation"
+  ],
+  "short_profile": {
+    "elevator_description": "In Bus bauen die Spieler gemeinsam ein wachsendes Verkehrsnetz auf, erweitern die Stadt und versuchen, Fahrgäste mit den eigenen Buslinien zu ihren gewünschten Zielen zu bringen. Aktionen werden über ein enges Worker-Placement-System gewählt, in dem Reihenfolge, Knappheit und die begrenzte Gesamtzahl eigener Einsätze jede Entscheidung verschärfen. Das Ergebnis ist ein konfrontatives, vorausplanungsintensives Wirtschaftsspiel, dessen scheinbar gemeinsames Netz ständig für Blockaden, Umleitungen und opportunistische Punktgewinne sorgt.",
+    "core_hook": "Ein gemeinsam verändertes Stadt- und Liniennetz trifft auf dauerhaft begrenzte Aktionsmarker und die Möglichkeit, die Zeit anzuhalten, sodass Planung zugleich räumlich, zeitlich und destruktiv wird.",
+    "player_mindset": "Welche Aktionen muss ich jetzt sichern, wie werden Linien und Fahrgastziele bis zur Auswertung verändert, und kann ein Zeitstopp die Pläne der anderen stärker beschädigen als meine eigenen?"
+  },
+  "compact_summary": "Bus ist ein deterministisches, stark interaktives Netzwerkspiel mit Worker-Placement-artiger Aktionswahl. Spieler bauen eigene Buslinien auf einem gemeinsamen Stadtplan aus, erhöhen Kapazitäten, platzieren Gebäude und Fahrgäste und transportieren diese zu den jeweils gewünschten Zieltypen. Der Kernreiz liegt in der Verbindung aus räumlicher Planung, fester Aktionsreihenfolge und einem dauerhaft begrenzten Vorrat an Aktionsmarkern. Gegner können Strecken blockieren, gemeinsame Infrastruktur zu ihren Gunsten verändern und durch das Anhalten der Zeit erwartete Transporte vereiteln. Dadurch bleibt langfristige Planung wichtig, muss aber ständig angepasst werden. Zufall ist nahezu bedeutungslos; Unsicherheit entsteht aus den Mitspielern. Das Spiel passt zu Spielern, die harte indirekte Konfrontation, hohe Entscheidungsfolgen und genaue Gegnerbeobachtung mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Spiele mögen, deren Unsicherheit hauptsächlich aus gegnerischen Entscheidungen entsteht",
+      "gerne ein gemeinsames räumliches System lesen und gezielt verändern",
+      "langfristige Planung mit häufig notwendiger taktischer Anpassung verbinden möchten",
+      "harte Blockaden und indirekte Sabotage als legitimen Kern der Interaktion schätzen",
+      "knappe Aktionen über die gesamte Partie hinweg sorgfältig budgetieren möchten",
+      "auch während fremder Züge Linien, Reihenfolgen und Bedrohungen aufmerksam verfolgen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine eigene Engine oder Infrastruktur aufbauen möchten",
+      "die Entwertung langfristig vorbereiteter Züge durch Mitspieler frustrierend finden",
+      "frühe Fehler leicht korrigieren oder durch Aufholmechanismen ausgleichen möchten",
+      "bei räumlich verschachtelten Entscheidungen zu langen Grübelphasen neigen oder diese ungern abwarten",
+      "ein stark erzählerisches oder immersives Verkehrsthema erwarten",
+      "konfrontative Spiele nur dann mögen, wenn Angriffe offen und unmittelbar statt strukturell erfolgen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen früher Entscheidungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Verbrauchte Aktionsmarker und ungünstige Linienführungen lassen sich kaum zurücknehmen; ein früher Fehlplan kann die Optionen für den Rest der Partie einschränken."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele verschachtelte räumliche und zeitliche Folgen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Vor einer Aktionswahl können Linien, Gebäude, Fahrgäste, Reihenfolge und mögliche Zeitstopps gleichzeitig relevant sein, was bei gründlichen Spielern lange Denkphasen begünstigt."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezielte Entwertung gegnerischer Planung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Blockaden und Zeitstopps können sorgfältig vorbereitete Transporte verhindern, obwohl der Konflikt nicht als klassischer Angriff dargestellt wird."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Wenig systemische Unterstützung für Rückstände",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Aktionsökonomie und Netzaufbau früh schlechter organisiert, erhält kaum automatische Vorteile, um wieder aufzuschließen."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Sequenzielle Abwicklung und rechenintensive Entscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl fremde Züge relevant bleiben, können einzelne Entscheidungen und die nacheinander ausgeführten Aktionsbereiche den Spielfluss verlangsamen."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Eingriffe können einzelne Konkurrenten unterschiedlich stark treffen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ein Zeitstopp oder eine gezielte Platzierung kann im Endspiel darüber entscheiden, welcher führende Spieler einen Transport ausführen kann, auch wenn der Eingreifende selbst kaum noch gewinnt."
+    }
+  ]
+}

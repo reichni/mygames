@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "EXIT – Das Spiel: Das Vermächtnis des Weltreisenden",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man folgt den Spuren eines verstorbenen Professors rund um die Welt und löst dabei miteinander verknüpfte Rätsel aus Karten, Abbildungen und physisch veränderbarem Spielmaterial. Der Reiz liegt im gemeinsamen Entschlüsseln ungewöhnlicher Hinweise und in den Aha-Momenten, wenn aus scheinbar unverbundenen Details eine Lösung entsteht. Das Erlebnis ist konzentriert, kooperativ und eher als einmaliges Escape-Room-Abenteuer denn als wiederholbares Strategiespiel angelegt.",
+    "core_hook": "Eine weltumspannende Schnitzeljagd verbindet klassische EXIT-Codes mit Rätseln, bei denen das Material selbst zum untersuchten, gefalteten oder zerschnittenen Gegenstand wird.",
+    "player_mindset": "Welche Details gehören zusammen, welche Annahme blockiert uns gerade, und wie lässt sich das vorhandene Material auf eine noch nicht ausprobierte Weise lesen oder verändern?",
+    "one_paragraph_summary": "Das Spiel ist ein kooperatives Rätselabenteuer, in dem die Gruppe das Vermächtnis eines Weltreisenden entschlüsselt. Statt Ressourcen zu verwalten oder Figuren zu bewegen, untersucht man Hinweise, kombiniert Symbole, erkennt Muster und nutzt das Material teilweise auf unerwartete Weise. Die Interaktion entsteht fast vollständig durch gemeinsames Denken und Erklären; Konkurrenz oder individuelle Rollen gibt es nicht. Zufall spielt kaum eine Rolle, doch die Lösungen bleiben bis zum entscheidenden Perspektivwechsel unsicher. Die Partie lebt von konzentrierter Kommunikation, gelegentlicher Frustration und starken Aha-Momenten, ist aber wegen der bekannten Lösungen und des veränderten Materials im Wesentlichen einmalig."
+  },
+  "core_experience": {
+    "what_you_do": "Die Gruppe öffnet nach und nach Rätselmaterial, untersucht Karten und Abbildungen, sucht nach Mustern, kombiniert Informationen und leitet dreistellige Codes ab. Diese werden über die EXIT-Codierscheibe geprüft; bei Bedarf nutzt man gestufte Hilfekarten. Manche Aufgaben verlangen, Material zu beschriften, zu falten oder zu zerschneiden, sodass nicht nur abstrakt gedacht, sondern auch physisch experimentiert wird.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Gemeinsame Aha-Momente",
+        "explanation": "Der zentrale Lohn ist der Augenblick, in dem eine zuvor rätselhafte Anordnung verständlich wird und mehrere Hinweise plötzlich zusammenpassen."
+      },
+      {
+        "type": "cooperation",
+        "label": "Verteiltes gemeinsames Denken",
+        "explanation": "Unterschiedliche Beobachtungen und Denkansätze ergänzen sich; häufig entdeckt eine Person ein Detail, das erst durch die Interpretation einer anderen zur Lösung führt."
+      },
+      {
+        "type": "creative_thinking",
+        "label": "Unkonventioneller Umgang mit Material",
+        "explanation": "Die Rätsel fordern regelmäßig dazu auf, Abbildungen und Gegenstände nicht nur zu lesen, sondern räumlich oder physisch neu zu betrachten."
+      },
+      {
+        "type": "deduction",
+        "label": "Hinweise zu Codes verdichten",
+        "explanation": "Aus Symbolen, Reihenfolgen und versteckten Beziehungen muss eine überprüfbare Lösung abgeleitet werden, ohne dass der Lösungsweg offen vorgegeben ist."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Reise um die Welt liefert wechselnde Schauplätze und Rätselrahmen, ohne das Spiel in ein strategisches Reisesystem zu verwandeln.",
+      "Das Material ist nicht bloß Informationsträger, sondern kann selbst Teil der Lösung sein und muss dafür teilweise dauerhaft verändert werden.",
+      "Die Codierscheibe ermöglicht unmittelbare Lösungsprüfung, ohne den korrekten Weg vorab zu verraten.",
+      "Gestufte Hilfen erlauben es, einen Denkfehler gezielt aufzubrechen, bevor die vollständige Lösung offengelegt wird.",
+      "Der Fortschritt ist weitgehend linear: Gelöste Rätsel schalten neues Material und den nächsten Abschnitt der Schnitzeljagd frei."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 6,
+    "confrontation": 0,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 1,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Gruppe arbeitet an einem gemeinsamen Informationsbestand. Beobachtungen werden ausgesprochen, Hypothesen geprüft und Lösungsansätze kombiniert; das Spiel bietet jedoch keine gegnerische Interaktion.",
+    "tension": "Spannung entsteht aus ungelösten Codes, dem Gefühl des Fortschritts und dem optionalen Zeit- beziehungsweise Wertungsdruck. Sie fällt deutlich ab, wenn die Gruppe längere Zeit ohne neue Erkenntnis feststeckt.",
+    "confrontation": "Das System ist vollständig kooperativ. Reibung kann höchstens daraus entstehen, dass unterschiedliche Lösungsansätze konkurrieren oder einzelne Personen das Gespräch dominieren.",
+    "planning_vs_reacting": "Langfristige Planung ist kaum relevant, da neue Informationen schrittweise freigeschaltet werden. Gefragt sind lokale Analyse, das Verwerfen falscher Hypothesen und der flexible Wechsel zwischen verschiedenen Darstellungsweisen.",
+    "uncertainty_and_luck": "Die Unsicherheit betrifft fast ausschließlich die Bedeutung der Hinweise und den richtigen Lösungsweg. Zufall entscheidet weder über den Fortschritt noch über den Erfolg; falsche Ansätze gehen auf Interpretation statt Würfel- oder Kartenglück zurück.",
+    "communication": "Lautes Beschreiben ist wichtig, weil eine Person oft ein Muster erkennt, während eine andere dessen Bedeutung versteht. Eine schweigsame Gruppe verschenkt einen wesentlichen Teil des kooperativen Potenzials.",
+    "downtime_and_parallel_play": "Solange Material sinnvoll verteilt werden kann, können mehrere Personen gleichzeitig Details untersuchen. Bei eng fokussierten Rätseln arbeitet jedoch zwangsläufig die ganze Gruppe am selben Engpass, wodurch einzelne Beteiligte zeitweise weniger beitragen.",
+    "humor": "Humor ist kein tragendes Gestaltungselement. Lachen entsteht eher aus abwegigen Hypothesen, übersehenen Details oder der Erleichterung nach einem unnötig komplizierten Denkweg.",
+    "emotional_intensity": "Die stärksten Ausschläge sind Frustration beim Feststecken, gespannte Erwartung beim Prüfen eines Codes und Befriedigung nach einem gelungenen Perspektivwechsel.",
+    "theme": "Die Weltreise strukturiert Schauplätze, Bildsprache und Rätselideen nachvollziehbar. Dennoch bleibt die Tätigkeit überwiegend das Lösen konstruierter Aufgaben; ein starkes Rollen- oder Simulationsgefühl entsteht nicht.",
+    "player_agency": "Die Gruppe entscheidet selbst, welche Hinweise sie verbindet, wann sie Material verändert und wann sie Hilfe nimmt. Der übergeordnete Ablauf und die korrekten Lösungen sind allerdings fest vorgegeben.",
+    "mistakes_and_recovery": "Falsche Codes oder Denkwege kosten vor allem Zeit und können die Wertung verschlechtern, führen aber normalerweise nicht in einen dauerhaft verlorenen Zustand. Hilfekarten ermöglichen jederzeit eine Rückkehr auf den vorgesehenen Lösungsweg."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel und teilen grundsätzlich alle Informationen. Die relevante Interaktion besteht darin, Beobachtungen verständlich zu machen, Hypothesen gemeinsam zu testen und zu entscheiden, ob weiter experimentiert oder eine Hilfe genutzt wird. Das Erlebnis wird umso stärker, je ausgewogener sich die Gruppe am Entdecken und Erklären beteiligt.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "creative_thinking",
+      "spatial_reasoning",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Die Entscheidungen betreffen weniger die Wahl zwischen strategischen Aktionen als die Frage, welche Informationen relevant sind und mit welcher Methode sie untersucht werden sollten. Man sortiert Hinweise, erkennt Reihenfolgen, probiert räumliche Transformationen aus und bewertet, ob eine Hypothese genügend Anhaltspunkte besitzt.",
+    "interesting_dilemmas": "Der wichtigste wiederkehrende Zielkonflikt liegt zwischen beharrlichem eigenständigem Knobeln und dem Einsatz einer Hilfekarte. Hinzu kommt die Frage, ob man Material bereits dauerhaft verändern sollte oder zunächst nach einer weniger invasiven Interpretation sucht.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehlinterpretationen kosten Zeit und können zu falschen Codes führen, zerstören aber selten die gesamte Partie. Unbedachtes Verändern des Materials kann problematischer sein, wird durch die Gestaltung jedoch meist erst dann nahegelegt, wenn es vorgesehen ist.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information"
+    ],
+    "description": "Neue Karten und Abschnitte bleiben bis zu ihrem Freischalten verborgen, vor allem aber ist die Bedeutung sichtbarer Hinweise unbekannt. Die Herausforderung besteht darin, aus vollständigem, aber zunächst unverständlichem Material die beabsichtigte Logik zu rekonstruieren.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Das Vermächtnis eines verstorbenen Professors führt auf eine rätselhafte Reise zu verschiedenen Orten der Welt.",
+    "integration_level": "supported",
+    "description": "Die Reisegeschichte begründet den Wechsel zwischen Orten, Dokumenten und Rätselarten und verleiht dem linearen Fortschritt einen nachvollziehbaren Rahmen. Viele Aufgaben greifen ihre jeweilige Umgebung visuell oder materiell auf, bleiben aber erkennbar konstruierte Escape-Rätsel statt einer Simulation von Erkundung oder Reise.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "tense"
+    ],
+    "what_happens_between_turns": "Es gibt keine eigentlichen Einzelzüge. Alle können gleichzeitig Material betrachten, Beobachtungen äußern und an Hypothesen arbeiten; bei einem einzelnen zentralen Rätsel richtet sich die Aufmerksamkeit der gesamten Gruppe auf denselben Denkprozess.",
+    "communication_style": [
+      "cooperation",
+      "information_sharing",
+      "strategic_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "frustration"
+    ],
+    "secondary": [
+      "tension",
+      "surprise",
+      "relief",
+      "accomplishment"
+    ],
+    "description": "Das emotionale Muster wechselt typischerweise zwischen neugieriger Untersuchung, wachsender Frustration an einem Engpass und plötzlicher Erleichterung, wenn ein Perspektivwechsel gelingt. Das Prüfen eines vermeintlich richtigen Codes erzeugt kurze Spannung; eine bestätigte Lösung vermittelt gemeinsames Können und Fortschritt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "social_misreads",
+      "unexpected_outcomes"
+    ],
+    "description": "Komik entsteht hauptsächlich am Tisch, etwa durch selbstbewusst vertretene Fehltheorien oder ein lange übersehenes offensichtliches Detail. Das System selbst zielt nicht regelmäßig auf Pointen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keine Angriffe, Konkurrenz oder individuellen Siegbedingungen. Mögliche Spannungen sind rein sozialer Natur, wenn jemand Lösungen vorsagt, Material an sich zieht oder andere Denkansätze zu schnell verwirft.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf besteht aus wiederkehrenden Schleifen von Material untersuchen, Hypothese bilden, Code ableiten und Ergebnis prüfen. Gelungene Erkenntnisketten erzeugen einen flüssigen Sog; ein unerkannter Denkansatz kann den Fortschritt dagegen vollständig anhalten, bis eine neue Idee oder Hilfe erscheint.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da ohne feste Züge gemeinsam gearbeitet wird, ist formale Wartezeit gering. Wahrgenommene Passivität kann entstehen, wenn nur eine Person ein bestimmtes Rätsel bearbeitet oder wenn das Material nicht für alle gleichzeitig gut einsehbar ist.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verstanden; die Schwierigkeit liegt nicht in Regelbeherrschung, sondern darin, die jeweils neue Rätselsprache zu erkennen. Erfahrung mit EXIT-Spielen hilft beim Wissen, welche Arten von Materialmanipulation und Codierung grundsätzlich denkbar sind.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Ausgangsgeschichte setzt das Ziel und führt in die erste Spur ein. Anfangs steht das Sichten des Materials und das Verstehen der EXIT-Logik im Vordergrund.",
+    "midgame": "Die Reise entfaltet sich als Folge wechselnder Rätselorte. Der Rhythmus hängt stark davon ab, ob die Gruppe die jeweils geforderte Perspektive schnell erkennt oder an einem Engpass festläuft.",
+    "endgame": "Die letzten Erkenntnisse führen zur Auflösung des Vermächtnisses und bündeln die Schnitzeljagd narrativ. Der Höhepunkt liegt stärker in der finalen Lösung als in einer strategischen Schlusswertung.",
+    "tension_curve": "variable",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "very_low",
+    "strategic_variety": "very_low",
+    "group_variability": "low",
+    "description": "Das Spiel ist als einmaliges Erlebnis konzipiert. Nach Kenntnis der Lösungen verschwinden Deduktion und Überraschung weitgehend, und das Material wird im vorgesehenen Verlauf teilweise dauerhaft verändert. Eine erneute Partie mit derselben Gruppe bietet daher kaum einen vergleichbaren Reiz."
+  },
+  "friction_points": [
+    {
+      "type": "repetitive_play",
+      "aspect": "Praktisch keine Wiederholbarkeit",
+      "why_it_may_bother_some_players": "Bekannte Lösungen und dauerhaft verändertes Material machen das Erlebnis im Wesentlichen zu einer einmaligen Nutzung.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Fast ausschließlich vorgegebene Rätsellösungen",
+      "why_it_may_bother_some_players": "Wer strategische Freiheit, offene Systeme oder mehrere gleichwertige Lösungswege sucht, kann den linearen Ablauf als eng geführt empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleich verteilte Beteiligung",
+      "why_it_may_bother_some_players": "Schnelle oder durchsetzungsstarke Rätsler können Lösungen aussprechen, bevor andere selbst entdecken konnten, wie ein Hinweis funktioniert.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von kompatiblen Denk- und Kommunikationsstilen",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche Rätselgeschwindigkeit oder geringe Bereitschaft, Beobachtungen zu teilen, kann einzelne Personen zu Zuschauern machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Dauerhafte Veränderung des Spielmaterials",
+      "why_it_may_bother_some_players": "Beschriften, Falten oder Zerschneiden ist Teil des Konzepts, kann aber Spielern widerstreben, die Spielmaterial unversehrt erhalten möchten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Mögliche Rätselengpässe",
+      "why_it_may_bother_some_players": "Wenn die beabsichtigte Denkweise nicht erkannt wird, kann der Spielfluss abrupt stoppen; Hilfen lösen das Problem, mindern für manche aber den Aha-Effekt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam Muster erkennen, Codes entschlüsseln und Beobachtungen laut miteinander verbinden",
+      "Aha-Momente und kreative Materialnutzung stärker schätzen als langfristige Strategie",
+      "ein einmaliges, linear aufgebautes Escape-Room-Erlebnis mögen",
+      "bei einem Denkengpass bereit sind, Hypothesen zu verwerfen und eine völlig andere Perspektive auszuprobieren",
+      "kooperative Spiele ohne Verräter, Konkurrenz oder Zufallsentscheidungen bevorzugen",
+      "eine leichte Abenteuergeschichte als Rahmen für abwechslungsreiche Rätsel mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "hohe Wiederholbarkeit oder ein unverändert bleibendes Spielmaterial erwarten",
+      "offene strategische Systeme mit vielen gleichwertigen Handlungswegen bevorzugen",
+      "ungern Material beschriften, falten oder zerschneiden",
+      "bei festgefahrenen Rätseln schnell frustriert sind",
+      "in kooperativen Spielen leicht von schnelleren oder lauteren Mitspielern übergangen werden",
+      "direkte Konkurrenz, Ressourcenmanagement oder langfristigen Aufbau als Kernreiz suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "puzzle_like",
+      "deduction_focused",
+      "highly_interactive",
+      "low_downtime",
+      "controlled",
+      "focused",
+      "group_dependent",
+      "thematic",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "cooperative_escape_puzzle",
+      "collaborative_deduction",
+      "linear_puzzle_adventure",
+      "material_manipulation_puzzle",
+      "shared_information_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives Escape-Room-Rätselspiel",
+    "secondary_experience_families": [
+      "Deduktionsspiel",
+      "Lineares Rätselabenteuer",
+      "Materialbasiertes Kreativrätsel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ein kooperatives EXIT-Rätselabenteuer über das Vermächtnis eines weit gereisten Professors. Die Gruppe untersucht Karten und Abbildungen, kombiniert Symbole, erkennt Muster, verändert teilweise das Material und leitet Codes ab, die mit der Codierscheibe geprüft werden. Interaktion entsteht durch ständigen Informationsaustausch und gemeinsames Hypothesenbilden, nicht durch Konkurrenz. Langfristige Planung spielt kaum eine Rolle; entscheidend sind Deduktion, räumliches Denken und die Bereitschaft, festgefahrene Annahmen zu verwerfen. Zufall hat nahezu keinen Einfluss, während verborgene Bedeutungen und schrittweise freigeschaltete Informationen für Unsicherheit sorgen. Das Spiel passt zu Gruppen, die konzentriertes gemeinsames Knobeln und einmalige Aha-Momente mögen. Weniger geeignet ist es bei Wunsch nach Wiederholbarkeit, offenen Strategien oder unversehrtem Material.",
+    "preference_match_signals": [
+      "mag kooperatives Rätsellösen",
+      "mag Deduktion und Mustererkennung",
+      "mag kreative Materialnutzung",
+      "mag geringe Zufallsabhängigkeit",
+      "mag intensiven Informationsaustausch",
+      "mag lineare Escape-Room-Erlebnisse",
+      "mag gemeinsame Aha-Momente"
+    ],
+    "preference_mismatch_signals": [
+      "möchte hohe Wiederholbarkeit",
+      "möchte Spielmaterial nicht verändern",
+      "mag keine linearen Rätselabläufe",
+      "sucht langfristige strategische Planung",
+      "mag keine möglichen Denkengpässe",
+      "möchte direkte Konkurrenz",
+      "mag keine gruppenabhängigen Kooperationsspiele"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "escape_room",
+      "deduction",
+      "puzzle_solving",
+      "material_manipulation",
+      "shared_information",
+      "low_luck",
+      "linear_progression",
+      "world_travel_theme",
+      "one_time_experience",
+      "aha_moments",
+      "group_dependent"
+    ],
+    "embedding_text": "EXIT – Das Spiel: Das Vermächtnis des Weltreisenden ist ein kooperatives Escape-Room-Rätselabenteuer, in dem eine Gruppe den Spuren eines verstorbenen Professors rund um die Welt folgt. Die Kernaktivität besteht darin, Karten, Abbildungen und weitere Hinweise genau zu untersuchen, Muster und Reihenfolgen zu erkennen, Informationen miteinander zu verbinden und daraus Codes abzuleiten. Das Material ist teilweise selbst Bestandteil der Lösung und darf beschriftet, gefaltet oder zerschnitten werden. Entscheidungen sind lokal und rätselbezogen: Welche Details sind relevant, welche Darstellungsweise fehlt, wann sollte eine Hypothese verworfen und wann eine gestufte Hilfe genutzt werden? Die Interaktion ist hoch, aber vollständig kooperativ. Spieler erklären Beobachtungen, prüfen Ideen und ergänzen unterschiedliche Denkansätze; dominante oder besonders schnelle Rätsler können andere jedoch leicht zu Zuschauern machen. Zufall beeinflusst den Erfolg kaum. Unsicherheit entsteht durch verborgene Bedeutungen, schrittweise freigeschaltetes Material und die Frage, welche Logik ein Rätsel verlangt. Das Spielgefühl ist konzentriert, neugierig und gelegentlich frustrierend, mit deutlichen Höhepunkten beim Prüfen eines Codes und bei gemeinsamen Aha-Momenten. Die Weltreise unterstützt die wechselnden Rätselrahmen, erzeugt aber nur begrenzt Rollengefühl oder emergente Geschichten. Langfristige Planung und strategischer Aufbau fehlen fast vollständig. Das Erlebnis eignet sich für Gruppen, die Deduktion, kreative Materialnutzung, intensive Kommunikation und lineare Rätselabenteuer mögen. Reibungspunkte sind mögliche Denkengpässe, die Abhängigkeit von kompatiblen Kommunikationsstilen, dauerhaft verändertes Material und praktisch fehlende Wiederholbarkeit."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Rätsel und der wahrgenommene Schwierigkeitsverlauf hängen deutlich von der Erfahrung der Gruppe mit der EXIT-Reihe ab.",
+      "Humor, Zeitdruck und emotionale Intensität variieren je nachdem, ob die Gruppe die optionale Leistungswertung ernst nimmt.",
+      "Die Beteiligung aller Personen hängt von Gruppengröße, Sitzordnung und dem Umgang mit gemeinsam einsehbarem Material ab."
+    ]
+  }
+}

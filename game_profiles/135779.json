@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "A Fake Artist Goes to New York",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle zeichnen gemeinsam ein Bild, indem sie reihum jeweils nur einen Strich ergänzen. Fast alle kennen den geheimen Begriff; der Fake Artist kennt nur die Kategorie und versucht, unauffällig mitzuhalten, während die Eingeweihten einander erkennen und zugleich den Betrüger entlarven wollen. Das ergibt eine kurze, beobachtungsintensive Mischung aus Zeichnen, Bluff und sozialer Deduktion.",
+    "core_hook": "Jeder einzelne Strich muss den Mitwissenden genug Verständnis signalisieren, ohne dem ahnungslosen Fake Artist den geheimen Begriff zu verraten.",
+    "player_mindset": "Wie zeichne ich etwas, das meine Kenntnis beweist, aber weder zu offensichtlich noch verdächtig unklar wirkt, und was verraten die Striche der anderen?",
+    "one_paragraph_summary": "Das Spiel macht aus einer simplen Gemeinschaftszeichnung ein Informationsduell. Die Eingeweihten müssen mit minimalen visuellen Hinweisen zeigen, dass sie den Begriff kennen, dürfen ihn aber nicht so deutlich darstellen, dass der Fake Artist ihn errät. Dieser versucht wiederum, aus Kategorie, Bildentwicklung und Verhalten der Gruppe plausible Striche abzuleiten. Weil mehrdeutige Zeichnungen, falsche Verdächtigungen und überzeugendes Improvisieren regelmäßig für Lachen sorgen, lebt die Partie stark von der Gruppe, ihrer Kreativität und ihrer Bereitschaft, über verdächtige Details zu diskutieren."
+  },
+  "core_experience": {
+    "what_you_do": "Ein Spielleiter wählt einen Begriff und teilt ihn allen außer einem geheim mit; der Fake Artist erhält stattdessen nur einen Hinweis darauf, dass er der Unwissende ist. Reihum ergänzt jede zeichnende Person mit ihrer eigenen Farbe genau einen Strich zur gemeinsamen Zeichnung, bis alle zweimal an der Reihe waren. Danach diskutiert und stimmt die Gruppe darüber ab, wer der Fake Artist ist; wird dieser entlarvt, kann er durch das Erraten des Begriffs noch gewinnen.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Verdächtige Striche deuten",
+        "explanation": "Jeder Beitrag wird daraufhin geprüft, ob er echtes Wissen erkennen lässt oder nur eine geschickte Anpassung an das bereits Gezeichnete ist."
+      },
+      {
+        "type": "bluffing",
+        "label": "Unwissenheit überspielen",
+        "explanation": "Der Fake Artist muss ohne Kenntnis des Begriffs einen plausiblen Beitrag leisten und in der anschließenden Diskussion glaubwürdig bleiben."
+      },
+      {
+        "type": "creativity",
+        "label": "Mehrdeutig kommunizieren",
+        "explanation": "Die Eingeweihten suchen visuelle Hinweise, die für andere Wissende verständlich, für den Fake Artist aber möglichst wenig aufschlussreich sind."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsam Verdacht bilden",
+        "explanation": "Die Auswertung lebt von Rechtfertigungen, gegenseitigen Anschuldigungen und davon, wie die Gruppe ungewöhnliche Zeichenentscheidungen interpretiert."
+      }
+    ],
+    "distinctive_traits": [
+      "Alle Beiträge entstehen auf derselben Zeichnung, sodass jeder Strich zugleich Information, Tarnung und Material für spätere Spieler ist.",
+      "Die Eingeweihten verfolgen ein widersprüchliches Ziel: Sie müssen Kompetenz zeigen, ohne den geheimen Begriff zu deutlich abzubilden.",
+      "Der Fake Artist kann aus der fortschreitenden Zeichnung lernen und muss deshalb nicht nur blind bluffen, sondern visuelle Hinweise taktisch zusammensetzen.",
+      "Unterschiedliche Stiftfarben machen jeden Strich eindeutig zuordenbar und verwandeln das fertige Bild in ein Protokoll der Verdachtsmomente.",
+      "Zeichenfertigkeit ist weniger wichtig als die Fähigkeit, mit einem einzigen Strich kontrolliert mehrdeutig zu kommunizieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 2,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 8,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jeder Strich verändert, welche Beiträge danach plausibel sind, und liefert zugleich Beweismaterial für die spätere Abstimmung. Die Entscheidungen der anderen sind daher nicht bloß Konkurrenz, sondern der eigentliche Informationsraum des Spiels.",
+    "tension": "Spannung entsteht aus der öffentlichen Prüfung jedes einzelnen Strichs: Eingeweihte fürchten, zu viel oder zu wenig zu verraten, während der Fake Artist jederzeit durch einen unpassenden Beitrag auffliegen kann.",
+    "confrontation": "Während des Zeichnens bleibt die Gegnerschaft indirekt, doch die anschließende Diskussion und Abstimmung führen zu offenen Verdächtigungen. Der Ton ist meist spielerisch, kann in sehr ehrgeizigen Gruppen aber schärfer werden.",
+    "planning_vs_reacting": "Langfristige Planung ist begrenzt, weil die gemeinsame Zeichnung sich mit jedem Zug verändert. Entscheidend ist, den eigenen Strich an das bereits Sichtbare anzupassen und zugleich vorauszusehen, welche Informationen spätere Beiträge liefern könnten.",
+    "uncertainty_and_luck": "Die Rollen- und Begriffszuteilung erzeugt Ausgangsvariabilität, doch das Ergebnis hängt überwiegend von Zeichnung, Beobachtung, Bluff und Gruppendeutung ab. Unsicherheit stammt vor allem aus verborgenem Wissen und mehrdeutigen menschlichen Entscheidungen, nicht aus Zufallseffekten.",
+    "communication": "Die Zeichenphase ist visuelle Kommunikation unter starken Informationsbeschränkungen; danach werden Beiträge verbal erklärt, verteidigt und angezweifelt. Diese Diskussion ist für die Deduktion zentral.",
+    "downtime_and_parallel_play": "Die einzelnen Züge sind sehr kurz, und fremde Striche müssen aufmerksam verfolgt werden. Parallel ausgeführt wird wenig, aber Beobachtung, Hypothesenbildung und die Vorbereitung des eigenen nächsten Beitrags halten alle beteiligt.",
+    "humor": "Komik entsteht aus kruden Gemeinschaftsbildern, überinterpretierten Strichen, improvisierten Rechtfertigungen und dem Moment, in dem ein ahnungsloser Beitrag überraschend perfekt oder völlig unpassend wirkt.",
+    "emotional_intensity": "Die kurzen Zeichenmomente erzeugen spürbaren sozialen Druck, besonders für den Fake Artist. Enthüllung, Fehlbeschuldigung und ein gelungenes Erraten des Begriffs sorgen für Überraschung, Erleichterung und Schadenfreude, ohne gewöhnlich dauerhaft hart zu wirken.",
+    "theme": "Die Rollenidee eines falschen Künstlers wird funktional durch unterschiedliche Stiftfarben, gemeinsames Zeichnen und die Suche nach dem unwissenden Mitwirkenden getragen. Das New-York-Kunstthema bleibt darüber hinaus eher eine leichte Rahmung.",
+    "player_agency": "Die Qualität jedes Hinweises, die Interpretation fremder Beiträge und das Verhalten in der Diskussion bestimmen den Ausgang stark. Der Fake Artist hat trotz Informationsnachteil echte Möglichkeiten, aus dem Bild zu lernen und sich durch geschicktes Timing zu tarnen.",
+    "mistakes_and_recovery": "Ein zu eindeutiger Strich kann den Begriff verraten, ein zu vager Strich den eigenen Verdacht erhöhen; solche Beiträge lassen sich nicht zurücknehmen. Spätere Striche und überzeugende Erklärungen können den Eindruck jedoch teilweise korrigieren, und ein entlarvter Fake Artist erhält noch eine letzte Chance über das Erraten des Begriffs."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "information_exchange",
+      "indirect_competition",
+      "shared_incentives"
+    ],
+    "description": "Die Eingeweihten kooperieren implizit bei der Identifikation des Fake Artists, konkurrieren aber zugleich mit ihm um die Kontrolle über den Informationsfluss. Jeder zeichnet auf derselben Fläche, reagiert auf frühere Beiträge und beeinflusst, was andere gefahrlos ergänzen können. In der Diskussion werden diese sichtbaren Entscheidungen sozial interpretiert.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "information_management",
+      "tactical_adaptation",
+      "creative_thinking",
+      "timing",
+      "threat_assessment"
+    ],
+    "description": "Die zentrale Entscheidung ist nicht, was den Begriff am besten zeichnet, sondern welcher einzelne Strich im aktuellen Bildzustand die richtige Informationsmenge übermittelt. Eingeweihte wägen Erkennbarkeit gegen Geheimhaltung ab; der Fake Artist entscheidet, ob er früh vage bleibt, ein vorhandenes Motiv fortsetzt oder mit einem mutigeren Beitrag Wissen vortäuscht.",
+    "interesting_dilemmas": "Ein spezifischer Strich kann die eigene Glaubwürdigkeit sichern, zugleich aber dem Fake Artist den Begriff offenbaren. Ein abstrakter Beitrag schützt das Geheimnis, sieht jedoch schnell nach Unwissenheit aus. Wer spät zeichnet, besitzt mehr Information, muss aber mit einem bereits enger definierten Bild überzeugend umgehen.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein einzelner auffälliger Strich kann die Abstimmung stark prägen oder den geheimen Begriff preisgeben. Da Beiträge dauerhaft sichtbar und farblich zugeordnet sind, bleibt ein Fehler präsent, ist aber durch spätere Hinweise und Diskussion nicht immer endgültig.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "player_order"
+    ],
+    "description": "Die Eingeweihten kennen den Begriff, aber nicht sicher die Identität des Fake Artists; dieser kennt weder Begriff noch Wissensstand hinter den einzelnen Strichen. Mehrdeutige Zeichnungen und unterschiedliche Zeichenstile verhindern oft eindeutige Schlüsse. Die Zugreihenfolge beeinflusst zudem, wie viel Bildinformation vor dem eigenen Beitrag verfügbar ist.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine Künstlergruppe erstellt gemeinsam ein Werk, während sich ein unwissender Hochstapler unter die echten Künstler gemischt hat.",
+    "integration_level": "supported",
+    "description": "Das gemeinsame Zeichnen und die farbliche Urheberschaft machen die Suche nach dem falschen Künstler unmittelbar verständlich. Die Mechanik vermittelt überzeugend das Gefühl, Wissen durch Kunst andeuten und Kompetenz vortäuschen zu müssen; der konkrete Schauplatz New York hat dagegen kaum mechanische Bedeutung.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "suspicious",
+      "playful",
+      "tense",
+      "conversational"
+    ],
+    "what_happens_between_turns": "Man verfolgt genau, wer welchen Strich setzt, versucht das entstehende Motiv zu lesen und aktualisiert den Verdacht. Gleichzeitig plant man einen eigenen Beitrag, der zum aktuellen Bild passt, ohne die eigene Informationslage zu deutlich offenzulegen.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "laughter",
+      "cleverness",
+      "uncertainty"
+    ],
+    "secondary": [
+      "surprise",
+      "relief",
+      "schadenfreude",
+      "anxiety",
+      "delight",
+      "regret"
+    ],
+    "description": "Das Spiel wechselt zwischen konzentriertem Misstrauen und befreiendem Gelächter. Ein passender Strich fühlt sich clever an, ein missverständlicher Beitrag erzeugt nervöse Rechtfertigungen, und die Enthüllung belohnt entweder gelungene Deduktion oder überzeugendes Bluffen. Fehlbeschuldigungen sind häufig komisch, können für zurückhaltende Personen aber auch unangenehm sein."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "creative_expression",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Die gemeinsame Zeichnung entwickelt sich oft in unerwartete oder unbeholfene Richtungen. Besonders komisch sind selbstbewusste Fehlinterpretationen, verdächtig banale Striche und nachträgliche Erklärungen, mit denen Spieler ihre Beiträge als vollkommen logisch darstellen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "voting"
+    ],
+    "description": "Der Konflikt richtet sich auf Informationskontrolle und Identifikation statt auf Angriffe oder Zerstörung. Die Gruppe versucht, den Fake Artist durch Beobachtung und Abstimmung zu entlarven, während dieser das Bild ausliest, Verdacht umlenkt und gegebenenfalls den Begriff errät.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Zeichenphase verläuft in schnellen, klaren Einzelbeiträgen und baut mit jedem Strich mehr Information auf. Die anschließende Diskussion unterbricht diesen Rhythmus bewusst und bildet den sozialen Höhepunkt, bevor Abstimmung und mögliche Begriffsauflösung die Runde abschließen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist gering, weil jeder Zug nur einen Strich umfasst. Fremde Züge sind zudem hochrelevant: Man muss Urheberschaft, Reihenfolge und Bildentwicklung beobachten, um später sinnvoll zeichnen und argumentieren zu können.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist unmittelbar verständlich; Können zeigt sich in der Dosierung visueller Information, im Lesen gruppenspezifischer Zeichenstile und im glaubwürdigen Umgang mit Verdacht.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Striche sind besonders heikel, weil kaum Kontext vorhanden ist. Eingeweihte wollen eine Richtung andeuten, während ein früh handelnder Fake Artist mit sehr wenig Information improvisieren muss.",
+    "midgame": "Das Bild wird lesbarer, wodurch der Fake Artist mehr Anhaltspunkte erhält, zugleich aber frühere vage Beiträge verdächtiger wirken. Jeder neue Strich kann eine Hypothese bestätigen oder die gesamte Interpretation verschieben.",
+    "endgame": "Nach den letzten Beiträgen entlädt sich die aufgestaute Beobachtung in Diskussion und Abstimmung. Wird der Fake Artist gefunden, erzeugt dessen Versuch, den Begriff zu erraten, häufig einen zweiten Spannungsgipfel.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Neue Begriffe verändern die visuellen Probleme, doch noch wichtiger sind wechselnde Rollen, Zugpositionen, Zeichenstile und Bluffgewohnheiten. Die feste Rundenstruktur bleibt gleich, während die soziale Interpretation und das entstehende Bild stark variieren. Wiederholte Partien mit derselben Gruppe schaffen allerdings Metawissen darüber, wer typischerweise abstrakt, vorsichtig oder auffällig zeichnet."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Kreativität und Diskussionskultur",
+      "why_it_may_bother_some_players": "Wenn die Gruppe kaum diskutiert, Hinweise nicht ernsthaft deutet oder nur beliebige Striche setzt, verliert die Deduktion deutlich an Substanz.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliches Zeichnen und Rechtfertigen",
+      "why_it_may_bother_some_players": "Jeder Beitrag ist sichtbar zugeordnet und kann anschließend kritisch hinterfragt werden; zeichenscheue oder ungern beschuldigte Personen können sich dadurch exponiert fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrdeutige Beweislage",
+      "why_it_may_bother_some_players": "Ein ungewöhnlicher Zeichenstil kann wie ein Bluff wirken, sodass Abstimmungen trotz aufmerksamer Beobachtung spekulativ bleiben und Wissende fälschlich verdächtigt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Einfluss von Begriff und Zugreihenfolge",
+      "why_it_may_bother_some_players": "Sehr leichte Begriffe können zu schnell erkennbar werden, während abstrakte oder gruppenfremde Begriffe kaum faire Hinweise erlauben. Ein Fake Artist mit später Position erhält außerdem mehr visuelle Information als ein früh handelnder.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Meinungsführerschaft in der Diskussion",
+      "why_it_may_bother_some_players": "Überzeugende oder laute Personen können den Gruppenverdacht stark lenken, auch wenn ihre Interpretation der Zeichnung falsch ist.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "soziale Deduktion mögen, aber lieber mit visuellen Hinweisen als mit langen Rollenbehauptungen arbeiten",
+      "Freude daran haben, minimale und bewusst mehrdeutige Informationen zu geben",
+      "gerne Bluff, Körpersprache und ungewöhnliche Entscheidungen anderer interpretieren",
+      "über misslungene Zeichnungen und falsche Verdächtigungen lachen können",
+      "kurze, interaktive Runden mit ständiger Beobachtung bevorzugen",
+      "kreative Aufgaben mögen, bei denen Zeichenkunst weniger zählt als Einfallsreichtum"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern zeichnen oder ihre Zeichnungen nicht öffentlich beurteilen lassen möchten",
+      "Beschuldigungen, Bluff und sozialen Rechtfertigungsdruck vermeiden wollen",
+      "Deduktion nur dann mögen, wenn Hinweise logisch eindeutig und objektiv überprüfbar sind",
+      "ein weitgehend gruppenunabhängiges oder strategisch langfristiges Erlebnis suchen",
+      "stark unterschiedliche Ausgangslagen durch Rolle und Zugposition als unfair empfinden",
+      "bei Partyspielen wenig diskutieren oder improvisieren möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "bluff_heavy",
+      "deduction_focused",
+      "funny",
+      "group_dependent",
+      "reactive",
+      "low_downtime",
+      "high_agency",
+      "creative"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "visual_deduction",
+      "creative_party_game",
+      "hidden_role_deduction",
+      "restricted_information_game"
+    ],
+    "primary_experience_family": "Soziales Deduktions- und Bluffspiel mit gemeinsamer Zeichnung",
+    "secondary_experience_families": [
+      "Kreatives Partyspiel",
+      "Verdecktes Rollenspiel",
+      "Visuelles Informationsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Alle Beteiligten ergänzen reihum mit jeweils einem Strich eine gemeinsame Zeichnung. Fast alle kennen den geheimen Begriff; der Fake Artist kennt nur die Kategorie und muss aus dem entstehenden Bild ableiten, was gemeint sein könnte. Der Kernreiz liegt in kontrolliert mehrdeutiger Kommunikation: Wissende müssen ihre Kenntnis beweisen, ohne den Begriff preiszugeben, während der Fake Artist plausibel improvisiert. Jeder fremde Strich ist relevant, weshalb trotz sequenzieller Züge kaum Leerlauf entsteht. Nach dem Zeichnen führen Diskussion, Beschuldigungen und Abstimmung zur Auflösung. Zufall beeinflusst vor allem Rolle, Begriff und Position, während Beobachtung, Kreativität und Bluff den Ausgang bestimmen. Das Erlebnis ist humorvoll, angespannt und stark gruppenabhängig; es passt besonders zu Menschen, die soziale Deduktion, visuelle Hinweise und improvisierte Rechtfertigungen mögen.",
+    "preference_match_signals": [
+      "mag soziale Deduktion",
+      "mag Bluff und psychologisches Lesen",
+      "mag kreative visuelle Kommunikation",
+      "mag hohe Spielerinteraktion",
+      "mag humorvolle Gruppendynamik",
+      "mag kurze taktische Entscheidungen",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen sozialen Rechtfertigungsdruck",
+      "zeichnet ungern vor anderen",
+      "möchte logisch eindeutige Deduktion",
+      "mag keine stark gruppenabhängigen Spiele",
+      "bevorzugt langfristige strategische Planung",
+      "mag keine asymmetrische Information"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "bluffing",
+      "drawing",
+      "hidden_role",
+      "visual_clues",
+      "high_interaction",
+      "group_dependent",
+      "humorous",
+      "low_downtime",
+      "information_management",
+      "creative",
+      "reactive"
+    ],
+    "embedding_text": "A Fake Artist Goes to New York ist ein soziales Deduktions- und Zeichenspiel, in dem alle gemeinsam ein Bild erzeugen, aber eine Person den geheimen Begriff nicht kennt. Reihum setzt jeder mit einer eigenen Farbe genau einen Strich. Die Wissenden müssen zeigen, dass sie den Begriff verstanden haben, dürfen ihn dem Fake Artist jedoch nicht zu deutlich verraten. Der Fake Artist liest Kategorie, Bildentwicklung, Reihenfolge und Verhalten der Gruppe, um einen plausiblen Beitrag zu improvisieren. Dadurch ist jeder Strich zugleich Hinweis, Bluff und öffentlich zugeordnetes Beweismaterial. Das Spiel ist hochinteraktiv und überwiegend taktisch: Langfristige Planung spielt kaum eine Rolle, weil jeder neue Beitrag die Bedeutung möglicher Striche verändert. Unsicherheit entsteht vor allem aus verborgenem Wissen, mehrdeutigen Zeichnungen und psychologischer Interpretation; Zufall hat nur begrenzten Ergebniseinfluss. Fremde Züge verlangen Aufmerksamkeit, sodass die wahrgenommene Downtime niedrig bleibt. Nach der Zeichenphase werden Beiträge diskutiert, verteidigt und angezweifelt, bevor die Gruppe abstimmt. Wird der Fake Artist entlarvt, kann er durch das Erraten des Begriffs noch gewinnen. Typische Emotionen sind Verdacht, nervöse Spannung, cleveres Triumphgefühl, Überraschung und Lachen über absurde Bilder oder falsche Anschuldigungen. Das Kunstthema unterstützt die Mechanik, bleibt aber leicht. Reibung entsteht durch sozialen Druck, subjektive Beweislagen, ungleich hilfreiche Zugpositionen und die starke Abhängigkeit von Begriffswahl und Gruppenkultur. Besonders passend ist es für Spieler, die Bluff, kreative Minimalhinweise, lebhafte Diskussionen und humorvolle soziale Deduktion mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Intensität von Diskussion, Humor und sozialem Druck variiert stark mit der Spielgruppe.",
+      "Begriffsauswahl und Hauspraxis bei Kategorien können Fairness und Schwierigkeit merklich verändern."
+    ]
+  }
+}

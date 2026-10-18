@@ -1,0 +1,125 @@
+{
+  "id": 353545,
+  "name": "Next Station London",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "2, 4",
+  "minPlaytime": 25,
+  "maxPlaytime": 30,
+  "complexity": 1.49,
+  "rating": 7.4,
+  "experience_profile": {
+    "interaction": 1,
+    "tension": 5,
+    "confrontation": 0,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 1,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Optimierung",
+    "mag taktische Anpassung",
+    "mag paralleles Spielen",
+    "mag geringe Downtime",
+    "mag ruhige Puzzle-Spiele",
+    "mag hohe Eigenkontrolle",
+    "mag Netzwerk- und Routenplanung"
+  ],
+  "preference_mismatch_signals": [
+    "möchte starke direkte Spielerinteraktion",
+    "mag keine zufälligen Aktionsvorgaben",
+    "möchte Fehler nachträglich korrigieren können",
+    "sucht emergente Geschichten",
+    "sucht ein stark simulatives Thema",
+    "mag keine punktbasierten Optimierungspuzzles"
+  ],
+  "comparison_keywords": [
+    "flip_and_write",
+    "route_building",
+    "network_optimization",
+    "spatial_puzzle",
+    "simultaneous",
+    "low_interaction",
+    "low_downtime",
+    "tactical_adaptation",
+    "shared_card_sequence",
+    "high_agency",
+    "multiplayer_solitaire",
+    "transport_theme"
+  ],
+  "short_profile": {
+    "elevator_description": "Man zeichnet nacheinander vier U-Bahn-Linien in ein gemeinsames Londoner Streckennetz, wobei aufgedeckte Stationssymbole jeweils vorgeben, wohin die aktuelle Linie weitergeführt werden darf. Der Reiz liegt darin, kurzfristig brauchbare Verbindungen zu finden und zugleich ein Netz vorzubereiten, das Stadtbezirke erschließt, die Themse überquert und Umsteigepunkte schafft. Das Spiel fühlt sich ruhig, räumlich-knifflig und überwiegend solitär an, mit kleinen Risiken durch die unbekannte Kartenfolge.",
+    "core_hook": "Jede neue Linie wird mit einer anderen Farbe auf denselben Stadtplan gezeichnet, sodass früh gesetzte Strecken zugleich Grundlage und Hindernis für alle späteren Linien sind.",
+    "player_mindset": "Wie nutze ich das nächste Stationssymbol, ohne mir wichtige Verbindungen für spätere Linien zu verbauen, und welche Wertungsziele kann mein entstehendes Netz noch effizient verbinden?"
+  },
+  "compact_summary": "Next Station: London ist ein simultanes Flip-and-Write, in dem alle aus derselben Kartenfolge ein eigenes U-Bahn-Netz zeichnen. Stationssymbole begrenzen, wohin die aktive farbige Linie verlängert werden darf; die eigentliche Entscheidung liegt in Richtung, Verzweigung und räumlicher Vorbereitung späterer Linien. Punkte entstehen vor allem durch breite Bezirksabdeckung, Themsequerungen, Sehenswürdigkeiten und Umsteigeknoten. Das Erlebnis ist ruhig, konzentriert und nahezu interaktionsfrei, mit minimaler Wartezeit. Langfristige Netzideen sind wichtig, müssen aber an die unbekannte Symbolreihenfolge angepasst werden. Zufall kann konkrete Vorhaben vereiteln, während die vielen räumlichen Wahlmöglichkeiten ein hohes Kontrollgefühl erhalten. Besonders passend ist es für Menschen, die kompakte Geometrie- und Optimierungspuzzles, paralleles Spielen und das Verbinden mehrerer Wertungsziele mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Optimierungspuzzles mit einfachen Grundaktionen lösen",
+      "gleichzeitiges Spielen und sehr geringe Wartezeit schätzen",
+      "aus gemeinsamen Zufallsvorgaben möglichst effiziente individuelle Lösungen entwickeln möchten",
+      "langfristige Netzplanung mit regelmäßiger taktischer Anpassung verbinden mögen",
+      "Freude daran haben, mehrere Wertungsziele mit einem einzigen Zug zu bedienen",
+      "ruhige, konzentrierte Spiele ohne direkte Konfrontation bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Konkurrenz um gemeinsame Ressourcen erwarten",
+      "den eigenen Plan vollständig ohne zufällige Einschränkungen verfolgen möchten",
+      "dauerhafte Zeichenfehler und nicht korrigierbare frühe Entscheidungen frustrierend finden",
+      "ein stark erzählerisches oder simulatives U-Bahn-Erlebnis suchen",
+      "bei Wertungspuzzles mehr Abwechslung als wiederholtes Prüfen und Einzeichnen einzelner Verbindungen benötigen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Nahezu vollständig getrennte Spielpläne",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Entscheidungen an den Plänen anderer ausrichten oder Mitspielende aktiv beeinflussen möchte, findet außer dem Punktevergleich kaum Interaktion."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Unbekannte Reihenfolge der Stationssymbole",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein sorgfältig vorbereiteter Anschluss kann ausbleiben, wenn das benötigte Symbol spät oder nicht mehr erscheint. Das belohnt flexible Planung, kann aber als unverdiente Vereitelung empfunden werden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Folgen früher Linien",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine ungeschickte Strecke lässt sich nicht korrigieren und kann mehrere spätere Optionen einschränken, obwohl ihre Tragweite beim Einzeichnen noch nicht vollständig sichtbar war."
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Abstraktes Optimieren dominiert das Thema",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Trotz des anschaulichen U-Bahn-Motivs geht es vor allem um Geometrie und Wertungsmultiplikatoren; eine lebendige Verkehrssimulation oder Geschichte entsteht kaum."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rhythmus aus Karte prüfen und Linie zeichnen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer starke Aktionswechsel oder dramatische Systembrüche erwartet, kann den bewusst gleichförmigen Ablauf trotz wechselnder räumlicher Probleme als repetitiv empfinden."
+    }
+  ]
+}

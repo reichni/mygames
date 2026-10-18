@@ -1,0 +1,362 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Zug um Zug Legacy: Legenden des Westens",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man sammelt farbige Wagenkarten, beansprucht Bahnstrecken und erfüllt Zielkarten, während sich eine zunächst kleine Karte über eine Kampagne hinweg nach Westen erweitert. Neue Regeln, Regionen und Überraschungen verändern das vertraute Streckenbauen schrittweise. Das Spielgefühl verbindet zugänglichen Wettbewerb mit Entdeckung, wachsendem Besitzgefühl und einer leichten Abenteuergeschichte.",
+    "core_hook": "Eine vertraute Streckenbau-Konkurrenz entwickelt sich Partie für Partie zu einem dauerhaft veränderten persönlichen Eisenbahnnetz mit neuen Regeln und regionalen Eigenheiten.",
+    "player_mindset": "Welche Verbindung muss ich jetzt sichern, welche Karten brauche ich dafür, und wie passe ich meine Route an neue Regeln, Ziele und die Pläne der Konkurrenz an?",
+    "one_paragraph_summary": "Im Kern bleibt dies ein zugängliches Karten- und Streckenbauspiel: Farben sammeln, Verbindungen beanspruchen, Ziele erfüllen und gegnerische Routen im Blick behalten. Die Legacy-Struktur macht daraus jedoch eine fortlaufende Entdeckungsreise. Die Karte wächst, Regeln kommen hinzu, Entscheidungen hinterlassen dauerhafte Spuren und kleine Geschichten verbinden die Partien. Interaktion entsteht vor allem durch knappe Strecken, Rennen um Verbindungen und gelegentliche Blockaden, nicht durch offene Angriffe. Zufällige Kartenauslagen und Zielkarten verlangen Anpassung, lassen aber meist genügend Kontrolle. Der besondere Reiz liegt weniger in maximaler strategischer Tiefe als in der stetigen Verwandlung eines bekannten Systems."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht farbige Wagenkarten, gibt passende Sets aus, um Strecken auf einer gemeinsamen Karte zu beanspruchen, und versucht damit Städte gemäß eigener Zielkarten zu verbinden. Über die Kampagne werden neue Kartenteile, Regeln, Aufgaben und dauerhafte Veränderungen freigeschaltet; zugleich verwaltet man eine Eisenbahngesellschaft, deren Entwicklung über einzelne Partien hinaus Bedeutung hat.",
+    "central_appeal": [
+      {
+        "type": "storytelling",
+        "label": "Fortlaufende Entdeckung",
+        "explanation": "Neue Regionen, Regeln und Überraschungen werden in einem kontrollierten Rhythmus enthüllt, sodass jede Partie zugleich Wettbewerb und nächstes Kapitel einer gemeinsamen Reise ist."
+      },
+      {
+        "type": "racing",
+        "label": "Rennen um wichtige Verbindungen",
+        "explanation": "Knappe Streckenabschnitte erzeugen Druck: Wer zu lange Karten sammelt, riskiert, dass eine zentrale Verbindung von jemand anderem belegt wird."
+      },
+      {
+        "type": "hand_management",
+        "label": "Einfaches, spannungsreiches Kartensammeln",
+        "explanation": "Man wägt ab, ob man weiter auf ein großes Farbset hinarbeitet, flexibel bleibt oder eine Route frühzeitig sichert."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Dauerhafte Entwicklung des eigenen Exemplars",
+        "explanation": "Kampagnenentscheidungen und freigeschaltete Inhalte verändern Karte und Spielsystem, wodurch die Gruppe eine individuelle Version des Spiels erschafft."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kampagne beginnt mit einem bewusst reduzierten Streckennetz und erweitert den geografischen wie mechanischen Raum schrittweise.",
+      "Neue Regeln bauen auf einem sehr leicht verständlichen Grundsystem auf, statt die Gruppe von Beginn an mit der gesamten Komplexität zu konfrontieren.",
+      "Dauerhafte Veränderungen schaffen Bindung an die eigene Eisenbahngesellschaft und an die gemeinsam entwickelte Karte.",
+      "Die Geschichte entsteht vor allem durch Entdeckungen, regionale Ereignisse und spielerische Folgen, nicht durch lange erzählerische Passagen.",
+      "Einzelne Kampagnenergebnisse beeinflussen die weitere Entwicklung, ohne dass eine verlorene Partie gewöhnlich den gesamten Verlauf aussichtslos macht."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 6,
+    "downtime": 3,
+    "parallel_play": 6,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 7,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle bauen auf derselben Karte. Besonders wichtige Engstellen und Verbindungen können weggeschnappt werden, wodurch gegnerische Pläne die eigene Reihenfolge und Routenwahl deutlich beeinflussen. Die Interaktion bleibt überwiegend indirekt und räumlich.",
+    "tension": "Spannung entsteht aus dem Wettlauf um Strecken, dem Risiko unerfüllter Ziele und der Erwartung neuer Kampagneninhalte. Das Sammeln für lange Verbindungen erhöht den Druck, weil jeder zusätzliche Zug eine Blockade ermöglichen kann.",
+    "confrontation": "Man kann andere durch das Beanspruchen wichtiger Strecken empfindlich behindern, greift aber normalerweise weder deren Bestand noch bereits gebaute Verbindungen direkt an. Ob Blockaden gezielt oder beiläufig erfolgen, hängt von der Gruppe ab.",
+    "planning_vs_reacting": "Zielkarten geben langfristige Routen vor, doch Kartenauslage, gegnerischer Streckenbau und neu eingeführte Kampagnenregeln verlangen häufig taktische Umwege. Gute Planung bleibt wichtig, muss aber flexibel genug für ein verändertes Netz sein.",
+    "uncertainty_and_luck": "Wagenkarten, Zielkarten und Kampagnenenthüllungen erzeugen Unsicherheit. Zufall beeinflusst Tempo und Möglichkeiten, entscheidet aber selten allein: flexible Routen, rechtzeitiges Bauen und der Einsatz von Lokomotiven geben Gegensteuerung.",
+    "communication": "Verbale Absprachen sind mechanisch kaum erforderlich. Gespräche entstehen eher aus Spekulationen über neue Inhalte, Reaktionen auf Enthüllungen und Kommentaren zu auffälligen Streckenplänen.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und man kann während fremder Züge Kartenbedarf und Alternativrouten prüfen. Da jede beanspruchte Strecke relevant sein kann, bleibt die gemeinsame Karte auch außerhalb des eigenen Zuges interessant.",
+    "humor": "Humor entsteht gelegentlich aus überraschenden Kampagnensituationen, thematischen Details und misslungenen Routen. Er ist ein angenehmer Begleiter, aber nicht der eigentliche Motor des Spiels.",
+    "emotional_intensity": "Knapp verpasste Verbindungen, riskante Zielkarten und das Öffnen neuer Inhalte erzeugen deutlich mehr emotionale Spitzen als das klassische Grundsystem allein. Die Intensität bleibt meist familienfreundlich statt aggressiv.",
+    "theme": "Die Expansion nach Westen wird durch das wachsende Kartennetz, regionale Regeln und die Entwicklung der Eisenbahngesellschaft spielerisch nachvollziehbar. Das Thema trägt die Kampagne deutlich, auch wenn das Karten-Set-Sammeln abstrakt bleibt.",
+    "player_agency": "Routenwahl, Timing und der Umgang mit Kampagnenmöglichkeiten prägen Ergebnisse und dauerhafte Entwicklung spürbar. Kartenglück und überraschende Regeln begrenzen vollständige Kontrolle, ohne Entscheidungen zu entwerten.",
+    "mistakes_and_recovery": "Eine zu spät gesicherte Engstelle oder schlecht gewählte Zielkarte kann eine Partie stark belasten. Alternative Wege und Kampagnenmechanismen halten Rückkehrmöglichkeiten offen; einzelne Fehler wirken jedoch teilweise über die aktuelle Partie hinaus."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Karte ist der zentrale Interaktionsraum. Man beobachtet, welche Städte andere verbinden könnten, und entscheidet, ob eine gefährdete Strecke sofort gebaut werden muss. Blockaden können absichtlich erfolgen, entstehen aber ebenso oft aus überlappenden Zielen. Neue Regionen und Regeln verändern im Kampagnenverlauf, welche Positionen besonders umkämpft sind.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "hand_management",
+      "prioritization",
+      "spatial_reasoning",
+      "tempo_management"
+    ],
+    "description": "Die Entscheidungen sind einzeln leicht verständlich, greifen aber eng ineinander: Karten nehmen, eine Strecke sichern oder weitere Ziele akzeptieren. Man plant ein zusammenhängendes Netz, bewertet Engstellen und hält Alternativen bereit, falls Konkurrenz oder Kampagnenregeln den direkten Weg verändern.",
+    "interesting_dilemmas": "Der häufigste Konflikt besteht zwischen Vorbereitung und Tempo: Noch eine passende Karte kann eine effizientere Verbindung ermöglichen, doch sofortiges Bauen schützt vor Blockaden. Hinzu kommt die Frage, ob zusätzliche Ziele wertvolle Chancen oder gefährliche Verpflichtungen darstellen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schlechtes Timing kann Umwege erzwingen, und unerfüllte Ziele kosten spürbar. Dauerhafte Kampagnenentscheidungen erhöhen das Gewicht mancher Fehler, doch das System lässt meist alternative Entwicklungen zu und verhindert häufig, dass ein einzelner Rückschlag die gesamte Kampagne entscheidet.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "unknown_objectives",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die verfügbaren Wagenkarten und verdeckten Nachziehkarten bestimmen, wie schnell bestimmte Farbsets entstehen. Fremde Zielkarten bleiben unbekannt, sodass man gegnerische Absichten nur aus dem Streckennetz ableitet. Zusätzlich sind kommende Kampagneninhalte bewusst verborgen und können etablierte Prioritäten verändern.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "narrative_generation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und westwärts gerichtete Ausbreitung nordamerikanischer Eisenbahngesellschaften in einer fortlaufenden Kampagne",
+    "integration_level": "integrated",
+    "description": "Die Karte wächst tatsächlich nach Westen, und neue Regionen bringen eigene spielerische Bedingungen mit. Die Entwicklung einer Eisenbahngesellschaft, dauerhafte Veränderungen und überraschende Ereignisse vermitteln Fortschritt und Expansion. Einzelne Kernhandlungen wie das Sammeln gleichfarbiger Karten bleiben abstrahiert, doch die Kampagnenstruktur macht die historische Abenteuerkulisse mechanisch spürbar.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "competitive",
+      "focused",
+      "tactical",
+      "dramatic",
+      "playful",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Man verfolgt neue Strecken auf der gemeinsamen Karte, prüft, ob eigene Engstellen bedroht sind, plant mit der offenen Kartenauslage weiter und spekuliert über gegnerische Ziele oder kommende Enthüllungen.",
+    "communication_style": [
+      "table_talk"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "tension",
+      "excitement",
+      "satisfaction",
+      "curiosity"
+    ],
+    "secondary": [
+      "frustration",
+      "surprise",
+      "relief",
+      "accomplishment",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Die Kampagne lebt von Vorfreude auf neue Schachteln, Regeln und Kartenteile. Innerhalb einer Partie wechseln befriedigender Netzaufbau und angespannte Rennen um Engstellen einander ab. Blockaden und unerfüllte Ziele können frustrieren, während gelungene Umwege und sichtbare dauerhafte Fortschritte ein starkes Gefühl gemeinsamer Geschichte erzeugen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "unexpected_outcomes",
+      "theme",
+      "player_interaction"
+    ],
+    "description": "Leichte Komik entsteht durch überraschende Texte, ungewöhnliche Entwicklungen und Kommentare der Gruppe zu missglückten oder umständlichen Bahnnetzen. Das Spiel setzt jedoch stärker auf Abenteuer und Entdeckung als auf fortlaufende Pointen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "resource_denial",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt äußert sich hauptsächlich darin, dass nur begrenzt verfügbare Strecken beansprucht werden. Eine Blockade kann einen teuren Umweg oder das Scheitern eines Ziels verursachen, zerstört aber nichts bereits Gebautes. Die Kampagne bleibt kompetitiv, ohne zum Angriffsspiel zu werden.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Grundzüge sind schnell und klar: Karten nehmen, Strecke bauen oder Ziele ziehen. Kampagnenverwaltung und das Einführen neuer Regeln unterbrechen den Rhythmus gelegentlich, sind aber zugleich Teil des Entdeckungsreizes. Mit wachsender Karte nehmen die Optionen zu, ohne den zugänglichen Kern grundsätzlich zu verdrängen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Züge dauern kurz, und sinnvolle Vorausplanung ist möglich. Fremde Strecken können den eigenen Plan sofort verändern, weshalb Aufmerksamkeit belohnt wird. Längere Pausen entstehen eher beim Lesen und Einordnen neuer Kampagneninhalte als durch reguläre Spielzüge.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundregeln sind leicht zugänglich; Können zeigt sich in Netzplanung, Timing, dem Lesen gegnerischer Absichten und der Anpassung an die stetig wachsenden Sonderregeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Karten gesammelt, erste Routen abgesteckt und die besonders wichtigen Engstellen der aktuellen Karte identifiziert. Frühe Strecken können die spätere Netzstruktur stark prägen.",
+    "midgame": "Die Netze überlappen zunehmend, Ziele werden erkennbarer und Umwege wahrscheinlicher. Kampagnenspezifische Aufgaben oder regionale Regeln treten stärker in den Vordergrund.",
+    "endgame": "Das nahende Ende erzeugt ein Tempoduell: letzte Verbindungen müssen geschlossen, Ziele bewertet und eventuell zusätzliche Chancen genutzt werden. Danach folgt häufig eine Kampagnenauflösung mit dauerhaften Veränderungen oder neuen Enthüllungen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Während der Kampagne sorgen neue Regionen, Regeln, Ziele und Überraschungen für starke Veränderung. Unterschiedliche Streckenentscheidungen und dauerhafte Entwicklungen individualisieren das Exemplar. Die Entdeckungswirkung ist allerdings nicht vollständig wiederholbar; nach Abschluss bleibt ein spielbares, persönlich geprägtes System, aber der erstmalige Enthüllungsreiz ist verbraucht."
+  },
+  "friction_points": [
+    {
+      "type": "other",
+      "aspect": "Einmalige Legacy-Entdeckungen und dauerhafte Veränderungen",
+      "why_it_may_bother_some_players": "Wer Spiele unverändert halten, Kampagnen beliebig neu starten oder alle Inhalte ohne irreversible Entscheidungen erleben möchte, kann sich an der dauerhaften Bearbeitung des Exemplars stören.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Bindung an eine feste Kampagnengruppe",
+      "why_it_may_bother_some_players": "Die gemeinsame Erinnerung und kontinuierliche Entwicklung funktionieren am besten mit einer verlässlichen Gruppe; häufig wechselnde Beteiligte schwächen Zusammenhang und Besitzgefühl.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von Kartenangebot und Zielkarten",
+      "why_it_may_bother_some_players": "Ungünstige Farben oder schwer kombinierbare Ziele können Tempo und Wertung spürbar beeinflussen, obwohl taktische Alternativen vorhanden sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Teilweise dauerhafte Folgen von Entscheidungen",
+      "why_it_may_bother_some_players": "Wer erst nach vollständiger Kenntnis aller Systeme entscheiden möchte, kann irreversible Kampagnenfolgen als belastend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Asymmetrische Entwicklung über die Kampagne",
+      "why_it_may_bother_some_players": "Dauerhafte Vorteile, unterschiedliche Gesellschaftsentwicklungen und wechselnde Sonderregeln können sich weniger streng ausbalanciert anfühlen als ein jedes Mal neutral gestartetes Wettbewerbsspiel.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Bewusst reduzierter Kampagnenbeginn",
+      "why_it_may_bother_some_players": "Erfahrene Spieler können die ersten Kapitel mechanisch schlicht finden, weil Komplexität und Kartenraum erst nach und nach freigeschaltet werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "ein zugängliches Wettbewerbsspiel mit fortlaufender Entwicklung erleben möchten",
+      "Freude daran haben, neue Regeln und Kartenteile schrittweise zu entdecken",
+      "gerne gegnerische Routen beobachten und wichtige Verbindungen rechtzeitig sichern",
+      "langfristige Ziele mit taktischen Umwegen verbinden möchten",
+      "dauerhafte Entscheidungen und ein individuell verändertes Spiel als reizvoll empfinden",
+      "eine Kampagne mit leichter Geschichte statt umfangreicher Erzähltexte bevorzugen",
+      "gemeinsame Erinnerungen mögen, ohne dafür kooperativ spielen zu müssen"
+    ],
+    "less_suitable_for_players_who": [
+      "irreversible Veränderungen am Spielmaterial grundsätzlich vermeiden möchten",
+      "eine Kampagne jederzeit mit beliebig wechselnder Besetzung spielen wollen",
+      "vollständig deterministische Planung ohne Karten- oder Zielglück bevorzugen",
+      "räumliches Blockieren durch Mitspieler als besonders frustrierend empfinden",
+      "von Beginn an hohe strategische Komplexität und vollständige Regeltransparenz erwarten",
+      "eine stark verzweigte, textreiche Handlung mit weitreichenden narrativen Entscheidungen suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "thematic",
+      "story_generating",
+      "competitive",
+      "tactical",
+      "strategic",
+      "reactive",
+      "race_like",
+      "spatial",
+      "high_agency",
+      "low_downtime",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "legacy_route_building",
+      "competitive_campaign_game",
+      "tactical_network_race",
+      "accessible_shared_board_competition",
+      "progressive_rules_discovery"
+    ],
+    "primary_experience_family": "Kompetitives Legacy-Streckenbauspiel",
+    "secondary_experience_families": [
+      "Taktisches Netzwerkspiel",
+      "Kartenbasiertes Rennspiel",
+      "Kampagnenspiel mit fortschreitender Regelentdeckung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ein kompetitives Legacy-Streckenbauspiel, in dem farbige Karten gesammelt, Bahnverbindungen beansprucht und geheime Zielrouten erfüllt werden. Die Kampagne beginnt bewusst überschaubar und erweitert Karte, Regeln und Möglichkeiten schrittweise nach Westen. Der Kernreiz liegt in der Verbindung aus vertrautem, zugänglichem Routenbau und dauerhafter Entdeckung: Die Gruppe entwickelt ein individuelles Exemplar und erlebt kleine Geschichten durch spielerische Folgen. Interaktion entsteht vor allem durch Rennen um knappe Strecken, räumliches Blockieren und das Lesen gegnerischer Pläne. Langfristige Netzplanung ist wichtig, muss aber wegen Kartenauslage, unbekannter Ziele und neuer Regeln flexibel bleiben. Das Spiel passt besonders zu Gruppen, die eine kontinuierliche Kampagne, moderate Konkurrenz und irreversible Entwicklung mögen, ohne ein komplexes Erzählspiel zu suchen.",
+    "preference_match_signals": [
+      "mag kompetitive Kampagnenspiele",
+      "mag schrittweise Regelentdeckung",
+      "mag taktischen Strecken- und Netzwerkbau",
+      "mag indirekte Spielerinteraktion",
+      "mag dauerhafte Entscheidungen",
+      "mag zugängliche Regeln mit wachsender Komplexität",
+      "mag emergente Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine irreversiblen Spielveränderungen",
+      "möchte Kampagnen beliebig neu starten",
+      "mag kein Kartenglück",
+      "mag kein räumliches Blockieren",
+      "möchte von Beginn an hohe Komplexität",
+      "sucht eine textreiche, stark verzweigte Handlung"
+    ],
+    "comparison_keywords": [
+      "legacy",
+      "route_building",
+      "network_building",
+      "campaign",
+      "progressive_rules",
+      "map_expansion",
+      "blocking",
+      "racing",
+      "hand_management",
+      "shared_board",
+      "tactical_adaptation",
+      "permanent_changes",
+      "emergent_story",
+      "accessible_strategy"
+    ],
+    "embedding_text": "Zug um Zug Legacy: Legenden des Westens verbindet das bekannte Sammeln farbiger Wagenkarten und Beanspruchen von Bahnstrecken mit einer fortlaufenden Legacy-Kampagne. Spieler bauen auf einer gemeinsamen, zunächst kleinen Karte Netze auf, erfüllen geheime Zielverbindungen und erweitern die Spielwelt schrittweise nach Westen. Zentrale Entscheidungen betreffen das Timing: weiter Karten sammeln, eine bedrohte Engstelle sofort sichern oder zusätzliche Ziele und damit neue Risiken übernehmen. Die Interaktion ist deutlich, aber überwiegend indirekt. Konkurrenz um Strecken, räumliche Blockaden und das Ableiten fremder Ziele aus gebauten Routen beeinflussen die eigenen Pläne; direkte Angriffe oder Zerstörung spielen kaum eine Rolle. Langfristige Netzplanung trifft auf taktische Anpassung an Kartenauslage, gegnerische Züge und neu enthüllte Regeln. Zufall beeinflusst Kartenfluss und Zielkombinationen moderat, während flexible Routen und rechtzeitiges Bauen ein hohes Maß an Kontrolle erhalten. Die Kampagne erzeugt Vorfreude, Neugier, Spannung und ein wachsendes Besitzgefühl, weil neue Regionen, Mechanismen und dauerhafte Veränderungen ein individuelles Exemplar entstehen lassen. Das Eisenbahnthema wird durch Expansion, Gesellschaftsentwicklung und regionale Besonderheiten gut getragen, bleibt im Kartensammeln teilweise abstrakt. Reibung entsteht für Spieler, die irreversible Veränderungen, Kampagnenbindung, Blockaden oder verborgene zukünftige Regeln nicht mögen. Besonders passend ist das Erlebnis für feste Gruppen, die zugänglichen Wettbewerb, schrittweise wachsende Komplexität und spielerisch entstehende Geschichten suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke einzelner dauerhafter Vorteile und Aufholmechanismen kann je nach Kampagnenverlauf variieren.",
+      "Humor und emotionale Intensität hängen teilweise von der Reaktion der Gruppe auf Enthüllungen und Blockaden ab.",
+      "Die Interaktionsintensität schwankt mit Gruppengröße, Zielüberschneidungen und der jeweils freigeschalteten Kartenregion."
+    ]
+  }
+}

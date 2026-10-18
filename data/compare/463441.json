@@ -1,0 +1,126 @@
+{
+  "id": 463441,
+  "name": "Flip 7 - With a Vengeance (EN)",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2026,
+  "minPlayers": 3,
+  "maxPlayers": 28,
+  "recommendedPlayersRaw": "3-8",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.04,
+  "rating": 7.13,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 9,
+    "luck_influence": 9,
+    "communication": 5,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 1,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag Push-your-Luck",
+    "mag starke Spannung bei einfachen Entscheidungen",
+    "mag taktische Risikoabwägung",
+    "mag soziale Tischreaktionen",
+    "mag punktuelles Take-that",
+    "mag wenig Downtime",
+    "mag Aufholjagden"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Kartenzufall",
+    "möchte langfristig planen",
+    "mag keine gezielten negativen Effekte",
+    "sucht hohe strategische Vielfalt",
+    "mag keine stark schwankenden Ergebnisse",
+    "bevorzugt ruhige, solitäre Optimierung"
+  ],
+  "comparison_keywords": [
+    "push_your_luck",
+    "card_draw",
+    "duplicate_bust",
+    "probability_management",
+    "take_that",
+    "social",
+    "swingy",
+    "low_downtime",
+    "comeback_friendly",
+    "spectator_friendly",
+    "tactical",
+    "group_dependent"
+  ],
+  "short_profile": {
+    "elevator_description": "Man lässt sich nacheinander Karten geben und entscheidet immer wieder, ob man die bisher gesammelten Punkte sichert oder für eine weitere Karte alles riskiert. Eine doppelte Zahlenkarte beendet die eigene Runde ohne Ertrag, während Aktionskarten Schutz bieten oder gezielt andere Spieler treffen können. Das Ergebnis ist ein schnelles, lautes Push-your-Luck-Spiel voller Schadenfreude, plötzlicher Wendungen und gemeinsamer Spannung.",
+    "core_hook": "Jede weitere Karte kann den eigenen Punktestapel vergrössern, einen wertvollen Sieben-Karten-Bonus auslösen oder durch eine doppelte Zahl den gesamten Rundenertrag vernichten.",
+    "player_mindset": "Wie wahrscheinlich ist eine doppelte Zahl, lohnt sich das Risiko für den nächsten Bonus, und wann sollte ich eine Aktionskarte gegen einen gefährlichen Gegner einsetzen?"
+  },
+  "compact_summary": "Flip 7: With A Vengeance ist ein öffentliches Push-your-Luck-Kartenspiel, in dem man nach jeder Karte entscheidet, ob man Punkte sichert oder weiterzieht. Eine doppelte Zahl vernichtet normalerweise den Rundenertrag; sieben unterschiedliche Zahlen versprechen einen starken Bonus. Die ungleiche Häufigkeit der Zahlen macht das Risiko grob berechenbar, doch Kartenziehen bleibt ergebnisprägend. Aktionskarten können Gegner zum Ziehen zwingen, ihre Runde beenden oder Schutz gewähren und sorgen für mittlere direkte Konfrontation. Das Spiel fühlt sich schnell, gespannt, schadenfroh und stark schwankend an, mit wenig Downtime und kaum langfristiger Planung. Es passt besonders zu Gruppen, die gemeinsam mitfiebern, Glück als Dramaturgie akzeptieren und einfache Entscheidungen mit emotionalen Wendungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck mit häufigen, klaren Risikoentscheidungen mögen",
+      "starken Kartenzufall als Quelle von Spannung und Geschichten akzeptieren",
+      "gerne die riskanten Entscheidungen anderer kommentieren und mitfiebern",
+      "Schadenfreude und punktuelles Take-that unterhaltsam finden",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "Aufholjagden und stark schwankende Runden mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "den Ausgang überwiegend durch langfristige Strategie kontrollieren möchten",
+      "starke Glücksschwankungen als unfair empfinden",
+      "gezielte negative Aktionskarten gegen den eigenen Spielbereich nicht mögen",
+      "ein tiefes Kombinations- oder Aufbauspiel erwarten",
+      "wiederholte binäre Entscheidungen schnell eintönig finden",
+      "eine ruhige, rein analytische Tischatmosphäre bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss der Kartenreihenfolge",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Gute Risikoeinschätzung kann durch frühe Duplikate bestraft werden, während sehr riskantes Spiel mit hohen Erträgen belohnt werden kann."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Aktionskarten gegen einzelne Spieler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Erzwungene Karten oder ein fremdbestimmtes Rundenende können sich unfair anfühlen, besonders wenn dadurch ein grosser Ertrag verloren geht."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst schmale Kernentscheidung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer vielfältige strategische Optionen oder langfristigen Aufbau erwartet, kann das wiederholte Entscheiden zwischen Aufhören und Weiterziehen als zu gleichförmig empfinden."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Unterhaltung durch gemeinsame Reaktionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "In einer stillen, rein ergebnisorientierten Gruppe verliert das Spiel einen Teil seiner Schadenfreude, Spannung und sozialen Energie."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezielte Eingriffe nahe dem Spielende",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer nicht mehr realistisch gewinnen kann, kann mit einer Aktionskarte dennoch beeinflussen, welcher führende Spieler seine Runde erfolgreich beendet."
+    }
+  ]
+}

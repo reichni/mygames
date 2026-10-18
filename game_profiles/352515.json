@@ -1,0 +1,332 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Trio",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Trio versucht man, drei Karten desselben Werts aufzudecken, indem man gezielt nach den jeweils niedrigsten oder höchsten Karten in den Händen der Mitspieler und in der Tischmitte fragt. Dabei merkt man sich aufgedeckte Informationen, liest die Entscheidungen der anderen und entscheidet, wann ein vermutetes Trio einen riskanten Zugriff wert ist. Das Ergebnis ist ein leichtes, lebhaftes Gedächtnis- und Deduktionsspiel mit kurzen Spannungsbögen und häufigen Überraschungen.",
+    "core_hook": "Man darf aus fremden Händen nur deren niedrigste oder höchste Karte aufdecken, wodurch Gedächtnis, Deduktion und das Lesen gegnerischer Versuche ineinandergreifen.",
+    "player_mindset": "Welche Karten wurden bereits wo gesehen, welche Werte können inzwischen an den Handrändern liegen, und kann ich jetzt sicher genug auf ein Trio zugreifen?",
+    "one_paragraph_summary": "Trio verbindet ein einfaches Sammelziel mit eingeschränktem Informationszugriff: Karten in Händen können nicht frei gewählt, sondern nur als aktuelles Minimum oder Maximum aufgedeckt werden. Jeder Versuch liefert deshalb nicht nur dem aktiven Spieler, sondern dem ganzen Tisch verwertbare Hinweise. Erfolgreiche Züge beruhen auf Erinnerung, Schlussfolgerungen aus früheren Aufdeckungen und gutem Timing; Fehlschläge können den nächsten Spielern eine Vorlage geben. Die Partie wirkt zugänglich, interaktiv und oft verspielt, ohne zu einem reinen Glücks- oder Reaktionstest zu werden. Wie anspruchsvoll sie sich anfühlt, hängt deutlich davon ab, wie aufmerksam die Gruppe Informationen verfolgt."
+  },
+  "core_experience": {
+    "what_you_do": "Man deckt nacheinander Karten aus der Tischmitte oder die niedrigste beziehungsweise höchste Karte einer Spielerhand auf. Stimmen die aufgedeckten Werte überein, darf man weitermachen und versucht, die dritte passende Karte zu finden; bei einem abweichenden Wert endet der Versuch. Gefundene Dreiergruppen werden gesammelt, während alle Beteiligten die sichtbaren Informationen und Veränderungen an den Handrändern im Gedächtnis behalten.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Eingeschränkte Kartensuche",
+        "explanation": "Da fremde Hände nur über ihre Extremwerte zugänglich sind, muss man aus früheren Aufdeckungen und dem Spielverlauf ableiten, wo ein gesuchter Wert erreichbar sein könnte."
+      },
+      {
+        "type": "information_management",
+        "label": "Gemeinsames Gedächtnispuzzle",
+        "explanation": "Fast jede aufgedeckte Karte wird wieder verborgen, bleibt aber als Information für alle relevant. Aufmerksamkeit und Erinnerung schaffen einen echten Vorteil."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Moment nutzen",
+        "explanation": "Ein Versuch kann ein Trio sichern, aber ein Fehlschlag verrät den anderen wertvolle Positionen. Man wägt ab, ob die Informationslage bereits belastbar genug ist."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Absichten mitlesen",
+        "explanation": "Die Kartenwahl und die abgebrochenen Versuche der anderen verraten, welche Werte sie suchen und welche Positionen sie vermutlich kennen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die sortierten Hände machen Karten nicht frei zugänglich: Nur der jeweils kleinste oder größte Wert kann verlangt werden.",
+      "Jeder misslungene Versuch erweitert das gemeinsame Wissen und kann unmittelbar einem Gegner helfen.",
+      "Gedächtnis und Deduktion greifen ineinander, weil bekannte Karten durch Veränderungen an den Handrändern später zugänglich werden können.",
+      "Die Regeln erzeugen kurze, klar verständliche Spannungsbögen aus erstem Treffer, zweitem Treffer und entscheidender dritter Aufdeckung.",
+      "Die alternative Siegbedingung über ein bestimmtes Zahlenpaar kann je nach verwendeter Spielvariante zusätzliche Aufmerksamkeit auf gegnerische Sammlungen lenken."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 4,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 3,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 5,
+    "emotional_intensity": 5,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle arbeiten mit demselben wachsenden Informationsbestand, greifen auf fremde Handränder zu und können durch einen Fehlschlag die Erfolgschance des nächsten Spielers erhöhen. Die Interaktion ist überwiegend indirekt und informationsbasiert, aber für fast jede Entscheidung relevant.",
+    "tension": "Spannung entsteht vor allem innerhalb eines Versuchs: Nach zwei passenden Aufdeckungen entscheidet die dritte Karte über den Gewinn des Trios. Zusätzlich erzeugt das Warten darauf, ob ein Gegner eine bekannte Kombination erkennt, leichten Druck.",
+    "confrontation": "Man konkurriert um dieselben Dreiergruppen und kann gegnerische Vorarbeit ausnutzen, greift aber weder Sammlungen an noch zerstört man gezielt fremde Fortschritte. Die Rivalität bleibt meist freundlich.",
+    "planning_vs_reacting": "Einige Informationen lassen sich über mehrere Züge verfolgen, doch neue Aufdeckungen und entfernte Karten verändern laufend, welche Werte an den Handrändern erreichbar sind. Taktisches Aktualisieren ist wichtiger als ein langfristiger Gesamtplan.",
+    "uncertainty_and_luck": "Verdeckte Karten und die anfängliche Verteilung schaffen Unsicherheit. Zufälliges Aufdecken kann helfen, doch mit wachsendem Wissen werden gezielte Schlussfolgerungen wichtiger; Glück beeinflusst einzelne Versuche stärker als die gesamte Partie.",
+    "communication": "Regelnotwendige Fragen und Reaktionen sorgen für Austausch, strategische Absprachen sind jedoch nicht erforderlich. Lebhafte Gruppen kommentieren Treffer, Gedächtnisfehler und riskante Versuche, ohne dass Tischgespräch den Kernmechanismus ersetzt.",
+    "downtime_and_parallel_play": "Züge sind kurz, und fremde Aufdeckungen müssen aufmerksam verfolgt werden. Man kann den eigenen nächsten Versuch parallel vorbereiten, muss ihn aber nach jeder neuen Information aktualisieren.",
+    "humor": "Komik entsteht häufig aus selbstbewussten Fehlversuchen, kollektiv vergessenen Karten und dem Moment, in dem jemand offensichtlich von fremder Vorarbeit profitiert. Sie ist eher sozial als im Spieltext verankert.",
+    "emotional_intensity": "Die Emotionen bleiben kompakt, aber deutlich: Hoffnung beim zweiten Treffer, Erleichterung beim vollständigen Trio und Frustration über einen Gedächtnisfehler folgen schnell aufeinander.",
+    "theme": "Die Zahlen und das Sammeln von Dreiergruppen bilden ein abstraktes Gerüst. Das Spielerlebnis wird von Informationszugriff und Gedächtnis getragen, nicht von einer dargestellten Rolle oder Geschichte.",
+    "player_agency": "Spieler wählen Informationsquellen und Zielwerte gezielt und können aus beobachteten Aufdeckungen verlässliche Vorteile gewinnen. Die verdeckte Ausgangslage verhindert vollständige Kontrolle, ohne Entscheidungen bedeutungslos zu machen.",
+    "mistakes_and_recovery": "Ein falscher Zugriff kostet meist nur den aktuellen Versuch und verrät Informationen. Das kann einem Gegner helfen, führt aber selten zu einem dauerhaft uneinholbaren Rückstand; spätere Treffer und gegnerische Fehler ermöglichen Erholung."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "information_exchange"
+    ],
+    "description": "Die Spieler konkurrieren um dieselben Zahlen-Trio-Sets und nutzen Informationen, die durch sämtliche Züge entstehen. Wer eine Karte aufdeckt, informiert unfreiwillig den ganzen Tisch; wer scheitert, kann einem Gegner den letzten Hinweis liefern. Fremde Hände sind zugleich Informationsquellen und veränderliche Suchräume, weshalb die Aktionen der anderen den eigenen Plan ständig beeinflussen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "timing",
+      "risk_management",
+      "psychological_reading",
+      "tactical_adaptation"
+    ],
+    "description": "Die Entscheidungen sind klein, aber informationsreich: Welche bekannte oder vermutete Karte deckt man zuerst auf, aus welcher Quelle sucht man den nächsten Treffer, und welche Hand könnte den gesuchten Wert inzwischen als Extremkarte anbieten? Zusätzlich lohnt es sich, aus gegnerischen Versuchen auf deren Wissen und Ziele zu schließen.",
+    "interesting_dilemmas": "Ein sicherer erster Treffer kann öffentlich bestätigen, welches Trio man verfolgt. Ein früher Versuch nutzt eine Gelegenheit, riskiert aber, den anderen die fehlenden Positionen zu zeigen; längeres Warten verbessert die Informationslage, kann jedoch dazu führen, dass jemand anderes das Trio zuerst nimmt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Vergessene Positionen oder eine falsche Annahme beenden den Zug und können dem nächsten Spieler eine nahezu vollständige Lösung präsentieren. Einzelne Fehler sind spürbar, aber normalerweise nicht dauerhaft spielentscheidend.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "card_draw",
+      "variable_setup"
+    ],
+    "description": "Zu Beginn sind viele Kartenpositionen unbekannt, und selbst bekannte Werte in einer Hand sind nicht zwingend sofort erreichbar. Aufdeckungen reduzieren die Unsicherheit, während entfernte Karten die Extremwerte der Hände verändern. Gegner können bekannte Trios vor dem eigenen Zug sichern.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstraktes Finden und Sammeln von drei gleichen Zahlenkarten",
+    "integration_level": "decorative",
+    "description": "Die Gestaltung rahmt ein abstraktes Zahlen- und Gedächtnisspiel. Das Bilden von Trios ist mechanisch klar und leicht erfassbar, vermittelt aber keine ausgeprägte Rolle, Welt oder thematische Handlung.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "playful",
+      "competitive",
+      "tactical",
+      "suspicious"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede aufgedeckte Karte, merkt sich ihre Quelle, beobachtet Veränderungen an den Handrändern und versucht zu erkennen, welches Trio der aktive Spieler anvisiert. Häufig plant man bereits einen Zugriff auf die gerade preisgegebenen Informationen.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "cleverness",
+      "satisfaction",
+      "surprise"
+    ],
+    "secondary": [
+      "frustration",
+      "laughter",
+      "regret",
+      "triumph",
+      "rivalry"
+    ],
+    "description": "Ein korrekt rekonstruiertes Trio vermittelt einen kleinen, klaren Deduktionserfolg. Besonders wirksam sind die Momente vor der dritten Aufdeckung sowie Fehler, bei denen man eine bereits bekannte Karte vergessen hat und den Gegnern sichtbar weiterhilft."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Das System schreibt keine Witze vor, erzeugt aber regelmäßig komische Gedächtnispannen, voreilige Gewissheit und Schadenfreude über knapp verfehlte Trios. Wie stark dies hervortritt, hängt vom Kommentierstil der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt besteht im Wettlauf um bekannte oder vermutete Trios und im Ausnutzen öffentlich gewordener Informationen. Es gibt keine direkten Angriffe oder Zerstörung; der schärfste Moment ist meist, wenn jemand ein Trio mit Hinweisen vollendet, die ein anderer erarbeitet hat.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen Suchversuchen mit unmittelbarer Auflösung. Jeder Treffer verlängert den aktuellen Zug und steigert kurz die Aufmerksamkeit, während ein Fehlschlag sofort an die nächste Person übergibt. Der Informationsstand wächst stetig, sodass spätere Züge meist gezielter werden.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formale Wartezeit ist gering, und fremde Züge sind inhaltlich wichtig, weil jede Aufdeckung den eigenen Wissensstand verändert. Wer unaufmerksam wird, verliert allerdings genau den Vorteil, der die Wartephase interessant macht.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Zuglogik ist schnell verstanden; besseres Spiel zeigt sich vor allem in zuverlässiger Erinnerung, dem Nachverfolgen veränderter Handextreme und dem Lesen gegnerischer Suchmuster.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Aufdeckungen dienen häufig der Erkundung, weil nur wenige Positionen sicher bekannt sind. Zufällige Treffer und frühe Gedächtnisanker prägen, welche Werte zunächst verfolgt werden.",
+    "midgame": "Bekannte Karten verdichten sich zu konkreten Trio-Chancen. Fehlschläge werden gefährlicher, weil andere die offengelegten Kombinationen zunehmend direkt verwerten können.",
+    "endgame": "Mit gesammelten Trios und dichter Information steigt der Druck, erkennbare Chancen sofort zu nutzen. Das Ende kann durch einen sauber vorbereiteten Zugriff oder durch das überraschende Ausnutzen fremder Hinweise eintreten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Das Kartensystem bleibt konstant, doch Verteilung, verdeckte Positionen und Reihenfolge der Aufdeckungen erzeugen wechselnde Informationspuzzles. Unterschiedliche Gedächtnisstärken, Risikoneigung und Aufmerksamkeit verändern das Spielgefühl deutlich. Regelvarianten für Siegbedingungen beziehungsweise Teamspiel können zusätzliche Abwechslung schaffen."
+  },
+  "friction_points": [
+    {
+      "type": "memory_burden",
+      "aspect": "Erinnern vieler kurz sichtbarer Karten",
+      "why_it_may_bother_some_players": "Wer Gedächtnisaufgaben nicht mag oder Informationen schnell vergisst, kann sich gegenüber aufmerksameren Spielern strukturell benachteiligt fühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Frühe Versuche beruhen teilweise auf unvollständigem Wissen",
+      "why_it_may_bother_some_players": "Zu Beginn können zufällige Treffer stärker wirken, bevor genügend Informationen für belastbare Deduktion vorhanden sind.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Unterschiede in Aufmerksamkeit und Gedächtnis",
+      "why_it_may_bother_some_players": "Stark unterschiedliche Fähigkeiten beim Merken sichtbarer Karten können die Konkurrenz einseitiger machen und das lockere Spielgefühl beeinträchtigen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Ablauf aus Aufdecken, Vergleichen und Zurücklegen",
+      "why_it_may_bother_some_players": "Wer starke strategische Entwicklung oder vielfältige Aktionsarten erwartet, kann den bewusst schlanken Kern nach mehreren Partien als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, fokussierte Gedächtnis- und Deduktionsaufgaben mögen",
+      "auch während fremder Züge aufmerksam beobachten möchten",
+      "Freude daran haben, aus kleinen Hinweisen und gegnerischen Entscheidungen Schlüsse zu ziehen",
+      "leichte Konkurrenz ohne direkte Angriffe bevorzugen",
+      "riskante Zugriffe und schnelle Erfolgsmomente mögen",
+      "ein zugängliches Kartenspiel mit wachsendem gemeinsamen Informationsstand suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "Gedächtnisleistung nicht als entscheidenden Wettbewerbsvorteil erleben möchten",
+      "langfristige strategische Entwicklung oder komplexe Kombinationen erwarten",
+      "verdeckte Ausgangslagen und gelegentliche Zufallstreffer als unfair empfinden",
+      "während fremder Züge nicht dauerhaft aufmerksam bleiben möchten",
+      "ein stark thematisches oder erzählerisches Erlebnis suchen",
+      "bei unterschiedlichen Merkfähigkeiten in der Gruppe schnell Frust erleben"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "deduction_focused",
+      "tactical",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "race_like",
+      "playful",
+      "memory_driven"
+    ],
+    "similar_experience_tags": [
+      "shared_information_deduction",
+      "competitive_memory_game",
+      "tactical_set_race",
+      "light_information_game"
+    ],
+    "primary_experience_family": "Kompetitives Gedächtnis- und Deduktionsspiel",
+    "secondary_experience_families": [
+      "Taktisches Set-Collection-Spiel",
+      "Informationsbasierter Wettlauf",
+      "Leichtes interaktives Kartenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Trio ist ein kompetitives Gedächtnis- und Deduktionsspiel, in dem drei gleiche Zahlenkarten gefunden werden. Karten aus fremden Händen sind nur als aktuelles Minimum oder Maximum zugänglich; dadurch muss man sich frühere Aufdeckungen merken und verfolgen, wie entfernte Karten neue Handränder freilegen. Jeder Versuch erzeugt öffentliche Information, sodass Fehlschläge den Gegnern helfen und fremde Züge ständig relevant bleiben. Das Spiel ist taktisch, schnell und freundlich rivalisierend, mit wenig direkter Konfrontation und moderatem Zufall durch die verdeckte Verteilung. Spannung entsteht besonders bei der dritten Aufdeckung eines vermuteten Trios. Es passt zu Spielern, die kompakte Informationspuzzles, aufmerksame Beobachtung und kleine Risikowetten mögen, weniger zu Gruppen, die Gedächtnisleistung ungern zum zentralen Wettbewerb machen.",
+    "preference_match_signals": [
+      "mag Gedächtnis- und Deduktionsspiele",
+      "mag taktische Anpassung",
+      "mag hohe Aufmerksamkeit während fremder Züge",
+      "mag indirekte Spielerinteraktion",
+      "mag kurze Spannungsbögen",
+      "mag zugängliche Kartenspiele",
+      "mag gemeinschaftlich sichtbare Informationen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Gedächtnisaufgaben",
+      "sucht langfristige strategische Planung",
+      "mag keine verdeckten Informationen",
+      "sucht starke thematische Einbettung",
+      "möchte während fremder Züge wenig beobachten",
+      "mag keine gruppenabhängigen Fähigkeitsunterschiede"
+    ],
+    "comparison_keywords": [
+      "memory",
+      "deduction",
+      "shared_information",
+      "hidden_cards",
+      "set_collection",
+      "tactical",
+      "high_interaction",
+      "indirect_competition",
+      "low_downtime",
+      "risk_timing",
+      "race",
+      "light_card_game"
+    ],
+    "embedding_text": "Trio ist ein kompaktes kompetitives Karten- und Informationsspiel, in dem Spieler drei Karten desselben Zahlenwerts finden und sammeln. Der besondere Zugriff auf Informationen prägt alle Entscheidungen: Aus einer fremden Hand darf nur die aktuell niedrigste oder höchste Karte verlangt werden, während verdeckte Karten aus der Mitte einzeln gewählt werden. Deshalb merkt man sich frühere Aufdeckungen, verfolgt, welche Karten aus Händen entfernt wurden, und leitet daraus ab, welche Werte inzwischen an den Handrändern erreichbar sind. Ein Zug wird fortgesetzt, solange aufgedeckte Werte übereinstimmen; nach zwei Treffern erzeugt die Suche nach der dritten Karte einen klaren Spannungshöhepunkt. Fehlschläge geben dem gesamten Tisch Informationen und können dem nächsten Spieler eine fast fertige Lösung liefern. Die Interaktion ist hoch, aber selten aggressiv: Man konkurriert um dieselben Trios, liest gegnerische Suchmuster und nutzt fremde Vorarbeit, ohne Karten zu zerstören oder Sammlungen anzugreifen. Zufall bestimmt die verdeckte Ausgangslage und kann frühe Treffer ermöglichen, verliert aber mit wachsendem Wissen an Bedeutung. Fremde Züge bleiben wichtig, die Wartezeit ist gering und Kommunikation besteht vor allem aus regelbedingten Fragen, Reaktionen und lockerem Tischgespräch. Das Thema ist abstrakt; erinnerungswürdige Momente entstehen eher aus Gedächtnisfehlern, überraschenden Treffern und Schadenfreude. Trio passt zu Spielern, die leichte Deduktion, Beobachtung, taktisches Timing und freundliche Rivalität mögen. Wer Gedächtnisleistung als unfair empfindet, langfristige Strategie sucht oder ein stark thematisches Erlebnis erwartet, kann den schlanken, wiederholten Suchablauf als begrenzend erleben."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Das genaue Gewicht einzelner Siegbedingungen und die Gruppendynamik können je nach verwendeter offizieller Spielvariante variieren.",
+      "Humor und wahrgenommene Konfrontation hängen stärker als die Kernmechanik vom Kommunikationsstil der Gruppe ab."
+    ]
+  }
+}

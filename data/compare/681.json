@@ -1,0 +1,125 @@
+{
+  "id": 681,
+  "name": "Quarto",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1991,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.86,
+  "rating": 6.9,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 0,
+    "narrative_emergence": 1,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag deterministische Spiele ohne Zufall",
+    "mag direkte taktische Interaktion",
+    "mag räumliche Mustererkennung",
+    "mag vollständig offene Information",
+    "mag hohe Spielerautonomie",
+    "mag abstrakte Duelle",
+    "mag einfache Regeln mit hoher Meisterschaftstiefe"
+  ],
+  "preference_mismatch_signals": [
+    "braucht ein starkes Thema",
+    "mag keine harten Konsequenzen für einzelne Fehler",
+    "möchte geringes Grübelpotenzial",
+    "bevorzugt Aufholmechanismen",
+    "mag keine konfrontativen Duelle",
+    "möchte erzählerische Entwicklung"
+  ],
+  "comparison_keywords": [
+    "abstract",
+    "deterministic",
+    "spatial_duel",
+    "pattern_recognition",
+    "shared_control",
+    "perfect_information",
+    "high_interaction",
+    "tactical",
+    "positional_pressure",
+    "zero_luck",
+    "unforgiving",
+    "threat_creation"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell setzt man Figuren auf ein gemeinsames Raster und versucht, vier Figuren mit mindestens einem gemeinsamen Merkmal in eine Reihe zu bringen. Der entscheidende Kniff: Man wählt nicht die eigene Figur, sondern übergibt dem Gegenüber die Figur für dessen nächsten Zug. Dadurch wird jede Übergabe zu einer taktischen Prüfung zwischen Angriff, Absicherung und dem Vermeiden sofortiger Vorlagen.",
+    "core_hook": "Man bestimmt die Figur des Gegners, aber der Gegner entscheidet, wo sie eingesetzt wird.",
+    "player_mindset": "Welche Figur kann ich übergeben, ohne einen unmittelbaren Sieg zu ermöglichen, und auf welchem Feld kann ich zugleich mehrere künftige Drohungen vorbereiten?"
+  },
+  "compact_summary": "Quarto ist ein vollständig offenes abstraktes Duell auf einem gemeinsamen Raster. Man platziert die Figur, die der Gegner ausgewählt hat, und übergibt anschließend selbst eine Figur für dessen nächsten Zug. Ziel ist eine Reihe aus Figuren mit mindestens einem gemeinsamen Merkmal. Der Kernreiz liegt in der geteilten Zugkontrolle: Jede Platzierung muss Gefahren blockieren und neue Drohungen vorbereiten, während jede Übergabe dem Gegner möglichst keine Gewinnfigur geben darf. Das Spiel ist sehr interaktiv, deterministisch und taktisch angespannt; Zufall, Verhandlung und Thema spielen keine Rolle. Langfristige Vorbereitung ist wichtig, doch laufende Neuberechnung dominiert. Es passt besonders zu Spielern, die räumliche Mustererkennung, offene Information, hohe Eigenverantwortung und harte Konsequenzen für übersehene Details mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "vollständig offene Duelle ohne Zufall mögen",
+      "gerne räumliche Muster und mehrere Merkmale gleichzeitig analysieren",
+      "Freude an taktischen Fallen und erzwungenen Zugfolgen haben",
+      "direkte Interaktion ohne Angriffs- oder Zerstörungsmechanismen suchen",
+      "einfache Grundregeln mit langfristig wachsender Meisterschaft schätzen",
+      "während gegnerischer Züge aufmerksam weiterrechnen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "Thema, Rollen oder emergente Geschichten als wichtigen Teil des Erlebnisses benötigen",
+      "abrupte Niederlagen durch einen einzelnen übersehenen Zusammenhang frustrierend finden",
+      "ungern mehrere offene Informationsachsen gleichzeitig prüfen",
+      "bei abstrakten Duellen schnell in lange Grübelphasen geraten",
+      "Zufall oder Aufholmechanismen als Ausgleich für Erfahrungsunterschiede bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl gleichzeitig zu prüfender Merkmale und Reihen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gründliche Spieler können besonders im späteren Verlauf lange nach einer sicheren Platzierung oder Figurenübergabe suchen, wodurch der ansonsten klare Rhythmus stockt."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ein übersehenes Merkmal kann sofort verlieren",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die Partie kann durch einen einzigen Wahrnehmungsfehler enden, selbst wenn die vorherige Stellung ausgeglichen wirkte."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Vollständig abstrakte Präsentation und Logik",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Motivation aus Rollen, Atmosphäre oder erzählerischen Zusammenhängen zieht, findet hier ausschließlich geometrische und kombinatorische Bedeutung."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrungsunterschiede sind deutlich spürbar",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Geübte Personen erkennen sichere Figuren und mehrzügige Drohungen zuverlässiger, sodass ungleich erfahrene Begegnungen einseitig wirken können."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Erzwungene taktische Nachteile lassen sich schwer umkehren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sobald eine Seite mehrere gekoppelte Drohungen aufgebaut hat, kann die andere trotz fehlerfreier Folgezüge keine sichere Antwort mehr besitzen."
+    }
+  ]
+}

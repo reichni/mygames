@@ -1,0 +1,129 @@
+{
+  "id": 336794,
+  "name": "Galaxy Trucker - Zweite Edition",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2021,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 20,
+  "maxPlaytime": 30,
+  "complexity": 2.26,
+  "rating": 7.41,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 8,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag simultanes Spielen",
+    "mag räumliche Puzzles",
+    "mag taktische Improvisation",
+    "mag Echtzeitdruck",
+    "mag systemisch erzeugten Humor",
+    "mag emergente Geschichten",
+    "mag Risikomanagement unter Unsicherheit",
+    "mag geringe Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "mag keine Echtzeitphasen",
+    "möchte langfristige Pläne zuverlässig umsetzen",
+    "findet den Verlust aufgebauter Strukturen frustrierend",
+    "möchte intensive Verhandlungen",
+    "möchte direkte strategische Konfrontation"
+  ],
+  "comparison_keywords": [
+    "real_time",
+    "tile_laying",
+    "spatial_puzzle",
+    "simultaneous",
+    "risk_management",
+    "random_events",
+    "indirect_competition",
+    "low_downtime",
+    "system_generated_humor",
+    "swingy",
+    "thematic",
+    "emergent_story",
+    "construction",
+    "tactical_adaptation"
+  ],
+  "short_profile": {
+    "elevator_description": "Unter Zeitdruck baut jeder aus offen ausliegenden Plättchen ein Raumschiff, ohne zu wissen, ob die improvisierte Konstruktion den kommenden Flug übersteht. Anschließend werden die Schiffe durch Gefahren, Kämpfe und Handelsgelegenheiten geschickt, wobei Konstruktionsfehler oft spektakulär sichtbar werden. Das Erlebnis verbindet hektisches räumliches Puzzeln mit einer chaotischen, schadenfrohen Auswertung der eigenen Fehlplanung.",
+    "core_hook": "Man konstruiert hektisch ein vermeintlich robustes Raumschiff und sieht danach zu, wie die Reise genau jene Schwachstellen aufdeckt, die man unter Zeitdruck übersehen hat.",
+    "player_mindset": "Welche Bauteile brauche ich noch, wo passen sie regelkonform hin, und welches Risiko gehe ich ein, wenn ich jetzt weiterbaue statt mein Schiff fertigzustellen?"
+  },
+  "compact_summary": "Galaxy Trucker verbindet einen simultanen Echtzeitbau mit einer zufallsgeprägten Flugphase. Alle suchen im gemeinsamen Vorrat nach Bauteilen und konstruieren unter Zeitdruck ein regelkonformes Schiff mit Antrieb, Waffen, Energie, Besatzung, Fracht und Schutz. Danach prüfen Abenteuerkarten und Würfel, ob die improvisierte Konstruktion funktioniert; schlechte Verbindungen können spektakuläre Kettenverluste verursachen. Die Interaktion ist mittelstark und überwiegend indirekt: Konkurrenz entsteht um Teile, Fertigstellungsreihenfolge, Flugposition und begrenzte Belohnungen. Planung ist wichtig, wird aber ständig durch verfügbares Material und unbekannte Gefahren relativiert. Das Spiel fühlt sich hektisch, spannend, chaotisch und häufig komisch an. Es passt besonders zu Spielern, die räumliche Improvisation, geringe Downtime, kalkuliertes Risiko und emergente Katastrophengeschichten mögen und Zufall nicht mit mangelnder Fairness gleichsetzen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "räumliche Puzzles gern schnell und intuitiv statt vollständig durchgerechnet lösen",
+      "Freude an taktischer Improvisation mit zufällig verfügbaren Bauteilen haben",
+      "Zufall als Prüfung eines Plans und als Quelle komischer Geschichten akzeptieren",
+      "über spektakuläres eigenes Scheitern ebenso lachen können wie über fremde Pannen",
+      "simultanes Spielen und geringe Wartezeiten schätzen",
+      "gern zwischen effizientem Bauen, Risikovorsorge und verlockenden Belohnungen abwägen"
+    ],
+    "less_suitable_for_players_who": [
+      "unter Echtzeitdruck ungern räumliche oder regeltechnische Entscheidungen treffen",
+      "ein gutes Ergebnis möglichst vollständig aus langfristiger Planung ableiten möchten",
+      "starke Zufallsausschläge oder ungleich verteilte Schäden als unfair empfinden",
+      "den Verlust bereits gebauter Strukturen besonders frustrierend finden",
+      "vor allem direkte strategische Konfrontation oder intensive Verhandlungen suchen",
+      "Missgeschicke nicht als Teil des Unterhaltungswerts akzeptieren möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starke Schwankungen durch Abenteuer und Treffer",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein gut gebautes Schiff kann von einer ungünstigen Ereignisfolge oder besonders schädlichen Treffern härter betroffen sein als eine objektiv schwächere Konstruktion."
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Echtzeitdruck beim Bauen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer räumliche Entscheidungen lieber sorgfältig prüft oder unter Zeitdruck blockiert, kann die zentrale Bauphase als Stress statt als reizvolle Hektik erleben."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Konstruktionsfehler können kaskadieren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine schwache Verbindung oder fehlende Absicherung kann dazu führen, dass mehrere Bauteile auf einmal verloren gehen und der Rest des Flugs deutlich schwieriger wird."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Spektakuläre Schäden sind nicht gleichmäßig verteilt",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die komischen Höhepunkte des Spiels beruhen oft auf plötzlichen Verlusten; wer solche Ausschläge persönlich oder als unfair empfindet, erlebt die Flugphase eher frustrierend."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrung verbessert Baugeschwindigkeit und Gefahreneinschätzung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Geübte Spieler erkennen wertvolle Teile und robuste Strukturen schneller, wodurch Neulinge trotz des Zufalls deutlich ins Hintertreffen geraten können."
+    }
+  ]
+}

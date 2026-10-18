@@ -1,0 +1,342 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne: Botin & Bürgermeister",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um Bürgermeister, Botinnen und weitere Wertungsanreize, die das bekannte Legen von Landschaftsplättchen und taktische Besetzen von Gebieten verändern. Bürgermeister gewinnen ihre Stärke erst durch Wappen in einer Stadt, während Botinnen zusätzliche Wertungen und Entscheidungen rund um abgeschlossene Projekte eröffnen. Das Spielgefühl bleibt zugänglich und räumlich-taktisch, wird aber konfrontativer und stärker von Timing sowie Figurenwahl geprägt.",
+    "core_hook": "Spezialisierte Figuren machen die Kontrolle und Fertigstellung von Städten situativer, weil ihre Stärke von der konkreten Struktur des umkämpften Gebiets abhängt.",
+    "player_mindset": "Wo bringt mir das gezogene Plättchen den grössten Nutzen, welche Figur passt zu diesem Gebiet, und kann ich eine gegnerische Mehrheit noch kippen oder eine günstige Wertung auslösen?",
+    "one_paragraph_summary": "Botin & Bürgermeister erweitert das vertraute Carcassonne-Gerüst, ohne dessen Kern zu ersetzen: Plättchen werden passend angelegt, Figuren eingesetzt und Gebiete gemeinsam aufgebaut, um Mehrheiten und Wertungen zu sichern. Die neuen Rollen erhöhen die Bedeutung des jeweiligen Gebietstyps und des richtigen Einsatzzeitpunkts. Besonders Bürgermeister fördern den Kampf um wertvolle Städte, während Botinnen abgeschlossene Strukturen mit zusätzlichen Wertungsentscheidungen verknüpfen. Dadurch entstehen mehr taktische Abzweigungen und stärkere Anreize, gegnerische Vorhaben zu beobachten, ohne dass Carcassonne zu einem grundsätzlich anderen Spiel wird."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht und legt Landschaftsplättchen, erweitert Strassen, Städte und andere Gebiete und entscheidet, ob und mit welcher verfügbaren Figur man Ansprüche anmeldet. Die Erweiterung verlangt dabei häufiger eine Wahl zwischen normalen Gefolgsleuten und spezialisierten Figuren, deren Nutzen vom Gebiet und dessen weiterer Entwicklung abhängt. Man versucht, Projekte effizient abzuschliessen, Mehrheiten zu sichern und gegnerische Gebiete durch geschicktes Anbauen zu teilen oder zu übernehmen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Situatives Landschaftslegen",
+        "explanation": "Jedes gezogene Plättchen muss räumlich passend und möglichst gewinnbringend eingesetzt werden; neue Figuren verändern, welche Anschlüsse und Gebiete besonders attraktiv sind."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Spezialisierte Figurenwahl",
+        "explanation": "Die Stärke einer Figur hängt stärker vom konkreten Gebiet ab, sodass man nach jedem Zug neu zwischen unmittelbarem Nutzen, Mehrheitsdruck und späterem Wertungspotenzial abwägt."
+      },
+      {
+        "type": "interaction",
+        "label": "Verschärfter Mehrheitskampf",
+        "explanation": "Vor allem wertvolle Städte werden zu umkämpften Gemeinschaftsprojekten, in die sich andere Spieler einklinken oder deren Mehrheiten sie verändern können."
+      },
+      {
+        "type": "timing",
+        "label": "Abschluss und Wertung im richtigen Moment",
+        "explanation": "Das Fertigstellen eines Gebiets kann Figuren zurückbringen, Punkte sichern und zusätzliche Effekte auslösen; deshalb ist der Zeitpunkt oft ebenso wichtig wie die reine Grösse."
+      }
+    ],
+    "distinctive_traits": [
+      "Bürgermeister besitzen keine pauschale Stärke, sondern werden durch Wappen in ihrer Stadt mächtiger, wodurch Stadtwert und Mehrheitsmacht enger miteinander verknüpft sind.",
+      "Botinnen belohnen das Abschliessen bestimmter Projekte mit zusätzlichen Wertungsoptionen und machen kleine Fertigstellungen taktisch interessanter.",
+      "Die Erweiterung erhöht die Zahl sinnvoller Figurenentscheidungen, ohne das grundlegende Ziehen-und-Legen von Carcassonne zu verdrängen.",
+      "Gemeinsam gebaute Gebiete werden politischer, weil spezialisierte Figuren bestehende Kräfteverhältnisse anders bewerten als normale Gefolgsleute."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Landschaft ist gemeinsam, und fast jedes Anlegen kann Anschlüsse öffnen, blockieren, Gebiete abschliessen oder Mehrheiten verändern. Die spezialisierten Figuren erhöhen besonders in Städten den Druck, gegnerische Ansprüche genau zu verfolgen.",
+    "tension": "Spannung entsteht aus offenen Gebieten, knappen Figurenreserven und der Frage, ob passende Plättchen rechtzeitig erscheinen. Umkämpfte Städte können bis zu ihrem Abschluss unsicher bleiben.",
+    "confrontation": "Konflikt erfolgt überwiegend räumlich und über Mehrheiten statt durch direkte Zerstörung. Das Eindringen in ein fremdes Projekt oder das Verhindern eines günstigen Anschlusses kann dennoch deutlich konfrontativ wirken.",
+    "planning_vs_reacting": "Langfristige Absichten sind möglich, werden aber durch zufällige Plättchen und gegnerische Anschlüsse laufend verändert. Die Erweiterung belohnt vor allem das Erkennen, welche Spezialfigur in der aktuellen Lage den grössten Hebel besitzt.",
+    "uncertainty_and_luck": "Der Plättchenzug bestimmt die unmittelbar verfügbaren Formen und kann Fertigstellungen beschleunigen oder verzögern. Gute Platzierung, flexible Projekte und das Beobachten verbleibender Anschlussmöglichkeiten begrenzen den Zufall, beseitigen ihn aber nicht.",
+    "communication": "Verbale Absprachen sind nicht erforderlich; die wesentliche Kommunikation geschieht über Plättchenplatzierung und Figuren. Tischgespräche können Drohungen oder informelle Kooperation begleiten, sind aber kein tragender Mechanismus.",
+    "downtime_and_parallel_play": "Züge bleiben meist kompakt, und fremde Platzierungen sind relevant, weil sie die gemeinsame Karte verändern. Vollständiges Vorausplanen ist nur begrenzt möglich, da das eigene Plättchen und die aktuelle Lage entscheidend sind.",
+    "humor": "Humor ist kein systematischer Schwerpunkt. Gelegentliche Schadenfreude über misslungene Anschlüsse oder überraschend gekippte Mehrheiten hängt vor allem von der Gruppe ab.",
+    "emotional_intensity": "Umkämpfte Grossprojekte, knappe Abschlüsse und unerwartete Mehrheitswechsel erzeugen spürbare Freude oder Frustration. Die Intensität bleibt meist unterhalb offen aggressiver Konfliktspiele.",
+    "theme": "Die mittelalterliche Landschaft gibt den Mechanismen verständliche Begriffe und räumliche Logik. Die Rollen der Bürgermeister und Botinnen sind mechanisch unterscheidbar, bilden ihre thematischen Tätigkeiten aber nur vereinfacht ab.",
+    "player_agency": "Obwohl der Plättchenzug Optionen vorgibt, bleiben Platzierung, Figurenwahl, Mehrheitsstrategie und Risikoverteilung bedeutsam. Erfahrene Spieler können ungünstige Ziehungen oft produktiv umnutzen.",
+    "mistakes_and_recovery": "Eine falsch gebundene Spezialfigur oder ein schlecht geöffneter Anschluss kann lange nachwirken. Einzelne taktische Chancen und gegnerische Eingriffe ermöglichen Erholung, doch verlorene Grosswertungen lassen sich nicht immer kompensieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "majority_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "racing"
+    ],
+    "description": "Alle bauen an derselben Landschaft und beeinflussen damit fortlaufend die Projekte der anderen. Man kann Anschlüsse erschweren, Gebiete vorzeitig schliessen, sich über getrennte Zugänge in bestehende Projekte einbringen und Mehrheiten mit passenden Figuren verändern. Die Erweiterung verstärkt diese Dynamik insbesondere bei Städten, deren Wappen zugleich Wert und Bürgermeisterstärke beeinflussen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "timing",
+      "risk_management",
+      "threat_assessment",
+      "resource_management",
+      "opportunism",
+      "prioritization"
+    ],
+    "description": "Die zentrale Entscheidung bleibt, wo ein gezogenes Plättchen den besten unmittelbaren und zukünftigen Nutzen erzeugt. Hinzu kommt die Frage, ob eine normale oder spezialisierte Figur eingesetzt werden soll, wie lange sie voraussichtlich gebunden bleibt und ob ein umkämpftes Gebiet den Einsatz rechtfertigt.",
+    "interesting_dilemmas": "Ein wertvolles Stadtprojekt kann viele Punkte versprechen, bindet aber Figuren und lädt Gegner zum Einstieg ein. Kleine Abschlüsse bringen Figuren schneller zurück und können Zusatzwertungen auslösen, während ein Bürgermeister in einer wappenreichen Stadt mächtig, in einer wappenarmen Stadt jedoch ineffizient sein kann.",
+    "mistake_impact": "high",
+    "mistake_description": "Ungünstige Plättchenorientierung, zu frühes Figurenbinden oder eine falsch eingeschätzte Mehrheit können über viele Züge Ressourcen blockieren und grosse Wertungen kosten. Fehler sind nicht automatisch endgültig, aber auf der gemeinsamen Karte oft schwer rückgängig zu machen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge der Landschaftsplättchen ist unbekannt, und gegnerische Züge verändern die Karte vor dem eigenen nächsten Zug. Man kann Wahrscheinlichkeiten und noch verfügbare Formen berücksichtigen, aber weder den passenden Abschluss noch eine ungestörte Mehrheit garantieren.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Besiedlung einer mittelalterlichen Landschaft mit Städten, Strassen und spezialisierten Amtsträgern",
+    "integration_level": "supported",
+    "description": "Das gemeinsame Entstehen einer Landschaft und das Besetzen ihrer Gebiete sind thematisch leicht nachvollziehbar. Bürgermeister passen als einflussreiche Stadtfiguren und Botinnen als Auslöser zusätzlicher Nachrichten- beziehungsweise Wertungseffekte grundsätzlich zum Rahmen, bleiben jedoch vor allem funktionale Spielfiguren.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "analytical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Gebiete wachsen, wo neue Zugänge entstehen, welche Figuren gebunden sind und ob sich Mehrheiten verschieben. Da jeder Zug die gemeinsame Karte verändert, ist Beobachtung sinnvoller als vollständiges Vorausplanen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "rivalry",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "triumph",
+      "regret",
+      "schadenfreude",
+      "surprise"
+    ],
+    "description": "Befriedigung entsteht durch passgenaue Plättchen, effizient zurückgewonnene Figuren und gewonnene Mehrheiten. Offene Grossprojekte erzeugen Erwartung und Rivalität; ein blockierter Abschluss oder eine überraschend verlorene Stadt kann dagegen deutlich frustrieren."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Komische Momente entstehen höchstens beiläufig durch unpassende Ziehungen, dreiste Einstiege in fremde Projekte oder Schadenfreude über gescheiterte Pläne. Die Erweiterung selbst ist nicht auf Humor ausgerichtet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Der Konflikt ist indirekt, aber dauerhaft: Spieler konkurrieren um Raum, Abschlüsse und Mehrheiten. Bürgermeister können den Kampf um wappenreiche Städte verschärfen, während gezielte Plättchenplatzierungen gegnerische Projekte verteuern oder verzögern.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Das bekannte Muster aus Ziehen, Anlegen und optionalem Figureneinsatz bleibt klar und zügig. Zusätzliche Figuren und Wertungsoptionen verlängern einzelne Abwägungen, fügen sich aber in den bestehenden Zugablauf ein.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist meist gering, und gegnerische Züge verdienen Aufmerksamkeit, weil sie die gemeinsame Landschaft verändern. Bei stark verzweigten Karten oder mehreren möglichen Spezialfiguren können Grübler einzelne Züge merklich ausdehnen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die neuen Rollen sind konzeptionell überschaubar, doch ihre effiziente Nutzung verlangt Erfahrung mit Mehrheiten, Anschlusswahrscheinlichkeiten und dem Wert gebundener Figuren.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Züge eröffnen Projekte und bestimmen, wo spezialisierte Figuren sinnvoll gebunden werden können. Entscheidungen sind noch flexibel, können aber die spätere Kartenstruktur stark prägen.",
+    "midgame": "Mehrere Gebiete wachsen gleichzeitig, Figuren werden knapp und die ersten umkämpften Städte oder Zusatzwertungen machen Mehrheitsverhältnisse sichtbar. Taktische Einstiege und gezielte Abschlüsse gewinnen an Bedeutung.",
+    "endgame": "Verbleibende Plättchenformen und offene Projekte werden zunehmend kalkulierbar. Spieler versuchen, Figuren zurückzugewinnen, letzte Wertungen auszulösen oder unfertige gegnerische Vorhaben zu begrenzen; die Schlusswertung kann offene Mehrheiten noch stark gewichten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die zufällige Plättchenfolge und die gemeinsam entstehende Landschaft erzeugen jedes Mal andere räumliche Probleme. Die spezialisierten Figuren erweitern die taktischen Linien, während unterschiedliche Bereitschaft zu Blockaden und Mehrheitskämpfen den Charakter einer Partie verändert."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von gezogenen Landschaftsplättchen",
+      "why_it_may_bother_some_players": "Ein dringend benötigter Anschluss kann lange ausbleiben, während ein Gegner zufällig die passende Form erhält. Wer vollständige Planbarkeit erwartet, kann dies als unfair empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Eingriffe in gemeinsam gebaute Gebiete",
+      "why_it_may_bother_some_players": "Das Übernehmen einer Mehrheit oder Blockieren eines Abschlusses kann sich persönlich anfühlen, obwohl es aus der gemeinsamen Karte entsteht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr Optionen durch spezialisierte Figuren",
+      "why_it_may_bother_some_players": "Die Kombination aus vielen legalen Plättchenpositionen, Mehrheitsberechnung und Figurenwahl kann bei gründlichen Spielern längere Denkpausen erzeugen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristig gebundene oder ineffizient eingesetzte Figuren",
+      "why_it_may_bother_some_players": "Eine Spezialfigur im falschen Gebiet kann über längere Zeit fehlen und lässt sich häufig erst durch einen schwer erreichbaren Abschluss zurückholen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Zusätzliche Komplexität innerhalb eines modularen Erweiterungssystems",
+      "why_it_may_bother_some_players": "In Kombination mit vielen weiteren Carcassonne-Modulen können die Rollen und Zusatzwertungen an Klarheit verlieren oder einzelne Effekte weniger gezielt zur Geltung kommen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das räumliche Taktieren und die gemeinsame Karte von Carcassonne um stärker spezialisierte Figurenentscheidungen erweitern möchten",
+      "gerne beobachten, wie sich gegnerische Mehrheiten und offene Anschlüsse entwickeln",
+      "Freude an taktischer Improvisation mit zufällig verfügbaren Plättchen haben",
+      "indirekten Konflikt über Blockaden, Mehrheiten und Timing mögen",
+      "überschaubare Regeln mit wachsender strategischer Tiefe bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "zufällige Plättchenverfügbarkeit als starken Kontrollverlust empfinden",
+      "Eingriffe in eigene Projekte oder verlorene Mehrheiten frustrierend finden",
+      "Carcassonne bewusst möglichst schlank und ohne zusätzliche Figurenrollen spielen möchten",
+      "bei räumlichen Spielen keine wechselnden Sonderfähigkeiten berücksichtigen wollen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "spatial",
+      "reactive",
+      "opportunistic",
+      "competitive",
+      "high_agency",
+      "highly_variable",
+      "methodical"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying",
+      "spatial_majority_competition",
+      "shared_map_pressure",
+      "opportunistic_area_building",
+      "high_interaction_family_strategy"
+    ],
+    "primary_experience_family": "Taktisches Plättchenlegen mit räumlichem Mehrheitskampf",
+    "secondary_experience_families": [
+      "Gemeinsamer Landschaftsaufbau",
+      "Situatives Figurenmanagement",
+      "Indirekter Gebietskonflikt"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Botin & Bürgermeister erweitert Carcassonne um spezialisierte Figuren und zusätzliche Wertungsanreize. Weiterhin legt man zufällig gezogene Landschaftsplättchen an eine gemeinsame Karte, besetzt Gebiete und versucht, Projekte effizient abzuschliessen oder Mehrheiten zu gewinnen. Bürgermeister beziehen ihre Stärke aus den Wappen einer Stadt und verschärfen dadurch den Kampf um besonders wertvolle Stadtprojekte; Botinnen machen bestimmte Abschlüsse durch zusätzliche Wertungsentscheidungen attraktiver. Das Erlebnis ist hoch interaktiv, räumlich und überwiegend taktisch: Langfristige Absichten helfen, müssen aber ständig an Plättchenzug und gegnerische Eingriffe angepasst werden. Zufall ist spürbar, während gute Platzierung und flexible Figurenverwaltung viel Kontrolle erhalten. Geeignet ist die Erweiterung besonders für Spieler, die Carcassonnes gemeinsame Karte, indirekten Konflikt und opportunistische Mehrheitswechsel mögen.",
+    "preference_match_signals": [
+      "mag taktisches Plättchenlegen",
+      "mag räumliche Mehrheitskämpfe",
+      "mag direkte Auswirkungen gegnerischer Züge",
+      "mag taktische Anpassung",
+      "mag situative Figurenfähigkeiten",
+      "mag indirekten Konflikt",
+      "mag variable Kartenverläufe"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Ziehzufall",
+      "mag keine Eingriffe in eigene Projekte",
+      "möchte langfristige Pläne zuverlässig ausführen",
+      "bevorzugt sehr schlanke Erweiterungen ohne neue Rollen",
+      "mag keine Mehrheitskonflikte"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "spatial",
+      "majority_competition",
+      "blocking",
+      "shared_board",
+      "tactical",
+      "reactive",
+      "specialized_workers",
+      "city_control",
+      "random_draw",
+      "high_interaction",
+      "timing"
+    ],
+    "embedding_text": "Carcassonne: Botin & Bürgermeister ist eine Erweiterung für taktisches Plättchenlegen auf einer gemeinsamen mittelalterlichen Landschaft. Spieler ziehen Landschaftsplättchen, legen sie passend an und setzen normale oder spezialisierte Figuren ein, um Städte, Strassen und andere Gebiete zu werten. Der zentrale Reiz liegt in der situationsabhängigen Figurenwahl: Bürgermeister werden durch Wappen in ihrer Stadt stärker und machen wertvolle Städte zugleich zu besonders umkämpften Mehrheitsprojekten. Botinnen verknüpfen abgeschlossene Strukturen mit zusätzlichen Wertungsentscheidungen, sodass auch kleinere Fertigstellungen taktisch reizvoll bleiben. Die Interaktion ist hoch, aber überwiegend indirekt. Gegner öffnen oder blockieren Anschlüsse, schliessen Gebiete zu ungünstigen Zeitpunkten und dringen über getrennte Zugänge in bestehende Projekte ein. Planung ist möglich, doch zufällige Plättchen und die ständig veränderte Karte verlangen starke taktische Anpassung. Der Zufall beeinflusst verfügbare Formen und Abschlusschancen, während räumliches Geschick, Timing und flexible Figurenverwaltung erhebliche Kontrolle geben. Kommunikation ist nebensächlich; zwischen den Zügen beobachtet man Mehrheiten, offene Anschlüsse und gebundene Figuren. Das Thema unterstützt die Mechanismen, erzeugt aber nur ein schwaches Rollengefühl. Typische Emotionen sind Spannung, Befriedigung, Rivalität, Schadenfreude und Frustration über blockierte Projekte. Reibung entsteht durch Ziehglück, langfristig gebundene Figuren, Mehrheitsverluste und zusätzliche Abwägungen. Die Erweiterung passt zu Spielern, die interaktives Carcassonne, räumlichen Konflikt und opportunistische Entscheidungen mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Der Titel mit BGG-ID 458641 ist eine neuere beziehungsweise editionsspezifische Erweiterung; einzelne Detailregeln und die genaue Bandbreite der enthaltenen Module können je nach veröffentlichter Fassung abweichen.",
+      "Die Bewertung der Botinnen-Effekte ist vorsichtiger als die des Bürgermeister-Mechanismus, da editionsspezifische Regeltexte nicht verifiziert wurden.",
+      "Die Einordnung bezieht sich auf die Erweiterung zusammen mit dem erforderlichen Carcassonne-Grundsystem, da sie kein eigenständig spielbares Erlebnis darstellt."
+    ]
+  }
+}

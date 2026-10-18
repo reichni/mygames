@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Tikal",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man erkundet schrittweise einen Dschungel, legt neue Landschaften aus und verteilt Aktionspunkte auf Bewegung, Ausgrabungen, Schatzsuche und Lagerbau. Der Kernreiz liegt darin, Expeditionen effizient zu positionieren und bei den wiederkehrenden Wertungen Mehrheiten an Tempeln zu sichern. Das Spiel wirkt strategisch, räumlich und konkurrenzbetont, kann durch offene Aktionsmöglichkeiten aber auch grübellastig werden.",
+    "core_hook": "Ein frei einteilbares Aktionspunkte-Budget verbindet Dschungelerkundung, Logistik und wechselnde Tempelmehrheiten zu einem offenen räumlichen Konkurrenzkampf.",
+    "player_mindset": "Wie nutze ich meine begrenzten Aktionspunkte so, dass ich jetzt Mehrheiten sichere, meine Wege für spätere Züge verbessere und den anderen keine günstigen Vorlagen liefere?",
+    "one_paragraph_summary": "Tikal ist ein räumliches Mehrheiten- und Optimierungsspiel, in dem der Dschungel erst während der Partie entsteht. Neue Plättchen verändern Wege, Kosten und erreichbare Ziele; anschließend lässt sich ein großes Aktionspunkte-Budget flexibel auf zahlreiche kleine Aktionen verteilen. Dadurch entstehen langfristige Fragen zu Lagern, Expeditionen und Tempelpositionen ebenso wie taktische Reaktionen auf neu entdeckte Orte und gegnerische Vorstöße. Direkte Zerstörung gibt es kaum, doch Mehrheiten werden offen umkämpft, Schätze konkurrierend gesammelt und wertvolle Positionen besetzt. Die Kombination aus hoher Entscheidungsfreiheit und vollständiger Zugabwicklung kann intensive Planung, aber auch merkliche Wartezeiten erzeugen."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht und platziert Dschungelplättchen, bewegt Expeditionsteilnehmer durch ein zunehmend verzweigtes Wegenetz, gräbt Tempel auf höhere Werte aus, sammelt und tauscht Schatzplättchen, errichtet Lager und sichert bei Wertungen Mehrheiten an Tempeln. Jeder Zug besteht aus einem flexibel verteilbaren Aktionspunkte-Budget, sodass Reichweite, Tempo, Positionierung und unmittelbarer Wertungsgewinn ständig gegeneinander abgewogen werden.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Logistik im wachsenden Dschungel",
+        "explanation": "Die Platzierung neuer Plättchen und die Kosten der Wege bestimmen, welche Gebiete zugänglich werden und wie effizient Expeditionen zwischen Tempeln, Schätzen und Lagern verkehren können."
+      },
+      {
+        "type": "optimization",
+        "label": "Freie Aktionspunkte-Optimierung",
+        "explanation": "Ein Zug lässt sich in viele kleine Aktionen zerlegen; reizvoll ist die Suche nach einer Reihenfolge, die aus dem verfügbaren Budget möglichst viel Position, Einfluss und Wertung herausholt."
+      },
+      {
+        "type": "interaction",
+        "label": "Offener Kampf um Tempelmehrheiten",
+        "explanation": "Da nur die stärkste Präsenz an einem Tempel punktet, muss man gegnerische Figurenverteilungen beobachten und Mehrheiten rechtzeitig verstärken, angreifen oder aufgeben."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Aufbau eines logistischen Netzes",
+        "explanation": "Lager, Figurenverteilung und kontrollierte Tempel schaffen eine langfristige Infrastruktur, deren Nutzen sich über mehrere Wertungen entfaltet."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf neue Landschaften",
+        "explanation": "Gezogene Plättchen und gegnerische Züge verändern erreichbare Ziele, sodass langfristige Pläne regelmäßig an neue Chancen und Bedrohungen angepasst werden müssen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das frei verteilbare Aktionspunkte-System erlaubt ungewöhnlich viele Kombinationen aus Bewegung, Ausgrabung, Schatzsuche und Infrastruktur innerhalb eines einzigen Zuges.",
+      "Der Spielplan wird erst während der Partie aufgebaut, wodurch Plättchenorientierung und Wegkosten selbst zu strategischen Werkzeugen werden.",
+      "Tempel liefern nur bei eigener Mehrheit Punkte, sodass dieselben Orte mehrfach zwischen langfristiger Investition und kurzfristigem Mehrheitenkampf wechseln.",
+      "Eigene Wertungszüge geben Kontrolle über den Zeitpunkt, verlangen aber zugleich eine vollständige Optimierung des eigenen Zuges unter Wertungsdruck.",
+      "Lager verkürzen Wege dauerhaft und machen Logistik nicht nur zu einer Kostenfrage, sondern zu einem zentralen Teil der Gebietskontrolle."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 7,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die eigene Wertung hängt stark von offenen Mehrheiten an gemeinsam genutzten Tempeln ab. Figuren, Lager, Plättchenplatzierung und Schatzentnahme verändern die Optionen der anderen, auch wenn gegnerische Figuren nicht direkt vernichtet werden.",
+    "tension": "Spannung entsteht durch knappe Mehrheiten, hohe Bewegungskosten und die Frage, ob eine Position bis zur nächsten Wertung hält. Besonders Wertungszüge bündeln den Druck, weil Positionierung und Punkteausbeute gleichzeitig optimiert werden müssen.",
+    "confrontation": "Der Konflikt ist deutlich, aber überwiegend positional: Man überbietet Präsenz, besetzt günstige Orte und konkurriert um Schätze. Das Spiel setzt eher auf Verdrängungsdruck und Mehrheiten als auf direkte Angriffe.",
+    "planning_vs_reacting": "Lagerstandorte, Figurenverteilung und Investitionen in Tempel belohnen langfristige Planung. Neue Plättchen, veränderte Mehrheiten und gegnerische Wertungsentscheidungen erzwingen zugleich häufig taktische Kurskorrekturen.",
+    "uncertainty_and_luck": "Das Ziehen von Landschaftsplättchen und verdeckten Schätzen erzeugt Zufall, doch die meisten Entscheidungen und Mehrheiten sind offen sichtbar. Zufall schafft vor allem wechselnde Gelegenheiten; er ersetzt selten die Notwendigkeit effizienter Planung.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Absprachen oder Kommentare können vorkommen, aber die entscheidende Interaktion erfolgt über Positionen und Aktionsentscheidungen auf dem Plan.",
+    "downtime_and_parallel_play": "Während fremder Züge sollte man Mehrheiten und neue Wege beobachten, doch konkrete Vorausplanung ist begrenzt, weil sich der Plan stark verändern kann. Die vielen frei kombinierbaren Aktionen eines Zuges können zu langen Denkpausen führen.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik; gelegentliche Schadenfreude über knapp verlorene Mehrheiten ist gruppenabhängig und nicht zentral.",
+    "emotional_intensity": "Knappe Mehrheiten, überraschende Plättchen und große Wertungszüge erzeugen Druck, Triumph und Frustration. Die Intensität bleibt meist analytisch statt dramatisch-chaotisch.",
+    "theme": "Erkundung, mühsame Bewegung, Ausgrabungen und Lagerbau passen nachvollziehbar zum Expeditionsmotiv. Dennoch werden viele Entscheidungen primär als Aktionspunkte- und Mehrheitenoptimierung wahrgenommen.",
+    "player_agency": "Die flexible Verwendung der Aktionspunkte und die offene Lage geben Spielern viel Kontrolle. Zufällige Entdeckungen setzen Rahmenbedingungen, aber effiziente Positionierung und Timing bestimmen den Erfolg wesentlich.",
+    "mistakes_and_recovery": "Schlecht platzierte Lager, ineffiziente Wege oder verlorene Tempelinvestitionen können über mehrere Wertungen nachwirken. Eine taktische Neuorientierung ist möglich, doch große Rückstände lassen sich ohne Fehler der Führenden nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "majority_competition",
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf den gemeinsamen Plan. Spieler verstärken oder brechen Tempelmehrheiten, nehmen begrenzte Schätze, beeinflussen durch Plättchenorientierung die Wegestruktur und besetzen wertvolle Lagerplätze. Weil jede gegnerische Figur die Kosten einer Mehrheit verändern kann, ist die Beobachtung der anderen zentral. Der Konflikt bleibt meist berechenbar und räumlich, nicht destruktiv.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "resource_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug verlangt die Aufteilung eines festen Aktionspunkte-Budgets auf viele mögliche Einzelschritte. Man entscheidet nicht nur, welches Ziel wichtig ist, sondern auch, in welcher Reihenfolge Figuren bewegt, Tempel ausgegraben, Schätze geborgen und Lager errichtet werden. Wegkosten und Mehrheiten machen kleine Effizienzunterschiede langfristig relevant.",
+    "interesting_dilemmas": "Soll man einen umkämpften Tempel teuer verstärken oder die Figuren für mehrere kleinere Mehrheiten verteilen? Ist ein Lager jetzt die verlorenen Aktionspunkte wert, um später Wege zu verkürzen? Nutzt man ein neues Plättchen selbst optimal oder richtet man es so aus, dass Gegner schlechtere Zugänge erhalten? Bei Wertungen konkurriert unmittelbare Punkteausbeute mit dem Aufbau besserer Positionen für die Zukunft.",
+    "mistake_impact": "high",
+    "mistake_description": "Ineffiziente Bewegungen verbrauchen dauerhaft Tempo, während schlecht gewählte Lager und überinvestierte Tempel mehrere spätere Züge belasten können. Da bereits gewertete Mehrheiten nicht rückwirkend korrigiert werden, sind manche Verluste dauerhaft.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge der Landschaftsplättchen bestimmt, wann bestimmte Tempel, Schätze, Vulkane und Lagerplätze verfügbar werden. Schatzwerte bleiben bis zur Bergung verborgen, und gegnerische Züge können Mehrheiten oder Wege kurzfristig verändern. Der aktuelle Zustand ist ansonsten weitgehend offen und berechenbar.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Archäologische Expeditionen erkunden den Dschungel von Tikal, legen Tempelanlagen frei, bergen Schätze und errichten Lager.",
+    "integration_level": "supported",
+    "description": "Hohe Bewegungskosten vermitteln schwieriges Gelände, Ausgrabungen steigern den Wert von Tempeln und Lager verbessern die logistische Reichweite. Der wachsende Plan erzeugt ein glaubwürdiges Gefühl der Erkundung. Die abstrakte Mehrheitenwertung und das präzise Aktionspunkte-Kalkül bleiben jedoch deutlich als spielmechanische Ebene sichtbar.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "strategic",
+      "competitive",
+      "focused",
+      "methodical",
+      "tense"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Tempelmehrheiten kippen, wie neue Plättchen die Wege verändern und wo gegnerische Lager oder Expeditionen entstehen. Gleichzeitig versucht man, den nächsten Zug vorzubereiten; vollständige Planung ist jedoch oft erst nach Abschluss der fremden Züge sinnvoll.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "pressure",
+      "cleverness",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "triumph",
+      "frustration",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Befriedigend sind besonders effiziente Aktionsketten, gut platzierte Lager und Mehrheiten, die mit genau ausreichendem Einsatz gehalten werden. Frust entsteht, wenn ein Gegner eine teure Position knapp überbietet oder ein eigener Plan durch ein neues Plättchen an Wert verliert. Das emotionale Profil ist kompetitiv und angespannt, aber überwiegend kontrolliert."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Humor entsteht höchstens aus Tischkommentaren oder der Schadenfreude über knapp gekippte Mehrheiten. Das System selbst ist ernst und analytisch ausgerichtet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "resource_denial",
+      "majority_fighting",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt entsteht vor allem durch das offene Ringen um Tempelmehrheiten und begrenzte Schätze. Spieler können gegnerische Investitionen entwerten, indem sie eine Mehrheit übernehmen, und durch Plättchen- oder Lagerplatzierung räumlichen Druck ausüben. Figuren werden nicht bekämpft oder entfernt, weshalb der Konflikt hart, aber indirekt bleibt.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Ein Zug kann sich wie ein kleines Optimierungsrätsel entfalten: Plättchen platzieren, Aktionspunkte durchrechnen und anschließend eine längere Folge einzelner Aktionen ausführen. Das erzeugt befriedigende Zugbögen, unterbricht aber den Gesamtfluss, wenn Spieler erst am Zug mit der Planung beginnen.",
+    "turn_structure_feeling": "stop_and_go",
+    "downtime_description": "Die vollständige Abwicklung eines großen Aktionspunkte-Budgets durch jeweils eine Person kann merkliche Wartezeit erzeugen. Beobachtung bleibt wichtig, doch weil gegnerische Aktionen den Plan verändern, lässt sich der eigene Zug nur eingeschränkt parallel fertig planen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundaktionen sind klar strukturiert, doch ihre freie Kombination, räumliche Kosten und langfristigen Folgen schaffen erhebliche Meisterschaftstiefe. Gute Züge erfordern weniger Regelwissen als präzise Effizienz- und Mehrheitenberechnung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Wege, erste Tempel und mögliche Lagerachsen erschlossen. Entscheidungen wirken noch infrastrukturell, können aber die späteren Bewegungskosten stark prägen.",
+    "midgame": "Das Netz verdichtet sich, mehrere Tempel werden gleichzeitig relevant und Mehrheiten wechseln häufiger. Lager und Figurenverteilung zeigen nun, welche langfristigen Pläne tragfähig sind.",
+    "endgame": "Die letzten Entdeckungen und Wertungen führen zu konzentrierten Kämpfen um hoch entwickelte Tempel. Aktionspunkte werden zunehmend auf unmittelbare Punkte statt auf langfristige Infrastruktur verwendet.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die wechselnde Reihenfolge und Platzierung der Dschungelplättchen erzeugt jedes Mal andere Wege, Engstellen und Zielkonstellationen. Strategische Vielfalt entsteht aus Lagerbau, Tempelfokus, breiter oder konzentrierter Figurenverteilung und Schatzsammlung. Das Grundgerüst bleibt konstant, doch der gemeinsam aufgebaute Plan verändert die räumlichen Probleme deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr offenes Aktionspunkte-Budget",
+      "why_it_may_bother_some_players": "Viele kombinierbare Aktionen und räumliche Folgewirkungen laden dazu ein, zahlreiche Zugvarianten vollständig durchzurechnen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange, vollständig sequenzielle Einzelzüge",
+      "why_it_may_bother_some_players": "Wenn andere lange optimieren und anschließend viele Einzelschritte ausführen, bleibt trotz relevanter Beobachtung wenig aktive Beteiligung.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen ineffizienter Positionierung",
+      "why_it_may_bother_some_players": "Schlecht platzierte Lager, teure Bewegungen oder verlorene Tempelinvestitionen können über mehrere Wertungen nachwirken und sind nur schwer zu korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmöglichkeiten nach strukturellem Rückstand",
+      "why_it_may_bother_some_players": "Wer bei Infrastruktur und Figurenpositionen zurückliegt, muss oft mehr Aktionspunkte investieren, um dieselben Mehrheiten anzugreifen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Zufällige Plättchenreihenfolge bei hoher strategischer Investition",
+      "why_it_may_bother_some_players": "Neue Landschaften können unterschiedlich gut zur eigenen Position passen, was Spieler mit starkem Wunsch nach vollständig symmetrischer Planbarkeit stören kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Logistik und Wegkosten optimieren",
+      "offene Mehrheitenkämpfe ohne direkte Zerstörung mögen",
+      "Freude an frei kombinierbaren Aktionspunkten und effizienten Zugfolgen haben",
+      "langfristige Infrastruktur mit taktischer Anpassung verbinden möchten",
+      "gegnerische Positionen aufmerksam beobachten und auf knappe Mehrheiten reagieren",
+      "einen variabel entstehenden gemeinsamen Spielplan schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "während fremder Züge möglichst wenig warten möchten",
+      "bei vielen offenen Zugoptionen schnell unter Entscheidungsdruck geraten",
+      "verlorene Mehrheiten oder langfristig teure Fehler stark frustrierend finden",
+      "ein stark erzählerisches oder emotional immersives Expeditionserlebnis erwarten",
+      "vorwiegend simultanes oder kommunikatives Spielen bevorzugen",
+      "hohe Aufholchancen bis zum Schluss wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "spatial",
+      "optimization_heavy",
+      "methodical",
+      "confrontational",
+      "high_agency",
+      "reactive",
+      "high_downtime",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "spatial_majority_control",
+      "action_point_optimization",
+      "high_interaction_euro",
+      "tactical_exploration",
+      "positional_competition"
+    ],
+    "primary_experience_family": "Räumliches Mehrheiten- und Aktionspunkte-Optimierungsspiel",
+    "secondary_experience_families": [
+      "Modulares Erkundungsspiel",
+      "Positionaler Konflikt-Euro",
+      "Logistik- und Infrastrukturspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Tikal verbindet einen während der Partie entstehenden Dschungelplan mit einem frei verteilbaren Aktionspunkte-System. Spieler platzieren Landschaften, bewegen Expeditionen, graben Tempel aus, bergen Schätze und bauen Lager, um bei wiederkehrenden Wertungen Tempelmehrheiten zu kontrollieren. Die Interaktion ist hoch, aber überwiegend positional: Gegner werden nicht zerstört, können jedoch Mehrheiten kippen, Ressourcen wegnehmen und Wege ungünstig gestalten. Langfristige Infrastruktur und Figurenverteilung treffen auf taktische Anpassung an neue Plättchen und gegnerische Vorstöße. Zufall beeinflusst die verfügbaren Gelegenheiten, während die offene Lage und flexible Aktionen ein starkes Kontrollgefühl erhalten. Das Spiel passt besonders zu Spielern, die räumliche Optimierung, knappe Mehrheiten und anspruchsvolle Zugplanung mögen; lange Denkphasen, merkliche Downtime und schwer korrigierbare Fehler können stören.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag offene Mehrheitenkämpfe",
+      "mag hohe Spielerinteraktion",
+      "mag flexible Aktionspunkte",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag variable gemeinsame Spielpläne",
+      "mag hohe Entscheidungsfreiheit"
+    ],
+    "preference_mismatch_signals": [
+      "möchte wenig Downtime",
+      "mag keine Analyseparalyse",
+      "mag keine langfristig harten Fehler",
+      "möchte hohe Aufholchancen",
+      "sucht starke narrative Immersion",
+      "bevorzugt simultanes Spielen"
+    ],
+    "comparison_keywords": [
+      "action_points",
+      "spatial",
+      "majority_control",
+      "high_interaction",
+      "tile_placement",
+      "exploration",
+      "logistics",
+      "optimization",
+      "positional_conflict",
+      "tactical_adaptation",
+      "high_agency",
+      "analysis_paralysis"
+    ],
+    "embedding_text": "Tikal ist ein räumliches Mehrheiten- und Optimierungsspiel auf einem Dschungelplan, der erst während der Partie entsteht. Spieler ziehen und orientieren Landschaftsplättchen, bewegen Expeditionsteilnehmer über unterschiedlich teure Wege, graben Tempel aus, bergen Schätze und errichten Lager. Ein großes, frei verteilbares Aktionspunkte-Budget macht jeden Zug zu einem offenen Effizienzrätsel: Bewegung, Infrastruktur, unmittelbare Wertung und langfristige Positionierung konkurrieren um dieselben Punkte. Die zentrale Interaktion entsteht an Tempeln, denn nur die stärkste Präsenz punktet. Gegnerische Figuren können Investitionen entwerten, Mehrheiten knapp kippen und durch Plättchen- oder Lagerplatzierung räumlichen Druck erzeugen, ohne Figuren direkt zu vernichten. Langfristige Planung ist bei Lagern, Wegen und Figurenverteilung wichtig, doch neue Plättchen und gegnerische Vorstöße verlangen taktische Anpassung. Zufall bestimmt vor allem die Reihenfolge neuer Landschaften und verdeckte Schätze; die offene Spielsituation und flexible Aktionswahl vermitteln dennoch hohe Kontrolle. Das Expeditionsmotiv wird durch Erkundung, schwierige Bewegung und Ausgrabungen unterstützt, bleibt aber hinter dem sichtbaren Aktionspunkte-Kalkül zurück. Typische Emotionen sind Spannung, Befriedigung über effiziente Zugfolgen, Rivalität und Frust über knapp verlorene Mehrheiten. Die größte Reibung entsteht durch Analyseparalyse und Downtime, da einzelne Spieler viele Optionen durchrechnen und lange Aktionsfolgen ausführen. Fehler bei Infrastruktur und Positionierung können dauerhaft nachwirken, während Aufholmöglichkeiten begrenzt sind. Das Spiel passt zu Vorlieben für räumliche Logistik, offene Konkurrenz, hohe Entscheidungsfreiheit und methodische Planung."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen stark davon ab, ob mit der Standardregel oder der häufig bevorzugten Versteigerungsvariante für Plättchen gespielt wird und wie zügig die Gruppe plant.",
+      "Kingmaking- und Bash-the-Leader-Potenzial variieren mit der konkreten Spielsituation und der Bereitschaft der Gruppe, sichtbare Führende gezielt anzugreifen."
+    ]
+  }
+}

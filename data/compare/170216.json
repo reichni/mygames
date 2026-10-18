@@ -1,0 +1,138 @@
+{
+  "id": 170216,
+  "name": "Blood Rage",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2015,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "3-4, 5+",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 60,
+  "maxPlaytime": 90,
+  "complexity": 2.88,
+  "rating": 7.89,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 3,
+    "group_dependency": 5,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 7,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag Area Control und Mehrheitenkämpfe",
+    "mag Kartendrafting",
+    "mag Combo-Aufbau",
+    "mag taktische Anpassung",
+    "mag hohe Entscheidungskontrolle",
+    "mag verdeckte Kampfkarten statt Würfelkämpfen",
+    "mag thematisch eingebettete Konflikte"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "möchte ungestört einen eigenen Aufbau verfolgen",
+    "mag keine destruktiven Kämpfe",
+    "möchte geringe Vorteile durch Kartenkenntnis",
+    "mag keine langfristig wirksamen Fehler",
+    "möchte jederzeit gleichmäßig viele Aktionen ausführen",
+    "mag keine starken Wertungssprünge"
+  ],
+  "comparison_keywords": [
+    "area_control",
+    "card_drafting",
+    "high_interaction",
+    "direct_conflict",
+    "combo_building",
+    "deterministic_combat",
+    "hidden_combat_cards",
+    "asymmetric_development",
+    "resource_management",
+    "tactical",
+    "strategic",
+    "ragnarok",
+    "productive_losses",
+    "high_agency"
+  ],
+  "short_profile": {
+    "elevator_description": "In Blood Rage führt man einen asymmetrisch entwickelten Wikingerclan durch drei Zeitalter, draftet Karten, verbessert Einheiten und kämpft um Provinzen des untergehenden Midgard. Der Reiz liegt darin, aus Kartenkombinationen, Mehrheiten und bewusst gewählten Schlachten möglichst viel Ruhm zu gewinnen. Die Partie fühlt sich konfrontativ, taktisch und zunehmend explosiv an, wobei selbst Niederlagen Teil eines starken Plans sein können.",
+    "core_hook": "Schlachten und der unvermeidliche Weltuntergang werden zu planbaren Wertungswerkzeugen, sodass eine absichtlich verlorene Armee ebenso wertvoll sein kann wie ein militärischer Sieg.",
+    "player_mindset": "Welche Kartenkombination trägt meine Strategie, wo kann ich Mehrheiten erzwingen oder bluffen, und wann lohnt es sich mehr, eine Schlacht zu verlieren als sie zu gewinnen?"
+  },
+  "compact_summary": "Blood Rage ist ein kartengesteuertes Area-Control-Spiel, in dem Wikingerclans über drei Zeitalter Karten draften, Einheiten und Clanwerte verbessern, Provinzen plündern und Aufträge erfüllen. Der Kernreiz liegt in der Verbindung aus langfristigem Kombinationsaufbau und unmittelbarem Positionskampf: Karten können Siege, Aufträge oder sogar absichtliche Verluste besonders wertvoll machen. Die Interaktion ist sehr hoch, weil Provinzplätze, Plünderungsbelohnungen und Draftkarten knapp sind. Kämpfe verwenden keine Würfel; Unsicherheit entsteht durch verdeckte Kampfkarten, gegnerische Entscheidungen und wechselnde Kartenverteilungen. Ragnarök zerstört schrittweise Provinzen und lässt die Partie räumlich wie emotional eskalieren. Das Spiel passt besonders zu Spielern, die direkte Konfrontation, taktische Anpassung, Drafting und hohe Entscheidungskontrolle mögen und bereit sind, gegnerische Kombinationen aufmerksam zu lesen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Konkurrenz um Raum, Mehrheiten und Belohnungen mögen",
+      "gerne Karten draften und daraus langfristige Kombinationen entwickeln",
+      "strategische Planung mit häufigen taktischen Anpassungen verbinden möchten",
+      "verdeckte Kampfkarten und psychologisches Lesen spannender als Würfelkämpfe finden",
+      "ungewöhnliche Wertungslogiken mögen, bei denen auch Verluste produktiv sein können",
+      "während fremder Züge aufmerksam Positionen, Ressourcen und mögliche Angriffe beobachten",
+      "thematische Konfliktspiele mit klarer Eurogame-Optimierung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "direkte Angriffe und die Vernichtung eigener Einheiten frustrierend finden",
+      "möglichst ungestört einen persönlichen Aufbauplan verfolgen möchten",
+      "Kartendrafting mit deutlichem Wissensvorteil erfahrener Spieler nicht mögen",
+      "eine vollständig berechenbare Brettlage ohne verdeckte Kampfkarten bevorzugen",
+      "Fehler ohne längerfristige Folgen korrigieren können möchten",
+      "starke Wertungssprünge im letzten Zeitalter als unbefriedigend empfinden",
+      "bei verbrauchtem Aktionsbudget nicht auf das Ende einer Runde warten möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkter Kampf um Provinzen und Belohnungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eigene Figuren werden regelmäßig vernichtet, Pläne blockiert und wertvolle Plünderungen unmittelbar bestritten."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen eines schwachen Drafts oder Wutmanagements",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine unpassende Kartenbasis oder früh verbrauchte Wut kann den Handlungsspielraum eines ganzen Zeitalters und spätere Synergien deutlich einschränken."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Timing- und Kombinationsentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer alle Kampfkarten, Mehrheiten und möglichen Reaktionen berechnen möchte, kann den ansonsten knappen Zugrhythmus merklich verlangsamen."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Vorteil durch Kenntnis des Kartenpools",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Erfahrene Spieler erkennen starke Synergien und defensive Draftentscheidungen früher; Neulinge können Karten weitergeben, deren Bedeutung sie noch nicht einschätzen."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Einfluss auf entscheidende Mehrparteienkämpfe",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Späte Verstärkungen oder die Wahl eines Angriffsziels können mitentscheiden, welcher andere Clan eine wichtige Belohnung oder Wertung erhält."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Frühes Ausscheiden aus einem Zeitalter durch verbrauchte Wut",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer keine bezahlbaren Aktionen mehr ausführen kann, bleibt bis zum Ende des Zeitalters überwiegend Beobachter, während andere weiter agieren."
+    }
+  ]
+}

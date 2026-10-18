@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Gloomhaven: Knöpfe & Krabbler",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In kompakten, eigenständigen Szenarien steuert man allein eine verkleinerte Gloomhaven-Figur durch taktische Kämpfe gegen automatisierte Gegner. Karten bestimmen zugleich Aktionen, Initiative und langfristig schwindende Ausdauer, während Würfel die Angriffsmodifikatoren abbilden. Der Reiz liegt in einem engen, räumlichen Optimierungspuzzle, das trotz Zufall präzise Planung und laufende Anpassung verlangt.",
+    "core_hook": "Das kartengetriebene Gloomhaven-Kampfsystem wird zu einem schnellen Solo-Puzzle verdichtet, in dem jede verbrauchte Karte zugleich taktische Möglichkeit und schwindende Lebensdauer ist.",
+    "player_mindset": "Welche Kartenhälften, Positionen und Initiativwerte lösen die aktuelle Gegnerkonstellation effizient, ohne meine knappen Ressourcen zu früh aufzubrauchen?",
+    "one_paragraph_summary": "Knöpfe & Krabbler konzentriert Gloomhaven auf kurze Solo-Gefechte mit engem Raum, wenigen Figuren und hoher Entscheidungsdichte. Man wählt pro Runde zwei Karten, kombiniert deren obere und untere Aktionen, legt die Initiative fest und versucht, Bewegung, Reichweite, Schaden und Gegnerverhalten vorauszuberechnen. Die Gegner folgen automatisierten Prioritäten, bleiben durch wechselnde Aktionskarten und Würfelmodifikatoren aber nicht vollständig berechenbar. Das Ergebnis ist weniger ein ausladendes Abenteuer als eine Reihe anspruchsvoller taktischer Kampfaufgaben mit Charakterentwicklung, Szenariofortschritt und gelegentlichen erzählerischen Verbindungen."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt eine Folge verbundener Solo-Szenarien, bewegt eine einzelne Figur auf kleinen Karten, wählt jede Runde zwei Aktionskarten und kombiniert eine obere mit einer unteren Kartenhälfte. Dabei plant man Initiative, Reichweite, Positionierung und Ressourcenverbrauch gegen Gegner, deren Aktionen automatisiert werden. Zwischen Szenarien entwickelt man die Figur weiter und passt ihre Fähigkeiten an kommende Herausforderungen an.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Kompakte taktische Kampfaufgaben",
+        "explanation": "Jedes Szenario stellt eine eng umrissene räumliche und ökonomische Aufgabe: Gegner müssen ausgeschaltet oder Ziele erfüllt werden, bevor Lebenspunkte und Kartenreserven versiegen."
+      },
+      {
+        "type": "hand_management",
+        "label": "Mehrfach genutzte Aktionskarten",
+        "explanation": "Jede Karte bietet verschiedene Aktionen und beeinflusst die Initiative; zugleich ist der Kartenbestand ein Ausdauer-Timer. Starke Effekte lösen daher stets Abwägungen über Kombination, Reihenfolge und langfristigen Verbrauch aus."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an Gegneraktionen und Würfelergebnisse",
+        "explanation": "Gegnerverhalten und Angriffsmodifikatoren können einen berechneten Zug verändern, sodass man regelmäßig Positionen, Ziele und Ressourceneinsatz neu bewerten muss."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Präzise Positionierung",
+        "explanation": "Auf den kleinen Karten entscheiden einzelne Felder über Reichweite, Sichtlinie, gegnerische Bewegung und die Möglichkeit, mehrere Ziele effizient zu treffen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das bekannte Zwei-Karten-System erzeugt mit sehr wenigen Karten ungewöhnlich viele Kombinationen aus Aktion, Initiative und Ressourcenverbrauch.",
+      "Die kleine Spielfläche macht Positionierungsfehler unmittelbar sichtbar und reduziert taktische Entscheidungen auf ihre wesentlichen Konsequenzen.",
+      "Würfel ersetzen die umfangreichen Angriffsmodifikator-Decks, erhalten aber die für Gloomhaven typische Unsicherheit bei Angriffen.",
+      "Die Kampagne liefert Fortschritt und Kontext, bleibt jedoch deutlich stärker szenario- und rätselorientiert als erzählerisch ausladend.",
+      "Die Regeln sind konsequent auf eine einzelne gesteuerte Figur und automatisierte Gegner zugeschnitten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 0,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 0,
+    "group_dependency": 0,
+    "downtime": 0,
+    "parallel_play": 0,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Es handelt sich um ein reines Solospiel. Die Gegner erzeugen starken taktischen Druck, aber keine zwischenmenschliche Interaktion.",
+    "tension": "Knapp bemessene Karten, Lebenspunkte und Szenarioziele erzeugen einen beständigen Wettlauf gegen Erschöpfung. Würfelergebnisse und aufgedeckte Gegneraktionen sorgen zusätzlich für kurzfristige Spannung.",
+    "confrontation": "Der Kampf gegen automatisierte Gegner ist zentral und beinhaltet Angriffe, Zustände und Positionsdruck. Die Konfrontation richtet sich jedoch ausschließlich gegen das System.",
+    "planning_vs_reacting": "Kartenkombinationen, Initiative und Positionierung belohnen Vorausplanung über mehrere Runden. Aufgedeckte Gegneraktionen, Würfel und veränderte Stellungen verlangen zugleich häufige taktische Korrekturen.",
+    "uncertainty_and_luck": "Gegnerkarten und Angriffsmodifikatorwürfel verhindern vollständige Berechenbarkeit. Zufall kann einzelne Angriffe deutlich verändern, dominiert aber normalerweise nicht die Wirkung guter Kartenwahl und Positionierung.",
+    "communication": "Kommunikation ist für das vorgesehene Soloerlebnis nicht relevant.",
+    "downtime_and_parallel_play": "Es gibt keine Wartezeit auf Mitspieler; nach der eigenen Planung wird das Gegnerverhalten abgewickelt. Parallelspiel ist als Kategorie nicht anwendbar, weil nur eine Person entscheidet.",
+    "humor": "Die Miniaturisierung der Gloomhaven-Welt und einzelne Texte besitzen einen leicht verspielten Ton, doch Humor prägt die taktischen Gefechte kaum.",
+    "emotional_intensity": "Knappe Siege, entscheidende Würfe und drohende Erschöpfung können starke Erleichterung oder Frustration erzeugen. Die Intensität bleibt auf ein konzentriertes Solo-Puzzle begrenzt.",
+    "theme": "Bewegung, Angriffe, Zustände, Gegnerverhalten und Charakterfähigkeiten vermitteln einen Fantasy-Dungeonkampf nachvollziehbar. Die starke Abstraktion und das Puzzleformat verhindern jedoch vollständige Immersion.",
+    "player_agency": "Die Wahl der Kartenhälften, Initiative, Ziele und Positionen bestimmt den Verlauf maßgeblich. Zufall und Gegnerautomatik setzen Grenzen, lassen aber meist mehrere beeinflussbare Lösungswege offen.",
+    "mistakes_and_recovery": "Schlechte Positionierung oder verschwenderischer Kartenverbrauch können ein Szenario früh in eine kaum noch rettbare Lage bringen. Begrenzte Ressourcen bieten nur wenig Raum, größere Fehler später auszugleichen; ein Neustart bleibt die übliche Form der Erholung."
+  },
+  "interaction": {
+    "overall_level": "very_low",
+    "forms": [
+      "none"
+    ],
+    "description": "Das Spiel ist ausschließlich als Soloerfahrung angelegt. Sämtlicher Widerstand entsteht durch Gegnerautomatik, Szenarioregeln und Ressourcenknappheit, nicht durch andere Spieler.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "resource_management",
+      "risk_management",
+      "prioritization"
+    ],
+    "description": "Der Entscheidungsraum entsteht vor allem aus der Kombination zweier Kartenhälften, der Wahl der Initiative und der räumlichen Ausführung. Man muss unmittelbare Effizienz gegen den Erhalt des schrumpfenden Kartenpools abwägen und dabei gegnerische Prioritäten, Reichweiten und mögliche Aktionen berücksichtigen.",
+    "interesting_dilemmas": "Soll eine starke Verlustaktion jetzt das akute Problem lösen oder wird die Karte später dringender gebraucht? Ist eine frühe Initiative nötig, um einen Gegner auszuschalten, oder ist ein später Zug günstiger, damit er sich zuerst in Reichweite bewegt? Häufig konkurrieren Schaden, sichere Positionierung und Szenariotempo direkt miteinander.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein verschwendeter Zug, eine falsch eingeschätzte Gegnerbewegung oder zu früher Kartenverlust kann wegen der kurzen Ressourcenleiste mehrere Runden später zur Erschöpfung führen. Manche Fehler lassen sich durch flexible Kartenverwendung auffangen, größere Fehlentscheidungen erzwingen oft einen Neustart.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "random_events",
+      "variable_setup"
+    ],
+    "description": "Angriffe werden durch Würfel modifiziert, während Gegneraktionen aus ihren jeweiligen Kartenstapeln aufgedeckt werden. Szenarien und Charakterentwicklung bringen weitere Variation. Die möglichen Resultate sind begrenzt genug, um Risiken abzuschätzen, aber nicht zuverlässig genug für vollständig deterministische Zugfolgen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine geschrumpfte Söldnerfigur kämpft in einer miniaturisierten Fantasy-Welt gegen Ungeziefer und andere Gefahren, um einen Fluch rückgängig zu machen.",
+    "integration_level": "supported",
+    "description": "Charakterfähigkeiten, Zustände, Bewegung und Gegnerverhalten passen zur Gloomhaven-Welt und erzeugen nachvollziehbare Gefechtssituationen. Gleichzeitig bleiben Kartenökonomie, kleine Karten und Szenarioziele deutlich als abstraktes Optimierungssystem sichtbar.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "puzzle_like",
+      "methodical",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Da nur eine Person spielt, gibt es keine fremden Züge. Nach der eigenen Kartenwahl werden Initiative, Gegneraktionen und Angriffe abgewickelt; anschließend wird die neue Lage unmittelbar analysiert.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "very_low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "pressure",
+      "cleverness",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "relief",
+      "frustration",
+      "surprise",
+      "regret",
+      "triumph"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn eine sorgfältig kombinierte Kartenfolge mehrere Probleme zugleich löst oder ein knappes Szenario gerade vor der Erschöpfung endet. Misslungene Würfe und spät erkannte Positionierungsfehler können frustrieren, wirken aber meist als Teil eines lösbaren taktischen Problems."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "absurd_situations"
+    ],
+    "description": "Die Prämisse geschrumpfter Gloomhaven-Helden und der Kontrast zwischen epischer Fantasy und kleinen Schädlingen sind leicht augenzwinkernd. Das eigentliche Spiel bleibt überwiegend konzentriert und ernsthaft taktisch.",
+    "group_dependent": false
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Fast alle Szenarien drehen sich um unmittelbaren Kampf oder um Ziele unter gegnerischem Druck. Angriffe, Zustände und räumliche Kontrolle bestimmen das Puzzle, allerdings ausschließlich im Konflikt mit dem automatisierten System.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen konzentrierter Kartenplanung und zügiger Abwicklung von Bewegung, Angriffen und Gegnerautomatik. Durch die kleine Lage bleibt der Zustand überschaubar, doch knifflige Runden können längere Denkpausen erzeugen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Es gibt keine mitspielerbedingte Wartezeit. Wahrgenommene Unterbrechungen entstehen nur durch das Nachschlagen oder sorgfältige Ausführen der Gegnerprioritäten und Szenarioeffekte.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegende Rundenstruktur ist kompakt, doch gutes Spiel verlangt ein genaues Verständnis von Initiative, Gegnerfokus, Bewegung, Reichweite, Zuständen und Kartenökonomie. Die Herausforderung liegt stärker in der Beherrschung des Systems als in einer großen Zahl eigener Optionen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn analysiert man Gelände, Gegner und Szenarioziel und versucht, eine effiziente erste Kartenfolge aufzubauen, ohne starke Ressourcen vorschnell zu verbrauchen.",
+    "midgame": "Die Lage verdichtet sich durch Gegnerbewegungen, erlittenen Schaden und den schrumpfenden Kartenpool. Improvisation wird wichtiger, während man zugleich den Weg zum Szenarioziel sichern muss.",
+    "endgame": "Viele Szenarien enden als knappes Rennen zwischen dem letzten Ziel und drohender Erschöpfung. Ein einzelner Angriff, Würfelwurf oder Positionierungsfehler kann den Ausgang bestimmen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "very_low",
+    "description": "Mehrere spielbare Charaktere mit deutlich unterschiedlichen Karten und Fähigkeiten verändern die Lösungsansätze erheblich. Gegnerkarten, Würfel und Szenarien sorgen für Variation, während die feste Kampagnenfolge und unveränderliche Solo-Struktur Grenzen setzen. Bereits gelöste Szenarien können mit anderen Figuren oder besseren Entscheidungen erneut interessant sein."
+  },
+  "friction_points": [
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starke Konzentration auf taktische Kampfoptimierung",
+      "why_it_may_bother_some_players": "Wer vor allem Erkundung, freie Abenteuerentscheidungen oder umfangreiche Erzählung erwartet, kann die Szenarien als abstrakte und eng geführte Kampfaufgaben empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler wirken durch knappe Kartenreserven lange nach",
+      "why_it_may_bother_some_players": "Eine frühe Fehlpositionierung oder ineffiziente Kartenverwendung kann erst spät sichtbar werden und einen vollständigen Szenarioneustart nötig machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Würfelmodifikatoren können entscheidende Angriffe verändern",
+      "why_it_may_bother_some_players": "In einem engen Optimierungspuzzle kann ein ungünstiger Modifikator besonders hart wirken, auch wenn Risiken häufig planbar oder teilweise abfangbar sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele Konsequenzen aus wenigen Karten",
+      "why_it_may_bother_some_players": "Die Kombination von Kartenhälften, Initiative, Gegnerprioritäten und Positionierung kann zu langen Denkphasen führen, obwohl der sichtbare Spielzustand klein ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Präzise Gegnerautomatik und Sonderregeln",
+      "why_it_may_bother_some_players": "Fokus, Bewegung, Reichweite und Szenarioeffekte müssen korrekt interpretiert werden; kleine Regelfehler können das Ergebnis eines engen Szenarios beeinflussen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung innerhalb eines misslungenen Szenarios",
+      "why_it_may_bother_some_players": "Verlorene Karten, Lebenspunkte und Tempo lassen sich nur eingeschränkt zurückgewinnen, sodass ein Neustart oft sinnvoller ist als langes Weiterspielen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Solo-Spiele mit hoher taktischer Entscheidungsdichte mögen",
+      "gerne Kartenkombinationen, Initiative und Positionierung gemeinsam optimieren",
+      "Freude daran haben, automatisiertes Gegnerverhalten vorauszuberechnen",
+      "knappe Ressourcen und Szenarien mit Puzzlecharakter als motivierend empfinden",
+      "Planung mögen, aber auf Würfel und wechselnde Gegneraktionen reagieren können",
+      "Charakterasymmetrie und schrittweise Entwicklung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "soziale Interaktion oder kooperative Abstimmung am Tisch suchen",
+      "vor allem eine freie, erzählerisch ausladende Dungeon-Erkundung erwarten",
+      "Szenarioneustarts nach folgenreichen Fehlern frustrierend finden",
+      "Zufall in engen taktischen Puzzles grundsätzlich ablehnen",
+      "Gegnerprioritäten und präzise Bewegungsregeln ungern verwalten",
+      "lieber intuitiv spielen als mehrere Kartenfolgen und räumliche Konsequenzen vorauszuplanen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "strategic",
+      "puzzle_like",
+      "spatial",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "thematic",
+      "unforgiving",
+      "low_downtime",
+      "solo_campaign"
+    ],
+    "similar_experience_tags": [
+      "solo_tactical_puzzle",
+      "card_driven_dungeon_combat",
+      "spatial_hand_management",
+      "scenario_based_campaign",
+      "resource_attrition_puzzle"
+    ],
+    "primary_experience_family": "Solo-Taktikpuzzle mit kartengetriebenem Dungeon-Kampf",
+    "secondary_experience_families": [
+      "Szenariobasierte Kampagne",
+      "Räumliches Handmanagement",
+      "Charakterentwicklung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Gloomhaven: Knöpfe & Krabbler ist ein reines Solo-Taktikspiel, das das Gloomhaven-Kampfsystem auf kleine, eigenständige Szenarien verdichtet. Pro Runde kombiniert man zwei Kartenhälften, bestimmt die Initiative und optimiert Bewegung, Reichweite, Schaden und Ressourcenverbrauch gegen automatisierte Gegner. Da Karten zugleich Aktionsmöglichkeiten und Ausdauer darstellen, erzeugt jeder ineffiziente Zug langfristigen Druck. Gegnerkarten und Würfelmodifikatoren bringen moderate Unsicherheit und erzwingen Anpassung, während gute Positionierung und Planung den Ausgang meist stärker bestimmen. Das Spiel fühlt sich konzentriert, räumlich eng und puzzleartig an; Kampagnenfortschritt und asymmetrische Figuren schaffen Abwechslung, die Erzählung bleibt gegenüber dem Kampf zweitrangig. Es passt besonders zu Spielern, die anspruchsvolle Solo-Gefechte, Handmanagement und knappe Szenarioziele mögen.",
+    "preference_match_signals": [
+      "mag anspruchsvolle Solo-Spiele",
+      "mag taktische Anpassung",
+      "mag räumliche Optimierung",
+      "mag Handmanagement mit Mehrfachnutzung",
+      "mag knappe Ressourcen",
+      "mag automatisierte Gegner",
+      "mag szenariobasierte Charakterentwicklung"
+    ],
+    "preference_mismatch_signals": [
+      "sucht soziale Spielerinteraktion",
+      "mag keine folgenreichen Fehler",
+      "mag keinen Zufall in taktischen Puzzles",
+      "möchte freie Erkundung statt Kampfaufgaben",
+      "mag keine präzisen Gegnerprioritäten",
+      "möchte Szenarien ungern wiederholen"
+    ],
+    "comparison_keywords": [
+      "solo",
+      "tactical_puzzle",
+      "hand_management",
+      "spatial_combat",
+      "initiative",
+      "enemy_automation",
+      "resource_attrition",
+      "dice_modifiers",
+      "scenario_campaign",
+      "character_asymmetry",
+      "high_agency",
+      "low_downtime"
+    ],
+    "embedding_text": "Gloomhaven: Knöpfe & Krabbler ist ein kompaktes Solo-Taktikpuzzle mit szenariobasiertem Fantasy-Kampf. Man steuert eine einzelne asymmetrische Figur, wählt pro Runde zwei Karten und kombiniert eine obere mit einer unteren Aktion. Dieselben Karten bestimmen die Initiative und bilden einen schwindenden Ausdauervorrat, wodurch starke Aktionen, Tempo und langfristiger Ressourcenerhalt ständig gegeneinander abgewogen werden. Auf kleinen Karten sind Bewegung, Reichweite, Sichtlinie und Gegnerprioritäten entscheidend; einzelne Felder können über einen effizienten Angriff oder eine gefährliche Fehlpositionierung bestimmen. Automatisierte Gegner handeln über aufgedeckte Aktionskarten, Angriffe werden durch Würfel modifiziert. Diese Zufallselemente erzeugen moderate Unsicherheit und taktische Anpassung, während Kartenwahl und Positionierung insgesamt ein hohes Kontrollgefühl vermitteln. Das Spiel ist konzentriert, methodisch, angespannt und deutlich puzzleorientierter als erzählerisch frei. Kampagnenfortschritt, unterschiedliche Charaktere und wechselnde Szenarien schaffen strategische Vielfalt und etwas emergente Geschichte. Knappe Ressourcen führen häufig zu dramatischen Endphasen kurz vor der Erschöpfung. Fehler können lange nachwirken, Comebacks innerhalb eines misslungenen Szenarios sind begrenzt, und Neustarts gehören zum Lernprozess. Würfelschwankungen sowie präzise Regeln für Gegnerfokus und Bewegung können frustrieren. Besonders passend ist das Erlebnis für Spieler, die Solo-Herausforderungen, räumliche Optimierung, Handmanagement und das Vorausberechnen automatisierter Gegner mögen; ungeeignet ist es für Gruppeninteraktion, freie Dungeon-Erkundung oder eine primär narrative Kampagne."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte und der Zufallseinfluss unterscheiden sich je nach gewähltem Charakter, Szenario und verwendetem Schwierigkeitsgrad.",
+      "Die Bewertung der narrativen Wirkung hängt davon ab, wie stark kurze Kampagnentexte und mechanisch entstehende Kampfsituationen als Geschichte wahrgenommen werden."
+    ]
+  }
+}

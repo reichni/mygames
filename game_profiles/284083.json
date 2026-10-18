@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die Crew – Reist gemeinsam zum 9. Planeten",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein kooperatives Stichspiel, in dem die Gruppe missionsabhängige Aufgaben erfüllen muss, etwa bestimmte Karten mit bestimmten Personen zu gewinnen. Weil Kommunikation stark eingeschränkt ist, werden ausgespielte Karten, Bedienpflicht und Stichführung zu einer gemeinsamen Sprache. Das Erlebnis ist konzentriert, deduktiv und oft überraschend spannend.",
+    "core_hook": "Ein vertrautes Stichspiel wird zum kooperativen Logikproblem, bei dem jede gespielte Karte zugleich Aktion und indirekte Mitteilung ist.",
+    "player_mindset": "Welche Kartenverteilung ist aus den bisherigen Stichen ableitbar, wer muss welchen Stich gewinnen, und wie kann ich meinen Teil des Plans signalisieren, ohne frei darüber sprechen zu dürfen?",
+    "one_paragraph_summary": "Die Crew verbindet klassisches Stichspiel mit kooperativen Missionszielen und eingeschränkter Kommunikation. Die Gruppe muss gemeinsam rekonstruieren, wo wichtige Karten liegen, die Reihenfolge notwendiger Stiche koordinieren und vermeiden, dass eine Zielkarte zur falschen Person gelangt. Zufällige Kartenverteilung schafft wechselnde Ausgangslagen, doch Erfolg hängt überwiegend von Schlussfolgerungen, Timing und präzisem Kartenspiel ab. Kurze, häufig wiederholbare Missionen erzeugen einen konzentrierten Rhythmus aus Planung, stiller Abstimmung, plötzlichem Scheitern und gemeinsamem Erkenntnisgewinn."
+  },
+  "core_experience": {
+    "what_you_do": "Ihr spielt nach klassischen Stichspielregeln Karten aus, müsst Farbe bedienen und versucht gemeinsam, vorgegebene Auftragskarten gezielt von den richtigen Personen gewinnen zu lassen. Dabei plant ihr aus unvollständiger Information, nutzt begrenzte Funksignale und interpretiert jede ausgespielte Karte als Hinweis auf Handstruktur, Absicht und mögliche Engpässe.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Präzise stille Zusammenarbeit",
+        "explanation": "Alle verfolgen dasselbe Ziel, dürfen ihre Hände aber nicht offen besprechen. Kooperation entsteht deshalb vor allem durch abgestimmtes Kartenspiel und das richtige Verständnis fremder Signale."
+      },
+      {
+        "type": "deduction",
+        "label": "Gemeinsame Rekonstruktion der Kartenverteilung",
+        "explanation": "Aus Bedienfehlern, Abwürfen, gewonnenen Stichen und Funksignalen leitet die Gruppe ab, wo Farben und Schlüsselkarten wahrscheinlich liegen."
+      },
+      {
+        "type": "timing",
+        "label": "Kontrolle über Stichfolge und Übergaben",
+        "explanation": "Entscheidend ist nicht nur, wer einen Stich gewinnen kann, sondern wann dies geschehen darf und wer danach das Ausspielrecht benötigt."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Missionsbasierte Stichspielrätsel",
+        "explanation": "Jede Mission verändert die Bedingungen und zwingt die Gruppe, bekannte Stichspielmittel für ein neues gemeinsames Problem einzusetzen."
+      },
+      {
+        "type": "information_management",
+        "label": "Bedeutungsvolle Informationsknappheit",
+        "explanation": "Die wenigen erlaubten Informationen müssen sorgfältig gewählt und korrekt interpretiert werden; auch das bewusste Nicht-Signalisieren kann relevant sein."
+      }
+    ],
+    "distinctive_traits": [
+      "Stichspielkonventionen werden nicht für individuellen Punktgewinn, sondern zur gemeinsamen Erfüllung präziser Aufträge eingesetzt.",
+      "Fast jede ausgespielte Karte transportiert indirekte Information, obwohl offene Absprachen über Handkarten verboten sind.",
+      "Ein einzelner falsch gewonnener Stich kann eine Mission sofort oder faktisch unlösbar machen.",
+      "Die Missionsfolge variiert Aufträge, Reihenfolgebedingungen und Kommunikationsbeschränkungen, ohne das Grundsystem ständig auszutauschen.",
+      "Scheitern ist meist kurz und diagnostisch: Die Gruppe erkennt häufig unmittelbar, welche Annahme oder welcher Zeitpunkt falsch war."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 0,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 1,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 2
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Karte verändert die Möglichkeiten aller anderen. Stichführung, Bedienpflicht, Abwürfe und das Weitergeben des Ausspielrechts müssen als gemeinsamer Plan funktionieren; isoliertes Optimieren ist praktisch unmöglich.",
+    "tension": "Spannung entsteht aus der Frage, ob die vermutete Kartenverteilung stimmt und ob kritische Zielkarten im richtigen Moment in den richtigen Stich gelangen. Besonders die letzten notwendigen Stiche können sehr angespannt sein.",
+    "confrontation": "Es gibt keine gegnerischen Ziele oder Angriffe. Reibung entsteht höchstens aus unterschiedlichen Interpretationen und Fehlern innerhalb der Kooperation.",
+    "planning_vs_reacting": "Vor dem ersten Stich lässt sich oft eine grobe Route entwerfen, doch verdeckte Hände und die konkrete Stichentwicklung verlangen laufende Anpassung. Gute Gruppen denken mehrere Übergaben voraus, müssen aber auf unerwartete Abwürfe oder fehlende Farben reagieren.",
+    "uncertainty_and_luck": "Die zufällige Kartenverteilung bestimmt, wie schwierig oder gelegentlich sogar unmöglich eine Mission ist. Innerhalb einer gegebenen Verteilung sind Schlussfolgerung, Timing und Kartendisziplin jedoch meist wichtiger als Glück.",
+    "communication": "Verbale Absprachen über konkrete Handkarten sind eingeschränkt; ein begrenztes Funksignal kann eine Karte als höchste, niedrigste oder einzige ihrer Farbe kennzeichnen. Die eigentliche Kommunikation erfolgt über das Spiel selbst.",
+    "downtime_and_parallel_play": "Züge bestehen meist aus dem Ausspielen einer Karte und folgen schnell aufeinander. Währenddessen müssen alle jeden Stich beobachten und ihre Schlussfolgerungen aktualisieren; längere Denkpausen einzelner Personen sind möglich, aber nicht strukturell erzwungen.",
+    "humor": "Das System zielt nicht auf Komik. Lachen entsteht eher aus spektakulären Missverständnissen, einem offensichtlich fatalen Ausspiel oder der Erleichterung nach einem unwahrscheinlichen Erfolg.",
+    "emotional_intensity": "Knappe Erfolge erzeugen Erleichterung und gemeinsames Triumphgefühl, während ein kleiner Fehler unmittelbar Frustration oder Bedauern auslösen kann. Die kurzen Missionen begrenzen jedoch meist die Dauer negativer Emotionen.",
+    "theme": "Die Weltraummission rahmt die Kampagne und ihre Aufgaben, doch das eigentliche Denken bleibt klar das eines abstrakten Stichspiels. Funkstörungen und Missionsfortschritt stützen das Thema, ohne eine starke Rollenillusion zu erzeugen.",
+    "player_agency": "Trotz zufälliger Hände bestimmen Entscheidungen den Verlauf stark. Präzises Ausspiel, das Aufbewahren von Schlüsselkarten und die Kontrolle des Ausspielrechts sind entscheidend, auch wenn manche Verteilungen den Handlungsspielraum deutlich verengen.",
+    "mistakes_and_recovery": "Fehler sind oft hart, weil eine falsch gewonnene Auftragskarte nicht zurückgeholt werden kann. Innerhalb derselben Mission gibt es wenig Erholungspotenzial; die niedrige Wiederholungshürde macht einen Neustart jedoch unkompliziert."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig kooperativ und mechanisch eng verzahnt. Niemand kann seinen Auftrag allein lösen: Wer ausspielt, welche Farbe verlangt wird, wer einen Stich übernimmt und wer danach die Führung erhält, beeinflusst unmittelbar alle Hände und Missionsziele. Selbst scheinbar neutrale Karten können wichtige Wege öffnen oder blockieren.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "timing",
+      "information_management",
+      "hand_management",
+      "cooperation",
+      "tactical_adaptation",
+      "long_term_planning",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen kreisen um Stichkontrolle: Welche Karte kann gefahrlos gespielt werden, welche Farbe muss geöffnet oder vermieden werden, wer braucht das Ausspielrecht und wann darf eine Auftragskarte fallen? Gleichzeitig muss man aus begrenzten Signalen und bisherigen Stichen die fremden Hände modellieren.",
+    "interesting_dilemmas": "Eine starke Karte kann einen notwendigen Stich sichern, wird aber vielleicht später gebraucht, um die Führung zu übernehmen. Ein Funksignal kann eine kritische Information klären, verrät jedoch nur einen kleinen Teil der Hand und steht möglicherweise später nicht mehr zur Verfügung. Häufig muss die Gruppe entscheiden, welcher Auftrag zuerst vorbereitet wird, obwohl die vollständige Kartenverteilung unbekannt bleibt.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falscher Stichgewinn, ein zu früher Trumpfeinsatz oder das Abgeben der Führung an die falsche Person kann die Mission sofort scheitern lassen. Manche Fehler werden erst mehrere Stiche später sichtbar, wenn eine benötigte Übergabe nicht mehr möglich ist.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "variable_setup"
+    ],
+    "description": "Die eigenen Karten sind bekannt, die Hände der anderen jedoch nur indirekt erschließbar. Zufällige Verteilung und wechselnde Missionsaufträge erzeugen jedes Mal ein neues Problem. Im Verlauf nimmt die Unsicherheit ab, sofern alle gespielten Karten aufmerksam verfolgt werden.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine Crew reist durch den Weltraum auf der Suche nach dem neunten Planeten und bewältigt dabei eine Folge zunehmend anspruchsvoller Missionen.",
+    "integration_level": "supported",
+    "description": "Die Missionsstruktur, das Logbuch und die eingeschränkte Funkkommunikation geben dem kooperativen Stichspiel einen nachvollziehbaren Expeditionsrahmen. Die konkreten Aufträge bleiben jedoch überwiegend abstrakte Kartenbedingungen; das Gefühl, tatsächlich Raumfahrtaufgaben auszuführen, ist begrenzt.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tense",
+      "collaborative",
+      "analytical",
+      "puzzle_like",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Alle verfolgen die gespielten Farben und Werte, aktualisieren ihr Bild der fremden Hände und prüfen, ob der aktuelle Stich den gemeinsamen Plan unterstützt. Da jede Karte relevant sein kann, bleibt man auch ohne eigenen Zug fast durchgehend beteiligt.",
+    "communication_style": [
+      "restricted_communication",
+      "information_sharing",
+      "cooperation"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "satisfaction",
+      "relief",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "anticipation",
+      "surprise",
+      "camaraderie",
+      "triumph"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Spannung und die Befriedigung, ohne offene Absprache denselben Plan verstanden zu haben. Ein perfekt vorbereiteter Zielstich fühlt sich gemeinschaftlich klug an; ein einzelnes Missverständnis kann dagegen abruptes Bedauern auslösen. Weil Missionen kompakt sind, folgt auf Frustration häufig schnell der Wunsch nach einem verbesserten Versuch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "social_misreads",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht nicht regelmäßig aus Regeln oder Thema, sondern aus gruppeninternen Fehlinterpretationen und dem Moment, in dem alle erkennen, dass eine scheinbar vernünftige Karte katastrophal war.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Alle gewinnen oder verlieren gemeinsam. Es gibt weder Angriffe noch konkurrierende Wertungen; der Druck richtet sich gegen die Missionsbedingungen und die Grenzen der Kommunikation.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die einzelnen Stiche laufen meist zügig, werden aber von kurzen, intensiven Denkpausen unterbrochen, wenn eine Karte mehrere mögliche Bedeutungen hat. Missionen enden oft unmittelbar nach Erfolg oder erkennbarem Scheitern und laden zu einer schnellen Analyse und Wiederholung ein.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist sehr gering, weil pro Zug nur eine Karte gespielt wird. Fremde Züge verlangen volle Aufmerksamkeit; lediglich bei schwierigen Situationen kann eine Person länger über das Ausspiel nachdenken.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundregeln sind kompakt, doch die Beherrschung verlangt Stichspielerfahrung, Kartenzählen, präzise Signaldeutung und ein Gefühl dafür, wie Ausspielrechte über mehrere Stiche hinweg gesteuert werden.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Aufträge verteilt, Funksignale erwogen und erste Stiche genutzt, um Farben zu klären oder die Führung an die richtige Person zu bringen. Oft ist noch unklar, ob der gedachte Lösungsweg überhaupt zur Kartenverteilung passt.",
+    "midgame": "Die Informationslage verdichtet sich. Fehlende Farben werden sichtbar, Schlüsselkarten lassen sich genauer verorten und die Gruppe muss mehrere Aufträge in eine funktionierende Reihenfolge bringen.",
+    "endgame": "Die letzten Karten machen die Möglichkeiten enger und Fehler endgültiger. Häufig kulminiert die Mission in einem präzise vorbereiteten Zielstich; gelegentlich wird das Scheitern schon vorher unausweichlich oder das Ende ergibt sich eher rechnerisch.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Die Missionsfolge bietet zahlreiche unterschiedliche Auftragskombinationen und Sonderbedingungen. Noch wichtiger ist die zufällige Kartenverteilung: Dieselbe Mission kann eine völlig andere Stichroute verlangen und stark in der Schwierigkeit schwanken. Mit wachsender Gruppenerfahrung verändern sich Signalverständnis und gemeinsame Konventionen deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ein einzelnes Ausspiel kann die Mission irreversibel zerstören",
+      "why_it_may_bother_some_players": "Wer Fehler nur schwer gelassen nimmt, kann den abrupten Wechsel von scheinbarer Kontrolle zu sicherem Scheitern als frustrierend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamer Stichspielerfahrung und Signaldeutung",
+      "why_it_may_bother_some_players": "Unterschiedliche Erfahrung mit Bedienpflicht, Kartenzählen und Stichführung kann zu Missverständnissen führen, die sich nicht durch offene Erklärung während der Mission beheben lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Kooperation unter absichtlich eingeschränkter Information",
+      "why_it_may_bother_some_players": "Wer kooperative Probleme lieber vollständig bespricht, kann die Kommunikationsgrenzen als künstlich oder unnötig hemmend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Schwankende Schwierigkeit durch Kartenverteilung",
+      "why_it_may_bother_some_players": "Manche Verteilungen machen eine Mission deutlich leichter, extrem schwierig oder in seltenen Fällen nicht lösbar, obwohl die Gruppe sinnvoll spielt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Abstraktes Kartenrätsel dominiert das Thema",
+      "why_it_may_bother_some_players": "Wer eine erzählerische Weltraumreise oder starke Rollenidentifikation erwartet, findet vor allem eine Folge zunehmend anspruchsvoller Stichspielprobleme.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Gespielte Karten und erkennbare Fehlfarben sollten verfolgt werden",
+      "why_it_may_bother_some_players": "Ohne Aufmerksamkeit für bereits gespielte Werte und Farben gehen wichtige Schlussfolgerungen verloren, was für Gruppen ohne Freude am Kartenzählen anstrengend sein kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mögen, in denen Zusammenarbeit ohne vollständige Absprache funktionieren muss",
+      "Freude an klassischen Stichspielprinzipien und deren ungewöhnlicher Nutzung haben",
+      "gerne aus wenigen Signalen und gespielten Karten auf verborgene Informationen schließen",
+      "kurze, wiederholbare Herausforderungen mit erkennbarem Lernfortschritt mögen",
+      "präzises Timing und die Kontrolle von Zug- beziehungsweise Ausspielrechten reizvoll finden",
+      "auch während fremder Züge aufmerksam beteiligt sein möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "in kooperativen Spielen jederzeit offen über alle Informationen sprechen möchten",
+      "Stichspiele, Bedienpflicht oder Kartenzählen grundsätzlich nicht mögen",
+      "irreversible Fehler und häufige Neustarts frustrierend finden",
+      "eine stark erzählerische oder immersive Weltraumerfahrung erwarten",
+      "zufällig stark schwankende Missionsschwierigkeit als unfair empfinden",
+      "lieber individuell optimieren als einen eng verzahnten Gruppenplan ausführen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "puzzle_like",
+      "highly_interactive",
+      "low_downtime",
+      "tactical",
+      "reactive",
+      "focused",
+      "high_agency",
+      "unforgiving",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "cooperative_trick_taking",
+      "restricted_communication_puzzle",
+      "collaborative_deduction",
+      "mission_based_card_puzzle",
+      "information_limited_cooperation"
+    ],
+    "primary_experience_family": "Kooperatives Stichspiel mit eingeschränkter Kommunikation",
+    "secondary_experience_families": [
+      "Gemeinsames Deduktionsrätsel",
+      "Missionsbasierte Kartenkampagne",
+      "Informationsbeschränkte Kooperation"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Crew ist ein kooperatives Stichspiel, in dem bestimmte Karten von festgelegten Personen gewonnen und teils in einer vorgegebenen Reihenfolge erfüllt werden müssen. Die Gruppe darf ihre Hände nicht frei besprechen und kommuniziert hauptsächlich durch ausgespielte Karten sowie ein knappes Funksignal. Dadurch wird jeder Stich zu einem gemeinsamen Deduktions- und Timingproblem: Wer braucht die Führung, welche Farbe darf geöffnet werden und wann muss eine Zielkarte fallen? Die zufällige Verteilung sorgt für wechselnde Schwierigkeit und verlangt Anpassung, während gute Entscheidungen und Kartenzählen meist den Ausschlag geben. Das Spiel fühlt sich konzentriert, angespannt und eng kooperativ an, mit sehr wenig Leerlauf und harten, aber schnell wiederholbaren Fehlschlägen. Es passt besonders zu Gruppen, die Stichspiele, eingeschränkte Kommunikation und kompakte gemeinsame Rätsel mögen.",
+    "preference_match_signals": [
+      "mag kooperative Stichspiele",
+      "mag eingeschränkte Kommunikation",
+      "mag Deduktion aus Kartenverläufen",
+      "mag taktische Anpassung",
+      "mag kurze wiederholbare Missionen",
+      "mag geringe Downtime",
+      "mag eng verzahnte Zusammenarbeit"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Stichspiele",
+      "möchte in kooperativen Spielen offen kommunizieren",
+      "mag keine irreversiblen Fehler",
+      "mag keine schwankende Schwierigkeit durch Kartenverteilung",
+      "erwartet starke narrative Immersion",
+      "mag kein Kartenzählen"
+    ],
+    "comparison_keywords": [
+      "cooperative_trick_taking",
+      "restricted_communication",
+      "deduction",
+      "timing",
+      "hidden_information",
+      "mission_based",
+      "high_interaction",
+      "low_downtime",
+      "shared_puzzle",
+      "unforgiving",
+      "tactical_adaptation",
+      "card_counting"
+    ],
+    "embedding_text": "Die Crew – Reist gemeinsam zum 9. Planeten ist ein kooperatives Stichspiel, in dem die Gruppe missionsabhängige Aufträge erfüllt: Bestimmte Karten müssen von bestimmten Personen gewonnen werden, manchmal in einer festgelegten Reihenfolge oder unter zusätzlichen Einschränkungen. Die zentrale Herausforderung liegt in der begrenzten Kommunikation. Handkarten dürfen nicht offen besprochen werden; ein knappes Funksignal und das tatsächliche Ausspielen der Karten bilden die gemeinsame Sprache. Spieler denken darüber nach, wo Farben und Schlüsselkarten liegen, wer das Ausspielrecht benötigt, welche Karte einen Stich kontrolliert und wie mehrere Aufträge zeitlich miteinander vereinbar sind. Die Interaktion ist sehr hoch, aber vollständig kooperativ und konfliktfrei. Jeder fremde Zug verändert die eigene Planung, weshalb kaum Downtime entsteht. Zufällige Kartenverteilung erzeugt Unsicherheit, variable Schwierigkeit und taktischen Anpassungsdruck, während Kartenzählen, Deduktion und präzises Timing ein starkes Kontrollgefühl ermöglichen. Fehler können hart und irreversibel sein: Ein falsch gewonnener Stich kann die Mission sofort zerstören. Da Versuche kompakt sind, führt Scheitern häufig zu Analyse und unmittelbarer Wiederholung statt zu langem Frust. Das Weltraumthema stützt Missionsstruktur und Funkbeschränkung, bleibt gegenüber dem abstrakten Kartenrätsel jedoch sekundär. Typische Emotionen sind konzentrierte Spannung, cleveres Einverständnis ohne Worte, Erleichterung und gemeinsamer Triumph. Besonders passend ist das Spiel für Gruppen, die Stichspiele, eingeschränkte Kommunikation, kooperative Deduktion und kurze, anspruchsvolle Rätsel mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit, Gruppenabhängigkeit und Fehlerhärte variieren deutlich mit der Stichspielerfahrung und den eingespielten Konventionen der Gruppe.",
+      "Einzelne Missionsverteilungen können ungewöhnlich leicht, extrem schwierig oder nicht lösbar sein; wie häufig dies auffällt, hängt von Mission und Kartenverteilung ab."
+    ]
+  }
+}

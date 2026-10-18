@@ -1,0 +1,132 @@
+{
+  "id": 66056,
+  "name": "Catan Duel",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2010,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 45,
+  "maxPlaytime": 60,
+  "complexity": 2.33,
+  "rating": 6.93,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag Engine Building",
+    "mag Ressourcenmanagement",
+    "mag langfristige Planung mit taktischer Anpassung",
+    "mag kompetitive Kartenduelle",
+    "mag thematisch nachvollziehbaren Aufbau",
+    "mag punktuelle direkte Interaktion",
+    "akzeptiert Würfel- und Kartenzufall"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen spürbaren Zufall",
+    "mag keine Angriffe auf die eigene Auslage",
+    "möchte vollständig offene Information und Berechenbarkeit",
+    "möchte sehr wenig Downtime",
+    "sucht verhandlungs- oder kommunikationsintensive Spiele",
+    "mag keine langfristigen Folgen früher Fehler"
+  ],
+  "comparison_keywords": [
+    "engine_building",
+    "tableau_building",
+    "resource_management",
+    "card_duel",
+    "dice_production",
+    "tactical_adaptation",
+    "shared_card_supply",
+    "take_that",
+    "economic_race",
+    "thematic",
+    "medium_interaction",
+    "long_term_planning"
+  ],
+  "short_profile": {
+    "elevator_description": "Zwei rivalisierende Fürstentümer wachsen Karte für Karte aus Straßen, Siedlungen, Städten und Ausbauten. Würfelerträge und eine wechselnde Kartenhand bestimmen die verfügbaren Möglichkeiten, während man Ressourcen umwandelt, Aktionskarten einsetzt und um Handels- sowie Rittervorteile ringt. Das Spiel verbindet langfristigen Aufbau mit deutlicher Zufallsabhängigkeit und gezielten Störungen des Gegenübers.",
+    "core_hook": "Man baut ein persönliches Catan-Fürstentum als räumliche Kartenauslage auf, deren Gebäude, Landschaften und Figuren zugleich Produktionsmaschine und Schauplatz eines direkten Duells sind.",
+    "player_mindset": "Welche Ausbauten tragen meine Wirtschaft, wie nutze ich meine aktuellen Würfel- und Kartenmöglichkeiten, und wann sichere oder entreiße ich meinem Gegenüber die umkämpften Vorteile?"
+  },
+  "compact_summary": "Catan Duel ist ein kompetitives Karten-Aufbauspiel, in dem beide Seiten ein Fürstentum aus Landschaften, Straßen, Siedlungen, Städten und Ausbauten entwickeln. Würfel erzeugen Rohstoffe und Ereignisse; Karten erweitern Produktion, Umwandlung, Verteidigung und Wertung. Der Kernreiz liegt im sichtbaren Wachstum einer wirtschaftlichen Engine und in der Balance zwischen Infrastruktur und unmittelbaren Siegpunkten. Die Interaktion ist mittelstark: getrennte Auslagen fördern eigenen Aufbau, doch gemeinsame Kartenstapel, Handels- und Rittervorteile sowie Störkarten verlangen ständige Beobachtung. Langfristige Planung ist wichtig, wird aber durch Würfel, Kartenziehen und gegnerische Aktionen regelmäßig angepasst. Das Spiel passt zu Spielern, die thematisches Ressourcenmanagement, Kartenkombinationen und ein kontrolliert konfrontatives Duell mögen und Zufall als Anlass zur Improvisation akzeptieren.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne eine sichtbare Wirtschaftsmaschine aus Karten aufbauen und schrittweise verbessern",
+      "langfristige Entwicklungspläne mögen, aber auf Würfel- und Kartenlagen flexibel reagieren können",
+      "ein Duell mit spürbarer Konkurrenz und punktuellen Angriffen suchen, ohne permanenten Gebietskampf zu benötigen",
+      "Freude an Rohstoffmanagement, Kartenkombinationen und dem Timing von Ausbauten haben",
+      "thematisch nachvollziehbare Aufbauprozesse wichtiger finden als vollständige Deterministik",
+      "bereit sind, gegnerische Produktion und mögliche Kartenaktionen aufmerksam zu beobachten"
+    ],
+    "less_suitable_for_players_who": [
+      "Würfelproduktion und zufälliges Kartenziehen als unfair empfinden",
+      "direkte Eingriffe in die eigene mühsam aufgebaute Auslage vermeiden möchten",
+      "ein vollständig offenes, berechenbares Strategiespiel suchen",
+      "während gegnerischer Züge möglichst immer aktiv handeln möchten",
+      "vor allem Verhandlung, Bluff oder lebhafte Kommunikation von einem Duell erwarten",
+      "langfristige Nachteile aus frühen Aufbaufehlern stark frustrierend finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Schwankende Rohstoffproduktion und Ereignisse",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wiederholt unpassende Würfelergebnisse können Baupläne verzögern und einen wirtschaftlichen Abstand erzeugen, obwohl Gegenmaßnahmen vorhanden sind."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Stör- und Angriffskarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der Verlust mühsam aufgebauter Ressourcen oder Ausbauten kann sich persönlicher und härter anfühlen als die sonst überwiegend wirtschaftliche Konkurrenz."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Abwechselnde Züge mit wachsender Entscheidungsbreite",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Späte Züge können durch Kartensuche, Tauschüberlegungen und Effektprüfung länger dauern, während die andere Seite nur beobachtet."
+    },
+    {
+      "type": "snowballing",
+      "aspect": "Produktionsvorteile verstärken weitere Entwicklung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine früh effizientere Rohstoffbasis kann schneller neue Ausbauten finanzieren und dadurch den Abstand weiter vergrößern."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Ausbauentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Unpassende Produktionsschwerpunkte oder schlecht kombinierte Karten lassen sich oft nur langsam korrigieren."
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Große, sich verändernde Kartenauslage",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Rohstoffmarker, Kartenpositionen und zahlreiche laufende Effekte verlangen Aufmerksamkeit und können den Spielfluss gelegentlich bremsen."
+    }
+  ]
+}

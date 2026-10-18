@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sky Team",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei Personen übernehmen Pilot und Copilot eines Passagierflugzeugs und müssen gemeinsam eine Landung vorbereiten. Beide würfeln verdeckt und setzen ihre Würfel anschließend schweigend auf Instrumente, wobei viele Aktionen nur durch abgestimmte Werte funktionieren. Der Reiz liegt in der wortlosen Koordination unter Zeit- und Präzisionsdruck: Jeder gesetzte Würfel ist zugleich Aktion, Hinweis und Vertrauensfrage.",
+    "core_hook": "Nach dem verdeckten Würfeln muss ein Pilotenteam ohne weitere Absprachen aus begrenzten Würfelwerten eine sichere Landung koordinieren.",
+    "player_mindset": "Welche Aufgabe ist jetzt zwingend, welche Würfelwerte hält mein Partner vermutlich, und wie kann ich mit meiner Platzierung einen verständlichen Hinweis geben, ohne unsere Balance oder den Anflug zu gefährden?",
+    "one_paragraph_summary": "Sky Team ist ein eng verzahntes kooperatives Würfelspiel, das die Arbeitsteilung im Cockpit als präzises Kommunikationspuzzle inszeniert. Vor jeder Runde darf kurz geplant werden; nach dem Würfeln herrscht Schweigen, während beide abwechselnd Würfel auf gemeinsame und persönliche Instrumente setzen. Fluglage, Geschwindigkeit, Verkehr, Landeklappen, Fahrwerk und Bremsen konkurrieren um knappe Würfel. Zufall bestimmt die verfügbaren Werte, doch Priorisierung, Wahrscheinlichkeitsgefühl und das Lesen der Partnerentscheidungen bestimmen, wie gut man damit umgeht. Unterschiedliche Flughäfen und Zusatzmodule verändern die Anforderungen deutlich."
+  },
+  "core_experience": {
+    "what_you_do": "Man bespricht vor jeder Anflugphase grobe Prioritäten, würfelt hinter einem Sichtschirm und platziert danach abwechselnd Würfel auf Cockpitfelder. Dabei müssen insbesondere Fluglage und Triebwerke gemeinsam bedient werden, während weitere Würfel Verkehr beseitigen, die Annäherung steuern und das Flugzeug für die Landung konfigurieren. Weil nach dem Würfeln nicht mehr gesprochen werden darf, muss man Absichten aus den gesetzten Würfeln ableiten und schlechte Ergebnisse durch geschickte Reihenfolge, Kaffee und begrenzte Wiederholungsmöglichkeiten auffangen.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Eng verzahnte Zweierkooperation",
+        "explanation": "Viele Instrumente verlangen Beiträge beider Rollen. Erfolg entsteht nicht aus zwei getrennten Optimierungen, sondern aus dem präzisen Zusammenspiel der Würfelplatzierungen."
+      },
+      {
+        "type": "information_management",
+        "label": "Wortlose Informationsübertragung",
+        "explanation": "Nach dem Würfeln sind Absprachen verboten. Platzierung, Wert und Reihenfolge eines Würfels werden dadurch zu indirekten Signalen über Möglichkeiten und Prioritäten."
+      },
+      {
+        "type": "risk_management",
+        "label": "Landung unter knappen Sicherheitsmargen",
+        "explanation": "Pflichtinstrumente, Geschwindigkeit, Fluglage und verbleibende Anflugstrecke setzen harte Grenzen. Das Team muss entscheiden, welche Probleme sofort gelöst werden müssen und welche noch eine Runde warten können."
+      },
+      {
+        "type": "probability_management",
+        "label": "Improvisation mit Würfelergebnissen",
+        "explanation": "Die Würfelwerte sind ungewiss, aber Modifikationen und Wiederholungen erlauben begrenzte Kontrolle. Gute Teams planen nicht einen exakten Zug, sondern robuste Optionen für verschiedene Ergebnisse."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Szenariobasiertes Cockpitpuzzle",
+        "explanation": "Flughäfen und Module kombinieren bekannte Instrumente mit neuen Einschränkungen, sodass das Team seine Routinen immer wieder anpassen muss."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kommunikationssperre beginnt erst nach dem Würfeln: Man kann Strategien besprechen, aber nicht die konkrete Hand aus Würfelwerten koordinieren.",
+      "Gemeinsame Instrumente übersetzen zwei getrennte Entscheidungen unmittelbar in Fluglage und Geschwindigkeit; kleine Missverständnisse können dadurch sofort kritisch werden.",
+      "Die Rollen sind leicht asymmetrisch, bleiben aber eng voneinander abhängig und tragen beide Verantwortung für zentrale Systeme.",
+      "Das Thema ist nicht bloß Kulisse: Anflug, Verkehr, Schub, Klappen, Fahrwerk und Bremsen bilden eine nachvollziehbare Abfolge bis zum Aufsetzen.",
+      "Neue Flughäfen und Module erhöhen die Vielfalt, ohne den Kern aus verdeckten Würfeln und wortloser Abstimmung aufzugeben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 0,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede Platzierung verändert die Optionen des Partners. Gemeinsame Instrumente, knappe Aktionsplätze und die feste Abfolge der Einsätze machen das Lesen und Ergänzen fremder Entscheidungen zum Kern des Spiels.",
+    "tension": "Der Flughafen rückt Runde für Runde näher, während mehrere Sicherheitsanforderungen gleichzeitig erfüllt werden müssen. Besonders die letzten Platzierungen vor dem Aufsetzen erzeugen starken Druck.",
+    "confrontation": "Es gibt keine Gegnerschaft zwischen den Rollen. Reibung entsteht höchstens aus unterschiedlichen Einschätzungen oder missverstandenen Signalen.",
+    "planning_vs_reacting": "Vor dem Würfeln lassen sich Prioritäten und Notfallpläne besprechen, doch konkrete Werte und die Platzierungen des Partners erzwingen laufende Anpassung. Langfristig muss die Landekonfiguration rechtzeitig aufgebaut werden; kurzfristig dominiert die Improvisation.",
+    "uncertainty_and_luck": "Verdeckte Würfelwürfe bestimmen, welche Werte jede Rolle einsetzen kann. Kaffee, Wiederholungen und flexible Zuordnung mildern schlechte Ergebnisse, beseitigen sie aber nicht; einzelne Würfe können eine ohnehin enge Situation deutlich verschärfen.",
+    "communication": "Verbale Planung ist zwischen den Runden wichtig, während der eigentlichen Platzierung aber stark eingeschränkt. Dann kommuniziert das Team vor allem durch Reihenfolge, Instrumentenwahl und Würfelwert.",
+    "downtime_and_parallel_play": "Die Einsätze wechseln schnell, und jeder gegnerische beziehungsweise partnerschaftliche Zug ist unmittelbar relevant. Parallel kann man nur begrenzt planen, weil jede Platzierung die Lage verändert; echte Wartezeit bleibt dennoch gering.",
+    "humor": "Komik entsteht gelegentlich aus missverstandenen Signalen, katastrophalen Würfen oder übertriebenem Cockpit-Rollenspiel. Das System zielt jedoch stärker auf Spannung als auf Humor.",
+    "emotional_intensity": "Gelungene stille Abstimmung erzeugt Stolz und Erleichterung, während ein falsch verstandener Würfel Frust oder Panik auslösen kann. Das Aufsetzen bündelt die vorherigen Entscheidungen in einem klaren Erfolg oder Fehlschlag.",
+    "theme": "Die Instrumente bilden zentrale Aufgaben eines Landeanflugs abstrahiert, aber funktional nachvollziehbar ab. Die vorgeschriebene Zusammenarbeit und das schrittweise Konfigurieren des Flugzeugs vermitteln überzeugend gemeinsame Cockpitverantwortung.",
+    "player_agency": "Trotz Würfelzufall bestehen meist mehrere Einsatzmöglichkeiten, und Hilfsmittel erlauben gezielte Korrekturen. Entscheidungen über Reihenfolge, Prioritäten und Risikoverteilung prägen den Ausgang deutlich.",
+    "mistakes_and_recovery": "Fehler können Ressourcen verschwenden, Instrumente blockieren oder unmittelbar zum Scheitern führen. Frühere Ungenauigkeiten sind teilweise korrigierbar, doch nahe der Landung fehlen oft Zeit und freie Würfel für eine vollständige Erholung."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "shared_board_pressure"
+    ],
+    "description": "Die Rollen arbeiten an einem gemeinsamen Cockpit, und mehrere zentrale Felder benötigen je einen Würfel beider Personen. Weil die konkreten Würfelergebnisse verborgen bleiben und während der Einsatzphase nicht besprochen werden dürfen, muss jeder aus den Aktionen des Partners auf dessen Möglichkeiten schließen. Eine vermeintlich lokale Entscheidung kann die gemeinsame Fluglage, Geschwindigkeit oder verbleibende Aktionsreihenfolge entscheidend verändern.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "prioritization",
+      "information_management",
+      "cooperation",
+      "action_efficiency"
+    ],
+    "description": "Jeder Würfel muss zugleich nach Wert, Instrument, Zeitpunkt und Signalwirkung beurteilt werden. Man wägt Pflichtfelder gegen vorbereitende Aufgaben ab, entscheidet über den Einsatz knapper Korrekturmittel und versucht, dem Partner genügend Flexibilität für dessen unbekannte Würfel zu lassen.",
+    "interesting_dilemmas": "Soll ein guter Wert sofort ein kritisches gemeinsames Instrument absichern oder für eine rollenexklusive Aufgabe reserviert werden? Ist es besser, früh eindeutig zu signalisieren, was man leisten kann, oder zunächst abzuwarten, um auf den Partner zu reagieren? Häufig konkurrieren unmittelbare Stabilität und Geschwindigkeit mit langfristig zwingenden Vorbereitungen wie Klappen, Fahrwerk und Bremsen.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein unpassender Wert kann ein Instrument in eine gefährliche Richtung verschieben, einen benötigten Platz belegen oder den Partner zu einer falschen Annahme verleiten. Da Würfel und Runden knapp sind, lassen sich solche Fehler oft nur mit teuren Korrekturen auffangen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Die eigenen Würfel sind bekannt, die des Partners jedoch nicht. Dadurch bleibt selbst bei klarer gemeinsamer Strategie offen, welche Person bestimmte Aufgaben zuverlässig erfüllen kann. Unterschiedliche Flughäfen und Module verändern zusätzlich die relevanten Risiken und Prioritäten.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Gemeinsame Steuerung eines Passagierflugzeugs während des Landeanflugs",
+    "integration_level": "integrated",
+    "description": "Das Team reguliert Fluglage und Schub, baut Geschwindigkeit ab, räumt Verkehr aus dem Anflugweg und bereitet Klappen, Fahrwerk sowie Bremsen vor. Diese Systeme sind abstrahiert, greifen aber in einer thematisch plausiblen Reihenfolge ineinander. Die Rollenverteilung und die eingeschränkte Kommunikation verstärken das Gefühl, unter Cockpitdruck gemeinsam Verantwortung zu tragen.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "focused",
+      "collaborative",
+      "tactical",
+      "immersive",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man beobachtet jede Platzierung des Partners, interpretiert sie als Hinweis und berechnet sofort neu, welche Instrumente noch bedient werden müssen. Da abwechselnd gesetzt wird und die gemeinsame Lage sich ständig verändert, bleibt man fast durchgehend beteiligt.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "restricted_communication"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "anticipation",
+      "relief",
+      "satisfaction"
+    ],
+    "secondary": [
+      "cleverness",
+      "anxiety",
+      "frustration",
+      "triumph",
+      "camaraderie",
+      "regret"
+    ],
+    "description": "Die Partie pendelt zwischen konzentriertem Grübeln und kurzen Momenten starker Erleichterung, wenn der Partner ein Signal richtig versteht. Kritische Würfe und die letzten Schritte des Anflugs erzeugen Druck; eine saubere Landung fühlt sich wie eine gemeinsam erarbeitete Leistung an."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "social_misreads",
+      "unexpected_outcomes",
+      "roleplay"
+    ],
+    "description": "Humor ist ein Nebenprodukt der Zusammenarbeit, etwa wenn beide völlig unterschiedliche Pläne vermutet haben oder ein dramatisch schlechter Wurf Cockpitkommentare provoziert. Ohne entsprechendes Rollenspiel bleibt die Atmosphäre eher konzentriert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Das System stellt beide Rollen vor gemeinsame Gefahren; direkte Angriffe, Konkurrenz und persönliche Siegbedingungen fehlen. Unterschiedliche Prioritäten können soziale Reibung erzeugen, sind aber kein mechanischer Konflikt.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kompakten Anflugphasen: kurz gemeinsam planen, verdeckt würfeln, dann abwechselnd und schweigend einsetzen. Dieser Rhythmus wechselt zwischen offener Abstimmung und hochkonzentrierter Ausführung. Neue Module können zusätzliche Prüfschritte einführen, ohne die Grundstruktur aufzulösen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Zwischen den eigenen Einsätzen liegt meist nur eine Partneraktion, die genau beobachtet werden muss. Längere Pausen entstehen vor allem, wenn jemand viele mögliche Platzierungen durchrechnet; in eingespielten Teams ist die wahrgenommene Wartezeit sehr gering.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundlogik der Instrumente ist schnell erfassbar, doch gute Abstimmung verlangt Erfahrung mit Prioritäten, Wahrscheinlichkeiten und der nonverbalen Bedeutung verschiedener Platzierungsreihenfolgen. Szenarien und Module verschieben diese Prioritäten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Rollen, Flughafenanforderungen und grobe Prioritäten geklärt. Die ersten Runden bieten meist noch Spielraum, verlangen aber bereits Entscheidungen darüber, wann langfristige Landungsvorbereitungen beginnen.",
+    "midgame": "Verkehr, Geschwindigkeit und Konfiguration konkurrieren zunehmend um Würfel. Frühere Entscheidungen engen die Optionen ein, und das Team muss erkennen, welche Aufgaben nicht länger aufgeschoben werden dürfen.",
+    "endgame": "Beim Erreichen des Flughafens müssen Fluglage, Geschwindigkeit und Landekonfiguration gleichzeitig stimmen. Die letzten Würfel sind häufig besonders angespannt, weil ein einzelner Wert über eine saubere Landung oder das sofortige Scheitern entscheiden kann.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Flughäfen, Schwierigkeitsstufen und freigeschaltete Module verändern Anflugbedingungen und zusätzliche Aufgaben. Würfelergebnisse und Partnerentscheidungen sorgen innerhalb desselben Szenarios für taktische Abweichungen. Wiederholungen dienen nicht nur dem Lösen eines Puzzles, sondern auch dem Einspielen gemeinsamer Kommunikationsmuster."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Würfelwerte können kritische Pläne durchkreuzen",
+      "why_it_may_bother_some_players": "Obwohl es Korrekturmöglichkeiten gibt, können ungünstige Würfe in engen Situationen die Auswahl stark beschränken oder zum Scheitern beitragen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Einzelne Platzierungen können unverhältnismäßig folgenreich wirken",
+      "why_it_may_bother_some_players": "Ein falsch gesetzter Würfel kann ein Pflichtinstrument gefährden, ein Missverständnis auslösen oder eine später zwingende Aktion unmöglich machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Das Erlebnis hängt stark von der Abstimmung des Duos ab",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche Denkgeschwindigkeiten oder Kommunikationsstile können dazu führen, dass sich eine Person unverstanden oder ausgebremst fühlt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Verdeckte Informationen fördern langes Durchrechnen",
+      "why_it_may_bother_some_players": "Da jeder Würfel mehrere Funktionen und Signalwirkungen haben kann, können perfektionistisch veranlagte Personen vor einer Platzierung lange grübeln.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Aufgeschobene Pflichtaufgaben verdichten sich gegen Ende",
+      "why_it_may_bother_some_players": "Wer früh Ressourcen verliert oder die Landekonfiguration zu spät beginnt, hat in den letzten Runden oft nur noch wenige realistische Rettungswege.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "eng verzahnte Kooperation statt aufgeteilter Einzelaufgaben mögen",
+      "Freude daran haben, Absichten aus nonverbalen Signalen abzuleiten",
+      "unter knappen Vorgaben taktisch improvisieren möchten",
+      "Würfelzufall akzeptieren, wenn er durch Priorisierung und begrenzte Korrekturen beeinflussbar bleibt",
+      "thematisch nachvollziehbare Systeme und eskalierenden Zeitdruck mögen",
+      "Szenarien gern wiederholen, um als Team bessere Routinen zu entwickeln"
+    ],
+    "less_suitable_for_players_who": [
+      "während jeder Entscheidung frei und detailliert kommunizieren möchten",
+      "Würfelergebnisse als störenden Kontrollverlust empfinden",
+      "Fehler ohne harte unmittelbare Konsequenzen bevorzugen",
+      "hauptsächlich kompetitive oder konfrontative Interaktion suchen",
+      "bei kooperativen Spielen vollständige Information und gemeinsam ausdiskutierte Züge erwarten",
+      "unter Entscheidungsdruck oder bei missverstandenen Signalen schnell frustriert sind"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "thematic",
+      "puzzle_like",
+      "high_agency",
+      "low_downtime",
+      "group_dependent",
+      "story_generating",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "restricted_communication_cooperation",
+      "cooperative_dice_puzzle",
+      "two_role_coordination",
+      "scenario_based_cooperative_puzzle",
+      "tactical_crisis_management"
+    ],
+    "primary_experience_family": "Kooperatives Kommunikations- und Würfelpuzzle",
+    "secondary_experience_families": [
+      "Szenariobasiertes Krisenmanagement",
+      "Thematische Zweierkooperation",
+      "Taktisches Risikomanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Sky Team ist ein kooperatives Cockpitpuzzle, in dem Pilot und Copilot gemeinsam einen Landeanflug bewältigen. Vor jeder Runde werden Prioritäten besprochen; nach dem verdeckten Würfeln darf nicht mehr kommuniziert werden, während beide abwechselnd Würfel auf gemeinsame und rollenspezifische Instrumente setzen. Fluglage, Schub, Verkehr und Landekonfiguration konkurrieren um knappe Aktionen. Die Interaktion ist extrem eng, weil jede Platzierung zugleich eine Aktion und ein indirektes Signal an den Partner ist. Würfel erzeugen relevante Unsicherheit, doch Korrekturmittel, Reihenfolge und flexible Priorisierung sichern ein hohes Maß an Einfluss. Das Spiel fühlt sich konzentriert, angespannt und thematisch schlüssig an, mit einem meist dramatischen Finale. Es passt besonders zu Duos, die nonverbale Abstimmung, taktische Improvisation und wiederholbare Szenarien mögen.",
+    "preference_match_signals": [
+      "mag eng verzahnte Kooperation",
+      "mag eingeschränkte Kommunikation",
+      "mag taktische Anpassung",
+      "mag Würfel als lösbares Risikoelement",
+      "mag thematische Systeme",
+      "mag eskalierenden Druck",
+      "mag Szenarien mit variablen Zusatzregeln"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Würfelzufall",
+      "möchte jederzeit frei kommunizieren",
+      "mag keine harten Fehlerfolgen",
+      "sucht direkte Konkurrenz",
+      "mag keine gruppenabhängige Kooperation",
+      "möchte Entscheidungen ohne Zeit- oder Präzisionsdruck treffen"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "restricted_communication",
+      "dice_placement",
+      "hidden_information",
+      "high_interaction",
+      "tactical",
+      "thematic",
+      "risk_management",
+      "scenario_variability",
+      "low_downtime",
+      "two_role_coordination",
+      "escalating_tension"
+    ],
+    "embedding_text": "Sky Team ist ein eng verzahntes kooperatives Würfel- und Kommunikationspuzzle über die gemeinsame Landung eines Passagierflugzeugs. Pilot und Copilot besprechen vor einer Runde ihre Prioritäten, würfeln dann verdeckt und dürfen während der abwechselnden Platzierung nicht mehr miteinander sprechen. Sie bedienen gemeinsame Instrumente für Fluglage und Schub, beseitigen Verkehr und bereiten Klappen, Fahrwerk sowie Bremsen vor. Jede Platzierung ist zugleich Aktion und nonverbales Signal: Wert, Ziel und Reihenfolge verraten dem Partner etwas über die eigenen Möglichkeiten, können aber auch missverstanden werden. Die zentralen Entscheidungen betreffen Priorisierung, Timing, Risikoverteilung und den Einsatz begrenzter Korrekturmittel. Würfel sorgen für deutliche Unsicherheit und erzwingen Improvisation, während flexible Einsatzfelder und Modifikationen ein hohes Gefühl von Einfluss erhalten. Die Interaktion ist sehr hoch, die Konfrontation fehlt vollständig, und Downtime bleibt gering, weil jede Partneraktion die gemeinsame Lage verändert. Der Anflug erzeugt eskalierende Spannung und endet meist in einem klaren, emotionalen Höhepunkt. Thema und Mechanismen greifen stark ineinander; die abstrakten Instrumente bilden eine nachvollziehbare Landesequenz. Reibung entsteht durch harte Fehlerfolgen, ungünstige Würfe und die Abhängigkeit von einem kompatiblen Kommunikationsstil. Besonders passend ist das Spiel für Duos, die eingeschränkte Kommunikation, taktische Kooperation, thematischen Druck und variable Szenarien mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte des Würfelzufalls und das Analyseparalyse-Risiko variieren deutlich mit Szenario, Modulen und Erfahrung des Teams.",
+      "Humor und Rollengefühl hängen stärker als die übrigen Kerneigenschaften vom Spielstil des Duos ab."
+    ]
+  }
+}

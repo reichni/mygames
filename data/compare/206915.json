@@ -1,0 +1,125 @@
+{
+  "id": 206915,
+  "name": "Tempel des Schreckens",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2016,
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "recommendedPlayersRaw": "4-10",
+  "bestPlayersRaw": "6-7",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.14,
+  "rating": 7.25,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 6,
+    "communication": 9,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 6,
+    "player_agency": 6,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag soziale Deduktion",
+    "mag Bluff und geheime Rollen",
+    "mag sehr hohe Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag intensive Tischgespräche",
+    "mag dramatische Enthüllungen",
+    "mag geringe Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine gruppenabhängigen Spiele",
+    "mag keinen sozialen Druck",
+    "möchte nicht lügen oder beschuldigen",
+    "mag keinen relevanten Zufall",
+    "bevorzugt langfristige strategische Planung",
+    "erwartet eindeutig lösbare Deduktion"
+  ],
+  "comparison_keywords": [
+    "social_deduction",
+    "hidden_roles",
+    "bluffing",
+    "high_interaction",
+    "table_talk",
+    "team_conflict",
+    "hidden_information",
+    "dramatic_reveals",
+    "tactical",
+    "group_dependent",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem Social-Deduction-Spiel gehören alle heimlich entweder zu den Abenteurern oder zu den Tempelwächtern. Reihum entscheidet die Gruppe anhand von Behauptungen und Verdächtigungen, bei wem eine verdeckte Kammer geöffnet wird: Die Abenteurer suchen alle Schätze, während die Wächter sie in Fallen laufen lassen wollen. Das Erlebnis ist kurz, gesprächig und von Bluff, Misstrauen und plötzlichen Enthüllungen geprägt.",
+    "core_hook": "Jeder kennt nur die eigenen verdeckten Kammern, sodass selbst ehrliche Aussagen unvollständig sein können und Lügen schwer von Irrtümern zu unterscheiden sind.",
+    "player_mindset": "Wer wirkt glaubwürdig, welche Behauptungen passen zu den bisherigen Enthüllungen, und wie kann ich die nächste Öffnung zugunsten meines geheimen Teams beeinflussen?"
+  },
+  "compact_summary": "Tempel des Schreckens ist ein kompaktes Hidden-Role-Spiel, in dem Abenteurer Schätze suchen und verdeckte Tempelwächter sie zu Fallen lenken. Jeder kennt nur die eigenen verdeckten Kammern und beschreibt deren Inhalt gegenüber der Gruppe; gemeinsam wird entschieden, wo als Nächstes geöffnet wird. Der Kernreiz liegt im Mischen von Wahrheit und Lüge, im Prüfen früherer Aussagen und im Lesen sozialer Signale. Die Interaktion ist sehr hoch, die Downtime gering und die Spannung wächst mit jeder Enthüllung. Langfristige Planung spielt eine kleinere Rolle als taktische Anpassung an neue Informationen. Zufällige Verteilungen und unvollständiges Wissen begrenzen die Kontrolle, ohne Entscheidungen bedeutungslos zu machen. Besonders passend ist es für gesprächige Gruppen, die Bluff, Verdächtigungen und dramatische Fehleinschätzungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne bluffen und dabei Wahrheit und Lüge gezielt mischen",
+      "Freude daran haben, Tonfall, Verhalten und Widersprüche anderer zu deuten",
+      "offene Diskussionen, Verdächtigungen und Überzeugungsversuche als Kern eines Spiels mögen",
+      "mit unvollständiger Information und probabilistischen Entscheidungen gut leben können",
+      "kurze, dramatische Enthüllungen und gruppenabhängige Geschichten schätzen",
+      "auch ohne vollständige Kontrolle gerne taktisch improvisieren"
+    ],
+    "less_suitable_for_players_who": [
+      "ein objektiv lösbares Deduktionsrätsel statt sozialer Menschenkenntnis erwarten",
+      "ungern lügen, beschuldigen oder sich öffentlich rechtfertigen",
+      "starken Einfluss redegewandter Mitspieler vermeiden möchten",
+      "Zufall bei entscheidenden Enthüllungen als unfair empfinden",
+      "lieber langfristig planen als fortlaufend auf Gespräch und Verdacht zu reagieren",
+      "ein weitgehend stilles oder unabhängig optimierbares Spielerlebnis suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächsbereitschaft und Bluffkultur",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wenn wenig argumentiert wird oder Täuschung nur widerwillig stattfindet, verliert das Spiel einen grossen Teil seiner Spannung und Entscheidungstiefe."
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleicher Einfluss auf die Gruppenauswahl",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Redegewandte oder sehr selbstsichere Personen können die Diskussion prägen und leisere Spieler überstimmen, unabhängig von der Qualität ihrer Informationen."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt probabilistisch und sozial",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ein logisch eindeutig lösbares Rätsel erwartet, kann die Mehrdeutigkeit von Aussagen und die Abhängigkeit von Menschenkenntnis als beliebig empfinden."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Zufällige Verteilung der verdeckten Kammern",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine riskante Öffnung kann trotz plausibler Argumentation sofort eine Falle treffen, während günstige Verteilungen Täuschungen erleichtern oder erschweren."
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliches Lügen, Beschuldigen und Verteidigen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer ungern im Mittelpunkt steht oder persönliche Verdächtigungen unangenehm findet, kann sich trotz einfacher Regeln stark unter Druck gesetzt fühlen."
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Deep Sea Adventure",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle tauchen entlang derselben Strecke nach Schätzen und müssen rechtzeitig zum gemeinsamen U-Boot zurückkehren. Mitgenommene Schätze verlangsamen die Bewegung und lassen den gemeinsam genutzten Sauerstoff schneller schwinden, sodass persönliche Gier die gesamte Gruppe gefährdet. Das Ergebnis ist ein knappes, schadenfrohes Push-your-Luck-Rennen mit einfachen Entscheidungen, aber überraschend viel gegenseitigem Druck.",
+    "core_hook": "Jeder geborgene Schatz macht seinen Besitzer langsamer und leert zugleich den gemeinsamen Sauerstoffvorrat schneller.",
+    "player_mindset": "Wie tief kann ich tauchen und wie viele Schätze kann ich tragen, ohne dass der Sauerstoff vor meiner Rückkehr aufgebraucht ist – und wie sehr werden die anderen unsere gemeinsame Reserve belasten?",
+    "one_paragraph_summary": "Deep Sea Adventure verdichtet Push-your-Luck auf einen gemeinsam genutzten Sauerstoffvorrat: Alle wollen wertvolle Schätze bergen, doch jeder getragene Schatz reduziert die eigene Beweglichkeit und beschleunigt den Sauerstoffverbrauch für alle. Man wägt Tiefe, Rückweg, unbekannte Schatzwerte und das Verhalten der Konkurrenz gegeneinander ab. Die Würfel sorgen für erhebliche Unsicherheit, aber viele Katastrophen entstehen ebenso aus kollektiver Gier und zu spätem Umkehren. Partien fühlen sich schnell, angespannt, chaotisch und häufig komisch an; wer unter Wasser bleibt, verliert seine Beute, kann aber in späteren Tauchgängen erneut um versunkene Schätze kämpfen."
+  },
+  "core_experience": {
+    "what_you_do": "Man würfelt seine Bewegung entlang einer gemeinsamen Tauchroute aus, entscheidet unterwegs, ob man einen verdeckten Schatz aufnimmt oder ablegt, und wählt den Zeitpunkt zum endgültigen Umkehren. Getragene Schätze verringern die Bewegung und verbrauchen zu Beginn des eigenen Zuges gemeinsamen Sauerstoff. Nur Beute, die zurück ins U-Boot gelangt, zählt; über mehrere Tauchgänge versucht man, Risiko und Ertrag besser auszubalancieren als die Konkurrenz.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Den Umkehrpunkt ausreizen",
+        "explanation": "Der zentrale Nervenkitzel liegt darin, noch etwas tiefer zu tauchen oder einen weiteren Schatz mitzunehmen, obwohl jeder zusätzliche Schritt den Rückweg riskanter macht."
+      },
+      {
+        "type": "risk_management",
+        "label": "Gemeinsames Risiko, private Belohnung",
+        "explanation": "Die Beute gehört dem Einzelnen, während ihr Sauerstoffverbrauch alle trifft. Dadurch muss man nicht nur das eigene Risiko, sondern auch die Gier der anderen einkalkulieren."
+      },
+      {
+        "type": "racing",
+        "label": "Rückweg gegen die Sauerstoffuhr",
+        "explanation": "Nach dem Umkehren wird die Partie zum Wettrennen zurück zum U-Boot, bei dem schwere Last und Würfelpech dramatische Folgen haben können."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Kollektive Selbstüberschätzung",
+        "explanation": "Viele erinnerungswürdige Momente entstehen, wenn mehrere Personen zu viel Beute tragen und sich gegenseitig den Sauerstoff für den Rückweg nehmen."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Sauerstoff ist ein gemeinsamer Countdown, wird aber durch individuelle Beute beschleunigt; dadurch erzeugt jede gierige Entscheidung negative Folgen für alle.",
+      "Schätze sind beim Aufnehmen nur grob nach ihrer Tiefe einzuschätzen und werden erst nach erfolgreicher Rückkehr aufgedeckt, sodass Risiko und Wert nie vollständig vergleichbar sind.",
+      "Beute ist zugleich Belohnung und Belastung: Jeder getragene Schatz reduziert die gewürfelte Bewegung und verlängert damit den gefährlichen Rückweg.",
+      "Gescheiterte Tauchgänge verändern die Route, weil verlorene Schätze gebündelt und in späteren Runden wieder erreichbar werden können.",
+      "Die Regeln sind knapp, doch der gemeinsame Sauerstoff macht aus einem einfachen Würfelrennen eine soziale Tragikomödie über Gier und schlechtes Timing."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 8,
+    "narrative_emergence": 7,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Es gibt kaum direkte Angriffe, doch alle verändern denselben Sauerstoffvorrat und bewegen sich auf derselben Route. Wer viel trägt, kann den Rückweg sämtlicher Taucher ruinieren; außerdem beeinflussen Lücken, abgelegte Schätze und Positionen die Bewegungsmöglichkeiten.",
+    "tension": "Der sichtbar sinkende Sauerstoff, die unsichere Bewegungsweite und die Frage, ob andere noch mehr Beute aufnehmen, erzeugen einen stetig zunehmenden Zeitdruck. Besonders nach dem Umkehren kann jeder Würfelwurf über Rettung oder Totalverlust entscheiden.",
+    "confrontation": "Die Gegnerschaft ist überwiegend indirekt. Man schädigt andere vor allem durch egoistischen Sauerstoffverbrauch und Konkurrenz um erreichbare Schätze, nicht durch gezielte Angriffe.",
+    "planning_vs_reacting": "Eine grobe Risikostrategie ist möglich, doch exakte Langzeitplanung scheitert an Würfeln, verdeckten Werten und den Entscheidungen der anderen. Erfolgreiches Spiel verlangt vor allem laufende Neubewertung des Sauerstoffs und einen rechtzeitigen Kurswechsel.",
+    "uncertainty_and_luck": "Würfel bestimmen die Bewegung, Schatzwerte bleiben bis zur Rückkehr verborgen und gegnerische Gier ist schwer vorherzusagen. Die Entscheidung, wie viel Risiko man eingeht, bleibt bedeutsam, aber einzelne Würfe können auch einen vernünftigen Rückweg scheitern lassen.",
+    "communication": "Absprachen sind regeltechnisch nicht nötig, doch Warnungen, Vorwürfe, Schadenfreude und halb ernst gemeinte Appelle zum Umkehren gehören häufig zum Tischgeschehen. Verbindliche Kooperation gibt es nicht.",
+    "downtime_and_parallel_play": "Züge sind kurz, und fremde Entscheidungen verändern Sauerstoff und Route unmittelbar. Man kann den eigenen nächsten Zug nur begrenzt vorausplanen, bleibt aber durch den gemeinsamen Countdown aufmerksam beteiligt.",
+    "humor": "Komik entsteht vor allem aus kollektivem Übermut, spektakulär knappen Fehlschlägen und dem Widerspruch zwischen gegenseitigen Warnungen und eigener Gier. Wie stark dies ausgespielt wird, hängt von der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt Hoffnung, Panik, Schadenfreude und Frust in rascher Folge. Der Verlust aller getragenen Schätze kann hart wirken, wird durch die kurze, chaotische Struktur aber oft als gemeinsames Missgeschick erlebt.",
+    "theme": "Das Tauchen mit begrenztem Sauerstoff wird mechanisch klar abgebildet: Tieferes Vordringen verspricht wertvollere Funde, Last verlangsamt und der gemeinsame Vorrat zwingt zur Rückkehr. Die abstrakte Route bleibt einfach, trägt das Thema aber funktional.",
+    "player_agency": "Die wichtigsten Entscheidungen – Schatz aufnehmen, ablegen und umkehren – haben klare Konsequenzen. Hoher Würfeleinfluss und unberechenbarer Sauerstoffverbrauch begrenzen jedoch die Kontrolle über das Ergebnis.",
+    "mistakes_and_recovery": "Zu spätes Umkehren oder übermäßiges Beladen kann die gesamte Beute eines Tauchgangs kosten. Da mehrere Tauchgänge gespielt werden und verlorene Schätze später gebündelt wieder auftauchen, bleiben Aufholchancen bestehen, sind aber ebenfalls riskant."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure",
+      "positional_pressure",
+      "shared_incentives"
+    ],
+    "description": "Alle konkurrieren um Schätze, teilen aber einen Sauerstoffvorrat, dessen Verbrauch durch individuelle Last steigt. Dadurch ist selbst eine rein eigennützige Entscheidung für die gesamte Gruppe relevant. Die Route erzeugt zusätzlich Positionsdruck: Aufgenommene oder abgelegte Plättchen verändern die Strecke, und weiter vorne liegende Taucher erreichen andere Chancen als Nachzügler.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "tactical_adaptation",
+      "opportunism",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen sind klein, aber folgenreich: weiterziehen oder umkehren, einen Schatz aufnehmen oder liegen lassen, Last abwerfen oder behalten. Man schätzt verbleibenden Sauerstoff, Rückweg, eigene Last, Positionen und wahrscheinliches Verhalten der anderen ab, ohne den Ausgang exakt berechnen zu können.",
+    "interesting_dilemmas": "Tiefere Schätze versprechen höhere Werte, verlängern aber den Rückweg. Jeder zusätzliche Fund kann den eigenen Ertrag steigern, reduziert zugleich die Bewegung und beschleunigt den Sauerstoffverbrauch. Früh umzukehren ist sicherer, kann aber wenig einbringen; langes Warten eröffnet Chancen und kann in einem vollständigen Verlust enden.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein zu später Richtungswechsel oder ein zusätzlicher Schatz kann den Rückweg unmöglich machen und alle in diesem Tauchgang getragenen Schätze kosten. Fehler sind deutlich, aber nicht zwingend über die gesamte Partie endgültig.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die Bewegungsweite wird gewürfelt und durch die eigene Last reduziert. Schatzwerte sind beim Bergen verdeckt, während die Entscheidungen der anderen den gemeinsamen Sauerstoff schneller oder langsamer leeren können. Man kennt die aktuelle Lage, aber nicht zuverlässig, ob der geplante Rückweg gelingt.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Waghalsige Tiefseetaucher bergen aus einem gemeinsamen U-Boot Schätze und teilen sich dabei einen knappen Sauerstoffvorrat.",
+    "integration_level": "integrated",
+    "description": "Tiefe, wertvollere Funde, belastende Beute, verlangsamte Bewegung und schwindender Sauerstoff greifen direkt ineinander. Der gemeinsame Vorrat übersetzt die fragwürdige Logik konkurrierender Taucher mit derselben Luftreserve in eine prägnante spielerische Dynamik. Die Darstellung bleibt stilisiert, doch die zentralen Entscheidungen sind aus dem Thema heraus verständlich.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "humorous",
+      "chaotic",
+      "competitive",
+      "energetic",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wie viel Sauerstoff andere durch ihre Last verbrauchen, beobachtet ihre Richtungswechsel und schätzt den eigenen Rückweg neu ein. Häufig kommentiert die Gruppe riskante Schatzaufnahmen, warnt vor dem drohenden Ersticken oder feiert und verspottet knappe Würfe.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "greed",
+      "panic",
+      "laughter"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "relief",
+      "frustration",
+      "surprise",
+      "regret",
+      "hope",
+      "rivalry"
+    ],
+    "description": "Die emotionale Kurve beginnt mit optimistischer Gier und kippt häufig in hektische Sorge um den Rückweg. Knappe Rettungen erzeugen Erleichterung und Triumph, während gemeinsames Scheitern oft zugleich frustrierend und komisch ist. Besonders prägend ist die Schadenfreude, wenn ein überladener Taucher kurz vor dem U-Boot liegen bleibt."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System produziert regelmäßig ironische Situationen: Alle mahnen zur Vorsicht, nehmen aber selbst noch einen Schatz; ein vermeintlich sicherer Rückweg endet durch schlechte Würfe; oder ein besonders gieriger Taucher verbraucht die letzte Luft. Die Regeln liefern die Pointe, die Gruppe bestimmt jedoch, wie stark sie ausgespielt wird.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht über den gemeinsamen Sauerstoff, die Konkurrenz um Schätze und die Position auf der Route. Der Schaden ist meist eine Nebenwirkung eigennütziger Entscheidungen statt eines gezielten Angriffs, kann sich aber sehr persönlich anfühlen, wenn jemand durch zusätzliche Last die Luft für alle aufbraucht.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen, leicht lesbaren Zügen. Zu Beginn eines Tauchgangs bewegen sich alle meist zügig nach unten; mit sinkendem Sauerstoff werden Richtungs- und Schatzentscheidungen angespannter. Die einfache Zugstruktur hält das Tempo hoch, während Würfelwürfe und Sauerstoffanpassungen ständig sichtbare Konsequenzen erzeugen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die einzelnen Züge sind kurz. Obwohl Aktionen nicht simultan ausgeführt werden, bleibt man durch den gemeinsamen Sauerstoff und die sich verändernde Route aufmerksam; längere Wartephasen entstehen höchstens bei ungewöhnlich zögerlichen Gruppen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidungen sind sofort verständlich, doch gutes Risikogefühl verlangt Erfahrung mit Bewegungswahrscheinlichkeiten, Last und dem typischen Übermut der Gruppe. Meisterschaft bleibt begrenzt, weil Zufall und Mitspieler erheblichen Einfluss behalten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Ein Tauchgang beginnt meist optimistisch und schnell: Die Strecke ist offen, der Sauerstoff voll und die ersten Schätze wirken noch bezahlbar.",
+    "midgame": "Mit wachsender Last sinkt die Beweglichkeit, der Sauerstoff fällt schneller und erste Taucher drehen um. Jede weitere Schatzaufnahme verändert die Risikorechnung für alle.",
+    "endgame": "Der Rückweg wird häufig zu einer Folge angespannter Würfe, bei denen einzelne Bewegungspunkte über gerettete oder verlorene Beute entscheiden. Das Ende eines Tauchgangs kann triumphal, komisch-katastrophal oder plötzlich sein.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Das Material und die grundlegenden Optionen ändern sich wenig, doch Würfel, verdeckte Schatzwerte, wechselnde Positionen und das Verhalten der Gruppe erzeugen unterschiedliche Risikoverläufe. Besonders die Bereitschaft der Mitspieler, früh umzukehren oder kollektiv zu überziehen, prägt jede Partie. Die strategische Bandbreite bleibt bewusst schmal und konzentriert sich auf Timing und Risikobereitschaft."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Hoher Einfluss einzelner Bewegungswürfe",
+      "why_it_may_bother_some_players": "Auch ein vernünftig eingeschätzter Rückweg kann durch mehrere niedrige Würfe scheitern, während riskanteres Spiel belohnt werden kann.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Gemeinsamer Sauerstoff wird von fremden Entscheidungen bestimmt",
+      "why_it_may_bother_some_players": "Die eigene Beute kann verloren gehen, weil andere mehr Schätze tragen oder später umkehren als erwartet. Wer individuelle Kontrolle erwartet, kann dies als unfair empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Scheitern kostet die gesamte Beute eines Tauchgangs",
+      "why_it_may_bother_some_players": "Ein einziger zu optimistischer Richtungs- oder Aufnahmeentscheid kann mehrere zuvor erfolgreiche Züge entwerten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst schmale Aktions- und Entscheidungsstruktur",
+      "why_it_may_bother_some_players": "Wer langfristige Entwicklung oder viele strategische Wege sucht, kann die wiederkehrende Folge aus Würfeln, Aufnehmen und Umkehren als zu gleichförmig erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Wirkung hängt von gemeinsamer Risikobereitschaft und Tischreaktionen ab",
+      "why_it_may_bother_some_players": "Sehr vorsichtige oder stille Gruppen können Spannung und Komik reduzieren, während extrem chaotische Gruppen planbare Entscheidungen fast bedeutungslos erscheinen lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck mit sichtbarem, gemeinsamem Risiko mögen",
+      "über knappe Würfelwürfe, kollektive Gier und spektakuläres Scheitern lachen können",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "gerne beobachten, wie fremde Entscheidungen die eigene Risikorechnung verändern",
+      "hohe Unsicherheit akzeptieren, solange sie dramatische Tischmomente erzeugt",
+      "indirekte Interaktion ohne gezielte Angriffe mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "Ergebnisse möglichst stark durch langfristige Strategie kontrollieren möchten",
+      "starken Würfeleinfluss als unfair empfinden",
+      "nicht möchten, dass fremde Risikobereitschaft den eigenen Erfolg gefährdet",
+      "bei vollständigem Verlust zuvor gesammelter Beute schnell frustriert sind",
+      "eine große Vielfalt an Aktionen, Kombinationen oder Entwicklungswegen erwarten",
+      "ein ruhiges Optimierungsspiel ohne Schadenfreude und Gruppendruck suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "push_your_luck",
+      "tactical",
+      "reactive",
+      "race_like",
+      "swingy",
+      "funny",
+      "story_generating",
+      "group_dependent",
+      "low_downtime",
+      "chaotic"
+    ],
+    "similar_experience_tags": [
+      "shared_resource_push_your_luck",
+      "chaotic_push_your_luck",
+      "tactical_race",
+      "shared_incentive_game",
+      "system_generated_comedy"
+    ],
+    "primary_experience_family": "Interaktives Push-your-Luck-Rennspiel",
+    "secondary_experience_families": [
+      "Gemeinsames-Ressourcen-Dilemma",
+      "Taktisches Würfelrennen",
+      "Schadenfrohes Risikospiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Deep Sea Adventure ist ein kompaktes Push-your-Luck-Rennen, in dem alle entlang derselben Tauchroute Schätze bergen und zum U-Boot zurückkehren müssen. Jeder getragene Schatz reduziert die eigene Bewegung und beschleunigt den Verbrauch des gemeinsamen Sauerstoffs. Der Kernreiz liegt im Umkehrzeitpunkt: Tieferes Tauchen verspricht wertvollere Beute, doch Würfel, verdeckte Schatzwerte und die Gier der anderen machen den Rückweg unsicher. Die Interaktion ist hoch, obwohl direkte Angriffe selten sind, weil jede Last die Überlebenschance aller verändert. Züge sind kurz, die Spannung steigt stark an und Fehlschläge erzeugen häufig Schadenfreude oder gemeinsames Gelächter. Planung bleibt grob; taktische Anpassung und Risikobereitschaft dominieren. Passend ist es für Gruppen, die Unsicherheit, indirekten Konflikt und dramatische Katastrophen mögen, weniger für Spieler mit hohem Kontrollbedürfnis.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag hohe indirekte Interaktion",
+      "mag taktische Anpassung",
+      "mag dramatische Würfelmomente",
+      "mag systemerzeugte Komik",
+      "mag kurze Züge und geringe Downtime",
+      "mag gemeinsame Ressourcen mit konkurrierenden Interessen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Würfeleinfluss",
+      "möchte hohe individuelle Kontrolle",
+      "mag keinen vollständigen Beuteverlust",
+      "möchte langfristige strategische Entwicklung",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte nicht durch fremde Risikobereitschaft geschädigt werden"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "shared_oxygen",
+      "high_interaction",
+      "indirect_conflict",
+      "dice_movement",
+      "hidden_values",
+      "tactical",
+      "race",
+      "swingy",
+      "group_dependent",
+      "low_downtime",
+      "system_generated_comedy"
+    ],
+    "embedding_text": "Deep Sea Adventure ist ein interaktives Push-your-Luck- und Würfelrennspiel über Taucher, die auf einer gemeinsamen Route Schätze bergen und rechtzeitig zum U-Boot zurückkehren müssen. Die zentrale Entscheidung ist, wann man umkehrt und wie viel Beute man trägt. Tiefere Schätze versprechen höhere Werte, bleiben beim Aufnehmen jedoch verdeckt. Jeder getragene Schatz reduziert die eigene gewürfelte Bewegung und verbraucht zu Beginn des Zuges zusätzlichen Sauerstoff aus einem Vorrat, den alle teilen. Dadurch erzeugt persönliche Gier kollektiven Druck: Auch vorsichtige Spieler können scheitern, wenn andere zu viel Last aufnehmen. Direkte Angriffe sind selten, doch die Interaktion ist hoch, weil Sauerstoff, Route, Positionen und erreichbare Schätze gemeinsam relevant sind. Langfristige Planung spielt eine geringe Rolle; wichtiger sind taktische Neubewertung, Risikomanagement und das Lesen der Risikobereitschaft der Gruppe. Würfel und verdeckte Werte haben starken Einfluss, sodass Kontrolle nur mittel ausgeprägt ist. Die Spannung steigt während jedes Tauchgangs deutlich an und kulminiert in knappen Rückwegwürfen. Typische Emotionen sind Gier, Hoffnung, Panik, Erleichterung, Frust und Schadenfreude. Züge sind kurz, fremde Aktionen bleiben wegen des gemeinsamen Countdowns interessant. Das Tauchthema ist eng mit Last, Tiefe und Sauerstoff verbunden. Reibung entsteht durch Glücksschwankungen, vollständigen Beuteverlust und Abhängigkeit von fremden Entscheidungen. Besonders passend ist das Spiel für Gruppen, die chaotische Risiken, indirekten Konflikt und komische Katastrophen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Komik und Intensität des Tischgesprächs hängen stark von der jeweiligen Gruppe ab.",
+      "Der Grad strategischer Kontrolle wird unterschiedlich bewertet, da erfahrene Spieler Risiken besser einschätzen können, Würfel und fremder Sauerstoffverbrauch aber weiterhin stark wirken."
+    ]
+  }
+}

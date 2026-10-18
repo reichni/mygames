@@ -1,0 +1,344 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die Zwerge",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kooperativen Abenteuerspiel bewegen die Spieler Zwergenhelden durch das Geborgene Land, erfüllen Aufgaben und bekämpfen eindringende Gegner. Währenddessen verschlechtert sich die Lage auf mehreren Leisten, sodass die Gruppe zwischen Missionsfortschritt, Schadensbegrenzung und riskanten Proben abwägen muss. Das Erlebnis ist zugänglich, würfelbetont und von gemeinsamem Krisenmanagement geprägt.",
+    "core_hook": "Die Gruppe versucht eine fortlaufende Abenteuerhandlung voranzutreiben, während immer neue Gegner und eskalierende Bedrohungsleisten sie zu riskanter Priorisierung zwingen.",
+    "player_mindset": "Welche Krise müssen wir sofort eindämmen, wer eignet sich für die nächste Probe, und können wir uns einen riskanten Würfelwurf leisten?",
+    "one_paragraph_summary": "Die Zwerge verbindet kooperative Aufgabenplanung mit einem stetig wachsenden äußeren Druck. Die Helden besitzen unterschiedliche Stärken, reisen zu Schauplätzen, kämpfen gegen Gegner und lösen Proben, deren Erfolg wesentlich von Würfeln abhängt. Weil nach den Aktionen neue Gefahren entstehen und mehrere Verlustbedingungen drohen, diskutiert die Gruppe laufend über Wege, Rollen und Prioritäten. Die Entscheidungen sind bedeutsam, doch einzelne Würfe und gezogene Bedrohungen können Pläne deutlich verändern. Daraus entsteht ein dramatisches, gelegentlich frustrierendes Fantasy-Abenteuer, das stärker von gemeinsamer Improvisation und Risikomanagement als von langfristig berechenbarer Optimierung lebt."
+  },
+  "core_experience": {
+    "what_you_do": "Die Spieler koordinieren individuelle Zwergenhelden, bewegen sie über eine Landkarte, bekämpfen Gegner, bearbeiten Aufgaben und versuchen, die fortschreitende Bedrohung des Landes einzudämmen. Aktionen und Proben werden anhand der Fähigkeiten der Figuren vorbereitet, aber häufig durch Würfel entschieden. Gemeinsam wird abgewogen, ob man die Handlung vorantreibt, lokale Gefahren beseitigt oder eine kritische Leiste stabilisiert.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Krisenmanagement",
+        "explanation": "Mehrere gleichzeitig eskalierende Probleme zwingen die Gruppe, Aufgaben zu verteilen und sich auf eine gemeinsame Reihenfolge zu einigen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Riskante Proben unter Zeitdruck",
+        "explanation": "Die Gruppe kann geeignete Helden und Ziele wählen, muss den Ausgang vieler entscheidender Aktionen aber Würfeln anvertrauen und Fehlschläge einkalkulieren."
+      },
+      {
+        "type": "storytelling",
+        "label": "Szenisches Fantasy-Abenteuer",
+        "explanation": "Aufgaben und Ereignisse führen durch eine erkennbare Handlung und geben Reisen, Kämpfen und Proben einen erzählerischen Zusammenhang."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf neue Bedrohungen",
+        "explanation": "Gezogene Gefahren und misslungene Proben verändern die Prioritäten regelmäßig, sodass starre Pläne selten lange Bestand haben."
+      }
+    ],
+    "distinctive_traits": [
+      "Mehrere Bedrohungsleisten bilden parallel den Zustand des Landes ab und erzeugen unterschiedliche, gleichzeitig relevante Verlustgefahren.",
+      "Die Helden unterscheiden sich in ihren Fähigkeiten, wodurch die Gruppe Aufgaben sinnvoll verteilen kann, ohne den Ausgang vollständig kontrollieren zu können.",
+      "Die Abenteuerstruktur verbindet einzelne Aufgaben mit einer fortschreitenden Handlung statt nur eine abstrakte Siegbedingung abzuarbeiten.",
+      "Der Druck entsteht aus der Kombination von räumlicher Reiseplanung, Gegnerausbreitung und würfelabhängigen Proben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 2,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 6,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kooperation ist eng: Wege, Aufgabenverteilung und der Umgang mit Bedrohungen werden gemeinsam geplant. Die Spieler greifen einander nicht an, beeinflussen aber durch jede Priorität die Optionen und Überlebenschancen der gesamten Gruppe.",
+    "tension": "Gegner und Bedrohungsleisten verschärfen die Lage fortlaufend. Da mehrere Verlustbedingungen gleichzeitig näher rücken können, fühlen sich selbst erfolgreiche Züge oft nur wie vorübergehende Entlastung an.",
+    "confrontation": "Zwischen den Spielern gibt es keine vorgesehene Gegnerschaft. Konflikt findet gegen das Spielsystem statt; Meinungsverschiedenheiten betreffen vor allem die gemeinsame Priorisierung.",
+    "planning_vs_reacting": "Reisewege und die Eignung bestimmter Helden erlauben mittelfristige Planung. Neue Bedrohungen und Würfelergebnisse erzwingen jedoch häufig kurzfristige Kurswechsel, weshalb Anpassungsfähigkeit wichtiger ist als ein starrer Gesamtplan.",
+    "uncertainty_and_luck": "Würfelproben und gezogene Bedrohungen haben spürbaren Einfluss. Die Gruppe kann Wahrscheinlichkeiten durch passende Figuren und Entscheidungen verbessern, aber wichtige Erfolge oder Rückschläge nicht zuverlässig garantieren.",
+    "communication": "Absprachen über Zuständigkeiten, Reihenfolge und akzeptable Risiken gehören zum Kern. Die Kommunikation ist sachlich-kooperativ und dreht sich meist um die dringendste Gefahr.",
+    "downtime_and_parallel_play": "Die Aktionen werden nacheinander ausgeführt, doch fremde Züge betreffen den gemeinsamen Plan und bleiben deshalb relevant. Vorausplanung ist möglich, kann durch neue Ereignisse aber schnell überholt werden.",
+    "humor": "Das Spiel zielt eher auf Abenteuerdruck als auf Komik. Lachen entsteht vor allem gruppenabhängig durch spektakuläre Würfelergebnisse oder unerwartete Fehlschläge.",
+    "emotional_intensity": "Knappe Proben, eskalierende Leisten und drohende Niederlagen erzeugen Anspannung, Erleichterung und gelegentliche Frustration. Besonders späte Würfe können sich entscheidend anfühlen.",
+    "theme": "Reisen, Kämpfe, Heldenfähigkeiten und die Bedrohung des Landes passen nachvollziehbar zur Fantasyhandlung. Abstrakte Leisten und wiederkehrende Proben bleiben jedoch als Spielkonstruktion deutlich sichtbar.",
+    "player_agency": "Die Gruppe entscheidet über Wege, Rollen und Prioritäten und kann Risiken gezielt beeinflussen. Der hohe Einfluss von Würfeln und Bedrohungskarten begrenzt jedoch das Gefühl vollständiger Kontrolle.",
+    "mistakes_and_recovery": "Unnötige Wege, schlecht verteilte Aufgaben oder ignorierte Bedrohungen können sich über mehrere Runden aufschaukeln. Eine Erholung ist möglich, kostet aber meist wertvolle Aktionen und wird bei bereits kritischen Leisten schwierig."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel und müssen ihre individuellen Figuren als gemeinsames Werkzeug einsetzen. Die Interaktion entsteht durch offene Beratung, arbeitsteilige Aufgabenverteilung und die Frage, welche globale Gefahr Vorrang erhält. Mechanische Unterstützung ist weniger zentral als die Verzahnung der Entscheidungen auf dem gemeinsamen Spielplan.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "resource_management",
+      "prioritization",
+      "cooperation",
+      "threat_assessment",
+      "logistics"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Verteilung der Helden auf Aufgaben, effiziente Reisewege, die Auswahl geeigneter Proben und den Zeitpunkt, zu dem eine Bedrohung nicht länger ignoriert werden darf. Da die Lage dynamisch bleibt, geht es weniger um den Aufbau einer langfristigen Strategie als um das bestmögliche Handeln unter wechselndem Druck.",
+    "interesting_dilemmas": "Die Gruppe muss regelmäßig zwischen Fortschritt und Stabilisierung wählen: Eine Aufgabe bringt den Sieg näher, während Kämpfe oder andere Gegenmaßnahmen lediglich verhindern, dass eine kritische Leiste das Spiel beendet. Hinzu kommt die Frage, ob ein mäßig geeigneter Held jetzt würfeln sollte oder ob die Gruppe Zeit für eine bessere Positionierung opfert.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlpriorisierungen verbrauchen nicht nur Aktionen, sondern lassen Bedrohungen weiter eskalieren. Einzelne Fehler sind oft reparierbar, mehrere ineffiziente Runden können jedoch eine kaum noch kontrollierbare Abwärtsspirale auslösen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "random_events",
+      "variable_setup"
+    ],
+    "description": "Der Ausgang vieler Proben wird ausgewürfelt, während Karten neue Gegner oder andere Verschärfungen ins Spiel bringen. Die Gruppe kennt ihre Ziele und Wahrscheinlichkeiten, kann aber weder den Erfolg einer wichtigen Aktion noch die nächste Zuspitzung sicher vorhersagen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Zwergenhelden verteidigen das Geborgene Land gegen eindringende Mächte und erfüllen Aufgaben einer fortlaufenden Fantasyhandlung.",
+    "integration_level": "supported",
+    "description": "Die räumliche Reise, unterschiedliche Heldenstärken, Kämpfe und die zunehmende Bedrohung vermitteln nachvollziehbar eine gefährdete Fantasywelt. Aufgaben und Ereignisse geben den Aktionen erzählerischen Kontext. Gleichzeitig werden viele Situationen über abstrakte Leisten und ähnliche Würfelproben abgewickelt, sodass das Thema die Mechanik stützt, aber nicht jede Entscheidung vollständig aus ihr heraus erklärt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "tense",
+      "focused",
+      "tactical",
+      "dramatic",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Die Spieler verfolgen die gemeinsame Lage, beraten über den nächsten sinnvollen Schritt und bewerten, wie ein Würfelergebnis oder eine neue Bedrohung den Plan verändert. Da fast jede Aktion Folgen für alle hat, bleibt man meist beteiligt, auch wenn nur eine Figur aktiv ist.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "anticipation",
+      "camaraderie",
+      "relief"
+    ],
+    "secondary": [
+      "frustration",
+      "hope",
+      "surprise",
+      "triumph",
+      "regret"
+    ],
+    "description": "Das Spiel lebt vom gemeinsamen Druck, mehrere Krisen gerade noch unter Kontrolle zu halten. Erfolgreiche Proben erzeugen Erleichterung und gemeinschaftlichen Triumph, während schlechte Würfe oder ungünstige Bedrohungen Frustration und das Gefühl einer sich zuspitzenden Lage auslösen können."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Komische Momente entstehen hauptsächlich durch die Reaktionen der Gruppe auf außergewöhnlich gute oder schlechte Würfelergebnisse.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "none"
+    ],
+    "description": "Das Spiel ist vollständig kooperativ; die Spieler bekämpfen systemgesteuerte Gegner und Bedrohungen. Zwischenmenschlicher Konflikt kann höchstens aus unterschiedlichen Einschätzungen der besten gemeinsamen Vorgehensweise entstehen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen kurzen Heldenaktionen, Würfelproben und der Abwicklung neuer Bedrohungen. Dieser Rhythmus erzeugt einen klaren Kreislauf aus Planen, Risiko und Konsequenz, kann aber durch wiederholte Proben und Verwaltungsphasen etwas mechanisch wirken.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Züge laufen nacheinander, doch die gemeinsame Beratung und die Relevanz jeder Aktion halten die meisten Spieler eingebunden. Wartezeit wird eher dann spürbar, wenn eine Person Entscheidungen dominiert oder die Gruppe jede Option ausführlich durchrechnet.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die grundlegenden Abläufe sind vergleichsweise direkt; die Herausforderung liegt vor allem darin, Bedrohungen richtig zu gewichten, Wege effizient zu planen und die begrenzte Kontrolle über Würfelproben sinnvoll zu nutzen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn verteilt die Gruppe Rollen und orientiert sich an den ersten Aufgaben und Reisewegen. Die Bedrohung ist bereits präsent, lässt aber meist noch Raum, einen gemeinsamen Plan zu entwickeln.",
+    "midgame": "Neue Gegner und verschärfte Leisten konkurrieren zunehmend mit dem eigentlichen Missionsfortschritt. Die Gruppe muss häufiger improvisieren und entscheiden, welche Probleme sie bewusst ungelöst lässt.",
+    "endgame": "Gegen Ende verdichten sich Aufgabenfortschritt und Verlustgefahren. Entscheidende Proben können einen dramatischen Abschluss erzeugen, wobei der Ausgang mitunter stark an wenigen Würfen hängt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Helden, Aufgaben, Bedrohungsfolgen und die in der Big Box gebündelten Inhalte sorgen für wechselnde Situationen. Das Grundmuster aus Reisen, Proben, Gegnerbekämpfung und Leistenkontrolle bleibt jedoch stabil. Die Varianz verändert daher vor allem die taktischen Probleme und erzählerischen Stationen, weniger die grundlegende Denkweise."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Entscheidende Würfelproben",
+      "why_it_may_bother_some_players": "Auch gut vorbereitete Aktionen können scheitern, und einzelne Würfe können den Ausgang einer angespannten Partie stark beeinflussen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene kooperative Planung",
+      "why_it_may_bother_some_players": "Da alle Informationen offenliegen und die Züge gemeinsam optimiert werden können, kann eine durchsetzungsstarke Person die Entscheidungen anderer übernehmen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Aufschaukelnde Bedrohungslage",
+      "why_it_may_bother_some_players": "Sind mehrere Leisten und Gegnerlagen zugleich kritisch, kostet die Stabilisierung viele Aktionen und eine echte Erholung wird zunehmend unwahrscheinlich.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrende Probenstruktur",
+      "why_it_may_bother_some_players": "Trotz wechselnder Aufgaben werden viele Herausforderungen über ähnliche Bewegungs-, Kampf- und Würfelabläufe gelöst.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Verwaltung mehrerer Bedrohungen",
+      "why_it_may_bother_some_players": "Gegner, Leisten und Karteneffekte müssen regelmäßig aktualisiert werden, was den Abenteuerfluss punktuell unterbrechen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mit offener gemeinsamer Planung mögen",
+      "gerne mehrere eskalierende Gefahren priorisieren",
+      "Würfelproben als Quelle von Spannung und Abenteuer akzeptieren",
+      "taktische Improvisation einem vollständig berechenbaren Langzeitplan vorziehen",
+      "Fantasyhandlungen und unterschiedliche Heldenrollen als Motivation schätzen",
+      "auch während fremder Züge über den gemeinsamen Plan diskutieren möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "entscheidende Zufallsergebnisse als unfair empfinden",
+      "in kooperativen Spielen individuelle, nicht gemeinsam steuerbare Entscheidungen bevorzugen",
+      "stark verzahnte offene Beratung wegen des Alpha-Spieler-Risikos meiden",
+      "eine tiefgreifende langfristige Strategie mit hoher Berechenbarkeit suchen",
+      "wiederkehrende Würfelproben und Bedrohungsverwaltung schnell monoton finden",
+      "nach Rückschlägen besonders hohe Aufholchancen erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "thematic",
+      "tactical",
+      "reactive",
+      "story_generating",
+      "highly_variable",
+      "group_dependent",
+      "high_agency",
+      "dramatic",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "cooperative_crisis_management",
+      "dice_driven_adventure",
+      "tactical_fantasy_quest",
+      "shared_threat_game",
+      "narrative_cooperative_game"
+    ],
+    "primary_experience_family": "Kooperatives taktisches Abenteuerspiel",
+    "secondary_experience_families": [
+      "Krisenmanagement",
+      "Würfelbasiertes Fantasyspiel",
+      "Szenarienorientiertes Erzählspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Zwerge ist ein kooperatives Fantasy-Abenteuer, in dem individuelle Helden über eine Landkarte reisen, Gegner bekämpfen und Aufgaben einer fortlaufenden Handlung erfüllen. Die Gruppe muss den Missionsfortschritt gegen mehrere eskalierende Bedrohungsleisten abwägen und laufend entscheiden, welche Krise sofortige Aufmerksamkeit verlangt. Offene Beratung und arbeitsteilige Rollenverteilung sorgen für hohe Interaktion und geringe gefühlte Wartezeit, bergen aber ein Alpha-Spieler-Risiko. Reisewege und passende Helden lassen sich planen, doch Würfelproben und gezogene Bedrohungen erzwingen häufig taktische Anpassung. Das Spiel fühlt sich angespannt, gemeinschaftlich und dramatisch an; wichtige Würfe können zugleich befriedigend oder frustrierend sein. Es passt besonders zu Gruppen, die gemeinsames Krisenmanagement, Fantasyhandlung und spürbaren Zufall mögen.",
+    "preference_match_signals": [
+      "mag kooperative Planung",
+      "mag taktische Anpassung",
+      "mag würfelbasiertes Risikomanagement",
+      "mag eskalierendes Krisenmanagement",
+      "mag Fantasy-Abenteuer",
+      "mag emergente Geschichten",
+      "mag offene strategische Diskussion"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte individuelle Entscheidungen ohne Gruppensteuerung",
+      "mag kein Alpha-Spieler-Risiko",
+      "bevorzugt langfristig berechenbare Strategie",
+      "mag keine wiederkehrenden Würfelproben",
+      "erwartet hohe Aufholchancen"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "fantasy_adventure",
+      "crisis_management",
+      "dice_checks",
+      "shared_threats",
+      "tactical",
+      "reactive",
+      "open_information",
+      "escalating_tension",
+      "narrative_scenarios",
+      "alpha_player_risk",
+      "luck_influence"
+    ],
+    "embedding_text": "Die Zwerge bietet ein kooperatives Fantasy-Abenteuer, in dem unterschiedliche Helden durch das Geborgene Land reisen, Gegner bekämpfen und Aufgaben einer fortlaufenden Handlung lösen. Im Zentrum steht die gemeinsame Priorisierung mehrerer Krisen: Die Gruppe muss Missionsfortschritt, effiziente Reisewege, Gegnerbekämpfung und eskalierende Bedrohungsleisten gegeneinander abwägen. Offene Informationen fördern intensive Beratung und arbeitsteilige Rollenverteilung. Dadurch bleiben Spieler auch außerhalb ihres eigenen Zuges beteiligt, zugleich kann eine dominante Person die Entscheidungen der Gruppe übernehmen. Die Planung reicht meist über einige Züge, wird aber regelmäßig durch neue Bedrohungen und Würfelergebnisse gestört. Passende Helden und kluge Positionierung verbessern die Chancen, garantieren den Erfolg wichtiger Proben jedoch nicht. Zufall dient als Quelle dramatischer Wendungen, taktischer Anpassung und erzählerischer Momente, kann bei entscheidenden Fehlschlägen aber frustrieren. Das Spielgefühl ist angespannt, fokussiert und gemeinschaftlich; Erleichterung nach knappen Erfolgen steht neben dem Druck einer sich aufschaukelnden Lage. Thema und Mechanismen passen durch Reisen, Heldenfähigkeiten, Kämpfe und die Verteidigung des Landes gut zusammen, auch wenn abstrakte Leisten und wiederkehrende Würfelproben sichtbar bleiben. Rückstände können repariert werden, doch mehrere gleichzeitige Krisen reduzieren die Aufholchancen deutlich. Geeignet ist das Spiel für Gruppen, die kooperatives Krisenmanagement, Fantasyhandlung, taktische Improvisation und spürbaren Zufall mögen; weniger passend für Spieler, die vollständige Kontrolle, individuelle Autonomie oder tief berechenbare Langzeitstrategie suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die BGG-ID 302882 bezeichnet die Big-Box-Zusammenstellung; Umfang und Gewichtung einzelner enthaltener Erweiterungsmodule können das konkrete Spielerlebnis gegenüber dem Grundspiel verändern.",
+      "Die genaue Wiederspielvariabilität hängt davon ab, welche Inhalte und Module der Big Box tatsächlich eingesetzt werden.",
+      "Einzelne Ausgaben können sich in Szenarien, Kartenverteilung oder Regelanpassungen unterscheiden."
+    ]
+  }
+}

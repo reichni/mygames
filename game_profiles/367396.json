@@ -1,0 +1,382 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Avalon: Big Box",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Gruppe entsendet wiederholt Teams auf Missionen, während loyale Diener Arthurs und verborgene Schergen Mordreds gemeinsam diskutieren und abstimmen. Die Guten versuchen aus Abstimmungen, Missionsergebnissen und Aussagen verlässliche Schlüsse zu ziehen; die Bösen manipulieren diese Deutung, ohne ihre Zugehörigkeit preiszugeben. Das Erlebnis ist kommunikativ, misstrauisch und stark davon geprägt, wie überzeugend die Beteiligten argumentieren und täuschen.",
+    "core_hook": "Die Bösen kennen einander, während besondere Rollen ungleich verteiltes Wissen schaffen und jede öffentliche Aussage zugleich Information, Täuschung und mögliches Indiz ist.",
+    "player_mindset": "Wer weiß vermutlich was, welche Abstimmung passt zu welcher Loyalität, und wie kann ich meine eigene Rolle glaubwürdig vertreten, ohne zu viel preiszugeben?",
+    "one_paragraph_summary": "Avalon: Big Box ist ein Social-Deduction-Spiel um verdeckte Loyalitäten, Teamvorschläge, öffentliche Abstimmungen und geheime Missionsergebnisse. Gute Rollen müssen aus sozialem Verhalten und einer begrenzten Spur harter Informationen ein vertrauenswürdiges Bild der Gruppe konstruieren; böse Rollen säen Zweifel, lenken Verdacht und entscheiden, wann Sabotage klug oder zu auffällig ist. Besondere Charaktere verändern Wissen, Täuschungsziele und Siegbedingungen, während die Big Box durch zahlreiche Rollen und Module sehr unterschiedliche Konstellationen ermöglicht. Die Qualität einer Partie hängt stark von Gesprächsbereitschaft, Bluffvermögen und einer Gruppe ab, die Anschuldigungen als Teil des Spiels akzeptiert."
+  },
+  "core_experience": {
+    "what_you_do": "Ein wechselnder Anführer schlägt ein Missionsteam vor, alle diskutieren dessen Vertrauenswürdigkeit und stimmen öffentlich darüber ab. Wird das Team angenommen, entscheiden seine Mitglieder geheim über Erfolg oder Sabotage; anschließend interpretiert die Gruppe das aggregierte Ergebnis zusammen mit früheren Nominierungen, Stimmen und Aussagen. Je nach Rolle versucht man Loyalitäten zu erkennen, Wissen vorsichtig zu signalisieren, falsche Spuren zu legen oder eine entscheidende Identität bis zum Ende zu verbergen.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Soziale Deduktion aus einer gemeinsamen Spur",
+        "explanation": "Teamzusammenstellungen, öffentliche Stimmen und Missionsergebnisse liefern strukturierte Indizien, bleiben aber mehrdeutig genug, dass Aussagen und Motive interpretiert werden müssen."
+      },
+      {
+        "type": "bluffing",
+        "label": "Täuschung unter Beobachtung",
+        "explanation": "Böse Rollen müssen glaubwürdig wie loyale Spieler argumentieren und Sabotage so dosieren, dass weder ihre Identität noch die ihrer Verbündeten offensichtlich wird."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Menschen und Argumentationsmuster lesen",
+        "explanation": "Tonfall, Widersprüche, ungewöhnliche Sicherheit und wechselnde Bündnisse werden ebenso wichtig wie die formalen Abstimmungsdaten."
+      },
+      {
+        "type": "information_management",
+        "label": "Ungleiches Wissen kontrolliert einsetzen",
+        "explanation": "Informierte Rollen können die Gruppe lenken, riskieren aber durch zu präzise Hinweise enttarnt oder am Ende gezielt ausgeschaltet zu werden."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Vertrauen als umkämpfte Ressource",
+        "explanation": "Glaubwürdigkeit entsteht und zerfällt im Gespräch; dieselbe Handlung kann als Beweis für Loyalität oder als raffinierte Täuschung ausgelegt werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Missionen eliminieren niemanden, sodass alle bis zum Ende am Gespräch und an den Entscheidungen beteiligt bleiben.",
+      "Öffentliche Teamabstimmungen erzeugen eine dauerhafte Informationsspur, deren Bedeutung durch verdeckte Loyalitäten dennoch unsicher bleibt.",
+      "Merlins Wissen hilft der guten Seite, muss aber vorsichtig verborgen werden, weil eine abschließende Identifikation den Ausgang noch wenden kann.",
+      "Zahlreiche Rollen und Module der Big Box verändern Informationsverteilung, Täuschungsmöglichkeiten und strategische Prioritäten stärker als bloße Inhaltsvariation.",
+      "Die Regeln erzeugen einen klaren Deduktionsrahmen, doch die eigentliche Tiefe entsteht aus der Fähigkeit der Gruppe, Aussagen zu prüfen und glaubwürdig zu lügen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 9,
+    "luck_influence": 2,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 1,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 9,
+    "thematic_integration": 6,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede relevante Entscheidung betrifft andere Personen: Wer wird nominiert, wem wird geglaubt, wie wird abgestimmt und wessen Aussage soll die Gruppe übernehmen? Selbst Schweigen wird häufig interpretiert.",
+    "tension": "Jede Teamwahl kann eine Mission entscheiden, und jede Sabotage verändert das Vertrauensnetz. Informierte gute Rollen stehen zusätzlich unter dem Druck, hilfreich zu sein, ohne ihre Identität offenzulegen.",
+    "confrontation": "Anschuldigungen, Gegenargumente und der Ausschluss verdächtiger Personen aus Teams sind zentral. Die Konfrontation ist überwiegend verbal und psychologisch, kann sich aber persönlich anfühlen, wenn die Gruppe Spielverdacht und reale Bewertung nicht sauber trennt.",
+    "planning_vs_reacting": "Rollen können langfristig eine glaubwürdige Haltung oder Tarnung aufbauen, doch neue Teamvorschläge, Abstimmungen und Missionsergebnisse erzwingen laufend Neubewertungen. Taktische Anpassung überwiegt gegenüber einem stabil ausführbaren Plan.",
+    "uncertainty_and_luck": "Die Unsicherheit stammt vor allem aus verdeckten Loyalitäten, asymmetrischem Wissen und bewusster Täuschung, nicht aus Würfeln oder Kartenziehen. Zufällige Rollenverteilung und Konstellation beeinflussen die Ausgangslage, während der Verlauf weitgehend von Entscheidungen und sozialer Leistung bestimmt wird.",
+    "communication": "Diskussion ist kein Begleitprodukt, sondern das zentrale Spielmaterial. Spieler erklären Stimmen, verteidigen Teamvorschläge, testen Reaktionen, beschuldigen andere und versuchen, die Interpretation gemeinsamer Informationen zu kontrollieren.",
+    "downtime_and_parallel_play": "Formale Aktionen sind kurz, und während jeder Diskussion sind alle potenziell beteiligt. Auch wenn einzelne Personen länger argumentieren, können die übrigen zuhören, Widersprüche suchen und ihre nächste Position vorbereiten.",
+    "humor": "Komik entsteht häufig aus dreisten Lügen, falschen Gewissheiten, empörten Verteidigungen und der späteren Enthüllung sozialer Fehleinschätzungen. Sie ist stark vom Ton und der Spielfreude der Gruppe abhängig.",
+    "emotional_intensity": "Vertrauen, Verrat, öffentlicher Verdacht und knappe Missionsergebnisse erzeugen starke Reaktionen. Besonders Enthüllungen am Ende können Triumph, Erleichterung, Schadenfreude oder Frustration auslösen.",
+    "theme": "Die Artusrollen geben Loyalitäten und Sonderwissen eine verständliche Identität; geheime Verräter, Merlin und die finale Bedrohung passen gut zum System. Der konkrete Missionsablauf bleibt jedoch abstrakt und erzählt kaum aus sich heraus eine detaillierte Artusgeschichte.",
+    "player_agency": "Argumentation, Abstimmungen, Teamwahl und der Zeitpunkt einer Sabotage haben erheblichen Einfluss. Einzelne Spieler können dennoch durch kollektive Fehldeutungen machtlos wirken, und manche Rollen besitzen deutlich mehr Information oder strategisches Gewicht als andere.",
+    "mistakes_and_recovery": "Eine unbedachte Stimme, ein verräterisch präziser Hinweis oder eine schlecht getimte Sabotage kann dauerhaft gegen eine Person verwendet werden. Mehrdeutigkeit und überzeugende Umdeutung erlauben Erholung, doch späte Fehler können unmittelbar spielentscheidend sein."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "voting",
+      "information_exchange",
+      "alliances",
+      "betrayal",
+      "cooperation",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion besteht aus öffentlicher Diskussion, Teamnominierung, Abstimmung, verdeckter Sabotage und dem Kampf um die Deutung aller bisherigen Entscheidungen. Loyalitäten schaffen Kooperation innerhalb der Seiten, doch besonders die gute Seite kennt ihre Partner nicht sicher. Jede Person beeinflusst das Informationsbild, selbst wenn sie nicht auf einer Mission sitzt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "information_management",
+      "threat_assessment",
+      "timing",
+      "cooperation",
+      "tactical_adaptation",
+      "political_positioning"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Zusammensetzung eines Teams, Zustimmung oder Ablehnung, die Glaubwürdigkeit konkurrierender Erklärungen und den kontrollierten Einsatz von Rollenwissen. Böse Spieler wägen zusätzlich ab, ob eine Sabotage nötig ist oder ihre Position unnötig verrät; gute Sonderrollen müssen Einfluss nehmen, ohne ihre Informationsquelle sichtbar zu machen.",
+    "interesting_dilemmas": "Ein scheinbar sicheres Team kann wichtige Informationen liefern, aber auch den Bösen eine Gelegenheit zur Tarnung geben. Informierte Gute müssen entscheiden, wie deutlich sie Verdächtige markieren dürfen, während Böse zwischen sofortigem Missionserfolg, langfristiger Glaubwürdigkeit und dem Schutz ihrer Verbündeten abwägen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler hinterlassen öffentlich erinnerbare Spuren und können Vertrauen dauerhaft beschädigen. Besonders eine zu offensichtliche Sabotage, ein inkonsistentes Abstimmungsmuster oder die Enttarnung Merlins kann den Ausgang stark prägen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "unknown_objectives",
+      "asymmetric_information",
+      "variable_setup",
+      "player_order"
+    ],
+    "description": "Die Loyalitäten sind verborgen und besondere Rollen wissen unterschiedlich viel über andere. Öffentliche Abstimmungen und Missionsergebnisse sind zwar belastbare Daten, lassen aber mehrere Erklärungen zu, weil böse Spieler auch loyal handeln und gute Spieler irren können. Variable Rollenmodule verändern zudem, welche Schlussfolgerungen überhaupt sicher sind.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability",
+      "tactical_variability",
+      "minimal_or_none"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Arthurs loyale Gefolgsleute versuchen Missionen zu erfüllen, während Mordreds verborgene Schergen die Unternehmung sabotieren und Merlin trotz seines Wissens unerkannt bleiben muss.",
+    "integration_level": "supported",
+    "description": "Loyalität, Verrat und die besonderen Wissensbeziehungen der Figuren werden mechanisch nachvollziehbar abgebildet. Die Rollenidentitäten erklären, warum manche Personen einander kennen oder verwechseln. Die Missionen selbst bleiben jedoch abstrakte Erfolgs- und Fehlschlagsentscheidungen, sodass das Spiel eher soziale Intrige als konkrete Abenteuer vermittelt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "suspicious",
+      "conversational",
+      "dramatic",
+      "competitive",
+      "political"
+    ],
+    "what_happens_between_turns": "Es gibt kaum bedeutungslose Zwischenzeit: Die Gruppe diskutiert Teamvorschläge, prüft Begründungen, beobachtet Reaktionen und merkt sich Abstimmungsmuster. Auch wer gerade keine formale Entscheidung trifft, sammelt Informationen oder versucht aktiv, die öffentliche Meinung zu beeinflussen.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "information_sharing",
+      "alliance_building",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "uncertainty",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "cleverness",
+      "betrayal",
+      "laughter"
+    ],
+    "description": "Das Spiel lebt vom Wechsel zwischen wachsendem Verdacht, dem Druck öffentlicher Rechtfertigung und der Erleichterung oder Bestürzung nach einem Missionsergebnis. Besonders befriedigend sind korrekt gelesene Täuschungen und glaubwürdige Bluffs; besonders frustrierend können ungerechtfertigter Ausschluss oder eine Gruppe sein, die einer dominanten falschen Erzählung folgt."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "social_misreads",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht vor allem sozial: aus übertriebener Empörung, dreisten Behauptungen, absurden Verdachtsketten und der Enthüllung, wie vollständig jemand getäuscht wurde. Das System bietet dafür Anlässe, garantiert aber keinen humorvollen Ton.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "voting",
+      "betrayal",
+      "alliance_conflict",
+      "negotiation_pressure",
+      "blocking"
+    ],
+    "description": "Der Konflikt wird über Information und Glaubwürdigkeit ausgetragen. Spieler werden öffentlich verdächtigt, aus Teams ausgeschlossen oder durch Abstimmungen überstimmt; die böse Seite unterwandert gemeinsame Missionen und versucht, die gute Seite gegeneinander aufzubringen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in wiederkehrenden, leicht lesbaren Zyklen aus Teamvorschlag, Debatte, Abstimmung und gegebenenfalls Mission. Mechanisch ist der Ablauf zügig, doch intensive Diskussionen können einzelne Runden stark verlängern. Neue Ergebnisse verdichten die Informationslage und machen spätere Debatten meist fokussierter und emotionaler.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil Diskussion und Beobachtung alle einbeziehen. Sie kann subjektiv steigen, wenn wenige wortstarke Personen das Gespräch dominieren oder die Gruppe dieselben Argumente wiederholt.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Grundablauf ist schnell verständlich; Meisterschaft liegt weniger in Regelkenntnis als im Lesen von Abstimmungsmustern, glaubwürdiger Kommunikation, kontrollierter Informationsweitergabe und dem Verständnis der jeweiligen Rollenkonstellation.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn gibt es wenig öffentliches Material, weshalb erste Teamvorschläge und Stimmen oft als Tests dienen. Rollenwissen und erste soziale Eindrücke prägen früh, welche Personen Vertrauen erhalten.",
+    "midgame": "Missionsergebnisse und Abstimmungsverläufe erzeugen konkurrierende Verdachtsmodelle. Bündnisse verhärten sich, während beide Seiten versuchen, widersprüchliche Daten zu erklären und entscheidende Teams zu kontrollieren.",
+    "endgame": "Späte Teamentscheidungen werden hochgradig angespannt, weil einzelne Stimmen oder Sabotagen den Missionskampf entscheiden können. Selbst ein Erfolg der guten Seite kann durch die abschließende Identifikation Merlins noch gekippt werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Die Big Box bietet zahlreiche Rollen und Module, die Wissen, Loyalitätsdeutung und Siegbedingungen verändern. Noch stärker variiert das Spiel durch wechselnde Rollenverteilungen, Bluffstile, Gruppennormen und persönliche Lesbarkeit. Nicht jede Kombination ist gleich ausgewogen oder für unerfahrene Gruppen gleich transparent, weshalb bewusste Modulauswahl wichtig bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Gesprächskultur und Engagement",
+      "why_it_may_bother_some_players": "Zurückhaltende, desinteressierte oder sehr unterschiedlich erfahrene Gruppen können die Deduktion verflachen oder einzelne Personen sozial überfordern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Wortstarke Personen können die öffentliche Deutung kontrollieren",
+      "why_it_may_bother_some_players": "Wenn die Gruppe Lautstärke mit Glaubwürdigkeit verwechselt, erhalten leisere Spieler weniger Einfluss und Diskussionen können einseitig werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Lügen, Anschuldigungen und öffentliche Rechtfertigung sind unvermeidlich",
+      "why_it_may_bother_some_players": "Wer Täuschung unangenehm findet oder spielerischen Verdacht persönlich nimmt, kann die zentrale Dynamik als belastend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt trotz öffentlicher Daten grundsätzlich mehrdeutig",
+      "why_it_may_bother_some_players": "Gute Argumente führen nicht immer zu Gewissheit, weil loyales Fehlverhalten und bewusst unauffälliges böses Spiel dieselben Spuren erzeugen können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Rollenauswahl und Erfahrungsgefälle beeinflussen die Balance",
+      "why_it_may_bother_some_players": "Die vielen Module sind nicht beliebig austauschbar; ungeeignete Kombinationen oder sehr ungleich verteilte Erfahrung können eine Seite begünstigen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "other",
+      "aspect": "Einzelne Rollen besitzen unterschiedlich viel Information und Einfluss",
+      "why_it_may_bother_some_players": "Wer eine einfache loyale Rolle erhält, kann sich gegenüber zentralen Informationsrollen weniger besonders oder strategisch eingeschränkt fühlen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus Abstimmungen, Aussagen und sozialen Reaktionen widersprüchliche Indizien zusammensetzen",
+      "Bluffen und glaubwürdiges Lügen als spielerische Herausforderung mögen",
+      "Freude an lebhaften Anschuldigungen, Überzeugungsarbeit und wechselnden Vertrauensbündnissen haben",
+      "auch außerhalb formaler Züge ständig beobachten und mitdiskutieren möchten",
+      "asymmetrisches Wissen und Rollen mit unterschiedlichen Informationspflichten reizvoll finden",
+      "variable Rollenkonstellationen erkunden und ihre Kommunikationsstrategie daran anpassen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern lügen, beschuldigen oder sich öffentlich rechtfertigen",
+      "Deduktion nur dann befriedigend finden, wenn Informationen logisch eindeutige Lösungen erlauben",
+      "ein ruhiges, weitgehend unabhängiges Optimierungsspiel bevorzugen",
+      "stark gruppenabhängige Erlebnisse oder dominante Gesprächsdynamiken vermeiden möchten",
+      "persönlichen Verdacht und spielerischen Verrat schwer von realer sozialer Bewertung trennen",
+      "in jeder Partie eine Rolle mit gleich viel Information und Einfluss erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "bluff_heavy",
+      "deduction_focused",
+      "table_talk_heavy",
+      "group_dependent",
+      "political",
+      "tense",
+      "high_agency",
+      "low_downtime",
+      "story_generating",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "social_deduction",
+      "hidden_role_conflict",
+      "team_based_bluffing",
+      "voting_driven_deduction",
+      "asymmetric_information_game"
+    ],
+    "primary_experience_family": "Social Deduction mit verdeckten Loyalitäten",
+    "secondary_experience_families": [
+      "Bluff- und Täuschungsspiel",
+      "Teamspiel mit asymmetrischer Information",
+      "Abstimmungs- und Diskussionsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Avalon: Big Box ist ein stark kommunikatives Social-Deduction-Spiel um geheime Loyalitäten. Die Gruppe schlägt Missionsteams vor, diskutiert, stimmt öffentlich ab und wertet geheime Erfolge oder Sabotagen aus. Gute Spieler rekonstruieren aus Abstimmungsmustern, Ergebnissen und Verhalten ein Vertrauensbild; böse Spieler manipulieren diese Deutung und wählen sorgfältig, wann sie sabotieren. Besondere Rollen verteilen Wissen asymmetrisch, wobei Merlin helfen muss, ohne sich für die mögliche Schlussidentifikation zu verraten. Zufall prägt vor allem Rollenverteilung und Aufbau, während Bluff, Deduktion und Gruppendynamik den Verlauf bestimmen. Das Spiel ist angespannt, konfrontativ und fast ohne passive Wartezeit, aber extrem abhängig von Gesprächskultur und sozialem Komfort. Es passt zu Gruppen, die Anschuldigungen, Täuschung und mehrdeutige Indizien als Kern des Vergnügens verstehen.",
+    "preference_match_signals": [
+      "mag soziale Deduktion",
+      "mag Bluffen und verdeckte Loyalitäten",
+      "mag sehr hohe Spielerinteraktion",
+      "mag intensive Tischgespräche",
+      "mag asymmetrische Information",
+      "mag taktische Anpassung",
+      "mag variable Rollenkonstellationen",
+      "mag geringe passive Wartezeit"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Lügen oder Anschuldigungen",
+      "möchte logisch eindeutige Deduktion",
+      "mag keine hohe Gruppenabhängigkeit",
+      "bevorzugt ruhiges paralleles Optimieren",
+      "mag keinen sozialen Druck",
+      "möchte gleichmäßig verteilten Rolleneinfluss"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_roles",
+      "bluffing",
+      "voting",
+      "asymmetric_information",
+      "team_selection",
+      "betrayal",
+      "high_interaction",
+      "table_talk",
+      "group_dependent",
+      "low_downtime",
+      "variable_roles"
+    ],
+    "embedding_text": "Avalon: Big Box ist ein Social-Deduction-Spiel mit zwei verborgenen Loyalitäten, öffentlichen Teamvorschlägen und Abstimmungen sowie geheimen Missionsergebnissen. Gute Rollen versuchen, aus Nominierungen, Stimmverhalten, Aussagen und Sabotagen ein belastbares Vertrauensbild zu gewinnen. Böse Rollen kennen typischerweise ihre Verbündeten, argumentieren wie loyale Spieler und entscheiden taktisch, ob sie eine Mission sabotieren oder zugunsten langfristiger Tarnung passieren lassen. Besondere Charaktere verteilen Wissen asymmetrisch: Merlin kann die gute Seite lenken, muss seine Identität aber verbergen, weil eine abschließende Identifikation den Sieg noch wenden kann. Die Big Box erhöht durch zahlreiche Rollen und Module die Variabilität von Information, Täuschung und Siegbedingungen. Das Spielgefühl ist angespannt, misstrauisch, politisch und häufig dramatisch. Interaktion und Kommunikation sind maximal; auch außerhalb formaler Aktionen beobachtet, diskutiert und interpretiert jeder. Zufall hat nach der Rollenverteilung wenig direkten Einfluss, doch verdeckte Informationen, menschliche Unberechenbarkeit und mehrdeutige Daten sorgen für hohe Unsicherheit. Das Artusthema unterstützt Loyalität, Verrat und Rollenwissen, während die Missionen abstrakt bleiben. Typische Emotionen sind Verdacht, Druck, Triumph, Erleichterung, Frustration und Schadenfreude. Reibung entsteht durch sozialen Druck, dominante Sprecher, ungleich einflussreiche Rollen und starke Abhängigkeit von der Gesprächskultur. Besonders passend ist es für Gruppen, die Bluff, Anschuldigungen, psychologisches Lesen und variable Rollenkonstellationen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Big Box enthält zahlreiche optionale Rollen und Module; konkrete Balance, Informationsstruktur und einzelne Erlebniswerte variieren mit der gewählten Konfiguration.",
+      "Humor, Konfrontationsgefühl und wahrgenommene Dominanz einzelner Personen hängen außergewöhnlich stark von der jeweiligen Gruppe ab."
+    ]
+  }
+}

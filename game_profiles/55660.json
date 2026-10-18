@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dixit: Quest",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Dixit um neue, wortlose Bildkarten und verändert damit vor allem den Assoziationsraum des Grundspiels. Man gibt mehrdeutige Hinweise zu surrealen Motiven, wählt passende Bilder aus und versucht anschließend, Hinweis und Denkweise der erzählenden Person zu entschlüsseln. Das Erlebnis bleibt kommunikativ, fantasievoll und stark davon abhängig, wie gut die Gruppe zwischen offensichtlichen und zu privaten Assoziationen navigiert.",
+    "core_hook": "Neue surreal-mehrdeutige Bilder erzeugen frische Assoziationen, ohne das grundlegende Spielsystem von Dixit zu verändern.",
+    "player_mindset": "Welche Formulierung verstehen einige Mitspielende, ohne dass sie für alle eindeutig ist, und welches ausgelegte Bild passt wahrscheinlich zur Denkweise der erzählenden Person?",
+    "one_paragraph_summary": "Dixit: Quest ist eine reine Kartenerweiterung für Dixit und liefert neue Bildwelten statt neuer Regeln. Der Kern bleibt das soziale Deuten mehrdeutiger Illustrationen: Als erzählende Person sucht man einen Hinweis, der weder zu offensichtlich noch zu unzugänglich ist; alle anderen versuchen, mit eigenen Karten glaubwürdige Alternativen zu legen und anschließend das Original zu erkennen. Die Erweiterung lebt von Fantasie, Menschenkenntnis und dem Gespräch über überraschende Interpretationen. Sie erhöht vor allem die inhaltliche Abwechslung und lässt sich mit anderen Dixit-Karten mischen, behebt aber keine grundsätzlichen Reibungspunkte des Systems wie Gruppenabhängigkeit, ungleiche gemeinsame Referenzen oder gelegentlich schwer nachvollziehbare Hinweise."
+  },
+  "core_experience": {
+    "what_you_do": "Man betrachtet vieldeutige Illustrationen, formuliert als erzählende Person einen Hinweis zu einer eigenen Karte und versucht dabei, den Schwierigkeitsgrad sozial zu kalibrieren. Die übrigen Personen wählen aus ihrer Hand Bilder, die ebenfalls zum Hinweis passen könnten, mischen sie mit dem Original und stimmen verdeckt darüber ab, welches Bild gemeint war. Dadurch wechseln sich kreativer Ausdruck, Täuschung durch Bildauswahl und Interpretation fremder Assoziationen ab.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Mehrdeutige Bilder kreativ deuten",
+        "explanation": "Die Illustrationen lassen zahlreiche konkrete, emotionale und metaphorische Lesarten zu. Der Reiz liegt darin, aus einem Bild einen Hinweis zu entwickeln, der zur eigenen Vorstellung und zugleich zur Gruppe passt."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Assoziationen anderer einschätzen",
+        "explanation": "Beim Abstimmen zählt nicht nur die formale Passung eines Bildes, sondern auch die Frage, welche Referenzen, Erinnerungen oder Denkwege zur erzählenden Person passen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Hinweise für die Gruppe kalibrieren",
+        "explanation": "Ein erfolgreicher Hinweis soll verstanden werden, aber nicht von allen. Dadurch wird die Kenntnis der Gruppe selbst zu einem zentralen Spielelement."
+      },
+      {
+        "type": "information_management",
+        "label": "Zwischen Offenheit und Verschleierung balancieren",
+        "explanation": "Die erzählende Person dosiert Information, während die anderen mit möglichst plausiblen Ablenkungsbildern Unsicherheit erzeugen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert keine Abläufe, sondern erweitert ausschließlich den visuellen und assoziativen Wortschatz des Grundspiels.",
+      "Die wortlosen, surrealen Motive funktionieren über Sprachgrenzen hinweg, während die tatsächlich gewählten Hinweise weiterhin von Sprache und kulturellen Referenzen abhängen können.",
+      "Jede Karte kann je nach Gruppe, Hinweis und Kontext völlig unterschiedliche Bedeutungen annehmen.",
+      "Die neuen Karten lassen sich mit anderem Dixit-Material mischen und gewinnen ihren Wert vor allem durch frische, noch nicht eingeübte Assoziationen.",
+      "Die Bildauswahl erzeugt keine fortlaufende Handlung, aber regelmäßig kleine Geschichten und überraschende Deutungsmomente."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 6,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung bezieht sich auf die Wahrnehmung anderer: Hinweise werden für eine konkrete Gruppe formuliert, Ablenkungsbilder konkurrieren um Stimmen und die Abstimmung verlangt Menschenkenntnis. Die Interaktion ist indirekt und psychologisch, nicht aggressiv.",
+    "tension": "Spannung entsteht vor allem beim Aufdecken der Stimmen: War der Hinweis zu klar, zu privat oder genau richtig, und konnte das eigene Ablenkungsbild jemanden überzeugen? Der Druck bleibt meist leicht und punktuell.",
+    "confrontation": "Man konkurriert um Punkte und versucht, andere mit passenden Bildern fehlzuleiten, greift aber weder Besitz noch Positionen direkt an. Die Atmosphäre ist gewöhnlich spielerischer als konfrontativ.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Man reagiert auf die aktuelle Hand, das gewählte Bild, den Hinweis und die vermuteten Assoziationen der Gruppe; Erfahrung hilft vor allem bei der sozialen Kalibrierung.",
+    "uncertainty_and_luck": "Unsicherheit entsteht durch verdeckte Hände, subjektive Bilddeutung und die Entscheidungen der Mitspielenden. Die Kartenzuteilung beeinflusst, welche Ablenkungsbilder verfügbar sind, doch kreative Nutzung und Menschenkenntnis wiegen meist stärker als reiner Zufall.",
+    "communication": "Verbale Hinweise sind der Kern des Systems, und nach der Auflösung entstehen häufig Gespräche über Bedeutungen und Fehlinterpretationen. Während der verdeckten Auswahl sollte zusätzliche Erklärung jedoch vermieden werden, damit der Hinweis allein wirkt.",
+    "downtime_and_parallel_play": "Nach dem Hinweis suchen alle übrigen Personen gleichzeitig eine passende Karte aus und stimmen ebenfalls weitgehend parallel ab. Nur langes Grübeln bei der Hinweisfindung oder Bildauswahl kann den Fluss bremsen.",
+    "humor": "Komik entsteht aus unerwarteten Bild-Hinweis-Kombinationen, falschen Deutungen und den Erklärungen nach der Auflösung. Wie häufig gelacht wird, hängt stark von Referenzen und Gesprächsstil der Gruppe ab.",
+    "emotional_intensity": "Typisch sind Neugier, Überraschung, kleine Triumphmomente und amüsierte Verwirrung. Frustration bleibt meist mild, kann aber auftreten, wenn Hinweise als willkürlich oder nur für einzelne Personen verständlich erscheinen.",
+    "theme": "Quest bietet keine eigenständige Handlung oder feste Rollenwelt; die Illustrationen bilden eine lose fantastische Traumlandschaft. Die Bilder tragen das Erlebnis stark, sind aber eher Gegenstand der Interpretation als mechanisch integriertes Thema.",
+    "player_agency": "Die Wahl des Hinweises, des Ablenkungsbildes und der Stimme ist bedeutend und kreativ offen. Einschränkungen entstehen durch die zufällige Kartenhand und dadurch, dass die Reaktionen anderer nie vollständig kontrollierbar sind.",
+    "mistakes_and_recovery": "Ein misslungener Hinweis kostet gewöhnlich nur in der aktuellen Runde und lässt sich später ausgleichen. Rückstände sind nicht völlig bedeutungslos, aber einzelne Fehlentscheidungen beschädigen keine langfristige Position."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange",
+      "psychological_reading"
+    ],
+    "description": "Die Erweiterung übernimmt die stark soziale Interaktion von Dixit: Man gestaltet Hinweise anhand des vermuteten Gruppenwissens, legt Bilder als glaubwürdige Köder und liest bei der Abstimmung die Denkweise der erzählenden Person. Andere verändern nicht die eigene Auslage, bestimmen aber unmittelbar, ob ein Hinweis oder Ablenkungsversuch erfolgreich ist.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "hand_management",
+      "tactical_adaptation",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind offen und subjektiv statt kombinatorisch tief. Als erzählende Person wählt man eine Karte und einen Hinweis mit passender Eindeutigkeit; als ratende Person entscheidet man, welches eigene Bild den Hinweis glaubwürdig imitiert und welches ausgelegte Bild am ehesten aus der Gedankenwelt des Erzählenden stammt.",
+    "interesting_dilemmas": "Der zentrale Zielkonflikt besteht darin, genug Information für einige, aber nicht für alle zu geben. Bei der Ablenkung muss man abwägen, ob die objektiv passendste Karte tatsächlich Stimmen erhält oder ob eine Karte besser funktioniert, die zur vermuteten Logik des Hinweises passt.",
+    "mistake_impact": "low",
+    "mistake_description": "Zu eindeutige oder zu obskure Hinweise können eine Runde punktetechnisch entwerten, haben aber kaum dauerhafte Folgen. Eine unpassende Kartenhand kann zudem Entscheidungen schwach wirken lassen, ohne dass dies zwingend ein spielerischer Fehler ist.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "asymmetric_information"
+    ],
+    "description": "Man kennt weder die Hände der anderen noch ihre Bilddeutungen oder Stimmen. Selbst ein scheinbar klarer Hinweis kann durch unerwartet passende Ablenkungsbilder und persönliche Assoziationen eine andere Dynamik entwickeln.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Surreale, märchenhafte und traumartige Bildwelten ohne zusammenhängende Handlung",
+    "integration_level": "supported",
+    "description": "Die fantastischen Illustrationen sind nicht bloß Schmuck, weil ihre Details und Stimmungen das gesamte Assoziationsspiel ermöglichen. Dennoch verkörpert man keine feste Rolle und erlebt keine mechanisch fortgeschriebene Quest; der Titel bezeichnet eher den Charakter der Bildsammlung als eine konkrete Handlung.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "conversational",
+      "playful",
+      "creative",
+      "contemplative",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Alle betrachten gleichzeitig ihre Karten, suchen nach Verbindungen zum Hinweis und beobachten später die Auslage. Nach der Abstimmung werden häufig Motive, Gedankengänge und Fehlinterpretationen besprochen; während der Auswahl ist man aktiv statt bloß Zuschauer.",
+    "communication_style": [
+      "table_talk",
+      "creative_expression",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "surprise",
+      "cleverness",
+      "delight"
+    ],
+    "secondary": [
+      "laughter",
+      "satisfaction",
+      "anticipation",
+      "frustration",
+      "accomplishment"
+    ],
+    "description": "Das Spiel erzeugt vor allem Neugier auf fremde Assoziationen und Freude, wenn ein subtiler Hinweis genau von den gewünschten Personen verstanden wird. Überraschung und Lachen entstehen durch überzeugende Köder oder völlig andere Bildlesarten; unzugängliche Insiderhinweise können dagegen kurzzeitig frustrieren."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "creative_expression",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Die Karten sind nicht primär als Witze gestaltet. Humor entsteht meist aus der Diskrepanz zwischen beabsichtigter und tatsächlicher Deutung sowie aus den nachträglichen Erklärungen der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "bluffing",
+      "racing"
+    ],
+    "description": "Der Wettbewerb besteht darin, das richtige Bild zu erkennen und mit eigenen Bildern Stimmen abzufangen. Diese Täuschung ist leichtgewichtig und verursacht gewöhnlich keinen direkten Verlust oder persönlichen Angriff.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden folgen einem klaren Rhythmus aus Hinweis, simultaner Kartenauswahl, gemeinsamer Betrachtung, Abstimmung und Auflösung. Die neuen Karten ändern diesen Ablauf nicht, können ihn aber durch ungewohnte Motive wieder frischer und weniger routiniert wirken lassen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Phasen binden alle gleichzeitig ein. Wahrnehmbare Pausen entstehen hauptsächlich, wenn die erzählende Person lange nach einem Hinweis sucht oder jemand keine brauchbare Verbindung zwischen Hand und Hinweis findet.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Abläufe sind leicht zugänglich; Meisterschaft zeigt sich weniger in Regelbeherrschung als in präziser Wortwahl, flexibler Bilddeutung und einem guten Gefühl für die jeweilige Gruppe.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten neuen Motive laden zum Entdecken ein, und frühe Hinweise dienen oft dazu, den gemeinsamen Assoziationsstil der Gruppe abzutasten.",
+    "midgame": "Mit wachsendem Verständnis für typische Hinweise und Referenzen werden Köder gezielter. Wiederkehrende Denkweisen können erkannt, aber auch bewusst unterlaufen werden.",
+    "endgame": "Ein enger Punktestand kann die letzten Hinweise spannender machen, doch die Struktur bleibt episodisch. Die Erweiterung fügt keinen eigenen Höhepunkt oder Abschlussmechanismus hinzu.",
+    "tension_curve": "variable",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Quest erhöht die Wiederspielbarkeit vor allem durch zusätzliche Motive und neue Kombinationsmöglichkeiten mit anderen Dixit-Karten. Dieselbe Illustration kann mit unterschiedlichen Gruppen oder Hinweisen völlig anders funktionieren. Das Regelsystem selbst bleibt unverändert, und häufige Partien mit derselben Gruppe können etablierte Hinweise oder bekannte Assoziationen entstehen lassen."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamen Referenzen und Assoziationsstil",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche kulturelle Hintergründe, Sprachsicherheit oder Vertrautheit können Hinweise ungleich zugänglich machen und einzelne Personen systematisch begünstigen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Zufällige Kartenhand begrenzt die Auswahl",
+      "why_it_may_bother_some_players": "Manchmal bietet die eigene Hand kein überzeugendes Bild zum Hinweis, sodass Kreativität den Nachteil nur teilweise ausgleichen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene kreative Entscheidungen können Grübeln auslösen",
+      "why_it_may_bother_some_players": "Wer den perfekten Hinweis oder die perfekte Bildverbindung sucht, kann eine ansonsten flüssige Runde deutlich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Erfolg hängt von subjektiven Reaktionen ab",
+      "why_it_may_bother_some_players": "Die Qualität einer Entscheidung lässt sich nicht objektiv berechnen; ein sinnvoll wirkender Hinweis kann wegen unerwarteter persönlicher Deutungen scheitern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Keine neuen Regeln oder eigenständige Spielstruktur",
+      "why_it_may_bother_some_players": "Wer von einer Erweiterung neue Mechanismen oder ein verändertes Spielgefühl erwartet, erhält hier ausschließlich zusätzliche Bildkarten für das bestehende Dixit-System.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "mehrdeutige Bilder gern kreativ und metaphorisch interpretieren",
+      "Freude daran haben, die Denkweise vertrauter oder neuer Mitspielender einzuschätzen",
+      "leichte soziale Täuschung ohne aggressive Konfrontation mögen",
+      "über überraschende Assoziationen und Fehlinterpretationen sprechen möchten",
+      "für Dixit vor allem mehr visuelle Abwechslung statt neuer Regeln suchen",
+      "simultane, kommunikative Runden mit wenig formaler Wartezeit bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "objektiv berechenbare Entscheidungen und klar messbare Spielzüge bevorzugen",
+      "kreative Hinweise oder subjektive Bilddeutung unangenehm finden",
+      "stark unterschiedliche gemeinsame Referenzen in der Gruppe als unfair empfinden",
+      "von einer Erweiterung neue Mechanismen oder eine eigenständige Spielstruktur erwarten",
+      "möglichst unabhängig von Sprache, Kultur und Gruppendynamik spielen möchten",
+      "eine fortlaufende Geschichte oder ein starkes Rollenempfinden suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "creative",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "reactive",
+      "playful",
+      "story_generating",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "creative_association_game",
+      "social_image_interpretation",
+      "conversational_party_game",
+      "psychological_guessing",
+      "light_social_bluffing"
+    ],
+    "primary_experience_family": "Kreatives Assoziations- und Bilddeutungsspiel",
+    "secondary_experience_families": [
+      "Soziales Ratespiel",
+      "Leichtes Bluffspiel",
+      "Kommunikatives Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dixit: Quest ist eine reine Bildkartenerweiterung für Dixit und fügt keine neuen Regeln hinzu. Das Erlebnis besteht weiterhin darin, zu surrealen Illustrationen Hinweise zu formulieren, passende Ablenkungsbilder auszuwählen und die Assoziationen der erzählenden Person zu lesen. Der Kernreiz liegt in der Balance zwischen Verständlichkeit und Mehrdeutigkeit: Ein Hinweis soll einige, aber nicht alle erreichen. Die Interaktion ist hoch, sozial und psychologisch, jedoch kaum konfrontativ; viele Entscheidungen erfolgen gleichzeitig und erzeugen wenig Wartezeit. Zufällige Kartenhände schaffen taktische Einschränkungen, während Gruppenkultur, gemeinsame Referenzen und Menschenkenntnis den Erfolg stärker prägen. Quest eignet sich besonders für Gruppen, die kreative Bilddeutung, Gespräche über unterschiedliche Wahrnehmungen und frischen Karteninhalt für das bestehende Dixit-System mögen.",
+    "preference_match_signals": [
+      "mag kreative Bildassoziationen",
+      "mag hohe soziale Interaktion",
+      "mag psychologisches Einschätzen",
+      "mag leichte Bluffelemente",
+      "mag paralleles Spielen",
+      "mag gruppenabhängige Erlebnisse",
+      "sucht mehr Kartenvielfalt für Dixit"
+    ],
+    "preference_mismatch_signals": [
+      "erwartet neue Erweiterungsregeln",
+      "mag keine subjektive Bewertung",
+      "möchte geringe Gruppenabhängigkeit",
+      "mag keine kreativen Hinweise",
+      "bevorzugt langfristige Strategie",
+      "sucht starke thematische Rollen oder eine fortlaufende Handlung"
+    ],
+    "comparison_keywords": [
+      "image_association",
+      "creative_clues",
+      "social_reading",
+      "high_interaction",
+      "group_dependent",
+      "simultaneous",
+      "light_bluffing",
+      "subjective_interpretation",
+      "low_confrontation",
+      "expansion_content"
+    ],
+    "embedding_text": "Dixit: Quest erweitert Dixit ausschließlich um neue wortlose Bildkarten; Regeln und grundlegender Ablauf bleiben unverändert. Die Karten zeigen surreale, märchenhafte und mehrdeutige Szenen, die als Ausgangspunkt für kreative Hinweise dienen. Als erzählende Person wählt man ein Bild und formuliert einen Hinweis, der für einige Mitspielende verständlich, aber nicht für alle offensichtlich sein soll. Die anderen wählen gleichzeitig ein eigenes Bild als glaubwürdige Ablenkung und versuchen anschließend, das Original aus der gemischten Auslage zu erkennen. Zentrale Entscheidungen betreffen kreative Wortwahl, soziale Kalibrierung, psychologisches Lesen und die taktische Nutzung einer zufälligen Kartenhand. Die Interaktion ist hoch, aber indirekt und wenig konfrontativ: Erfolg hängt von fremden Assoziationen, gemeinsamen Referenzen und überzeugenden Ködern ab. Unsicherheit entsteht stärker durch subjektive Deutung und verdeckte Entscheidungen als durch Zufall, obwohl die Handkarten die verfügbaren Möglichkeiten begrenzen. Das Spielgefühl ist verspielt, neugierig und kommunikativ; Auflösungen erzeugen häufig Überraschung, Lachen und Gespräche über unterschiedliche Wahrnehmungen. Die meisten Phasen laufen parallel, sodass wenig Wartezeit entsteht, solange niemand lange nach dem perfekten Hinweis sucht. Das Thema ist eine lose fantastische Traumwelt ohne feste Rollen oder fortlaufende Handlung. Wichtige Reibungspunkte sind die sehr hohe Gruppenabhängigkeit, mögliche Insiderhinweise, subjektiv wirkende Ergebnisse und die Tatsache, dass Quest keine neuen Mechanismen bietet. Passend ist die Erweiterung für Gruppen, die Dixits kreatives Assoziationsspiel mögen und vor allem frische visuelle Inhalte suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Wahrnehmung des Illustrationsstils und einzelner Motive ist subjektiv.",
+      "Humor, Zugänglichkeit der Hinweise und strategische Tiefe variieren stark mit der Gruppe und mit der Mischung aus Quest- und anderen Dixit-Karten."
+    ]
+  }
+}

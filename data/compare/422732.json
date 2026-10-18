@@ -1,0 +1,126 @@
+{
+  "id": 422732,
+  "name": "Agent Avenue",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-2, 4-4",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 10,
+  "maxPlaytime": 20,
+  "complexity": 1.2,
+  "rating": 7.51,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 3,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag psychologisches Lesen und Bluffen",
+    "mag taktische Anpassung",
+    "mag kurze Kartenkombinationen und Handmanagement",
+    "mag sichtbare Wettrennen",
+    "möchte wenig Downtime",
+    "mag Duelle mit hoher Entscheidungswirkung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine verdeckten Informationen",
+    "mag keine direkte Rivalität",
+    "möchte langfristig ungestört planen",
+    "mag keine gruppenabhängigen Bluffspiele",
+    "möchte Zufall beim Kartenziehen vermeiden",
+    "mag keine potenziell spielentscheidenden Einzelentscheidungen"
+  ],
+  "comparison_keywords": [
+    "bluffing",
+    "psychological_reading",
+    "high_interaction",
+    "card_duel",
+    "offer_selection",
+    "hidden_information",
+    "tactical",
+    "racing",
+    "shared_track",
+    "hand_management",
+    "low_downtime",
+    "high_agency"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem Duellspiel bietet man dem Gegenüber zwei Agentenkarten an: eine offen, eine verdeckt. Der Gegner wählt eine davon, während man die andere selbst erhält; anschließend bewegen beide ihre Figuren entsprechend den gesammelten Agentensymbolen auf einer gemeinsamen Rundstrecke. Der Reiz liegt im Bluffen, im Lesen des Gegenübers und in Angeboten, bei denen beide Optionen auf unterschiedliche Weise gefährlich wirken.",
+    "core_hook": "Jedes Angebot teilt zwei Karten zwischen beiden Seiten auf, sodass man den Gegner durch die sichtbare Karte zur vermeintlich falschen Wahl verleiten muss.",
+    "player_mindset": "Welche Karte glaubt mein Gegenüber unter der verdeckten Karte zu erkennen, welche sichtbare Drohung lenkt seine Wahl, und wie verändern beide möglichen Verteilungen das Rennen?"
+  },
+  "compact_summary": "Agent Avenue ist ein direktes Kartenduell, in dem man dem Gegner jeweils eine offene und eine verdeckte Agentenkarte anbietet. Er wählt eine, die andere erhält der Anbieter; beide Karten verändern Sammlungen und die Position zweier Figuren auf einer gemeinsamen Rundstrecke. Der Kernreiz liegt darin, Angebote so zu gestalten, dass der Gegner freiwillig die gewünschte Verteilung herbeiführt. Offene Tableaus liefern rationale Hinweise, während die verdeckte Karte und das Verhalten des Gegenübers psychologische Unsicherheit erzeugen. Das Spiel ist sehr interaktiv, taktisch, angespannt und nahezu ohne passive Wartezeit. Kartenziehen beeinflusst die verfügbaren Angebote, doch Handmanagement, Timing und Menschenkenntnis vermitteln hohe Kontrolle. Es passt besonders zu Spielern, die Bluff, direkte Rivalität, kurze Anpassungshorizonte und wiederholte Duelle gegen denselben Gegner mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, direkte Duelle mit ständigem gegenseitigem Einfluss mögen",
+      "gerne aus Verhalten und früheren Entscheidungen auf gegnerische Absichten schließen",
+      "Bluffs bevorzugen, die durch offene Spielinformationen und Kartenwerte gestützt werden",
+      "taktische Anpassung und Handmanagement mit einem sichtbaren Wettrennen verbinden möchten",
+      "Freude an wiederholten Partien gegen denselben Gegner und am gegenseitigen Lernen haben",
+      "geringe Wartezeit und Entscheidungen mit unmittelbaren Folgen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "verdeckte Informationen und psychologische Einschätzungen möglichst vermeiden möchten",
+      "einen langfristigen Plan unabhängig vom Gegner ausführen wollen",
+      "Zufall beim Kartenziehen auch in moderater Form störend finden",
+      "lieber kooperativ oder ohne direkte Rivalität spielen",
+      "bei spielentscheidenden Fehlentscheidungen viele Möglichkeiten zur nachträglichen Korrektur erwarten",
+      "vor allem umfangreiche thematische Geschichten statt eines abstrakten Bluffduells suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Psychologisches Lesen ist ein wesentlicher Teil der Entscheidungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Karten ausschließlich rechnerisch bewerten möchte oder Bluff als willkürlich empfindet, kann die zentrale Unsicherheit als unbefriedigend erleben."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Tiefe hängt vom Verhalten des direkten Gegenübers ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sehr vorhersehbare oder deutlich unterschiedlich erfahrene Gegner können die Täuschungsebene abschwächen und das Duell einseitiger wirken lassen."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen regelmäßig auf einer unbekannten Karte",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Auch bei guter Analyse bleibt offen, ob eine Wahl durchschaut wurde oder lediglich wegen der konkreten verdeckten Karte falsch ausfiel."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Die gezogene Kartenhand begrenzt die Qualität möglicher Angebote",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ungünstige Kartenkombinationen können zeitweise weniger überzeugende Bluffs oder schwächere Absicherungen erzwingen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ein einzelner Fehlgriff kann das Rennen abrupt entscheiden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer schrittweise Optimierung und viele Möglichkeiten zur Korrektur bevorzugt, kann die unmittelbare Wirkung einer falsch gelesenen Karte als hart empfinden."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Voidfall",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Voidfall führt man ein asymmetrisches Haus durch eine galaktische Krise, entwickelt Technologien, baut Sektoren aus und setzt Flotten ein, um Einfluss und sichere Grenzen zu schaffen. Der Kern ist kein würfelgetriebener Eroberungskrieg, sondern ein eng verzahntes Optimierungs- und Logistikpuzzle mit deterministisch aufgelösten Kämpfen. Das Spiel fühlt sich strategisch, anspruchsvoll und kontrolliert an, verlangt aber fortlaufend taktische Anpassung an Mitspieler, Szenarioziele und die Bedrohung durch die Voidborn.",
+    "core_hook": "Ein episch inszenierter Weltraumkonflikt wird als weitgehend deterministisches Eurogame gespielt, in dem selbst Schlachten vor allem Fragen effizienter Vorbereitung, Logistik und Aktionsökonomie sind.",
+    "player_mindset": "Welche wenigen Aktionen bringen meinen langfristigen Aufbau, die aktuellen Wertungsziele und meine militärische Position gleichzeitig voran, ohne eine verwundbare Grenze oder ineffiziente Produktionskette zu hinterlassen?",
+    "one_paragraph_summary": "Voidfall verbindet asymmetrischen Zivilisationsaufbau, Gebietskontrolle und Flottenbewegung mit einer stark eurogameartigen Aktionsökonomie. Über Fokus-Karten wählt man Aktionspakete, entwickelt Technologien, produziert Ressourcen, verwaltet Bevölkerung und Infrastruktur und bereitet deterministische Kämpfe vor. Die Karte erzeugt Konkurrenz und Positionsdruck, doch viele Punkte entstehen ebenso aus effizientem Aufbau und wechselnden Zielvorgaben. Dadurch ist die Partie interaktiv, ohne ständig von direkten Angriffen bestimmt zu werden. Hohe Kontrolle und offene Informationen belohnen Planung, während asymmetrische Häuser, Szenarien, Technologien und gegnerische Entscheidungen erhebliche Anpassung verlangen. Der Preis dafür ist eine hohe kognitive Last mit vielen verzahnten Symbolen, Voraussetzungen und Optimierungsmöglichkeiten."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Fokus-Karten, um jeweils mehrere miteinander verbundene Aktionen auszuführen: Technologien entwickeln, Bevölkerung und Infrastruktur aufbauen, Ressourcen erzeugen, Flotten formieren und bewegen, Sektoren von Voidborn säubern oder gegnerischen Einfluss herausfordern. Dabei versucht man, knappe Aktionsfenster effizient zu nutzen, Produktionsketten vorzubereiten, militärische Stärke exakt zu kalkulieren und die wechselnden Wertungsbedingungen besser als die Konkurrenz auszuschöpfen.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Mehrstufiger Zivilisationsaufbau",
+        "explanation": "Technologien, Bevölkerung, Gilden, Ressourcen und Flotten greifen eng ineinander. Gute Züge entstehen häufig aus Vorbereitungen über mehrere Fokus-Karten und Zyklen hinweg."
+      },
+      {
+        "type": "optimization",
+        "label": "Dichte Aktionsökonomie",
+        "explanation": "Die begrenzte Zahl an Fokus-Karten zwingt dazu, mehrere Ziele mit einem Aktionspaket zu verbinden und Kosten, Voraussetzungen sowie spätere Erträge genau abzuwägen."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Logistik und Grenzmanagement",
+        "explanation": "Flottenreichweite, Sektorverbindungen, Verteidigung und Zugang zu neuen Gebieten machen die Karte zu einem räumlichen Planungsproblem statt zu einer blossen Kulisse."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kalkulierbarer Konflikt",
+        "explanation": "Kämpfe werden ohne Würfel aufgelöst. Das Risiko liegt daher vor allem in unvollständiger Vorbereitung, gegnerischen Reaktionen und den Opportunitätskosten militärischer Investitionen."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Asymmetrische Häuser und Szenarien",
+        "explanation": "Unterschiedliche Hausfähigkeiten, Technologien und Szenarioaufbauten verschieben Prioritäten und eröffnen verschiedene Wege durch dasselbe komplexe System."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Fokus-Karten bündeln Aktionen und bestimmen zugleich das Tempo der eigenen Entwicklung, wodurch jede Kartenwahl mehrere strategische Ebenen berührt.",
+      "Kämpfe sind deterministisch und vorab berechenbar; Spannung entsteht aus Vorbereitung, Positionierung und der Frage, ob sich ein Angriff wirtschaftlich lohnt.",
+      "Das Spiel vermittelt die räumliche und technologische Entwicklung eines Weltraumreichs, bleibt in seiner Entscheidungslogik jedoch klar ein anspruchsvolles Optimierungsspiel.",
+      "Militärische Präsenz ist wichtig, aber nicht automatisch der beste Punkteweg; Expansion, Zielerfüllung und wirtschaftliche Effizienz müssen zusammenpassen.",
+      "Kompetitive, kooperative und solitäre Strukturen nutzen denselben Systemkern, verändern aber den Charakter von Bedrohung und Abstimmung deutlich.",
+      "Die hohe Zahl verzahnter Effekte erzeugt starke Kombinationsmöglichkeiten, verlangt aber präzise Regel- und Symbolkenntnis."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 2,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 6,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 5,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 9,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Auf der gemeinsamen Karte konkurriert man um Sektoren, sichere Verbindungen, Voidborn-Ziele und günstige Positionen. Gegnerische Flotten verändern Verteidigungsbedarf und Expansionswege, während Wertungsziele indirekte Rennen erzeugen. Dennoch bleibt ein erheblicher Teil der Wirtschaft und Technologie im eigenen Tableau.",
+    "tension": "Die begrenzte Zahl an Fokus-Karten, drohende Korruption, offene Grenzen und zeitlich gebundene Wertungen erzeugen konstanten Effizienzdruck. Vor einem Angriff ist das Ergebnis meist kalkulierbar, doch die strategischen Folgen und gegnerischen Antworten bleiben angespannt.",
+    "confrontation": "Direkte Angriffe und Gebietskämpfe sind möglich und können entscheidend sein, aber das System verlangt keinen permanenten Vernichtungskrieg. Häufig wirkt militärische Stärke als Abschreckung oder räumlicher Druck.",
+    "planning_vs_reacting": "Langfristige Technologie-, Produktions- und Expansionspläne sind zentral. Gleichzeitig können gegnerische Bewegungen, neue Grenzlagen und die Reihenfolge der Fokus-Karten dazu zwingen, Aktionen vorzuziehen oder geplante Kombinationen umzubauen.",
+    "uncertainty_and_luck": "Zufall spielt im Vergleich zu vielen Weltraumkonfliktspielen eine geringe Rolle, insbesondere weil Kämpfe nicht gewürfelt werden. Unsicherheit entsteht hauptsächlich durch gegnerische Entscheidungen, variable Aufbauten und die Frage, welche strategischen Möglichkeiten andere tatsächlich verfolgen.",
+    "communication": "Im kompetitiven Spiel ist verbale Kommunikation nicht erforderlich; Drohungen und Absichten werden vor allem über Positionen und Flotten sichtbar. Absprachen oder informelle Diplomatie können auftreten, sind aber nicht der mechanische Kern. Im kooperativen Modus gewinnt strategische Abstimmung deutlich an Bedeutung.",
+    "downtime_and_parallel_play": "Eigene Optionen lassen sich teilweise während fremder Züge prüfen, doch gegnerische Aktionen können die Karte und damit den eigenen Plan verändern. Komplexe Aktionsketten, Technologieeffekte und Kampfberechnungen können fremde Züge verlängern, sodass die wahrgenommene Wartezeit bei gründlichen Spielern merklich ist.",
+    "humor": "Das System zielt auf ernsthafte, analytische Spannung. Humor entsteht höchstens beiläufig aus Tischgesprächen oder überraschenden Fehlkalkulationen und ist nicht identitätsstiftend.",
+    "emotional_intensity": "Erfolgreich vorbereitete Kombinationszüge und exakt kalkulierte Eroberungen erzeugen starke Befriedigung. Umgekehrt können übersehene Voraussetzungen, verlorene Positionen oder ein ineffizient verbrauchter Fokus-Zug deutlich frustrieren.",
+    "theme": "Expansion, technologische Entwicklung, Korruption und Flottenlogistik werden durch passende Systeme gestützt. Die abstrakte Ressourcen- und Punkteoptimierung bleibt jedoch stets sichtbar, weshalb das Spiel eher eine integrierte strategische Simulation als ein erzählerisches Abenteuer ist.",
+    "player_agency": "Offene Informationen, deterministische Kämpfe und zahlreiche Handlungswege vermitteln sehr hohe Kontrolle. Ergebnisse lassen sich meist auf Entscheidungen zurückführen, auch wenn gegnerische Eingriffe und die komplexe Lage vollständige Berechenbarkeit verhindern.",
+    "mistakes_and_recovery": "Fehler bei Fokus-Reihenfolge, Ressourcenplanung oder Grenzsicherung können mehrere spätere Aktionen beeinträchtigen. Erholung ist möglich, aber die knappe Aktionsökonomie macht Reparaturzüge teuer; grosse Rückstände werden selten durch Zufall ausgeglichen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "direct_conflict",
+      "resource_competition",
+      "area_control",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf die gemeinsame Galaxiekarte und die konkurrierende Nutzung von Wertungsgelegenheiten. Flotten bedrohen Sektoren, blockieren bequeme Expansion und zwingen Nachbarn zu Verteidigungsinvestitionen. Direkte Kämpfe sind relevant, aber wegen ihrer Kosten und Berechenbarkeit oft selektiv. Parallel dazu entsteht indirekter Wettbewerb darum, wer bestimmte Ziele und Entwicklungsrichtungen am effizientesten in Punkte umsetzt.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "spatial_reasoning",
+      "resource_management",
+      "engine_building",
+      "combo_building",
+      "timing",
+      "logistics",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die zentrale Entscheidung ist, welche Fokus-Karte jetzt gespielt wird und wie ihre Aktionen zu einer effizienten Kette verbunden werden. Dazu kommen Technologiepfade, Produktionsplanung, Bevölkerungsverteilung, Flottenzusammensetzung, Bewegungslogistik und die Bewertung, ob Expansion oder Konflikt die investierten Aktionen rechtfertigt.",
+    "interesting_dilemmas": "Man wägt kurzfristige Wertung gegen langfristigen Aufbau, wirtschaftliche Entwicklung gegen militärische Absicherung und breite Expansion gegen konzentrierte Effizienz ab. Besonders schwierig ist, ob eine starke Aktion sofort genutzt werden sollte oder erst nach weiteren Vorbereitungen, obwohl Gegner bis dahin die räumliche oder wertungstechnische Gelegenheit verändern können.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falsch getakteter Fokus, eine fehlende Ressource oder eine ungeschützte Grenze kann nicht nur einen Zug schwächen, sondern eine ganze geplante Aktionsfolge entwerten. Die Folgen sind meist nachvollziehbar, aber wegen der begrenzten Aktionszahl teuer zu korrigieren.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Der Systemzustand ist weitgehend offen und Kämpfe sind berechenbar. Die wesentliche Unsicherheit liegt darin, welche Fokus-Karten und Prioritäten Gegner verfolgen, wie sie auf räumlichen Druck reagieren und welche Chancen durch den variablen Szenarioaufbau entstehen. Verdeckte Fokus-Auswahl und asymmetrische Möglichkeiten erschweren eine vollständige Vorhersage, ohne das Spiel stark zufallsabhängig zu machen.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation",
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Asymmetrische galaktische Häuser versuchen nach dem Zusammenbruch eines Imperiums, die Voidborn-Bedrohung einzudämmen, ihre Zivilisationen zu entwickeln und neuen Einfluss in der Galaxis zu gewinnen.",
+    "integration_level": "integrated",
+    "description": "Technologien, Flottenlogistik, Bevölkerung, Sektorentwicklung und die Ausbreitung beziehungsweise Bekämpfung der Voidborn bilden ein zusammenhängendes Modell galaktischer Konsolidierung. Viele Entscheidungen sind thematisch nachvollziehbar, werden aber durch abstrakte Ressourcen, Symbolketten und Wertungsoptimierung vermittelt. Das Thema trägt die Struktur deutlich, ohne die eurogameartige Kalkulation zu verdecken.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "competitive",
+      "immersive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt gegnerische Flottenbewegungen, prüft veränderte Grenzen und Wertungschancen und rechnet die eigene nächste Fokus-Karte durch. Vorausplanung ist sinnvoll, aber nicht vollständig parallel möglich, weil ein fremder Zug Zugänge, Bedrohungen und Prioritäten verändern kann.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "strategic_discussion"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "confidence",
+      "regret",
+      "rivalry",
+      "frustration",
+      "triumph"
+    ],
+    "description": "Die stärksten Gefühle entstehen aus dem Gelingen oder Scheitern sorgfältig vorbereiteter Pläne. Eine effiziente Aktionskette oder exakt kalkulierte Eroberung wirkt sehr befriedigend; ein übersehener Effekt oder eine gegnerische Positionsänderung kann dagegen schmerzhaften Regret auslösen. Die emotionale Kurve ist eher konzentriert und angespannt als chaotisch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein systematischer Bestandteil. Gelegentliche Komik entsteht aus Tischreaktionen, überambitionierten Plänen oder dem Kontrast zwischen grosser galaktischer Strategie und einem kleinen Planungsfehler.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich durch Flottenangriffe, Kontrolle wertvoller Sektoren und die Drohung, gegnerische Expansionswege zu stören. Weil Kämpfe berechenbar und Investitionen teuer sind, ist Abschreckung oft ebenso wichtig wie tatsächliches Zuschlagen. Das Spiel belohnt gezielten Konflikt stärker als wahllose Aggression.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in klaren Zyklen, innerhalb derer Fokus-Karten einen strategischen Rhythmus aus Vorbereitung, Produktion, Entwicklung und Expansion erzeugen. Sobald das System vertraut ist, können Aktionsketten elegant ineinandergreifen; bei geringer Regelroutine wird der Fluss durch Nachschlagen, Symbolprüfung und Berechnungen gebremst.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Ein Zug kann mehrere Aktionen, Umwandlungen und Folgeeffekte enthalten. Da andere Spieler ihre Optionen sorgfältig kalkulieren und die Karte danach neu bewertet werden muss, kann spürbare Wartezeit entstehen. Ein Teil davon bleibt involvierend, weil gegnerische Positionen für den eigenen Plan wichtig sind, doch lange Optimierungsphasen lassen sich nicht vollständig durch Beobachtung auffangen.",
+    "analysis_paralysis": "very_likely",
+    "rules_vs_mastery": "Die Grundstruktur aus Fokus-Karten und Aktionen ist nachvollziehbar, doch Meisterschaft verlangt ein präzises Verständnis zahlreicher Technologien, Voraussetzungen, Produktionszusammenhänge und räumlicher Regeln. Regelkenntnis reduziert Reibung deutlich, beseitigt aber nicht die anspruchsvolle Optimierung.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden wirtschaftliche Grundlagen, Technologiepfade und erste Expansionsrichtungen festgelegt. Frühe Züge wirken planungsintensiv, weil sie die Effizienz späterer Fokus-Karten vorbereiten und zugleich die Nachbarschaftsverhältnisse definieren.",
+    "midgame": "Produktionsketten und Hausfähigkeiten greifen stärker, die Karte wird enger und militärische Drohungen gewinnen Gewicht. Wertungsziele zwingen dazu, Aufbaupläne in konkrete Punkte und Positionen umzusetzen.",
+    "endgame": "Die letzten Fokus-Karten werden zu einem engen Optimierungsproblem: verbleibende Ziele, Sektoren und Ressourcen müssen ohne unnötige Vorbereitung verwertet werden. Angriffe und grosse Kombinationszüge können klimaktisch wirken, während die abschliessende Abrechnung zugleich einen deutlich prozeduralen Charakter besitzt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Häuser, Szenarien, Kartenaufbauten, Technologien, Zielkombinationen und Spielmodi verändern Ausgangslage und Prioritäten erheblich. Zusätzlich sorgt die räumliche Konkurrenz dafür, dass identische Werkzeuge je nach Nachbarschaft anders bewertet werden. Die Vielfalt ist substanziell, setzt aber voraus, dass die Gruppe bereit ist, das anspruchsvolle System wiederholt zu erkunden."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr grosser, verzahnter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Viele Aktionen haben Voraussetzungen, Folgeeffekte und langfristige Konsequenzen. Gründliche Spieler können deshalb lange rechnen, bevor sie eine Fokus-Karte festlegen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Hohe Dichte an Symbolen, Technologien und Sondereffekten",
+      "why_it_may_bother_some_players": "Wer Systeme lieber intuitiv erfasst, kann die präzise Prüfung von Begriffen, Reichweiten und Karteneffekten als belastend empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Optimierungszüge",
+      "why_it_may_bother_some_players": "Mehrteilige Aktionsketten und Kampfberechnungen können fremde Züge verlängern, besonders solange das System noch nicht verinnerlicht ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Teure Planungsfehler",
+      "why_it_may_bother_some_players": "Eine fehlende Voraussetzung oder schlecht gewählte Fokus-Reihenfolge kann mehrere spätere Aktionen schwächen, ohne dass Zufall oder starke Aufholmechanismen den Fehler leicht ausgleichen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Verwaltung zahlreicher miteinander verbundener Zustände",
+      "why_it_may_bother_some_players": "Ressourcen, Bevölkerung, Technologien, Flottenstärke, Korruption und Sektoreffekte müssen präzise verfolgt werden, was den Spielfluss für manche Gruppen technisch wirken lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung nach strukturellem Rückstand",
+      "why_it_may_bother_some_players": "Wer bei Wirtschaft, Position und Aktionsökonomie zurückfällt, muss knappe Züge für Reparaturen verwenden und kann einen gut aufgebauten Vorsprung nur schwer einholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Eingriffe in umkämpfte Sektoren",
+      "why_it_may_bother_some_players": "Ein Spieler ohne realistische Siegchance kann durch Angriffe oder Positionsentscheidungen beeinflussen, welcher Konkurrent wichtige Punkte oder Gebiete erhält.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Aufbaupläne mit taktischer Karten- und Grenzbeobachtung verbinden",
+      "deterministische Kämpfe und hohe Kontrolle gegenüber würfelgetriebenen Schlachten bevorzugen",
+      "Freude an komplexen Aktionsketten, Ressourcenlogistik und Effizienzoptimierung haben",
+      "asymmetrische Fraktionen und stark variable Szenarien wiederholt erkunden möchten",
+      "Konflikt als kalkulierte strategische Investition statt als permanentes Take-that mögen",
+      "bereit sind, ein symbol- und detailreiches System über mehrere Partien zu meistern"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Züge ohne umfangreiche Vorausberechnung bevorzugen",
+      "bei fremden Optimierungszügen möglichst wenig warten möchten",
+      "Weltraumkonflikte vor allem wegen dramatischer Würfelwürfe und überraschender Schlachtergebnisse spielen",
+      "Fehler gern schnell und ohne hohe Opportunitätskosten korrigieren möchten",
+      "eine stark erzählerische Kampagne oder charakterzentrierte Geschichte erwarten",
+      "umfangreiche Symbolik, Zustandsverwaltung und Regeldetails als belastend empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "methodical",
+      "high_agency",
+      "thematic",
+      "spatial",
+      "highly_variable",
+      "unforgiving",
+      "reactive",
+      "high_downtime",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "deterministic_space_conflict",
+      "high_interaction_euro",
+      "asymmetric_civilization_builder",
+      "spatial_optimization_game",
+      "scenario_driven_strategy"
+    ],
+    "primary_experience_family": "Komplexes strategisches Zivilisations- und Optimierungsspiel",
+    "secondary_experience_families": [
+      "Deterministischer Weltraumkonflikt",
+      "Asymmetrisches Engine Building",
+      "Szenariobasiertes Area Control",
+      "Kooperatives Krisenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Voidfall ist ein komplexes Weltraum-Strategiespiel, in dem asymmetrische Häuser über Fokus-Karten Technologien entwickeln, Ressourcen und Bevölkerung verwalten, Sektoren ausbauen und Flotten bewegen. Sein Kernreiz liegt in der Verbindung aus langfristigem Zivilisationsaufbau, räumlicher Logistik und sehr dichter Aktionsoptimierung. Kämpfe werden weitgehend deterministisch aufgelöst; Spannung entsteht daher weniger durch Würfelglück als durch Vorbereitung, Grenzdruck, knappe Aktionen und gegnerische Reaktionen. Die gemeinsame Karte sorgt für hohe Interaktion, obwohl ein beträchtlicher Teil der Wirtschaft im eigenen Tableau optimiert wird. Das Spiel bietet hohe Kontrolle, starke Variabilität und anspruchsvolle strategische Planung, verlangt aber genaue Regelkenntnis und kann durch lange Denkzüge erhebliche Downtime erzeugen. Es passt besonders zu Spielern, die komplexe Eurogame-Systeme, kalkulierbaren Konflikt und wiederholt erkundbare Asymmetrie mögen.",
+    "preference_match_signals": [
+      "mag langfristige strategische Planung",
+      "mag komplexe Ressourcenoptimierung",
+      "mag deterministische Konfliktauflösung",
+      "mag räumliche Logistik und Gebietsdruck",
+      "mag asymmetrische Fraktionen",
+      "mag hohe Spielerautonomie",
+      "mag variable Szenarien",
+      "mag anspruchsvolle Engine- und Combo-Planung"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr kurze und intuitive Züge",
+      "möchte wenig Downtime",
+      "mag keine hohe Regeldichte",
+      "mag keine harten Planungsfehler",
+      "erwartet stark zufallsgeprägte Schlachten",
+      "bevorzugt charakterzentriertes Storytelling",
+      "mag keine umfangreiche Zustandsverwaltung"
+    ],
+    "comparison_keywords": [
+      "space_strategy",
+      "deterministic_combat",
+      "high_agency",
+      "optimization",
+      "asymmetry",
+      "area_control",
+      "civilization_building",
+      "spatial_logistics",
+      "scenario_variability",
+      "focus_card_actions",
+      "low_luck",
+      "analysis_paralysis",
+      "tableau_development"
+    ],
+    "embedding_text": "Voidfall verbindet galaktischen Zivilisationsaufbau, Gebietskontrolle und Flottenkonflikt mit der präzisen Aktionsökonomie eines schweren Eurogames. Spieler wählen Fokus-Karten, deren Aktionspakete Technologien, Produktion, Bevölkerung, Infrastruktur, Bewegung und militärische Operationen miteinander verzahnen. Die wichtigsten Entscheidungen betreffen Reihenfolge und Effizienz dieser Karten, langfristige Technologiepfade, Ressourcenlogistik, Grenzsicherung und den Zeitpunkt einer Expansion oder Eroberung. Kämpfe werden ohne klassische Würfelunsicherheit weitgehend deterministisch berechnet. Dadurch entstehen hohe Kontrolle und starke Verantwortlichkeit für eigene Fehler; Spannung kommt aus knappen Aktionen, offenen Bedrohungen, wechselnden Wertungszielen und gegnerischen Reaktionen. Die gemeinsame Karte erzeugt direkten Konflikt, Positionsdruck und Rennen um Sektoren, während Wirtschaft und Kombinationen teilweise im eigenen Tableau optimiert werden. Kommunikation ist im kompetitiven Modus zweitrangig, Beobachtung der Gegner jedoch wichtig; kooperatives Spiel verlangt mehr Abstimmung. Das Thema galaktischer Häuser, technologischer Entwicklung, Korruption und Voidborn-Bedrohung ist eng mit den Systemen verbunden, bleibt aber von sichtbarer Punkte- und Ressourcenoptimierung geprägt. Typische Emotionen sind konzentrierte Spannung, Befriedigung über elegante Aktionsketten, Triumph nach exakt vorbereiteten Kämpfen und Frustration über übersehene Voraussetzungen. Hohe Symbol- und Regeldichte, lange Denkzüge, Verwaltungsaufwand und begrenzte Aufholmöglichkeiten sind zentrale Reibungspunkte. Das Spiel passt zu Spielern, die asymmetrische, variable und methodische Strategiesysteme mit geringer Zufallsabhängigkeit, räumlicher Logistik und kalkulierbarem Konflikt suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Interaktion, Kommunikation und Gruppendynamik unterscheiden sich deutlich zwischen kompetitivem und kooperativem Modus; die Bewertungen gewichten primär das kompetitive Mehrspielerlebnis.",
+      "Downtime und Analyseparalyse hängen stark von Regelroutine und individueller Neigung zur vollständigen Optimierung ab.",
+      "Kingmaking- und Bash-the-Leader-Dynamiken variieren mit Szenario, Kartenlage und Spielstil."
+    ]
+  }
+}

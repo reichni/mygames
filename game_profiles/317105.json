@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Tiny Epic Galaxies BLAST OFF!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man würfelt Raumschiffe, setzt die Ergebnisse für Bewegung, Ressourcen und Kolonieaktionen ein und entwickelt zugleich die eigene Galaxie. Nicht benötigte Würfel können neu geworfen oder manipuliert werden, während fremde Aktionen teilweise mitverfolgt werden können. Das Spiel verbindet kompaktes Würfelmanagement mit einem offenen Rennen um Planeten und einer stetig wachsenden Aktionsökonomie.",
+    "core_hook": "Die Würfel eines Zuges bilden ein flexibel manipulierbares Aktionsmenü, an dessen Nutzung sich die anderen mit passenden Ressourcen anhängen können.",
+    "player_mindset": "Welche Würfelergebnisse bringen meinen Ausbau und meine Kolonisierungsrennen am effizientesten voran, und wann lohnt es sich, Ressourcen für Manipulation oder das Folgen fremder Aktionen zurückzuhalten?",
+    "one_paragraph_summary": "Tiny Epic Galaxies BLAST OFF! ist ein zugängliches Würfel- und Entwicklungsspiel, in dem man Schiffe zu Planeten bewegt, Kolonien vorantreibt, Ressourcen sammelt und die eigene Galaxie verbessert. Die Würfel erzeugen kurzfristige Vorgaben, lassen sich aber durch Neuwürfe und Umwandlungen ausreichend formen, sodass Risikomanagement wichtiger ist als bloßes Hinnehmen von Ergebnissen. Konkurrenz entsteht vor allem durch Rennen um ausliegende Planeten und durch das Beobachten fremder Aktionen, denen man unter bestimmten Bedingungen folgen kann. Das Spielgefühl ist flott, opportunistisch und auf effiziente Aktionsketten ausgerichtet; das Weltraumthema stützt die Abläufe, erzeugt aber nur begrenzt eine Geschichte."
+  },
+  "core_experience": {
+    "what_you_do": "Im eigenen Zug würfelt man seine verfügbaren Schiffe und nutzt die Symbole nacheinander, um Schiffe zu bewegen, Ressourcen zu gewinnen, Kolonien voranzutreiben oder die eigene Galaxie auszubauen. Würfel können neu geworfen und mit Ressourcen beeinflusst werden. Gleichzeitig konkurriert man um offen ausliegende Planeten und entscheidet außerhalb des eigenen Zuges, ob das Folgen einer gegnerischen Aktion den Ressourceneinsatz wert ist.",
+    "central_appeal": [
+      {
+        "type": "probability_management",
+        "label": "Formbare Würfelergebnisse",
+        "explanation": "Die Würfel begrenzen die unmittelbaren Möglichkeiten, doch Neuwürfe und Manipulation machen aus Zufall ein laufendes Abwägen zwischen Akzeptieren, Investieren und Umplanen."
+      },
+      {
+        "type": "engine_building",
+        "label": "Wachsende Galaxie",
+        "explanation": "Ausbauten erhöhen die eigenen Kapazitäten und machen spätere Züge produktiver, wodurch ein deutliches Gefühl zunehmender Handlungsfähigkeit entsteht."
+      },
+      {
+        "type": "racing",
+        "label": "Kolonisierungsrennen",
+        "explanation": "Mehrere Spieler können denselben Planeten ansteuern, sodass Fortschritt, Timing und die Einschätzung gegnerischer Möglichkeiten unmittelbar relevant werden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Opportunistische Aktionsplanung",
+        "explanation": "Jeder Wurf verlangt eine neue Reihenfolge und Priorisierung; starke Züge entstehen häufig durch geschicktes Kombinieren des aktuell Verfügbaren statt durch starre Vorausplanung."
+      }
+    ],
+    "distinctive_traits": [
+      "Fremde Aktionen können gegen Ressourceneinsatz mitgenutzt werden, wodurch man auch außerhalb des eigenen Zuges auf passende Gelegenheiten achtet.",
+      "Die Würfel sind zugleich Schiffe und Aktionsquelle, sodass der Ausbau der eigenen Galaxie unmittelbar die Zahl künftiger Handlungsmöglichkeiten verändert.",
+      "Planeten sind nicht nur Siegpunkte, sondern erweitern nach der Kolonisierung die eigenen Aktionsoptionen.",
+      "Die vereinfachte BLAST-OFF!-Fassung konzentriert das System stärker auf zugängliches Würfelmanagement und ein schnelles Entwicklungsrennen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist überwiegend indirekt: Man liefert sich Rennen um Planeten, beobachtet gegnerische Ressourcen und profitiert gegebenenfalls durch das Folgen ihrer Aktionen. Direkte Angriffe stehen nicht im Mittelpunkt.",
+    "tension": "Spannung entsteht durch unsichere Würfe, knappe Ressourcen, konkurrierende Kolonisierungsfortschritte und die Frage, ob ein Gegner einen begehrten Planeten zuerst abschließt.",
+    "confrontation": "Konkurrenz ist klar spürbar, bleibt aber meist sachlich und positionsbezogen. Verluste entstehen eher durch verpasste Gelegenheiten als durch die Zerstörung eigener Errungenschaften.",
+    "planning_vs_reacting": "Der Ausbau der Galaxie und die Wahl attraktiver Planeten verlangen mittelfristige Planung, doch die konkreten Züge werden stark von Würfeln, der offenen Auslage und gegnerischem Fortschritt geprägt. Flexible Reihenfolge und Umwandlung sind wichtiger als ein unveränderlicher Plan.",
+    "uncertainty_and_luck": "Würfel bestimmen das anfängliche Aktionsangebot und die Planetenauslage verändert verfügbare Ziele. Ressourcen für Neuwürfe und Manipulation geben jedoch spürbare Kontrolle, sodass Zufall meist Anpassung erzwingt, statt Entscheidungen vollständig zu ersetzen.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche bestehen typischerweise aus Kommentaren zu Würfen, Rennen und günstigen Folgegelegenheiten.",
+    "downtime_and_parallel_play": "Fremde Züge sind relevant, weil man mögliche Folgeaktionen und Kolonisierungsrennen beobachtet. Eigene Planung ist teilweise parallel möglich, kann sich durch neue Planeten oder gegnerischen Fortschritt aber verändern.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Lacher entstehen vor allem aus unwahrscheinlichen Würfen, misslungenen Neuwürfen oder kommentierter Konkurrenz.",
+    "emotional_intensity": "Gute Würfelketten und knapp gewonnene Planeten erzeugen Freude und Erleichterung; wiederholt unpassende Ergebnisse können frustrieren. Die Intensität bleibt meist unterhalb direkter Konfliktspiele.",
+    "theme": "Schiffe fliegen zu Planeten, betreiben Diplomatie oder Wirtschaft und bauen eine Galaxie aus, was die Mechanismen verständlich rahmt. Das Geschehen bleibt dennoch überwiegend abstraktes Würfel- und Ressourcenmanagement.",
+    "player_agency": "Die Kombination aus Reihenfolgewahl, Neuwürfen, Ressourcenmanipulation, Zielwahl und Folgeaktionen bietet viele Einflussmöglichkeiten. Schlechte Würfe können Optionen einschränken, bestimmen den Zug aber selten allein.",
+    "mistakes_and_recovery": "Ineffizient eingesetzte Ressourcen oder verlorene Kolonisierungsrennen kosten Tempo und können sich über die wachsende Aktionsökonomie fortsetzen. Eine wechselnde Auslage und günstige Würfe erlauben Erholung, doch ein gut entwickelter Vorsprung ist nicht leicht einzuholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler beeinflussen einander vor allem über gemeinsam verfügbare Planeten, konkurrierende Kolonisierungsleisten und das Folgen ausgewählter Aktionen. Man muss gegnerische Fortschritte und Ressourcen im Blick behalten, greift aber selten unmittelbar in deren Galaxie ein. Dadurch wirkt das Spiel interaktiv, ohne stark aggressiv zu sein.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "probability_assessment",
+      "resource_management",
+      "engine_building",
+      "timing",
+      "action_efficiency",
+      "prioritization",
+      "tempo_management"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Reihenfolge der Würfel, den Wert eines Neuwurfs, die Nutzung knapper Manipulationsressourcen, die Auswahl eines Planeten und das Verhältnis zwischen sofortigem Kolonisieren und langfristigem Ausbau. Auch das Zurückhalten von Ressourcen für Folgeaktionen kann einen Zug übergreifend prägen.",
+    "interesting_dilemmas": "Soll man ein mittelmäßiges Ergebnis akzeptieren oder Ressourcen für einen besseren Wurf riskieren? Ist ein umkämpfter Planet seine Fähigkeit wert, oder bindet das Rennen zu viele Aktionen? Baut man früh die Galaxie aus, um später mehr Würfel zu haben, oder nutzt man das aktuelle Tempo für Punkte und Planeten?",
+    "mistake_impact": "moderate",
+    "mistake_description": "Einzelne ineffiziente Würfelverwendungen sind meist verkraftbar, doch wiederholtes Überbezahlen für Neuwürfe, schlecht gewählte Planeten oder ein verspäteter Ausbau können einen dauerhaften Effizienznachteil erzeugen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Der eigene Wurf legt ein wechselndes Aktionsangebot fest, während Gegner Planeten beanspruchen und die offene Auslage verändern. Die Unsicherheit ist sichtbar und kalkulierbar, aber nicht vollständig planbar.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Expansion einer interstellaren Zivilisation durch Erkundung, Wirtschaft, Diplomatie und Kolonisierung.",
+    "integration_level": "supported",
+    "description": "Die räumliche Bewegung von Schiffen, unterschiedliche Kolonisierungswege und der Ausbau der Heimatgalaxie passen nachvollziehbar zum Weltraumthema. Die Entscheidungen werden jedoch primär als Symbol-, Ressourcen- und Effizienzoptimierung erlebt, nicht als detaillierte Simulation galaktischer Politik.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "analytical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Aktionssymbole andere nutzen, prüft, ob sich das Folgen lohnt, und beobachtet Fortschritte auf umkämpften Planeten. Gleichzeitig kann man den nächsten Zug grob vorbereiten, muss aber auf Veränderungen der Auslage reagieren.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "satisfaction",
+      "tension",
+      "cleverness"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "excitement",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Das Spiel erzeugt vor allem Erwartung vor dem Wurf und Befriedigung, wenn aus begrenzten Symbolen eine effiziente Aktionsfolge entsteht. Knappe Kolonisierungsrennen verstärken Rivalität und Spannung; unpassende Würfel oder ein unmittelbar verlorener Planet können Frust und Bedauern auslösen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction"
+    ],
+    "description": "Humor ist kein struktureller Schwerpunkt und entsteht hauptsächlich durch kommentierte Würfelkapriolen oder überraschend knappe Rennen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "resource_denial",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich im Wettlauf um Planeten und im Entzug attraktiver Möglichkeiten aus der gemeinsamen Auslage. Der eigene Aufbau wird normalerweise nicht direkt zerstört, weshalb die Konkurrenz eher angespannt als feindselig wirkt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Züge bestehen aus einem Wurf und einer Folge kurzer Würfelaktionen. Die freie Reihenfolge kann flüssige Kombinationen erzeugen, während Neuwürfe und Optimierungsüberlegungen gelegentlich Pausen verursachen. Das Folgen fremder Aktionen hält die übrigen Spieler zumindest punktuell beteiligt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit ist meist überschaubar, weil fremde Aktionen kurz sind und potenziell mitgenutzt werden können. Bei Spielern, die jede Würfelreihenfolge und Manipulationsmöglichkeit ausführlich berechnen, kann ein Zug dennoch merklich länger werden.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht erfassbar; Können zeigt sich vor allem im Bewerten von Wahrscheinlichkeiten, im sparsamen Einsatz von Manipulation und im Timing von Ausbau, Kolonisierung und Folgeaktionen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind die Aktionsmöglichkeiten begrenzt, und die Spieler suchen nach einem sinnvollen Verhältnis zwischen frühem Ausbau und ersten Kolonisierungszielen.",
+    "midgame": "Mit zusätzlichen Kapazitäten und Planetenfähigkeiten werden die Züge produktiver. Rennen um attraktive Planeten und das Folgen gegnerischer Aktionen gewinnen an Bedeutung.",
+    "endgame": "Das Erreichen der Endbedingung wird zunehmend absehbar, wodurch Punkte, Kolonisierungsfortschritt und verbleibende Aktionsketten genauer kalkuliert werden. Ein schneller Abschluss kann Gegnern geplante Entwicklungen abschneiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Wechselnde Planeten, Würfelergebnisse und Reihenfolgen der Auslage verändern taktische Prioritäten deutlich. Das grundlegende Muster aus Würfeln, Manipulieren, Ausbauen und Kolonisieren bleibt stabil, doch die verfügbaren Fähigkeiten und konkurrierenden Ziele sorgen für unterschiedliche Aktionsketten."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Würfel bestimmen das unmittelbare Aktionsangebot",
+      "why_it_may_bother_some_players": "Trotz Manipulationsmöglichkeiten können mehrere unpassende Würfe Ressourcen kosten oder einen geplanten Kolonisierungsschritt verzögern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele mögliche Reihenfolgen und Neuwurfentscheidungen",
+      "why_it_may_bother_some_players": "Optimierungsfreudige Spieler können kurze Würfelaktionen durch das Prüfen zahlreicher Kombinationen deutlich verlängern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Große Teile des Galaxieausbaus bleiben persönlich",
+      "why_it_may_bother_some_players": "Wer direkte Angriffe, Verhandlungen oder starke Eingriffe erwartet, könnte die Rennen und Folgeaktionen als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "snowballing",
+      "aspect": "Früher Ausbau erhöht spätere Aktionskapazität",
+      "why_it_may_bother_some_players": "Eine effizient entwickelte Galaxie kann produktivere Züge erzeugen, wodurch ein Rückstand ohne günstige Gelegenheiten schwerer aufzuholen ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weltraumthema bleibt überwiegend funktionale Rahmung",
+      "why_it_may_bother_some_players": "Wer eine ausgeprägte galaktische Erzählung oder stark unterschiedliche Zivilisationsrollen sucht, erlebt vor allem abstrakte Symbol- und Ressourcenoptimierung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Würfelergebnisse durch Ressourcen und Wahrscheinlichkeitsabwägungen formen",
+      "taktische Anpassung und effiziente Aktionsreihenfolgen mögen",
+      "Freude an einem kompakten Aufbau mit spürbar wachsender Aktionskapazität haben",
+      "indirekte Konkurrenz und Rennen um gemeinsame Ziele bevorzugen",
+      "auch während fremder Züge nach günstigen Mitnutzungsmöglichkeiten Ausschau halten",
+      "ein zugängliches Weltraumspiel mit moderater strategischer Tiefe suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "Würfel als wesentlichen Einfluss auf die eigenen Möglichkeiten vermeiden möchten",
+      "vollständig langfristig und ohne taktische Störungen planen wollen",
+      "direkte Angriffe, Verhandlungen oder intensive politische Interaktion erwarten",
+      "eine stark erzählerische oder simulativ ausgearbeitete Weltraumerfahrung suchen",
+      "bei kleinen Effizienzvorteilen und wachsender Aktionsökonomie schnell Snowballing empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "engine_builder",
+      "race_like",
+      "controlled",
+      "high_agency",
+      "optimization_heavy",
+      "thematic",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "tactical_dice_management",
+      "compact_engine_builder",
+      "indirect_colonization_race",
+      "resource_driven_action_puzzle",
+      "shared_action_opportunity_game"
+    ],
+    "primary_experience_family": "Taktisches Würfelmanagement mit Galaxieausbau",
+    "secondary_experience_families": [
+      "Kompaktes Engine Building",
+      "Indirektes Kolonisierungsrennen",
+      "Ressourcenbasierte Aktionsoptimierung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Tiny Epic Galaxies BLAST OFF! ist ein taktisches Würfelmanagement- und Entwicklungsspiel. Man würfelt seine Schiffe und setzt die Symbole für Bewegung, Ressourcen, Kolonisierung und den Ausbau der eigenen Galaxie ein. Neuwürfe und Manipulation verwandeln Zufall in kalkuliertes Ressourcenmanagement, verlangen aber häufige Anpassung. Interaktion entsteht durch Rennen um offen ausliegende Planeten und die Möglichkeit, ausgewählten gegnerischen Aktionen gegen Kosten zu folgen; direkte Angriffe spielen kaum eine Rolle. Das Spiel fühlt sich flott, opportunistisch und zunehmend produktiv an, wenn zusätzliche Kapazitäten und Planetenfähigkeiten verfügbar werden. Das Weltraumthema unterstützt die Abläufe, bleibt jedoch stärker funktional als erzählerisch. Es passt besonders zu Spielern, die Würfel optimieren, kurze Aktionsketten planen und indirekte Konkurrenz mögen, ohne ein stark konfrontatives Spiel zu suchen.",
+    "preference_match_signals": [
+      "mag taktische Würfeloptimierung",
+      "mag kontrollierbaren Zufall",
+      "mag kompaktes Engine Building",
+      "mag indirekte Spielerinteraktion",
+      "mag Rennen um gemeinsame Ziele",
+      "mag flexible Aktionsreihenfolgen",
+      "mag wachsende Aktionskapazität"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Würfeleinfluss",
+      "möchte vollständig langfristig planen",
+      "sucht direkte Konfrontation",
+      "sucht intensive Verhandlungen",
+      "sucht stark emergente Geschichten",
+      "mag keine potenziellen Effizienzspiralen"
+    ],
+    "comparison_keywords": [
+      "dice_management",
+      "tactical",
+      "engine_building",
+      "colonization_race",
+      "indirect_interaction",
+      "action_following",
+      "resource_management",
+      "controlled_luck",
+      "opportunistic",
+      "space_theme",
+      "action_efficiency"
+    ],
+    "embedding_text": "Tiny Epic Galaxies BLAST OFF! verbindet taktisches Würfelmanagement mit dem Ausbau einer persönlichen Galaxie und einem offenen Rennen um Planeten. Die eigenen Schiffe werden gewürfelt und anschließend als Aktionen für Bewegung, Ressourcen, Kolonisierungsfortschritt und Entwicklung eingesetzt. Zentral ist nicht nur das Ergebnis, sondern die Reihenfolge seiner Nutzung: Spieler wägen ab, welche Symbole sofort wertvoll sind, wann ein Neuwurf lohnt und ob knappe Ressourcen besser für Manipulation, Ausbau oder das Folgen einer fremden Aktion reserviert werden. Zufall prägt das kurzfristige Angebot deutlich, bleibt durch Neuwürfe und Umwandlungen jedoch kontrollierbar. Langfristige Ziele bestehen im Aufbau größerer Kapazitäten und im Erwerb nützlicher Planeten, während konkrete Züge stark taktisch und opportunistisch bleiben. Interaktion entsteht vor allem durch konkurrierende Kolonisierungsleisten, den Entzug attraktiver Planeten aus der gemeinsamen Auslage und die Möglichkeit, gegnerische Aktionen mitzunutzen. Direkte Angriffe, Verhandlungen und Take-that sind kaum relevant. Das Spielgefühl ist fokussiert, flott und befriedigend, wenn aus einem mäßigen Wurf eine effiziente Aktionskette entsteht. Spannung liefern knappe Rennen und unsichere Würfe; Frust kann durch wiederholt unpassende Ergebnisse oder einen wachsenden Effizienzvorsprung entstehen. Das Weltraumthema erklärt Bewegung, Wirtschaft und Diplomatie nachvollziehbar, erzeugt aber wenig Erzählung. Passend ist das Spiel für Vorlieben an kontrolliertem Zufall, kompaktem Engine Building, indirekter Konkurrenz und taktischer Anpassung."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Unterschiede zwischen BLAST OFF! und anderen Fassungen von Tiny Epic Galaxies kann je nach Regelauslegung und Ausgabe variieren.",
+      "Die wahrgenommene Interaktion und Downtime hängen davon ab, wie häufig die Gruppe Folgeaktionen nutzt und wie lange sie Würfelkombinationen optimiert."
+    ]
+  }
+}

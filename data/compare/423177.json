@@ -1,0 +1,135 @@
+{
+  "id": 423177,
+  "name": "Sky Team: Turbulenzen",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Cooperative"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 2.24,
+  "rating": 8.48,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 0,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 1,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag eng verzahnte Kooperation",
+    "mag eingeschränkte Kommunikation",
+    "mag taktische Anpassung",
+    "mag kontrollierbaren Würfelzufall",
+    "mag thematische Puzzles",
+    "mag Szenarien mit steigendem Anspruch",
+    "mag dramatische gemeinsame Erfolgsmomente"
+  ],
+  "preference_mismatch_signals": [
+    "sucht ein eigenständiges Spiel",
+    "mag keinen Würfelzufall",
+    "möchte jederzeit frei kommunizieren",
+    "mag keine harten Fehlerfolgen",
+    "bevorzugt entspannte Kooperation",
+    "mag keine wechselnden Modulregeln"
+  ],
+  "comparison_keywords": [
+    "cooperative",
+    "restricted_communication",
+    "dice_placement",
+    "cockpit_coordination",
+    "tactical",
+    "high_interaction",
+    "scenario_based",
+    "modular",
+    "thematic",
+    "high_tension",
+    "low_downtime",
+    "risk_management",
+    "asymmetric_roles",
+    "unforgiving"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt das kooperative Zwei-Personen-Spiel Sky Team um anspruchsvollere Landeanflüge und neue Module, darunter Turbulenzen und zusätzliche technische Herausforderungen. Pilot und Copilot setzen weiterhin verdeckt Würfel auf Instrumente, dürfen während der entscheidenden Phase aber kaum kommunizieren und müssen Absichten aus wenigen Hinweisen ableiten. Das Erlebnis bleibt ein konzentriertes Koordinationspuzzle, wird jedoch variabler, unberechenbarer und stellenweise deutlich reaktiver.",
+    "core_hook": "Neue Module stören eingespielte Landeroutinen und zwingen das Pilotenteam, unter eingeschränkter Kommunikation auf wechselnde Flugbedingungen zu reagieren.",
+    "player_mindset": "Was wird mein Gegenüber mit seinen Würfeln vermutlich abdecken, welche Instrumente sind jetzt kritisch, und wie halten wir trotz neuer Störungen genügend Optionen für die nächsten Runden offen?"
+  },
+  "compact_summary": "Sky Team: Turbulenzen erweitert das kooperative Cockpitpuzzle Sky Team um neue Landeanflüge und Module, die eingespielte Abläufe stören und mehr taktische Anpassung verlangen. Pilot und Copilot würfeln getrennt und platzieren ihre Würfel abwechselnd auf eng miteinander verknüpften Instrumenten. Während dieser Phase ist freie Kommunikation eingeschränkt, sodass jede Platzierung zugleich Aktion und Signal ist. Das Erlebnis ist hochinteraktiv, konzentriert und zunehmend angespannt; die letzten Schritte zur Landung bilden meist einen klaren Höhepunkt. Würfel erzeugen relevante Unsicherheit, doch Priorisierung, Modifikation und Partnerverständnis geben dem Team viel Kontrolle. Fehler können hart und nur begrenzt reparierbar sein. Die Erweiterung passt besonders zu erfahrenen Grundspielteams, die variable, schwierigere Szenarien, nonverbale Kooperation und thematisch eingebettete Optimierung mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "das Grundspiel mögen und neue, schwierigere Landeprobleme suchen",
+      "kooperative Spiele mit eng verzahnten Entscheidungen bevorzugen",
+      "eingeschränkte Kommunikation als reizvolle Herausforderung statt als Hindernis erleben",
+      "gerne aus den Aktionen eines Partners dessen Absichten ableiten",
+      "Würfelzufall mögen, wenn er taktische Anpassung verlangt und teilweise kontrollierbar bleibt",
+      "thematisch eingebettete Optimierungspuzzles mit dramatischem Finale schätzen",
+      "bereit sind, an Fehlschlägen zu lernen und Szenarien erneut anzugehen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein eigenständiges Spiel statt zusätzlicher Inhalte für Sky Team suchen",
+      "Zufallswürfe auch bei vorhandenen Korrekturmöglichkeiten grundsätzlich ablehnen",
+      "während kooperativer Spiele jederzeit frei und vollständig kommunizieren möchten",
+      "harte Niederlagen durch einzelne Fehlentscheidungen frustrierend finden",
+      "ein entspanntes Puzzle ohne Zeit- und Prioritätsdruck bevorzugen",
+      "keine zusätzlichen Modulregeln oder wechselnden Sonderbedingungen verwalten möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "balance_dependency",
+      "aspect": "Als Erweiterung vollständig vom Grundspiel abhängig",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die neuen Herausforderungen setzen das Kernsystem und meist auch Erfahrung mit dessen Standardinstrumenten voraus; sie bilden kein eigenständig nutzbares Spielerlebnis."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kleine Abstimmungsfehler können die gesamte Landung gefährden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein falsch interpretierter oder schlecht platzierter Würfel kann Folgen haben, die sich wegen der knappen Rundenzahl kaum noch beheben lassen."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Ungünstige Würfelwerte verschärfen ohnehin enge Szenarien",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl Modifikationen und flexible Planung viel abfangen, können schlechte Kombinationen die Zahl tragfähiger Lösungen deutlich reduzieren."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Hohe Informationsdichte bei eingeschränkter Abstimmung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer jede mögliche Partnerabsicht und Folgewirkung durchrechnen möchte, kann den ansonsten flüssigen Wechsel der Platzierungen verlangsamen."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Erfolg und Spielfluss hängen stark vom Zusammenspiel des festen Teams ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Unterschiedliche Risikobereitschaft, Erfahrung oder Erwartungen an nonverbale Signale können Frust erzeugen, während eingespielte Teams deutlich koordinierter agieren."
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche Module erhöhen die Zahl besonderer Abläufe",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die modulare Vielfalt verlangt, vor neuen Szenarien weitere Sonderregeln zu verinnerlichen und während der Partie korrekt anzuwenden."
+    }
+  ]
+}

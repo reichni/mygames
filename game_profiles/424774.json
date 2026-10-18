@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dorfromantik – Sakura",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Gemeinsam legt man sechseckige Landschaftsplättchen zu einer japanisch geprägten Landschaft aus Dörfern, Wäldern, Reisfeldern und Gewässern. Dabei erfüllt man Aufträge, schließt Gebiete geschickt ab und versucht, aus jedem gezogenen Plättchen möglichst viele Punkte und Anschlussmöglichkeiten herauszuholen. Das Erlebnis ist ruhig und puzzelig, erhält durch Kampagnenfortschritt, neue Inhalte und die namensgebende Kirschblüte aber langfristige Entwicklung und sanften Entscheidungsdruck.",
+    "core_hook": "Das vertraute kooperative Landschaftspuzzle wird durch Kirschblüten als saisonales Timing- und Wertungselement erweitert, während freigeschaltete Inhalte die Regeln schrittweise verändern.",
+    "player_mindset": "Wo passt das nächste Plättchen so, dass aktuelle Aufträge vorankommen, wertvolle Landschaften offenbleiben und spätere Kirschblüten- sowie Kampagnenziele nicht verbaut werden?",
+    "one_paragraph_summary": "Dorfromantik – Sakura ist ein kooperatives Legespiel, in dem eine Gruppe gemeinsam eine stetig wachsende Landschaft optimiert. Die Entscheidungen drehen sich um passende Kanten, das gezielte Schließen oder Offenhalten von Gebieten, die Erfüllung wechselnder Aufträge und den Umgang mit räumlich knappen Anschlussstellen. Zufälliges Ziehen verhindert vollständige Vorausplanung, lässt aber meist genug Kontrolle für sinnvolle Abwägungen. Die Kirschblüte setzt einen eigenen saisonalen Akzent, während eine Kampagnenstruktur neue Plättchen, Ziele und Regeln freischaltet. Dadurch entsteht weniger dramatische Konfrontation als vielmehr ein konzentriertes, gemeinschaftliches Puzzle mit sichtbarem Fortschritt und gelegentlichen Aha-Momenten."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht nacheinander Landschaftsplättchen, diskutiert geeignete Positionen und legt sie an die gemeinsame Auslage. Dabei verbindet man Landschaftstypen, arbeitet Auftragsmarker ab, hält flexible Bauflächen offen und berücksichtigt besondere Wertungen wie die Kirschblüte. Über mehrere Partien werden neue Inhalte freigeschaltet, die zusätzliche Ziele und Prioritäten in das Grundpuzzle einführen.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Gemeinsames Landschaftspuzzle",
+        "explanation": "Jedes Plättchen muss zwischen unmittelbarem Nutzen und langfristig brauchbarer Landschaftsstruktur eingeordnet werden. Gute Züge lösen oft mehrere räumliche Probleme zugleich."
+      },
+      {
+        "type": "cooperation",
+        "label": "Offene gemeinsame Optimierung",
+        "explanation": "Alle arbeiten an derselben Auslage und können ihre Beobachtungen frei teilen. Der Reiz liegt im gemeinsamen Finden einer tragfähigen Lösung statt in individueller Konkurrenz."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Anschlussplanung",
+        "explanation": "Kanten, Engstellen und offene Gebiete bestimmen, welche Plättchen später noch sinnvoll passen. Die Landschaft wird dadurch zunehmend zu einem räumlichen Planungsproblem."
+      },
+      {
+        "type": "timing",
+        "label": "Saisonales Kirschblüten-Timing",
+        "explanation": "Die Kirschblüte ergänzt das reine Anschlusspuzzle um Wertungsfenster und zeitliche Prioritäten, die nicht immer mit den normalen Aufträgen übereinstimmen."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Schrittweise Kampagnenentwicklung",
+        "explanation": "Neue Inhalte verändern über mehrere Partien hinweg die bekannten Abwägungen und geben der Gruppe konkrete Fortschrittsziele."
+      }
+    ],
+    "distinctive_traits": [
+      "Die gemeinsam gebaute Landschaft ist zugleich Puzzle, Fortschrittsanzeige und visuelles Ergebnis der Partie.",
+      "Kirschblüten bringen eine saisonale Wertungsebene ein, die räumliche Platzierung mit dem richtigen Zeitpunkt verbindet.",
+      "Die Kampagne führt neue Regeln und Inhalte schrittweise ein, statt das vollständige System von Beginn an offenzulegen.",
+      "Zufälliges Plättchenziehen verlangt Improvisation, ohne das Spiel zu einem stark glücksabhängigen Erlebnis zu machen.",
+      "Die offene Kooperation erzeugt ein ruhiges Gespräch über Möglichkeiten, birgt aber auch ein deutliches Alpha-Spieler-Risiko."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 4,
+    "confrontation": 0,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 6,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist kooperativ und vollständig auf die gemeinsame Auslage gerichtet. Andere beeinflussen die eigenen Überlegungen durch Vorschläge und gemeinsame Prioritäten, nicht durch Angriffe oder Konkurrenz.",
+    "tension": "Druck entsteht vor allem durch knapper werdende Anschlussstellen, noch offene Aufträge und die Frage, ob passende Plättchen rechtzeitig erscheinen. Die Grundstimmung bleibt dennoch eher gelassen als dramatisch.",
+    "confrontation": "Es gibt keine vorgesehene Gegnerschaft zwischen den Beteiligten. Meinungsverschiedenheiten betreffen lediglich die beste gemeinsame Platzierung.",
+    "planning_vs_reacting": "Eine gute Landschaftsstruktur und bewusst offengehaltene Flächen belohnen Vorausplanung. Da das nächste Plättchen zufällig erscheint und neue Ziele Prioritäten verschieben können, dominiert jedoch die taktische Anpassung innerhalb eines groben Plans.",
+    "uncertainty_and_luck": "Die Reihenfolge der Plättchen und Aufträge begrenzt die Vorhersagbarkeit. Zufall stellt das Material bereit, doch die Gruppe entscheidet meist selbst, wie gut sie es nutzt; ungünstige Folgen sind daher selten reine Willkür.",
+    "communication": "Das Spiel lädt zu offener Beratung über Anschlüsse, Aufträge und Wertungen ein. Kommunikation verbessert die gemeinsame Übersicht, ist aber nicht durch Verhandlung, Geheimnisse oder eingeschränkte Hinweise geprägt.",
+    "downtime_and_parallel_play": "Auch wenn formal jeweils ein Plättchen platziert wird, können alle gleichzeitig die Auslage prüfen und Optionen diskutieren. Wartezeit bleibt meist gering, kann bei gründlichem Abwägen einzelner Platzierungen aber spürbar werden.",
+    "humor": "Das System zielt kaum auf Komik. Gelegentliches Lachen entsteht eher aus Gruppenkommentaren oder besonders unpraktischen Plättchen als aus einem eingebauten Humormechanismus.",
+    "emotional_intensity": "Typisch sind ruhige Zufriedenheit, Vorfreude auf Freischaltungen und milde Frustration über verpasste Anschlüsse. Große dramatische Ausschläge sind selten.",
+    "theme": "Die japanisch inspirierte Landschaft und der saisonale Kirschblütenzyklus geben den abstrakten Platzierungs- und Wertungsentscheidungen einen nachvollziehbaren Rahmen. Das Spiel vermittelt jedoch eher Landschaftsgestaltung als eine ausgeprägte Rolle oder Geschichte.",
+    "player_agency": "Trotz zufälliger Ziehung bietet die wachsende Auslage meist mehrere sinnvolle Optionen. Gute Vorbereitung schafft Flexibilität, während schlecht gesetzte Engstellen spätere Möglichkeiten merklich einschränken.",
+    "mistakes_and_recovery": "Ungünstige Platzierungen können offene Gebiete dauerhaft verkomplizieren oder Aufträge kosten, ruinieren eine Partie aber selten allein. Spätere Plättchen erlauben oft Schadensbegrenzung, nicht jedoch die vollständige Rücknahme räumlicher Fehler."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "shared_board_pressure"
+    ],
+    "description": "Alle Entscheidungen wirken auf dieselbe Landschaft und dasselbe Ergebnis. Die Gruppe tauscht Beobachtungen aus, wägt Platzierungen gemeinsam ab und muss konkurrierende Ziele priorisieren. Die Interaktion ist dadurch kontinuierlich, aber weder konfrontativ noch sozial undurchsichtig.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "optimization",
+      "prioritization",
+      "timing",
+      "risk_management",
+      "cooperation"
+    ],
+    "description": "Die zentrale Entscheidung ist die Position und Ausrichtung des aktuellen Plättchens. Dabei bewertet man unmittelbare Auftragserfüllung, zukünftige Anschlusschancen, die Form offener Gebiete, besondere Wertungen und den Erhalt flexibler Bauflächen.",
+    "interesting_dilemmas": "Soll ein Gebiet jetzt geschlossen werden, um sicher zu punkten, oder bleibt es für einen anspruchsvolleren Auftrag offen? Nutzt man ein selten passendes Plättchen für einen kurzfristigen Erfolg oder stabilisiert man damit eine problematische Stelle? Kirschblütenziele können zudem verlangen, räumliche Effizienz gegen saisonales Timing abzuwägen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein einzelner Fehler ist meist verkraftbar, doch schlecht geformte Engstellen und zu früh geschlossene Gebiete können mehrere spätere Plättchen entwerten. Da Platzierungen dauerhaft sind, summieren sich kleine räumliche Nachlässigkeiten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Gruppe kennt die grundsätzliche Zusammensetzung des Materials, aber nicht die Reihenfolge der Landschaftsplättchen und Aufträge. Freigeschaltete Kampagneninhalte verändern zudem den verfügbaren Mix und die relevanten Ziele.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "uncertainty_creation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Gemeinsame Gestaltung einer japanisch inspirierten Landschaft im Wandel der Kirschblütensaison",
+    "integration_level": "supported",
+    "description": "Landschaftstypen werden räumlich verbunden, und die Kirschblüte erhält durch saisonale Wertungen eine mechanische Bedeutung. Diese Elemente stützen das Gefühl des Landschaftsaufbaus, bleiben aber überwiegend ein Rahmen für ein abstraktes Optimierungspuzzle.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "collaborative",
+      "puzzle_like",
+      "focused",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man betrachtet die gesamte Landschaft, sucht passende Anschlussstellen, erinnert an offene Aufträge und diskutiert Alternativen für das aktuelle oder kommende Plättchen. Da alle am selben Puzzle arbeiten, bleibt man meist auch ohne formale Aktion beteiligt.",
+    "communication_style": [
+      "cooperation",
+      "strategic_discussion",
+      "information_sharing",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "accomplishment",
+      "anticipation"
+    ],
+    "secondary": [
+      "relief",
+      "frustration",
+      "curiosity",
+      "delight",
+      "regret"
+    ],
+    "description": "Befriedigend sind Platzierungen, die mehrere Ziele gleichzeitig bedienen, sowie das sichtbare Wachstum einer stimmigen Landschaft. Spannung und Frust bleiben meist mild und entstehen durch unpassende Ziehungen, verbaute Anschlüsse oder knapp verfehlte Wertungen. Freischaltungen erzeugen Neugier und ein beständiges Gefühl gemeinsamen Fortschritts."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens aus Kommentaren der Gruppe oder aus der Ironie, dass genau das dringend benötigte Plättchen nicht erscheint.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Das System enthält keinen Wettbewerb und keine Angriffe. Konflikte können nur als unterschiedliche Einschätzungen innerhalb der gemeinsamen Beratung auftreten.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist grundsätzlich gleichmäßig: Plättchen aufdecken, Optionen prüfen, gemeinsam entscheiden und anlegen. Mit wachsender Landschaft steigt die Zahl möglicher Anschlussstellen, während Kampagnenelemente zusätzliche Prüfschritte einführen können. Dadurch bleibt der Rhythmus ruhig, kann bei optimierungsfreudigen Gruppen aber ins Grübeln geraten.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Züge sind kurz und alle können an der Platzierungsentscheidung mitdenken. Längere Pausen entstehen vor allem dann, wenn die Gruppe jede mögliche Position systematisch vergleicht oder eine Person die Diskussion dominiert.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegende Platzierung ist leicht zu erfassen; Meisterschaft zeigt sich im Formen flexibler Gebiete, im Abschätzen künftiger Plättchen und im gleichzeitigen Bedienen mehrerer Wertungsebenen. Neue Kampagnenregeln erweitern diese Anforderungen schrittweise.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn schafft die Gruppe eine flexible Grundstruktur und versucht, frühe Aufträge nicht durch vorschnelle Engstellen zu erschweren. Die Landschaft bietet noch viel Raum und Entscheidungen wirken vergleichsweise offen.",
+    "midgame": "Mehrere Aufträge und besondere Wertungen konkurrieren um passende Flächen. Die Auslage entwickelt problematische Ränder, aber auch vorbereitete Stellen, an denen ein passendes Plättchen besonders viel bewirken kann.",
+    "endgame": "Mit schrumpfendem Vorrat wird klarer, welche Ziele noch realistisch sind. Offene Gebiete und saisonale Wertungen erzeugen einen sanften Schlussspurt, bevor die Landschaft ausgewertet und der Kampagnenfortschritt bestimmt wird.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Ziehreihenfolgen erzeugen stets neue Landschaftsprobleme, während die Kampagne zusätzliche Plättchen, Ziele und Regeln freischaltet. Die Kernhandlung bleibt das räumliche Optimieren derselben gemeinsamen Auslage, doch wechselnde Kombinationen verschieben Prioritäten und verhindern eine feste Lösung."
+  },
+  "friction_points": [
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Vollständig offene Kooperation",
+      "why_it_may_bother_some_players": "Da alle Informationen sichtbar sind und jede Platzierung gemeinsam diskutiert werden kann, kann eine durchsetzungsstarke oder erfahrene Person die Entscheidungen der Gruppe übernehmen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Platzierungsoptionen",
+      "why_it_may_bother_some_players": "Eine wachsende Landschaft bietet zahlreiche mögliche Positionen. Gruppen mit starkem Optimierungsdrang können einfache Züge unverhältnismäßig lange prüfen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Zufällige Reihenfolge der Plättchen und Aufträge",
+      "why_it_may_bother_some_players": "Ein dringend benötigter Anschluss kann zu spät oder gar nicht erscheinen, sodass nicht jedes sorgfältig vorbereitete Vorhaben aufgeht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernschleife des Plättchenlegens",
+      "why_it_may_bother_some_players": "Trotz neuer Kampagneninhalte bleibt die zentrale Tätigkeit das wiederholte Prüfen und Anlegen eines Landschaftsplättchens. Wer starke mechanische Brüche erwartet, kann den Verlauf als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Optimierung steht klar vor Geschichte und Rollenverkörperung",
+      "why_it_may_bother_some_players": "Die japanische Landschaft schafft Atmosphäre, doch die meisten Entscheidungen werden als räumliches Effizienzproblem getroffen und erzeugen nur wenig Erzählung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "scripted_feeling",
+      "aspect": "Fortschritt über eine vorstrukturierte Kampagne",
+      "why_it_may_bother_some_players": "Freischaltungen motivieren, führen die Gruppe aber entlang eines vorgesehenen Entwicklungspfads. Wer von Beginn an alle Systeme frei kombinieren möchte, kann diese Staffelung als Einschränkung erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam ein räumliches Optimierungspuzzle lösen",
+      "ruhige Kooperation ohne Gegner, Verrat oder Zeitdruck mögen",
+      "Freude daran haben, aus zufällig erscheinendem Material flexible Lösungen zu entwickeln",
+      "sichtbaren Fortschritt und schrittweise Freischaltungen über mehrere Partien schätzen",
+      "gerne während aller Züge mitdenken und Platzierungsoptionen besprechen",
+      "eine atmosphärische Landschaft als Rahmen für ein überwiegend abstraktes Puzzle mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "direkte Konkurrenz, Konflikt oder individuelle Siegchancen erwarten",
+      "offene kooperative Spiele wegen möglicher Alpha-Spieler-Dynamik meiden",
+      "Zufall beim Erscheinen benötigter Puzzleteile als unfair empfinden",
+      "eine starke Geschichte oder ausgeprägte Rollenverkörperung suchen",
+      "wiederholtes räumliches Optimieren schnell als monoton erleben",
+      "jede Entscheidung vollständig langfristig vorausplanen möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "puzzle_like",
+      "spatial",
+      "calm",
+      "tactical",
+      "reactive",
+      "low_downtime",
+      "high_agency",
+      "optimization_heavy",
+      "campaign_progression",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "cooperative_tile_laying_puzzle",
+      "spatial_optimization_game",
+      "campaign_unlock_game",
+      "calm_collaborative_puzzle",
+      "tactical_landscape_builder"
+    ],
+    "primary_experience_family": "Kooperatives räumliches Legespiel",
+    "secondary_experience_families": [
+      "Kampagnenbasiertes Optimierungsspiel",
+      "Taktisches Landschaftspuzzle",
+      "Progressives Freischaltspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dorfromantik – Sakura ist ein kooperatives Landschaftspuzzle, bei dem alle gemeinsam sechseckige Plättchen anlegen, Landschaftstypen verbinden und wechselnde Aufträge erfüllen. Der Kernreiz liegt darin, mit jedem zufällig gezogenen Plättchen kurzfristig zu punkten, ohne wertvolle Anschlussstellen für spätere Aufgaben zu verbauen. Kirschblüten ergänzen das räumliche Puzzle um saisonales Timing, während eine Kampagne nach und nach neue Inhalte und Regeln freischaltet. Die Interaktion besteht aus offener Beratung an einer gemeinsamen Auslage; Konflikt gibt es nicht, ein Alpha-Spieler kann jedoch leicht dominieren. Das Spiel fühlt sich ruhig, konzentriert und befriedigend an. Es bietet hohe Entscheidungskontrolle innerhalb einer nicht vollständig planbaren Ziehreihenfolge und passt besonders zu Gruppen, die gemeinsames Optimieren, räumliches Denken und sichtbaren Fortschritt mögen.",
+    "preference_match_signals": [
+      "mag kooperative Puzzles",
+      "mag räumliche Optimierung",
+      "mag taktische Anpassung",
+      "mag ruhige Spiele",
+      "mag Kampagnenfortschritt und Freischaltungen",
+      "mag offene strategische Diskussion",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine offene Kooperation mit Alpha-Spieler-Risiko",
+      "möchte direkte Konkurrenz oder Konfrontation",
+      "mag keinen Zufall bei verfügbaren Puzzleteilen",
+      "sucht starke narrative Immersion",
+      "mag keine wiederholte Plättchenoptimierung",
+      "möchte alle Inhalte sofort verfügbar haben"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "tile_laying",
+      "spatial_puzzle",
+      "landscape_building",
+      "campaign_unlocks",
+      "cherry_blossom",
+      "seasonal_timing",
+      "open_information",
+      "tactical_adaptation",
+      "calm",
+      "low_conflict",
+      "shared_board",
+      "optimization",
+      "alpha_player_risk"
+    ],
+    "embedding_text": "Dorfromantik – Sakura ist ein ruhiges kooperatives Legespiel, in dem eine Gruppe aus sechseckigen Plättchen eine japanisch inspirierte Landschaft aufbaut. Jede Platzierung soll Landschaftstypen sinnvoll verbinden, aktuelle Aufträge erfüllen und zugleich flexible Anschlussstellen für unbekannte spätere Plättchen erhalten. Die namensgebenden Kirschblüten ergänzen das räumliche Optimieren um saisonales Timing und besondere Wertungsprioritäten. Eine Kampagne schaltet schrittweise neue Plättchen, Ziele und Regeln frei, sodass sich das bekannte Grundpuzzle über mehrere Partien erweitert. Alle Informationen liegen offen, und die Beteiligten beraten gemeinsam über Position und Ausrichtung des aktuellen Plättchens. Dadurch ist die Interaktion kontinuierlich und konstruktiv, aber nicht konfrontativ; zugleich besteht ein deutliches Risiko, dass eine erfahrene oder dominante Person die Entscheidungen übernimmt. Zufall entsteht vor allem durch die Reihenfolge der Plättchen und Aufträge. Er erzwingt taktische Anpassung, während vorbereitete Flächen und kluge Priorisierung weiterhin ein hohes Kontrollgefühl ermöglichen. Die Atmosphäre ist konzentriert, gelassen und puzzleartig. Befriedigung entsteht durch elegante Mehrfachlösungen, abgeschlossene Ziele, eine stimmige Landschaft und neue Freischaltungen; Frust bleibt meist mild und betrifft verbaute Engstellen oder ausbleibende Anschlüsse. Das Thema unterstützt die Landschaftsgestaltung und den saisonalen Rhythmus, erzeugt aber wenig Rollenverkörperung oder Geschichte. Passend ist das Spiel für Gruppen, die gemeinsames räumliches Optimieren, geringe Downtime und progressiven Kampagnenfortschritt mögen. Weniger passend ist es bei Wunsch nach Wettbewerb, starker Narration oder vollständig berechenbarer Planung."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke und Funktionsweise einzelner Kirschblüten- und Kampagnenmodule kann je nach Freischaltungsstand variieren.",
+      "Die langfristige strategische Vielfalt nach Abschluss aller Freischaltungen lässt sich weniger sicher beurteilen als das grundlegende Spielerlebnis.",
+      "Einzelne Bewertungen zu Dramaturgie und Wiederspielvariabilität hängen davon ab, wie weit die Kampagne bereits fortgeschritten ist."
+    ]
+  }
+}

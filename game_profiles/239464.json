@@ -1,0 +1,334 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Palm Island",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Palm Island ist ein kompaktes Karten-Optimierungsspiel, bei dem ein festgehaltener Stapel wiederholt durchlaufen wird. Karten werden durch Bezahlen von Ressourcen gedreht oder gewendet, wodurch Gebäude verbessert und neue Erträge freigeschaltet werden. Der Reiz liegt in einer engen, weitgehend deterministischen Effizienzaufgabe: Aus wenigen Ressourcen soll über mehrere Durchläufe eine möglichst produktive Insel entstehen.",
+    "core_hook": "Der gesamte Spielzustand bleibt als geordneter Kartenstapel in einer Hand, wobei Drehen und Wenden zugleich Ausbau, Ressourcenverwaltung und Fortschrittsanzeige übernehmen.",
+    "player_mindset": "Welche Investition verbessert meine späteren Durchläufe am stärksten, ohne dass mir vorher die passenden Ressourcen verfallen oder wichtige Karten ungenutzt vorbeiziehen?",
+    "one_paragraph_summary": "Palm Island verdichtet Ressourcenmanagement und Engine Building zu einem handgehaltenen Optimierungspuzzle. Man arbeitet die Karten in fester Reihenfolge ab, lagert begrenzte Ressourcen und investiert sie in Kartenverbesserungen, die spätere Erträge oder Siegpunkte liefern. Weil die Reihenfolge weitgehend bekannt ist, entstehen Entscheidungen weniger aus Glück als aus Timing, Vorausplanung und der Frage, wann sich ein Ausbau noch amortisiert. Im Solospiel ist das Erlebnis ruhig, kontrolliert und auf die Verbesserung der eigenen Leistung ausgerichtet; kompetitive und kooperative Varianten ergänzen Vergleich oder gemeinsame Ziele, ohne die geringe direkte Interaktion grundsätzlich zu verändern."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht nacheinander Karten von der Vorderseite eines in der Hand gehaltenen Stapels, nutzt ihre aktuelle Ausrichtung, lagert darauf dargestellte Ressourcen und bezahlt damit Verbesserungen anderer Karten. Durch Drehen oder Wenden wechseln Karten auf stärkere Zustände. Über wiederholte Stapeldurchläufe baut man so eine effizientere Produktionsstruktur auf und versucht, am Ende möglichst viele Punkte beziehungsweise ein Szenarioziel zu erreichen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verdichtetes Effizienzpuzzle",
+        "explanation": "Jede Ressource und jeder Ausbau muss in eine kurze Entwicklungskette passen; kleine Verbesserungen können mehrere spätere Karten ermöglichen."
+      },
+      {
+        "type": "resource_management",
+        "label": "Begrenzte Ressourcenspeicherung",
+        "explanation": "Ressourcen werden auf Karten gespeichert, sind knapp und können nicht beliebig lange oder in beliebiger Menge gehalten werden. Dadurch zählt nicht nur, was man produziert, sondern auch wann es verfügbar ist."
+      },
+      {
+        "type": "engine_building",
+        "label": "Mehrfach genutzte Karten aufwerten",
+        "explanation": "Verbesserte Karten tauchen in späteren Durchläufen erneut auf und steigern die Leistungsfähigkeit der Insel. Investitionen konkurrieren dabei mit kurzfristigem Ressourcenbedarf und später Punkteproduktion."
+      },
+      {
+        "type": "timing",
+        "label": "Ausbau im richtigen Durchlauf",
+        "explanation": "Frühe Verbesserungen können sich mehrfach auszahlen, während späte Investitionen stärker auf unmittelbare Punkte oder das Erreichen eines Ziels ausgerichtet sein müssen."
+      }
+    ],
+    "distinctive_traits": [
+      "Der komplette Spielzustand wird ohne Tischfläche in einer Hand verwaltet.",
+      "Die Ausrichtung jeder Karte codiert ihren Entwicklungsstand, sodass Karten zugleich Gebäude, Ressourcenhalter und Fortschrittsanzeiger sind.",
+      "Die feste Kartenfolge macht kommende Möglichkeiten grundsätzlich planbar, verlangt aber ein gutes Gedächtnis für den restlichen Stapel.",
+      "Das Spielgefühl ähnelt eher einem wiederholbaren persönlichen Effizienzpuzzle als einem klassischen Kartenspiel mit wechselnder Auslage.",
+      "Leistungsstufen, Ziele und Varianten geben dem Solopuzzle Vergleichs- und Wiederholungsanreize, obwohl der Basiskern weitgehend deterministisch bleibt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 2,
+    "tension": 5,
+    "confrontation": 1,
+    "planning": 8,
+    "tactical_adaptation": 4,
+    "uncertainty": 3,
+    "luck_influence": 1,
+    "communication": 1,
+    "group_dependency": 1,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Der Kern ist solitär. In Mehrpersonenvarianten vergleichen Spieler überwiegend ihre getrennt entwickelten Inseln oder arbeiten auf ein gemeinsames Ziel hin; direkte Eingriffe in fremde Karten und Pläne sind kaum prägend.",
+    "tension": "Druck entsteht aus knappen Ressourcen, begrenzter Speicherung und der festen Zahl von Stapeldurchläufen. Besonders gegen Ende wird spürbar, ob frühere Investitionen rechtzeitig Ertrag und Punkte liefern.",
+    "confrontation": "Direkte Angriffe, Blockaden oder Ressourcenentzug fehlen weitgehend. Wettbewerb besteht hauptsächlich im Leistungsvergleich.",
+    "planning_vs_reacting": "Die bekannte Kartenfolge und wiederholten Durchläufe belohnen langfristige Ausbauketten. Kurzfristige Anpassung bleibt nötig, wenn Ressourcen nicht wie vorgesehen zusammenkommen oder eine Karte vorübergehend anders genutzt werden muss, doch externe Überraschungen sind selten.",
+    "uncertainty_and_luck": "Zufall hat im Grundablauf nur geringen Einfluss; die wichtigste Unsicherheit ist, wie gut man sich die kommende Kartenfolge merkt und die Folgen eigener Entscheidungen einschätzt. Variable Ziele oder Varianten verändern die Aufgabe stärker als zufällige Ausschläge während einer Partie.",
+    "communication": "Verbaler Austausch ist für den Kern nicht erforderlich. In kooperativen Varianten kann man Prioritäten und Zielerfüllung besprechen, die eigentlichen Kartenpuzzles bleiben jedoch weitgehend getrennt.",
+    "downtime_and_parallel_play": "Solo gibt es keine Wartezeit. Mit mehreren Spielern können alle ihre eigenen Stapel weitgehend gleichzeitig bearbeiten, sodass nur wenig Leerlauf entsteht; dafür verfolgt man fremde Entscheidungen kaum im Detail.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Reaktionen auf Fehlplanung oder besonders knappe Ressourcenfolgen sind gruppenbedingt und nicht identitätsstiftend.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem konzentrierte Zufriedenheit, leichten Zeitdruck und gelegentlichen Ärger über selbst verursachte Engpässe. Große dramatische Wendungen sind selten.",
+    "theme": "Das Aufwerten von Produktions- und Siedlungskarten vermittelt nachvollziehbar den Ausbau einer Insel. Die Entscheidungen bleiben jedoch primär abstrakte Ressourcen- und Effizienzrechnungen, nicht eine ausgeprägte Rollen- oder Erzählungssimulation.",
+    "player_agency": "Da kaum Zufall oder gegnerische Störung eingreift, lässt sich das Ergebnis stark auf die eigenen Ausbau-, Speicher- und Timingentscheidungen zurückführen.",
+    "mistakes_and_recovery": "Eine ineffiziente frühe Investition kann sich über mehrere Durchläufe fortsetzen und spätere Ausbauten verhindern. Kleine Fehler lassen sich teilweise umplanen, doch verlorene Produktionszyklen sind nur begrenzt aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "indirect_competition",
+      "racing",
+      "cooperation"
+    ],
+    "description": "Palm Island ist primär ein persönliches Optimierungssystem. Kompetitive Varianten erzeugen ein Rennen um das bessere Ergebnis, während kooperative Aufgaben gemeinsame Zielvorgaben schaffen; die Spieler verändern jedoch normalerweise weder die Kartenfolge noch die Ressourcen der anderen. Interaktion ist daher eher vergleichend oder koordinierend als taktisch eingreifend.",
+    "multiplayer_solitaire_tendency": "very_high",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "resource_management",
+      "engine_building",
+      "timing",
+      "action_efficiency",
+      "prioritization",
+      "information_management"
+    ],
+    "description": "Man entscheidet fortlaufend, ob eine Karte Ressourcen liefern, Ressourcen speichern oder gegen Bezahlung verbessert werden soll. Wichtig sind die Reihenfolge kommender Kosten, die begrenzte Lagerkapazität, der langfristige Ertrag einer Aufwertung und der Zeitpunkt, an dem man von Produktionsausbau auf Punktegewinn umschwenkt.",
+    "interesting_dilemmas": "Eine Ressource kann kurzfristig einen Ausbau ermöglichen, doch ihre Speicherung bindet eine Karte und kann spätere Optionen einschränken. Teure frühe Verbesserungen versprechen mehrfachen Ertrag, während günstigere Schritte flexibler sind; gegen Ende konkurrieren weitere Engine-Upgrades mit direkten Punkten.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlende Ressourcen oder eine schlecht getimte Aufwertung kosten oft einen ganzen Stapeldurchlauf. Da frühe Produktionsvorteile mehrfach genutzt werden, können ineffiziente Anfangsentscheidungen das Endergebnis deutlich drücken.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "variable_setup"
+    ],
+    "description": "Innerhalb einer Partie ist der Ablauf weitgehend deterministisch und die Kartenfolge wiederholt sich. Unsicherheit entsteht vor allem aus unvollständiger Erinnerung, noch nicht beherrschten Ausbaupfaden sowie wechselnden Zielen oder Varianten, nicht aus laufenden Zufallsereignissen.",
+    "luck_function": [
+      "replay_variability",
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Aufbau und Entwicklung einer kleinen Inselgemeinschaft durch das Verbessern von Produktion, Siedlung und Infrastruktur.",
+    "integration_level": "supported",
+    "description": "Karten werden sichtbar von einfachen zu leistungsfähigeren Zuständen entwickelt, wodurch der wirtschaftliche Ausbau einer Insel plausibel abgebildet wird. Ressourcenproduktion und Gebäudeaufwertung passen zum Thema, doch die konkrete Denkarbeit bleibt ein kompaktes, symbolisches Optimierungspuzzle.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "methodical",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Im Solospiel gibt es keine fremden Züge. In Mehrpersonenpartien bearbeiten die Beteiligten ihre eigenen Stapel meist gleichzeitig oder planen den nächsten Schritt, statt die gegnerische Insel intensiv zu beobachten.",
+    "communication_style": [
+      "minimal",
+      "strategic_discussion",
+      "cooperation"
+    ],
+    "group_dependence": "very_low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "accomplishment",
+      "anticipation"
+    ],
+    "secondary": [
+      "pressure",
+      "regret",
+      "frustration",
+      "confidence"
+    ],
+    "description": "Gelungene Ressourcenketten und rechtzeitig freigeschaltete Verbesserungen erzeugen ruhige Befriedigung. Spannung entsteht, wenn ein Plan genau aufgeht oder eine fehlende Ressource einen ganzen Zyklus kostet; die Emotionen bleiben meist persönlich und kontrolliert statt sozial oder dramatisch."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [
+      "none"
+    ],
+    "description": "Humor ist weder mechanisch noch thematisch ein wesentlicher Bestandteil. Komische Momente entstehen höchstens aus individuellen Reaktionen auf eigene Fehlplanung.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "In kompetitiven Varianten besteht Konflikt hauptsächlich darin, effizienter zu entwickeln oder ein besseres Ergebnis zu erzielen. Direkte Angriffe, Zerstörung, Blockaden und Take-that fehlen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Stapel wird in einem gleichmäßigen Rhythmus Karte für Karte abgearbeitet. Einzelne Entscheidungen sind meist kompakt, können aber ins Stocken geraten, wenn mehrere Ausbauketten und die verbleibende Kartenfolge mental verglichen werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Solo ist man durchgehend aktiv. Mehrere Spieler können ihre weitgehend unabhängigen Entscheidungen parallel treffen; Abstimmungen oder Ergebnisvergleiche unterbrechen den Ablauf nur gelegentlich.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die grundlegenden Kartenoperationen sind überschaubar, doch gute Ergebnisse verlangen Kenntnis der Kartenfolge, der Ausbaukosten und des richtigen Wechsels von Engine-Aufbau zu Wertung. Meisterschaft entsteht stärker aus Sequenzplanung als aus Regelbeherrschung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Grundlagen gelegt: Frühe Ressourcenproduktion und günstige Verbesserungen bestimmen, welche Ausbauketten später erreichbar sind.",
+    "midgame": "Die Insel beginnt effizienter zu arbeiten, und mehrere Karten können aufeinander aufbauende Ressourcenfolgen erzeugen. Hier zeigt sich, ob die anfängliche Planung tragfähig war.",
+    "endgame": "Mit den letzten Durchläufen verschiebt sich der Fokus von langfristiger Produktion auf unmittelbar wertvolle Verbesserungen und Punkte. Nicht mehr amortisierbare Ausbauten müssen konsequent aussortiert werden.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "low",
+    "strategic_variety": "medium",
+    "group_variability": "low",
+    "description": "Der zentrale Kartenzyklus bleibt strukturell ähnlich, gewinnt aber durch unterschiedliche Ziele, Leistungsstufen, Varianten und das Streben nach besseren Ergebnissen an Wiederholungsreiz. Die Varianz entsteht stärker aus neuen Optimierungsaufgaben und wachsender Beherrschung als aus überraschend unterschiedlichen Partieverläufen."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Kartenpuzzles",
+      "why_it_may_bother_some_players": "Wer von Mehrpersonenspielen gegenseitige Eingriffe, Konkurrenz um gemeinsame Elemente oder intensive Beobachtung erwartet, findet hier nur wenig davon.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederholtes Durchlaufen derselben Kartenfolge",
+      "why_it_may_bother_some_players": "Der bewusst zyklische Ablauf kann trotz wachsender Kartenstärke gleichförmig wirken, besonders wenn das Verbessern des eigenen Ergebnisses nicht motiviert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Kommende Karten und Kosten im Stapel erinnern",
+      "why_it_may_bother_some_players": "Effiziente Planung profitiert davon, die Reihenfolge und spätere Ressourcenbedarfe zu kennen; ohne diese Erinnerung können Entscheidungen unnötig blind wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Ineffizienz wirkt über mehrere Durchläufe nach",
+      "why_it_may_bother_some_players": "Ein verpasster Ausbau oder schlecht gespeicherte Ressourcen können spätere Produktionsketten verzögern, ohne dass Zufall oder starke Aufholmechanismen den Verlust ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Ressourcenrechnung trotz Inselaufbau-Thema",
+      "why_it_may_bother_some_players": "Die Kartenentwicklung passt zum Aufbau einer Insel, erzeugt aber kaum Figuren, Ereignisse oder Geschichten; thematische Immersion bleibt begrenzt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "ein kontrolliertes Solo-Optimierungspuzzle mit kaum Zufall mögen",
+      "gerne knappe Ressourcen über mehrere bekannte Produktionszyklen vorausplanen",
+      "Freude daran haben, durch wiederholtes Spielen die eigene Leistung zu verbessern",
+      "Engine Building in stark verdichteter, portabler Form suchen",
+      "bei Mehrpersonenspielen paralleles Denken und geringe Wartezeit schätzen",
+      "kleine Timing- und Effizienzentscheidungen interessanter finden als dramatische Ereignisse"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Konflikte mit anderen Spielern erwarten",
+      "überraschende Kartenkombinationen und hohe Zufallsvarianz bevorzugen",
+      "wiederholte Durchläufe derselben Kartenfolge als monoton empfinden",
+      "ungern Kartenreihenfolgen und zukünftige Kosten im Gedächtnis behalten",
+      "vor allem durch erzählerische Entwicklung und thematische Ereignisse motiviert werden",
+      "frühe Fehlentscheidungen leicht und durch deutliche Aufholmechanismen korrigieren möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "optimization_heavy",
+      "puzzle_like",
+      "methodical",
+      "strategic",
+      "engine_builder",
+      "controlled",
+      "high_agency",
+      "low_interaction",
+      "multiplayer_solitaire",
+      "simultaneous",
+      "low_downtime",
+      "quiet"
+    ],
+    "similar_experience_tags": [
+      "solo_optimization_puzzle",
+      "compact_engine_builder",
+      "deterministic_resource_puzzle",
+      "personal_efficiency_game",
+      "parallel_multiplayer_solitaire"
+    ],
+    "primary_experience_family": "Kompaktes Solo-Optimierungs- und Engine-Building-Puzzle",
+    "secondary_experience_families": [
+      "Ressourcenmanagement",
+      "Sequenz- und Timingpuzzle",
+      "Paralleler Leistungsvergleich"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Palm Island ist ein weitgehend deterministisches, handgehaltenes Ressourcen- und Engine-Building-Puzzle. Man arbeitet einen geordneten Kartenstapel wiederholt ab, speichert begrenzte Ressourcen und dreht oder wendet Karten, um stärkere Produktions- und Wertungszustände freizuschalten. Der Kernreiz liegt in langfristiger Effizienzplanung: Frühe Investitionen sollen sich über mehrere Durchläufe auszahlen, während gegen Ende direkte Punkte wichtiger werden. Zufall und direkte Konfrontation spielen kaum eine Rolle, weshalb sich Ergebnisse stark den eigenen Entscheidungen zurechnen lassen. Solo ist das Spiel ruhig und konzentriert; in kompetitiven oder kooperativen Varianten bleiben die persönlichen Stapel weitgehend getrennt und können parallel bearbeitet werden. Es passt besonders zu Spielern, die kontrollierte Optimierung, geringe Wartezeit und das Verbessern eigener Ergebnisse mögen, weniger zu Gruppen, die intensive Interaktion oder erzählerische Überraschungen suchen.",
+    "preference_match_signals": [
+      "mag kontrollierte Solo-Puzzles",
+      "mag langfristige Ressourcenplanung",
+      "mag kompaktes Engine Building",
+      "mag geringe Zufallsabhängigkeit",
+      "mag hohe eigene Kontrolle",
+      "mag paralleles Spielen mit wenig Downtime",
+      "mag das Verbessern persönlicher Bestleistungen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine weitgehend solitären Mehrpersonenspiele",
+      "möchte direkte Konfrontation",
+      "möchte hohe Abwechslung durch Zufall",
+      "mag keine wiederholten Kartenzyklen",
+      "möchte starke thematische Erzählungen",
+      "mag keine Gedächtnisanforderungen bei der Sequenzplanung"
+    ],
+    "comparison_keywords": [
+      "solo_optimization",
+      "engine_building",
+      "resource_management",
+      "deterministic",
+      "high_agency",
+      "low_interaction",
+      "multiplayer_solitaire",
+      "handheld",
+      "sequence_planning",
+      "low_downtime",
+      "personal_score",
+      "memory_planning"
+    ],
+    "embedding_text": "Palm Island ist ein kompaktes, handgehaltenes Optimierungsspiel, in dem ein geordneter Kartenstapel mehrfach durchlaufen wird. Karten liefern und speichern Ressourcen oder werden gegen Kosten gedreht beziehungsweise gewendet, um stärkere Produktions- und Wertungszustände freizuschalten. Die zentralen Entscheidungen betreffen Ressourcenspeicherung, Ausbauprioritäten, Timing und die Frage, wann langfristige Engine-Verbesserungen nicht mehr genug Zeit zur Amortisation haben und direkten Punkten weichen sollten. Da die Kartenfolge weitgehend feststeht und laufender Zufall kaum eingreift, fühlt sich das Spiel kontrolliert, methodisch und puzzleartig an. Spannung entsteht aus knappen Speichermöglichkeiten, verpassten Produktionsfenstern und der begrenzten Zahl verbleibender Durchläufe, nicht aus dramatischen Zufallsschwankungen. Frühe Fehler können mehrere Zyklen nachwirken, während gute Planung ein starkes Gefühl eigener Wirksamkeit erzeugt. Im Solospiel ist man durchgehend beschäftigt; Mehrpersonenvarianten bestehen überwiegend aus parallelen persönlichen Puzzles, ergänzt durch Leistungsvergleich oder gemeinsame Ziele. Kommunikation und direkte Konfrontation sind gering, ebenso thematische Erzählung und Humor. Das Inselaufbau-Thema unterstützt die sichtbare Entwicklung der Karten, bleibt aber hinter der abstrakten Ressourcenrechnung zurück. Wiederholungsreiz entsteht durch Ziele, Varianten, Leistungsstufen und das Verbessern der eigenen Ergebnisse. Das Spiel passt zu Vorlieben für deterministische Solo-Puzzles, verdichtetes Engine Building, geringe Downtime und hohe Kontrolle. Weniger passend ist es für Spieler, die starke Interaktion, überraschende Varianz, erzählerische Immersion oder leicht verzeihbare Fehlentscheidungen suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Ausprägung von Interaktion, Kommunikation und gemeinsamer Zielsetzung hängt von der gewählten kompetitiven oder kooperativen Variante ab.",
+      "Variable Ziele und zusätzliche Spielmodi beeinflussen die wahrgenommene Wiederspielbarkeit stärker als der weitgehend feste Grundablauf."
+    ]
+  }
+}

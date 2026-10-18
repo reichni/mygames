@@ -1,0 +1,342 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Harmonies: Im Takt der Natur",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Harmonies um neue Naturkarten und zusätzliche Wertungsbedingungen, die in das bekannte Legen dreidimensionaler Landschaften und das Ansiedeln von Tieren eingebunden werden. Man wählt weiterhin Landschaftssteine aus einer gemeinsamen Auslage, baut daraus passende Lebensräume und versucht, räumliche Anforderungen effizient miteinander zu verzahnen. Das Erlebnis bleibt ruhig und puzzelig, verlangt durch die neuen Ziele aber mehr Anpassung und eröffnet zusätzliche Wege, eine Landschaft zu entwickeln.",
+    "core_hook": "Neue Naturziele legen wechselnde Wertungsschwerpunkte über das vertraute Landschaftspuzzle und zwingen dazu, räumliche Muster aus neuen Blickwinkeln zu planen.",
+    "player_mindset": "Welche verfügbaren Landschaftssteine erfüllen gleichzeitig meine Tiermuster, die neuen Naturbedingungen und die räumlichen Grenzen meines persönlichen Landschaftsplans?",
+    "one_paragraph_summary": "Im Takt der Natur erweitert das überwiegend persönliche Plättchen- und Musterpuzzle von Harmonies, ohne dessen Grundgefühl wesentlich zu verändern. Der Kern bleibt die Auswahl von Landschaftssteinen aus einer gemeinsamen Auslage, deren räumliche und teils gestapelte Anordnung sowie die möglichst effiziente Erfüllung von Tierhabitaten. Neue Naturkarten beziehungsweise Wertungsbedingungen geben Partien zusätzliche Schwerpunkte und können gewohnte Bauweisen aufbrechen. Die Interaktion bleibt vor allem indirekt: Andere nehmen begehrte Angebote weg und verändern die Auslage, greifen aber nicht in die eigene Landschaft ein. Dadurch entsteht ein konzentriertes, ästhetisch geprägtes Optimierungsspiel mit hoher eigener Kontrolle, moderater Angebotsunsicherheit und einem gewissen Risiko langer Grübelphasen."
+  },
+  "core_experience": {
+    "what_you_do": "Man integriert die Erweiterungsmodule in Harmonies, wählt Landschaftssteine aus der gemeinsamen Auslage und ordnet sie auf dem eigenen Tableau räumlich und in der Höhe an. Dabei versucht man, Tierkarten mit konkreten Habitatmustern zu erfüllen und zugleich die zusätzlichen Naturbedingungen der Erweiterung möglichst gewinnbringend in denselben begrenzten Raum einzubauen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Mehrschichtiges Landschaftspuzzle",
+        "explanation": "Jeder Stein verändert mehrere mögliche Muster zugleich; Farbe, Nachbarschaft, Höhe und freie Felder müssen so kombiniert werden, dass sich verschiedene Ziele nicht gegenseitig blockieren."
+      },
+      {
+        "type": "optimization",
+        "label": "Überlappende Wertungsziele",
+        "explanation": "Der Reiz liegt darin, einzelne Landschaftselemente gleichzeitig für Tierhabitate, Landschaftswertungen und die neuen Naturbedingungen nutzbar zu machen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an die Auslage",
+        "explanation": "Da nur bestimmte Kombinationen von Landschaftssteinen verfügbar sind und Mitspieler Angebote entfernen, muss ein langfristiger Entwurf regelmäßig an das aktuelle Material angepasst werden."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Frühe räumliche Weichenstellungen",
+        "explanation": "Die Grundstruktur der Landschaft entsteht früh und bestimmt, welche Muster später noch erreichbar sind; die Erweiterung erhöht die Zahl der langfristig zu berücksichtigenden Ziele."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert nicht das ruhige Grundsystem, sondern verschiebt durch zusätzliche Naturbedingungen die Prioritäten innerhalb desselben räumlichen Puzzles.",
+      "Neue Ziele konkurrieren um dieselben Felder und Landschaftsformen wie Tierhabitate, wodurch erfolgreiche Züge häufiger mehrere Wertungsebenen zugleich bedienen müssen.",
+      "Die dreidimensionale Landschaft bleibt nicht nur optisch, sondern auch funktional relevant, weil Höhe und Anordnung unterschiedliche Landschaftstypen und Habitatmöglichkeiten erzeugen.",
+      "Interaktion entsteht fast ausschließlich über die gemeinsame Auswahl: Ein weggenommenes Angebot kann den eigenen Plan verzögern, die bereits gebaute Landschaft bleibt jedoch unangreifbar.",
+      "Die Erweiterung richtet sich vor allem an Spieler, die im Grundspiel zusätzliche Varianz und neue Optimierungsfragen suchen, nicht an Gruppen, die mehr direkte Konfrontation erwarten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 5,
+    "confrontation": 1,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 4,
+    "parallel_play": 6,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Auslage verbindet die persönlichen Landschaftspuzzles: Mitspieler können benötigte Steinsets nehmen und dadurch Pläne indirekt stören. Direkte Eingriffe, Angriffe oder Verhandlungen fehlen weitgehend.",
+    "tension": "Spannung entsteht aus knapper werdendem Platz, noch unerfüllten Tiermustern und der Frage, ob passende Landschaftssteine rechtzeitig erscheinen. Die zusätzlichen Naturbedingungen erhöhen den Druck, mehrere Ziele in einer begrenzten Struktur unterzubringen.",
+    "confrontation": "Konkurrenz ist spürbar, aber selten aggressiv. Das Wegnehmen eines attraktiven Angebots kann ärgern, beschädigt jedoch keine bereits gebaute Landschaft.",
+    "planning_vs_reacting": "Eine tragfähige räumliche Grundstruktur und die langfristige Erfüllung von Tier- und Naturzielen verlangen Planung. Gleichzeitig erzwingt die wechselnde Auslage häufig taktische Umwege, sodass starres Vorausplanen weniger erfolgreich ist als ein flexibler Entwurf.",
+    "uncertainty_and_luck": "Die verfügbaren Steinsets und Karten erzeugen Unsicherheit, doch Spieler wählen stets aus mehreren offenen Optionen. Zufall bestimmt die Möglichkeiten, während räumliche Planung und Priorisierung meist bestimmen, wie gut diese genutzt werden.",
+    "communication": "Verbaler Austausch ist für das System kaum relevant. Gespräche sind begleitend, nicht spielmechanisch notwendig.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man die eigene Landschaft prüfen und mögliche Angebote bewerten. Da die Auslage durch jede Auswahl verändert wird, lässt sich der endgültige Zug aber nicht vollständig vorplanen; gründliche Optimierer können merkliche Wartezeit verursachen.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik. Gelegentliche Reaktionen auf unpassende Angebote oder missglückte Muster sind gruppenabhängig.",
+    "emotional_intensity": "Das Grundgefühl ist konzentriert und ruhig. Emotionale Spitzen entstehen eher durch einen besonders effizienten Mehrfachzug, ein knapp vollendetes Habitat oder einen räumlichen Fehler als durch dramatische Konfrontation.",
+    "theme": "Das Anordnen von Bergen, Wäldern, Gewässern und Lebensräumen vermittelt nachvollziehbar den Aufbau einer Landschaft. Die neuen Naturbedingungen stärken diesen Bezug, dennoch bleibt das Erlebnis primär ein abstraktes Optimierungspuzzle statt einer Simulation.",
+    "player_agency": "Innerhalb der verfügbaren Angebote bestehen viele bedeutsame Entscheidungen über Auswahl, Platzierung und Zielpriorität. Die offene Auslage begrenzt die Optionen, nimmt den Spielern aber selten das Gefühl, für das Ergebnis selbst verantwortlich zu sein.",
+    "mistakes_and_recovery": "Ungünstig platzierte oder gestapelte Steine können spätere Muster dauerhaft verhindern, weil die Landschaft nur begrenzt korrigierbar ist. Kleine Umwege sind möglich, ein früh verbauter Schlüsselbereich lässt sich jedoch oft nicht vollständig kompensieren."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "drafting_competition",
+      "racing"
+    ],
+    "description": "Alle bauen getrennte Landschaften, konkurrieren aber um dieselben offen ausliegenden Steinsets und teilweise um den richtigen Zeitpunkt für verfügbare Ziele. Die wichtigste Beobachtung der Mitspieler besteht darin, abzuschätzen, welche Angebote sie wahrscheinlich nehmen und ob ein für den eigenen Plan wichtiges Set sofort gesichert werden muss.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "opportunism",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Entscheidungen verbinden die Auswahl eines Steinsets mit dessen genauer räumlicher Verteilung. Man bewertet nicht nur den unmittelbaren Ertrag, sondern auch künftige Höhen, Nachbarschaften, freie Felder und die Kompatibilität mehrerer Tier- und Naturziele.",
+    "interesting_dilemmas": "Häufig muss man zwischen einem sofort punkteträchtigen Habitat und einer Platzierung wählen, die langfristig mehr Optionen offenhält. Ein attraktives Angebot kann ein Ziel abschließen, zugleich aber die Landschaftsstruktur für andere Tiere oder Naturbedingungen verschlechtern; außerdem stellt sich die Frage, ob man ein knappes Set jetzt nimmt oder auf eine bessere Kombination hofft.",
+    "mistake_impact": "high",
+    "mistake_description": "Da Platzierungen im Wesentlichen dauerhaft sind, können schlecht gesetzte Steine Engstellen erzeugen, Höhen falsch vorbereiten oder benötigte Habitatfelder blockieren. Die Folgen zeigen sich oft erst mehrere Züge später.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_market",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die offene Auslage zeigt die unmittelbaren Möglichkeiten, aber nicht, welche Steinsets und Ziele später verfügbar werden. Mitspieler verändern das Angebot vor dem eigenen Zug. Die Erweiterung vergrößert die Vielfalt möglicher Wertungsschwerpunkte und damit die Notwendigkeit, den Landschaftsplan an die jeweilige Partie anzupassen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau einer harmonischen Landschaft mit unterschiedlichen Geländeformen, Lebensräumen und zusätzlichen Naturzusammenhängen",
+    "integration_level": "supported",
+    "description": "Gelände wird räumlich zu Bergen, Wäldern, Feldern und Gewässern geformt, in denen Tiere passende Habitate finden. Die zusätzlichen Naturkarten geben der Landschaft weitere ökologische oder landschaftliche Schwerpunkte. Diese Zuordnung ist anschaulich und mechanisch nachvollziehbar, bleibt aber deutlich von abstrakten Muster- und Wertungsregeln geprägt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "methodical",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man prüft freie Räume und noch offene Muster in der eigenen Landschaft, beobachtet die verbleibenden Steinsets und passt Prioritäten an, sobald ein Mitspieler ein Angebot entfernt. Ein Teil der Planung kann parallel erfolgen, die konkrete Auswahl hängt jedoch von der veränderten Auslage ab.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "delight"
+    ],
+    "description": "Die stärksten positiven Momente entstehen, wenn eine Platzierung mehrere Muster zugleich vervollständigt oder eine zunächst schwierige Naturbedingung elegant in die Landschaft passt. Frust und Reue treten auf, wenn ein benötigtes Angebot verschwindet oder eine frühere Platzierung spätere Möglichkeiten unerwartet blockiert."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens aus Kommentaren über unpassende Angebote, auffällige Landschaftsformen oder eigene Planungsfehler.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt beschränkt sich auf die Konkurrenz um offene Steinsets und günstige Gelegenheiten. Man kann einem Mitspieler bewusst ein nützliches Angebot wegnehmen, doch das ist meist mit der Optimierung des eigenen Tableaus verbunden und nicht mit direkter Zerstörung.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf bleibt grundsätzlich klar: Angebot bewerten, Steinset wählen, Landschaft erweitern und mögliche Zielerfüllungen abwickeln. Die zusätzliche Wertungsebene erhöht weniger die formale Unterbrechung als die gedankliche Verzweigung jeder Platzierung.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Züge können schnell sein, wenn ein passendes Angebot offensichtlich ist. Bei mehreren ähnlich starken Optionen müssen jedoch zahlreiche räumliche Folgen geprüft werden; da die Auslage bis zum eigenen Zug wechseln kann, verhindert dies vollständige Parallelplanung und kann bei grübellastigen Spielern zu spürbarer Wartezeit führen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die grundlegenden Abläufe sind zugänglich, doch das vorausschauende Stapeln, das Offenhalten geeigneter Habitatfelder und die effiziente Überlagerung der neuen Naturziele verlangen Erfahrung. Die Erweiterung erhöht vor allem die strategische Bewertung, nicht die Zahl ständig zu verwaltender Ablaufschritte.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden die räumliche Grundstruktur und die ersten Zielprioritäten festgelegt. Die neuen Naturbedingungen können früh bestimmen, welche Geländeformen besonders attraktiv sind.",
+    "midgame": "Mehrere Tier- und Naturziele überlagern sich, während der verfügbare Raum knapper wird. Jetzt zeigt sich, ob die Landschaft flexibel genug angelegt wurde, um wechselnde Angebote sinnvoll aufzunehmen.",
+    "endgame": "Die letzten Züge sind von Verdichtung und Schadensbegrenzung geprägt: offene Muster sollen noch geschlossen, unproduktive Felder vermieden und verbleibende Wertungsbedingungen ausgeschöpft werden. Fehlende passende Angebote können den Abschluss einzelner Pläne verhindern.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Die Erweiterung erhöht die Varianz durch zusätzliche Naturkarten und Wertungsschwerpunkte, die unterschiedliche Landschaftsformen fördern. Zusammen mit wechselnden Tierkarten und Steinangeboten entstehen neue räumliche Kombinationen. Die Unterschiede zwischen Partien kommen stärker aus Setup, Karten und Auslage als aus der Persönlichkeit der Gruppe."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr Wertungsebenen pro Platzierung",
+      "why_it_may_bother_some_players": "Wer jede Kombination aus Tiermustern, Landschaftswertungen und neuen Naturbedingungen vollständig durchrechnen möchte, kann die ansonsten flüssigen Züge deutlich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte Landschaften",
+      "why_it_may_bother_some_players": "Die Erweiterung vertieft vor allem das persönliche Puzzle und fügt kaum neue direkte Interaktion hinzu; wer starke Reaktionen auf Mitspieler oder Konfrontation sucht, bleibt unterfordert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Fehlentscheidungen",
+      "why_it_may_bother_some_players": "Eine früh ungünstige Platzierung kann mehrere spätere Muster blockieren und lässt sich nur begrenzt korrigieren, obwohl ihre Tragweite anfangs nicht immer offensichtlich ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von passenden Angeboten",
+      "why_it_may_bother_some_players": "Ein sorgfältig vorbereiteter Plan kann an ausbleibenden Steinsets oder daran scheitern, dass ein Mitspieler das benötigte Angebot zuerst nimmt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Zusätzliche Optimierung statt grundlegend neuer Dynamik",
+      "why_it_may_bother_some_players": "Die Erweiterung richtet sich an Freude am bestehenden räumlichen Puzzle; wer eine stark veränderte Spielstruktur, mehr Kommunikation oder erzählerische Entwicklung erwartet, erhält vor allem weitere Zielkombinationen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das räumliche Optimierungspuzzle von Harmonies mögen und zusätzliche Zielkombinationen suchen",
+      "gerne mehrere Wertungsbedingungen mit einer einzigen Platzierung bedienen",
+      "langfristige Landschaftsplanung mit taktischer Anpassung an eine offene Auslage verbinden möchten",
+      "ruhige, konzentrierte Spiele mit hoher eigener Entscheidungskontrolle bevorzugen",
+      "Freude daran haben, aus begrenztem Raum eine effiziente und zugleich anschauliche Landschaft zu formen",
+      "Varianz durch wechselnde Ziele schätzen, ohne das Grundsystem wesentlich verändern zu wollen"
+    ],
+    "less_suitable_for_players_who": [
+      "von einer Erweiterung deutlich mehr direkte Interaktion oder Konfrontation erwarten",
+      "räumliche Musteroptimierung und das Abwägen vieler kleiner Wertungsfolgen anstrengend finden",
+      "dauerhafte Platzierungsfehler nur schwer akzeptieren",
+      "eine vollständig planbare Strategie ohne wechselnde Auslage bevorzugen",
+      "bei fremden Zügen möglichst nie auf gründliche Denker warten möchten",
+      "vor allem erzählerische, kommunikative oder emotional dramatische Erweiterungen suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "methodical",
+      "quiet",
+      "high_agency",
+      "multiplayer_solitaire",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "spatial_optimization_puzzle",
+      "tableau_pattern_building",
+      "low_interaction_drafting",
+      "layered_scoring_puzzle",
+      "tactical_landscape_building"
+    ],
+    "primary_experience_family": "Räumliches Optimierungs- und Musterlegespiel",
+    "secondary_experience_families": [
+      "Offenes Drafting mit indirekter Konkurrenz",
+      "Tableau-Aufbau mit überlappenden Wertungszielen",
+      "Taktisch-strategisches Landschaftspuzzle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Im Takt der Natur ist eine Erweiterung für Harmonies, die das persönliche Landschaftspuzzle um neue Naturkarten und Wertungsschwerpunkte ergänzt. Spieler wählen Landschaftssteine aus einer gemeinsamen Auslage, ordnen und stapeln sie zu Geländeformen und versuchen, Tierhabitate sowie zusätzliche Naturbedingungen im selben begrenzten Raum zu erfüllen. Der Kernreiz liegt in Platzierungen, die mehrere Ziele zugleich bedienen, ohne spätere Möglichkeiten zu verbauen. Interaktion bleibt niedrig und indirekt: Mitspieler verändern die Auslage und können begehrte Sets wegnehmen, greifen aber nicht in fremde Landschaften ein. Das Spielgefühl ist ruhig, konzentriert und stark optimierungsorientiert. Langfristige räumliche Planung trifft auf taktische Anpassung an wechselnde Angebote; Zufall schafft Varianz, während Entscheidungen überwiegend kontrollierbar bleiben. Besonders passend ist die Erweiterung für Fans des Grundspiels, die mehr Zielvielfalt und anspruchsvollere Kombinationen suchen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag überlappende Wertungsziele",
+      "mag ruhige und konzentrierte Spiele",
+      "mag hohe eigene Entscheidungskontrolle",
+      "mag taktische Anpassung an offene Angebote",
+      "mag variable persönliche Puzzles",
+      "mag indirekte Konkurrenz"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine weitgehend getrennten Spielbereiche",
+      "sucht direkte Konfrontation",
+      "mag keine dauerhaften Platzierungsfehler",
+      "mag keine grübelanfälligen Optimierungsspiele",
+      "möchte vollständig planbare Angebote",
+      "sucht starke Kommunikation oder Verhandlung",
+      "erwartet von Erweiterungen grundlegend neue Spielstrukturen"
+    ],
+    "comparison_keywords": [
+      "spatial_puzzle",
+      "landscape_building",
+      "pattern_building",
+      "layered_scoring",
+      "open_drafting",
+      "low_interaction",
+      "high_agency",
+      "tactical_adaptation",
+      "long_term_planning",
+      "variable_objectives",
+      "multiplayer_solitaire",
+      "optimization"
+    ],
+    "embedding_text": "Harmonies: Im Takt der Natur erweitert das räumliche Landschaftspuzzle von Harmonies um neue Naturkarten und zusätzliche Wertungsbedingungen. Spieler wählen Landschaftssteine aus einer gemeinsamen offenen Auslage, platzieren und stapeln sie auf dem eigenen Tableau und formen daraus Gelände wie Wälder, Berge, Felder und Gewässer. Diese Strukturen sollen konkrete Tierhabitate erfüllen und zugleich mit den neuen Naturzielen möglichst effizient zusammenwirken. Die zentralen Entscheidungen betreffen räumliche Planung, Priorisierung und das Offenhalten künftiger Möglichkeiten: Eine Platzierung kann mehrere Ziele bedienen, aber auch wichtige Felder dauerhaft blockieren. Das Spiel verbindet langfristigen Landschaftsentwurf mit taktischer Reaktion auf wechselnde Angebote. Zufall und Mitspieler bestimmen, welche Sets verfügbar bleiben, doch die offene Auswahl und zahlreiche Platzierungsoptionen vermitteln hohe Kontrolle. Interaktion ist niedrig und indirekt; Konkurrenz entsteht durch das Wegnehmen begehrter Angebote, nicht durch Angriffe. Kommunikation ist unwichtig, das Spielgefühl ruhig, analytisch und puzzleartig. Spannung wächst, wenn der Platz knapper wird und offene Muster noch abgeschlossen werden müssen. Befriedigung entsteht durch elegante Mehrfachwertungen, Frust durch ausbleibende Sets oder früh verbaute Strukturen. Die Erweiterung erhöht Varianz und Denktiefe, kann aber Analyseparalyse verstärken und verändert den weitgehend solitären Charakter des Grundspiels kaum. Sie passt zu Spielern, die räumliche Optimierung, variable Ziele und hohe Eigenverantwortung mögen, weniger zu Gruppen, die direkte Konfrontation, Verhandlung oder eine grundlegend neue Dynamik suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die Erweiterung ist vergleichsweise neu; Detailumfang und genaue Verteilung der enthaltenen Naturkarten beziehungsweise Module konnten nicht mit einem vollständigen offiziellen Regeltext abgeglichen werden.",
+      "Die Bewertung einzelner Varianz- und Komplexitätseffekte beruht teilweise auf der bekannten Grundstruktur von Harmonies und der beschriebenen Funktion der Erweiterung.",
+      "Der englische Titel „Harmonies: Pulse“ und der deutsche Sammlungstitel wurden gemäß Eingabe übernommen; lokalisierungsspezifische Benennungen einzelner Module sind nicht berücksichtigt."
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Go & Go Bang",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Go setzen die Spieler abwechselnd Steine auf ein Liniengitter, um Gebiet zu umschliessen, gegnerische Gruppen ihrer Freiheiten zu berauben und die eigenen Formationen lebensfähig zu halten. Aus einer einzigen Setzregel entsteht ein aussergewöhnlich weiter Entscheidungsraum, in dem lokale Kämpfe und die globale Verteilung von Einfluss ständig gegeneinander abgewogen werden. Das Spiel wirkt ruhig und abstrakt, kann aber durch Invasionen, Opfer und knappe Kämpfe äusserst angespannt werden.",
+    "core_hook": "Jeder gesetzte Stein ist dauerhaft gebunden und kann zugleich Gebiet beanspruchen, Gruppen verbinden, Gegner bedrohen oder als bewusstes Opfer den Wert des gesamten Bretts verändern.",
+    "player_mindset": "Welche lokalen Kämpfe sind wirklich wichtig, welche Gruppen können leben, und wo bringt mir der nächste Stein auf dem gesamten Brett den grössten Wert?",
+    "one_paragraph_summary": "Go ist ein deterministisches abstraktes Gebietsspiel mit vollständiger Information und nahezu keinem systemischen Zufall. Die Spieler bauen miteinander verflochtene Steinstrukturen auf, deren Sicherheit von Verbindungen, Freiheiten, Augen und dem Kräfteverhältnis in ihrer Umgebung abhängt. Der Reiz liegt weniger im unmittelbaren Schlagen als in der Bewertung von Einfluss, Gebiet, Initiative und langfristigen Folgen. Gegnerische Züge können Pläne jederzeit infrage stellen, weshalb strategische Leitlinien und präzise taktische Berechnung gleichermassen wichtig sind. Die Regeln sind knapp, doch das Erkennen guter Formen, dringender Züge und des richtigen Zeitpunkts zum Aufgeben eines lokalen Kampfes verlangt langjährige Erfahrung."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt abwechselnd eigene Steine auf freie Schnittpunkte. Zusammenhängende Gruppen teilen ihre Freiheiten; verliert eine Gruppe ihre letzte Freiheit, wird sie gefangen und entfernt. Dadurch versucht man, sichere Gebiete und lebensfähige Gruppen zu bilden, gegnerische Formationen zu trennen oder einzuschliessen und den Wert lokaler Kämpfe gegen Möglichkeiten auf dem übrigen Brett abzuwägen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Lebendige räumliche Strukturen",
+        "explanation": "Schon kleine Formunterschiede entscheiden darüber, ob Gruppen verbunden, angreifbar, gefangen oder dauerhaft lebensfähig sind."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Globale Balance",
+        "explanation": "Man verteilt Einfluss über das Brett und muss entscheiden, wann Gebiet gesichert, wann angegriffen und wann die Initiative an anderer Stelle genutzt werden sollte."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Lokale Kämpfe mit globalen Folgen",
+        "explanation": "Jeder gegnerische Stein verändert konkrete Zugfolgen und kann eine Neubewertung mehrerer Regionen erzwingen."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Unmittelbarer Formationskampf",
+        "explanation": "Beide Seiten greifen auf demselben Brett nach Raum; Verbindungen, Schnitte, Invasionen und Gefangennahmen wirken direkt auf die gegnerische Stellung."
+      },
+      {
+        "type": "timing",
+        "label": "Initiative und Zugreihenfolge",
+        "explanation": "Oft ist nicht nur entscheidend, welcher Zug lokal funktioniert, sondern ob er jetzt dringend ist oder zugunsten eines grösseren Zugs anderswo warten kann."
+      }
+    ],
+    "distinctive_traits": [
+      "Extrem wenige Grundregeln erzeugen einen aussergewöhnlich grossen und tiefen Entscheidungsraum.",
+      "Lokale Gefechte sind stets in eine globale Ökonomie der Zugwerte eingebettet.",
+      "Steine besitzen keine individuellen Fähigkeiten; ihre Bedeutung entsteht vollständig aus Position, Verbindung und Umgebung.",
+      "Opfer sind häufig produktiv: Eine Gruppe darf verloren gehen, wenn dadurch Initiative, Einfluss oder grösseres Gebiet gewonnen wird.",
+      "Die Stellung entwickelt sich von offenem Einfluss über schärfere Grenzkämpfe bis zu präziser Endspieloptimierung.",
+      "Spielstärkeunterschiede lassen sich durch ein etabliertes Vorgabesystem sinnvoll ausgleichen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 10,
+    "tactical_adaptation": 10,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 0,
+    "group_dependency": 2,
+    "downtime": 4,
+    "parallel_play": 1,
+    "humor": 0,
+    "emotional_intensity": 7,
+    "thematic_integration": 0,
+    "narrative_emergence": 3,
+    "player_agency": 10,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jeder Stein verändert den gemeinsamen Raum, bedroht Verbindungen, begrenzt Gebiet oder stellt eine Antwort in Aussicht. Selbst weit voneinander entfernte Stellungen beeinflussen sich über Initiative und den relativen Wert des nächsten Zugs.",
+    "tension": "Spannung entsteht durch bedrohte Gruppen, knappe Freiheitsrennen, Invasionen und die Unsicherheit, ob eine scheinbar sichere Region tatsächlich verteidigt werden kann. In ausgeglichenen Partien bleibt zudem die Gesamtwertung oft lange schwer einzuschätzen.",
+    "confrontation": "Der Konflikt ist vollständig positional und kann bis zur Gefangennahme grosser Gruppen eskalieren. Er wirkt sachlich und abstrakt, ist spielmechanisch aber direkt und kompromisslos.",
+    "planning_vs_reacting": "Langfristige Vorstellungen von Einfluss, Gebiet und Form geben Orientierung, doch konkrete gegnerische Züge verlangen laufend taktische Antworten. Gute Spieler unterscheiden zwischen dringenden lokalen Zügen und grösseren Möglichkeiten auf dem übrigen Brett.",
+    "uncertainty_and_luck": "Es gibt keinen eingebauten Zufall und grundsätzlich vollständige Information. Unsicherheit entsteht allein aus der enormen Berechnungstiefe, aus verborgenen Absichten des Gegners und daraus, dass Menschen den Wert komplexer Stellungen nur unvollständig beurteilen können.",
+    "communication": "Verbale Kommunikation ist für das Spiel nicht erforderlich und während ernsthafter Partien meist minimal. Die gesamte Auseinandersetzung findet über die gesetzten Steine statt.",
+    "downtime_and_parallel_play": "Man kann während des gegnerischen Zugs Varianten prüfen und die Stellung neu bewerten, muss aber dessen konkreten Zug abwarten. Bei gründlichen Spielern können einzelne Entscheidungen lange dauern; parallele Ausführung gibt es nicht.",
+    "humor": "Das System zielt nicht auf Komik. Humor entsteht höchstens beiläufig aus der persönlichen Tischatmosphäre oder aus einem überraschenden Fehlurteil.",
+    "emotional_intensity": "Das ruhige Erscheinungsbild verdeckt starke Momente von Druck, Bedauern, Erleichterung und Triumph, besonders wenn Gruppen knapp leben, sterben oder ein gross angelegter Plan zusammenbricht.",
+    "theme": "Go ist ein abstraktes Spiel ohne notwendige fiktionale Rolle. Begriffe wie Gebiet, Angriff oder Leben beschreiben die räumliche Logik, nicht eine ausgearbeitete thematische Simulation.",
+    "player_agency": "Das Ergebnis wird nahezu vollständig durch die Entscheidungen beider Seiten bestimmt. Komplexität begrenzt die menschliche Voraussicht, nicht aber die formale Kontrolle über die eigenen Züge.",
+    "mistakes_and_recovery": "Kleine Ungenauigkeiten kosten Punkte, schwere Lesefehler können ganze Gruppen und damit die Partie verlieren. Ein Rückstand lässt sich nur durch bessere spätere Entscheidungen oder gegnerische Fehler aufholen; das System bietet kaum künstliche Aufholhilfe."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "area_control",
+      "positional_pressure",
+      "shared_board_pressure",
+      "indirect_competition"
+    ],
+    "description": "Beide Seiten formen dieselbe Stellung. Eigene Steine begrenzen gegnerische Ausbreitung, schneiden Verbindungen, bedrohen Gefangennahmen und erzwingen Antworten; zugleich können zu aggressive Züge überdehnt und angegriffen werden. Interaktion ist nicht episodisch, sondern der gesamte Inhalt des Spiels.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "tempo_management",
+      "threat_assessment",
+      "prioritization",
+      "opportunism"
+    ],
+    "description": "Man bewertet Form, Verbindung, Lebensfähigkeit, Einfluss, Gebiet und Initiative gleichzeitig. Ein Zug kann lokal korrekt, global aber zu klein sein; umgekehrt kann ein grosser strategischer Zug eine Gruppe gefährden. Die Herausforderung besteht darin, konkrete Varianten zu lesen und ihren Wert im Gesamtbild einzuordnen.",
+    "interesting_dilemmas": "Soll eine angegriffene Gruppe gerettet oder für Initiative aufgegeben werden? Ist eine Region bereits sicher genug, oder kann der Gegner noch erfolgreich eindringen? Lohnt sich ein lokaler Antwortzug, oder ist ein grösserer Zug anderswo wichtiger? Häufig konkurrieren Sicherheit, Angriff, Gebiet und Tempo unmittelbar miteinander.",
+    "mistake_impact": "severe",
+    "mistake_description": "Ein einzelner übersehener Schnitt, ein falsches Freiheitsrennen oder eine missverstandene Lebens-und-Tod-Stellung kann viele vorherige Züge entwerten. Strategische Fehlbewertungen wirken oft schleichender, summieren sich aber dauerhaft.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions"
+    ],
+    "description": "Alle Informationen liegen offen, doch die Zahl plausibler Züge und die Tiefe möglicher Folgen machen die Stellung praktisch schwer vorhersehbar. Die Unsicherheit ist epistemisch: Sie entsteht aus begrenzter Berechnung und Bewertung, nicht aus Zufall.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstrakter Kampf um Gebiet, Einfluss und die Lebensfähigkeit von Steinformationen",
+    "integration_level": "decorative",
+    "description": "Go benötigt keine erzählerische Rahmung. Die gebräuchliche Sprache von Leben, Tod, Angriff, Verteidigung und Gebiet macht Stellungen anschaulich, bildet aber kein konkretes Thema oder historisches Geschehen ab.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "tactical",
+      "contemplative",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man liest mögliche Fortsetzungen, prüft bedrohte Gruppen, vergleicht Zugwerte in verschiedenen Regionen und versucht, die Absicht des letzten gegnerischen Steins zu verstehen. Da jeder Zug die Stellung verändern kann, bleibt Beobachtung wichtig, auch wenn lange Denkzeiten als Wartezeit empfunden werden können.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "satisfaction",
+      "regret"
+    ],
+    "secondary": [
+      "anticipation",
+      "triumph",
+      "relief",
+      "frustration",
+      "accomplishment",
+      "surprise"
+    ],
+    "description": "Die emotionale Wirkung entsteht aus intellektuellem Druck und der Konsequenz eigener Entscheidungen. Eine gelungene Invasion, ein präzises Opfer oder die Rettung einer bedrohten Gruppe erzeugt starke Befriedigung; ein übersehener taktischer Zug kann ebenso deutliches Bedauern auslösen."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [
+      "none"
+    ],
+    "description": "Humor ist kein systemischer Bestandteil des Spielerlebnisses.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure"
+    ],
+    "description": "Konflikt entsteht durch konkurrierende Ansprüche auf denselben Raum. Gruppen werden umzingelt, Verbindungen geschnitten und Gebiete invasiv infrage gestellt. Trotz der hohen Härte gibt es kein zufälliges Take-that: Jeder Angriff ist Teil der sichtbaren Stellung und kann grundsätzlich vorausgesehen oder beantwortet werden.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist formal sehr klar: ein Stein, dann der Gegner. Das Spielgefühl wechselt jedoch zwischen schnellen, nahezu erzwungenen Antworten und langen Pausen an strategischen Wendepunkten oder in komplizierten Kämpfen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Fremde Züge bleiben relevant, weil sie unmittelbar analysiert werden müssen. Dennoch können gründliche Berechnungen den Rhythmus deutlich bremsen, insbesondere ohne Zeitbegrenzung und bei ähnlich ehrgeizigen Spielern.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundregeln sind knapp, doch ihre korrekte Anwendung umfasst je nach Regelsatz Details wie Ko, Wiederholungsverbote und Wertung. Die eigentliche Hürde ist nicht Regelmenge, sondern das Erlernen von Form, Taktik, Lebens-und-Tod-Mustern, Initiative und globaler Bewertung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden meist weitreichende Einfluss- und Gebietsansprüche angelegt. Die Stellung ist offen, und frühe Steine wirken eher über Potenzial und Richtung als über sofort gesicherte Punkte.",
+    "midgame": "Grenzen treffen aufeinander, Gruppen werden angegriffen, Invasionen beginnen und lokale Kämpfe können sich über das Brett ausbreiten. Hier sind taktische Lesefähigkeit und die Entscheidung, wann man den Schauplatz wechselt, besonders prägend.",
+    "endgame": "Wenn grosse Gruppen weitgehend geklärt sind, werden Grenzen präzisiert und immer kleinere Punktgewinne gegeneinander abgewogen. Das Ende kann rechnerisch und kontrolliert wirken, bleibt bei knapper Stellung aber angespannt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "high",
+    "description": "Es gibt kaum variablen Inhalt, doch die kombinatorische Vielfalt der Stellungen ist enorm. Unterschiedliche Eröffnungsrichtungen, Kampfstile, Risikobereitschaft und Spielstärken führen zu stark abweichenden Partien. Wiederholbarkeit entsteht vollständig aus dem System und der Entwicklung der Spieler."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler können ganze Gruppen kosten",
+      "why_it_may_bother_some_players": "Ein einzelnes taktisches Übersehen kann einen grossen Teil der Stellung irreversibel verschlechtern und frühere Arbeit entwerten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Nahezu jeder Zug bietet viele plausible Alternativen",
+      "why_it_may_bother_some_players": "Ohne Zeitdisziplin können komplexe Stellungen zu langen Denkpausen und einem stockenden Rhythmus führen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Keine systemische Aufholhilfe",
+      "why_it_may_bother_some_players": "Ein klarer Rückstand lässt sich meist nur durch überlegeneres späteres Spiel oder gegnerische Fehler ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Hoher Anteil an räumlicher Berechnung und Mustererkennung",
+      "why_it_may_bother_some_players": "Wer erzählerische, soziale oder zufallsgetriebene Dynamik sucht, kann die konzentrierte Analyse als trocken empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Spielstärkeunterschiede sind deutlich spürbar",
+      "why_it_may_bother_some_players": "Ohne angemessene Vorgabe kann die erfahrenere Seite die Partie sehr kontrolliert dominieren, sodass die schwächere Seite wenig Erfolgserlebnisse hat.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Vollständig abstrakte Präsentation",
+      "why_it_may_bother_some_players": "Die Spannung entsteht aus Positionen und Entscheidungen, nicht aus Rollen, Figuren oder einer erzählten Welt.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Spiele mit vollständiger Information und hoher Eigenverantwortung mögen",
+      "Freude an räumlicher Mustererkennung und tiefer Variantenberechnung haben",
+      "direkte Interaktion ohne Zufall oder Take-that suchen",
+      "langfristige Strategie und präzise taktische Anpassung gleichermassen schätzen",
+      "bereit sind, ein schlichtes Regelsystem über viele Partien hinweg zu studieren",
+      "Opfer, Initiative und globale Zugwertvergleiche interessant finden"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke thematische oder erzählerische Einbettung benötigen",
+      "schwere und langfristig wirksame Fehler frustrierend finden",
+      "Zufall als Ausgleich oder Quelle dramatischer Wendungen wünschen",
+      "lange Denkpausen möglichst vermeiden möchten",
+      "soziale Kommunikation, Verhandlung oder Humor als zentralen Spielreiz suchen",
+      "bei deutlichen Erfahrungsunterschieden keine Vorgaberegeln verwenden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "abstract",
+      "controlled",
+      "high_agency",
+      "unforgiving",
+      "deterministic",
+      "spatial",
+      "serious",
+      "methodical"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "deterministic_area_control",
+      "abstract_positional_conflict",
+      "perfect_information_strategy",
+      "tactical_encirclement"
+    ],
+    "primary_experience_family": "Abstraktes strategisches Gebietsspiel",
+    "secondary_experience_families": [
+      "Räumliches Duell",
+      "Deterministischer Positionskampf",
+      "Taktisches Einschliessungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Go ist ein deterministisches abstraktes Gebietsspiel, in dem abwechselnd Steine auf ein gemeinsames Gitter gesetzt werden. Spieler verbinden Gruppen, sichern deren Lebensfähigkeit, schneiden gegnerische Formationen und wägen lokale Kämpfe gegen den Wert von Einfluss und Gebiet auf dem gesamten Brett ab. Die Interaktion ist maximal: Jeder Zug verändert den gemeinsamen Raum und kann Antworten erzwingen, obwohl keinerlei Verhandlung oder verbale Kommunikation nötig ist. Zufall fehlt vollständig; Unsicherheit entsteht aus der enormen Berechnungstiefe und den Absichten des Gegners. Das Spiel verbindet langfristige strategische Orientierung mit präziser taktischer Anpassung und kann durch bedrohte Gruppen sowie irreversible Fehler sehr angespannt wirken. Es passt besonders zu Spielern, die räumliche Muster, vollständige Information, hohe Eigenverantwortung und langfristiges Lernen mögen.",
+    "preference_match_signals": [
+      "mag vollständige Information",
+      "mag direkte positionale Interaktion",
+      "mag räumliche Strategie",
+      "mag langfristige Planung und taktische Berechnung",
+      "mag hohe Spielerautonomie",
+      "mag deterministische Spiele",
+      "mag Systeme mit langfristiger Meisterschaft"
+    ],
+    "preference_mismatch_signals": [
+      "möchte starken Zufall",
+      "mag keine harten Fehlerfolgen",
+      "möchte eine ausgeprägte Geschichte oder Rolle",
+      "möchte viel Kommunikation am Tisch",
+      "möchte lange Denkpausen vermeiden",
+      "bevorzugt starke Aufholmechanismen"
+    ],
+    "comparison_keywords": [
+      "abstract",
+      "perfect_information",
+      "deterministic",
+      "spatial",
+      "area_control",
+      "encirclement",
+      "high_interaction",
+      "strategic",
+      "tactical",
+      "high_agency",
+      "unforgiving",
+      "positional_conflict",
+      "pattern_recognition"
+    ],
+    "embedding_text": "Go ist ein abstraktes, deterministisches Gebietsspiel mit vollständiger Information. Die Spieler setzen abwechselnd Steine auf ein gemeinsames Liniengitter, verbinden sie zu Gruppen, erhalten deren Freiheiten und versuchen, gegnerische Formationen einzuschliessen oder voneinander zu trennen. Zentrale Entscheidungen betreffen die Balance zwischen sicherem Gebiet, weitreichendem Einfluss, Angriff, Verteidigung und Initiative. Ein lokaler Zug kann taktisch funktionieren und dennoch global zu klein sein; eine bedrohte Gruppe zu opfern kann wertvoller sein, als sie teuer zu retten. Die Interaktion ist sehr hoch und vollständig positional, da jeder Stein den verfügbaren Raum, gegnerische Verbindungen und künftige Zugwerte verändert. Zufall spielt keine Rolle. Unsicherheit entsteht aus der enormen Zahl möglicher Fortsetzungen, begrenzter menschlicher Berechnung und den Plänen des Gegners. Das Spielgefühl ist ruhig, konzentriert und analytisch, in scharfen Kämpfen jedoch stark angespannt. Kommunikation, Humor und thematische Immersion sind nicht systemisch relevant. Gute Entscheidungen verlangen langfristige Orientierung, räumliche Mustererkennung, taktisches Lesen und flexible Neubewertung des gesamten Bretts. Fehler können dauerhaft Punkte kosten oder grosse Gruppen vernichten; künstliche Aufholmechanismen fehlen. Lange Denkzeiten und deutliche Spielstärkeunterschiede können Reibung erzeugen, wobei Vorgaben Unterschiede ausgleichen können. Go passt zu Spielern, die hohe Eigenverantwortung, direkte Interaktion ohne Zufall, abstrakte räumliche Konflikte und ein über viele Partien wachsendes Meisterschaftserlebnis suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Konkrete Ko-, Wiederholungs- und Wertungsregeln unterscheiden sich zwischen verbreiteten Regelsätzen; die Edition wurde nicht spezifiziert.",
+      "Der Sammlungstitel „Go & Go Bang“ kann eine Ausgabe mit mehreren Varianten bezeichnen; analysiert wurde entsprechend BGG-ID 188 das Grundspiel Go."
+    ]
+  }
+}

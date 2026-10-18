@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Frantic Troublemaker Add-On",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Frantic um zusätzliche Karten, die das ohnehin konfrontative Ablegen stärker mit Störungen, überraschenden Effekten und gezielter Schadenfreude anreichern. Man versucht weiterhin, die eigene Hand loszuwerden, muss aber häufiger auf Eingriffe der anderen und neue Karteneffekte reagieren. Das Ergebnis ist chaotisch, laut und stärker auf gemeinsame Unterhaltung als auf verlässliche Planung ausgerichtet.",
+    "core_hook": "Das Add-on verschärft Frantics Kernidee, dass nahezu jeder Fortschritt durch eine unerwartete Gemeinheit oder Regelverdrehung wieder ins Wanken geraten kann.",
+    "player_mindset": "Wie werde ich meine Karten schnell los, wen kann ich im richtigen Moment behindern und wie halte ich genug Flexibilität für den nächsten überraschenden Effekt?",
+    "one_paragraph_summary": "Frantic Troublemaker Add-On ist keine eigenständige Erfahrung, sondern eine Zuspitzung des Grundspiels: Handmanagement und passendes Ablegen bleiben das Gerüst, während zusätzliche Stör- und Effektkarten die Partie unberechenbarer und konfrontativer machen. Entscheidungen sind meist kurzfristig und betreffen Timing, Zielwahl sowie die Frage, ob eine starke Karte sofort oder für einen wirkungsvolleren Moment aufgehoben wird. Die Erweiterung lebt von Reaktionen am Tisch, Schadenfreude und abrupten Wendungen. Wer Frantic wegen seines kontrollierten Chaos und seiner direkten Gemeinheiten mag, erhält mehr davon; wer bereits den Kontrollverlust oder das persönliche Ausspielen von Effekten störend findet, wird diese Eigenschaften eher verstärkt erleben."
+  },
+  "core_experience": {
+    "what_you_do": "Man integriert die zusätzlichen Karten in Frantic, legt weiterhin passende Zahlen oder Farben ab und nutzt neue Effekte, um die eigene Hand zu verkleinern, Gegner zu behindern oder den Spielzustand überraschend zu verändern. Dabei reagiert man vor allem taktisch auf die aktuelle Ablage, die Handgrößen und die unmittelbar zuvor ausgelösten Effekte.",
+    "central_appeal": [
+      {
+        "type": "interaction",
+        "label": "Mehr direkte Störungen",
+        "explanation": "Die neuen Karten verstärken Situationen, in denen Spieler einander gezielt behindern und dadurch unmittelbare Reaktionen am Tisch auslösen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation im Kartenchaos",
+        "explanation": "Pläne bleiben kurzlebig, weil Karteneffekte und gegnerische Eingriffe die Lage rasch verändern können."
+      },
+      {
+        "type": "timing",
+        "label": "Gemeinheiten im richtigen Moment",
+        "explanation": "Der Reiz starker Effektkarten liegt häufig darin, sie gegen eine besonders gefährliche Person oder kurz vor deren möglichem Ausstieg einzusetzen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Schadenfreude und Tischreaktionen",
+        "explanation": "Ein wesentlicher Teil der Unterhaltung entsteht aus überraschenden Rückschlägen, persönlicher Zielwahl und den Reaktionen der Gruppe."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung erhöht nicht primär die strategische Tiefe, sondern die Dichte ungewöhnlicher und störender Situationen.",
+      "Gezielte Effekte machen die soziale Zielwahl wichtiger: Nicht nur die Kartenlage, sondern auch Rivalitäten und wahrgenommene Führung beeinflussen Entscheidungen.",
+      "Starke Wendungen können einen unmittelbar bevorstehenden Erfolg abrupt verhindern.",
+      "Das Add-on funktioniert vor allem als Verstärker des bereits chaotischen, konfrontativen Charakters von Frantic."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 5,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 8,
+    "emotional_intensity": 8,
+    "thematic_integration": 1,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 8
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die zusätzlichen Effekte richten sich häufig gegen andere Spieler oder verändern Bedingungen, die alle betreffen. Zielwahl, Gegenmaßnahmen und die Reaktion auf fremde Karten prägen das Erlebnis stärker als solitäre Optimierung.",
+    "tension": "Wer nur noch wenige Karten hält, wird zum sichtbaren Ziel. Da ein einzelner Effekt den vermeintlich sicheren Ausstieg verhindern kann, bleibt die Lage bis zum Ende instabil.",
+    "confrontation": "Das Add-on unterstützt gezieltes Behindern und persönliche Rückschläge. Die Konfrontation ist spielerisch und überzeichnet, kann sich bei empfindlichen Gruppen aber dennoch persönlich anfühlen.",
+    "planning_vs_reacting": "Vorausschau beschränkt sich meist auf wenige Züge, das Zurückhalten nützlicher Karten und die Beobachtung gefährlicher Gegner. Neue Effekte und wechselnde Handlagen belohnen spontane Anpassung deutlich stärker als langfristige Pläne.",
+    "uncertainty_and_luck": "Kartenziehen, unbekannte gegnerische Hände und überraschende Effekte erzeugen hohe Unsicherheit. Zufall entscheidet nicht jede einzelne Wahl, kann aber Fortschritt und Ausgang erheblich beeinflussen.",
+    "communication": "Regelnotwendige Kommunikation ist begrenzt, doch Kommentare, Drohungen, Rechtfertigungen und Schadenfreude gehören typischerweise zum Erlebnis. Die Unterhaltung hängt stark davon ab, wie lebhaft die Gruppe auf Gemeinheiten reagiert.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und fremde Aktionen können die eigene Lage unmittelbar verändern. Parallel planen lässt sich nur eingeschränkt, weil die relevante Karte oder Farbe bis zum eigenen Zug wechseln kann.",
+    "humor": "Komik entsteht aus überzogenen Rückschlägen, unerwarteten Kombinationen und der Schadenfreude, wenn ein fast sicherer Ausstieg vereitelt wird. Sie ist stark von der Bereitschaft der Gruppe abhängig, solche Angriffe nicht persönlich zu nehmen.",
+    "emotional_intensity": "Triumph, Frust, Erleichterung und Schadenfreude wechseln schnell. Besonders kurz vor dem Ende können einzelne Karten starke Reaktionen auslösen.",
+    "theme": "Das Add-on besitzt kein tragendes narratives Thema; Namen und Gestaltung rahmen vor allem abstrakte Karteneffekte. Die Mechanismen vermitteln Chaos und Unruhestiftung, aber keine ausgeprägte Rolle oder Welt.",
+    "player_agency": "Timing und Zielwahl sind bedeutsam, doch Kartenglück und gegnerische Eingriffe begrenzen die Kontrolle. Man kann gute taktische Entscheidungen treffen, ohne den Ausgang zuverlässig steuern zu können.",
+    "mistakes_and_recovery": "Ungünstiges Timing kann eine Chance verschenken, ist aber selten dauerhaft entscheidend, weil die Lage ohnehin stark schwankt. Umgekehrt ermöglichen dieselben Schwankungen häufig eine Rückkehr aus einem Rückstand."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "racing",
+      "take_that",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Erweiterung intensiviert das Wettrennen um das Leeren der eigenen Hand durch Karten, die Gegner direkt treffen oder den gemeinsamen Zustand verändern. Spieler mit wenigen Karten ziehen Aufmerksamkeit auf sich und werden häufig gezielt gebremst. Dadurch beeinflussen Handgrößen, persönliche Rivalitäten und die vermuteten Möglichkeiten der anderen fast jeden Zug.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "timing",
+      "hand_management",
+      "opportunism",
+      "threat_assessment",
+      "risk_management"
+    ],
+    "description": "Die Entscheidungen bleiben zugänglich und situativ: Welche Karte passt, welcher Effekt ist jetzt wertvoll, wer stellt die größte unmittelbare Gefahr dar und sollte eine starke Störung noch aufbewahrt werden? Die wechselnde Lage verhindert meist eine langfristige Optimierung.",
+    "interesting_dilemmas": "Eine starke Karte kann sofort die eigene Hand verkleinern, später aber einen fast erfolgreichen Gegner stoppen. Ebenso kann die effektivste Zielwahl spielerisch sinnvoll sein, zugleich jedoch Vergeltung oder gemeinsames Vorgehen gegen einen selbst provozieren.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schlechtes Timing oder eine unkluge Zielwahl kann einen Gegner entkommen lassen oder Gegenangriffe auslösen. Die hohe Varianz relativiert Fehler jedoch häufig, sodass sie selten eine ganze Partie unumkehrbar entscheiden.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "random_events",
+      "shared_supply"
+    ],
+    "description": "Die eigene Kartenhand bietet nur begrenzte Kontrolle darüber, welche Optionen verfügbar sind. Verdeckte gegnerische Hände und zusätzliche Effekte erschweren die Vorhersage, ob ein geplanter Ausstieg gelingt oder unmittelbar vereitelt wird.",
+    "luck_function": [
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "comeback_support"
+    ],
+    "control_feeling": "medium",
+    "predictability": "very_low"
+  },
+  "theme": {
+    "theme": "Überzeichnete Unruhestiftung in einem abstrakten Ablegekartenspiel",
+    "integration_level": "decorative",
+    "description": "Die Bezeichnung als Troublemaker passt zur Funktion der Karten, andere zu stören und Chaos auszulösen. Darüber hinaus bleibt das Geschehen weitgehend abstrakt; die Effekte erzählen keine zusammenhängende Geschichte und erzeugen kein starkes Rollenempfinden.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "chaotic",
+      "humorous",
+      "competitive",
+      "energetic",
+      "confrontational",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wer kurz vor dem Ausstieg steht, reagiert auf neue Effekte und kommentiert Angriffe oder überraschende Wendungen. Da Züge kurz sind und die Auslage schnell wechseln kann, bleibt die Aufmerksamkeit meist am Tisch.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "surprise",
+      "frustration",
+      "schadenfreude",
+      "tension"
+    ],
+    "secondary": [
+      "triumph",
+      "relief",
+      "rivalry",
+      "regret",
+      "anticipation"
+    ],
+    "description": "Das Add-on zielt auf schnelle emotionale Ausschläge: Ein guter Effekt fühlt sich triumphal an, während ein kurz vor dem Ziel erlittener Rückschlag Frust und Gelächter zugleich erzeugen kann. Ob diese Mischung als ausgelassen oder unangenehm erlebt wird, hängt stark von der Konflikttoleranz der Gruppe ab."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Der Humor entsteht weniger aus geschriebenen Witzen als aus der Übertreibung spielerischer Gemeinheiten und aus plötzlichen Umkehrungen. Besonders wirksam ist er in Gruppen, die Rückschläge kommentieren und gezielte Angriffe als Teil des gemeinsamen Spektakels verstehen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "take_that",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt entsteht durch das direkte Ausspielen störender Effekte und durch das gemeinsame Interesse, führende Spieler am Ablegen ihrer letzten Karten zu hindern. Angriffe sind kurzfristig und kartengesteuert, können aber durch wiederholte Zielwahl persönlich wirken.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen Ablegezügen, die durch Effektauflösungen und plötzliche Richtungswechsel belebt werden. Das Add-on erhöht die Ereignisdichte, ohne aus dem Grundspiel ein planungsintensives Kartenspiel zu machen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die einzelnen Züge sind gewöhnlich kurz. Obwohl man nur begrenzt vorausplanen kann, halten relevante gegnerische Effekte, wechselnde Handgrößen und die Aussicht auf einen Angriff die Beteiligung hoch.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die zusätzlichen Karten verlangen vor allem Kenntnis ihrer konkreten Effekte; Meisterschaft zeigt sich eher in Timing, Bedrohungseinschätzung und sozialer Zielwahl als in komplexer Berechnung.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden zusätzliche Karten und Optionen sichtbar, während die Bedrohungslage noch diffus ist und Angriffe häufig opportunistisch erfolgen.",
+    "midgame": "Effekte greifen stärker ineinander, Handgrößen driften auseinander und einzelne Spieler werden als wahrscheinliche Spitzenreiter erkennbar.",
+    "endgame": "Sobald jemand nur noch wenige Karten hält, konzentrieren sich Aufmerksamkeit und Störungen auf diese Person. Ein scheinbar sicherer Abschluss kann mehrfach verhindert werden, wodurch das Ende entweder dramatisch kippt oder nach einer glücklichen Gelegenheit abrupt eintritt.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "low",
+    "group_variability": "very_high",
+    "description": "Die zusätzlichen Karten erweitern die möglichen Situationen, doch die langfristigen Strategien bleiben begrenzt. Unterschiedliche Kartenfolgen, Zielwahlen und Gruppenreaktionen sorgen dennoch dafür, dass der konkrete Verlauf stark variiert."
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Gezielte und wiederholte Störaktionen",
+      "why_it_may_bother_some_players": "Wer persönliche Zielwahl oder das Zerstören eines unmittelbar bevorstehenden Erfolgs unangenehm findet, kann die zusätzlichen Effekte als frustrierend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Starke Wendungen durch Karten und Effekte",
+      "why_it_may_bother_some_players": "Gute Entscheidungen können durch einen passenden gegnerischen Effekt oder einen glücklichen Zug deutlich relativiert werden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Fokus auf Spieler mit wenigen Handkarten",
+      "why_it_may_bother_some_players": "Wer sichtbar vorne liegt, kann wiederholt von mehreren Seiten gebremst werden, was den Abschluss hinauszögert und sich unfair anfühlen kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Humor setzt konfliktfeste Mitspieler voraus",
+      "why_it_may_bother_some_players": "In Gruppen, die Schadenfreude und direkte Angriffe nicht gemeinsam tragen, kann die beabsichtigte Komik in gereizte Stimmung umschlagen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte langfristige Steuerbarkeit",
+      "why_it_may_bother_some_players": "Die Erweiterung belohnt Improvisation, bietet aber wenig Sicherheit, dass ein sorgfältig vorbereiteter Zug tatsächlich Bestand hat.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Gemeinheiten und spielerische Schadenfreude als Teil des gemeinsamen Vergnügens mögen",
+      "lieber spontan auf wechselnde Kartenlagen reagieren als langfristige Pläne ausarbeiten",
+      "starke Wendungen und unsichere Endphasen unterhaltsam finden",
+      "kurze, leicht erfassbare Entscheidungen mit hoher sozialer Wirkung mögen",
+      "Frantics chaotischen und konfrontativen Charakter gezielt verstärken möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst viel Kontrolle über den eigenen Fortschritt behalten möchten",
+      "gezielte Angriffe oder wiederholtes Bremsen führender Spieler frustrierend finden",
+      "ein strategisch tiefes Handmanagementspiel erwarten",
+      "starke Zufallsschwankungen als unfair empfinden",
+      "in ihrer Gruppe Konflikte und Schadenfreude nur ungern spielerisch austragen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "chaotic",
+      "funny",
+      "swingy",
+      "group_dependent",
+      "low_downtime",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "chaotic_take_that",
+      "interactive_shedding_game",
+      "tactical_race",
+      "swingy_card_game",
+      "social_conflict_game"
+    ],
+    "primary_experience_family": "Chaotisches Take-that-Ablegekartenspiel",
+    "secondary_experience_families": [
+      "Taktisches Wettrennen",
+      "Soziales Konfliktspiel",
+      "Humorvolles Effektkartenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Frantic Troublemaker Add-On erweitert das Grundspiel um weitere störende und überraschende Karteneffekte. Die Kernaktivität bleibt das schnelle Ablegen der eigenen Hand, doch Timing, Zielwahl und spontane Reaktion werden wichtiger, weil Gegner und neue Effekte Fortschritt abrupt umkehren können. Die Interaktion ist sehr hoch und überwiegend konfrontativ: Führende Spieler werden gezielt gebremst, starke Karten provozieren Vergeltung und Schadenfreude. Langfristige Planung spielt eine geringe Rolle; Kartenglück, verdeckte Hände und wechselnde Bedingungen erzeugen hohe Unsicherheit und gute Aufholmöglichkeiten. Züge bleiben meist kurz, während Tischgespräche und emotionale Reaktionen einen großen Teil der Unterhaltung ausmachen. Das Add-on passt zu konfliktfesten Gruppen, die chaotische Wendungen und spielerische Gemeinheiten mögen, weniger zu Spielern mit hohem Kontrollbedürfnis.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Take-that-Effekte",
+      "mag starke Wendungen",
+      "mag Schadenfreude und lebhafte Tischreaktionen",
+      "mag kurze Züge",
+      "mag chaotische Kartenspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "mag keine direkte Konfrontation",
+      "möchte langfristig planen",
+      "mag kein Bash-the-Leader",
+      "möchte hohe Kontrolle über den eigenen Fortschritt",
+      "mag keine gruppenabhängige Schadenfreude"
+    ],
+    "comparison_keywords": [
+      "take_that",
+      "high_interaction",
+      "card_shedding",
+      "tactical",
+      "reactive",
+      "chaotic",
+      "swingy",
+      "bash_the_leader",
+      "low_downtime",
+      "group_dependent",
+      "humorous",
+      "comeback_friendly"
+    ],
+    "embedding_text": "Frantic Troublemaker Add-On ist eine Erweiterung für ein chaotisches Ablegekartenspiel und verstärkt dessen direkte Störungen und überraschende Effekte. Spieler versuchen weiterhin, ihre Hand durch passende Farben oder Zahlen zu leeren, setzen zusätzliche Karten aber gezielt ein, um Gegner zu behindern, einen bevorstehenden Ausstieg zu verhindern oder die aktuelle Lage umzudrehen. Die wichtigsten Entscheidungen betreffen kurzfristiges Timing, Handmanagement, Bedrohungseinschätzung und Zielwahl. Langfristige Planung ist wenig verlässlich, weil Kartenziehen, verdeckte gegnerische Hände und häufige Eingriffe den Zustand schnell verändern. Interaktion und Konfrontation sind sehr hoch; besonders Spieler mit wenigen Karten werden zum Ziel, wodurch Bash-the-Leader und wiederholte Rückschläge entstehen können. Züge sind meist kurz, und fremde Aktionen bleiben relevant, sodass wenig wahrgenommene Wartezeit entsteht. Kommunikation ist nicht regeltechnisch zentral, doch Kommentare, Drohungen, Rechtfertigungen und Schadenfreude prägen viele Gruppen. Das Thema bleibt dekorativ und vermittelt vor allem abstrakte Unruhestiftung. Typische Emotionen sind Spannung, Überraschung, Frust, Triumph, Erleichterung und Gelächter über abrupte Wendungen. Die Erweiterung bietet hohe Verlaufsvariabilität und gute Aufholmöglichkeiten, aber nur mittlere Kontrolle. Sie passt zu konfliktfesten Gruppen, die Take-that, taktische Improvisation und swingende Endphasen mögen. Spieler, die planbare Strategie, geringe Zufallswirkung oder Schutz des eigenen Fortschritts bevorzugen, dürften die verstärkten Gemeinheiten als Reibungspunkt erleben."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Zusammensetzung und Wirkung sämtlicher Karten des Add-ons konnte nicht einzeln verifiziert werden; das Profil bewertet daher vor allem die dokumentierte Funktion als Erweiterung des Frantic-Grundsystems.",
+      "Die Stärke einzelner Effekte und damit das genaue Ausmaß von Zufall, Take-that und Bash-the-Leader kann von der verwendeten Kartenmischung abhängen.",
+      "Das Spielerlebnis setzt das Grundspiel Frantic voraus und lässt sich nicht sinnvoll als eigenständiges Spiel bewerten."
+    ]
+  }
+}

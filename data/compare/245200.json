@@ -1,0 +1,126 @@
+{
+  "id": 245200,
+  "name": "Heckmeck Deluxe",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2018,
+  "minPlayers": 2,
+  "maxPlayers": 7,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.23,
+  "rating": 7.02,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 8,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag Push-your-Luck",
+    "mag Würfelspiele mit Risikomanagement",
+    "mag taktische Anpassung",
+    "mag opportunistische Spielerinteraktion",
+    "mag leichte direkte Konkurrenz",
+    "mag schadenfrohe und überraschende Momente",
+    "akzeptiert starke Ergebnisvarianz"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "mag keinen Verlust bereits gewonnener Beute",
+    "möchte langfristige strategische Planung",
+    "mag kein Take-that",
+    "möchte Aktionen außerhalb des eigenen Zuges",
+    "findet wiederkehrende Würfelabläufe monoton"
+  ],
+  "comparison_keywords": [
+    "push_your_luck",
+    "dice",
+    "risk_management",
+    "medium_interaction",
+    "stealing",
+    "shared_supply",
+    "take_that",
+    "tactical",
+    "swingy",
+    "schadenfreude",
+    "short_term_planning",
+    "special_powers"
+  ],
+  "short_profile": {
+    "elevator_description": "Man würfelt wiederholt, legt jeweils alle Würfel einer gewählten Zahl oder Wurmsymbole beiseite und entscheidet ständig, ob man aufhört oder einen Fehlwurf riskiert. Erfolgreiche Ergebnisse bringen offen ausliegende oder von Mitspielern gestohlene Bratwurmportionen; die Deluxe-Zusätze erweitern dieses Grundgerüst um Sonderfiguren und zusätzliche Effekte. Das Erlebnis ist schnell, schadenfroh und von gut sichtbaren Wahrscheinlichkeitswetten geprägt.",
+    "core_hook": "Jeder weitere Wurf kann eine wertvolle Portion oder einen Diebstahl ermöglichen, aber ein einziges unbrauchbares Ergebnis lässt den gesamten Zug scheitern.",
+    "player_mindset": "Welche Würfelgruppe sichere ich jetzt, wie wahrscheinlich ist ein brauchbarer Folgewurf, und lohnt sich das Risiko für eine bestimmte Portion oder einen Diebstahl?"
+  },
+  "compact_summary": "Heckmeck Deluxe ist ein glücksbetontes Push-your-Luck-Würfelspiel. Im eigenen Zug sichert man jeweils alle Würfel eines noch nicht verwendeten Werts und entscheidet, ob man den aktuellen Ertrag nimmt oder mit weniger Würfeln weitermacht. Ein Fehlwurf kann den gesamten Zug und bereits gewonnene Beute kosten. Exakte Ergebnisse erlauben das Stehlen offen liegender Portionen; Deluxe-Sonderfiguren schaffen zusätzliche taktische Ziele und Privilegien. Die Interaktion ist mittelstark und überwiegend opportunistisch: Man konkurriert um eine gemeinsame Auslage und bedroht gegnerische Stapel, greift aber nicht frei an. Planung bleibt kurzfristig, während Würfelglück, Risikodisziplin und Anpassung dominieren. Das Spiel passt zu Gruppen, die sichtbare Wahrscheinlichkeitswetten, Schadenfreude und schnelle Spannungsbögen mögen, weniger zu Spielern mit hohem Kontrollbedürfnis oder Wunsch nach langfristigem Aufbau.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, klar erkennbare Push-your-Luck-Entscheidungen mögen",
+      "Wahrscheinlichkeiten lieber intuitiv abwägen als langfristige Pläne ausarbeiten",
+      "über spektakuläre Fehlwürfe und schadenfrohe Diebstähle lachen können",
+      "direkte Konkurrenz akzeptieren, ohne ein dauerhaft konfrontatives Spiel zu suchen",
+      "ein zugängliches Würfelspiel mit etwas mehr taktischer Würze als im schlichten Grundsystem mögen",
+      "starke Ergebnisvarianz als Quelle von Spannung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Würfelglück nur mit umfangreichen Kontrollmöglichkeiten akzeptieren",
+      "bereits gewonnene Dinge ungern an Mitspieler verlieren",
+      "einen langfristigen Aufbau oder vielfältige strategische Wege erwarten",
+      "während fremder Züge eigene Reaktionsmöglichkeiten benötigen",
+      "wiederkehrende Push-your-Luck-Abläufe schnell monoton finden",
+      "Frust über selbst gewählte Risiken und plötzliche Fehlwürfe vermeiden möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss einzelner Würfelserien",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Gute Risikowahl kann durch einen Fehlwurf zunichtegemacht werden, während sehr glückliche Serien hohe Portionen oder Diebstähle ermöglichen."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Verlust offen liegender Portionen durch Diebstahl",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine bereits gewonnene Portion kann ohne eigene Reaktionsmöglichkeit an einen Mitspieler gehen, wenn dieser exakt ihren Wert erreicht."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Würfel- und Stopp-Schleife",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Trotz der Deluxe-Effekte wiederholt sich der Kernablauf in jedem Zug und bietet nur begrenzte langfristige Entwicklung."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Serielle Einzelzüge",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Fremde Züge bieten keine eigenen Aktionen und können sich bei langen Würfelserien oder langsamem Abwägen ziehen."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Kontrolle trotz Risikomanagement",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Wahl des richtigen Risikos verbessert nur Wahrscheinlichkeiten; sie schützt nicht zuverlässig vor Verlusten oder glücklichen Gegenzügen."
+    }
+  ]
+}

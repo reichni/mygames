@@ -1,0 +1,132 @@
+{
+  "id": 1117,
+  "name": "Kuhhandel",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1985,
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "5",
+  "minPlaytime": 45,
+  "maxPlaytime": 45,
+  "complexity": 1.63,
+  "rating": 6.58,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 5,
+    "narrative_emergence": 5,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag Auktionen und taktisches Hochbieten",
+    "mag Bluffen und psychologisches Lesen",
+    "mag verdeckte Informationen",
+    "mag schadenfrohen Gruppenhumor",
+    "mag taktische Anpassung",
+    "mag geringe gefühlte Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "mag kein Bluffen",
+    "möchte vollständig berechenbare Entscheidungen",
+    "mag keine Gedächtnisarbeit",
+    "möchte erworbene Karten nicht wieder verlieren",
+    "mag keine stark gruppenabhängigen Spiele"
+  ],
+  "comparison_keywords": [
+    "auction",
+    "bluffing",
+    "hidden_money",
+    "high_interaction",
+    "direct_duels",
+    "set_collection",
+    "psychological_reading",
+    "tactical",
+    "memory",
+    "table_talk",
+    "low_downtime",
+    "group_dependent"
+  ],
+  "short_profile": {
+    "elevator_description": "Man ersteigert Tierkarten und handelt vollständige Tierquartette aus, wobei Gebote und Zahlungen verdeckt bleiben. Der Kernreiz liegt weniger in exakter Kalkulation als darin, den Wert fremder Geldbestände einzuschätzen, überzeugend zu bluffen und im richtigen Moment einen Kuhhandel zu erzwingen. Die Partie wirkt lebhaft, schadenfroh und zunehmend konfrontativ.",
+    "core_hook": "Beim direkten Kuhhandel bieten beide Seiten verdeckt Geld, doch der Herausforderer darf bluffen und zwingt den Gegner damit zu einer riskanten Einschätzung seines Angebots.",
+    "player_mindset": "Wie viel Geld besitzen die anderen vermutlich noch, wer blufft gerade, und wann kann ich ein umkämpftes Tierquartett günstig an mich ziehen?"
+  },
+  "compact_summary": "Kuhhandel ist ein stark interaktives Auktions- und Bluffspiel um vollständige Tierquartette. Tiere werden offen versteigert; geteilte Tiergruppen führen später zu direkten Kuhhandel-Duellen mit verdeckten Geldangeboten. Wertlose Geldkarten ermöglichen dreiste Bluffs, während fehlendes Wechselgeld die Stückelung und den Zeitpunkt jeder Zahlung wichtig macht. Man beobachtet laufend, wer wie viel ausgegeben hat, schätzt fremde Reserven ein und entscheidet zwischen echtem Einsatz und Täuschung. Zufall bestimmt vor allem die Reihenfolge der Tiere, das Ergebnis aber überwiegend Menschenkenntnis, Timing und Geldmanagement. Die Atmosphäre ist konfrontativ, lebhaft und häufig schadenfroh, mit wenig gefühlter Wartezeit. Besonders passend ist es für Gruppen, die direkte Konkurrenz, Auktionen, soziale Fehleinschätzungen und dramatische Enthüllungen mögen; weniger für Spieler, die Bluff, Gedächtnisarbeit oder den Verlust bereits erworbener Karten vermeiden möchten.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne bluffen und das Verhalten anderer Spieler interpretieren",
+      "Auktionen mit aggressiver Preisbildung und taktischem Hochbieten mögen",
+      "Freude an direkter, aber regelgebundener Konfrontation haben",
+      "verdeckte Informationen aus beobachteten Zahlungen rekonstruieren möchten",
+      "Schadenfreude und dramatische Enthüllungen als Teil des Spielspaßes akzeptieren",
+      "lieber taktisch auf Menschen und Marktpreise reagieren als langfristige Engines aufzubauen"
+    ],
+    "less_suitable_for_players_who": [
+      "Täuschung und psychologischen Druck am Spieltisch ungern mögen",
+      "bereits erworbene Karten nicht in direkten Duellen riskieren möchten",
+      "vollständig berechenbare Entscheidungen ohne verdeckte Informationen bevorzugen",
+      "sich Geldflüsse und frühere Zahlungen nur ungern merken",
+      "eine ruhige, weitgehend konfliktfreie Optimierungsaufgabe suchen",
+      "stark gruppenabhängigen Humor und Tischgespräche vermeiden möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen ist ein zentraler Erfolgsfaktor",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer ungern täuscht oder Körpersprache interpretiert, kann die entscheidenden Kuhhandel-Duelle als unangenehm oder willkürlich empfinden."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Verdeckte Geldbestände müssen aus früheren Zahlungen rekonstruiert werden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Spieler mit besserem Gedächtnis können deutlich präzisere Gebote abgeben; wer den Geldfluss nicht verfolgt, muss wesentlich stärker raten."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Duelle um bereits erworbene Tiere",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der Verlust wichtiger Tiere durch einen gezielten Kuhhandel kann persönlicher wirken als bloße Konkurrenz um einen gemeinsamen Markt."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Stimmung und Tiefe hängen stark vom Verhalten der Gruppe ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sehr stille, vorsichtige oder leicht gekränkte Gruppen können sowohl den Humor als auch die psychologische Dynamik deutlich abschwächen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlgebote können Geld und Tierposition dauerhaft schwächen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine grobe Überzahlung oder ein falsch eingeschätztes verdecktes Angebot lässt sich nicht immer durch spätere Effizienz ausgleichen."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Gebote können den Ausgang zwischen führenden Spielern beeinflussen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch Siegchancen sieht, kann durch Hochbieten oder die Abwicklung geteilter Tiergruppen weiterhin bestimmen, wer Ressourcen verliert oder Quartette erhält."
+    }
+  ]
+}

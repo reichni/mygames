@@ -1,0 +1,139 @@
+{
+  "id": 131357,
+  "name": "Coup",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2012,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "5",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.41,
+  "rating": 6.97,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 5,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 8,
+    "thematic_integration": 5,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag soziales Bluffen",
+    "mag direkte Spielerinteraktion",
+    "mag psychologisches Lesen",
+    "mag taktische Anpassung",
+    "mag Entscheidungen mit hohem Risiko",
+    "mag kurze konfrontative Duelle",
+    "mag unvollständige Information"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "lügt ungern im Spiel",
+    "mag kein Spielerausscheiden",
+    "möchte langfristig verlässlich planen",
+    "mag keine gruppenabhängigen Spiele",
+    "mag keine harten Folgen einzelner Fehler",
+    "bevorzugt logisch eindeutige Deduktion"
+  ],
+  "comparison_keywords": [
+    "social_bluffing",
+    "hidden_roles",
+    "challenges",
+    "direct_conflict",
+    "player_elimination",
+    "psychological_reading",
+    "high_interaction",
+    "tactical",
+    "table_talk",
+    "high_stakes",
+    "group_dependent",
+    "information_management"
+  ],
+  "short_profile": {
+    "elevator_description": "In Coup behauptet man, bestimmte einflussreiche Rollen zu besitzen, um deren Aktionen auszuführen oder gegnerische Aktionen zu blockieren. Diese Behauptungen dürfen wahr oder frei erfunden sein; wer eine Lüge vermutet, kann herausfordern und damit eine Seite zum Verlust eines Einflusses zwingen. Das Spiel fühlt sich wie ein schnelles, konfrontatives Duell aus Bluff, Menschenkenntnis und kalkuliertem Risiko an.",
+    "core_hook": "Jede Rollenaktion kann auch ohne passende Karte behauptet werden, sodass nahezu jede Entscheidung zugleich Bluff, Drohung und Einladung zur Herausforderung ist.",
+    "player_mindset": "Welche Rollen können die anderen glaubhaft besitzen, wer blufft wahrscheinlich, und wann ist das Risiko einer Herausforderung kleiner als der Schaden des Nichtstuns?"
+  },
+  "compact_summary": "Coup ist ein hochinteraktives Bluffspiel, in dem Spieler verdeckte Einflüsse besitzen, aber beliebige Rollenfähigkeiten beanspruchen dürfen. Man sammelt Münzen, stiehlt, tauscht Karten und greift konkrete Rivalen an; jede Rollenbehauptung kann herausgefordert und manche Aktion durch eine weitere Rollenbehauptung blockiert werden. Der Kernreiz liegt im Lesen von Menschen, im Aufbau glaubwürdiger Lügen und in der Frage, wann eine Herausforderung das erhebliche Risiko wert ist. Langfristige Planung tritt hinter taktischer Anpassung, Bedrohungsbewertung und sozialem Timing zurück. Zufällige Karten schaffen Ausgangsbedingungen, doch Entscheidungen und Gruppendynamik prägen den Verlauf stärker. Das Spiel passt zu Personen, die direkte Konfrontation, unvollständige Information und scharfe psychologische Duelle mögen; Bluff-Abneigung, harte Fehlerfolgen und mögliches frühes Ausscheiden sind klare Reibungspunkte.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Bluffen und das Lesen von Körpersprache oder Verhaltensmustern als zentrale Spielaufgabe mögen",
+      "direkte Angriffe, öffentliche Herausforderungen und persönliche Rivalität spielerisch nehmen können",
+      "kurze taktische Entscheidungen mit hohem Einsatz bevorzugen",
+      "gerne beobachten, welche Rollen andere wiederholt beanspruchen und wie glaubwürdig diese Muster sind",
+      "unvollständige Information und kalkuliertes Risiko spannender als vollständige Planbarkeit finden",
+      "Freude an dreisten Lügen, Entlarvungen und gruppenabhängiger Schadenfreude haben"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern lügen oder andere Spieler direkt beschuldigen",
+      "gezielte Angriffe auf die eigene Position als unangenehm empfinden",
+      "frühes Ausscheiden grundsätzlich vermeiden möchten",
+      "langfristige strategische Entwicklung und verlässliche Planung suchen",
+      "Deduktion nur mögen, wenn Informationen logisch zu einer eindeutigen Lösung führen",
+      "starke Folgen einzelner Fehleinschätzungen frustrierend finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Persönliche Angriffe und gezielte Ausschaltung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Diebstahl, Attentate und Coups richten sich gegen konkrete Personen; wer direkte Zielwahl als persönlich empfindet, kann die Partie als unangenehm erleben."
+    },
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen ist keine Nebenoption, sondern der Kern",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer ungern lügt, andere öffentlich beschuldigt oder Verhalten interpretiert, kann einen wesentlichen Teil des Entscheidungsspielraums nicht genießen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Sehr hoher Einsatz bei Herausforderungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine einzelne falsche Einschätzung kostet sofort einen von nur zwei Einflüssen und kann die eigene Position dauerhaft schwächen."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Ausscheiden vor dem Partieende",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer beide Einflüsse früh verliert, trifft keine weiteren Entscheidungen und muss den Rest der Partie zuschauen."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Tischkultur und Menschenkenntnis",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sehr zurückhaltende, beliebig handelnde oder unterschiedlich erfahrene Gruppen können Deduktion und soziale Balance abschwächen."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Zielwahl kann den Ausgang zwischen anderen entscheiden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein geschwächter Spieler kann durch Angriff, Herausforderung oder Unterlassen eines Eingriffs maßgeblich bestimmen, welcher Rivale gewinnt."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt grundsätzlich unvollständig",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Selbst sorgfältige Beobachtung liefert selten Gewissheit, besonders weil Karten getauscht werden können. Wer logisch eindeutige Deduktion erwartet, kann Entscheidungen als Raten empfinden."
+    }
+  ]
+}

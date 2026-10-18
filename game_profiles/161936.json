@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Pandemic Legacy: Season 1",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein kooperatives Krisenmanagementspiel, in dem das Team Krankheiten eindämmt, Heilmittel entwickelt und wechselnde Missionsziele erfüllt. Entscheidungen verändern den Spielplan, die Rollen und künftige Partien dauerhaft, sodass kurzfristige Rettungsaktionen stets gegen langfristige Folgen abgewogen werden. Das Erlebnis ist angespannt, diskussionsreich und zunehmend erzählerisch.",
+    "core_hook": "Jede Partie hinterlässt dauerhafte Spuren, wodurch selbst kleine taktische Entscheidungen die Bedingungen kommender Einsätze verändern können.",
+    "player_mindset": "Wie lösen wir die aktuelle Krise mit möglichst wenigen Aktionen, ohne dabei Schäden oder Entscheidungen zu verursachen, die uns in späteren Partien belasten?",
+    "one_paragraph_summary": "Pandemic Legacy: Season 1 verbindet das bekannte kooperative Netzwerkpuzzle von Pandemic mit einer fortlaufenden Kampagne. Das Team plant Reisen, tauscht Karten, behandelt Krankheitsherde und versucht, Ziele zu erfüllen, bevor Ausbrüche und Kartenknappheit die Lage unbeherrschbar machen. Neue Regeln, Ereignisse und dauerhafte Veränderungen sorgen für Überraschungen und zwingen zu wiederholter Anpassung. Der Reiz liegt gleichermaßen in effizienter gemeinsamer Planung, wachsendem emotionalem Einsatz und der Frage, welche langfristigen Konsequenzen man für einen kurzfristigen Erfolg akzeptiert."
+  },
+  "core_experience": {
+    "what_you_do": "Das Team koordiniert spezialisierte Rollen auf einem globalen Städtenetz, behandelt Krankheitswürfel, sammelt passende Stadtkarten, entwickelt Heilmittel und erfüllt im Kampagnenverlauf wechselnde Ziele. Da Aktionen und Karten knapp sind, werden Zugfolgen gemeinsam optimiert. Niederlagen, Erfolge und bestimmte Entscheidungen verändern Regeln, Figuren und Spielplan dauerhaft.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Krisenmanagement",
+        "explanation": "Die Gruppe muss Rollenfähigkeiten, Kartenbestände und Positionen eng verzahnen; isoliert effiziente Züge reichen selten aus."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Dynamisches Effizienzpuzzle",
+        "explanation": "Aus wenigen Aktionen muss eine Zugfolge entstehen, die akute Gefahren entschärft und zugleich Fortschritt bei den Missionszielen erzielt."
+      },
+      {
+        "type": "storytelling",
+        "label": "Dauerhafte Kampagnenentwicklung",
+        "explanation": "Neue Regeln und irreversible Veränderungen machen die eigene Kampagne zu einer zusammenhängenden Geschichte mit spürbaren Konsequenzen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Abwägung zwischen Gegenwart und Zukunft",
+        "explanation": "Das Team entscheidet regelmäßig, ob es Ressourcen für den unmittelbaren Sieg einsetzt oder langfristige Schäden und Nachteile vermeidet."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf eskalierende Krisen",
+        "explanation": "Kartenziehen, Ausbrüche und neue Kampagnenelemente können Prioritäten abrupt verschieben und verlangen flexible Neuplanung."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Spielplan wird durch Aufkleber und andere dauerhafte Folgen zu einem Protokoll der eigenen Entscheidungen und Krisen.",
+      "Neue Regeln und Inhalte werden schrittweise enthüllt, sodass sich das bekannte Grundsystem während der Kampagne substanziell verändert.",
+      "Erfolg und Scheitern wirken über einzelne Partien hinaus, ohne dass eine Niederlage die Kampagne sofort beendet.",
+      "Die kooperative Optimierung erhält durch irreversible Entscheidungen ein ungewöhnlich hohes emotionales Gewicht.",
+      "Mechanische Eskalation und vorgegebene Handlung sind eng miteinander verzahnt, statt nur als Begleittext nebeneinanderzulaufen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 9,
+    "confrontation": 1,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 9,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 9,
+    "thematic_integration": 9,
+    "narrative_emergence": 9,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Interaktion ist fast vollständig kooperativ: Kartenübergaben, Rollenfähigkeiten, Positionierung und Zugreihenfolgen müssen gemeinsam geplant werden. Die Entscheidungen eines Teammitglieds verändern unmittelbar die Möglichkeiten aller anderen.",
+    "tension": "Spannung entsteht durch mehrere gleichzeitig laufende Zeit- und Verlustbedingungen, drohende Kettenausbrüche sowie die dauerhaften Folgen bestimmter Ereignisse. Gegen Ende einer Partie sind oft nur wenige Aktionen oder Karten zwischen Erfolg und Scheitern.",
+    "confrontation": "Direkte Gegnerschaft zwischen den Spielern gibt es nicht. Reibung kann lediglich aus unterschiedlichen Prioritäten, Risikoeinschätzungen oder einer ungleichen Beteiligung an der Gruppenentscheidung entstehen.",
+    "planning_vs_reacting": "Effiziente Kartenübergaben und Zielerfüllung verlangen Planung über mehrere Züge, doch Infektionskarten, Epidemien und neue Kampagnenregeln erzwingen häufig taktische Kurswechsel. Gute Teams planen mit Reserven statt mit einer einzigen starren Zugfolge.",
+    "uncertainty_and_luck": "Die Reihenfolge von Infektions-, Epidemie- und Spielerkarten beeinflusst den Krisenverlauf deutlich. Ein Teil der Gefahr ist nach Epidemien abschätzbar, sodass Zufall eher Risikomanagement und Anpassung verlangt als Entscheidungen vollständig zu entwerten.",
+    "communication": "Fast jeder Zug lädt zu gemeinsamer Beratung ein. Die Gruppe diskutiert Prioritäten, Zugfolgen, Kartenübergaben und langfristige Kampagnenfolgen; stilles Nebeneinanderspielen entspricht nicht dem Kern des Systems.",
+    "downtime_and_parallel_play": "Formale Züge sind nacheinander, aber alle bleiben durch gemeinsame Planung und die Folgen jedes Zuges beteiligt. Parallel lässt sich begrenzt vorausdenken, weil sich die Lage durch Aktionen und Kartenziehen laufend verändert.",
+    "humor": "Humor ist kein tragendes Element. Gelegentliche Komik entsteht eher aus Gruppenreaktionen, dramatisch schlechtem Timing oder selbst vergebenen Namen als aus dem System selbst.",
+    "emotional_intensity": "Knapp gewonnene Partien, überraschende Enthüllungen und irreversible Veränderungen erzeugen starke Erleichterung, Sorge, Bedauern und Triumph. Die Bindung an den eigenen Kampagnenzustand verstärkt diese Reaktionen.",
+    "theme": "Die Mechanismen vermitteln globale Krisenkoordination, eskalierende Krankheitsherde und die Belastung eines Teams unter Zeitdruck. Dauerhafte Schäden und neue Bedrohungen machen die Entwicklung der Welt mechanisch spürbar.",
+    "player_agency": "Die Gruppe besitzt viele wirksame taktische und langfristige Entscheidungen, obwohl Kartenreihenfolgen und geskriptete Enthüllungen den Rahmen setzen. Gute Koordination beeinflusst den Erfolg deutlich.",
+    "mistakes_and_recovery": "Ineffiziente Wege, verlorene Karten oder schlecht vorbereitete Ausbrüche können eine Partie und teilweise spätere Kampagnenabschnitte belasten. Niederlagen gewähren jedoch Unterstützung und die Kampagne bietet begrenzte Auffangmechanismen, sodass Rückschläge nicht automatisch endgültig sind."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure"
+    ],
+    "description": "Das Spiel ist ein gemeinsames Optimierungs- und Priorisierungspuzzle. Rollen ergänzen sich, Karten müssen gezielt zwischen Figuren bewegt werden und jede Aktion verbraucht Zeit aus demselben knappen Handlungsspielraum. Dadurch sind fremde Züge fast immer relevant, auch wenn eine einzelne Person formal die Figur führt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "resource_management",
+      "action_efficiency",
+      "prioritization",
+      "cooperation",
+      "threat_assessment",
+      "logistics"
+    ],
+    "description": "Entscheidungen drehen sich um effiziente Bewegung, die Verteilung knapper Karten, die Reihenfolge von Rollenaktionen und die Frage, welche Krisen sofort behandelt werden müssen. Die Kampagne ergänzt eine langfristige Ebene: Verbesserungen, dauerhafte Schäden und andere irreversible Entscheidungen verändern spätere Optionen.",
+    "interesting_dilemmas": "Das Team muss zwischen akuter Eindämmung und Fortschritt bei den Zielen wählen, wertvolle Karten als Reisemittel oder für Heilmittel einsetzen und entscheiden, ob ein riskanter Plan Ressourcen spart oder eine dauerhafte Verschlechterung provoziert. Häufig ist nicht die stärkste Einzelaktion, sondern die beste Abfolge mehrerer Figuren entscheidend.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein verschwendeter Zug oder eine falsch eingesetzte Karte kann Kettenausbrüche auslösen oder ein Ziel unerreichbar machen. Manche Folgen bleiben über die Partie hinaus bestehen, doch Unterstützungsmechanismen und weitere Versuche begrenzen die Härte.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "random_events",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Infektions- und Spielerkarten bestimmen, wo neue Probleme entstehen und wann Epidemien die Lage verschärfen. Durch bekannte Ablagestapel und wiederkehrende Infektionskarten ist ein Teil der Gefahr kalkulierbar, während Kampagnenenthüllungen zusätzliche, beim ersten Durchlauf unbekannte Unsicherheit erzeugen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "narrative_generation",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein spezialisiertes Einsatzteam bekämpft eine eskalierende globale Seuchenkrise, während sich Bedrohungen, Institutionen und die betroffene Welt dauerhaft verändern.",
+    "integration_level": "integrated",
+    "description": "Ausbrüche breiten sich räumlich über verbundene Städte aus, Heilmittel verlangen koordinierte Forschung und Rollen verkörpern unterschiedliche Fachkompetenzen. Die Legacy-Veränderungen übersetzen die fortschreitende Krise in neue Regeln, beschädigte Orte, veränderte Figuren und langfristige Konsequenzen.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "very_high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "analytical",
+      "collaborative",
+      "focused",
+      "dramatic",
+      "immersive",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Die Gruppe verfolgt Infektionsrisiken, prüft Kartenbestände, plant Übergaben und passt die gemeinsame Zugfolge an. Auch ohne eigene Aktion bleibt man meist in die Diskussion und die Bewertung neuer Karten eingebunden.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "anticipation",
+      "relief",
+      "accomplishment",
+      "camaraderie"
+    ],
+    "secondary": [
+      "surprise",
+      "anxiety",
+      "regret",
+      "hope",
+      "triumph",
+      "frustration",
+      "curiosity"
+    ],
+    "description": "Die Kampagne lebt von wachsendem Druck und gemeinsamer Verantwortung. Enthüllungen erzeugen Neugier und Überraschung, während knappe Siege starke Erleichterung und Niederlagen wegen ihrer möglichen Langzeitfolgen echtes Bedauern auslösen können."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Grundgefühl ist ernst und angespannt. Humor entsteht hauptsächlich aus Kommentaren der Gruppe, ironischen Reaktionen auf Katastrophen oder persönlichen Benennungen, nicht aus einem komödiantischen Regeldesign.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel; es gibt keine Angriffe, Konkurrenzwertung oder Verratsmechanik. Meinungsverschiedenheiten betreffen ausschließlich die beste gemeinsame Strategie.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen gemeinsamer Planung, der Ausführung einer kurzen Aktionsfolge und angespannten Kartenenthüllungen. Mit wachsender Erfahrung werden Standardentscheidungen flüssiger, während komplexe Krisenlagen und dauerhafte Konsequenzen längere Beratungen auslösen können.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist meist gering, weil alle an der Planung beteiligt sind und jeder Zug den gemeinsamen Zustand verändert. Sie kann steigen, wenn die Gruppe jede mögliche Zugfolge vollständig durchrechnet oder eine Person die Diskussion dominiert.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist zugänglich, doch Meisterschaft entsteht durch Kartenökonomie, Risikoeinschätzung, Rollenkoordination und das Erkennen effizienter Zugketten. Neue Kampagnenregeln verlangen fortlaufendes Umlernen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Rollen, Kartenbestände und erste Gefahren bewertet. Das Team versucht, eine effiziente Infrastruktur und Kartenverteilung aufzubauen, bevor die Infektionslage eskaliert.",
+    "midgame": "Mehrere Ziele und Krankheitsherde konkurrieren um Aufmerksamkeit. Epidemien verdichten bekannte Gefahrenzonen, während die Gruppe ihre geplanten Kartenübergaben gegen akute Rettungsaktionen abwägt.",
+    "endgame": "Der verbleibende Kartenstapel, drohende Ausbrüche und knappe Aktionsfenster erzeugen häufig ein enges Finale. Kampagnenfolgen geben selbst einem verlorenen Einsatz Bedeutung.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Innerhalb der Kampagne sorgen neue Inhalte, wechselnde Ziele, Rollenentwicklung und der individuelle Zustand der Welt für deutlich unterschiedliche Partien. Ein vollständiger Neustart verliert jedoch einen Teil des Überraschungseffekts, weil Enthüllungen und zentrale Wendungen bekannt sind; die stärkste Form der Wiederspielbarkeit liegt daher im fortlaufenden Kampagnenbogen."
+  },
+  "friction_points": [
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Gemeinsame, vollständig diskutierbare Entscheidungen",
+      "why_it_may_bother_some_players": "Eine durchsetzungsstarke oder erfahrene Person kann Zugfolgen vorgeben und anderen das Gefühl eigener Entscheidungen nehmen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen von Fehlentscheidungen",
+      "why_it_may_bother_some_players": "Wer irreversible Veränderungen oder langfristige Nachteile als belastend empfindet, kann Entscheidungen übervorsichtig angehen oder Niederlagen stärker frustrierend finden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Kartenreihenfolge kann Krisen stark verschärfen",
+      "why_it_may_bother_some_players": "Ungünstig gebündelte Infektionen oder Epidemien können einen guten Plan erheblich beschädigen, obwohl Risiken teilweise kalkulierbar sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele gemeinsam optimierbare Zugfolgen",
+      "why_it_may_bother_some_players": "Gruppen mit starkem Optimierungsdrang können jede Aktion ausführlich durchrechnen und dadurch den dramatischen Spielfluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "scripted_feeling",
+      "aspect": "Vorgegebene Kampagnenenthüllungen",
+      "why_it_may_bother_some_players": "Trotz individueller Veränderungen folgt die übergeordnete Handlung einem vorbereiteten Verlauf; wer vollständig offene Geschichten erwartet, kann dies als gelenkt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Kontinuität und gemeinsamer Entscheidungsstil",
+      "why_it_may_bother_some_players": "Das Erlebnis profitiert stark von einer verlässlichen Gruppe, die Verantwortung teilt und ähnliche Vorstellungen über Beratung, Risiko und irreversible Entscheidungen hat.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam effiziente Zugfolgen planen und Informationen offen teilen",
+      "kooperative Spiele mit hohem Zeit- und Krisendruck mögen",
+      "dauerhafte Konsequenzen als emotionalen und strategischen Reiz empfinden",
+      "zwischen langfristiger Kampagnenplanung und taktischer Improvisation wechseln möchten",
+      "Freude an schrittweisen Regelenthüllungen und mechanisch erzeugten Geschichten haben",
+      "auch Niederlagen als Teil einer fortlaufenden gemeinsamen Geschichte akzeptieren"
+    ],
+    "less_suitable_for_players_who": [
+      "irreversible Veränderungen am Spielzustand vermeiden möchten",
+      "kooperative Spiele mit vollständig offenen Informationen wegen möglicher Fremdsteuerung nicht mögen",
+      "Zufall bei langfristig wirksamen Entscheidungen als unfair empfinden",
+      "eine frei verzweigende statt teilweise geskriptete Kampagnengeschichte erwarten",
+      "ungern ausführlich über gemeinsame Zugfolgen diskutieren",
+      "ein Spiel vor allem für beliebig wechselnde Gruppen suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "thematic",
+      "story_generating",
+      "strategic",
+      "tactical",
+      "reactive",
+      "puzzle_like",
+      "high_agency",
+      "group_dependent",
+      "low_downtime",
+      "highly_variable",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "cooperative_crisis_management",
+      "campaign_cooperative_puzzle",
+      "legacy_story_game",
+      "shared_information_optimization",
+      "tactical_network_logistics"
+    ],
+    "primary_experience_family": "Kooperatives Legacy-Krisenmanagement",
+    "secondary_experience_families": [
+      "Gemeinsames Effizienzpuzzle",
+      "Kampagnen- und Entwicklungsspiel",
+      "Thematisches Netzwerk- und Logistikspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Pandemic Legacy: Season 1 ist ein kooperatives Krisenmanagementspiel, in dem ein Team über ein globales Städtenetz reist, Krankheiten behandelt, Karten austauscht, Heilmittel entwickelt und wechselnde Ziele erfüllt. Der Kernreiz liegt in der Verbindung aus knappem Aktionspuzzle und dauerhaften Kampagnenfolgen: Erfolge, Niederlagen und Entscheidungen verändern Regeln, Rollen und Spielplan. Die Interaktion ist sehr hoch, aber ausschließlich kooperativ; fast jeder Zug wird gemeinsam geplant. Infektions- und Epidemiekarten erzeugen kalkulierbare, jedoch spürbare Unsicherheit und erzwingen taktische Anpassung. Das Spiel fühlt sich angespannt, fokussiert und emotional an, besonders wenn irreversible Schäden drohen. Es passt zu Gruppen, die offene strategische Diskussionen, fortlaufende Geschichten und langfristige Konsequenzen mögen, kann aber bei dominanten Mitspielern, starkem Optimierungsdrang oder Abneigung gegen permanente Veränderungen Reibung erzeugen.",
+    "preference_match_signals": [
+      "mag intensive Kooperation",
+      "mag gemeinsames Optimieren",
+      "mag taktische Anpassung unter Druck",
+      "mag langfristige Kampagnenfolgen",
+      "mag emergente Geschichten",
+      "mag thematisch integrierte Systeme",
+      "mag offene strategische Diskussionen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine irreversiblen Entscheidungen",
+      "mag keine gruppenabhängigen Spiele",
+      "mag keinen Zufall mit langfristigen Folgen",
+      "möchte Züge unabhängig entscheiden",
+      "mag keine teilweise geskripteten Kampagnen",
+      "möchte Diskussionen über optimale Züge vermeiden"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "legacy",
+      "campaign",
+      "crisis_management",
+      "shared_information",
+      "action_efficiency",
+      "network_logistics",
+      "high_tension",
+      "permanent_consequences",
+      "tactical_adaptation",
+      "emergent_story",
+      "alpha_player_risk"
+    ],
+    "embedding_text": "Pandemic Legacy: Season 1 verbindet kooperatives Krisenmanagement mit einer dauerhaft veränderlichen Kampagne. Das Team bewegt spezialisierte Rollen durch ein globales Städtenetz, behandelt Krankheitsherde, tauscht Stadtkarten, entwickelt Heilmittel und erfüllt wechselnde Missionsziele. Im Zentrum stehen Aktionsökonomie, Kartenmanagement, Logistik und die gemeinsame Priorisierung konkurrierender Gefahren. Fast jede Entscheidung wird offen diskutiert, weil Positionen, Rollenfähigkeiten und Kartenbestände ineinandergreifen; dadurch ist die Interaktion sehr hoch und die Downtime meist gering. Langfristige Pläne für Kartenübergaben und Kampagnenentwicklung treffen auf taktische Krisen, die durch Infektionskarten, Epidemien und neue Regeln entstehen. Der Zufall beeinflusst die Lage deutlich, ist aber teilweise kalkulierbar und dient vor allem der Spannung, Anpassung und Erzeugung dramatischer Situationen. Dauerhafte Veränderungen an Städten, Figuren und Regeln verleihen Erfolgen und Fehlern emotionales Gewicht. Das Thema einer eskalierenden globalen Seuchenkrise ist eng mit Ausbreitung, Forschung, Rollen und bleibenden Schäden verbunden. Typische Emotionen sind Druck, Sorge, Überraschung, Erleichterung, Bedauern und gemeinsamer Triumph. Reibung entsteht durch irreversible Entscheidungen, mögliche Zufallsspitzen, ausführliches Durchrechnen und das Risiko, dass eine dominante Person die Gruppenplanung übernimmt. Besonders passend ist das Spiel für verlässliche Gruppen, die intensive Kooperation, effiziente Zugketten, taktische Anpassung und fortlaufende mechanische Geschichten mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte des Zufalls und das Analyseparalyse-Risiko variieren deutlich mit Gruppenerfahrung und Beratungsstil.",
+      "Der Überraschungs- und Wiederspielwert fällt nach Kenntnis der Kampagnenenthüllungen geringer aus als beim ersten Durchlauf."
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": 54,
+  "name": "Tikal",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1999,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 90,
+  "maxPlaytime": 90,
+  "complexity": 2.78,
+  "rating": 7.32,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 7,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Optimierung",
+    "mag offene Mehrheitenkämpfe",
+    "mag hohe Spielerinteraktion",
+    "mag flexible Aktionspunkte",
+    "mag langfristige Planung mit taktischer Anpassung",
+    "mag variable gemeinsame Spielpläne",
+    "mag hohe Entscheidungsfreiheit"
+  ],
+  "preference_mismatch_signals": [
+    "möchte wenig Downtime",
+    "mag keine Analyseparalyse",
+    "mag keine langfristig harten Fehler",
+    "möchte hohe Aufholchancen",
+    "sucht starke narrative Immersion",
+    "bevorzugt simultanes Spielen"
+  ],
+  "comparison_keywords": [
+    "action_points",
+    "spatial",
+    "majority_control",
+    "high_interaction",
+    "tile_placement",
+    "exploration",
+    "logistics",
+    "optimization",
+    "positional_conflict",
+    "tactical_adaptation",
+    "high_agency",
+    "analysis_paralysis"
+  ],
+  "short_profile": {
+    "elevator_description": "Man erkundet schrittweise einen Dschungel, legt neue Landschaften aus und verteilt Aktionspunkte auf Bewegung, Ausgrabungen, Schatzsuche und Lagerbau. Der Kernreiz liegt darin, Expeditionen effizient zu positionieren und bei den wiederkehrenden Wertungen Mehrheiten an Tempeln zu sichern. Das Spiel wirkt strategisch, räumlich und konkurrenzbetont, kann durch offene Aktionsmöglichkeiten aber auch grübellastig werden.",
+    "core_hook": "Ein frei einteilbares Aktionspunkte-Budget verbindet Dschungelerkundung, Logistik und wechselnde Tempelmehrheiten zu einem offenen räumlichen Konkurrenzkampf.",
+    "player_mindset": "Wie nutze ich meine begrenzten Aktionspunkte so, dass ich jetzt Mehrheiten sichere, meine Wege für spätere Züge verbessere und den anderen keine günstigen Vorlagen liefere?"
+  },
+  "compact_summary": "Tikal verbindet einen während der Partie entstehenden Dschungelplan mit einem frei verteilbaren Aktionspunkte-System. Spieler platzieren Landschaften, bewegen Expeditionen, graben Tempel aus, bergen Schätze und bauen Lager, um bei wiederkehrenden Wertungen Tempelmehrheiten zu kontrollieren. Die Interaktion ist hoch, aber überwiegend positional: Gegner werden nicht zerstört, können jedoch Mehrheiten kippen, Ressourcen wegnehmen und Wege ungünstig gestalten. Langfristige Infrastruktur und Figurenverteilung treffen auf taktische Anpassung an neue Plättchen und gegnerische Vorstöße. Zufall beeinflusst die verfügbaren Gelegenheiten, während die offene Lage und flexible Aktionen ein starkes Kontrollgefühl erhalten. Das Spiel passt besonders zu Spielern, die räumliche Optimierung, knappe Mehrheiten und anspruchsvolle Zugplanung mögen; lange Denkphasen, merkliche Downtime und schwer korrigierbare Fehler können stören.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Logistik und Wegkosten optimieren",
+      "offene Mehrheitenkämpfe ohne direkte Zerstörung mögen",
+      "Freude an frei kombinierbaren Aktionspunkten und effizienten Zugfolgen haben",
+      "langfristige Infrastruktur mit taktischer Anpassung verbinden möchten",
+      "gegnerische Positionen aufmerksam beobachten und auf knappe Mehrheiten reagieren",
+      "einen variabel entstehenden gemeinsamen Spielplan schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "während fremder Züge möglichst wenig warten möchten",
+      "bei vielen offenen Zugoptionen schnell unter Entscheidungsdruck geraten",
+      "verlorene Mehrheiten oder langfristig teure Fehler stark frustrierend finden",
+      "ein stark erzählerisches oder emotional immersives Expeditionserlebnis erwarten",
+      "vorwiegend simultanes oder kommunikatives Spielen bevorzugen",
+      "hohe Aufholchancen bis zum Schluss wünschen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr offenes Aktionspunkte-Budget",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Viele kombinierbare Aktionen und räumliche Folgewirkungen laden dazu ein, zahlreiche Zugvarianten vollständig durchzurechnen."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange, vollständig sequenzielle Einzelzüge",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wenn andere lange optimieren und anschließend viele Einzelschritte ausführen, bleibt trotz relevanter Beobachtung wenig aktive Beteiligung."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen ineffizienter Positionierung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Schlecht platzierte Lager, teure Bewegungen oder verlorene Tempelinvestitionen können über mehrere Wertungen nachwirken und sind nur schwer zu korrigieren."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmöglichkeiten nach strukturellem Rückstand",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer bei Infrastruktur und Figurenpositionen zurückliegt, muss oft mehr Aktionspunkte investieren, um dieselben Mehrheiten anzugreifen."
+    },
+    {
+      "type": "other",
+      "aspect": "Zufällige Plättchenreihenfolge bei hoher strategischer Investition",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Neue Landschaften können unterschiedlich gut zur eigenen Position passen, was Spieler mit starkem Wunsch nach vollständig symmetrischer Planbarkeit stören kann."
+    }
+  ]
+}

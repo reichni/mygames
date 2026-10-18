@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Flip 7",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In jeder Runde lässt man sich nacheinander Zahlenkarten geben und entscheidet immer wieder, ob man aufhört oder eine weitere Karte riskiert. Eine doppelte Zahl beendet die eigene Runde ohne Punkte, während sieben verschiedene Zahlen einen sofortigen Bonus bringen. Das Spiel lebt von kurzen Risikoentscheidungen, offen sichtbaren Wahrscheinlichkeiten und gemeinsam erlebten Glücks- und Pechmomenten.",
+    "core_hook": "Je höher eine Zahl ist, desto häufiger kommt sie im Stapel vor, sodass wertvolle Karten zugleich das Risiko eines folgenschweren Doppels erhöhen.",
+    "player_mindset": "Wie wahrscheinlich ist jetzt ein Doppel, und rechtfertigen mein aktueller Punktestand, die sichtbaren Karten und die Lage der anderen einen weiteren Zug?",
+    "one_paragraph_summary": "Flip 7 ist ein zugängliches Push-your-Luck-Kartenspiel, bei dem jede Person eine offene Auslage verschiedener Zahlen aufbaut. Nach jeder sicheren Karte steht erneut die Wahl zwischen Aussteigen und Weitermachen; erscheint eine bereits ausliegende Zahl, verfallen normalerweise alle Punkte der Runde. Aktions- und Modifikatorenkarten sorgen für Rettungen, zusätzliche Punkte und gelegentliche Eingriffe in fremde Entscheidungen. Der Reiz liegt weniger in langfristiger Strategie als in schneller Wahrscheinlichkeitsabschätzung, Risikobereitschaft und der Spannung beim Aufdecken der nächsten Karte."
+  },
+  "core_experience": {
+    "what_you_do": "Man sammelt offen ausgeteilte Zahlenkarten, addiert deren Werte und entscheidet nach sicheren Treffern, ob man die Runde beendet oder weiterzieht. Doppelte Zahlen lassen den ungesicherten Rundenertrag platzen; Modifikatoren verändern die Wertung, während Aktionskarten Personen schützen, stoppen oder zu weiteren Karten zwingen können. Wer sieben verschiedene Zahlen erreicht, beendet die Runde mit einem Bonus.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Immer noch eine Karte",
+        "explanation": "Jede neue Karte kann den Rundenertrag erhöhen oder ihn durch ein Doppel vollständig vernichten. Die Entscheidung wiederholt sich in kleinen, spannenden Schritten."
+      },
+      {
+        "type": "probability_management",
+        "label": "Intuitiv lesbares Risiko",
+        "explanation": "Die Häufigkeit einer Zahlenkarte entspricht ihrem Wert. Eigene und fremde offene Karten liefern deshalb konkrete Hinweise darauf, welche Doppel noch im Stapel drohen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsam erlebte Enthüllungen",
+        "explanation": "Das Aufdecken wird am ganzen Tisch verfolgt; riskante Erfolge, spektakuläres Scheitern und gegenseitiges Anstacheln erzeugen einen grossen Teil der Unterhaltung."
+      },
+      {
+        "type": "risk_management",
+        "label": "Risiko im Rennkontext",
+        "explanation": "Ob man einen soliden Ertrag sichert oder aggressiv weiterspielt, hängt auch von Punkteständen und den noch aktiven Mitspielern ab."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kartenverteilung ist unmittelbar verständlich: Von der Zahl 1 gibt es eine Karte, von der 12 zwölf Karten, wodurch hohe Werte zugleich lukrativ und gefährlich sind.",
+      "Sieben verschiedene Zahlen bilden ein klares, seltenes Rundenziel, das besonders lange Risikoketten mit einem Bonus belohnt.",
+      "Alle Auslagen sind offen, sodass das Risiko nicht nur gefühlt, sondern anhand bereits erschienener Karten grob eingeschätzt werden kann.",
+      "Aktionskarten durchbrechen das reine Solitär-Push-your-Luck, indem sie Schutz gewähren oder beeinflussen, wer stoppen beziehungsweise weiterziehen muss.",
+      "Die Entscheidungen bleiben meist sehr kurz, während die Kartenenthüllung regelmässig starke Tischreaktionen auslöst."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 9,
+    "luck_influence": 9,
+    "communication": 4,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 0,
+    "narrative_emergence": 4,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die zentrale Risikoentscheidung betrifft zunächst die eigene Auslage, doch offene Karten verändern die Wahrscheinlichkeiten für alle. Aktionskarten können zudem andere Personen stoppen, schützen oder zum Ziehen zwingen. Die Interaktion ist spürbar, aber nicht so dauerhaft oder kontrollierbar wie in einem Konfliktspiel.",
+    "tension": "Mit jeder zusätzlichen Zahl wächst sowohl der mögliche Ertrag als auch die Fallhöhe. Das langsame Aufdecken der nächsten Karte und die Aussicht auf ein Doppel erzeugen wiederkehrende Spannungsspitzen.",
+    "confrontation": "Einige Aktionskarten erlauben gezielte Eingriffe, doch direkte Angriffe sind selten und kurzlebig. Meist konkurriert man über Punktestände und unterschiedliche Risikobereitschaft.",
+    "planning_vs_reacting": "Langfristige Pläne spielen kaum eine Rolle. Man reagiert auf die eigene Auslage, bereits sichtbare Karten, Aktionskarten und den aktuellen Rennstand; die wichtigste Fähigkeit ist das laufende Neubewerten des Risikos.",
+    "uncertainty_and_luck": "Der Kartenstapel bestimmt stark, ob ein Risiko belohnt oder bestraft wird. Die bekannte Kartenverteilung und alle offenen Auslagen ermöglichen zwar informierte Entscheidungen, verhindern aber keine heftigen Glücks- und Pechserien.",
+    "communication": "Regelnotwendige Kommunikation ist gering. Zur typischen Partie gehören jedoch Anfeuern, Warnungen, Kommentare zu riskanten Entscheidungen und gemeinsame Reaktionen auf Enthüllungen.",
+    "downtime_and_parallel_play": "Die einzelnen Entscheidungen und Kartenenthüllungen sind kurz und für alle relevant. Ausgeschiedene oder früh ausgestiegene Personen können bis zum Rundenende nicht mehr handeln, verfolgen aber meist weiterhin die riskanten Auslagen der anderen.",
+    "humor": "Komik entsteht vor allem durch Selbstüberschätzung, unmittelbar folgende Doppel, unwahrscheinliche Rettungen und Schadenfreude. Sie hängt deutlich davon ab, ob die Gruppe solche Momente hörbar mitträgt.",
+    "emotional_intensity": "Die Regeln erzeugen schnelle Wechsel zwischen Hoffnung, Erleichterung, Triumph und Frustration. Einzelne Rückschläge sind deutlich spürbar, werden aber durch die kurzen Runden relativiert.",
+    "theme": "Das Spiel ist weitgehend abstrakt und besitzt keine nennenswerte thematische Rollen- oder Weltsimulation. Zahlen, Wahrscheinlichkeiten und Risikosteigerung sind das Erlebnis.",
+    "player_agency": "Die Entscheidung, wann man aussteigt, ist bedeutsam und wiederholt sich häufig. Der hohe Zufallseinfluss begrenzt jedoch, wie zuverlässig gute Entscheidungen in Punkte umgesetzt werden.",
+    "mistakes_and_recovery": "Zu gieriges Weiterspielen kann einen hohen Rundenertrag vernichten, ist aber oft nur im Nachhinein eindeutig falsch. Da spätere Runden grosse Punktgewinne erlauben, bleiben Aufholchancen meist erhalten."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "take_that",
+      "information_exchange"
+    ],
+    "description": "Die offenen Auslagen bilden einen gemeinsamen Informationsraum: Jede gezogene Zahl verändert die grobe Risikoeinschätzung für alle. Der Punktestand beeinflusst, wie aggressiv man spielen sollte, und einzelne Aktionskarten greifen direkt in fremde Runden ein. Dennoch trifft jede Person die meisten Entscheidungen für die eigene Auslage, sodass die Interaktion eher situativ als permanent ist.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "timing",
+      "threat_assessment"
+    ],
+    "description": "Die häufigste Entscheidung ist binär: Punkte sichern oder eine weitere Karte nehmen. Ihre Qualität hängt von der Zahl bereits gesammelter Karten, den konkreten Doppelrisiken, sichtbaren Karten, Schutzmöglichkeiten und dem Rennstand ab. Aktionskarten fügen gelegentlich die Wahl eines Ziels hinzu.",
+    "interesting_dilemmas": "Ein hoher Zwischenstand lädt zum Sichern ein, kann aber im Vergleich zu führenden Personen unzureichend sein. Wer bereits viele verschiedene Zahlen besitzt, steht zudem zwischen wachsendem Doppelrisiko und der verlockenden Chance, sieben unterschiedliche Zahlen zu vollenden.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Unnötig aggressives Ziehen kann eine ganze Runde kosten, während zu vorsichtiges Aussteigen langfristig zu wenig Punkte liefert. Wegen des starken Zufalls lässt sich eine schlechte Entscheidung jedoch nicht allein am aufgedeckten Ergebnis erkennen.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge des gemeinsamen Kartenstapels ist unbekannt, während offene Auslagen einen Teil seiner Zusammensetzung sichtbar machen. Man kennt die grundsätzliche Häufigkeit jeder Zahl, kann aber weder den nächsten Treffer noch das Auftauchen von Aktions- und Modifikatorenkarten zuverlässig vorhersagen.",
+    "luck_function": [
+      "calculated_risk",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abstraktes Kartenziehen und Risikosteigern mit Zahlen",
+    "integration_level": "decorative",
+    "description": "Es gibt keine ausgeprägte erzählerische Prämisse oder Rolle. Die Gestaltung unterstützt die Lesbarkeit, doch das Erlebnis entsteht vollständig aus Zahlenverteilung, Kartenenthüllung und Push-your-Luck.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "humorous",
+      "energetic",
+      "competitive",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Zahlen erscheinen, aktualisiert grob die Risiken und reagiert auf die Entscheidung anderer, weiterzumachen oder auszusteigen. Auch nach dem eigenen Ausstieg bleiben spektakuläre Risikoketten und mögliche Doppel leicht zu verfolgen.",
+    "communication_style": [
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "excitement",
+      "relief",
+      "frustration"
+    ],
+    "secondary": [
+      "greed",
+      "hope",
+      "surprise",
+      "triumph",
+      "schadenfreude",
+      "laughter",
+      "regret"
+    ],
+    "description": "Das Spiel reizt bewusst den Konflikt zwischen vernünftigem Sichern und gierigem Weitermachen aus. Sichere Karten bringen Erleichterung, ein Doppel erzeugt abrupten Frust, und eine lange erfolgreiche Serie kann am ganzen Tisch Begeisterung oder Schadenfreude auslösen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht selten aus Text oder Thema, sondern aus dem Timing der Karten: Jemand kündigt selbstbewusst einen weiteren Zug an und scheidet sofort aus, oder überlebt entgegen allen Erwartungen. Eine expressive Gruppe verstärkt diese Momente erheblich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "take_that"
+    ],
+    "description": "Der Hauptkonflikt ist das Punkterennen. Bestimmte Aktionskarten können gezielt gegen andere eingesetzt werden, doch ihre Wirkung ist punktuell und das Spiel bleibt primär ein Wettstreit gegen das eigene Doppelrisiko.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen Folgen aus Kartenenthüllung und kurzen Stopp-oder-Weiter-Entscheidungen. Spannung baut sich innerhalb jeder Runde neu auf, fällt beim Ausstieg oder Doppel abrupt ab und beginnt mit der nächsten Runde erneut.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Aktive Entscheidungen dauern meist nur Sekunden. Wer früh aussteigt oder durch ein Doppel ausscheidet, wartet formal bis zum Rundenende, bleibt wegen der offenen Risiken und schnellen Enthüllungen aber häufig als Zuschauer beteiligt.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidung ist sofort verständlich; bessere Einschätzung entsteht durch Aufmerksamkeit für Kartenhäufigkeiten, sichtbare Auslagen und die Frage, wann der Rennstand zusätzliches Risiko verlangt. Meisterschaft bleibt gegenüber der Varianz begrenzt.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn einer Runde sind die Einsätze niedrig, und frühe verschiedene Zahlen werden meist ohne langes Zögern angenommen.",
+    "midgame": "Mit wachsender Auslage werden Doppel wahrscheinlicher und die Entscheidung zum Ausstieg relevanter. Aktions- und Modifikatorenkarten können die Risikolage plötzlich verändern.",
+    "endgame": "Nahe sieben verschiedenen Zahlen oder bei einem hohen Rundenertrag wird jede Enthüllung zum Höhepunkt. Auf Partieebene zwingt die Nähe zum Zielwert zurückliegende Personen häufig zu aggressiverem Spiel.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "low",
+    "group_variability": "high",
+    "description": "Der Kartenbestand und die Kernentscheidung bleiben konstant, doch Reihenfolge, Risikoketten, Aktionskarten und unterschiedliche Risikobereitschaft erzeugen wechselnde Rundenverläufe. Die strategische Bandbreite ist begrenzt; langfristig trägt vor allem die soziale Spannung des gemeinsamen Aufdeckens."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Sehr hoher Einfluss der Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Informierte Risikoentscheidungen können durch frühe Doppel bestraft werden, während riskantes Spiel mit grossen Punktgewinnen belohnt wird. Wer Ergebnisse eng an strategische Leistung koppeln möchte, kann dies als beliebig empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Kontrolle jenseits von Ziehen oder Aussteigen",
+      "why_it_may_bother_some_players": "Die zentrale Entscheidung ist klar, aber der Ausgang bleibt stark vom nächsten Kartenzug abhängig. Es gibt nur wenige Möglichkeiten, einen schlechten Verlauf aktiv umzulenken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrende Stopp-oder-Weiter-Struktur",
+      "why_it_may_bother_some_players": "Wer vielfältige Aktionsoptionen oder langfristige Entwicklung erwartet, kann die wiederholte binäre Entscheidung trotz wechselnder Risikolage als dünn empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Unterhaltung durch gemeinsame Reaktionen",
+      "why_it_may_bother_some_players": "In einer stillen, rein ergebnisorientierten Gruppe verliert das Spiel einen Teil seiner Spannung und Komik, weil viele Höhepunkte von Anfeuern und Schadenfreude leben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Frühes Ausscheiden innerhalb einer Runde",
+      "why_it_may_bother_some_players": "Nach einem frühen Doppel oder freiwilligen Ausstieg trifft man bis zur nächsten Runde keine Entscheidungen mehr. Meist bleibt diese Wartezeit kurz und als Zuschauer unterhaltsam.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck mit klaren, häufigen Risikoentscheidungen mögen",
+      "starken Zufall akzeptieren, solange Wahrscheinlichkeiten teilweise lesbar sind",
+      "gerne gemeinsam auf Kartenenthüllungen reagieren und andere zum Weitermachen anstacheln",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "dramatische Glücks- und Pechmomente unterhaltsam finden",
+      "ein leicht zugängliches Wettspiel mit wenig Wartezeit suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "Ergebnisse hauptsächlich durch langfristige Strategie und kontrollierbare Entscheidungen bestimmen möchten",
+      "starke Glücksschwankungen als unfair empfinden",
+      "eine grosse Auswahl unterschiedlicher Aktionen erwarten",
+      "wiederholte Stopp-oder-Weiter-Entscheidungen schnell monoton finden",
+      "nach dem eigenen Ausscheiden ungern eine laufende Runde nur beobachten",
+      "ein ausgeprägtes Thema oder erzählerisches Rollengefühl suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "tactical",
+      "social",
+      "tense",
+      "funny",
+      "swingy",
+      "reactive",
+      "low_downtime",
+      "race_like",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "social_push_your_luck",
+      "probability_driven_card_game",
+      "fast_tactical_race",
+      "shared_reveal_game"
+    ],
+    "primary_experience_family": "Push-your-Luck-Kartenspiel",
+    "secondary_experience_families": [
+      "Soziales Risikospiel",
+      "Taktisches Punkterennen",
+      "Wahrscheinlichkeitsbasiertes Familienspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Flip 7 ist ein schnelles Push-your-Luck-Kartenspiel, in dem man verschiedene offene Zahlen sammelt und nach jeder sicheren Karte zwischen Aussteigen und Weiterziehen wählt. Eine doppelte Zahl vernichtet normalerweise den Rundenertrag; sieben verschiedene Zahlen bringen einen Bonus. Weil eine Zahl so oft im Stapel vorkommt, wie ihr Wert angibt, sind hohe Karten zugleich punkteträchtig und riskant. Offene Auslagen erlauben grobe Wahrscheinlichkeitsabschätzung, doch die Kartenreihenfolge bestimmt den Ausgang stark. Aktionskarten schaffen gelegentliche direkte Eingriffe, während der Hauptreiz aus Spannung, Schadenfreude und gemeinsam verfolgten Enthüllungen entsteht. Es passt besonders zu Gruppen, die kurze Entscheidungen, hohe Varianz und dramatische Glücksmomente mögen, weniger zu Spielern, die langfristige Planung oder starke Ergebniskontrolle suchen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag schnelle taktische Entscheidungen",
+      "akzeptiert starken Zufall",
+      "mag gemeinsam erlebte Kartenenthüllungen",
+      "mag intuitive Wahrscheinlichkeitsabschätzung",
+      "mag dramatische Glücks- und Pechmomente",
+      "bevorzugt wenig Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte hohe strategische Kontrolle",
+      "sucht langfristige Planung",
+      "möchte viele unterschiedliche Aktionsoptionen",
+      "mag keine wiederholten Stopp-oder-Weiter-Entscheidungen",
+      "sucht starke thematische Einbettung"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "card_draw",
+      "probability",
+      "high_uncertainty",
+      "swingy",
+      "social",
+      "fast_turns",
+      "low_downtime",
+      "tactical",
+      "shared_reveal",
+      "light_take_that",
+      "abstract"
+    ],
+    "embedding_text": "Flip 7 ist ein abstraktes Push-your-Luck-Kartenspiel mit offenen Auslagen und einer wiederkehrenden Entscheidung zwischen Sichern und Weiterziehen. Man sammelt verschiedene Zahlen und addiert ihre Werte; erscheint eine bereits vorhandene Zahl, verliert man normalerweise den gesamten Rundenertrag. Sieben unterschiedliche Zahlen beenden die Runde mit einem Bonus. Die besondere Kartenverteilung macht das Risiko intuitiv lesbar: Eine Zahl kommt so oft vor, wie ihr Wert angibt, weshalb hohe Karten viele Punkte bringen, aber spätere Doppel wahrscheinlicher machen. Sichtbare Karten in allen Auslagen liefern zusätzliche Wahrscheinlichkeitsinformationen. Trotzdem bleibt der Glückseinfluss sehr hoch, und vernünftige Entscheidungen können scheitern, während riskantes Spiel spektakulär belohnt wird. Langfristige Planung ist kaum relevant; entscheidend sind taktische Risikobewertung, Timing und die Frage, ob der aktuelle Rennstand aggressiveres Spiel verlangt. Aktionskarten können Schutz bieten oder andere Personen stoppen beziehungsweise zum Ziehen zwingen, erzeugen aber nur leichte direkte Konfrontation. Die Partie fühlt sich schnell, gespannt, sozial und oft humorvoll an. Zwischen den eigenen Entscheidungen verfolgt man fremde Enthüllungen, aktualisiert Risiken und reagiert auf Glück, Pech und Selbstüberschätzung. Typische Emotionen sind Vorfreude, Erleichterung, Gier, Triumph, Frust und Schadenfreude. Reibung entsteht durch starke Glücksschwankungen, begrenzte Kontrolle und die wiederholte binäre Kernentscheidung. Das Spiel passt zu Gruppen, die kurze Züge, gemeinsames Mitfiebern und dramatische Zufallsmomente mögen, nicht zu Spielern, die strategische Tiefe, thematische Immersion oder verlässlich leistungsabhängige Ergebnisse suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene soziale Dynamik und Komik hängen deutlich von der Ausdrucksstärke der jeweiligen Gruppe ab.",
+      "Die Häufigkeit gezielter Aktionskarteneffekte kann je nach Kartenverlauf schwanken."
+    ]
+  }
+}

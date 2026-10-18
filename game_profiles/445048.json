@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "SETI: Raumfahrtorganisationen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt SETI: Auf der Suche nach außerirdischem Leben um asymmetrische Raumfahrtorganisationen sowie zusätzliche Karten und außerirdische Spezies. Man verfolgt weiterhin Missionen im Sonnensystem, beobachtet ferne Sterne und verarbeitet Daten, beginnt nun aber mit organisationsspezifischen Fähigkeiten und Anreizen. Dadurch werden strategische Identität, Kombinationsmöglichkeiten und Partienvielfalt stärker, ohne den grundsätzlich taktischen Karten- und Ressourcenfluss des Grundspiels zu ersetzen.",
+    "core_hook": "Individuelle Raumfahrtorganisationen geben den Spielern von Beginn an unterschiedliche Werkzeuge und Prioritäten, während neue Spezies erst im Verlauf der Partie ihre besonderen Regeln offenbaren.",
+    "player_mindset": "Wie nutze ich die Stärke meiner Organisation, ohne mich von wechselnden Karten, knappen Ressourcen, der gemeinsamen Auslage und den entdeckten Spezies auf einen zu starren Plan festlegen zu lassen?",
+    "one_paragraph_summary": "SETI: Raumfahrtorganisationen erweitert das wissenschaftlich geprägte Eurogame des Grundspiels vor allem in die Breite. Asymmetrische Organisationen schaffen unterschiedliche Ausgangslagen und lenken den Blick auf bestimmte Aktionen oder Synergien; neue Karten und Spezies erhöhen zugleich die taktische und systemische Varianz. Die Interaktion bleibt überwiegend indirekt: Man konkurriert um günstige Gelegenheiten, Positionen, Ziele und Timing, statt einander direkt anzugreifen. Das Ergebnis ist ein stärker personalisiertes, kombinationsreiches Spielerlebnis, das gute Planung belohnt, aber wegen Kartenfluss, Mitspieleraktionen und erst später bekannten Spezies weiterhin Anpassungsfähigkeit verlangt."
+  },
+  "core_experience": {
+    "what_you_do": "Auf Basis des Grundspiels verwaltet man Karten, Energie, Credits, Sonden und Daten, um Missionen zu starten, Planeten zu erkunden, Sterne zu beobachten, Technologien zu entwickeln und Spuren außerirdischen Lebens zu untersuchen. Die Erweiterung legt darüber eine asymmetrische Organisationsidentität: Spezifische Fähigkeiten und Anreize verändern, welche Aktionsketten besonders attraktiv sind. Zusätzliche Karten und Spezies erweitern die verfügbaren Kombinationen und verändern die Regeln und Wertigkeiten einer Partie.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Organisationen mit eigener strategischer Identität",
+        "explanation": "Unterschiedliche Fähigkeiten und Ausgangsvorteile geben den Spielern von Beginn an eigene Schwerpunkte, ohne sie vollständig auf einen einzigen Weg festzulegen."
+      },
+      {
+        "type": "combo_building",
+        "label": "Neue Synergien im Kartensystem",
+        "explanation": "Zusätzliche Karten und Organisationsfähigkeiten erweitern die Möglichkeiten, Aktionen, Rabatte, Einkommen und Folgeeffekte effizient miteinander zu verknüpfen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an neue Spezies und Gelegenheiten",
+        "explanation": "Die tatsächlich auftauchenden außerirdischen Spezies und der wechselnde Kartenfluss verändern während der Partie, welche Pläne und Investitionen besonders lohnend sind."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Langfristige Nutzung asymmetrischer Stärken",
+        "explanation": "Die eigene Organisation lädt dazu ein, früh eine Richtung zu wählen und ihre Vorteile über mehrere Runden hinweg in Punkte und Aktionsökonomie umzusetzen."
+      },
+      {
+        "type": "optimization",
+        "label": "Verdichtete Aktions- und Ressourcenökonomie",
+        "explanation": "Der Reiz bleibt, aus begrenzten Karten und Ressourcen möglichst viele miteinander verzahnte Fortschritte herauszuholen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert nicht nur den verfügbaren Inhalt, sondern gibt jedem Spieler eine dauerhafte, asymmetrische Identität mit eigenen Effizienzhebeln.",
+      "Neue außerirdische Spezies werden wie im Grundspiel erst durch gemeinsame Fortschritte relevant und können die Prioritäten einer laufenden Partie deutlich verschieben.",
+      "Die zusätzlichen Karten erhöhen die Kombinationsbreite eines Systems, in dem jede Karte zugleich Aktion, Ressource oder Einkommen darstellen kann.",
+      "Asymmetrie und verdeckt entstehende Spezies erzeugen einen produktiven Gegensatz zwischen frühem strategischem Fokus und später taktischer Kurskorrektur.",
+      "Die Erweiterung vertieft vor allem Varianz und Spezialisierung; direkte Konfrontation oder soziale Verhandlung werden nicht zum neuen Schwerpunkt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 8,
+    "narrative_emergence": 5,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere Spieler beeinflussen die Verfügbarkeit und Attraktivität gemeinsamer Ziele, Positionen, Technologien, Karten und Entdeckungsfortschritte. Die Organisationen verstärken unterschiedliche Interessen, doch die Interaktion bleibt meist Konkurrenz und Timing statt direkter Eingriff in fremde Systeme.",
+    "tension": "Knappes Aktions- und Ressourcenmanagement, Rennen um Gelegenheiten sowie die Frage, wann neue Spezies aufgedeckt werden, erzeugen fortlaufenden Druck. Die asymmetrischen Fähigkeiten erhöhen zusätzlich den Anspruch, den eigenen Vorteil rechtzeitig auszuschöpfen.",
+    "confrontation": "Konflikt entsteht vor allem durch Konkurrenz um gemeinsame Räume und Vorteile. Die Erweiterung macht die Spielerprofile unterschiedlicher, führt aber nicht zu ausgeprägten Angriffen oder zerstörerischem Take-that.",
+    "planning_vs_reacting": "Die Organisation bietet einen langfristigen strategischen Rahmen, während Kartenangebot, Mitspielerzüge und neu enthüllte Spezies regelmäßige Anpassungen verlangen. Erfolgreiches Spiel verbindet Spezialisierung mit der Bereitschaft, ineffiziente Lieblingspläne aufzugeben.",
+    "uncertainty_and_luck": "Kartenziehen, variable Auslagen, unterschiedliche Organisationen und die Auswahl beziehungsweise Reihenfolge der Spezies sorgen für Unsicherheit. Zufall bestimmt die Optionen, doch flexible Kartennutzung und mehrere Aktionswege erhalten ein hohes Maß an Kontrolle.",
+    "communication": "Verbaler Austausch ist für die Mechanik kaum erforderlich. Gespräche drehen sich eher um Beobachtungen, Entdeckungen und die ungewöhnlichen Fähigkeiten der Organisationen als um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Eigene Möglichkeiten lassen sich teilweise während fremder Züge prüfen, doch Veränderungen an gemeinsamen Bereichen und komplexe Aktionsketten verlangen Aufmerksamkeit. Bei gründlichen Optimierern können Organisations- und Kartenkombinationen die Zugdauer merklich erhöhen.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik; gelegentliche amüsante Momente entstehen eher aus überraschenden Kombinationen oder Tischgesprächen.",
+    "emotional_intensity": "Die Emotionen sind überwiegend analytisch: Vorfreude auf eine Kombination, Druck bei knappen Ressourcen und Befriedigung durch effiziente Aktionsketten. Die Entdeckung neuer Spezies kann deutliche Höhepunkte setzen, ohne das Spiel dramatisch-chaotisch zu machen.",
+    "theme": "Organisationen mit unterschiedlichen Forschungsprofilen passen nachvollziehbar zur Konkurrenz verschiedener Raumfahrtprogramme. Missionen, Beobachtung, Datenverarbeitung und außerirdische Entdeckungen bleiben mechanisch eng mit dem wissenschaftlichen Thema verbunden.",
+    "player_agency": "Die eigene Organisation lenkt, aber diktiert nicht vollständig. Mehrfach nutzbare Karten, verschiedene Forschungswege und zahlreiche Timingentscheidungen geben Spielern viel Einfluss darauf, wie sie auf wechselnde Bedingungen reagieren.",
+    "mistakes_and_recovery": "Frühe Fehlinvestitionen oder eine zu enge Ausrichtung auf die Organisationsfähigkeit können über mehrere Runden nachwirken. Taktische Kartenverwendung erlaubt Korrekturen, doch verlorenes Tempo und verpasste Wertungsfenster sind häufig nur begrenzt aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Erweiterung bewahrt die indirekte, aber relevante Interaktion des Grundspiels. Spieler beobachten, welche Ziele, Technologien, Orbitalpositionen und Entdeckungsfortschritte andere verfolgen, und müssen ihr Timing daran anpassen. Unterschiedliche Organisationen machen Absichten teilweise lesbarer und können Konkurrenz auf bestimmten Teilgebieten verschärfen. Direkte Angriffe bleiben selten.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "resource_management",
+      "combo_building",
+      "timing",
+      "hand_management",
+      "action_efficiency",
+      "prioritization",
+      "opportunism"
+    ],
+    "description": "Die zentrale Entscheidungsebene verbindet die Mehrfachnutzung von Karten mit knappen Ressourcen und asymmetrischen Organisationsfähigkeiten. Man entscheidet, ob eine Karte für ihren Effekt, als Ressource oder für späteres Einkommen wertvoller ist, welche Forschungsroute zum eigenen Profil passt und wann man von der geplanten Spezialisierung abweichen sollte.",
+    "interesting_dilemmas": "Besonders reizvoll ist der Konflikt zwischen dem Ausschöpfen der eigenen Organisationsstärke und dem Nutzen kurzfristig besserer Gelegenheiten. Hinzu kommen Entscheidungen darüber, ob man Ressourcen für eine große Aktionskette spart, früh ein umkämpftes Ziel sichert oder auf die Regeln noch nicht enthüllter Spezies vorbereitet bleibt.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlecht getimte Ausgaben, unpassende Kartenverwendung oder übermäßige Spezialisierung können Einkommen, Tempo und spätere Kombinationsmöglichkeiten dauerhaft schwächen. Einzelne taktische Fehler sind korrigierbar, strukturelle Fehlentscheidungen deutlich weniger.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die eigene Organisation ist ein bekannter strategischer Anker, während Kartenfluss, gemeinsame Angebote, gegnerische Prioritäten und die in einer Partie auftretenden Spezies den konkreten Weg verändern. Ein Teil der Unsicherheit wird erst im Verlauf aufgelöst, sodass frühe Planung bewusst Spielraum lassen sollte.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "strategic_disruption"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Konkurrierende Raumfahrtorganisationen erforschen das Sonnensystem, beobachten den Weltraum und suchen nach außerirdischem Leben.",
+    "integration_level": "integrated",
+    "description": "Die asymmetrischen Organisationen übersetzen unterschiedliche institutionelle Schwerpunkte in spielmechanische Vorteile und Prioritäten. Zusammen mit Missionen, Sonden, Beobachtung, Datenanalyse und den eigenständig funktionierenden Spezies entsteht ein Forschungswettlauf, dessen Entscheidungen meist thematisch nachvollziehbar bleiben.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "methodical",
+      "opportunistic",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Man verfolgt Veränderungen an gemeinsamen Bereichen, prüft, ob andere ein Ziel oder eine Position vorwegnehmen, und plant mögliche Kartenketten. Da fremde Aktionen die eigenen Prioritäten verschieben können, ist Beobachtung sinnvoll; bei langen Kombinationszügen bleibt dennoch zeitweise passives Warten.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "curiosity",
+      "surprise",
+      "regret",
+      "frustration"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn Organisationsfähigkeit, Karten und Forschungsfortschritt zu einer effizienten Kette zusammenfinden. Druck und Bedauern folgen aus knappen Ressourcen oder verpassten Gelegenheiten; neue Spezies bringen Neugier und gelegentliche Überraschungen in das ansonsten kontrollierte Optimierungsspiel."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens beiläufig durch Kommentare zu Forschungsprogrammen, ungewöhnliche Kombinationen oder überraschende Entwicklungen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich als Wettbewerb um begrenzte Gelegenheiten und als Tempodruck. Die asymmetrischen Organisationen können bestimmte Rennen verschärfen, weil einzelne Spieler aus bestimmten Bereichen überdurchschnittlichen Nutzen ziehen. Fremde Aufbauten werden jedoch normalerweise nicht zerstört.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie folgt weiterhin einem Wechsel aus kurzen Verwaltungsentscheidungen und gelegentlich längeren, verzahnten Aktionsketten. Organisationsfähigkeiten geben Zügen mehr Richtung, erhöhen aber auch die Zahl möglicher Synergien. Der Spielfluss ist konzentriert und überwiegend methodisch, kann bei komplexen Kombinationen jedoch ins Stocken geraten.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Vorausplanung ist möglich, aber nicht vollständig parallel, weil gemeinsame Angebote und Positionen sich verändern. Spieler mit vielen Karten, Bonusaktionen und Organisationssynergien können längere Züge erzeugen; aufmerksames Beobachten mildert, beseitigt die Wartezeit aber nicht.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Erweiterung baut auf einem bereits verzahnten Grundsystem auf. Ihre einzelnen Module sind konzeptionell zugänglich, doch die Bewertung organisationsspezifischer Vorteile und neuer Karten verlangt Erfahrung; Meisterschaft liegt stärker in Timing und flexibler Synergienutzung als im bloßen Regelwissen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die eigene Organisation prägt früh die Bewertung von Karten, Technologien und ersten Investitionen. Gleichzeitig bleibt offen, wie stark die Partie den bevorzugten Schwerpunkt tatsächlich unterstützt.",
+    "midgame": "Mit wachsendem Einkommen und mehr verfügbaren Effekten werden Aktionsketten länger. Enthüllte Spezies und sichtbare gegnerische Strategien zwingen dazu, den ursprünglichen Organisationsplan zu bestätigen oder gezielt umzubauen.",
+    "endgame": "Die letzten Züge verdichten sich zu einem Rennen um Wertungsfenster, Ziele und die effizienteste Nutzung verbliebener Karten und Ressourcen. Gut vorbereitete Organisationssynergien können nun besonders stark auszahlen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "medium",
+    "description": "Der zentrale Beitrag der Erweiterung ist zusätzliche Varianz. Unterschiedliche Organisationen verändern Ausgangslage und Prioritäten, neue Karten erweitern die Kombinationslandschaft, und zusätzliche Spezies bringen jeweils eigene Regeln und Wertigkeiten ein. Welche Elemente zusammenkommen, beeinflusst sowohl die strategische Ausrichtung als auch die taktischen Entscheidungen einer Partie deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr Kombinationsmöglichkeiten durch Organisationen und neue Karten",
+      "why_it_may_bother_some_players": "Die Bewertung mehrerer Kartennutzungen, Bonusketten und asymmetrischer Vorteile kann Züge verlängern, besonders wenn Spieler jede Effizienzsteigerung vollständig durchrechnen möchten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Asymmetrische Organisationen treffen auf variable Karten und Spezies",
+      "why_it_may_bother_some_players": "Die wahrgenommene Stärke einer Organisation kann davon abhängen, wie gut die konkrete Partie ihre Schwerpunkte unterstützt und wie erfahren die Spieler ihre Vorteile nutzen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Spezialisierung kann langfristig binden",
+      "why_it_may_bother_some_players": "Wer die Organisationsfähigkeit zu eng verfolgt oder Ressourcen falsch taktet, kann über mehrere Runden Tempo verlieren und nur begrenzt zurückkehren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Interaktion bleibt überwiegend indirekt",
+      "why_it_may_bother_some_players": "Trotz gemeinsamer Konkurrenz konzentriert sich ein großer Teil der Aufmerksamkeit auf die Optimierung des eigenen Karten- und Ressourcenapparats.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Variable Verfügbarkeit passender Synergien",
+      "why_it_may_bother_some_players": "Nicht jede Organisation erhält in jeder Partie gleich bequem Zugriff auf Karten und Situationen, die ihren Schwerpunkt unterstützen; flexible Spieler sehen darin Anpassungsdruck, andere empfinden es als ungleichmäßige Unterstützung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das Grundspiel mögen und vor allem mehr asymmetrische Strategien sowie Partienvielfalt suchen",
+      "gerne einen langfristigen Schwerpunkt verfolgen, aber auf Kartenangebot und neue Spezies taktisch reagieren",
+      "Freude daran haben, Karten mit mehreren Nutzungsmöglichkeiten zu effizienten Aktionsketten zu verbinden",
+      "indirekte Konkurrenz und Rennen um gemeinsame Gelegenheiten direkten Angriffen vorziehen",
+      "thematisch nachvollziehbare Wissenschafts- und Raumfahrtmechanismen schätzen",
+      "unterschiedliche Spielerfähigkeiten als Anlass für neue Optimierungsaufgaben mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig symmetrische Ausgangslagen bevorzugen",
+      "asymmetrische Fähigkeiten nur bei sehr leicht überprüfbarer Balance mögen",
+      "möglichst kurze, intuitiv offensichtliche Züge ohne Kombinationsanalyse wünschen",
+      "starke direkte Konfrontation, Verhandlung oder soziale Dynamik erwarten",
+      "zufällige Kartenverfügbarkeit als störend empfinden, wenn sie eine Spezialisierung unterschiedlich gut unterstützt",
+      "nach frühen Fehlentscheidungen besonders hohe Aufholchancen benötigen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "reactive",
+      "optimization_heavy",
+      "combo_driven",
+      "thematic",
+      "high_agency",
+      "highly_variable",
+      "methodical",
+      "asymmetric",
+      "indirect_interaction"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_strategy_euro",
+      "tactical_engine_optimization",
+      "card_driven_resource_management",
+      "indirect_competitive_research_race",
+      "variable_discovery_game"
+    ],
+    "primary_experience_family": "Asymmetrisches, kartengetriebenes Eurogame mit Ressourcenoptimierung",
+    "secondary_experience_families": [
+      "Taktisches Kombinationsspiel",
+      "Indirekter Forschungswettlauf",
+      "Thematisches Weltraum- und Entdeckungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "SETI: Raumfahrtorganisationen erweitert das Grundspiel um asymmetrische Organisationen, zusätzliche Karten und neue außerirdische Spezies. Spieler verwalten weiterhin Karten, Ressourcen, Sonden und Daten, erhalten nun aber individuelle Fähigkeiten, die bestimmte Forschungswege und Aktionsketten attraktiver machen. Der Kernreiz liegt im Spannungsfeld zwischen langfristiger Spezialisierung und taktischer Anpassung an Kartenfluss, gemeinsame Konkurrenz und erst im Verlauf relevante Spezies. Die Interaktion ist mittelstark und überwiegend indirekt: Positionen, Ziele, Technologien und Timing werden umkämpft, direkte Angriffe bleiben selten. Das Spielgefühl ist analytisch, thematisch und kombinationsreich, mit hoher Entscheidungsfreiheit, aber erhöhtem Risiko für lange Optimierungszüge. Besonders passend ist die Erweiterung für erfahrene Spieler des Grundspiels, die mehr Asymmetrie, strategische Identität und Varianz suchen.",
+    "preference_match_signals": [
+      "mag asymmetrische Spielerfähigkeiten",
+      "mag strategische Planung mit taktischer Anpassung",
+      "mag Kartenkombinationen und Ressourcenoptimierung",
+      "mag indirekte Konkurrenz",
+      "mag hohe Partienvarianz",
+      "mag wissenschaftlich integrierte Weltraumthemen",
+      "mag hohe Entscheidungsfreiheit"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine asymmetrischen Ausgangslagen",
+      "möchte sehr kurze Entscheidungsphasen",
+      "mag keine variable Kartenverfügbarkeit",
+      "erwartet direkte Konfrontation",
+      "möchte hohe Aufholchancen",
+      "mag keine komplexen Aktionsketten"
+    ],
+    "comparison_keywords": [
+      "asymmetry",
+      "space_research",
+      "card_driven",
+      "resource_management",
+      "combo_building",
+      "optimization",
+      "tactical_adaptation",
+      "indirect_interaction",
+      "variable_species",
+      "high_replayability",
+      "high_agency",
+      "analysis_paralysis"
+    ],
+    "embedding_text": "SETI: Raumfahrtorganisationen ist eine Erweiterung für ein kartengetriebenes, wissenschaftlich thematisiertes Eurogame über Raumfahrt und die Suche nach außerirdischem Leben. Die grundlegenden Aktivitäten bleiben das Starten und Bewegen von Sonden, die Erkundung von Planeten, die Beobachtung ferner Sterne, technologische Entwicklung und die Verarbeitung von Daten. Neu sind vor allem asymmetrische Raumfahrtorganisationen mit eigenen Fähigkeiten und strategischen Anreizen sowie zusätzliche Karten und außerirdische Spezies. Dadurch beginnt jeder Spieler mit einer deutlicheren Identität und bewertet Aktionen, Technologien und Karten unterschiedlich. Der Kernreiz liegt darin, die Organisationsstärke über mehrere Runden auszunutzen, ohne sich so eng zu spezialisieren, dass wechselnde Karten, gegnerische Entscheidungen oder neu enthüllte Spezies den Plan entwerten. Interaktion entsteht überwiegend indirekt durch Rennen, gemeinsame Angebote, Positionen, Ziele und Timing; direkte Angriffe, Verhandlung und Take-that spielen kaum eine Rolle. Das Spielgefühl ist analytisch, fokussiert, methodisch und zunehmend spannungsvoll. Zufall schafft Optionen und Anpassungsdruck, während flexible Kartennutzung und mehrere Aktionswege ein hohes Kontrollgefühl erhalten. Effiziente Kombinationszüge erzeugen Befriedigung, können aber Analyseparalyse und Downtime verstärken. Frühe Fehlinvestitionen oder eine übertriebene Fixierung auf die eigene Fähigkeit sind schwer vollständig zu korrigieren. Die Erweiterung passt besonders zu Spielern, die das Grundsystem bereits schätzen und mehr Asymmetrie, strategische Vielfalt, taktische Anpassung und hohe Wiederspielbarkeit suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die Erweiterung ist zum Analysezeitpunkt noch nicht so breit und langfristig erprobt wie das Grundspiel; Einschätzungen zu Balance und wahrgenommener Stärke einzelner Organisationen können sich mit weiterer Spielerfahrung verändern.",
+      "Die genaue Ausprägung von Downtime und Analyseparalyse hängt stark von der Vertrautheit mit dem Grundspiel und den verwendeten Organisations- und Spezieskombinationen ab.",
+      "Einzelne Inhaltsdetails können sich zwischen Vorabinformationen und endgültiger Veröffentlichung ändern."
+    ]
+  }
+}

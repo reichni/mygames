@@ -1,0 +1,132 @@
+{
+  "id": 92415,
+  "name": "Skull",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2011,
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "5-6",
+  "minPlaytime": 15,
+  "maxPlaytime": 45,
+  "complexity": 1.12,
+  "rating": 7.17,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 2,
+    "communication": 7,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 2,
+    "narrative_emergence": 6,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag starkes Bluffen",
+    "mag sehr hohe Spielerinteraktion",
+    "mag psychologisches Lesen",
+    "mag kalkuliertes Risiko",
+    "mag kurze dramatische Enthüllungen",
+    "mag geringe regelbedingte Downtime",
+    "mag gruppenabhängiges Metaspiel"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine verdeckten Informationen",
+    "mag keine psychologische Konfrontation",
+    "möchte langfristig strategisch planen",
+    "mag keine gruppenabhängigen Spiele",
+    "möchte Spielereliminierung vermeiden",
+    "erwartet ein stark integriertes Thema"
+  ],
+  "comparison_keywords": [
+    "social_bluffing",
+    "high_interaction",
+    "psychological_reading",
+    "bidding",
+    "hidden_information",
+    "risk_management",
+    "low_luck",
+    "group_dependent",
+    "low_downtime",
+    "dramatic_reveal",
+    "high_agency",
+    "player_elimination"
+  ],
+  "short_profile": {
+    "elevator_description": "Alle legen verdeckt Blumen- oder Totenkopfplättchen aus und entscheiden anschließend, ob sie weiter auslegen oder eine Wette eröffnen. Wer bietet, wie viele Plättchen er gefahrlos aufdecken kann, muss jedoch mit dem eigenen Stapel beginnen und darf keinen Totenkopf erwischen. Der Reiz liegt fast vollständig im Bluffen, Lesen der Mitspieler und im Mut, eine Behauptung bis zur riskanten Probe zu treiben.",
+    "core_hook": "Jede Wette zwingt den Höchstbietenden, zuerst den eigenen verdeckten Stapel aufzudecken, sodass glaubwürdiges Bluffen immer auch Selbstgefährdung bedeutet.",
+    "player_mindset": "Wer hat wahrscheinlich einen Totenkopf gelegt, wer will nur abschrecken, und wie hoch kann ich bieten, ohne selbst in die Falle zu laufen?"
+  },
+  "compact_summary": "Skull ist ein minimalistisches Bluffspiel, in dem alle verdeckt Blumen oder Totenköpfe auf eigene Stapel legen und anschließend darum bieten, wie viele Plättchen sie gefahrlos aufdecken können. Der Höchstbietende muss beim eigenen Stapel beginnen, weshalb ein gelegter Totenkopf zugleich Falle und Selbstbeschränkung ist. Fast jede Entscheidung betrifft Menschenkenntnis: Wer blufft, wer ködert, welche Stapel wirken sicher und wann ist ein Gebot zu hoch? Die Interaktion ist sehr hoch, die Konfrontation psychologisch und die Spannung beim schrittweisen Aufdecken unmittelbar. Regeltechnischer Zufall ist gering; Unsicherheit entsteht hauptsächlich durch bewusste verdeckte Entscheidungen. Das Spiel passt besonders zu Gruppen, die Bluff, Tischgespräch, kalkuliertes Risiko und kurze dramatische Wendungen mögen. Wer offene Optimierung, langfristige Planung oder gruppenunabhängige Tiefe sucht, erhält davon wenig.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Bluffen und das Lesen von Körpersprache oder Verhaltensmustern als Hauptentscheidung mögen",
+      "hohe Interaktion mit sehr wenigen formalen Regeln schätzen",
+      "gerne kalkulierte Risiken eingehen und unter öffentlichem Druck entscheiden",
+      "Freude an kurzen, dramatischen Enthüllungen und Schadenfreude haben",
+      "ein gruppenabhängiges Metaspiel über wiederholte Partien entwickeln möchten",
+      "auch während fremder Züge aufmerksam beobachten und soziale Hinweise auswerten"
+    ],
+    "less_suitable_for_players_who": [
+      "lieber langfristige Pläne aus offenen, berechenbaren Informationen entwickeln",
+      "Bluffen oder direkte psychologische Konfrontation unangenehm finden",
+      "Fehlschläge durch verdeckte Informationen als unfair empfinden",
+      "Spielereliminierung grundsätzlich vermeiden möchten",
+      "ein stark ausgearbeitetes Thema oder eine erzählerische Rolle erwarten",
+      "von der konkreten Gruppe möglichst unabhängige strategische Tiefe bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen und Menschenlesen bilden fast den gesamten Spielkern",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer lieber aus offenen Informationen optimiert oder sich beim bewussten Täuschen unwohl fühlt, findet nur wenig alternative strategische Substanz."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Qualität hängt stark von Engagement und Lesbarkeit der Gruppe ab",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Sehr schweigsame, beliebig spielende oder stark unterschiedlich erfahrene Gruppen können die psychologische Tiefe und Spannung deutlich reduzieren."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen auf unsicheren sozialen Indizien",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Es gibt oft keine objektiv beweisbare beste Wahl; wer eindeutige Berechnung bevorzugt, kann Fehlschläge als willkürlich empfinden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlgeschlagene Herausforderungen kosten dauerhaft Optionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der Verlust eines Plättchens erschwert spätere Bluffs, und wiederholte Fehlschläge können zur Eliminierung führen."
+    },
+    {
+      "type": "other",
+      "aspect": "Mögliche Spielereliminierung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer alle eigenen Plättchen verliert, nimmt nicht mehr aktiv teil und kann bei einer längeren Restpartie nur zuschauen."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Führende Personen werden sozial und taktisch stärker unter Druck gesetzt",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer bereits einen erfolgreichen Versuch hat, wird häufiger misstrauisch betrachtet oder gezielt zu riskanten Entscheidungen verleitet."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": 263918,
+  "name": "Der Kartograph",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2019,
+  "minPlayers": 1,
+  "maxPlayers": 100,
+  "recommendedPlayersRaw": "1-8",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 30,
+  "maxPlaytime": 45,
+  "complexity": 1.89,
+  "rating": 7.55,
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Polyomino-Puzzles",
+    "mag variable Wertungsziele",
+    "mag langfristige Planung mit taktischer Anpassung",
+    "mag paralleles Spielen",
+    "möchte wenig Downtime",
+    "mag persönliche Optimierung",
+    "mag überwiegend hohe Entscheidungskontrolle"
+  ],
+  "preference_mismatch_signals": [
+    "möchte hohe direkte Spielerinteraktion",
+    "mag kein Multiplayer-Solitär",
+    "mag keine Eingriffe in den eigenen Spielbereich",
+    "mag keine räumlichen Optimierungsaufgaben",
+    "möchte Fehler leicht korrigieren können",
+    "sucht starke narrative Immersion"
+  ],
+  "comparison_keywords": [
+    "flip_and_write",
+    "polyomino",
+    "spatial_puzzle",
+    "variable_scoring",
+    "parallel_play",
+    "low_interaction",
+    "low_downtime",
+    "optimization",
+    "tactical_adaptation",
+    "long_term_planning",
+    "shared_input",
+    "monster_ambush",
+    "high_agency"
+  ],
+  "short_profile": {
+    "elevator_description": "Man zeichnet Landschaftsformen aus aufgedeckten Karten in ein persönliches Raster und versucht, wechselnde königliche Wertungsziele möglichst effizient zu erfüllen. Der Reiz liegt darin, dieselbe Vorgabe wie alle anderen räumlich klüger zu nutzen und zugleich für spätere Jahreszeiten vorzuplanen. Das Spiel fühlt sich überwiegend ruhig und puzzelig an, wird durch Hinterhalte und knapper werdenden Platz aber zunehmend angespannt.",
+    "core_hook": "Vier offen bekannte Wertungsziele wechseln saisonal in ihrer Bedeutung, sodass jede eingezeichnete Form zugleich aktuelle Punkte bringen und die Möglichkeiten späterer Runden vorbereiten soll.",
+    "player_mindset": "Wie platziere ich die aktuelle Form so, dass sie mehrere Wertungsziele verbindet, problematische Lücken vermeidet und mir für kommende Jahreszeiten genügend flexible Flächen lässt?"
+  },
+  "compact_summary": "Der Kartograph ist ein räumliches Flip-and-Write, bei dem alle dieselben aufgedeckten Geländeformen in ein persönliches Raster einzeichnen. Der Kernreiz liegt darin, jede Platzierung für mehrere offen bekannte Wertungsziele nutzbar zu machen, ohne unfüllbare Lücken zu erzeugen. Da jeweils andere Zielpaare pro Jahreszeit punkten, verbindet das Spiel langfristige Planung mit laufender taktischer Anpassung an die Kartenfolge. Die Interaktion ist gering: Meist optimiert jeder parallel, nur Hinterhalte erlauben anderen, störende Monster in die eigene Karte zu setzen. Das Spiel wirkt ruhig, konzentriert und zunehmend eng, bietet hohe Entscheidungskontrolle bei moderatem Kartenzufall und fast keine Wartezeit. Es passt besonders zu Spielern, die Polyomino-Puzzles, variable Wertungsbedingungen und persönliche Optimierung mögen, aber keine dauernde direkte Konkurrenz benötigen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Polyominoformen räumlich optimieren und schwierige Lücken vermeiden",
+      "mehrere offen bekannte Wertungsziele in einem gemeinsamen Plan verbinden möchten",
+      "taktische Anpassung an zufällig aufgedeckte Vorgaben mögen",
+      "gleichzeitiges Spielen mit sehr wenig Wartezeit schätzen",
+      "ein überwiegend ruhiges, persönliches Puzzle mit kleinen interaktiven Störmomenten suchen",
+      "Freude daran haben, am Ende eine sichtbar gewachsene individuelle Karte zu betrachten"
+    ],
+    "less_suitable_for_players_who": [
+      "ständige direkte Interaktion oder Konkurrenz um einen gemeinsamen Spielraum erwarten",
+      "gezielte Eingriffe in den eigenen Spielbereich grundsätzlich frustrierend finden",
+      "räumliche Polyomino-Puzzles und das Abwägen vieler ähnlicher Platzierungen nicht mögen",
+      "Fehler unkompliziert korrigieren oder einen verbauten Plan leicht neu ausrichten möchten",
+      "eine stark erzählerische oder immersive Kartographenrolle suchen",
+      "vollständig planbare Aufgaben ohne zufällige Kartenreihenfolge bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Landkarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Außer bei Hinterhalten beeinflussen die Entscheidungen anderer weder die eigenen verfügbaren Aktionen noch den persönlichen Plan; wer dauernde Wechselwirkung erwartet, kann das gemeinsame Spiel als paralleles Solitär empfinden."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Fremdplatzierte Monster",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ein Mitspieler darf gezielt eine ungünstige Form in die eigene sorgfältig geplante Karte zeichnen. Obwohl der Eingriff begrenzt ist, kann er sich in einem sonst kontrollierten Puzzle unverhältnismäßig störend anfühlen."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumlich ähnliche Platzierungsoptionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Späte Karten können zahlreiche Drehungen und Positionen erlauben, deren Auswirkungen auf mehrere Wertungen schwer vollständig zu vergleichen sind. Grübler können dadurch den sonst flüssigen Simultanablauf bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen ungünstiger Lücken",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Einmal eingezeichnete Felder bleiben bestehen. Früh erzeugte schmale Taschen oder schlecht gesetzte Grenzen können erst viel später als kaum reparierbare Einschränkung sichtbar werden."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der Reihenfolge der Erkundungskarten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Eine benötigte Geländeart oder passende Form kann spät oder gar nicht im gewünschten Zeitfenster erscheinen. Da alle denselben Input erhalten, ist der Zufall vergleichsweise symmetrisch, kann individuelle Pläne aber dennoch unterschiedlich gut bedienen."
+    }
+  ]
+}

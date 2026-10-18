@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sea Salt & Paper: Extra Salt",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Sea Salt & Paper um neue Karten mit zusätzlichen Effekten, darunter Quallen, Hummer, Seesterne, Seepferdchen und Krabbenkörbe. Man sammelt weiterhin Sets und Paare, nutzt Kartenaktionen und entscheidet, wann man eine Runde beendet oder mit einer riskanten Ansage auf Bonuspunkte spielt. Extra Salt verändert das Grundgefühl nicht grundlegend, erhöht aber die taktische Vielfalt und macht Kartenkombinationen etwas weniger berechenbar.",
+    "core_hook": "Neue Karten brechen und erweitern vertraute Sammelmuster, ohne den schnellen Wettlauf um Sets, Aktionen und den richtigen Zeitpunkt zum Rundenende zu ersetzen.",
+    "player_mindset": "Welche sichtbaren und verdeckten Karten verbessern meine Hand, welche Kombinationen verfolgen die anderen, und ist mein Vorsprung gross genug, um die Runde jetzt zu beenden oder eine riskante Ansage zu wagen?",
+    "one_paragraph_summary": "Extra Salt ist eine modulare Erweiterung für Sea Salt & Paper und setzt dessen kompaktes Kartenspiel aus Set Collection, Handmanagement, offenen Ablagestapeln und Push-your-Luck fort. Die neuen Karten schaffen zusätzliche Paaraktionen, flexible Sammelmöglichkeiten und situative Wertungen. Dadurch muss man bekannte Wahrscheinlichkeiten und Signale neu einschätzen: Eine scheinbar unpassende Karte kann durch Seepferdchen oder Seestern plötzlich wertvoll werden, während Quallen und andere Effekte das Timing beeinflussen. Die Erweiterung eignet sich vor allem für Gruppen, die das Grundspiel bereits kennen und mehr Abwechslung wünschen, ohne ein wesentlich komplexeres oder längeres Spielsystem zu suchen."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht Karten vom verdeckten Stapel oder nimmt die oberste Karte eines offenen Ablagestapels, sammelt passende Farben, Symbole und Paare und spielt bestimmte Paare für unmittelbare Aktionen aus. Die Extra-Salt-Karten ergänzen diese Struktur um neue Effekte und Wertungsmöglichkeiten. Sobald die eigene Auslage und Hand stark genug erscheinen, beendet man die Runde sicher oder fordert die anderen mit einer riskanteren Ansage heraus.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Flexible Hand aus Sets und Aktionspaaren",
+        "explanation": "Karten sind zugleich Punktebausteine, Teile von Paaren und Informationen über mögliche gegnerische Pläne. Die neuen Karten erweitern diese Mehrfachnutzung und schaffen zusätzliche Gründe, eine Karte zu behalten oder auszuspielen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an neue Karten und offene Ablagen",
+        "explanation": "Da nur ein Teil des Kartenangebots sichtbar ist und die neuen Effekte bestehende Muster verändern, wird der Plan häufig nach jedem Zug neu bewertet."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Timing des Rundenendes",
+        "explanation": "Der zentrale Spannungsmoment bleibt die Frage, ob man mit dem aktuellen Vorsprung stoppt oder auf eine riskante Ansage und zusätzliche Punkte setzt."
+      },
+      {
+        "type": "information_management",
+        "label": "Lesen sichtbarer Spuren",
+        "explanation": "Genommene Ablagekarten, ausgespielte Paare und offenliegende Symbole verraten Absichten, ohne die tatsächliche Handstärke vollständig offenzulegen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung fügt keine separate Nebenphase hinzu, sondern mischt neue Karten direkt in das vertraute Ziehen, Sammeln und Ausspielen ein.",
+      "Seepferdchen fungieren als flexible Ergänzungen für Sammelkombinationen und machen Hände weniger leicht lesbar.",
+      "Seesterne können mit ausgespielten Aktionspaaren verbunden werden und belohnen den Verzicht auf deren unmittelbaren Effekt zugunsten zusätzlicher Punkte.",
+      "Neue Paar- und Wertungseffekte vergrössern den taktischen Möglichkeitsraum, ohne den Fokus vom Timing des Rundenendes zu nehmen.",
+      "Die Module lassen sich gezielt hinzufügen, sodass die Gruppe den Grad der zusätzlichen Varianz selbst steuern kann."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Interaktion entsteht vor allem durch Konkurrenz um offene Ablagekarten, das Beobachten gesammelter Symbole, einzelne Paaraktionen und die Entscheidung eines Spielers, die Runde zu beenden. Extra Salt erweitert die Möglichkeiten, bleibt aber überwiegend indirekt statt angriffslastig.",
+    "tension": "Die Spannung steigt mit wachsenden Händen und Auslagen: Jede weitere Karte kann eine Kombination vollenden, zugleich kann ein anderer Spieler die Runde beenden. Flexible und neue Wertungskarten erschweren die Einschätzung gegnerischer Punktestände zusätzlich.",
+    "confrontation": "Direkte Schädigung ist begrenzt. Man nimmt begehrte Karten weg, beeinflusst mit bestimmten Effekten den Kartenfluss und kann andere durch das Rundenende unter Druck setzen, zerstört aber normalerweise keine umfangreichen gegnerischen Aufbauten.",
+    "planning_vs_reacting": "Farbsets und bestimmte Kombinationen erlauben mittelfristige Planung, doch Kartenzug, wechselnde Ablagen und gegnerische Aktionen verlangen häufige Kurskorrekturen. Extra Salt verstärkt eher die taktische Flexibilität als langfristige Strategie.",
+    "uncertainty_and_luck": "Verdecktes Ziehen und unbekannte Hände erzeugen deutliche Unsicherheit. Offene Ablagen, Kartenzählen und flexible Karten geben jedoch Ansatzpunkte zur Kontrolle; Zufall bestimmt Optionen, nicht automatisch die Entscheidung über deren Nutzung.",
+    "communication": "Verbale Kommunikation ist für das System kaum nötig. Tischgespräche, Kommentare zu riskanten Ansagen und spielerisches Bluffen können die Atmosphäre beleben, sind aber mechanisch nicht zentral.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und währenddessen kann man die eigene Hand ordnen, Ablagen beobachten und die mögliche Punktelage neu einschätzen. Nur bei ungewöhnlich gründlichem Abwägen der erweiterten Kombinationen entstehen kleine Pausen.",
+    "humor": "Humor ist kein tragender Mechanismus. Er entsteht höchstens aus überraschenden Kartenfolgen, misslungenen Ansagen oder der charmant-verspielten Meeresdarstellung.",
+    "emotional_intensity": "Riskante Ansagen, knapp verpasste Sets und unerwartet starke gegnerische Hände erzeugen kurze Spitzen aus Hoffnung, Erleichterung und Frustration. Die Intensität bleibt kompakt und spielerisch statt konfrontativ schwer.",
+    "theme": "Die Origami-Meereswelt gibt den Karten eine klare visuelle Identität, doch Sammelregeln und Effekte bilden keine ausgeprägte maritime Handlung ab. Extra Salt erweitert vor allem das Kartensystem, nicht die thematische Simulation.",
+    "player_agency": "Die Wahl zwischen verdecktem Zug und offenen Ablagen, das Timing von Paaraktionen sowie die Entscheidung über das Rundenende bieten spürbare Kontrolle. Schlechte Ziehfolgen können Pläne bremsen, lassen aber meist taktische Alternativen offen.",
+    "mistakes_and_recovery": "Eine zu frühe Ansage, das Offenlegen wichtiger Informationen oder das Übersehen einer flexiblen Kombination kann eine Runde kosten. Da in mehreren kurzen Runden gewertet wird und neue Karten alternative Wege eröffnen, ist Erholung im Gesamtverlauf realistisch."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "take_that",
+      "information_exchange"
+    ],
+    "description": "Die Spieler konkurrieren um die sichtbaren Karten der Ablagestapel und beobachten, welche Symbole und Paare andere sammeln oder ausspielen. Einzelne neue Effekte können den Kartenfluss oder gegnerische Möglichkeiten direkter beeinflussen, doch der Hauptdruck entsteht aus dem Rennen um eine wertvolle Hand und dem jederzeit möglichen Rundenende. Die Erweiterung macht gegnerische Hände schwerer einzuschätzen, weil flexible Karten vertraute Sammelmuster verschleiern.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "opportunism",
+      "information_management",
+      "prioritization"
+    ],
+    "description": "Die meisten Entscheidungen sind klein, aber mehrdeutig: offen eine gezielt nützliche Karte nehmen oder verdeckt auf bessere Auswahl hoffen, ein Paar für seinen Effekt ausspielen oder für eine Seesternwertung anders nutzen, ein flexibles Seepferdchen früh binden oder für eine stärkere Kombination aufheben. Hinzu kommt die fortlaufende Einschätzung, wann die eigene Hand stark genug ist, um die Runde zu beenden.",
+    "interesting_dilemmas": "Besonders reizvoll ist der Konflikt zwischen sofortigem Nutzen und späterer Wertung. Eine Karte kann ein Set vervollständigen, eine Paaraktion ermöglichen, als flexible Ergänzung dienen oder Informationen über den eigenen Plan preisgeben. Wer länger zieht, verbessert möglicherweise die Hand, gibt den anderen aber ebenfalls Zeit und riskiert, vom Rundenende überrascht zu werden.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehler wirken meist innerhalb einer Runde: Eine falsche Ablage, ein schlecht getimter Effekt oder eine überoptimistische Ansage kann mehrere Punkte kosten. Wiederholte Fehleinschätzungen summieren sich, einzelne Patzer sind jedoch selten endgültig.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Der Nachziehstapel und die verdeckten Hände verhindern vollständige Berechenbarkeit. Offene Ablagen liefern verwertbare Informationen, doch Extra Salt erweitert die möglichen Kombinationen und macht sichtbare Hinweise weniger eindeutig. Die modulare Auswahl der Zusatzkarten verändert zudem, welche Effekte und Wertungswege in einer Partie relevant sind.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Origami-Meereswesen und maritime Sammelmotive",
+    "integration_level": "decorative",
+    "description": "Die neuen Meereswesen passen ästhetisch nahtlos zur Origami-Unterwasserwelt des Grundspiels. Ihre Funktionen sind jedoch überwiegend abstrakte Karten-, Paar- und Seteffekte; sie erzeugen keine ausgeprägte Geschichte oder glaubhafte maritime Rollen.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten aus den Ablagen verschwinden, welche Paare ausgespielt werden und ob jemand erkennbar auf das Rundenende zusteuert. Gleichzeitig lassen sich die eigene Hand und mögliche Extra-Salt-Kombinationen vorausplanen, sodass wenig reine Wartezeit entsteht.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "uncertainty",
+      "cleverness"
+    ],
+    "secondary": [
+      "surprise",
+      "relief",
+      "frustration",
+      "regret",
+      "excitement"
+    ],
+    "description": "Das Spiel erzeugt vor allem gespannte Erwartung beim Ziehen und beim Beobachten möglicher Rundenenden. Gelungene flexible Kombinationen fühlen sich clever an, während eine knapp gescheiterte Ansage oder eine weggenommene Schlüsselkarte kurze Frustration auslösen kann. Extra Salt erhöht die Zahl überraschender Wendungen, ohne das Spiel in ein chaotisches Spektakel zu verwandeln."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "schadenfreude",
+      "theme"
+    ],
+    "description": "Komische Momente entstehen eher beiläufig, etwa wenn eine selbstbewusste Ansage an einer unerwarteten Hand scheitert oder eine dringend benötigte Karte unmittelbar weggenommen wird. Die Erweiterung selbst ist nicht auf Witze oder performative Komik ausgelegt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "take_that"
+    ],
+    "description": "Konflikt zeigt sich hauptsächlich im Wegnehmen offener Karten, im Wettlauf zum Rundenende und in wenigen störenden Karteneffekten. Das kann taktisch spitz sein, bleibt aber deutlich unter dem Niveau eines direkten Angriffsspiels.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus Ziehen, Ablegen, gelegentlichem Ausspielen eines Paares und Prüfen des Rundenendes bleibt schnell und klar. Extra Salt fügt zusätzliche Kartentexte und Kombinationsfragen hinzu, ohne eine neue strukturelle Ebene einzuziehen. Erfahrene Spieler integrieren die Module meist flüssig; bei der ersten Begegnung werden einzelne neue Effekte häufiger nachgelesen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die einzelnen Züge sind kurz und gegnerische Entscheidungen betreffen die gemeinsamen Ablagen. Weil man parallel die eigene Hand bewerten kann, bleibt die wahrgenommene Wartezeit gering.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die neuen Karten sind einzeln leicht zu verstehen, doch ihre relative Stärke, flexible Nutzung und Wechselwirkung mit dem Ansage-Timing erschliessen sich erst über mehrere Partien. Meisterschaft liegt stärker im Lesen der Kartenlage als im Erinnern vieler Regeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Farben, Paare und mögliche Extra-Salt-Kombinationen sondiert. Die Richtung bleibt bewusst offen, weil wenige Karten noch keine verlässliche Strategie vorgeben.",
+    "midgame": "Hände und Auslagen gewinnen Kontur, offene Ablagen werden umkämpfter und flexible Karten schaffen alternative Wege. Nun wird zunehmend wichtig, gegnerische Punkte und mögliche Ansagen einzuschätzen.",
+    "endgame": "Das Ende einer Runde kann plötzlich kommen. Wer glaubt, vorne zu liegen, muss zwischen sicherem Abschluss und riskanter Bonuschance wählen, während die anderen hoffen, ihre Hand noch rechtzeitig zu vollenden oder die Ansage zu widerlegen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Die Erweiterung bietet eine begrenzte Zahl neuer Kartentypen, doch deren Mischung mit dem Grunddeck verändert Wahrscheinlichkeiten, Kombinationswerte und Lesbarkeit. Modulare Zusammenstellungen erlauben unterschiedliche Akzente. Die langfristige Abwechslung entsteht stärker aus wechselnden Kartenlagen und Timingentscheidungen als aus völlig neuen Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von Kartenzug und erreichbaren Ablagen",
+      "why_it_may_bother_some_players": "Auch bei guter Wahrscheinlichkeitsabwägung können passende Karten ausbleiben oder unmittelbar vor dem eigenen Zug genommen werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Schwer einschätzbare gegnerische Handstärke",
+      "why_it_may_bother_some_players": "Flexible neue Karten machen Ansagen und Gegenansagen weniger exakt kalkulierbar, was Spieler mit Wunsch nach vollständiger Information frustrieren kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Situative Stärke der neuen Kartenmodule",
+      "why_it_may_bother_some_players": "Einige Effekte und Wertungen wirken je nach Kartenlage deutlich attraktiver als andere; wer streng symmetrische und konstant bewertbare Optionen erwartet, kann dies als ungleichmässig empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Zusätzliche Effekte verwässern die Schlichtheit des Grundspiels",
+      "why_it_may_bother_some_players": "Wer gerade die sehr reduzierte Kartenstruktur des Grundspiels schätzt, erhält mehr Sonderfälle und weniger transparente Wahrscheinlichkeiten, ohne ein grundsätzlich neues Erlebnis.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das Grundspiel mögen und mehr Kartenkombinationen wünschen, ohne dessen schnellen Kern zu verändern",
+      "gerne offene Ablagen beobachten und aus kleinen Informationsspuren gegnerische Pläne ableiten",
+      "taktische Anpassung und flexible Kartennutzung stärker mögen als langfristig festgelegte Strategien",
+      "Spannung aus dem richtigen Zeitpunkt für ein Rundenende oder eine riskante Ansage ziehen",
+      "moderaten Kartenzufall akzeptieren, solange mehrere Entscheidungen dessen Folgen abfedern",
+      "modulare Erweiterungen schätzen, die sich in unterschiedlicher Zusammensetzung verwenden lassen"
+    ],
+    "less_suitable_for_players_who": [
+      "Sea Salt & Paper noch nicht besitzen oder das Grundsystem grundsätzlich nicht mögen",
+      "die minimalistische Klarheit und leichter abschätzbaren Wahrscheinlichkeiten des unveränderten Grunddecks bevorzugen",
+      "möglichst ohne verdeckte Informationen und Kartenziehglück spielen möchten",
+      "eine Erweiterung mit neuer Spielphase, Kampagne oder grundlegend verändertem Ablauf erwarten",
+      "direkte, dauerhafte Konfrontation statt indirekter Kartenkonkurrenz suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "push_your_luck",
+      "controlled",
+      "low_downtime",
+      "high_agency",
+      "race_like",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "tactical_set_collection",
+      "push_your_luck_card_game",
+      "open_discard_drafting",
+      "hand_management_race",
+      "modular_card_expansion"
+    ],
+    "primary_experience_family": "Taktisches Set-Collection- und Handmanagement-Kartenspiel",
+    "secondary_experience_families": [
+      "Push-your-Luck",
+      "Indirektes Wettrennen",
+      "Modulare Kartenerweiterung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Extra Salt erweitert Sea Salt & Paper modular um neue Meereskarten, Paaraktionen und Wertungsoptionen. Der Kern bleibt: Karten aus verdecktem Stapel oder offenen Ablagen wählen, Sets und Paare bilden, Aktionen auslösen und den richtigen Moment zum Rundenende oder für eine riskante Ansage finden. Seepferdchen, Seesterne und weitere Karten machen Hände flexibler und gegnerische Pläne schwerer lesbar. Die Interaktion ist mittelstark und überwiegend indirekt: Man konkurriert um Ablagen, beobachtet sichtbare Signale und setzt andere durch das Rundenende unter Druck. Kartenzug und verdeckte Hände erzeugen Unsicherheit, während Auswahlmöglichkeiten und Timing spürbare Kontrolle erhalten. Geeignet ist die Erweiterung besonders für Kenner des Grundspiels, die mehr taktische Varianz wünschen; weniger passend ist sie für Spieler, die dessen ursprüngliche Schlichtheit und Transparenz bewahren möchten.",
+    "preference_match_signals": [
+      "mag taktische Kartenkombinationen",
+      "mag Set Collection und Handmanagement",
+      "mag Push-your-Luck beim Rundenende",
+      "mag indirekte Interaktion",
+      "mag kurze Züge und geringe Downtime",
+      "mag modulare Erweiterungen",
+      "mag flexible Kartenverwendung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen Kartenziehzufall",
+      "mag keine verdeckten Punktestände",
+      "bevorzugt die unveränderte Schlichtheit des Grundspiels",
+      "erwartet grundlegend neue Spielsysteme von Erweiterungen",
+      "sucht starke direkte Konfrontation"
+    ],
+    "comparison_keywords": [
+      "set_collection",
+      "hand_management",
+      "push_your_luck",
+      "open_discard_piles",
+      "tactical",
+      "indirect_interaction",
+      "round_end_timing",
+      "hidden_information",
+      "modular_expansion",
+      "flexible_cards",
+      "low_downtime",
+      "card_draw"
+    ],
+    "embedding_text": "Sea Salt & Paper: Extra Salt ist eine modulare Erweiterung, die neue Karten direkt in das taktische Set-Collection- und Handmanagement-System des Grundspiels einfügt. Spieler ziehen verdeckt oder wählen aus offenen Ablagestapeln, sammeln Farben und Symbole, bilden Paare für Aktionen und bewerten fortlaufend, wann ihre Hand stark genug ist, um die Runde zu beenden. Neue Karten wie Seepferdchen und Seesterne schaffen flexible Kombinationen und zusätzliche Abwägungen zwischen sofortigem Effekt und späterer Wertung; weitere Meereskarten erweitern Paaraktionen und situative Punktewege. Der Kernreiz liegt in kleinen, mehrdeutigen Entscheidungen, Wahrscheinlichkeitsabschätzung und dem Push-your-Luck einer sicheren oder riskanten Ansage. Interaktion entsteht durch Konkurrenz um offene Karten, sichtbare Auslagen, einzelne störende Effekte und den Zeitdruck eines möglichen Rundenendes. Sie ist spürbar, aber selten aggressiv. Verdeckte Hände und Kartenzug sorgen für Unsicherheit, während offene Informationen, flexible Nutzung und Timing ein hohes Mass an Handlungsfähigkeit bewahren. Die Atmosphäre ist fokussiert, flott und opportunistisch; Kommunikation bleibt optional, Downtime gering. Das Origami-Meeresmotiv ist charmant, mechanisch jedoch überwiegend dekorativ. Typische Emotionen sind Erwartung, Zufriedenheit über clevere Kombinationen, Überraschung und kurze Frustration bei gescheiterten Ansagen. Extra Salt passt zu Spielern, die das Grundspiel bereits mögen und mehr Varianz ohne strukturellen Umbau suchen. Wer dessen minimalistische Transparenz bevorzugt oder Kartenzufall ablehnt, kann die zusätzlichen Effekte als unnötige Verwässerung empfinden."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke und Ausgewogenheit einzelner Zusatzkarten hängt von der gewählten Modulkombination und der Erfahrung der Gruppe ab.",
+      "Interaktion und Konfrontation können je nach verwendeten Extra-Salt-Karten leicht variieren."
+    ]
+  }
+}

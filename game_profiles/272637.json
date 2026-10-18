@@ -1,0 +1,426 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root: Die Unterwelt-Erweiterung",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Root vor allem um zwei stark asymmetrische Fraktionen sowie zwei neue Spielpläne. Das unterirdische Herzogtum baut ein zunehmend leistungsfähiges Ministerium auf, muss seine Gebäude aber gegen den Verlust politischer Würdenträger absichern; die Krähenverschwörung legt verdeckte Plättchen aus und zwingt ihre Gegner zu riskanten Vermutungen. Dadurch entstehen neue Formen von Engine Building, Bluff und räumlichem Druck innerhalb des ohnehin politischen Konfliktsystems von Root.",
+    "core_hook": "Eine institutionelle Aufbaufraktion mit verwundbarer Ministerriege trifft auf eine schlanke Aufstandsfraktion, deren verdeckte Plättchen jeden unbewachten Waldabschnitt verdächtig machen.",
+    "player_mindset": "Beim Herzogtum denkt man darüber nach, wie schnell man Minister rekrutiert und welche Gebäude unbedingt geschützt werden müssen; bei der Verschwörung darüber, wo Gegner Fallen vermuten, welche Plättchen glaubwürdig wirken und wann eine Verschwörung tatsächlich ausgelöst werden kann.",
+    "one_paragraph_summary": "Die Unterwelt-Erweiterung verbreitert Root nicht nur durch zusätzliche Fraktionen, sondern verändert auch die räumliche und psychologische Textur einzelner Partien. Das Herzogtum belohnt langfristigen Aufbau, Aktionsökonomie und sorgfältige Verteidigung, kann bei Gebäudeverlusten jedoch empfindlich zurückgeworfen werden. Die Krähenverschwörung arbeitet mit wenigen Kriegern, verdeckten Verschwörungsplättchen und Bluff; ihre Gegner können diese Plättchen durch das Preisgeben passender Karten gefahrlos untersuchen oder andernfalls riskant entfernen. Die Bergkarte kanalisiert Bewegung durch blockierte Wege und einen zentralen Turm, während die Seekarte mit Fähre und Kartenziehen neue Bewegungsanreize setzt. Wie bei Root insgesamt bleiben Fraktionskenntnis, Bedrohungsbewertung und die Bereitschaft der Gruppe zur gegenseitigen Kontrolle entscheidend."
+  },
+  "core_experience": {
+    "what_you_do": "Man integriert neue Fraktionen und Karten in Root-Partien. Als unterirdisches Herzogtum errichtet man Gebäude, sammelt Einfluss und rekrutiert Minister, die zusätzliche Aktionen und Wertungsmöglichkeiten freischalten; verliert man Gebäude, können Minister dauerhaft verloren gehen. Als Krähenverschwörung bewegt man kleine Trupps, legt verdeckte Verschwörungsplättchen aus, blufft über deren Identität und versucht, sie durch Umdrehen auszulösen, bevor Gegner sie entlarven oder entfernen. Die neuen Karten verändern zusätzlich Bewegungswege, Engpässe und lokale Anreize.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Zwei grundverschiedene Machtmodelle",
+        "explanation": "Das Herzogtum wächst über eine institutionelle Aktions-Engine, während die Verschwörung mit geringer Präsenz, verdeckten Drohungen und psychologischem Druck arbeitet. Beide verlangen andere Denkweisen als die Grundfraktionen."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Ministerium mit verwundbarer Infrastruktur",
+        "explanation": "Die Wahl und Reihenfolge der Minister prägt den langfristigen Plan des Herzogtums. Weil Gebäudeverluste Minister kosten können, ist Wachstum stets mit der Frage verbunden, wie viel Infrastruktur man verteidigen kann."
+      },
+      {
+        "type": "bluffing",
+        "label": "Verdeckte Verschwörungen",
+        "explanation": "Die Krähen erzeugen mit verdeckten Plättchen Unsicherheit: Gegner müssen Kartenwissen, Positionierung und Verhalten deuten, bevor sie entscheiden, ob sie ein Plättchen auskundschaften, angreifen oder ignorieren."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Neue Geografie",
+        "explanation": "Bergpässe, der zentrale Turm und die Fähre verändern Bewegungsrouten und machen die Karte selbst zu einem stärkeren strategischen Faktor."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Neue Bedrohungen im Root-Machtgefüge",
+        "explanation": "Die Fraktionen müssen von der gesamten Gruppe korrekt eingeschätzt und rechtzeitig gebremst werden. Besonders die unscheinbare Präsenz der Krähen und das schrittweise Wachstum des Herzogtums erschweren die gemeinsame Bedrohungsbewertung."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Herzogtum verbindet Engine Building mit einem ungewöhnlich konkreten politischen Verlustmechanismus: Zerstörte Gebäude können bereits gewonnene Minister und damit Aktionskapazität kosten.",
+      "Die Krähenverschwörung erzeugt mit sehr wenigen Figuren überproportional viel psychologischen und räumlichen Druck.",
+      "Gegner können Verschwörungsplättchen durch passende Handkarten sicher auskundschaften, wodurch Bluff mit Kartenmanagement und Informationsökonomie verknüpft wird.",
+      "Die Bergkarte beginnt mit blockierten Verbindungen, die im Verlauf geöffnet werden können, und konzentriert Konkurrenz zusätzlich auf einen zentralen Turm.",
+      "Die Seekarte macht eine Fähre zum taktischen Bewegungswerkzeug und belohnt ihre Nutzung mit zusätzlichem Kartenzug."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 6,
+    "group_dependency": 9,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Erweiterung bleibt vollständig in Roots gemeinsamem Konfliktraum verankert. Gebäude, Verschwörungsplättchen, Engpässe und Wertungspositionen können angegriffen, untersucht, blockiert oder politisch gegen andere Spieler instrumentalisiert werden.",
+    "tension": "Beim Herzogtum entsteht Druck durch die Gefahr, mit einem Gebäude zugleich einen Minister zu verlieren. Bei den Krähen erzeugt jedes verdeckte Plättchen die Frage, ob es harmloser Bluff oder eine unmittelbar schädliche Verschwörung ist.",
+    "confrontation": "Gebiete und Infrastruktur werden direkt militärisch angegriffen. Die Krähen ergänzen dies um Bomben, Überfälle und andere Verschwörungen, während die neuen Karten um Engpässe und besondere Orte kämpfen lassen.",
+    "planning_vs_reacting": "Ministerwahl, Gebäudeverteilung und Verschwörungsplanung verlangen Voraussicht. Da Gegner Infrastruktur zerstören, Plättchen auskundschaften und Wege öffnen können, muss man den Plan dennoch häufig taktisch anpassen.",
+    "uncertainty_and_luck": "Kartenziehen und Würfelkämpfe bleiben relevante Zufallsquellen, doch die stärkste Unsicherheit entsteht aus gegnerischen Entscheidungen und verdeckten Verschwörungsplättchen. Gute Positionierung und Informationsnutzung begrenzen den Zufall, beseitigen ihn aber nicht.",
+    "communication": "Regeln erzwingen keine Verhandlungen, doch Bedrohungsdiskussionen, Warnungen und Absprachen sind typisch. Die Krähen laden zusätzlich zu Täuschung und demonstrativem Verhalten ein, ohne ein reines Verhandlungsspiel zu erzeugen.",
+    "downtime_and_parallel_play": "Eigene Züge können wegen Fraktionsaktionen und räumlicher Folgen mehrere Schritte umfassen. Sinnvolle Parallelplanung ist begrenzt, weil fremde Züge die Karte stark verändern; zugleich bleibt Beobachtung wichtig und reduziert die gefühlte Passivität.",
+    "humor": "Humor ist kein Kernziel. Er entsteht gelegentlich aus fehlgeschlagenen Bluffs, übertriebener Paranoia, überraschenden Verschwörungen oder dem Kontrast zwischen niedlicher Darstellung und harter Machtpolitik.",
+    "emotional_intensity": "Das Aufdecken einer Verschwörung, der Verlust eines Ministers oder ein Kampf um einen entscheidenden Engpass kann starke Erleichterung, Frustration und Schadenfreude auslösen.",
+    "theme": "Die Mechanismen vermitteln die Rollen deutlich: Das Herzogtum gewinnt Macht über Ämter und Infrastruktur, während die Krähen als verstreutes Netzwerk aus Gerüchten, Fallen und Aufständen agieren. Auch die Kartenmerkmale besitzen nachvollziehbare räumliche Funktionen.",
+    "player_agency": "Fraktionsaufbau, Zielwahl, Bluff und Positionierung bieten viele wirksame Entscheidungen. Die eigene Lage hängt jedoch stark davon ab, ob Gegner die Bedrohung korrekt einschätzen und gemeinsam Druck ausüben.",
+    "mistakes_and_recovery": "Ungeschützte Gebäude können das Herzogtum doppelt treffen, während schlecht platzierte oder leicht lesbare Verschwörungen den Krähen Tempo und Material kosten. Rückstände sind nicht zwingend endgültig, aber Root bietet nur begrenzte systemische Aufholhilfe."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "bluffing",
+      "racing",
+      "take_that",
+      "information_exchange",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die neuen Fraktionen leben von der Reaktion der übrigen Gruppe. Das Herzogtum braucht sichere Bauplätze und muss Angriffe auf seine Infrastruktur einkalkulieren; die Krähen benötigen gegnerisch kontrollierte Lichtungen für Verschwörungen und manipulieren durch verdeckte Plättchen das Verhalten aller. Bergpässe, Turm und Fähre schaffen zusätzliche Brennpunkte. Informelle Bündnisse und gemeinsame Eindämmung eines Führenden bleiben wichtig.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "opportunism",
+      "political_positioning",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "information_management",
+      "threat_assessment"
+    ],
+    "description": "Das Herzogtum entscheidet, welche Minister seine Aktionsstruktur tragen, wo es Gebäude errichtet und wie viel militärische Absicherung sein Wachstum benötigt. Die Krähen wägen ab, welche Verschwörung an welchem Ort glaubwürdig und auslösbar ist, wie sie ihre geringe Truppenstärke verteilt und welche Informationen ihr Verhalten preisgibt. Auf beiden Seiten sind Kartenfarben, Herrschaft, Reichweite und die erwarteten Reaktionen der Gegner zentral.",
+    "interesting_dilemmas": "Das Herzogtum möchte schnell Minister gewinnen, macht sich mit jedem Gebäude aber verwundbarer und sichtbarer. Die Krähen möchten bedrohliche Plättchen legen, müssen dafür jedoch in gegnerisch beherrschte Gebiete gelangen und genug Präsenz zum späteren Umdrehen bewahren. Gegner wiederum entscheiden, ob sie eine passende Karte für sich behalten, zum sicheren Auskundschaften ausgeben oder das Risiko eines Angriffs auf ein unbekanntes Plättchen eingehen.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein schlecht geschütztes Gebäude kann beim Herzogtum nicht nur Punkte und Position, sondern auch einen Minister und damit künftige Aktionen kosten. Bei den Krähen können vorhersehbare Plättchen, zu dünne Präsenz oder falsches Timing mehrere Züge Vorbereitung entwerten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Identität der Krähenplättchen ist verborgen, bis sie ausgelöst, sicher ausgekundschaftet oder riskant entfernt werden. Hinzu kommen Roots Kartenhand, Kampfwürfel, unterschiedliche Fraktionspläne und die schwer vorhersehbare Bereitschaft anderer, einen Führenden anzugreifen. Die neuen Karten verändern zwar die Geografie, sind selbst aber offen und planbar.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Machtkampf im Wald zwischen einem unterirdischen Adelsstaat und einem dezentralen Krähen-Untergrundnetzwerk",
+    "integration_level": "integrated",
+    "description": "Das Herzogtum baut physische Stützpunkte, gewinnt Einfluss und bindet Minister an seine wachsende Verwaltung; der Verlust von Infrastruktur erschüttert entsprechend seine politische Ordnung. Die Krähen wirken dagegen durch verstreute Agenten, verdeckte Pläne und plötzliche Aufstände oder Sabotage. Bergtunnel, Turm und Fähre verändern Bewegung und Kontrolle auf eine räumlich verständliche Weise.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "suspicious",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Gebäude bedroht sind, welche Minister das Herzogtum bereits besitzt, wo die Krähen Plättchen gelegt haben und ob deren Verhalten Hinweise auf deren Identität liefert. Zugleich werden mögliche Angriffe, Koalitionen und die aktuelle Führungsposition diskutiert. Vorausplanung bleibt vorläufig, weil jeder Zug Herrschaft und Zugänge verändern kann.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "bluffing",
+      "information_sharing",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "rivalry",
+      "uncertainty"
+    ],
+    "secondary": [
+      "satisfaction",
+      "triumph",
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "regret",
+      "confidence"
+    ],
+    "description": "Das Herzogtum erzeugt Befriedigung durch eine wachsende, effizient verzahnte Ministerriege, aber auch Angst vor einem gezielten Infrastrukturverlust. Die Krähen leben vom Vergnügen, Gegner zu falschen Annahmen zu verleiten, und von der Spannung vor dem Umdrehen eines Plättchens. Da beide Fraktionen politisch falsch eingeschätzt werden können, wechseln Selbstvertrauen und Alarmbereitschaft häufig."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads",
+      "theme"
+    ],
+    "description": "Komik entsteht vor allem am Tisch: Ein offensichtlich wirkender Bluff kann doch stimmen, eine Gruppe kann sich in eine harmlose Verschwörung hineinsteigern oder ein Ministerium spektakulär zusammenbrechen. Das System ist jedoch primär spannungs- und konfliktorientiert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "take_that",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt betrifft nicht nur Krieger, sondern die Funktionsfähigkeit der Fraktionen. Angriffe auf Gebäude können das Ministerium schwächen; Verschwörungen können Figuren entfernen, Positionen verändern oder weitere Krähen hervorbringen. Die Karten fördern Kämpfe um Routen und besondere Orte. Politisch bleibt entscheidend, wer wen wann bremst.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "very_high",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Fraktionen besitzen klar strukturierte, aber sehr unterschiedliche Zugabläufe. Das Herzogtum kann mit wachsendem Ministerium längere Aktionsketten entwickeln; die Krähenzüge sind oft schlanker, verlangen jedoch sorgfältige Reihenfolge und Bluffplanung. Der Spielfluss bleibt aufmerksamkeitsintensiv, weil Kämpfe, Herrschaft und verdeckte Plättchen ständig neu bewertet werden.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Wartezeit ist merklich, wenn erfahrene Spieler komplexe Aktionsfolgen optimieren oder Neulinge fraktionsspezifische Regeln nachschlagen. Sie fühlt sich meist weniger leer an als in solitären Aufbauspielen, weil fremde Züge die eigene Infrastruktur, Verschwörungen und Bewegungswege direkt betreffen. Parallelplanung ist nur eingeschränkt zuverlässig.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die einzelnen Fraktionsabläufe sind erlernbar, doch ihre Beherrschung verlangt Verständnis für Matchups, Kartenökonomie, Reichweite, Bedrohungstempo und die politischen Erwartungen der Gruppe. Die Erweiterung erhöht vor allem die Wissensbreite des Gesamtsystems.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Das Herzogtum etabliert erste Gebäude und wählt die Richtung seines Ministeriums; die Krähen verteilen Agenten und erste verdeckte Plättchen, deren Glaubwürdigkeit noch schwer einzuschätzen ist. Auf der Bergkarte prägen geschlossene Wege die frühe Expansion besonders stark.",
+    "midgame": "Das Ministerium gewinnt an Aktionskraft, wird aber zu einem attraktiveren Angriffsziel. Die Krähen versuchen, mehrere glaubwürdige Drohungen aufzubauen und einzelne Verschwörungen im richtigen Moment auszulösen. Geöffnete Bergpässe, Turmkontrolle oder Fährnutzung verändern die räumlichen Prioritäten.",
+    "endgame": "Punktesprünge, gezielte Angriffe auf Schlüsselgebäude und überraschend ausgelöste Verschwörungen können das Rennen rasch drehen. Wie in Root wird die Schlussphase häufig politisch: Die Gruppe muss erkennen, wer unmittelbar gewinnen kann und wer noch die Reichweite besitzt, dies zu verhindern.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Die zwei Fraktionen, zwei Karten und zwei Wahrzeichen erweitern die Kombinationsmöglichkeiten deutlich. Noch stärker wirkt die systemische Varianz: Fraktionszusammenstellungen, Sitzordnung, Kartenhände, politische Beziehungen und die Fähigkeit der Gruppe, neue Bedrohungen einzuschätzen, erzeugen sehr unterschiedliche Partien. Die Krähen können verschiedene Bluffmuster verfolgen, während das Herzogtum seine Ministerauswahl und räumliche Absicherung an das Matchup anpassen muss."
+  },
+  "friction_points": [
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche asymmetrische Wissenslast",
+      "why_it_may_bother_some_players": "Die neuen Fraktionen bringen eigene Abläufe, Begriffe und Wechselwirkungen mit. Wer Root nur gelegentlich spielt, muss nicht nur die eigene Fraktion, sondern auch die Bedrohungslogik der Gegner verstehen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Stärke hängt von Matchup und Gruppenwissen ab",
+      "why_it_may_bother_some_players": "Das Herzogtum kann ungebremst eine starke Aktionsökonomie entwickeln, während die Krähen bei unerfahrenen Gegnern von übermässiger Unsicherheit profitieren oder bei sehr gezielter Kontrolle schwer ins Spiel kommen. Wahrgenommene Balance hängt daher stark von Fraktionsmix und Erfahrung ab.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Preisgabe von Ministern durch Gebäudeverlust",
+      "why_it_may_bother_some_players": "Ein Positionierungsfehler kann das Herzogtum gleichzeitig räumlich, punktuell und in seiner künftigen Aktionskapazität treffen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Verschwörungsplättchen",
+      "why_it_may_bother_some_players": "Spieler, die offene, vollständig berechenbare Konflikte bevorzugen, können das Raten und die asymmetrische Information als störend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Politische Eingriffe in das Schlussrennen",
+      "why_it_may_bother_some_players": "Gezielte Angriffe auf Gebäude oder Verschwörungen können entscheiden, welcher andere Spieler gewinnt. Die Verantwortung zur Eindämmung ist nicht immer gleich verteilt.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche und politische Folgewirkungen",
+      "why_it_may_bother_some_players": "Ministeraktionen, Kartenfarben, Herrschaft, verdeckte Plättchen und mögliche Vergeltung erzeugen Züge mit vielen Verzweigungen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte systemische Aufholhilfe",
+      "why_it_may_bother_some_players": "Nach dem Verlust wichtiger Infrastruktur oder mehrerer vorbereiteter Verschwörungen kann die eigene Position deutlich schwächer sein, ohne dass das System automatisch kompensiert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Bedrohungsbewertung durch die gesamte Runde",
+      "why_it_may_bother_some_players": "Wenn die Gruppe eine Fraktion ignoriert, übermässig verfolgt oder ihre Reichweite falsch einschätzt, kann die Partie einseitig wirken.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root um zwei mechanisch und psychologisch deutlich unterschiedliche Fraktionen erweitern möchten",
+      "gerne ständig beobachten, welche Infrastruktur und verdeckten Drohungen andere Spieler aufbauen",
+      "langfristiges Engine Building mit realer Verwundbarkeit mögen",
+      "Freude an Bluff, asymmetrischer Information und dem Lesen gegnerischen Verhaltens haben",
+      "räumliche Engpässe und Kartenmerkmale als strategische Faktoren schätzen",
+      "politische Bedrohungsbewertung und wechselnde Zweckbündnisse mögen",
+      "bereit sind, Matchups und Fraktionslogiken über mehrere Partien zu lernen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein eigenständiges Spiel statt zusätzlicher Inhalte für Root suchen",
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "verdeckte Informationen und Bluff im Konfliktspiel vermeiden wollen",
+      "harte Rückschläge durch gezielte Angriffe auf die eigene Engine frustrierend finden",
+      "Kingmaking und gemeinsame Eindämmung eines Führenden nicht mögen",
+      "nur die eigene Fraktion lernen möchten, ohne gegnerische Systeme verstehen zu müssen",
+      "eine unabhängig von Gruppe und Fraktionsmix gleichförmige Balance erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "political",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "group_dependent",
+      "highly_variable",
+      "reactive",
+      "spatial"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "political_area_control",
+      "bluff_driven_insurgency",
+      "vulnerable_engine_builder",
+      "high_interaction_strategy_game"
+    ],
+    "primary_experience_family": "Asymmetrisches politisches Konflikt- und Gebietskontrollspiel",
+    "secondary_experience_families": [
+      "Verwundbares Engine Building",
+      "Bluff und asymmetrische Information",
+      "Räumlicher Mehrparteienkonflikt"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Unterwelt-Erweiterung ergänzt Root um das unterirdische Herzogtum, die Krähenverschwörung und zwei Karten. Das Herzogtum baut Gebäude, sammelt Einfluss und rekrutiert Minister für eine wachsende Aktions-Engine, riskiert bei Gebäudeverlusten jedoch politische Ämter und damit künftige Effizienz. Die Krähen operieren mit wenigen Kriegern und verdeckten Verschwörungsplättchen; Gegner müssen Hinweise lesen, passende Karten zum sicheren Auskundschaften einsetzen oder riskant angreifen. Bergpässe, zentraler Turm und Fähre verändern Bewegungsrouten und lokale Anreize. Das Erlebnis ist hochinteraktiv, konfrontativ, politisch und stark gruppenabhängig. Langfristige Planung bleibt wichtig, wird aber durch Angriffe, Bluff, Karten und wechselnde Koalitionen laufend gestört. Geeignet ist die Erweiterung besonders für Root-Gruppen, die zusätzliche Asymmetrie, räumliche Spannung und anspruchsvolle Bedrohungsbewertung suchen.",
+    "preference_match_signals": [
+      "mag asymmetrische Fraktionen",
+      "mag direkte Spielerinteraktion",
+      "mag politisches Area Control",
+      "mag verwundbares Engine Building",
+      "mag Bluff und verdeckte Information",
+      "mag taktische Anpassung",
+      "mag räumliche Engpässe",
+      "mag emergente Konfliktgeschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keine gruppenabhängige Balance",
+      "mag keine harten Rückschläge",
+      "mag kein Kingmaking",
+      "mag keine asymmetrische Wissenslast",
+      "mag keine verdeckten Informationen",
+      "möchte verlässlich langfristig planen"
+    ],
+    "comparison_keywords": [
+      "asymmetry",
+      "high_interaction",
+      "political",
+      "area_control",
+      "engine_building",
+      "bluffing",
+      "hidden_information",
+      "spatial_pressure",
+      "direct_conflict",
+      "threat_assessment",
+      "group_dependent",
+      "reactive",
+      "map_variability"
+    ],
+    "embedding_text": "Root: Die Unterwelt-Erweiterung erweitert das asymmetrische Waldkriegssystem um zwei gegensätzliche Fraktionen und zwei Karten. Das unterirdische Herzogtum errichtet Gebäude, gewinnt Einfluss und rekrutiert Minister, die zusätzliche Aktionen und Wertungsmöglichkeiten bilden. Seine Engine ist leistungsfähig, aber verwundbar: Der Verlust eines Gebäudes kann zugleich einen Minister und damit langfristige Aktionskapazität kosten. Die Krähenverschwörung arbeitet mit wenigen Kriegern und verdeckten Verschwörungsplättchen. Sie blufft über Bomben, Überfälle und andere Effekte, während Gegner passende Handkarten zum sicheren Auskundschaften einsetzen oder beim Entfernen unbekannter Plättchen Risiken eingehen. Dadurch verbinden sich räumliche Positionierung, Kartenmanagement, psychologisches Lesen und Informationskrieg. Die Bergkarte kanalisiert Bewegung zunächst durch blockierte Wege und schafft Konkurrenz um einen zentralen Turm; die Seekarte setzt mit Fähre und zusätzlichem Kartenzug andere Bewegungsanreize. Das Spielgefühl bleibt hochinteraktiv, konfrontativ, politisch und reaktiv. Planung ist wichtig, wird aber durch Angriffe, Würfelkämpfe, Kartenhände, verdeckte Information und wechselnde Koalitionen gestört. Typische Emotionen sind Spannung, Misstrauen, Befriedigung über eine funktionierende Engine, Erleichterung nach einem gelungenen Bluff und Frustration über gezielte Rückschläge. Reibung entsteht durch hohe asymmetrische Wissenslast, gruppenabhängige Bedrohungsbewertung, Kingmaking-Potenzial und begrenzte Aufholhilfe. Passend für Root-Gruppen, die verwundbares Engine Building, Bluff, räumliche Engpässe und politische Mehrparteienkonflikte mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke und Frustrationstoleranz der Krähenverschwörung variiert deutlich mit Fraktionsmix, Kartenwahl und Erfahrung der Gruppe.",
+      "Downtime, Kommunikationsintensität und Kingmaking-Potenzial hängen stark von Spielstil und Vertrautheit mit Root ab.",
+      "Die konkrete Einbindung der enthaltenen Wahrzeichen kann je nach verwendeter Regel- oder Produktfassung variieren und ist für das Kernprofil nachrangig."
+    ]
+  }
+}

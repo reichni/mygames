@@ -1,0 +1,132 @@
+{
+  "id": 371942,
+  "name": "Die weisse Burg",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 80,
+  "maxPlaytime": 80,
+  "complexity": 3.08,
+  "rating": 7.97,
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag anspruchsvolle Optimierung",
+    "mag verkettete Bonusaktionen",
+    "mag knappe Ressourcen",
+    "mag langfristige Planung mit taktischer Anpassung",
+    "mag indirekte Spielerinteraktion",
+    "mag hohe Entscheidungsdichte",
+    "mag offene Information und hohe Kontrolle"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Analyseparalyse",
+    "möchte starke Aufholmechanismen",
+    "sucht intensive Kommunikation oder Verhandlung",
+    "mag keine harten Folgen ineffizienter Züge",
+    "sucht starke narrative Immersion",
+    "möchte den eigenen Zug vollständig parallel planen"
+  ],
+  "comparison_keywords": [
+    "dice_worker_placement",
+    "optimization",
+    "action_chains",
+    "resource_management",
+    "indirect_interaction",
+    "shared_dice_market",
+    "tactical_adaptation",
+    "strategic_planning",
+    "high_agency",
+    "tight_action_economy",
+    "analysis_paralysis",
+    "compact_euro"
+  ],
+  "short_profile": {
+    "elevator_description": "In einem stark verdichteten Eurogame setzt man Würfel als Arbeiter auf Aktionsfelder, verwaltet Ressourcen und entsendet Höflinge, Gärtner und Krieger an strategisch wichtige Orte der Burg Himeji. Da nur wenige Züge zur Verfügung stehen, soll möglichst jede Aktion Ressourcen, Folgeaktionen und Wertungen miteinander verketten. Das Spiel fühlt sich konzentriert, knapp und belohnend an, kann aber durch die Vielzahl ineinandergreifender Möglichkeiten zum Grübeln verleiten.",
+    "core_hook": "Mit nur wenigen Hauptzügen versucht man, aus einem gemeinsam veränderlichen Würfelangebot möglichst lange Ketten aus Ressourcen, Figurenbewegungen und Folgeaktionen herauszuholen.",
+    "player_mindset": "Welche Würfelfarbe und welcher Wert öffnen mir jetzt die effizienteste Aktionskette, ohne dass mir die anderen den benötigten Würfel, Platz oder Bonus zuvor wegnehmen?"
+  },
+  "compact_summary": "Die weisse Burg ist ein stark verdichtetes Eurogame, in dem offene Würfel aus einem gemeinsamen Angebot genommen und als Arbeiter auf Aktionsfelder gesetzt werden. Farbe, Wert und Platzierung bestimmen Kosten, Erträge und mögliche Folgeaktionen. Der Kernreiz besteht darin, aus sehr wenigen Hauptzügen lange, effiziente Ketten zu bauen und Höflinge, Gärtner sowie Krieger für unterschiedliche Wertungen zu positionieren. Interaktion entsteht indirekt durch Würfelentnahme, Blockaden, veränderte Aktionsbedingungen und Konkurrenz um Positionen; Kommunikation spielt kaum eine Rolle. Das Spiel belohnt langfristige Vorbereitung, verlangt wegen fremder Zugriffe aber häufig taktische Anpassung. Zufall variiert das offene Puzzle, während Entscheidungen den Erfolg deutlich stärker prägen. Es passt besonders zu Spielern, die knappe Ressourcen, hohe Entscheidungsdichte und anspruchsvolle Optimierung mögen, kann aber Grübeln, Downtime und harte Folgen ineffizienter Züge erzeugen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus sehr wenigen Aktionen maximalen Ertrag herausholen",
+      "Freude an eng verzahnten Ressourcen- und Aktionsketten haben",
+      "langfristige Vorbereitung mit taktischer Anpassung an ein gemeinsames Angebot verbinden möchten",
+      "indirekte Konkurrenz und Blockaden mögen, ohne direkte Angriffe zu benötigen",
+      "während fremder Züge aufmerksam beobachten, welche Optionen verschwinden",
+      "kompakte, anspruchsvolle Euro-Puzzles mit hoher Entscheidungsdichte schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "lange Berechnungen und Optimierungsvergleiche vermeiden möchten",
+      "nach Fehlern deutliche Aufholmechanismen erwarten",
+      "vor allem Verhandlung, Gespräch oder direkte Konfrontation suchen",
+      "ein historisches Thema hauptsächlich durch Erzählung und starke Rollenidentifikation erleben möchten",
+      "ungern Pläne ändern, wenn Mitspieler gemeinsame Optionen wegnehmen",
+      "bei Wertungen jederzeit intuitiv erkennen möchten, wer vorne liegt"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele ineinandergreifende Optionen pro Würfelwahl",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Da Farbe, Wert, Kosten, Aktionsort, Ressourcenfolgen und mögliche Ketten gleichzeitig bewertet werden, können gründliche Spieler lange rechnen und den Spielfluss bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Wenig Raum für ineffiziente Hauptaktionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die geringe Zahl an Zügen macht vergessene Kosten, falsche Reihenfolgen oder schwache Einsätze überproportional folgenreich. Ein misslungener Zug lässt sich nur schwer vollständig ausgleichen."
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starker Fokus auf Effizienzrechnung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Atmosphäre, Erzählung oder soziale Dynamik sucht, kann die Partie trotz des historischen Rahmens vor allem als abstraktes Ressourcen- und Kombinationspuzzle erleben."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Berechnungen bei komplexen Aktionsketten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl fremde Züge relevant sind, kann man den eigenen Zug nicht vollständig vorplanen. In grübellastigen Gruppen entstehen daher merkliche Wartephasen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Frühe Effizienzvorteile sind schwer einzuholen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer früh Ressourcenzyklen verfehlt oder Zusatzaktionen schlechter nutzt, erhält nur begrenzte systemische Hilfe, um den Rückstand später aufzuholen."
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Mehrere miteinander verknüpfte Wertungswege",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Vor allem in frühen Partien ist schwer einzuschätzen, wie stark Figurenpositionen, Mehrheiten und vorbereitete Wertungen im Verhältnis zueinander sind. Dadurch kann der Endstand überraschender wirken als die weitgehend offene Information erwarten lässt."
+    }
+  ]
+}

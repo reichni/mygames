@@ -1,0 +1,126 @@
+{
+  "id": 17053,
+  "name": "Sleeping Queens",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2005,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.06,
+  "rating": 6.47,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 5,
+    "confrontation": 6,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 7,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag leichte direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag Handmanagement",
+    "mag einfache Zahlenmuster",
+    "mag kurze Züge und wenig Downtime",
+    "mag spielerisches Take-that",
+    "mag sichtbare Sammelrennen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen deutlichen Kartenziehzufall",
+    "mag keine gezielten Angriffe",
+    "möchte langfristig planen",
+    "möchte hohe strategische Tiefe",
+    "mag keine einfachen Rechenaufgaben",
+    "möchte bereits erzielten Fortschritt nicht verlieren"
+  ],
+  "comparison_keywords": [
+    "hand_management",
+    "take_that",
+    "card_draw",
+    "addition",
+    "set_collection",
+    "tactical",
+    "interactive",
+    "race",
+    "low_downtime",
+    "family_card_game",
+    "counter_cards",
+    "swingy"
+  ],
+  "short_profile": {
+    "elevator_description": "Man spielt Zahlen- und Figurenkarten aus, weckt schlafende Königinnen und sammelt deren Punkte. Könige bringen Königinnen ins eigene Reich, während Ritter sie stehlen und Zaubertränke sie wieder einschläfern können; passende Abwehrkarten verhindern solche Angriffe. Das Ergebnis ist ein leichtes, lebhaftes Kartenspiel aus Handmanagement, kleinen Rechenaufgaben und direktem Ärgern.",
+    "core_hook": "Wer seine Zahlenkarten durch einfache Additionsgleichungen geschickt ablegt, kommt schneller an die Figurenkarten, mit denen Königinnen geweckt, gestohlen, verteidigt oder wieder schlafen gelegt werden.",
+    "player_mindset": "Welche Karten kann ich effizient abwerfen, welche Figurenkarte sollte ich für Angriff oder Verteidigung behalten, und welche gegnerische Königin ist das lohnendste Ziel?"
+  },
+  "compact_summary": "Sleeping Queens ist ein leichtes, direkt interaktives Kartenspiel, in dem Könige verdeckte Königinnen wecken und Ritter oder Zaubertränke gegnerische Sammlungen angreifen. Drachen und Zauberstäbe kontern diese Eingriffe. Zahlenkarten werden einzeln, paarweise oder als gültige Additionsgleichung abgelegt; wer mehrere Karten zugleich loswird, erneuert seine Hand schneller und findet eher nützliche Figurenkarten. Das Spiel fühlt sich verspielt, taktisch und gelegentlich schadenfroh an. Langfristige Planung ist begrenzt, weil Kartenziehen, verdeckte Königinnen und gegnerische Angriffe den Verlauf stark beeinflussen. Züge sind kurz, Kommunikation ist optional und die sichtbare Führung zieht häufig Gegenangriffe an. Es passt besonders zu Spielern, die einfache Rechenmuster, schnelle Improvisation und mildes Take-that mögen, weniger zu Spielern mit hohem Kontrollbedürfnis.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "ein leichtes Kartenspiel mit kurzen, klaren Zügen mögen",
+      "Freude an einfachen Additionsmustern und effizientem Handkartenabbau haben",
+      "direktes Stehlen und Kontern in spielerischer Form mögen",
+      "gern taktisch mit einer zufälligen Kartenhand improvisieren",
+      "sichtbare Wettrennen mit häufigen kleinen Führungswechseln mögen",
+      "ein zugängliches Spiel mit märchenhaftem Thema suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien mit hoher Kontrolle entwickeln möchten",
+      "gezielte Angriffe auf den eigenen Fortschritt frustrierend finden",
+      "starken Einfluss des Kartenziehens vermeiden möchten",
+      "tiefe oder über viele Partien stark wechselnde Entscheidungsräume erwarten",
+      "einfache Rechenaufgaben im Spiel nicht mögen",
+      "eine immersive Geschichte statt eines abstrakten Sammelrennens mit Märchenthema suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starke Abhängigkeit von gezogenen Figurenkarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine Hand voller Zahlenkarten kann deutlich weniger unmittelbaren Einfluss bieten als eine Folge aus Königen, Angriffen und passenden Abwehrkarten. Effizientes Ablegen mildert dies, gleicht es aber nicht vollständig aus."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Stehlen und Einschläfern gesammelter Königinnen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ungern bereits erzielte Fortschritte verliert oder persönliche Zielwahl als unfair empfindet, kann die direkte Interaktion frustrierend finden."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Sichtbare Führung zieht Angriffe an",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Spieler kurz vor dem Sieg werden naheliegenderweise bevorzugt angegriffen und können mehrere Rückschläge hintereinander erleben."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Begrenzte Bandbreite an Zugarten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Trotz wechselnder Karten wiederholt sich der Ablauf aus Zahlen abwerfen, Königin wecken und Königin angreifen relativ schnell."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedlich starke Königinnen und Sonderwirkungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Das zufällige Aufdecken besonders wertvoller oder nützlicher Königinnen kann sich stärker anfühlen als die vorausgehende Entscheidung."
+    }
+  ]
+}

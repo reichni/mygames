@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Decrypto - Jubiläumsedition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei Teams übermitteln dreistellige Codes, indem sie Hinweise zu vier geheimen Schlüsselwörtern geben. Die eigenen Mitspieler sollen die Zuordnung verstehen, während das gegnerische Team aus den über mehrere Runden gesammelten Hinweisen möglichst wenig ableiten darf. Daraus entsteht ein konzentriertes Wort- und Deduktionsduell, das mit jeder Runde angespannter und informationsreicher wird.",
+    "core_hook": "Jeder Hinweis muss für das eigene Team eindeutig genug, für die Gegner aber langfristig undurchschaubar bleiben.",
+    "player_mindset": "Welche Verbindung erkennen meine Mitspieler sofort, ohne dass ich den Gegnern ein dauerhaft brauchbares Muster zu unseren Schlüsselwörtern liefere?",
+    "one_paragraph_summary": "Decrypto verbindet kreative Hinweisgebung mit fortlaufender Mustererkennung. Ein Team kennt vier eigene Schlüsselwörter und versucht, eine geheime Reihenfolge dieser Wörter durch passende Hinweise zu vermitteln; das andere Team hört mit und ordnet alle Hinweise früheren Beobachtungen zu. Gute Hinweise lösen deshalb nicht nur das aktuelle Kommunikationsproblem, sondern verwalten zugleich den Informationsvorsprung für spätere Runden. Der Zufall bestimmt vor allem die Codes und Wortkonstellationen, während Erfolg überwiegend von Assoziationen, präziser Kommunikation, Notizen und dem Lesen gegnerischer Denkmuster abhängt."
+  },
+  "core_experience": {
+    "what_you_do": "Man gibt nacheinander Hinweise zu geheimen Schlüsselwörtern, entschlüsselt die Hinweise des eigenen Teams und protokolliert die gegnerischen Hinweise, um deren aktuelle Codes abzufangen. Dabei muss man neue Assoziationen finden, die intern verständlich sind, aber nicht zu deutlich verraten, welches gegnerische Schlüsselwort jeweils gemeint ist.",
+    "central_appeal": [
+      {
+        "type": "information_management",
+        "label": "Kontrollierte Informationsweitergabe",
+        "explanation": "Jeder Hinweis soll dem eigenen Team helfen, wird aber zugleich Teil eines wachsenden gegnerischen Datensatzes. Man wägt unmittelbare Verständlichkeit gegen langfristige Geheimhaltung ab."
+      },
+      {
+        "type": "deduction",
+        "label": "Kumulative Mustererkennung",
+        "explanation": "Gegnerische Hinweise werden über mehrere Runden verglichen und zu vermuteten Bedeutungsfeldern gebündelt. Einzelne vage Hinweise gewinnen durch Wiederholung und Kombination an Aussagekraft."
+      },
+      {
+        "type": "creativity",
+        "label": "Präzise Assoziationen",
+        "explanation": "Die Hinweisgebung verlangt immer neue gedankliche Brücken zu denselben Wörtern, ohne frühere Hinweise zu wiederholen oder zu offensichtlich zu werden."
+      },
+      {
+        "type": "cooperation",
+        "label": "Teaminterne Verständigung",
+        "explanation": "Erfolg hängt davon ab, gemeinsame Assoziationen und Denkweisen zu nutzen, ohne sich in mehrdeutigen oder zu privaten Bezügen zu verlieren."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Lesen fremder Hinweislogik",
+        "explanation": "Man versucht nicht nur Wörter zu erraten, sondern zu verstehen, wie das gegnerische Team Kategorien bildet und welche gedanklichen Wege seine Hinweisgeber bevorzugen."
+      }
+    ],
+    "distinctive_traits": [
+      "Hinweise werden nicht nach einmaligem Gebrauch bedeutungslos, sondern bleiben als gegnerisches Beweismaterial für spätere Runden relevant.",
+      "Die eigenen Schlüsselwörter sind dem ganzen Team bekannt; das Rätsel besteht in der geheimen Reihenfolge, nicht im Erraten der Wörter.",
+      "Dieselbe Information wirkt gleichzeitig kooperativ nach innen und kompetitiv nach außen.",
+      "Die Deduktion verdichtet sich organisch: Frühe Vermutungen sind unsicher, spätere Abfangversuche beruhen auf einem immer reicheren Hinweisarchiv.",
+      "Kreativität wird durch Geheimhaltung begrenzt, sodass der auffälligste oder eleganteste Hinweis oft nicht der sicherste ist."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 2,
+    "communication": 9,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 5,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede relevante Information stammt von Mitspielern oder wird für sie erzeugt. Eigene Hinweise verändern unmittelbar, was beide Teams verstehen und in späteren Runden folgern können.",
+    "tension": "Spannung entsteht aus der doppelten Prüfung jedes Hinweises und aus Abfangversuchen, bei denen sich zeigt, ob die gesammelten Notizen bereits für eine belastbare Zuordnung reichen.",
+    "confrontation": "Die Teams arbeiten direkt gegeneinander, greifen aber keine persönlichen Spielbereiche an. Die Gegnerschaft äußert sich vor allem als Informationsduell und Wettlauf um korrekte Codes.",
+    "planning_vs_reacting": "Man kann Hinweisfelder und mögliche Assoziationen vorausdenken, muss aber auf zufällige Codefolgen, frühere Hinweise und die wachsenden Vermutungen der Gegner reagieren. Taktische Anpassung überwiegt langfristige Planung.",
+    "uncertainty_and_luck": "Unsicherheit entsteht hauptsächlich durch fremde Assoziationen, mehrdeutige Sprache und unbekannte Codes. Zufall variiert die Aufgabenstellung, entscheidet aber selten ohne menschliche Fehlinterpretation über Erfolg oder Misserfolg.",
+    "communication": "Verbale Hinweise und teaminterne Diskussion sind der Kern des Spiels. Präzision, gemeinsamer Kontext und die Fähigkeit, alternative Deutungen zu prüfen, sind wichtiger als bloße Wortgewandtheit.",
+    "downtime_and_parallel_play": "Während Hinweise entstehen oder ausgewertet werden, können beide Teams mitdenken, Notizen vergleichen und gegnerische Muster prüfen. Nur längeres Grübeln einzelner Hinweisgeber kann den Fluss bremsen.",
+    "humor": "Komik entsteht häufig aus schrägen Assoziationen, überraschenden Fehlinterpretationen und der nachträglichen Erklärung eines vermeintlich eindeutigen Hinweises. Sie ist präsent, aber nicht das eigentliche Ziel.",
+    "emotional_intensity": "Knapp abgefangene Codes, riskante Hinweise und selbstbewusste Fehlinterpretationen erzeugen Jubel, Erleichterung und Frustration. Die Intensität bleibt meist spielerisch statt aggressiv.",
+    "theme": "Das Abhören verschlüsselter Kommunikation wird mechanisch gut gestützt: Hinweise werden protokolliert, Muster analysiert und Codes abgefangen. Die Spionagefiktion rahmt jedoch ein weitgehend abstraktes Wort- und Logikspiel.",
+    "player_agency": "Hinweisqualität, Diskussion und Deduktion bestimmen den Ausgang deutlich. Die vorgegebenen Wörter und Codes setzen Grenzen, lassen aber viel Raum für kreative und analytische Entscheidungen.",
+    "mistakes_and_recovery": "Ein zu offensichtlicher Hinweis kann den Gegnern mehrere Runden lang helfen, während ein zu obskurer Hinweis sofort eine Fehlkommunikation auslöst. Einzelne Fehler sind relevant, führen aber nicht zwangsläufig zu einem uneinholbaren Rückstand."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "deduction",
+      "cooperation",
+      "racing",
+      "indirect_competition",
+      "information_exchange"
+    ],
+    "description": "Die Interaktion ist nahezu vollständig informationsbasiert. Innerhalb des Teams werden Hinweise interpretiert und Hypothesen abgestimmt; zwischen den Teams werden dieselben Äußerungen belauscht, protokolliert und gegen frühere Muster geprüft. Auch ohne direkte Angriffe beeinflusst jede Formulierung die Entscheidungen aller Beteiligten.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "creative_thinking",
+      "information_management",
+      "psychological_reading",
+      "risk_management",
+      "tactical_adaptation",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Hinweisgeber wählen Assoziationen, deren Bedeutung für das eigene Team klar genug und für die Gegner möglichst schwer einzuordnen ist. Die übrigen Spieler gewichten frühere Hinweise, suchen semantische Gemeinsamkeiten, verwerfen falsche Hypothesen und entscheiden, wie sicher eine Codezuordnung tatsächlich ist.",
+    "interesting_dilemmas": "Ein naheliegender Hinweis erhöht die Chance auf eine sofort korrekte teaminterne Entschlüsselung, kann aber das zugehörige Schlüsselwort dauerhaft offenlegen. Ein indirekter Hinweis schützt das Geheimnis, riskiert jedoch Missverständnisse im eigenen Team. Zusätzlich muss man entscheiden, ob ein gegnerisches Muster schon stabil genug für einen Abfangversuch ist oder ob man sich von einer zufälligen Ähnlichkeit täuschen lässt.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler können unmittelbar einen Fehlkommunikationsmarker verursachen oder den Gegnern eine wertvolle Zuordnung liefern. Da Hinweise dauerhaft sichtbar bleiben, kann eine unvorsichtige Formulierung langfristig nachwirken; dennoch erlauben neue Codes und gegnerische Irrtümer häufig eine Erholung.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "variable_setup"
+    ],
+    "description": "Die Schlüsselwörter des gegnerischen Teams und die aktuellen Codes sind verborgen. Selbst bekannte Hinweise bleiben mehrdeutig, weil ihre Bedeutung von individuellen Assoziationen und dem Kontext früherer Runden abhängt. Wechselnde Wortkombinationen verhindern feste Lösungsrezepte.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Rivalisierende Kryptografie-Teams übermitteln Codes und versuchen, die verschlüsselte Kommunikation der Gegenseite abzufangen.",
+    "integration_level": "supported",
+    "description": "Das Sammeln von Hinweisen, Rekonstruieren gegnerischer Bedeutungen und Abfangen von Codes vermittelt glaubhaft das Gefühl eines Kommunikations- und Gegenaufklärungsduells. Die eigentliche Tätigkeit bleibt jedoch semantische Assoziation statt technischer Kryptografie.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "social",
+      "focused",
+      "competitive",
+      "conversational",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man hört gegnerischen Hinweisen aufmerksam zu, ergänzt Notizen, gruppiert Begriffe nach vermuteten Schlüsselwörtern und diskutiert im eigenen Team mögliche Codefolgen. Dadurch bleiben fast alle Beteiligten auch dann aktiv, wenn sie gerade keinen Hinweis geben.",
+    "communication_style": [
+      "strategic_discussion",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "anticipation",
+      "satisfaction",
+      "uncertainty"
+    ],
+    "secondary": [
+      "surprise",
+      "laughter",
+      "triumph",
+      "relief",
+      "frustration",
+      "regret",
+      "camaraderie",
+      "rivalry"
+    ],
+    "description": "Das Spiel erzeugt vor allem die Spannung, ob eine gedankliche Verbindung nur im eigenen Team funktioniert oder bereits von der Gegenseite durchschaut wurde. Gelungene Abfangmanöver fühlen sich wie echte Erkenntnissprünge an; missverstandene Hinweise führen oft zugleich zu Frustration und Gelächter."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads",
+      "absurd_situations"
+    ],
+    "description": "Humor entsteht aus unerwarteten Bedeutungsbrücken und daraus, dass ein Hinweis für den Hinweisgeber vollkommen logisch, für das Team aber grotesk unverständlich wirkt. Sachlich spielende Gruppen können das Erlebnis deutlich ernster halten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt besteht im Abhören und Entschlüsseln gegnerischer Kommunikation, nicht in Angriffen oder Zerstörung. Beide Teams versuchen, schneller belastbare Muster zu erkennen, während sie ihre eigenen Bedeutungen verschleiern.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zügig zwischen kreativer Hinweisfindung, paralleler Teamberatung und kurzer Auflösung. Mit zunehmender Informationsmenge werden Diskussionen fundierter und Abfangversuche häufiger, ohne dass sich die Grundstruktur wesentlich verkompliziert.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Phasen binden beide Teams gleichzeitig ein, weil jeder Hinweis für beide Seiten relevant ist. Wartezeit entsteht hauptsächlich, wenn ein Hinweisgeber lange nach einer sicheren Assoziation sucht oder ein Team seine Hypothesen ausdiskutiert.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Abläufe sind schnell erfassbar, doch gute Hinweise verlangen Erfahrung mit Informationslecks, Mehrdeutigkeit und den Denkgewohnheiten der eigenen Gruppe. Meisterschaft zeigt sich weniger in Regelkenntnis als in semantischer Disziplin und sauberer Notizarbeit.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn fehlen den Gegnern Vergleichsdaten, sodass Hinweise relativ frei gewählt werden können und Abfangversuche oft noch spekulativ sind.",
+    "midgame": "Die Hinweislisten verdichten sich zu Bedeutungsfeldern. Frühere Formulierungen werden neu bewertet, und Hinweisgeber müssen zunehmend vermeiden, bereits erkennbare Muster zu bestätigen.",
+    "endgame": "Wenige Punkte oder Fehler können die Partie entscheiden; nahezu jeder neue Hinweis droht eine gegnerische Zuordnung zu vervollständigen. Die Auflösung eines entscheidenden Codes wirkt meist klar und spannend.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Wechselnde Schlüsselwörter und Codefolgen erzeugen ständig neue Assoziationsprobleme, obwohl der strukturelle Ablauf stabil bleibt. Besonders stark variiert das Erlebnis mit Sprachgefühl, gemeinsamem Wissen, Risikobereitschaft und Hinweisstil der Beteiligten."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von gemeinsamem Sprach- und Assoziationsraum",
+      "why_it_may_bother_some_players": "Stark unterschiedliche Sprachsicherheit, kulturelle Bezüge oder Denkstile können einzelne Teammitglieder benachteiligen und Hinweise schwerer einschätzbar machen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Langes Suchen nach einem sicheren Hinweis",
+      "why_it_may_bother_some_players": "Da ein Hinweis zugleich verständlich und geheim bleiben soll, können perfektionistische Hinweisgeber den ansonsten flüssigen Rhythmus deutlich bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleichgewicht in Teamdiskussionen",
+      "why_it_may_bother_some_players": "Sehr selbstsichere oder wortgewandte Personen können Hypothesen vorgeben und leisere Teammitglieder aus der gemeinsamen Deduktion drängen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Kumulative Auswertung vieler Hinweise",
+      "why_it_may_bother_some_players": "Obwohl Notizen helfen, verlangt die Partie fortlaufend, frühere Begriffe zu vergleichen und mehrere mögliche Bedeutungsfelder im Blick zu behalten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Informationslecks",
+      "why_it_may_bother_some_players": "Ein zu eindeutiger Hinweis kann den Gegnern nicht nur einmal, sondern für alle folgenden Codes eine verlässliche Zuordnung liefern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kreative Wortassoziationen mit logischer Deduktion verbinden",
+      "Freude daran haben, gegnerische Aussagen über mehrere Runden zu protokollieren und Muster zu erkennen",
+      "Teamkommunikation mögen, bei der Präzision wichtiger ist als freie Plauderei",
+      "Spiele schätzen, in denen fast alle auch außerhalb des eigenen Zuges aufmerksam beteiligt sind",
+      "gerne zwischen kurzfristiger Verständlichkeit und langfristiger Geheimhaltung abwägen",
+      "aus Fehlinterpretationen und überraschenden Gedankengängen sowohl Spannung als auch Humor ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Wortspiele oder offene Assoziationsaufgaben grundsätzlich ungern spielen",
+      "sich bei sprachlicher Mehrdeutigkeit schnell unfair behandelt fühlen",
+      "lieber unabhängig planen als im Team Hypothesen auszuhandeln",
+      "ungern unter Beobachtung kreative Hinweise formulieren",
+      "ein stark thematisches Spionageerlebnis statt eines abstrakten Informationsduells erwarten",
+      "von sehr wortgewandten oder dominanten Mitspielern leicht aus Diskussionen verdrängt werden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "deduction_focused",
+      "social",
+      "team_based",
+      "high_agency",
+      "low_downtime",
+      "reactive",
+      "group_dependent",
+      "table_talk_heavy",
+      "tense",
+      "creative"
+    ],
+    "similar_experience_tags": [
+      "team_word_deduction",
+      "competitive_information_game",
+      "creative_clue_giving",
+      "cumulative_pattern_deduction",
+      "shared_information_race"
+    ],
+    "primary_experience_family": "kompetitives Team-Wortdeduktionsspiel",
+    "secondary_experience_families": [
+      "kreatives Hinweisgebungsspiel",
+      "Informationsmanagement",
+      "Mustererkennungsduell"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Decrypto ist ein kompetitives Teamspiel über kreative Hinweisgebung und kumulative Deduktion. Jedes Team kennt vier eigene Schlüsselwörter und muss wechselnde dreistellige Codes durch Hinweise übermitteln. Die eigenen Mitspieler sollen die gemeinte Reihenfolge erkennen, während die Gegner alle Hinweise protokollieren und daraus Zuordnungen ableiten. Der Kernreiz liegt im Informationsdilemma: Ein klarer Hinweis ist kurzfristig sicher, kann aber das Schlüsselwort für spätere Abfangversuche offenlegen. Die Partie ist sehr interaktiv, kommunikativ und meist angespannt, ohne direkte Angriffe oder Take-that. Zufall variiert Wörter und Codes, während Entscheidungen, Sprachgefühl und Mustererkennung den Ausgang dominieren. Fast alle können parallel mitdenken, sodass wenig Leerlauf entsteht. Besonders passend ist das Spiel für Gruppen, die Wortassoziationen, Teamdiskussionen und das Lesen fremder Denkweisen mögen.",
+    "preference_match_signals": [
+      "mag kreative Wortassoziationen",
+      "mag kompetitive Teamspiele",
+      "mag kumulative Deduktion",
+      "mag hohe Spielerinteraktion",
+      "mag Informationsmanagement",
+      "mag paralleles Mitdenken",
+      "mag taktische Anpassung",
+      "mag spannungsvolle Kommunikation"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Wortspiele",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte unabhängig statt im Team entscheiden",
+      "mag keine mehrdeutigen Hinweise",
+      "möchte keine soziale Exponiertheit beim Hinweisgeben",
+      "erwartet starke narrative Immersion"
+    ],
+    "comparison_keywords": [
+      "word_deduction",
+      "team_vs_team",
+      "clue_giving",
+      "information_leakage",
+      "pattern_recognition",
+      "high_interaction",
+      "communication",
+      "low_luck",
+      "low_downtime",
+      "group_dependent",
+      "creative",
+      "tactical",
+      "code_interception"
+    ],
+    "embedding_text": "Decrypto ist ein kompetitives Team-Wortspiel, in dem vier geheime Schlüsselwörter mit wechselnden dreistelligen Codes verknüpft werden. Ein Hinweisgeber formuliert zu den geforderten Wörtern Assoziationen; das eigene Team soll daraus die richtige Reihenfolge ableiten, während das gegnerische Team mithört, alle Hinweise notiert und versucht, spätere Codes abzufangen. Die zentrale Entscheidung ist ein Informationsdilemma: Naheliegende Hinweise erleichtern die aktuelle Entschlüsselung, verraten aber langfristig, welches Schlüsselwort gemeint ist; indirekte Hinweise schützen das Geheimnis, erhöhen jedoch das Risiko teaminterner Fehlkommunikation. Das Erlebnis ist sehr interaktiv, kommunikativ, analytisch und zunehmend angespannt. Früh sind gegnerische Zuordnungen spekulativ, später verdichten sich Hinweislisten zu erkennbaren Bedeutungsfeldern. Planung ist möglich, doch taktische Anpassung an Codes, frühere Formulierungen und gegnerische Hypothesen dominiert. Zufall liefert Wortkonstellationen und Codefolgen, hat aber weniger Einfluss als Kreativität, Sprachgefühl, Notizarbeit und Deduktion. Während fremder Aktionen bleiben fast alle durch Zuhören, Diskutieren und Mustervergleich beteiligt. Das Spionage- und Kryptografiethema stützt das Abhören und Abfangen, bleibt aber Rahmen eines abstrakten semantischen Duells. Typische Emotionen sind Spannung, cleveres Erfolgserleben, Überraschung, Erleichterung und humorvolle Frustration über missverstandene Hinweise. Reibung entsteht durch sprachliche Unterschiede, dominante Teammitglieder, langes Grübeln und dauerhaft schädliche Informationslecks. Passend für Gruppen, die Wortassoziationen, Teamkommunikation und kumulative Mustererkennung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Jubiläumsedition kann gegenüber der ursprünglichen Ausgabe zusätzliche Inhalte oder eine veränderte Präsentation enthalten; das Profil bewertet das grundlegende Spielerlebnis von Decrypto.",
+      "Humor, Diskussionsintensität und Dominanzrisiko hängen besonders stark von der konkreten Gruppe ab."
+    ]
+  }
+}

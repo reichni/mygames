@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Skull King",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Skull King ist ein Stichspiel, in dem man vor jeder Runde exakt vorhersagt, wie viele Stiche man gewinnen wird. Mit steigender Handkartenzahl wachsen Informationsmenge und Risiko; Sonderkarten brechen die normale Farbhierarchie auf und sorgen für überraschende Wendungen. Der Reiz liegt nicht im Maximieren der Stiche, sondern darin, das eigene Gebot punktgenau zu erfüllen und dabei die Absichten der anderen zu lesen.",
+    "core_hook": "Jeder gewonnene Stich kann ebenso schädlich wie nützlich sein, weil nur die exakte Erfüllung des eigenen Gebots zählt.",
+    "player_mindset": "Wie steuere ich meine Hand auf genau die angesagte Stichzahl, welche Sonderkarten sind noch im Umlauf, und wann kann ich anderen einen unerwünschten Stich zuschieben?",
+    "one_paragraph_summary": "Skull King verbindet klassisches Stichspiel mit simultanen Vorhersagen und einer Hierarchie asymmetrischer Sonderkarten. Anfangs sind Gebote stark von Unsicherheit geprägt; im Verlauf einer Runde versucht man durch Kartenlesen, Timing und gezieltes Gewinnen oder Verlieren exakt auf dem eigenen Ziel zu landen. Da die Ziele der Mitspieler bekannt sind, wird jeder Stich zu einem kleinen Positionskampf: Man kann helfen, blockieren oder jemanden zu einem unerwünschten Stich zwingen. Zufällige Kartenverteilung und einzelne schwer kalkulierbare Sonderkarten erzeugen Schwankungen, doch gutes Handmanagement und die Beobachtung bereits gespielter Karten bleiben entscheidend."
+  },
+  "core_experience": {
+    "what_you_do": "Zu Beginn jeder Runde erhält man eine wachsende Kartenhand und sagt gleichzeitig an, wie viele Stiche man gewinnen wird. Anschließend spielt man nach Stichspielregeln Karten aus, bedient Farben, setzt Trumpf und nutzt Sonderkarten mit eigenen Rangbeziehungen. Dabei versucht man nicht nur, gewünschte Stiche zu sichern, sondern auch überzählige Stiche zu vermeiden und die Gebote der anderen zu stören.",
+    "central_appeal": [
+      {
+        "type": "probability_management",
+        "label": "Exakte Stichprognose",
+        "explanation": "Man bewertet die Stärke einer Hand unter Unsicherheit und muss sich auf eine konkrete Zahl festlegen, statt nur möglichst viele Stiche anzustreben."
+      },
+      {
+        "type": "hand_management",
+        "label": "Kontrolliertes Gewinnen und Verlieren",
+        "explanation": "Starke und schwache Karten müssen so getaktet werden, dass die eigene Stichzahl exakt erreicht wird; ein zusätzlicher Sieg kann eine erfolgreiche Runde ruinieren."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf jeden Stich",
+        "explanation": "Ausgespielte Farben, Sonderkarten und der aktuelle Stand der Gebote verändern laufend, welche Karten sicher oder riskant sind."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Lesen gegnerischer Ziele",
+        "explanation": "Die offenen Gebote verraten, wer Stiche sucht oder vermeiden muss, und machen das Verhalten der Mitspieler teilweise interpretierbar und manipulierbar."
+      },
+      {
+        "type": "interaction",
+        "label": "Unerwünschte Stiche zuschieben",
+        "explanation": "Durch Ausspiel, Trumpf und Sonderkarten kann man andere gezielt über ihr Gebot treiben oder ihnen benötigte Stiche entziehen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das exakte Gebot kehrt die übliche Stichspiellogik um: Gewinnen ist nur bis zu einer selbst gesetzten Grenze erwünscht.",
+      "Die Handkartenzahl steigt von Runde zu Runde, wodurch sich kurze, volatile Prognosen allmählich zu längeren Planungsaufgaben entwickeln.",
+      "Piraten, Fluchtkarten, Meerjungfrauen und der Skull King bilden eine Sonderhierarchie, die klassische Farbstärke mit gezielten Kontern überlagert.",
+      "Offene Gebote schaffen wechselnde taktische Rollen: Wer sein Ziel bereits erreicht hat, spielt plötzlich vor allem auf Schadensbegrenzung oder Störung.",
+      "Hohe Belohnungen für riskante Ansagen und bestimmte Sonderkartenkonstellationen können deutliche Punkteschwankungen erzeugen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede ausgespielte Karte beeinflusst, wer einen Stich erhält, und damit unmittelbar die Erfüllung mehrerer Gebote. Besonders gegen Ende einer Runde lassen sich unerwünschte Stiche gezielt zuschieben oder benötigte Stiche abfangen.",
+    "tension": "Die Spannung entsteht aus der exakten Zielvorgabe. Sobald man nahe am Gebot liegt, kann jede verbleibende Karte die Runde retten oder kippen; Nullgebote sind besonders nervös, weil bereits ein einziger Stich schadet.",
+    "confrontation": "Die Konkurrenz ist klar spürbar, bleibt aber überwiegend innerhalb des Stichsystems. Gezieltes Stören kommt häufig vor, ohne dass dauerhaft Besitz zerstört oder ein persönlicher Spielbereich angegriffen wird.",
+    "planning_vs_reacting": "Das Gebot und die anfängliche Hand legen einen groben Plan nahe, doch Ausspielreihenfolge, fehlende Farben und Sonderkarten verlangen ständige Anpassung. Langfristiges Kartenlesen gewinnt in größeren Runden an Bedeutung.",
+    "uncertainty_and_luck": "Die zufällige Hand bestimmt die Ausgangslage, und nicht alle Kartenverteilungen lassen sich gleich zuverlässig einschätzen. Gegnerische Hände bleiben verborgen; Erfahrung reduziert die Unsicherheit durch Kartenlesen, beseitigt sie aber nicht.",
+    "communication": "Verbale Absprachen sind für das System nicht nötig. Reaktionen, Kommentare und spielerische Provokationen begleiten viele Partien, die entscheidenden Informationen werden jedoch durch Gebote und Karten vermittelt.",
+    "downtime_and_parallel_play": "Die einzelnen Karten werden meist zügig gespielt, und fremde Züge sind relevant, weil sie Farben, Rangverhältnisse und verbleibende Optionen offenlegen. Vorausplanung ist nur begrenzt parallel möglich, da jede Karte die Lage ändern kann, dennoch bleibt die Wartezeit gering.",
+    "humor": "Komik entsteht vor allem durch spektakulär gescheiterte Gebote, unerwartete Sonderkarten und Schadenfreude über einen aufgezwungenen Stich. Sie ist eher ein Produkt der Tischreaktionen als des Themas selbst.",
+    "emotional_intensity": "Knapp erfüllte Nullgebote, der letzte benötigte Stich oder ein einziger überzähliger Stich erzeugen deutliche Freude, Erleichterung und Frustration. Die kurzen Stichfolgen liefern regelmäßig kleine Höhepunkte.",
+    "theme": "Piratenbegriffe und die Sonderkartenhierarchie geben dem abstrakten Stichspiel Charakter, doch die meisten Entscheidungen folgen Kartenlogik statt einer glaubhaften Piratenhandlung. Das Thema unterstützt die Lesbarkeit, trägt aber keine ausgeprägte Erzählung.",
+    "player_agency": "Gebot, Kartenreihenfolge, Farbmanagement und Sonderkartentiming bieten erheblichen Einfluss. Die konkrete Hand und schwer vorhersehbare gegnerische Verteilungen setzen der Kontrolle jedoch klare Grenzen.",
+    "mistakes_and_recovery": "Ein falsch eingeschätztes Gebot oder eine zu früh eingesetzte Schlüsselkarte kann die gesamte Runde kosten. Über mehrere Runden sind Aufholbewegungen möglich, besonders durch riskante Ansagen und Bonuspunkte, aber große Rückstände verlangen meist zusätzlich Fehler der Führenden."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "take_that",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion ist in jeden Stich eingebaut. Spieler konkurrieren um dieselben Stiche, können hohe Karten übertrumpfen, Sonderkarten kontern und anhand offener Gebote gezielt entscheiden, wem ein Stich nützt oder schadet. Das wirkt oft konfrontativ, bleibt aber stärker taktische Kartenmanipulation als persönlicher Angriff.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "information_management",
+      "risk_management",
+      "threat_assessment"
+    ],
+    "description": "Die erste zentrale Entscheidung ist das Gebot: Man schätzt sichere, mögliche und wahrscheinlich verlorene Stiche unter Berücksichtigung von Trumpf, hohen Farbkarten und Sonderkarten. Im Spiel geht es um Ausspielkontrolle, das Abwerfen gefährlicher Karten, das Aufbewahren von Kontern und die Frage, wann ein Stich gewonnen oder bewusst verloren werden soll.",
+    "interesting_dilemmas": "Eine starke Karte kann einen benötigten Stich sichern, später aber noch wichtiger sein; eine schwache Karte kann sicher wirken, bis alle anderen ebenfalls abwerfen. Besonders reizvoll ist die Entscheidung, ob man früh Kontrolle übernimmt oder darauf vertraut, später noch exakt auf das Gebot zu kommen. Wer sein Ziel erreicht hat, muss häufig zwischen dem Schutz vor weiteren Stichen und dem gezielten Stören eines Konkurrenten wählen.",
+    "mistake_impact": "high",
+    "mistake_description": "Da nur das exakte Gebot erfolgreich ist, kann eine einzelne Fehlentscheidung den Rundenertrag stark verändern. Zu aggressive Gebote, falsch gelesene Kartenverteilungen oder verschwendete Sonderkarten sind oft nicht mehr innerhalb derselben Runde zu korrigieren.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "player_order"
+    ],
+    "description": "Die eigene Hand ist bekannt, die Verteilung aller übrigen Karten jedoch nicht. Simultane Gebote verhindern, dass man seine Prognose an die Ansagen der anderen anpasst. Während der Runde werden durch ausgespielte Karten und nicht bediente Farben zunehmend Informationen sichtbar, doch Sonderkarten und Sitzreihenfolge halten den Ausgang einzelner Stiche unsicher.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Piraten wetteifern in einer stilisierten Kartenhierarchie aus Flaggenfarben, Fluchtkarten, Piraten, Meerjungfrauen und dem Skull King um Stiche.",
+    "integration_level": "supported",
+    "description": "Die Figuren und ihre Beziehungen geben den Sonderregeln eine einprägsame Piratenlogik, insbesondere bei den gegenseitigen Kontern. Das eigentliche Erlebnis bleibt jedoch ein mathematisch-taktisches Stichspiel; eine fortlaufende Handlung oder ausgeprägtes Rollengefühl entsteht kaum.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "competitive",
+      "tactical",
+      "opportunistic",
+      "playful",
+      "focused"
+    ],
+    "what_happens_between_turns": "Man verfolgt jeden Stich, merkt sich wichtige Sonder- und Trumpfkarten, beobachtet, wer Farben nicht mehr bedienen kann, und vergleicht die aktuellen Stichzahlen mit den Geboten. Häufig wird bereits abgeschätzt, wem der nächste Stich aufgezwungen werden könnte.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "frustration",
+      "relief"
+    ],
+    "secondary": [
+      "surprise",
+      "schadenfreude",
+      "cleverness",
+      "regret",
+      "rivalry",
+      "triumph"
+    ],
+    "description": "Das Spiel erzeugt wiederholt kurze Spannungsbögen: erst die Unsicherheit des Gebots, dann das schrittweise Annähern an die Zielzahl und schließlich die Entscheidung in den letzten Stichen. Exakte Treffer fühlen sich präzise und verdient an; ein unerwarteter Zusatzstich kann dagegen schlagartig Frustration oder Schadenfreude auslösen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "system_generated"
+    ],
+    "description": "Humor entsteht meist, wenn ein selbstsicheres Gebot spektakulär scheitert, jemand einen unerwünschten Stich erhält oder eine Sonderkarte eine vermeintlich sichere Lage umkehrt. Eine expressive Gruppe verstärkt diesen Effekt deutlich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "racing",
+      "take_that",
+      "positional_pressure"
+    ],
+    "description": "Konflikt entsteht durch die Kontrolle der Stiche und das gezielte Vereiteln offener Gebote. Man kann einem Spieler einen benötigten Stich wegnehmen oder ihn über sein Ziel treiben. Diese Angriffe sind kurzfristig und eng an die Kartenlage gebunden, können sich aber persönlich anfühlen, wenn wiederholt dieselbe führende Person gestört wird.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus zunehmend längeren Runden, die jeweils mit einer kurzen Bewertungs- und Gebotsphase beginnen und dann in einen meist flotten Kartenrhythmus übergehen. Sonderkarten unterbrechen den Fluss nicht formal, erzeugen aber Momente, in denen Rangfolge, Bonusmöglichkeiten und verbleibende Karten genauer geprüft werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Pro Zug wird nur eine Karte gespielt, sodass Wartezeiten normalerweise kurz bleiben. Fremde Züge verlangen Aufmerksamkeit und liefern wichtige Informationen; lediglich bei sehr grübelnden Gruppen können Gebotsphase oder späte, komplexe Stiche stocken.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Grundablauf ist schnell erfassbar, während die Meisterschaft aus genauer Gebotseinschätzung, Kartenlesen, Ausspielkontrolle und dem Timing der Sonderkarten entsteht. Editionsabhängige Sonderkarten und Bonusregeln können anfangs Nachfragen verursachen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die frühen Runden sind extrem kurz und wirken wie riskante Momentaufnahmen: Schon eine einzelne Karte entscheidet über Erfolg oder Misserfolg, sodass Prognosen trotz geringer Informationsmenge scharf bestraft werden können.",
+    "midgame": "Mit größeren Händen werden Gebote fundierter, Karten können über mehrere Stiche geplant werden, und Informationen über fehlende Farben gewinnen an Wert. Die Wechselwirkung zwischen den offenen Zielen wird deutlicher.",
+    "endgame": "Die letzten Runden bieten die längsten taktischen Bögen und die größten Möglichkeiten für gezieltes Kartenmanagement. Gleichzeitig können hohe Rundenerträge, Nullgebote und Boni den Gesamtstand noch sichtbar verschieben.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Das Kartenset bleibt grundsätzlich gleich, doch wechselnde Hände, Sitzreihenfolge, Gebote und Sonderkartenverteilungen erzeugen sehr unterschiedliche Stichverläufe. Erfahrene Gruppen entwickeln ein stärkeres Metaspiel um Risikobereitschaft, typische Gebote und gezielte Störungen. Unterschiede zwischen Editionen können einzelne Sonderkarten und Wertungsdetails verändern, ohne den Kern aus Prognose und exakter Stichkontrolle aufzuheben."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Stark unterschiedliche Kartenhände und überraschende Sonderkarten",
+      "why_it_may_bother_some_players": "Einige Hände lassen sich deutlich zuverlässiger prognostizieren als andere, und eine unerwartete Sonderkarte kann einen sorgfältig vorbereiteten Stich kippen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Exakte Gebote verzeihen einzelne Fehlentscheidungen kaum",
+      "why_it_may_bother_some_players": "Ein einziger überzähliger oder fehlender Stich kann den Erfolg einer ganzen Runde zunichtemachen, selbst wenn der übrige Plan funktioniert hat.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Vereiteln gegnerischer Gebote",
+      "why_it_may_bother_some_players": "Wer ungern persönlich ausgewählt oder absichtlich über sein Gebot getrieben wird, kann die taktische Störung als unnötig konfrontativ empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Kartenlesen und Merken wichtiger Sonderkarten",
+      "why_it_may_bother_some_players": "Erfahrene Spieler profitieren davon, gespielte Trumpf- und Sonderkarten sowie fehlende Farben im Blick zu behalten, was Gelegenheitsspieler überfordern oder benachteiligen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Offener Punktestand und leicht erkennbare Gebotsziele",
+      "why_it_may_bother_some_players": "Eine führende Person kann in knappen Situationen gezielt gestört werden, sofern die Karten der anderen dies zulassen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Stichspiele mögen, bei denen exakte Vorhersage wichtiger ist als möglichst viele Stiche",
+      "gerne aus gespielten Karten und fehlenden Farben Informationen ableiten",
+      "Freude an taktischer Anpassung und riskanten Geboten haben",
+      "direkte Konkurrenz innerhalb eines klaren Kartensystems mögen",
+      "knappe Erfolge, überraschende Wendungen und etwas Schadenfreude schätzen",
+      "während fremder Züge aufmerksam bleiben und gegnerische Ziele beobachten möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "zufällige Kartenverteilung als starken Fairnessverlust empfinden",
+      "gezieltes Vereiteln des eigenen Plans frustrierend finden",
+      "lieber langfristige Strategien mit stabiler Kontrolle verfolgen",
+      "keine Freude an Stichspielkonventionen und Kartenlesen haben",
+      "Fehler innerhalb einer Runde leicht korrigieren können möchten",
+      "ein stark erzählerisches oder immersives Piratenerlebnis erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "competitive",
+      "swingy",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "predictive_trick_taking",
+      "tactical_card_competition",
+      "exact_bid_game",
+      "high_interaction_card_game",
+      "risk_management_trick_taking"
+    ],
+    "primary_experience_family": "Vorhersagebasiertes Stichspiel",
+    "secondary_experience_families": [
+      "Taktisches Handmanagement",
+      "Risikomanagement",
+      "Interaktives Kartenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Skull King ist ein interaktives Stichspiel, in dem alle vor jeder Runde gleichzeitig und exakt ansagen, wie viele Stiche sie gewinnen werden. Der Kernreiz besteht darin, eine zufällige Hand realistisch einzuschätzen und anschließend sowohl gewünschte Stiche zu sichern als auch unerwünschte zu vermeiden. Offene Gebote machen die Ziele aller sichtbar, sodass Spieler einander gezielt Stiche entziehen oder aufzwingen können. Sonderkarten durchbrechen die normale Farbhierarchie und erzeugen taktische Konter, Überraschungen und moderate Glücksschwankungen. Das Spiel fühlt sich flott, angespannt und gelegentlich schadenfroh an; fremde Züge bleiben wegen des Kartenlesens relevant. Es belohnt flexible Planung, Timing, Risikobereitschaft und genaue Beobachtung, passt aber weniger zu Spielern, die stabile Langzeitkontrolle, geringe Konfrontation oder ein stark immersives Thema suchen.",
+    "preference_match_signals": [
+      "mag interaktive Stichspiele",
+      "mag exakte Vorhersagen und Risikomanagement",
+      "mag taktische Anpassung",
+      "mag Kartenlesen und Handmanagement",
+      "mag kurze, wiederkehrende Spannungsbögen",
+      "mag gezieltes Stören gegnerischer Pläne",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Einfluss zufälliger Kartenhände",
+      "mag keine gezielte Störung",
+      "bevorzugt langfristig stabile Planung",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starke thematische Immersion",
+      "mag keine Stichspiele"
+    ],
+    "comparison_keywords": [
+      "trick_taking",
+      "exact_bidding",
+      "high_interaction",
+      "tactical",
+      "hand_management",
+      "card_counting",
+      "risk_management",
+      "special_cards",
+      "low_downtime",
+      "take_that",
+      "hidden_information",
+      "reactive"
+    ],
+    "embedding_text": "Skull King ist ein vorhersagebasiertes Stichspiel, bei dem alle gleichzeitig ansagen, wie viele Stiche sie in der aktuellen Runde exakt gewinnen werden. Die Hand wächst von Runde zu Runde, wodurch sich kurze, volatile Prognosen zu längeren Aufgaben aus Handmanagement, Kartenlesen und Timing entwickeln. Spieler entscheiden, wann sie hohe Karten, Trumpf oder Sonderkarten einsetzen, welche gefährlichen Karten sie abwerfen und ob sie einen Stich gewinnen oder bewusst verlieren wollen. Offene Gebote machen gegnerische Ziele sichtbar: Man kann benötigte Stiche abfangen, anderen unerwünschte Stiche aufzwingen oder nach Erreichen des eigenen Ziels auf Schadensbegrenzung umschalten. Dadurch ist die Interaktion hoch und gelegentlich konfrontativ, obwohl sie vollständig über das Kartenspiel erfolgt. Zufällige Hände, verborgene Karten und die besondere Hierarchie aus Piraten, Meerjungfrauen, Fluchtkarten und Skull King erzeugen deutliche Unsicherheit und überraschende Konter. Erfahrung verbessert Prognosen und Kartenlesen, garantiert aber keine Kontrolle. Das Spiel wirkt flott, fokussiert, angespannt und spielerisch schadenfroh; fremde Züge bleiben relevant, die Downtime ist gering und verbale Kommunikation optional. Das Piratenthema stützt die Sonderregeln, bleibt jedoch hinter der taktischen Stichspiellogik zurück. Einzelne Fehler können eine ganze Runde kosten, während riskante Gebote spätere Aufholbewegungen ermöglichen. Besonders passend ist es für Spieler, die exakte Vorhersagen, taktische Anpassung, direkte Konkurrenz und knappe Wendungen mögen; weniger passend für Gruppen, die Zufall, gezielte Störung oder harte Rundenniederlagen vermeiden möchten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Skull King existiert in mehreren Editionen mit abweichenden Sonderkarten, Bonusregeln und Detailwertungen; ohne Editionsangabe beschreibt das Profil den editionsübergreifenden Kern der BGG-ID 150145.",
+      "Die Intensität von Take-that, Humor und Bash-the-Leader hängt deutlich vom Spielstil der Gruppe ab."
+    ]
+  }
+}

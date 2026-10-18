@@ -1,0 +1,401 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Saboteur 2",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Saboteur um wechselnde Rollen, konkurrierende Goldsucher-Teams, eigennützige Geologen und zusätzliche Möglichkeiten, Wege und Mitspieler zu manipulieren. Man baut weiterhin gemeinsam an einem verdeckten Stollennetz, versucht aber zugleich herauszufinden, wer tatsächlich dieselben Ziele verfolgt. Der zentrale Reiz liegt in einer unübersichtlicheren, politischeren Gruppendynamik mit Verdächtigungen, Zweckbündnissen und plötzlichen Seitenwechseln.",
+    "core_hook": "Verdeckte Rollen mit teils gemeinsamen, teils gegensätzlichen Interessen verwandeln den einfachen Teamkonflikt des Grundspiels in ein instabiles Geflecht aus Kooperation, Konkurrenz und opportunistischem Verrat.",
+    "player_mindset": "Wem nützt dieser Weg wirklich, welche Rolle verrät das Verhalten der anderen, und wie offen darf ich mein eigenes Ziel verfolgen, ohne blockiert zu werden?",
+    "one_paragraph_summary": "Saboteur 2 erweitert das Grundspiel, statt ein eigenständig spielbares System zu bilden. Der gemeinsame Tunnelbau bleibt leicht zugänglich, wird aber durch mehrere Rollen, Teamzugehörigkeiten, Türen, Fallen und zusätzliche Aktionskarten deutlich vieldeutiger. Nicht jede Person, die einen Weg zum Gold unterstützt, profitiert auf dieselbe Weise; manche Rollen verfolgen sogar weitgehend eigene Wertungsziele. Dadurch entstehen mehr Gespräche, Anschuldigungen und taktische Bündnisse, aber auch mehr Zufall, Rollenungleichheit und schwer kontrollierbare Wendungen. Das Erlebnis hängt stark davon ab, ob die Gruppe bereit ist, Verhalten zu deuten, laut zu argumentieren und chaotische Ergebnisse als Teil des Spiels anzunehmen."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Wege in ein wachsendes Stollennetz, repariert oder beschädigt Werkzeuge, blockiert Zugänge und nutzt Sonderkarten, um Informationen oder Vorteile zu gewinnen. Gleichzeitig verbirgt man Rolle und Interessen, liest das Verhalten der anderen und entscheidet situativ, mit wem Kooperation gerade nützlich ist. Am Rundenende hängt die Belohnung nicht nur davon ab, ob Gold erreicht wurde, sondern auch von Rolle, Team und persönlicher Position.",
+    "central_appeal": [
+      {
+        "type": "social_dynamics",
+        "label": "Instabile Interessengemeinschaften",
+        "explanation": "Mehrere Rollen teilen Ziele nur teilweise. Kooperation bleibt notwendig, doch selbst scheinbare Verbündete können bei der Verteilung oder durch ein persönliches Sonderziel zu Konkurrenten werden."
+      },
+      {
+        "type": "deduction",
+        "label": "Rollen aus Verhalten ableiten",
+        "explanation": "Wegebau, Blockaden und auffällige Zurückhaltung liefern Indizien, sind wegen schlechter Kartenhände und mehrdeutiger Rollen aber selten eindeutige Beweise."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf ein chaotisches Stollennetz reagieren",
+        "explanation": "Neue Wege, Türen und Aktionskarten können Zugänge kurzfristig verändern. Langfristige Absichten müssen daher laufend an die Kartenhand und die Aktionen der Gruppe angepasst werden."
+      },
+      {
+        "type": "bluffing",
+        "label": "Absichten verschleiern",
+        "explanation": "Spieler können unpassende Karten als Ausrede nutzen, Loyalität vorspielen oder scheinbar hilfreiche Züge so wählen, dass sie dem eigenen verdeckten Ziel dienen."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Zwischen Teams und Eigeninteressen navigieren",
+        "explanation": "Die Erweiterungsrollen erzeugen Situationen, in denen Unterstützung, Behinderung und spätes Umschwenken politisch wichtiger werden als reine Wegeeffizienz."
+      }
+    ],
+    "distinctive_traits": [
+      "Die klare Trennung zwischen Goldsuchern und Saboteuren wird durch Teams und unabhängige Rollen ersetzt, sodass Loyalität wesentlich schwerer zu lesen ist.",
+      "Türen machen einen grundsätzlich erfolgreichen Weg nicht für alle Goldsucher gleichermaßen nutzbar und verschärfen die Konkurrenz innerhalb der vermeintlich guten Seite.",
+      "Geologen profitieren von sichtbaren Kristallen im Stollennetz und können deshalb Wege fördern, die weder effizient zum Gold führen noch wie klassische Sabotage aussehen.",
+      "Der Profiteur kann unabhängig vom erfolgreichen Team belohnt werden, was opportunistisches Verhalten und späte politische Wendungen begünstigt.",
+      "Fallen und zusätzliche Aktionskarten erweitern die Möglichkeiten, einzelne Personen gezielt von der Belohnung auszuschließen.",
+      "Die Erweiterung erhöht Vielfalt und soziale Mehrdeutigkeit, macht Ergebnisse aber zugleich stärker von Rollenverteilung und Kartenhand abhängig."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 7,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 7,
+    "player_agency": 5,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede Karte verändert gemeinsame Wege, den Handlungsspielraum einzelner Personen oder die Einschätzung ihrer Loyalität. Die eigenen Entscheidungen sind deshalb eng mit den Zügen und vermuteten Rollen der anderen verknüpft.",
+    "tension": "Spannung entsteht aus verdeckten Rollen, knappen Zugängen zum Gold und der Frage, ob ein scheinbarer Verbündeter im entscheidenden Moment hilft, blockiert oder ein anderes Wertungsziel offenbart.",
+    "confrontation": "Werkzeugschäden, Fallen, blockierte Wege und Anschuldigungen richten sich häufig gezielt gegen einzelne Personen. Der Konflikt bleibt kartengesteuert, kann sozial aber deutlich persönlich wirken.",
+    "planning_vs_reacting": "Ein grober Plan für Wegführung und Tarnung ist möglich, doch Kartenhand, fremde Eingriffe und wechselnde Verdachtslagen belohnen vor allem kurzfristige Anpassung. Mehrere Züge im Voraus verlässlich zu planen ist selten realistisch.",
+    "uncertainty_and_luck": "Verdeckte Rollen und Ziele erzeugen soziale Unsicherheit; zufällige Kartenhände und Rollenverteilungen beeinflussen zusätzlich, welche Pläne überhaupt umsetzbar sind. Geschick zeigt sich eher im Umgang mit dieser Unsicherheit als in vollständiger Kontrolle.",
+    "communication": "Diskussionen über verdächtige Züge, Rechtfertigungen, Anschuldigungen und kurzfristige Kooperationen prägen typische Partien. Die Regeln erzwingen nicht jede Aussage, doch eine schweigsame Gruppe verliert einen wesentlichen Teil des Erlebnisses.",
+    "downtime_and_parallel_play": "Die einzelnen Züge sind meist kurz, und fremde Aktionen bleiben wegen ihrer taktischen und sozialen Bedeutung relevant. Parallel ausgeführt wird wenig, aber Beobachtung und Tischgespräch halten die Beteiligung hoch.",
+    "humor": "Komik entsteht vor allem aus falschen Verdächtigungen, überzogenen Rechtfertigungen, unerwarteten Rollenenthüllungen und gezielter Schadenfreude. Wie stark dies trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Erfolgreiche Täuschung, ungerecht wirkende Blockaden und Enthüllungen können Triumph, Frust, Misstrauen und Gelächter auslösen. Die Intensität ist sozial geprägt und kann in empfindlichen Gruppen unangenehm werden.",
+    "theme": "Tunnelbau, kaputte Werkzeuge, Türen und Fallen passen nachvollziehbar zum Zwergen- und Sabotagethema. Die Rollen erzeugen thematisch plausible Interessenkonflikte, bleiben aber primär funktionale Spielmechanismen statt tiefer Rollenverkörperung.",
+    "player_agency": "Man kann bluffen, Allianzen beeinflussen und Karten taktisch einsetzen, ist aber stark von der gezogenen Hand, der eigenen Rolle und kollektiven Entscheidungen abhängig. Gute soziale Entscheidungen helfen, garantieren jedoch keine Kontrolle über das Ergebnis.",
+    "mistakes_and_recovery": "Eine unbedachte Wegkarte oder ein falsch gesetzter Angriff kann das eigene Team belasten und die Rolle entlarven. Da Ziele gemeinsam verfolgt werden und neue Karten Wendungen ermöglichen, sind einzelne Fehler meist nicht endgültig, können aber politisch lange nachwirken."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "cooperation",
+      "betrayal",
+      "shared_incentives",
+      "take_that",
+      "information_exchange",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Interaktion findet gleichzeitig auf dem gemeinsamen Wegenetz, über direkte Aktionskarten und in der sozialen Interpretation statt. Spieler brauchen andere, um das Gold zu erreichen oder Kristalle sichtbar zu machen, können dieselben Personen aber durch Türen, Fallen und Werkzeugschäden von Nutzen oder Belohnung ausschließen. Weil Interessen nur teilweise übereinstimmen, bleiben Bündnisse vorläufig.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "deduction",
+      "psychological_reading",
+      "timing",
+      "opportunism",
+      "political_positioning",
+      "hand_management",
+      "information_management",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen drehen sich darum, welche Karte jetzt den größten taktischen und sozialen Effekt hat: einen Weg fördern, einen Zugang für das eigene Team sichern, eine verdächtige Person behindern, Informationen sammeln oder die eigene Rolle weiter verschleiern. Die Optionen sind durch die Kartenhand begrenzt, ihre politische Bedeutung ist jedoch oft mehrdeutig.",
+    "interesting_dilemmas": "Hilft man offen beim Tunnelbau und macht sich dadurch als Ziel für Saboteure erkennbar, oder spielt man vorsichtiger und riskiert, vom eigenen Team verdächtigt zu werden? Nutzt man eine starke Angriffskarte früh gegen eine vermutlich feindliche Person oder hält man sie für eine spätere Enthüllung zurück? Besonders reizvoll ist die Frage, wann ein gemeinsames Ziel noch wichtiger ist als der persönliche Anteil an der Belohnung.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehler können Wege dauerhaft umständlicher machen, wertvolle Karten verschwenden oder die eigene Rolle offenlegen. Ihr Gewicht wird jedoch durch Teamarbeit, Zufall und spätere Gegenmaßnahmen relativiert.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "unknown_objectives",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Man kennt weder alle Rollen noch die tatsächlichen Motive hinter fremden Zügen und kann aus einer schlechten Kartenhand leicht wie ein Gegner wirken. Zusätzlich variiert die Rollenverteilung, sodass selbst bekannte Verhaltensmuster keine sichere Zuordnung erlauben.",
+    "luck_function": [
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Zwergenclans graben nach Gold, während Saboteure und eigennützige Spezialrollen den Stollenbau für ihre eigenen Interessen beeinflussen.",
+    "integration_level": "supported",
+    "description": "Wegekarten bilden ein gemeinsames Stollennetz, beschädigte Werkzeuge verhindern Arbeit, Türen beschränken Zugänge und Fallen können Zwerge von der Belohnung ausschließen. Diese Mechanismen stützen das Thema klar, doch viele soziale Rollenfunktionen und Kartenwirkungen bleiben abstrahierte Mittel für Teamkonflikt und Täuschung.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "social",
+      "humorous",
+      "chaotic",
+      "tactical",
+      "competitive",
+      "conversational",
+      "suspicious",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wie sich das Wegenetz verändert, deutet Angriffe und Hilfsaktionen als Rollenhinweise, verteidigt frühere Entscheidungen und beteiligt sich an Diskussionen darüber, wer blockiert oder unterstützt werden sollte.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "information_sharing",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "laughter",
+      "uncertainty",
+      "rivalry"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "schadenfreude",
+      "triumph",
+      "betrayal",
+      "regret",
+      "cleverness"
+    ],
+    "description": "Die Partie lebt vom Wechsel zwischen Misstrauen und vorläufiger Zusammenarbeit. Falsche Beschuldigungen und überraschende Rollen sorgen oft für Gelächter, während gezielte Blockaden oder eine ungünstige Rollen- und Kartenkombination echten Frust auslösen können."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Der Humor entsteht weniger aus Kartentexten als aus dem sozialen Theater: Ein loyaler Spieler wird kollektiv sabotiert, ein offensichtlicher Gegner redet sich heraus oder eine vermeintlich sinnlose Wegführung erweist sich als rollengerecht. Ohne lebhaftes Tischgespräch fällt dieser Effekt deutlich schwächer aus.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "take_that",
+      "betrayal",
+      "alliance_conflict",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt entsteht durch beschädigte Werkzeuge, Fallen, unbrauchbare oder umgeleitete Wege und teamgebundene Türen. Hinzu kommt der soziale Kampf um Glaubwürdigkeit: Wer als Saboteur gilt, kann kollektiv handlungsunfähig gemacht werden, auch wenn der Verdacht falsch ist.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Der Ablauf bleibt grundsätzlich zügig: Karte spielen oder abwerfen, Wirkung abhandeln und weiter. Das gemeinsame Wegenetz und die Diskussionen erzeugen einen lebhaften Rhythmus, der allerdings ins Stocken geraten kann, wenn Anschuldigungen ausufern oder die Gruppe jede Rollenwahrscheinlichkeit ausführlich debattiert.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist meist gering, weil Züge kurz sind. Zudem verändern fremde Karten die eigene Lage und liefern soziale Informationen; wer sich nicht am Tischgespräch beteiligt, kann die Zwischenzeit dennoch als passiver erleben.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die zusätzlichen Rollen und Karten verlangen zunächst mehr Überblick als das Grundspiel. Meisterschaft liegt weniger in komplexer Berechnung als im Timing, in glaubwürdigem Verhalten und darin, mehrdeutige Aktionen richtig einzuordnen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Rollenbilder vorsichtig aufgebaut. Erste Wegkarten wirken oft kooperativ, während ungewöhnliche Abzweigungen und frühe Angriffe sofort Verdacht erzeugen können.",
+    "midgame": "Mit wachsendem Netz werden Teamtüren, Kristalle und Blockaden relevanter. Verdachtslagen verhärten sich, Bündnisse entstehen, und Spezialrollen beginnen deutlicher auf ihre eigenen Bedingungen hinzuarbeiten.",
+    "endgame": "Nahe am Ziel werden Loyalitäten und Zugänge entscheidend. Zurückgehaltene Aktionskarten, Fallen oder eine letzte Umleitung können Erfolg und Belohnungsverteilung abrupt verändern; anschließend ordnet die Rollenenthüllung viele zuvor rätselhafte Züge neu ein.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Die Karten selbst bilden einen überschaubaren Werkzeugkasten, doch wechselnde Rollenverteilungen und Kombinationen aus Team- und Eigeninteressen verändern die soziale Logik jeder Runde. Besonders stark variiert das Erlebnis mit der Gruppe: Gesprächigkeit, Risikobereitschaft und etablierte Verdachtsmuster prägen den Verlauf."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Tischgespräch und sozialer Spielfreude",
+      "why_it_may_bother_some_players": "Zurückhaltende Gruppen oder Personen, die Anschuldigungen ungern ausspielen, erleben einen flacheren und stärker zufallsgetriebenen Kartenablauf.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Hoher Einfluss von Kartenhand und Rollenverteilung",
+      "why_it_may_bother_some_players": "Eine unpassende Hand kann sinnvolle Beiträge verhindern und zugleich falschen Verdacht erzeugen; manche Rollenlagen bieten außerdem unterschiedlich klare Erfolgschancen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Einschränkung einzelner Spieler",
+      "why_it_may_bother_some_players": "Werkzeugschäden und Fallen können eine Person über mehrere Züge stark einschränken, besonders wenn die Gruppe einem falschen Verdacht folgt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Entscheidungen können fremde Teams oder Rollen bevorzugen",
+      "why_it_may_bother_some_players": "Wer das eigene Ziel kaum noch erreichen kann, besitzt mitunter weiterhin Karten, die maßgeblich bestimmen, welche andere Partei profitiert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Meinungsführerschaft bei Verdächtigungen",
+      "why_it_may_bother_some_players": "Überzeugende oder laute Personen können die Gruppe dazu bringen, bestimmte Spieler kollektiv zu blockieren, auch wenn die Indizien schwach sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedlich starke oder situative Rollen",
+      "why_it_may_bother_some_players": "Der Nutzen einzelner Rollen hängt stark von Verteilung, Kartenverlauf und Verhalten der Gruppe ab, wodurch nicht jede Runde gleich fair oder kontrollierbar wirkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Nur zusammen mit dem Grundspiel nutzbar",
+      "why_it_may_bother_some_players": "Saboteur 2 ist eine Erweiterung und kein eigenständiges Spiel; sein komplexeres Rollengefüge setzt das Basissystem voraus.",
+      "severity": "major",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "verdeckte Rollen mögen, deren Interessen nicht in zwei klar getrennte Lager zerfallen",
+      "gerne aus mehrdeutigen Spielzügen auf Motive und Loyalitäten schließen",
+      "lebhaft diskutieren, beschuldigen und sich mit plausiblen Ausreden verteidigen",
+      "taktische Improvisation und chaotische Wendungen vollständiger Planbarkeit vorziehen",
+      "direkte Blockaden und vorläufige Bündnisse als unterhaltsamen Teil des Wettbewerbs sehen",
+      "Spiele mögen, aus denen durch Fehlverdächtigungen und Enthüllungen kleine Geschichten entstehen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein eigenständig spielbares Produkt statt einer Erweiterung suchen",
+      "möglichst kontrolliert und mehrere Züge im Voraus planen möchten",
+      "gezielte Angriffe oder zeitweilige Handlungsunfähigkeit frustrierend finden",
+      "starken Einfluss von Kartenhand und Rollenverteilung als unfair empfinden",
+      "ungern bluffen, beschuldigen oder sich gegen Gruppendruck behaupten",
+      "eine präzise ausbalancierte Konkurrenz mit klar nachvollziehbaren Erfolgschancen bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "social",
+      "funny",
+      "story_generating",
+      "swingy",
+      "group_dependent",
+      "political",
+      "reactive",
+      "table_talk_heavy",
+      "betrayal_prone"
+    ],
+    "similar_experience_tags": [
+      "social_hidden_roles",
+      "team_based_bluffing",
+      "shared_board_sabotage",
+      "political_take_that",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Soziales Spiel mit verdeckten Rollen und wechselnden Interessen",
+    "secondary_experience_families": [
+      "Taktischer gemeinsamer Wegebau",
+      "Teamkonflikt mit direkter Behinderung",
+      "Bluff- und Deduktionsspiel",
+      "Politisches Bündnisspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Saboteur 2 ist eine nicht eigenständig spielbare Erweiterung, die den gemeinsamen Tunnelbau des Grundspiels um konkurrierende Goldsucher-Teams, unabhängige Rollen, Türen, Fallen und weitere Aktionskarten ergänzt. Spieler bauen Wege, behindern andere und deuten jede Aktion als Hinweis auf verdeckte Interessen. Der Kernreiz liegt in instabilen Bündnissen: Zwei Personen können beim Erreichen des Goldes kooperieren, aber bei Zugang und Belohnung gegeneinander arbeiten. Das Spiel ist sehr interaktiv, gesprächig, konfrontativ und stark gruppenabhängig. Langfristige Planung bleibt wegen zufälliger Kartenhände, unbekannter Rollen und häufiger Eingriffe begrenzt; taktische Anpassung und glaubwürdiges Bluffen sind wichtiger. Es passt zu Gruppen, die Anschuldigungen, Schadenfreude und chaotische Enthüllungen mögen, weniger zu Spielern, die hohe Kontrolle, verlässliche Balance oder konfliktarmes Optimieren suchen.",
+    "preference_match_signals": [
+      "mag sehr direkte Spielerinteraktion",
+      "mag verdeckte Rollen und soziale Deduktion",
+      "mag taktische Anpassung",
+      "mag Bluffen und lebhaftes Tischgespräch",
+      "mag wechselnde Bündnisse und Eigeninteressen",
+      "mag emergente Geschichten und überraschende Enthüllungen",
+      "akzeptiert gezielte Blockaden und chaotische Ergebnisse"
+    ],
+    "preference_mismatch_signals": [
+      "möchte ein eigenständig spielbares Spiel",
+      "mag keinen starken Zufallseinfluss",
+      "mag keine direkte Konfrontation oder Take-that",
+      "möchte langfristig und kontrolliert planen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte nicht bluffen oder beschuldigt werden",
+      "erwartet gleichmäßige Rollenbalance"
+    ],
+    "comparison_keywords": [
+      "hidden_roles",
+      "high_interaction",
+      "social_deduction",
+      "bluffing",
+      "team_conflict",
+      "shared_board",
+      "sabotage",
+      "take_that",
+      "political",
+      "tactical",
+      "group_dependent",
+      "swingy",
+      "emergent_story"
+    ],
+    "embedding_text": "Saboteur 2 erweitert den gemeinsamen Tunnelbau von Saboteur um konkurrierende Goldsucher-Teams, unabhängige Spezialrollen, teamgebundene Türen, Fallen und zusätzliche Aktionskarten. Es ist nicht eigenständig spielbar. Spieler legen Wege, reparieren oder beschädigen Werkzeuge, verändern Zugänge und versuchen zugleich, aus mehrdeutigen Aktionen auf verdeckte Rollen zu schließen. Der besondere Reiz entsteht durch nur teilweise deckungsgleiche Interessen: Ein Mitspieler kann beim Erreichen des Goldes nützlich sein, bei Zugang oder Belohnung aber zum Konkurrenten werden. Geologen verfolgen Kristalle im Wegenetz, während andere Rollen opportunistisch vom Ausgang profitieren können. Dadurch werden Bündnisse instabil und scheinbar ineffiziente Züge sind nicht automatisch Sabotage. Das Erlebnis ist sehr interaktiv, konfrontativ, gesprächig und politisch. Spannung entsteht aus Verdächtigungen, knappen Zugängen, zurückgehaltenen Angriffskarten und späten Rollenenthüllungen. Langfristige Planung ist begrenzt; zufällige Kartenhände, Rollenverteilung und fremde Eingriffe verlangen taktische Anpassung. Spieler besitzen Einfluss durch Timing, Bluff und Überzeugung, aber keine verlässliche Kontrolle. Typische Emotionen sind Misstrauen, Schadenfreude, Überraschung, Frust und Gelächter über falsche Anschuldigungen. Reibung entsteht durch Take-that, mögliche kollektive Ausgrenzung, ungleich wirkende Rollenlagen, Kingmaking und starke Gruppenabhängigkeit. Passend ist die Erweiterung für kommunikative Gruppen, die soziale Deduktion, direkte Behinderung, chaotische Wendungen und emergente Geschichten mögen; weniger passend für konfliktaverse Spieler oder Freunde planbarer, ausgewogener Optimierung."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke einzelner Rollen und das Kingmaking-Potenzial variieren deutlich mit Rollenverteilung, Gruppengröße und Hausstil.",
+      "Humor, Kommunikationsintensität und Dominanz einzelner Persönlichkeiten hängen stärker als die mechanischen Eigenschaften von der konkreten Gruppe ab."
+    ]
+  }
+}

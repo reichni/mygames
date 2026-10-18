@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Bomb Busters",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kooperativen Deduktionsspiel versucht das Team, verdeckte Drähte mit passenden Zahlenwerten zu entschärfen. Man kennt die eigenen Drähte, sieht aber nur die sortierte Anordnung der fremden und muss aus Hinweisen, bisherigen Versuchen und Wahrscheinlichkeiten auf ihre Werte schließen. Das erzeugt konzentrierte Zusammenarbeit, bei der ein einzelner riskanter Schnitt die Lage zuspitzen kann.",
+    "core_hook": "Die aufsteigend sortierten, aber verdeckten Drähte der Mitspieler verwandeln jede Position in einen logischen Hinweis und jeden Schnitt in eine gemeinsam getragene Wette.",
+    "player_mindset": "Welche Drahtwerte sind durch Reihenfolge, bekannte Informationen und frühere Schnitte noch möglich, und wo ist der sicherste oder strategisch sinnvollste nächste Versuch?",
+    "one_paragraph_summary": "Bomb Busters ist ein kooperatives Logikspiel über das schrittweise Eingrenzen verdeckter Zahlen. Die Gruppe kombiniert feste Hinweise mit der sichtbaren Reihenfolge fremder Drähte und entscheidet, wann eine Zuordnung sicher genug ist oder ein kalkuliertes Risiko nötig wird. Kommunikation unterstützt die gemeinsame Schlussfolgerung, ist aber durch die Regeln zur Weitergabe konkreter Informationen begrenzt. Der Reiz liegt in kollektiven Aha-Momenten, wachsender Informationsdichte und der Spannung, ob eine sorgfältig hergeleitete Vermutung tatsächlich stimmt."
+  },
+  "core_experience": {
+    "what_you_do": "Man ordnet die eigenen Drahtplättchen nach ihren Zahlen, beobachtet die verdeckten, ebenfalls sortierten Reihen der anderen und versucht, identische Werte miteinander zu verbinden. Durch Startinformationen, bestätigte Treffer, Fehlversuche und Spezialfähigkeiten wird der mögliche Zahlenraum zunehmend kleiner. Das Team diskutiert zulässige Schlussfolgerungen und wägt sichere Entschärfungen gegen riskantere, aber möglicherweise notwendige Schnitte ab.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Gemeinsames logisches Eingrenzen",
+        "explanation": "Die Position eines Drahts innerhalb einer sortierten Reihe liefert indirekte Information. Mit jedem aufgedeckten Wert entstehen neue Ausschlüsse und oft befriedigende Ketten von Schlussfolgerungen."
+      },
+      {
+        "type": "cooperation",
+        "label": "Koordination unter Informationsgrenzen",
+        "explanation": "Das Team besitzt verteiltes Wissen und muss seine Entscheidungen gemeinsam tragen, darf die eigenen Werte aber nicht einfach offenlegen. Dadurch bleibt die Aufgabe kooperativ, ohne vollständig zu einer offenen Rechenübung zu werden."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kalkulierte Schnitte",
+        "explanation": "Nicht jede Zuordnung lässt sich sicher beweisen. Die Gruppe muss entscheiden, wann eine Wahrscheinlichkeit gut genug ist und welche Folgen ein Fehler für die verbleibenden Möglichkeiten hat."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Sich verdichtendes Logikrätsel",
+        "explanation": "Anfangs bestehen breite Möglichkeitsräume; bestätigte Drähte machen die Auslage zunehmend lesbar und können mehrere weitere Lösungen auf einmal erschließen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die sortierte Lage verdeckter Zahlen macht räumliche Positionen zu verwertbaren Hinweisen, ohne die Werte selbst zu zeigen.",
+      "Jeder erfolgreiche Schnitt erzeugt nicht nur Fortschritt, sondern zusätzliche Information für alle übrigen Drähte.",
+      "Fehlversuche sind zugleich gefährlich und informativ: Sie verbrauchen Fehlertoleranz, schließen aber eine konkrete Zuordnung aus.",
+      "Szenarien verändern Regeln, Werkzeuge und Störfaktoren, ohne den zentralen Deduktionskern aufzugeben.",
+      "Das Bombenentschärfungsthema übersetzt abstrakte Zahlenlogik in Entscheidungen mit spürbarem Einsatz."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 0,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 7,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Obwohl niemand gegeneinander spielt, sind die Entscheidungen eng verflochten: Die fremden Drahtreihen bilden das eigentliche Rätsel, und jeder Schnitt verändert die Informationslage des gesamten Teams.",
+    "tension": "Spannung entsteht aus begrenzter Fehlertoleranz, gefährlichen Sonderdrähten und der Frage, ob eine plausible Zuordnung wirklich sicher ist. Sie steigt meist, wenn nur noch schwierige oder riskante Optionen verbleiben.",
+    "confrontation": "Es gibt keine vorgesehene Gegnerschaft zwischen den Spielern. Meinungsverschiedenheiten betreffen die beste gemeinsame Schlussfolgerung, nicht konkurrierende Ziele.",
+    "planning_vs_reacting": "Das Team kann Hinweise und Werkzeuge für spätere Engpässe einplanen, doch jeder aufgedeckte Draht verändert den Möglichkeitsraum. Erfolgreiches Spiel verlangt daher sowohl vorausschauende Priorisierung als auch häufige Neubewertung.",
+    "uncertainty_and_luck": "Die verdeckte Verteilung der Drähte und szenariospezifische Elemente schaffen Unsicherheit. Zufall bestimmt die Ausgangslage, während Logik und Wahrscheinlichkeitsabwägung den Großteil der Entscheidungen tragen; manche Situationen lassen sich dennoch nicht vollständig deduzieren.",
+    "communication": "Gemeinsames Argumentieren ist wichtig, aber konkrete geheime Werte dürfen nicht frei verraten werden. Gute Gruppen formulieren Möglichkeiten, Ausschlüsse und Prioritäten präzise, ohne die Informationsregeln zu umgehen.",
+    "downtime_and_parallel_play": "Alle können während eines Zuges mitdenken, fremde Reihen prüfen und die Konsequenzen eines Schnitts verfolgen. Wartezeit entsteht vor allem, wenn einzelne Personen lange über komplexe Möglichkeiten grübeln oder die Diskussion dominieren.",
+    "humor": "Das System zielt eher auf Konzentration und Spannung als auf Komik. Lachen entsteht gelegentlich aus selbstsicheren Fehlannahmen oder erleichterten Reaktionen und hängt stark von der Gruppe ab.",
+    "emotional_intensity": "Sichere Deduktionen erzeugen Befriedigung, riskante Schnitte Anspannung und Fehlversuche unmittelbares Bedauern. Kettenlösungen und knapp entschärfte Bomben können deutliche Erleichterung und gemeinsamen Triumph auslösen.",
+    "theme": "Das Zuordnen gleicher Zahlen bleibt als abstraktes Logiksystem erkennbar, doch Fehlversuche, Zünder, Spezialdrähte und Werkzeuge vermitteln überzeugend den Druck einer gemeinsamen Bombenentschärfung.",
+    "player_agency": "Die Gruppe entscheidet, welche Information sie erschließt, welche Werkzeuge sie wann nutzt und welches Risiko sie akzeptiert. Zufällige Ausgangslagen begrenzen die vollständige Kontrolle, verdrängen aber nicht die Bedeutung guter Schlussfolgerungen.",
+    "mistakes_and_recovery": "Falsche Schnitte verbrauchen knappe Fehlertoleranz und können spätere Risiken verschärfen. Sie liefern zwar neue Information, doch nach mehreren Fehlern gibt es meist wenig Raum für eine echte Erholung."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist vollständig kooperativ und informationsbezogen. Spieler lesen die sortierten Drahtreihen der anderen, diskutieren zulässige Schlussfolgerungen und entscheiden gemeinsam, welche Zuordnung geprüft werden soll. Da jeder Zug neue Informationen für alle erzeugt, bleibt die Gruppe fortlaufend am selben Problem beteiligt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "probability_assessment",
+      "risk_management",
+      "information_management",
+      "cooperation",
+      "prioritization",
+      "timing"
+    ],
+    "description": "Die meisten Entscheidungen betreffen die Frage, welcher Drahtwert an welcher Position möglich oder ausgeschlossen ist und welcher Schnitt den besten Mix aus Sicherheit, Informationsgewinn und Fortschritt bietet. Hinzu kommt das Timing begrenzter Hinweise und szenariospezifischer Werkzeuge.",
+    "interesting_dilemmas": "Soll das Team einen nahezu sicheren, aber wenig aufschlussreichen Draht entschärfen, eine riskantere Zuordnung mit hohem Informationsgewinn versuchen oder eine begrenzte Hilfe für einen späteren Engpass aufbewahren? Besonders heikel sind Situationen, in denen mehrere Hypothesen logisch möglich bleiben, aber Stillstand ebenfalls gefährlich ist.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falscher Schnitt kostet knappe Fehlertoleranz und kann die Partie unmittelbar in eine prekäre Lage bringen. Gleichzeitig schließt er eine Möglichkeit aus, sodass der Fehler nicht völlig informationslos bleibt.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "variable_setup",
+      "card_draw"
+    ],
+    "description": "Die Zahlen der fremden Drähte sind verdeckt, ihre Reihenfolge ist jedoch bekannt. Dadurch ist die Unsicherheit strukturiert und logisch reduzierbar. Szenarien und zufällige Verteilungen verändern die konkrete Aufgabe; gelegentlich bleibt trotz korrekter Analyse nur eine Wahrscheinlichkeitsentscheidung.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein Bombenentschärfungsteam identifiziert und durchtrennt gemeinsam Drähte, bevor Fehler oder gefährliche Sondermechanismen die Bombe auslösen.",
+    "integration_level": "supported",
+    "description": "Das Grundrätsel ist eine abstrakte Zuordnung sortierter Zahlen, wird aber durch den Akt des Drahtschneidens, begrenzte Fehler, Zünder, Werkzeuge und wechselnde Bombenszenarien thematisch plausibel gerahmt. Die Mechanismen erzeugen Druck und Teamkoordination, ohne eine ausgeprägte Simulation zu sein.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "collaborative",
+      "focused",
+      "puzzle_like",
+      "dramatic"
+    ],
+    "what_happens_between_turns": "Man verfolgt jeden Schnitt, aktualisiert gedanklich mögliche Werte, prüft die Auswirkungen auf mehrere Reihen und beteiligt sich an der gemeinsamen Diskussion. Da neue Informationen sofort für alle relevant sind, gibt es kaum echte mentale Pausen.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "satisfaction",
+      "relief",
+      "pressure"
+    ],
+    "secondary": [
+      "anticipation",
+      "uncertainty",
+      "regret",
+      "camaraderie",
+      "triumph"
+    ],
+    "description": "Das Spiel wechselt zwischen konzentriertem Grübeln und kurzen emotionalen Ausschlägen. Eine sauber hergeleitete Zuordnung fühlt sich klug und befriedigend an; ein unsicherer Schnitt erzeugt Erwartungsdruck, ein Fehler Bedauern und ein knappes Gelingen gemeinsame Erleichterung."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor ist kein tragender Systembestandteil. Er entsteht vor allem, wenn eine vermeintlich wasserdichte Theorie spektakulär scheitert oder die Gruppe ihre nervösen Reaktionen ausspielt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel; Konflikt entsteht höchstens als sachliche Diskussion über unterschiedliche Hypothesen oder Risikobereitschaft.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Folge kurzer Entscheidungen, Enthüllungen und Neubewertungen. Frühe Schnitte schaffen Grundlagen, danach können Informationsketten das Tempo deutlich erhöhen; schwierige Restlagen führen dagegen zu konzentrierten Denkpausen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Züge gehören einzelnen Spielern, doch das Rätsel bleibt gemeinsam. Meist denken alle parallel mit; spürbare Wartezeit entsteht nur bei langen Einzelanalysen oder wenn die Gruppe jede Möglichkeit vollständig ausdiskutiert.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der grundlegende Ablauf ist schnell verständlich, aber das zuverlässige Lesen sortierter Reihen, das Beachten aller Ausschlüsse und das effiziente Nutzen von Hinweisen verlangen Übung. Neue Szenarien ergänzen gezielt Sonderregeln und verändern die gewohnten Schlussmuster.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist der Möglichkeitsraum breit. Startinformationen und leicht erkennbare Randpositionen geben erste Ansatzpunkte, während das Team die Struktur der Auslage erfasst.",
+    "midgame": "Bestätigte Werte verdichten das Wissen und lösen häufig Ketten von Ausschlüssen aus. Gleichzeitig werden Hinweise und Werkzeuge wichtiger, wenn einfache Zuordnungen verschwinden.",
+    "endgame": "Die letzten Drähte sind entweder durch angesammelte Information klar lösbar oder besonders angespannt, weil nur noch wenige Fehler erlaubt und mehrere Möglichkeiten offen sind. Szenariospezifische Gefahren können den Abschluss zusätzlich zuspitzen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Die umfangreiche Folge unterschiedlicher Bombenszenarien führt neue Regeln, Werkzeuge und Hindernisse ein, während zufällige Drahtverteilungen jeweils andere Deduktionswege erzeugen. Der zentrale Vorgang bleibt konstant, doch Informationslage, Risikopunkte und Teamdiskussionen variieren deutlich. Nach Kenntnis aller Szenarien beruht die Langzeitvarianz stärker auf den wechselnden Auslagen als auf völlig neuen Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Ein dominanter Spieler kann die gemeinsame Deduktion an sich ziehen",
+      "why_it_may_bother_some_players": "Wer schneller kombiniert oder überzeugender spricht, kann Entscheidungen vorgeben und anderen das Gefühl nehmen, selbst am Rätsel beteiligt zu sein.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Komplexe Restlagen laden zu langen Möglichkeitsprüfungen ein",
+      "why_it_may_bother_some_players": "Gründliche Gruppen können viele Kombinationen wiederholt durchgehen, wodurch der ansonsten flüssige Rhythmus ins Stocken gerät.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Manche Auslagen erzwingen Wahrscheinlichkeitsentscheidungen",
+      "why_it_may_bother_some_players": "Wer von einem Deduktionsspiel stets eine vollständig beweisbare Lösung erwartet, kann einen trotz guter Analyse notwendigen Rateschnitt als unfair empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlversuche verbrauchen eine knappe gemeinsame Ressource",
+      "why_it_may_bother_some_players": "Ein einzelner riskanter oder übersehener Schluss kann die gesamte Gruppe stark unter Druck setzen und persönliche Schuldgefühle auslösen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Viele Ausschlüsse und frühere Informationen müssen präsent bleiben",
+      "why_it_may_bother_some_players": "Wenn die Gruppe den Überblick über bereits geprüfte Möglichkeiten verliert, kann sich das Rätsel unnötig mühsam oder fehleranfällig anfühlen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Das Erlebnis wird klar von Zahlenlogik und Ausschlussdenken getragen",
+      "why_it_may_bother_some_players": "Wer in kooperativen Spielen vor allem Geschichte, freie Rollen oder kreative Lösungen sucht, kann den wiederkehrenden Deduktionskern als zu abstrakt empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam logische Ausschlüsse bilden und Hypothesen überprüfen",
+      "kooperative Spiele mit begrenzter Informationsweitergabe mögen",
+      "Spannung aus kalkulierten Risiken statt aus direktem Konflikt ziehen",
+      "auch während fremder Züge aktiv mitdenken möchten",
+      "Freude an Szenarien haben, die einen stabilen Kern schrittweise variieren",
+      "Aha-Momente und sich verdichtende Informationsketten befriedigend finden"
+    ],
+    "less_suitable_for_players_who": [
+      "Zahlen- und Ausschlussrätsel wenig reizvoll finden",
+      "in Deduktionsspielen ausschließlich vollständig beweisbare Lösungen akzeptieren",
+      "sich in gemeinsamen Diskussionen leicht von dominanten Stimmen übergangen fühlen",
+      "Fehler einzelner Personen mit Folgen für das ganze Team als belastend empfinden",
+      "vor allem freie Erzählung, Rollenverkörperung oder kreative Kommunikation suchen",
+      "lange Diskussionen über mehrere plausible Möglichkeiten vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "puzzle_like",
+      "tense",
+      "highly_interactive",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "group_dependent",
+      "thematic",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "collaborative_deduction",
+      "cooperative_logic_puzzle",
+      "restricted_information_cooperation",
+      "risk_based_deduction",
+      "scenario_driven_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives Deduktions- und Logikspiel",
+    "secondary_experience_families": [
+      "Szenariobasiertes Puzzlespiel",
+      "Kooperatives Risikomanagement",
+      "Spiel mit eingeschränkter Informationsweitergabe"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Bomb Busters ist ein kooperatives Deduktionsspiel, in dem ein Team verdeckte, nach Zahlen sortierte Drähte identifiziert und passende Werte miteinander verbindet. Die Positionen in den fremden Reihen, bestätigte Treffer und begrenzte Hinweise erlauben zunehmend präzise Ausschlüsse. Der Kernreiz liegt in gemeinsamen Aha-Momenten und der Entscheidung, ob eine Zuordnung sicher genug ist oder ein kalkuliertes Risiko nötig wird. Die Interaktion ist hoch, aber nicht konfrontativ: Alle verfolgen dieselbe Informationslage, diskutieren Schlussfolgerungen und bleiben auch außerhalb des eigenen Zuges beteiligt. Zufällige Verteilungen und Szenarien schaffen Unsicherheit, während gute Logik meist mehr zählt als Glück. Das Spiel passt besonders zu Gruppen, die konzentrierte Kooperation, Zahlenlogik, eingeschränkte Kommunikation und spannungsvolle Wahrscheinlichkeitsentscheidungen mögen.",
+    "preference_match_signals": [
+      "mag kooperative Deduktion",
+      "mag gemeinsame Logikrätsel",
+      "mag eingeschränkten Informationsaustausch",
+      "mag kalkuliertes Risiko",
+      "mag hohe Beteiligung zwischen den Zügen",
+      "mag szenariobasierte Abwechslung",
+      "mag spannungsvolle Teamentscheidungen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Zahlen- und Ausschlussrätsel",
+      "möchte keinen Alpha-Spieler-Effekt",
+      "mag keine Wahrscheinlichkeitsentscheidungen in Deduktionsspielen",
+      "empfindet gemeinsame Fehlerfolgen als belastend",
+      "sucht starke narrative Rollenverkörperung",
+      "mag keine längeren Gruppendiskussionen"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "deduction",
+      "logic_puzzle",
+      "hidden_information",
+      "restricted_communication",
+      "risk_management",
+      "high_interaction",
+      "low_downtime",
+      "scenario_variability",
+      "shared_information",
+      "tension",
+      "alpha_player_risk"
+    ],
+    "embedding_text": "Bomb Busters ist ein kooperatives Logik- und Deduktionsspiel über das Entschärfen verdeckter Drähte. Jeder kennt die Werte der eigenen, aufsteigend sortierten Drahtreihe, sieht bei den anderen jedoch nur Positionen. Aus Reihenfolge, Startinformationen, bestätigten Treffern und ausgeschlossenen Zuordnungen leitet das Team ab, welche fremden Drähte zu bekannten Zahlen passen könnten. Zentrale Entscheidungen betreffen Informationsgewinn, Priorisierung und Risiko: Ein sicherer Schnitt bringt Fortschritt, während eine unsichere Zuordnung notwendig oder besonders aufschlussreich sein kann, aber knappe Fehlertoleranz kostet. Die Interaktion ist hoch und vollständig kooperativ. Alle verfolgen dieselbe sich verändernde Informationslage, diskutieren zulässige Schlussfolgerungen und denken auch außerhalb des eigenen Zuges mit. Kommunikation ist wichtig, darf geheime Werte jedoch nicht direkt offenlegen. Zufällige Drahtverteilungen und wechselnde Szenarien erzeugen Unsicherheit und Abwechslung; Logik bestimmt das Spiel stärker als Glück, doch nicht jede Lage ist vollständig beweisbar. Das Spielgefühl ist konzentriert, puzzleartig und zunehmend angespannt. Erfolgreiche Deduktionsketten erzeugen Befriedigung und Cleverness, riskante Schnitte Druck, Fehler Bedauern und knappe Erfolge gemeinsame Erleichterung. Das Bombenentschärfungsthema unterstützt den abstrakten Zahlenkern überzeugend, ohne ihn zu verbergen. Reibung entsteht durch mögliche Analyseparalyse, Gedächtnislast und das Risiko, dass eine dominante Person die Gruppenlösung vorgibt. Besonders passend ist das Spiel für Gruppen, die gemeinsame Ausschlusslogik, eingeschränkte Information, kalkulierte Risiken und szenariobasierte Variationen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Zufallseinfluss und erzwungenen Ratesituationen variiert zwischen Szenarien und konkreten Drahtverteilungen.",
+      "Analyseparalyse, Alpha-Spieler-Risiko und wahrgenommene Kommunikationsfreiheit hängen deutlich von der Spielgruppe ab."
+    ]
+  }
+}

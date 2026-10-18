@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Stella: Dixit Universe",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zu einem vorgegebenen Wort wählen alle gleichzeitig mehrere surreal illustrierte Bildkarten aus, die sie damit verbinden. Anschließend werden die Bilder nacheinander ausgewertet: Übereinstimmungen bringen Punkte, allein gewählte Bilder können jedoch den Ertrag der Runde deutlich schmälern. Der Reiz liegt darin, Assoziationen der Gruppe einzuschätzen und zwischen sicheren Gemeinsamkeiten und gewagten Verbindungen abzuwägen.",
+    "core_hook": "Man möchte möglichst viele Bilder wie die anderen deuten, darf aber nicht so viele riskante Assoziationen markieren, dass eine einzige exklusive Wahl die ganze Runde ausbremst.",
+    "player_mindset": "Welche Bilder werden die anderen mit diesem Wort verbinden, welche Übereinstimmungen sind sicher, und wie weit kann ich mit persönlicheren Assoziationen gehen?",
+    "one_paragraph_summary": "Stella verwandelt die offenen Bildassoziationen des Dixit-Systems in ein simultanes Einschätzungs- und Risikospiel. Alle betrachten dieselbe Auslage und markieren geheim passende Bilder zu einem Wort; danach zeigt sich schrittweise, wo die Gedanken zusammenliefen. Häufige Übereinstimmungen sind verlässlich, seltene gemeinsame Treffer besonders wertvoll, während eine völlig alleinige Wahl den weiteren Rundenertrag begrenzt. Dadurch entsteht eine zugängliche Mischung aus Menschenkenntnis, Push-your-Luck und gemeinsamer Bilddeutung, deren Qualität stark davon abhängt, ob die Gruppe ihre überraschenden Gedankengänge miteinander teilt."
+  },
+  "core_experience": {
+    "what_you_do": "Alle betrachten eine gemeinsame Auslage vieldeutiger Illustrationen und verbinden ein vorgegebenes Wort heimlich mit beliebig vielen Bildern. Wer besonders viele Bilder markiert, kann als risikofreudig sichtbar werden. Bei der anschließenden Auswertung benennt man ausgewählte Bilder und erhält Punkte für Übereinstimmungen, wobei seltene gemeinsame Treffer lukrativer sind und eine alleinige Wahl den weiteren Ertrag der Runde reduziert.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Gemeinsame Assoziationen vorhersagen",
+        "explanation": "Nicht die persönlich schönste Deutung zählt, sondern die Einschätzung, welche Bild-Wort-Verbindungen auch mindestens eine andere Person herstellen wird."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Reichweite gegen Sicherheit abwägen",
+        "explanation": "Mehr markierte Bilder eröffnen mehr Trefferchancen, erhöhen aber das Risiko einer exklusiven Wahl, die den Rundenertrag empfindlich begrenzt."
+      },
+      {
+        "type": "creativity",
+        "label": "Vieldeutige Bilder interpretieren",
+        "explanation": "Die surrealen Illustrationen erlauben direkte, symbolische, emotionale und sehr persönliche Verknüpfungen mit demselben Wort."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gedankliche Nähe entdecken",
+        "explanation": "Die Auflösung macht sichtbar, wer ähnlich denkt, und erzeugt Gesprächsstoff über naheliegende Treffer und unerwartete Übereinstimmungen."
+      }
+    ],
+    "distinctive_traits": [
+      "Alle deuten dieselben Bilder gleichzeitig, wodurch kreative Assoziation mit einem klaren Mehrheits- und Risikokalkül verbunden wird.",
+      "Seltene Übereinstimmungen zwischen wenigen Personen sind wertvoller als offensichtliche Gruppentreffer und belohnen gedankliche Nähe, ohne reine Originalität zu honorieren.",
+      "Die Anzahl der eigenen Markierungen wird teilweise sozial lesbar, weil besonders umfangreiche Auswahl als erhöhtes Risiko sichtbar werden kann.",
+      "Die Auswertung erzeugt kleine Enthüllungsmomente: Ein Bild kann sich als sicherer Konsens, überraschende Zweierverbindung oder kostspieliger Alleingang erweisen.",
+      "Anders als beim klassischen Dixit muss niemand selbst einen Hinweis formulieren; die kreative Hürde liegt im Interpretieren statt im Präsentieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 3,
+    "tactical_adaptation": 5,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 5,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 5,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Es gibt kaum direkte Eingriffe in fremde Entscheidungen, doch jede eigene Auswahl richtet sich auf die vermuteten Assoziationen der anderen. Die Mitspieler sind damit der eigentliche Bezugsrahmen jeder Entscheidung.",
+    "tension": "Spannung entsteht vor allem bei der schrittweisen Auflösung: Man hofft auf mindestens eine Übereinstimmung und fürchtet den Alleingang, besonders bei gewagten oder spät ausgewerteten Bildern.",
+    "confrontation": "Die Konkurrenz bleibt weich und indirekt. Niemand zerstört fremde Positionen; man vergleicht lediglich, wer die Gruppe oder einzelne Personen besser eingeschätzt hat.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Innerhalb einer Runde wägt man die gesamte Auslage ab, passt die Risikobereitschaft an die sichtbare Auswahlmenge anderer an und entscheidet bei der Auflösung über die Reihenfolge eigener Nennungen.",
+    "uncertainty_and_luck": "Die größte Unsicherheit liegt in den geheimen, subjektiven Entscheidungen der Mitspieler. Zufall bestimmt Wort und Bildauslage, entscheidet aber selten unmittelbar über Erfolg; wichtiger ist, wie gut man die Gruppe liest und Mehrdeutigkeit einschätzt.",
+    "communication": "Während der geheimen Auswahl sollte man die eigenen Verbindungen nicht verraten. Nach der Auflösung laden überraschende Treffer und Alleingänge stark zu Erklärungen, Kommentaren und spielerischem Staunen ein, auch wenn diese Gespräche mechanisch nicht zwingend sind.",
+    "downtime_and_parallel_play": "Die zentrale Auswahl erfolgt simultan, sodass fast alle ständig beschäftigt sind. Nur die nacheinander abgewickelte Auswertung erzeugt kurze Wartephasen, bleibt wegen der Enthüllungen aber meist relevant.",
+    "humor": "Komik entsteht aus unerwarteten Bilddeutungen, verblüffenden Übereinstimmungen und der Frage, wie jemand auf eine scheinbar abwegige Verbindung kam. Sie hängt deutlich von Gesprächsfreude und Temperament der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt eher leichte Nervosität, Freude über gedankliche Nähe und amüsierte Überraschung als starke Konkurrenzgefühle. Ein riskanter Alleingang kann kurz frustrieren, bleibt aber auf eine Runde begrenzt.",
+    "theme": "Es gibt kein ausgeprägtes erzählerisches Thema oder eine Rolle. Die traumartigen Illustrationen tragen jedoch wesentlich zur Atmosphäre und zur Offenheit der Assoziationen bei.",
+    "player_agency": "Man kontrolliert Auswahlumfang, Risikoprofil und teilweise die Reihenfolge der Auflösung. Erfolg hängt dennoch davon ab, ob andere dieselben subjektiven Verbindungen sehen, sodass Kontrolle stets sozial vermittelt bleibt.",
+    "mistakes_and_recovery": "Zu viele eigenwillige Markierungen oder eine schlecht gewählte Auflösungsreihenfolge können eine Runde kosten, wirken aber selten dauerhaft. Neue Wörter und Auslagen schaffen regelmäßig Chancen, Rückstände aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "shared_incentives",
+      "information_exchange",
+      "racing"
+    ],
+    "description": "Die Interaktion ist psychologisch und vergleichend: Alle versuchen unabhängig, dieselben Assoziationen wie andere zu treffen. Für einzelne Bilder bestehen kurzfristig gemeinsame Interessen, weil eine Übereinstimmung beiden Seiten nützt; insgesamt konkurriert man jedoch um den besten Punktestand. Die sichtbare Anzahl besonders umfangreicher Auswahlen liefert zudem einen kleinen Hinweis auf fremde Risikobereitschaft.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "psychological_reading",
+      "risk_management",
+      "probability_assessment",
+      "information_management",
+      "prioritization",
+      "timing"
+    ],
+    "description": "Für jedes Bild beurteilt man zugleich semantische Passung, vermutete Gruppenlesart und das Risiko, allein zu bleiben. Danach muss man entscheiden, wie viele Verbindungen insgesamt tragfähig sind und in welcher Reihenfolge man sie bei der Auflösung offenlegt.",
+    "interesting_dilemmas": "Offensichtliche Bilder versprechen sichere, aber weniger besondere Übereinstimmungen; eigenwillige Bilder können wertvolle seltene Treffer liefern, bergen jedoch das Risiko eines Alleingangs. Zusätzlich kann eine große Auswahl viele Chancen schaffen, macht die eigene Risikobereitschaft aber sichtbar und erhöht die Zahl potenzieller Fehlgriffe.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Eine zu persönliche Assoziation oder ungünstige Reihenfolge kann den Ertrag der aktuellen Runde deutlich reduzieren. Da die Folgen überwiegend lokal bleiben, ist ein einzelner Fehlgriff normalerweise nicht spielentscheidend.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Alle sehen Wort und Bilder, kennen aber weder die Auswahl noch die gedanklichen Verknüpfungen der anderen. Die wechselnde Kombination aus Begriff und Bildauslage verändert, welche Verbindungen plausibel erscheinen. Teilweise sichtbare Hinweise auf besonders große Auswahlmengen reduzieren die Unsicherheit nur geringfügig.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Traumartige Bildwelten und freie Assoziationen zu wechselnden Begriffen",
+    "integration_level": "supported",
+    "description": "Die Illustrationen sind nicht bloß Dekoration, weil ihre Mehrdeutigkeit das gesamte Entscheidungs- und Gesprächssystem trägt. Dennoch verkörpert man keine Figur und erlebt keine zusammenhängende Handlung; das Thema ist eher ästhetischer und interpretativer Rahmen als Simulation.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "playful",
+      "contemplative",
+      "competitive",
+      "suspicious"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge sind kaum vorhanden: Alle prüfen gleichzeitig die Auslage und versuchen, fremde Gedankengänge vorauszuahnen. Während der Auflösung verfolgt man aufmerksam, wer dieselben Bilder gewählt hat, und kommentiert häufig überraschende Verbindungen.",
+    "communication_style": [
+      "table_talk",
+      "social_reading",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "anticipation",
+      "surprise",
+      "satisfaction",
+      "uncertainty"
+    ],
+    "secondary": [
+      "cleverness",
+      "delight",
+      "laughter",
+      "regret",
+      "camaraderie"
+    ],
+    "description": "Die stärksten Momente entstehen beim Enthüllen: Ein erwarteter Konsens beruhigt, ein seltener gemeinsamer Treffer vermittelt besondere gedankliche Nähe, und ein Alleingang erzeugt Bedauern oder Gelächter. Die Konkurrenz bleibt meist freundlich und wird von Neugier auf die Wahrnehmung der anderen überlagert."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "social_misreads",
+      "unexpected_outcomes",
+      "absurd_situations"
+    ],
+    "description": "Humor entsteht weniger durch geschriebene Witze als durch abwegig wirkende Assoziationen, falsche Annahmen über die Gruppe und nachträgliche Erklärungen. Schweigsame Gruppen können denselben Ablauf deutlich nüchterner erleben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt beschränkt sich weitgehend auf den Punktevergleich. Spieler profitieren bei einzelnen Bildern sogar voneinander, weil gemeinsame Auswahl belohnt wird; direkte Angriffe, Blockaden oder Ressourcenentzug fehlen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen einer ruhigen, simultanen Betrachtungsphase und einer lebhafteren, schrittweisen Enthüllung. Dieser Rhythmus ist klar und zugänglich: erst individuell interpretieren, dann gemeinsam vergleichen und reagieren.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Während der Auswahl gibt es praktisch keine Wartezeit. Die sequenzielle Auswertung kann sich bei gründlichen Erklärungen verlängern, bleibt aber durch die Frage nach Übereinstimmungen und den sichtbaren Risikoverlauf meist interessant.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Ablauf ist schnell verstanden; die eigentliche Lernkurve liegt darin, die Assoziationsgewohnheiten einer konkreten Gruppe zu lesen, Risiken zu dosieren und die Auflösungsreihenfolge sinnvoll zu wählen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn einer Runde wird die neue Kombination aus Wort und Bildauslage erkundet. Man sucht zunächst offensichtliche Anker und prüft dann, ob subtilere oder persönlichere Verbindungen tragfähig wirken.",
+    "midgame": "Mit jeder Enthüllung wird sichtbar, welche Bilder Konsens erzeugen und wer ähnlich denkt. Sichere Treffer wechseln mit riskanteren Nennungen, während ein möglicher Alleingang zunehmend Druck aufbaut.",
+    "endgame": "Späte Runden können durch den Punktestand etwas zielgerichteter werden, bleiben aber strukturell ähnlich. Das Ende wirkt eher wie der Abschluss einer Folge kurzer Assoziationsduelle als wie ein großer erzählerischer Höhepunkt.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Wechselnde Wörter, Bildauslagen und die Vieldeutigkeit der Illustrationen erzeugen zahlreiche neue Kombinationen. Das Grunddilemma bleibt konstant, doch andere Gruppen und wachsende Vertrautheit mit ihren Denkweisen verändern Trefferwahrscheinlichkeiten, Gespräche und Risikobereitschaft erheblich."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von den Assoziationen und der Gesprächskultur der Gruppe",
+      "why_it_may_bother_some_players": "Mit sehr schweigsamen Personen oder stark auseinanderliegenden kulturellen und persönlichen Bezugssystemen können die Enthüllungen weniger verbindend und stärker beliebig wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Erfolg hängt von nicht überprüfbaren fremden Gedankengängen ab",
+      "why_it_may_bother_some_players": "Wer objektiv ableitbare Lösungen erwartet, kann die subjektive Einschätzung fremder Assoziationen als schwer kontrollierbar empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rundenablauf",
+      "why_it_may_bother_some_players": "Trotz wechselnder Bilder und Wörter wiederholt sich die Schleife aus Markieren und Auswerten nahezu unverändert; wer mechanische Entwicklung sucht, kann dies monoton finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene Zahl möglicher Bildauswahlen",
+      "why_it_may_bother_some_players": "Grübler können jede Illustration mehrfach semantisch prüfen und dadurch die sonst flotte simultane Phase verlängern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Persönliche oder kulturelle Assoziationen sind nicht immer anschlussfähig",
+      "why_it_may_bother_some_players": "Eine für eine Person vollkommen logische Verbindung kann für alle anderen unsichtbar bleiben, was sich trotz des bewusst subjektiven Konzepts gelegentlich willkürlich oder frustrierend anfühlt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne einschätzen, wie andere Menschen Bilder und Begriffe miteinander verbinden",
+      "kreative Assoziationen mögen, aber nicht selbst vor der Gruppe Hinweise erfinden möchten",
+      "Freude an simultanen Entscheidungen und geringer Wartezeit haben",
+      "leichte Push-your-Luck-Dilemmata ohne direkte Angriffe schätzen",
+      "über überraschende Gedankengänge und Bilddeutungen sprechen möchten",
+      "freundliche Konkurrenz mit zeitweiligen gemeinsamen Interessen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "objektiv herleitbare Lösungen statt subjektiver Bilddeutung bevorzugen",
+      "langfristige Strategie, Aufbau oder mechanische Entwicklung erwarten",
+      "Erfolg möglichst unabhängig von den Persönlichkeiten der Mitspieler kontrollieren möchten",
+      "wiederkehrende Rundenstrukturen schnell monoton finden",
+      "nach der Auflösung ungern über eigene Assoziationen sprechen",
+      "direkte Konfrontation oder starke taktische Eingriffe in fremde Pläne suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "social",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "push_your_luck",
+      "reactive",
+      "playful",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "social_association_game",
+      "simultaneous_group_reading",
+      "image_interpretation_game",
+      "light_push_your_luck",
+      "shared_incentive_game"
+    ],
+    "primary_experience_family": "Soziales Assoziations- und Einschätzungsspiel",
+    "secondary_experience_families": [
+      "Simultanes Push-your-Luck",
+      "Kreative Bildinterpretation",
+      "Psychologisches Gruppenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Stella ist ein simultanes Bildassoziationsspiel, in dem alle zu einem vorgegebenen Wort mehrere surreal illustrierte Karten markieren. Punkte entstehen nur durch Übereinstimmungen mit anderen; seltene gemeinsame Treffer sind besonders wertvoll, während eine allein gewählte Karte den weiteren Rundenertrag begrenzt. Deshalb wägt man sichere Gruppenassoziationen gegen persönlichere, riskante Verbindungen ab und versucht, die Denkweise der Mitspieler zu lesen. Die Interaktion ist hoch, aber indirekt und kaum konfrontativ. Zufall variiert Wort und Auslage, wichtiger bleibt jedoch die soziale Unsicherheit. Die Auswahlphasen haben wenig Wartezeit, die Enthüllungen erzeugen Spannung, Gesprächsstoff und gruppenabhängigen Humor. Besonders passend ist das Spiel für Menschen, die kreative Bilddeutung, freundliche Konkurrenz, psychologisches Einschätzen und leichte Push-your-Luck-Entscheidungen mögen, ohne selbst Hinweise formulieren zu müssen.",
+    "preference_match_signals": [
+      "mag kreative Bildassoziationen",
+      "mag psychologisches Einschätzen der Mitspieler",
+      "mag simultanes Spielen",
+      "mag geringe Downtime",
+      "mag leichte Push-your-Luck-Entscheidungen",
+      "mag freundliche indirekte Interaktion",
+      "mag überraschende soziale Enthüllungen"
+    ],
+    "preference_mismatch_signals": [
+      "möchte objektiv herleitbare Lösungen",
+      "mag keine gruppenabhängigen Spiele",
+      "sucht langfristige strategische Entwicklung",
+      "mag keine subjektive Unsicherheit",
+      "findet wiederkehrende Rundenabläufe monoton",
+      "sucht direkte Konfrontation"
+    ],
+    "comparison_keywords": [
+      "image_association",
+      "social_reading",
+      "simultaneous",
+      "push_your_luck",
+      "shared_incentives",
+      "hidden_choices",
+      "group_dependent",
+      "low_downtime",
+      "indirect_competition",
+      "creative_interpretation",
+      "reveal_moments"
+    ],
+    "embedding_text": "Stella: Dixit Universe ist ein soziales Bildassoziationsspiel mit simultanen geheimen Entscheidungen. Zu einem vorgegebenen Wort betrachten alle dieselbe Auslage surrealer Illustrationen und markieren mehrere Bilder, die sie damit verbinden. Entscheidend ist nicht allein die persönliche Plausibilität, sondern ob mindestens eine andere Person dieselbe Verbindung erkennt. Häufige Übereinstimmungen liefern verlässliche Treffer, seltene gemeinsame Wahlen sind besonders wertvoll, und eine völlig exklusive Auswahl begrenzt den weiteren Ertrag der Runde. Dadurch verbindet das Spiel kreative Interpretation mit psychologischem Lesen, Wahrscheinlichkeitsgefühl und leichtem Push-your-Luck. Mehr Markierungen eröffnen zusätzliche Chancen, erhöhen aber das Risiko eines kostspieligen Alleingangs. Die Interaktion ist stark, jedoch indirekt und wenig konfrontativ; zeitweise profitieren Spieler sogar gegenseitig von derselben Wahl. Zufall bestimmt wechselnde Wörter und Bildkombinationen, während die größere Unsicherheit aus den verborgenen Assoziationen der Gruppe entsteht. Die simultane Auswahl hält Wartezeiten niedrig. Bei der schrittweisen Auflösung entstehen Erwartung, Erleichterung, überraschende gedankliche Nähe, Bedauern und gruppenabhängiger Humor. Die traumartige Bildwelt trägt das System, erzeugt aber weder ausgeprägte Rollen noch eine fortlaufende Geschichte. Reibung entsteht durch subjektive, kulturell oder persönlich geprägte Deutungen, den wiederkehrenden Rundenablauf und die starke Abhängigkeit von Gesprächskultur und Mitspielern. Passend ist Stella für Menschen, die kreative Bilddeutung, soziale Einschätzung, freundliche Konkurrenz und kurze Risikodilemmata mögen; weniger passend für Fans objektiver Rätsel, langfristiger Planung oder direkter Konflikte."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Bedeutung von Humor und Nachgesprächen variiert stark mit der Gruppe.",
+      "Analyseparalyse hängt davon ab, wie lange Spieler über mehrdeutige Bilder und mögliche Gruppenassoziationen grübeln."
+    ]
+  }
+}

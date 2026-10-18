@@ -1,0 +1,379 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Ein Fest für Odin",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man setzt Arbeiter auf einen sehr grossen Aktionsplan, beschafft Waren, betreibt Handwerk, handelt, jagt, plündert und erschliesst neue Gebiete. Die erbeuteten polyominoartigen Plättchen werden möglichst lückenlos auf persönlichen Ablageflächen angeordnet, um Einkommen freizuschalten und Minuspunkte abzudecken. Der Reiz liegt in der Verbindung aus langfristiger wirtschaftlicher Planung, räumlichem Puzzle und zahlreichen Wegen zu einer effizienten Versorgungskette; das Spiel wirkt konzentriert, belohnend und überwiegend indirekt kompetitiv.",
+    "core_hook": "Ein weit verzweigtes Worker-Placement-Spiel mündet immer wieder in ein räumliches Puzzle, bei dem die eigene Wirtschaft buchstäblich durch das geschickte Abdecken persönlicher Ablageflächen wächst.",
+    "player_mindset": "Welche Aktionsfolge liefert mir die richtigen Formen und Farben, um Einkommen freizuschalten, Minuspunkte abzudecken und zugleich Ernährung, Expansion und langfristige Wertung effizient vorzubereiten?",
+    "one_paragraph_summary": "Ein Fest für Odin verbindet ein aussergewöhnlich breites Worker Placement mit Ressourcenmanagement und einem anspruchsvollen Polyomino-Puzzle. Man entwickelt eine persönliche Wirtschaft, doch statt einer klassischen Produktionsmaschine entsteht Fortschritt vor allem durch die Beschaffung, Aufwertung und räumliche Platzierung von Waren. Andere beeinflussen den eigenen Plan durch besetzte Aktionsfelder, Konkurrenz um Inseln und gelegentlich knappe Optionen; direkte Angriffe spielen kaum eine Rolle. Würfel bei Jagd und Plünderung sowie Karten bringen Unsicherheit, sind aber meist eingebettet in kalkulierbare Risiken und Absicherungen. Das Ergebnis ist ein methodisches, planungsintensives Optimierungsspiel mit hoher Entscheidungsfreiheit, moderater taktischer Anpassung und einem starken Risiko für lange Denkpausen."
+  },
+  "core_experience": {
+    "what_you_do": "Man verteilt Arbeiter auf Aktionsfelder mit unterschiedlichen Kosten, um Waren zu erzeugen und aufzuwerten, Schiffe zu bauen, Tiere zu halten, auszuwandern, zu handeln, zu jagen, zu plündern oder Inseln zu besiedeln. Anschliessend legt man Waren nach Farb- und Platzierungsregeln auf persönliche Pläne. Dabei versucht man, Einkommensfelder zu umschliessen, Minuspunkte abzudecken, Bonusfelder freizuhalten und genügend Nahrung für das Festmahl jeder Runde bereitzustellen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verzahnte Effizienzplanung",
+        "explanation": "Fast jede Aktion muss gleichzeitig in mehrere Anforderungen passen: Warenformen, Einkommen, Ernährung, Arbeiterzahl, Expansion und Schlusswertung. Besonders befriedigend sind Aktionsketten, die mehrere dieser Probleme zugleich lösen."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Wirtschaft als Polyomino-Puzzle",
+        "explanation": "Die Form und Farbe einer Ware ist ebenso wichtig wie ihr nomineller Wert. Geschicktes Legen erschliesst Einkommen und Boni, während unpassende Formen langfristig störende Lücken hinterlassen können."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Viele tragfähige Entwicklungswege",
+        "explanation": "Tierhaltung, Inselbesiedlung, Auswanderung, Handwerk, Handel und Raubzüge können unterschiedlich gewichtet und kombiniert werden. Eine klare Richtung hilft, muss aber an verfügbare Felder und erhaltene Waren angepasst werden."
+      },
+      {
+        "type": "resource_management",
+        "label": "Umwandlung statt blosser Anhäufung",
+        "explanation": "Ressourcen werden nicht nur gesammelt, sondern in passende Farben, Formen und Verwendungszwecke überführt. Der Wert einer Ware hängt stark davon ab, wann und wo sie eingesetzt wird."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kalkulierte Jagd und Plünderung",
+        "explanation": "Würfelaktionen können wertvolle Beute liefern, verlangen aber Vorbereitung und eine Einschätzung, wie viele Ressourcen man zur Absicherung investieren möchte."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Aktionsplan bietet eine ungewöhnlich grosse Auswahl, wobei stärkere Aktionen mehr Arbeiter binden und dadurch nicht nur Ressourcen, sondern auch das eigene Aktionstempo kosten.",
+      "Persönliche Ablageflächen sind zugleich Puzzle, Einkommensmotor und Minuspunktebilanz; räumliche Entscheidungen haben damit unmittelbare wirtschaftliche Folgen.",
+      "Waren besitzen durch Form, Farbe und Aufwertbarkeit mehrere funktionale Ebenen und sind selten nur abstrakte Siegpunkte.",
+      "Neue Inseln erweitern das Puzzle und eröffnen starke Einkommens- und Bonusmöglichkeiten, erhöhen aber zugleich den Druck, zusätzliche Minuspunkte abzudecken.",
+      "Das Festmahl erzeugt einen wiederkehrenden Versorgungsrhythmus, der langfristige Pläne regelmässig mit einer konkreten kurzfristigen Pflicht konfrontiert.",
+      "Die Vielzahl möglicher Erwerbswege erzeugt grosse Freiheit, ohne die Konkurrenz primär über direkte Angriffe auszutragen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 9,
+    "tactical_adaptation": 6,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 7,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 9,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Interaktion entsteht hauptsächlich durch das Besetzen von Aktionsfeldern, die Reihenfolge bei begehrten Inseln und die Konkurrenz um bestimmte Entwicklungsmöglichkeiten. Da der Aktionsplan viele Alternativen bietet und persönliche Ablageflächen getrennt bleiben, ist Blockieren spürbar, aber selten vernichtend.",
+    "tension": "Druck entsteht aus der begrenzten Zahl eigener Aktionen, dem wiederkehrenden Festmahl, offenen Minuspunkten und der Frage, ob eine geplante Aktionskette noch verfügbar bleibt. Jagd und Plünderung setzen punktuelle Risikospitzen.",
+    "confrontation": "Man kann anderen wichtige Felder oder Inseln wegnehmen, greift ihre Wirtschaft aber nicht direkt an. Der Wettbewerb ist eher ein Ringen um Timing und Effizienz als ein persönlicher Konflikt.",
+    "planning_vs_reacting": "Langfristige Planung ist zentral: Expansion, Einkommen, Schiffe und Warenketten müssen über mehrere Runden vorbereitet werden. Besetzte Felder, neue Karten, Würfelergebnisse und unpassende Plättchenformen verlangen dennoch regelmässig taktische Umwege.",
+    "uncertainty_and_luck": "Würfel beeinflussen Jagd und Plünderung, Karten eröffnen situative Möglichkeiten, und die Aktionen der Konkurrenz bleiben nicht vollständig vorhersehbar. Viele Risiken lassen sich durch Ausrüstung, Ressourcen und alternative Aktionsfelder abfedern, sodass Zufall eher Anpassung erzwingt als die gesamte Partie bestimmt.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche drehen sich meist um Regelfragen, das Kommentieren effizienter Züge oder die sichtbare Konkurrenz um Aktionsfelder, nicht um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Das persönliche Puzzle und die langfristige Planung erlauben Vorausdenken, doch fremde Züge können Aktionsfelder blockieren und damit Pläne verändern. Bei gründlichen Spielern führen die enorme Auswahl und komplexe Platzierungsfolgen zu merklicher Wartezeit; manche Verwaltungs- und Legephasen können teilweise parallel erfolgen.",
+    "humor": "Das Spiel erzeugt nur gelegentlich Humor, etwa durch misslungene Jagden, ungewöhnliche Erwerbsketten oder Kommentare zur eigenen Wikingerwirtschaft. Humor ist kein tragender Bestandteil.",
+    "emotional_intensity": "Die Grundstimmung ist konzentriert und methodisch. Emotionale Höhepunkte entstehen durch perfekt passende Plättchen, starke Einkommenssprünge, erfolgreiche Risikowürfe oder die frustrierende Besetzung eines Schlüsselaktionsfeldes.",
+    "theme": "Viele Aktionen sind historisch und wirtschaftlich plausibel miteinander verknüpft: Handwerk, Handel, Tierhaltung, Jagd, Plünderung, Auswanderung und Festmahl erfüllen unterschiedliche Funktionen. Das abstrakte Polyomino-Abdecken bleibt jedoch deutlich als Optimierungspuzzle sichtbar.",
+    "player_agency": "Die grosse Aktionsauswahl, zahlreiche Strategierichtungen und Möglichkeiten zur Risikominderung vermitteln sehr hohe Kontrolle. Einschränkungen entstehen vor allem durch Arbeiterökonomie, Platzierungsregeln und die Entscheidungen der Konkurrenz.",
+    "mistakes_and_recovery": "Frühe Fehlplanungen bei Einkommen, Expansion oder Plättchenplatzierung können über viele Runden nachwirken, weil schlecht gefüllte Flächen und ineffiziente Aktionsketten schwer zu korrigieren sind. Alternative Felder verhindern meist völlige Handlungsunfähigkeit, doch ein deutlicher Effizienzrückstand lässt sich nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Der gemeinsame Aktionsplan ist der wichtigste Berührungspunkt. Wer ein Feld nutzt, sperrt es für die Runde, sodass Timing und das Lesen gegnerischer Prioritäten relevant sind. Konkurrenz um Inseln und bestimmte starke Aktionen kann Pläne verschieben, doch die grosse Zahl alternativer Felder macht das Spiel weniger eng und aggressiv als viele andere Worker-Placement-Spiele. Die eigentliche Wirtschaft und das räumliche Puzzle bleiben weitgehend persönlich.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "spatial_reasoning",
+      "resource_management",
+      "action_efficiency",
+      "timing",
+      "risk_management",
+      "prioritization",
+      "tactical_adaptation",
+      "logistics"
+    ],
+    "description": "Entscheidungen verbinden Aktionswahl, Arbeiterkosten, Ressourcenketten und räumliche Platzierung. Man wägt ab, ob eine teure Aktion mit mehreren Arbeitern genügend Tempo spart, welche Warenformen das eigene Puzzle benötigt, wann eine Insel wirtschaftlich tragfähig wird und wie viel Vorbereitung ein riskanter Beutezug rechtfertigt.",
+    "interesting_dilemmas": "Starke Aktionen verbrauchen mehrere Arbeiter und reduzieren damit die Zahl späterer Züge; Expansion eröffnet Einkommen und Boni, schafft aber neue Minuspunkte; Waren können Ernährung, Aufwertung, Handel oder Flächenabdeckung dienen; und ein dringend benötigtes Feld muss eventuell früher genommen werden, obwohl eine andere Reihenfolge effizienter wäre.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlecht platzierte Plättchen können wertvolle Einkommensfelder dauerhaft schwer erreichbar machen. Eine zu frühe Expansion, fehlende Nahrungsplanung oder ineffiziente Arbeiterverteilung kostet wiederholt Einkommen und Aktionen. Einzelne Fehler sind meist überlebbar, aber mehrere ineffiziente Runden summieren sich deutlich.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die grösste Unsicherheit entsteht häufig nicht durch Zufall, sondern durch die Frage, welche Aktionsfelder und Inseln andere zuerst beanspruchen. Würfel bestimmen den unmittelbaren Erfolg von Jagd und Plünderung, während Karten und variable Ausgangselemente situative Chancen schaffen. Da viele Aktionen offen und Alternativen zahlreich sind, bleibt der Gesamtverlauf dennoch vergleichsweise planbar.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "forced_adaptation",
+      "replay_variability",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Wirtschaft, Alltag, Expansion und Beutezüge nordischer Gemeinschaften in der Wikingerzeit",
+    "integration_level": "supported",
+    "description": "Die breite Palette an Tätigkeiten vermittelt eine Gesellschaft, die Landwirtschaft, Handwerk, Handel, Seefahrt, Jagd, Plünderung und Auswanderung miteinander verbindet. Das Festmahl schafft einen nachvollziehbaren Versorgungszyklus, und Schiffe ermöglichen thematisch passende Unternehmungen. Gleichzeitig werden Waren primär als farbige Polyominos optimiert, weshalb das Spielgefühl trotz stimmiger Zusammenhänge stark abstrakt und wirtschaftlich bleibt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "methodical",
+      "puzzle_like",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man prüft, ob geplante Aktionsfelder noch frei sind, beobachtet mögliche Konkurrenz um Inseln und rechnet alternative Aktionsketten durch. Gleichzeitig kann man die nächste Plättchenplatzierung oder Versorgung vorbereiten. Da gegnerische Züge den eigenen Plan verändern können, ist vollständiges Vorausplanen jedoch riskant.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment",
+      "pressure"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "relief",
+      "regret",
+      "surprise",
+      "pride"
+    ],
+    "description": "Das stärkste Gefühl ist die Befriedigung, wenn eine vorbereitete Aktionskette aufgeht und mehrere Plättchen Einkommen, Boni und Minuspunkte zugleich optimieren. Druck entsteht durch knappe Arbeiter, Versorgungspflichten und blockierte Felder. Würfelaktionen sorgen für kurze Momente von Hoffnung, Frust oder Erleichterung, während die Schlusswertung häufig Stolz auf die eigene Auslage mit Bedauern über sichtbare Lücken verbindet."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "table_talk",
+      "system_generated"
+    ],
+    "description": "Komische Momente entstehen gelegentlich aus wiederholtem Jagdpech, überdimensionierten Versorgungslösungen oder der Diskrepanz zwischen thematischer Tätigkeit und abstrakter Plättchenlogistik. Ohne entsprechende Tischgespräche bleibt die Partie überwiegend ernst und konzentriert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "blocking",
+      "resource_denial",
+      "racing",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Konflikt besteht vor allem darin, begehrte Aktionsfelder oder Inseln vor anderen zu beanspruchen. Dies kann eine geplante Kette verteuern oder verzögern, zerstört aber keine bereits aufgebaute Wirtschaft. Die Vielzahl an Ausweichmöglichkeiten begrenzt die Härte des Blockierens.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in wiederkehrenden Runden mit wachsender Arbeiterzahl und zunehmender wirtschaftlicher Reichweite. Einzelne Züge sind konzeptionell klar, können wegen der grossen Aktionsauswahl und weitreichender Folgen aber lange vorbereitet werden. Verwaltungs-, Einkommens- und Festmahlphasen geben dem Spiel einen festen Rhythmus, unterbrechen jedoch den freien Aktionsfluss.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Bei entschlossenen Spielern können Züge zügig aufeinanderfolgen, und persönliche Platzierungsfragen lassen sich teilweise vorplanen. Da jedes besetzte Feld Alternativen erzwingen kann und die Folgen einer Aktion oft mehrere Systeme betreffen, beginnen gründliche Überlegungen häufig erst im eigenen Zug. Mit stark optimierenden Spielern kann die Wartezeit daher erheblich werden.",
+    "analysis_paralysis": "very_likely",
+    "rules_vs_mastery": "Die Grundstruktur aus Arbeiter einsetzen, Waren erhalten und Plättchen legen ist nachvollziehbar. Meisterschaft verlangt jedoch ein Verständnis der zahlreichen Aktionsketten, der räumlichen Einkommenslogik, des Timings von Expansion und der relativen Effizienz sehr unterschiedlicher Strategien.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man wirtschaftliche Grundlagen, löst erste Versorgungsprobleme und entscheidet, welche Entwicklungsrichtung man vorbereiten möchte. Die geringe Arbeiterzahl macht jede frühe Aktion besonders gewichtig.",
+    "midgame": "Mit mehr Arbeitern, Schiffen und möglichen Inseln verzweigt sich der Entscheidungsraum. Einkommen und Boni beginnen sich zu tragen, während die Konkurrenz um passende Aktionsfolgen und die räumliche Effizienz zunimmt.",
+    "endgame": "Die letzten Runden werden zu einer Verdichtung aus grossen Aktionen, dem Schliessen wertvoller Lücken und der Umwandlung verbliebener Ressourcen in Punkte. Langfristige Investitionen müssen nun gegen unmittelbare Flächen- und Wertungsgewinne abgewogen werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "very_high",
+    "group_variability": "medium",
+    "description": "Die enorme Aktionsauswahl, unterschiedliche Inseln, Karten, Berufe und variable Ressourcenverläufe ermöglichen viele wirtschaftliche Schwerpunkte. Noch wichtiger ist die systemische Vielfalt: Warenformen, Blockaden und räumliche Zwänge verändern den Wert derselben Aktion von Partie zu Partie. Manche Strategien und Eröffnungen können mit Erfahrung vertraut werden, doch ihre konkrete Umsetzung bleibt stark situationsabhängig."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr grosser und verzweigter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Die Kombination aus zahlreichen Aktionsfeldern, Arbeiterkosten, Ressourcenketten und räumlichen Folgen kann einzelne Züge stark verlängern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Wartezeit bei gründlich optimierenden Mitspielern",
+      "why_it_may_bother_some_players": "Fremde Züge können den eigenen Plan verändern, sodass Vorausplanung nur begrenzt hilft und lange Denkphasen anderer deutlich spürbar werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend persönliche Wirtschaft und Ablageflächen",
+      "why_it_may_bother_some_players": "Wer direkte Eingriffe, Verhandlungen oder intensive Positionskämpfe erwartet, findet ausser dem Blockieren von Aktionsfeldern nur wenig unmittelbare Auseinandersetzung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Platzierungs- und Investitionsfehler",
+      "why_it_may_bother_some_players": "Ungünstige Lücken, schwaches Einkommen oder eine verfrühte Expansion können über mehrere Runden Effizienz kosten und sind nur mühsam zu reparieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Polyomino-Optimierung prägt die Wirtschaft",
+      "why_it_may_bother_some_players": "Wer das historische Thema unmittelbar erleben möchte, kann die farb- und formbasierte Flächenabdeckung als zu abstrakt oder als dominierendes Solopuzzle empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Mehrere wiederkehrende Verwaltungs- und Versorgungsprozesse",
+      "why_it_may_bother_some_players": "Einkommen, Nachwuchs, Ernte, Festmahl und weitere Rundenabläufe erzeugen einen methodischen Verwaltungsrhythmus, der nicht für alle Spieler reizvoll ist.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Würfelrisiko bei Jagd und Plünderung",
+      "why_it_may_bother_some_players": "Obwohl Fehlschläge abgesichert und Risiken vorbereitet werden können, kann ein ungünstiger Wurf eine sorgfältig geplante Aktion weniger ergiebig machen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne komplexe Aktionsketten planen und ihre Effizienz über mehrere Runden steigern",
+      "Freude an räumlichen Polyomino-Puzzles mit wirtschaftlichen Konsequenzen haben",
+      "viele strategische Wege und hohe Entscheidungsfreiheit schätzen",
+      "indirekte Konkurrenz und Worker-Placement-Blockaden direkter Konfrontation vorziehen",
+      "Ressourcen gerne nach Form, Zeitpunkt und Verwendungszweck optimieren",
+      "kalkulierbare Zufallsrisiken als taktische Abwechslung akzeptieren",
+      "methodische Spiele mögen, in denen langfristige Planung und situative Umwege zusammenkommen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine kleine, schnell erfassbare Auswahl an Aktionen bevorzugen",
+      "bei langen Denkphasen anderer rasch das Interesse verlieren",
+      "starke direkte Interaktion, Verhandlung oder Angriffe als Kern des Spiels wünschen",
+      "räumliche Legerätsel nicht mögen",
+      "frühe Fehlentscheidungen ohne langfristige Folgen korrigieren möchten",
+      "Zufall bei aufwendig vorbereiteten Aktionen grundsätzlich ablehnen",
+      "ein stark erzählerisches Rollengefühl statt abstrakter Wirtschaftsoptimierung suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "puzzle_like",
+      "methodical",
+      "high_agency",
+      "spatial",
+      "multiplayer_solitaire",
+      "highly_variable",
+      "unforgiving",
+      "high_downtime",
+      "reactive"
+    ],
+    "similar_experience_tags": [
+      "spatial_economic_puzzle",
+      "optimization_worker_placement",
+      "low_conflict_heavy_euro",
+      "resource_conversion_engine",
+      "strategic_sandbox_euro"
+    ],
+    "primary_experience_family": "Komplexes Worker-Placement-Optimierungsspiel mit räumlichem Wirtschaftspuzzle",
+    "secondary_experience_families": [
+      "Ressourcenumwandlungs-Eurogame",
+      "Polyomino-Planungsspiel",
+      "Strategisches Sandbox-Spiel",
+      "Indirekt kompetitives Engine-Building"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ein Fest für Odin ist ein weit verzweigtes Worker-Placement- und Optimierungsspiel, in dem Waren beschafft, aufgewertet und als Polyominos auf persönlichen Plänen angeordnet werden. Gute Platzierung deckt Minuspunkte ab, erschliesst Einkommen und lässt Bonusfelder gezielt frei. Der Kernreiz liegt in langfristigen Aktionsketten, räumlicher Effizienz und der Freiheit, Handwerk, Handel, Tierhaltung, Seefahrt, Plünderung oder Expansion unterschiedlich zu kombinieren. Interaktion erfolgt vor allem durch blockierte Aktionsfelder und Konkurrenz um Inseln; direkte Konfrontation und Kommunikation sind gering. Würfel und Karten schaffen kalkulierbare Unsicherheit, während Entscheidungen insgesamt sehr hohe Kontrolle bieten. Das Spiel fühlt sich methodisch, anspruchsvoll und befriedigend an, kann aber durch die enorme Auswahl, harte frühe Fehler und lange Denkpausen belasten. Es passt besonders zu Spielern, die komplexe Wirtschaftspuzzles und indirekten Wettbewerb mögen.",
+    "preference_match_signals": [
+      "mag langfristige strategische Planung",
+      "mag räumliche Polyomino-Puzzles",
+      "mag komplexe Ressourcenoptimierung",
+      "mag hohe Entscheidungsfreiheit",
+      "mag indirekte Konkurrenz",
+      "mag variable strategische Wege",
+      "mag kalkulierbares Risikomanagement"
+    ],
+    "preference_mismatch_signals": [
+      "möchte wenig Downtime",
+      "mag keine sehr grossen Entscheidungsräume",
+      "sucht starke direkte Konfrontation",
+      "mag keine räumlichen Legerätsel",
+      "möchte Fehler leicht korrigieren können",
+      "lehnt Würfelrisiken ab",
+      "sucht starkes narratives Rollenspiel"
+    ],
+    "comparison_keywords": [
+      "worker_placement",
+      "polyomino",
+      "optimization",
+      "resource_conversion",
+      "spatial_puzzle",
+      "strategic_sandbox",
+      "indirect_interaction",
+      "high_agency",
+      "action_efficiency",
+      "variable_strategies",
+      "analysis_paralysis",
+      "economic_development"
+    ],
+    "embedding_text": "Ein Fest für Odin verbindet umfangreiches Worker Placement mit Ressourcenmanagement und einem persönlichen Polyomino-Puzzle. Spieler wählen aus zahlreichen Aktionen, um Waren zu erzeugen und aufzuwerten, Schiffe zu bauen, Tiere zu halten, zu handeln, zu jagen, zu plündern, auszuwandern und Inseln zu besiedeln. Waren werden nach Farb- und Platzierungsregeln auf persönlichen Plänen angeordnet; dadurch deckt man Minuspunkte ab, erschliesst Einkommen und aktiviert Boni. Zentrale Entscheidungen betreffen die Effizienz von Aktionsketten, den Einsatz mehrerer Arbeiter für stärkere Felder, die benötigten Plättchenformen, den Zeitpunkt von Expansion und die wiederkehrende Versorgung des Festmahls. Das Spiel ist stark strategisch und räumlich, verlangt aber taktische Anpassung, wenn andere begehrte Aktionsfelder oder Inseln beanspruchen. Interaktion bleibt überwiegend indirekt, direkte Angriffe und notwendige Kommunikation fehlen fast vollständig. Würfel bei Jagd und Plünderung sowie Karten erzeugen kalkulierbare Unsicherheit; Vorbereitung und Alternativen erhalten ein hohes Gefühl von Kontrolle. Die Atmosphäre ist konzentriert, methodisch und puzzleartig. Befriedigung entsteht durch lückenlose Flächen, steigendes Einkommen und mehrteilige Züge, während blockierte Felder, misslungene Risikowürfe und dauerhafte Platzierungsfehler Frust auslösen können. Die grosse Auswahl bietet hohe strategische Vielfalt, erhöht aber Analyseparalyse und Downtime. Das Spiel passt zu Spielern, die komplexe Wirtschaftsoptimierung, räumliche Planung, hohe Eigenverantwortung und geringe Konfrontation mögen; weniger zu Gruppen, die schnelle Züge, intensive Verhandlung oder starkes erzählerisches Eintauchen suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen stark von Erfahrung, Grübelneigung und Vertrautheit der Gruppe mit dem Aktionsplan ab.",
+      "Die relative Stärke einzelner Strategierichtungen kann je nach Regelauslegung, Erfahrungsniveau und verwendeter Druckauflage unterschiedlich wahrgenommen werden."
+    ]
+  }
+}

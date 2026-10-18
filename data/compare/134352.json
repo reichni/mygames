@@ -1,0 +1,135 @@
+{
+  "id": 134352,
+  "name": "Two Rooms and a Boom",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2013,
+  "minPlayers": 6,
+  "maxPlayers": 30,
+  "recommendedPlayersRaw": "8-30, 31+",
+  "bestPlayersRaw": "14, 16-18, 20, 22",
+  "minPlaytime": 7,
+  "maxPlaytime": 20,
+  "complexity": 1.48,
+  "rating": 6.98,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 4,
+    "tactical_adaptation": 9,
+    "uncertainty": 9,
+    "luck_influence": 2,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 6,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag sehr hohe Spielerinteraktion",
+    "mag Social Deduction und versteckte Rollen",
+    "mag Bluff und psychologische Einschätzung",
+    "mag politische Mehrheiten und Verhandlungen",
+    "mag simultanes Spielen mit wenig Downtime",
+    "mag taktische Anpassung unter Zeitdruck",
+    "mag emergente Geschichten"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine gruppenabhängigen Spiele",
+    "mag keinen hohen sozialen Druck",
+    "bevorzugt logisch eindeutige Deduktion",
+    "mag keine laute oder chaotische Kommunikation",
+    "möchte langfristig und kontrolliert planen",
+    "mag keine dominanten Persönlichkeiten am Spieltisch",
+    "möchte nicht bluffen oder öffentlich überzeugen"
+  ],
+  "comparison_keywords": [
+    "social_deduction",
+    "hidden_roles",
+    "team_conflict",
+    "two_rooms",
+    "hostage_exchange",
+    "simultaneous",
+    "negotiation",
+    "bluffing",
+    "information_sharing",
+    "political",
+    "high_interaction",
+    "time_pressure",
+    "group_dependent",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "Zwei räumlich getrennte Gruppen versuchen durch Gespräche, Rolleninformationen und Geiseltausch dafür zu sorgen, dass Präsident und Bomber am Ende getrennt beziehungsweise gemeinsam im selben Raum landen. Die meisten Beteiligten kennen nur ihre eigene Rolle und müssen Loyalitäten aus Aussagen, Teilenthüllungen und beobachtetem Verhalten ableiten. Das Erlebnis ist laut, sozial und zeitkritisch: Überzeugungskraft und Gruppenkoordination zählen stärker als stille Deduktion.",
+    "core_hook": "Die entscheidende Information und die entscheidenden Personen sind auf zwei Räume verteilt, sodass jede Gruppe unter Zeitdruck Menschen austauschen muss, ohne die Lage auf der anderen Seite vollständig zu kennen.",
+    "player_mindset": "Wem kann ich vertrauen, wie viel meiner Rolle sollte ich zeigen, und wen müssen wir in den anderen Raum schicken oder unbedingt hierbehalten?"
+  },
+  "compact_summary": "Two Rooms and a Boom ist ein simultanes Social-Deduction-Spiel, in dem zwei getrennte Räume durch wiederholten Geiseltausch die Endposition von Präsident und Bomber beeinflussen. Spieler sprechen, bluffen, zeigen ausgewählten Personen ihre Teamfarbe oder ganze Rolle und kämpfen politisch um die Kontrolle der Transfers. Die Interaktion ist maximal und die Wartezeit gering, weil fast alle Gespräche parallel stattfinden. Planung bleibt grob; neue Informationen, wechselnde Mehrheiten und Ankömmlinge verlangen ständige taktische Anpassung. Zufall bestimmt vor allem Rollen und Ausgangslage, während der Verlauf überwiegend aus sozialen Entscheidungen entsteht. Das Spiel fühlt sich hektisch, misstrauisch, laut und zum Ende hin zunehmend angespannt an. Es passt besonders zu kommunikativen Gruppen, die unvollständige Information, Bluff und politische Dynamik mögen, ist aber stark von Gruppenkultur und sozialer Durchsetzungskraft abhängig.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gleichzeitig mit mehreren Personen verhandeln und Informationen vergleichen",
+      "Social Deduction lieber als offene, bewegte Gruppendynamik denn als streng moderierte Gesprächsrunde erleben",
+      "Freude an Bluff, Teilwahrheiten und psychologischer Einschätzung haben",
+      "unter Zeitdruck taktisch improvisieren und unvollständige Informationen akzeptieren",
+      "politische Mehrheiten und informelle Bündnisse als zentralen Spielreiz mögen",
+      "emergente Geschichten aus Fehlannahmen, Transfers und späten Enthüllungen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "stille, individuelle Planung und klar abgegrenzte Züge bevorzugen",
+      "ungern fremde Personen ansprechen, bluffen oder öffentlich überzeugen",
+      "logisch eindeutige Deduktion statt sozialer Glaubwürdigkeitsurteile erwarten",
+      "empfindlich darauf reagieren, von Mehrheiten überstimmt oder gegen den eigenen Willen verschoben zu werden",
+      "chaotische, laute und räumlich verteilte Kommunikation anstrengend finden",
+      "möchten, dass alle Beteiligten unabhängig von Durchsetzungsvermögen ähnlich viel Einfluss erhalten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Gesprächsbereitschaft und Selbstorganisation",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine passive, unaufmerksame oder regelunsichere Gruppe kann den Informationsfluss und damit den Kern des Spiels stark abschwächen."
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Lautstärke und soziale Durchsetzungskraft können politischen Einfluss ersetzen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Sehr präsente Personen können Gespräche, Führungswahlen und Geiselauswahl dominieren, während zurückhaltende Spieler trotz guter Informationen übergangen werden."
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Ständiges Ansprechen, Überzeugen und Misstrauen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer ungern fremde Personen anspricht, lügt oder öffentlich Position bezieht, kann sich überfordert oder ausgeschlossen fühlen."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt häufig mehrdeutig",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Viele Schlüsse beruhen auf Glaubwürdigkeit und lokalen Informationsketten statt auf logisch eindeutigen Beweisen; dadurch können richtige Entscheidungen zufällig oder schwer nachvollziehbar wirken."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Sonderrollenauswahl beeinflusst Klarheit und Ausgewogenheit",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Unpassende oder zu komplexe Rollenkombinationen können einzelne Ziele schwer lesbar machen und den klaren Teamkonflikt verwässern."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Abweichende Ziele können die Teamentscheidung überlagern",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Bestimmte Sonderrollen oder bereits schwer erreichbare persönliche Ziele können dazu führen, dass einzelne Personen den Ausgang zwischen den Hauptteams entscheidend beeinflussen."
+    }
+  ]
+}

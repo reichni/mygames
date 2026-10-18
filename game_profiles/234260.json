@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Schnitzeljagd",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Bluff- und Deduktionsspiel wählen alle verdeckt ein Tier und versuchen anschließend, ihre Beute zu fangen, ohne selbst gefressen zu werden. Weil erfolgreiche Jäger weitermachen dürfen, ausgeschiedene Tiere aber Informationen hinterlassen, verdichtet sich jede Runde zu einem psychologischen Katz-und-Maus-Spiel. Das Erlebnis ist schnell, konfrontativ und stark davon geprägt, wie gut man die Gewohnheiten der anderen liest.",
+    "core_hook": "Eine einfache Nahrungskette wird durch verdeckte Simultanwahl und schrittweise Enthüllung zu einem Kreislauf aus Jagen, Ausweichen und psychologischem Lesen.",
+    "player_mindset": "Welches Tier wählen die anderen vermutlich, wer jagt wen, und kann ich aus bisherigen Entscheidungen ein Muster ableiten, ohne selbst berechenbar zu werden?",
+    "one_paragraph_summary": "Schnitzeljagd reduziert sein Geschehen auf wenige, klar verständliche Beziehungen zwischen Jägern und Beute, gewinnt daraus aber überraschend viel soziale Deduktion. Alle Entscheidungen werden verdeckt getroffen; anschließend zeigt sich, wer eine passende Beute erwischt, wer leer ausgeht und wer selbst zum Opfer wird. Frühere Wahlen, sichtbare Ausschlüsse und die Neigung einzelner Mitspieler liefern Anhaltspunkte, aber keine Gewissheit. Dadurch zählt weniger langfristiger Aufbau als das Lesen von Menschen, das bewusste Brechen eigener Muster und das richtige Timing eines riskanten Zugriffs."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt verdeckt eine Tierrolle, deckt die Entscheidungen in der vorgesehenen Reihenfolge auf und prüft, welche Tiere ihre jeweilige Beute fangen. Dabei nutzt man vergangene Wahlen und bereits gewonnene Informationen, um gegnerische Entscheidungen vorherzusagen, während man die eigene Wahl möglichst schwer lesbar hält.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Mitspieler lesen",
+        "explanation": "Der wichtigste Anhaltspunkt ist nicht eine berechenbare Auslage, sondern das bisherige Verhalten der anderen: Wiederholen sie eine erfolgreiche Wahl, wechseln sie aus Angst oder rechnen sie mit genau dieser Erwartung?"
+      },
+      {
+        "type": "bluffing",
+        "label": "Eigene Muster verschleiern",
+        "explanation": "Man versucht, plausible Erwartungen zu erzeugen und dann im passenden Moment davon abzuweichen. Selbst eine scheinbar offensichtliche Wahl kann als Doppelbluff funktionieren."
+      },
+      {
+        "type": "deduction",
+        "label": "Informationen verdichten",
+        "explanation": "Enthüllte und ausgeschiedene Tiere schränken die Möglichkeiten ein. Im Verlauf einer Runde werden Vermutungen konkreter, ohne vollständig sicher zu werden."
+      },
+      {
+        "type": "timing",
+        "label": "Im richtigen Moment zuschlagen",
+        "explanation": "Eine aggressive Wahl lohnt sich nur, wenn die erwartete Beute tatsächlich erscheint und der eigene Jäger nicht zugleich in eine ungünstige Konstellation gerät."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Nahrungskette macht die Beziehungen zwischen den Rollen sofort verständlich, erzeugt aber zirkuläre Abhängigkeiten statt einer eindeutig stärksten Wahl.",
+      "Alle wählen gleichzeitig, sodass niemand auf eine bereits sichtbare Entscheidung reagieren kann; entscheidend ist die Vorhersage vor der Enthüllung.",
+      "Die schrittweise Auflösung verwandelt eine einzige verdeckte Wahl in mehrere kleine Spannungsmomente.",
+      "Mit jeder Information wird die Lage enger und lesbarer, zugleich können bewusste Musterbrüche jede scheinbar sichere Schlussfolgerung kippen.",
+      "Der Kern liegt fast vollständig in der Psychologie der Gruppe und nicht in Aufbau, Ressourcenverwaltung oder langfristiger Optimierung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 2,
+    "communication": 4,
+    "group_dependency": 8,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 5,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Wahl erhält ihren Wert erst durch die gleichzeitig getroffenen Entscheidungen der anderen. Man jagt konkrete gegnerische Rollen, weicht möglichen Fressfeinden aus und beobachtet fortlaufend Verhaltensmuster.",
+    "tension": "Die Spannung entsteht vor allem beim gemeinsamen Festlegen und anschließenden Enthüllen: Eine einzige gegnerische Wahl kann darüber entscheiden, ob man Beute macht, leer ausgeht oder selbst gefressen wird.",
+    "confrontation": "Das Fressen anderer Tiere ist unmittelbar gegen Spieler gerichtet, bleibt aber abstrakt und kurz. Es gibt wenig Raum für langfristige persönliche Angriffe oder gezielte Zerstörung eines aufgebauten Spielbereichs.",
+    "planning_vs_reacting": "Langfristige Pläne sind begrenzt, weil sich die Informationslage und die Erwartungen nach jeder Wahl verändern. Erfolgreich ist, wer kurzfristig aus bisherigen Mustern lernt, Wahrscheinlichkeiten neu bewertet und die eigene Strategie variiert.",
+    "uncertainty_and_luck": "Die Unsicherheit stammt fast vollständig aus verdeckten, simultanen Entscheidungen und nicht aus Würfeln oder Kartenziehen. Ergebnisse können überraschend wirken, sind aber grundsätzlich Folgen menschlicher Entscheidungen und psychologischer Fehleinschätzungen.",
+    "communication": "Verbale Kommunikation ist nicht zwingend nötig; Blicke, Kommentare und gespielte Sicherheit können jedoch als Bluff oder Ablenkung dienen. Die eigentliche Information entsteht überwiegend durch die gewählten Tiere.",
+    "downtime_and_parallel_play": "Alle treffen ihre zentrale Entscheidung gleichzeitig und verfolgen gemeinsam die kurze Auflösung. Es gibt kaum Phasen, in denen einzelne Spieler lange allein handeln.",
+    "humor": "Komik entsteht durch Fehlprognosen, gegenseitiges Überlisten und die Schadenfreude, wenn ein vermeintlich sicherer Jäger selbst in die Falle läuft. Wie stark das trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Die kurzen Entscheidungszyklen erzeugen wiederholt Erwartung, Triumph, Frust und Schadenfreude. Die Intensität ist punktuell hoch, ohne den langfristigen Druck eines umfangreichen Konfliktspiels.",
+    "theme": "Die Nahrungskette erklärt unmittelbar, wer wen jagt, und trägt damit die zentrale Logik. Das Tiermotiv erzeugt jedoch eher eine anschauliche Struktur als eine ausgeprägte Rollen- oder Weltensimulation.",
+    "player_agency": "Es gibt wenig externen Zufall, sodass die eigene Wahl und das Lesen der Gegner entscheidend wirken. Kontrolle bleibt dennoch begrenzt, weil mehrere rationale oder bewusst irrationale Entscheidungen der Mitspieler nicht sicher vorhersehbar sind.",
+    "mistakes_and_recovery": "Eine schlecht gelesene Situation kann unmittelbar zum Ausscheiden aus einer Runde führen, vernichtet aber keinen langfristig aufgebauten Motor. Neue Runden und wechselnde Konstellationen erlauben meist eine Rückkehr, auch wenn wiederholte Fehleinschätzungen deutlich ins Gewicht fallen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "bluffing",
+      "deduction",
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler greifen nicht über einen gemeinsamen Markt oder knappe Ressourcen ineinander, sondern durch ihre verdeckten Rollenwahlen. Jede Person versucht, eine gegnerische Beute vorherzusagen und zugleich dem eigenen Fressfeind auszuweichen. Dadurch sind selbst stille Partien hochgradig interaktiv: Wer die anderen ignoriert, hat kaum eine belastbare Entscheidungsgrundlage.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "timing",
+      "risk_management",
+      "tactical_adaptation",
+      "probability_assessment",
+      "information_management",
+      "threat_assessment"
+    ],
+    "description": "Der formale Entscheidungsraum ist klein, doch jede Option hängt von mehreren gegnerischen Erwartungen ab. Man wägt ab, welche Beute wahrscheinlich gewählt wird, welcher Fressfeind dadurch attraktiv werden könnte und ob die anderen mit einer Wiederholung oder einem Musterbruch rechnen.",
+    "interesting_dilemmas": "Eine naheliegende Wahl kann gerade deshalb gefährlich sein, weil sie für alle naheliegend ist. Man muss entscheiden, ob man auf die wahrscheinlichste Beute zielt, defensiv einem erwarteten Angriff ausweicht oder mit einer ungewöhnlichen Wahl die Erwartungen der gesamten Gruppe unterläuft.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehleinschätzungen werden schnell und sichtbar bestraft, häufig durch einen erfolglosen Zug oder das Ausscheiden aus der laufenden Runde. Da kein komplexer Aufbau verloren geht, bleibt der Schaden zeitlich begrenzt.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices"
+    ],
+    "description": "Vor der Enthüllung kennt niemand die aktuellen Rollen der anderen. Frühere Entscheidungen liefern Wahrscheinlichkeiten und psychologische Hinweise, aber Spieler können ihre Muster absichtlich brechen. Die Unsicherheit ist daher sozial und strategisch statt zufallsgetrieben.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Tiere in einer Nahrungskette jagen ihre jeweilige Beute und versuchen, eigenen Fressfeinden zu entkommen.",
+    "integration_level": "supported",
+    "description": "Die Beziehungen der Tiere bilden die spielmechanische Hierarchie und machen die Folgen einer Wahl intuitiv nachvollziehbar. Das Thema unterstützt damit den Kernmechanismus deutlich, bleibt aber auf die abstrakte Logik von Jäger und Beute reduziert.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "focused",
+      "tactical",
+      "competitive",
+      "suspicious",
+      "playful"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge treten kaum in den Vordergrund. Alle überlegen gleichzeitig, beobachten Reaktionen, erinnern sich an frühere Wahlen und verfolgen gemeinsam, wie die verdeckten Entscheidungen aufgelöst werden.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "surprise",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "laughter",
+      "regret",
+      "uncertainty"
+    ],
+    "description": "Die stärksten Momente liegen zwischen Festlegung und Enthüllung sowie in der Erkenntnis, einen Gegner korrekt oder völlig falsch gelesen zu haben. Erfolge fühlen sich clever an, Niederlagen oft wie ein sichtbarer psychologischer Fehlgriff; in lockeren Gruppen schlägt das schnell in Lachen und Schadenfreude um."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Das System liefert vor allem Vorlagen für soziale Komik: Mehrere Spieler rechnen mit demselben Plan, ein Bluff geht spektakulär daneben oder ein selbstsicherer Jäger wird unerwartet zur Beute. Ohne lebhafte Reaktionen kann das Spiel deutlich nüchterner wirken.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "racing",
+      "bluffing",
+      "information_warfare"
+    ],
+    "description": "Konflikt entsteht durch das gezielte Fangen gegnerischer Tiere und das Verbergen der eigenen Absicht. Er ist direkt, aber nicht destruktiv im Sinne eines langfristig aufgebauten Besitzes; die Auseinandersetzung konzentriert sich auf kurze, wiederkehrende Duelle der Erwartungen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Kurze simultane Entscheidungen wechseln mit einer klaren, schrittweisen Enthüllung. Dadurch entsteht ein schneller Rhythmus aus Vermuten, Festlegen, Aufdecken und Neubewerten, ohne Verwaltungsphasen oder längere Einzelaktionen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Die zentrale Wahl erfolgt parallel, und die Auflösung betrifft alle unmittelbar. Wartezeit entsteht höchstens, wenn einzelne Spieler eine psychologische Entscheidung übermäßig lange abwägen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundbeziehungen sind schnell erfassbar; die eigentliche Meisterschaft liegt im Erkennen gruppenspezifischer Muster, im kontrollierten Wechsel der eigenen Entscheidungen und im Umgang mit mehrstufigen Erwartungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn fehlen belastbare Verhaltensdaten, sodass Entscheidungen stärker auf Grundannahmen, spontane Einschätzungen und einfache Wahrscheinlichkeiten gestützt werden.",
+    "midgame": "Wiederholungen, Ausweichbewegungen und erkennbare Vorlieben schaffen eine gemeinsame Geschichte der bisherigen Wahlen. Nun werden Doppelbluffs und bewusste Musterbrüche wichtiger.",
+    "endgame": "Mit weniger verbleibenden Möglichkeiten und klareren Informationen steigt der Druck. Einzelne Entscheidungen können sehr gezielt werden, bleiben aber durch die Fähigkeit der Gegner zum Gegenlesen unsicher.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die materiellen und regeltechnischen Möglichkeiten bleiben überschaubar. Die Varianz entsteht vor allem aus wechselnden Mitspielern, sich entwickelnden Gewohnheiten und der Frage, wann bekannte Muster bewusst gebrochen werden. Mit derselben Gruppe kann sich eine eigene Meta entwickeln; ohne Interesse am psychologischen Lesen kann die begrenzte Systembreite dagegen repetitiv wirken."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von der Lesbarkeit und Spielfreude der Gruppe",
+      "why_it_may_bother_some_players": "Der Kernreiz wächst mit Spielern, die Muster entwickeln, bluffen und aufeinander reagieren. Sehr zufällige oder völlig unbeteiligte Entscheidungen können die Deduktion entwerten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen auf unvollständiger sozialer Information",
+      "why_it_may_bother_some_players": "Auch eine gut begründete Prognose kann an einem unerwarteten Musterbruch scheitern. Wer eindeutige Berechenbarkeit erwartet, kann Ergebnisse als willkürlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst kleiner formaler Entscheidungsraum",
+      "why_it_may_bother_some_players": "Die Rollen und Abläufe wiederholen sich; Abwechslung entsteht primär aus den Menschen am Tisch und nicht aus wachsendem Inhalt oder wechselnden Systemen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direktes Fressen und Ausscheiden innerhalb einer Runde",
+      "why_it_may_bother_some_players": "Fehlentscheidungen werden öffentlich sichtbar und unmittelbar von anderen Spielern ausgenutzt, was konfliktaverse Personen trotz der kurzen Dauer unangenehm finden können.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus wiederholten Entscheidungen Verhaltensmuster ihrer Mitspieler ableiten",
+      "verdeckte Simultanwahl und psychologische Doppelbluffs mögen",
+      "direkte, aber kurzlebige Konfrontation unterhaltsam finden",
+      "ein schnelles Spiel mit kaum Wartezeit und gemeinsamer Enthüllung suchen",
+      "Freude daran haben, die eigene Strategie bewusst unberechenbar zu halten",
+      "Spiele mögen, deren Tiefe stärker aus der Gruppe als aus umfangreichen Systemen entsteht"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Aufbaupläne, Ressourcenketten oder strategische Entwicklung erwarten",
+      "Entscheidungen möglichst vollständig aus offenen Informationen berechnen möchten",
+      "psychologisches Lesen als bloßes Raten empfinden",
+      "direktes Ausscheiden aus einer laufenden Runde frustrierend finden",
+      "viel inhaltliche oder mechanische Abwechslung statt einer fokussierten Kernidee benötigen",
+      "nur ungern Ziel gegnerischer Angriffe und Schadenfreude werden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "bluff_heavy",
+      "deduction_focused",
+      "confrontational",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "high_agency",
+      "social",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "simultaneous_deduction",
+      "psychological_prediction_game",
+      "compact_hidden_choice_conflict",
+      "tactical_mind_game"
+    ],
+    "primary_experience_family": "Psychologisches Bluff- und Vorhersagespiel",
+    "secondary_experience_families": [
+      "Simultanes Deduktionsspiel",
+      "Direktes Jäger-und-Beute-Spiel",
+      "Soziales Mikro-Konfliktspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Schnitzeljagd ist ein fokussiertes Bluff- und Deduktionsspiel um eine Nahrungskette. Alle wählen verdeckt und gleichzeitig ein Tier, versuchen passende Beute zu erwischen und vermeiden, selbst gefressen zu werden. Der kleine formale Entscheidungsraum gewinnt Tiefe durch frühere Wahlen, sichtbare Informationen und mehrstufige Erwartungen: Wiederholt jemand ein erfolgreiches Muster, weicht er aus oder rechnet er bereits mit dem Gegenlesen? Die Interaktion ist sehr hoch, die Konfrontation direkt, aber kurzlebig. Externer Zufall spielt kaum eine Rolle; Unsicherheit entsteht aus menschlichen Entscheidungen. Der Ablauf ist schnell und nahezu ohne Downtime, während Spannung vor allem beim Enthüllen entsteht. Besonders passend ist es für Gruppen, die psychologisches Lesen, Musterbrüche, Schadenfreude und kompakte Mindgames mögen.",
+    "preference_match_signals": [
+      "mag sehr direkte Spielerinteraktion",
+      "mag Bluff und psychologisches Lesen",
+      "mag verdeckte Simultanwahl",
+      "mag taktische Anpassung",
+      "mag kurze Entscheidungszyklen",
+      "mag geringe Downtime",
+      "mag gruppengetriebene Spieltiefe"
+    ],
+    "preference_mismatch_signals": [
+      "möchte langfristige strategische Entwicklung",
+      "mag keine direkte Konfrontation",
+      "möchte vollständig offene Informationen",
+      "mag keine stark gruppenabhängigen Spiele",
+      "empfindet psychologische Prognosen als Raten",
+      "benötigt hohe inhaltliche Variabilität"
+    ],
+    "comparison_keywords": [
+      "bluffing",
+      "deduction",
+      "psychological_reading",
+      "simultaneous_choice",
+      "hidden_information",
+      "high_interaction",
+      "direct_conflict",
+      "pattern_breaking",
+      "low_downtime",
+      "group_dependent",
+      "tactical",
+      "food_chain"
+    ],
+    "embedding_text": "Schnitzeljagd ist ein kompaktes psychologisches Bluff- und Deduktionsspiel, in dem alle verdeckt und gleichzeitig ein Tier aus einer Nahrungskette wählen. Ziel ist es, die passende gegnerische Beute zu erwischen, ohne selbst von einem Fressfeind gefangen zu werden. Die zentrale Entscheidung beruht auf dem Lesen der Mitspieler: Welche Wahl haben sie zuvor getroffen, werden sie ein erfolgreiches Muster wiederholen, aus Angst wechseln oder einen erwarteten Gegenplan antizipieren? Der formale Optionsraum ist klein, doch mehrstufige Erwartungen, bewusste Musterbrüche und die schrittweise Enthüllung erzeugen hohe Interaktion und wiederkehrende Spannung. Langfristiger Aufbau spielt kaum eine Rolle; taktische Anpassung, Timing, Risikoeinschätzung und psychologische Vorhersage dominieren. Externer Zufall ist gering. Unsicherheit entsteht aus verdeckten menschlichen Entscheidungen, weshalb Ergebnisse kontrolliert und zugleich schwer vorhersehbar wirken können. Alle planen parallel, die Auflösung betrifft die gesamte Gruppe, und Downtime bleibt niedrig. Kommunikation ist optional: Kommentare, Blicke und gespielte Sicherheit können den Bluff verstärken, während die eigentlichen Hinweise aus früheren Wahlen stammen. Das Nahrungskettenthema unterstützt die Beziehungen zwischen Jägern und Beute, erzeugt aber nur begrenztes Rollenspiel oder Erzählen. Typische Emotionen sind Erwartung, Cleverness, Überraschung, Triumph, Frust und Schadenfreude. Reibung entsteht durch starke Gruppenabhängigkeit, direkte Konfrontation und einen bewusst repetitiven Kern. Das Spiel passt zu Menschen, die soziale Mindgames, simultane Entscheidungen und das Lesen wiederkehrender Verhaltensmuster mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Ausprägung einzelner Auflösungs- und Ausscheidungsdetails kann zwischen Veröffentlichungen oder Regelständen variieren.",
+      "Die Einschätzung von Dramaturgie und Comeback-Potenzial hängt von der konkreten Wertungs- und Rundenstruktur der verwendeten Ausgabe ab.",
+      "Humor und verbaler Bluff sind stark gruppenabhängig und nicht zwingend durch formale Kommunikationsregeln vorgegeben."
+    ]
+  }
+}

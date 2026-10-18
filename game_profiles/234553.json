@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dixit: Harmonies",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Dixit: Harmonies ist eine Kartenerweiterung für Dixit und ergänzt das Grundspiel um neue, wortlose Bildkarten. Im Spiel gibt eine Person einen Hinweis zu einer eigenen Karte, während die anderen möglichst passend wirkende Karten beisteuern und anschließend das ursprüngliche Bild erraten. Der Reiz liegt im Austarieren mehrdeutiger Hinweise und in den überraschenden Assoziationen der Gruppe.",
+    "core_hook": "Die detailreichen, surrealen Bilder von Paul Echegoyen erweitern Dixits gemeinsames Assoziationsspiel um neue visuelle Deutungsräume, ohne den grundlegenden Ablauf zu verändern.",
+    "player_mindset": "Welche Formulierung verbindet mein Bild mit den Gedanken der Gruppe, ohne die Lösung für alle offensichtlich zu machen, und welche fremde Karte könnte glaubwürdig zum Hinweis gehören?",
+    "one_paragraph_summary": "Harmonies verändert Dixit nicht mechanisch, sondern erweitert dessen wichtigste Ressource: vieldeutige Bildwelten. Als aktive erzählende Person sucht man einen Hinweis, den einige, aber möglichst nicht alle verstehen; als ratende Person interpretiert man den Hinweis, wählt eine passende eigene Karte als Köder und versucht anschließend, das Original zu erkennen. Dadurch wechseln kreative Selbstdarstellung, psychologisches Einschätzen und soziale Täuschung einander ab. Die Qualität der Partie hängt stark davon ab, wie gut die Beteiligten gemeinsame Bezüge finden und wie bereitwillig sie ungewöhnliche Assoziationen erklären."
+  },
+  "core_experience": {
+    "what_you_do": "Die erzählende Person wählt heimlich eine Bildkarte und nennt dazu einen freien Hinweis, etwa ein Wort, einen Satz, ein Zitat oder eine Anspielung. Alle anderen reichen verdeckt eine eigene Karte ein, die ebenfalls zum Hinweis passen könnte. Nach dem Mischen werden die Bilder gemeinsam betrachtet und die Ratenden stimmen darüber ab, welches das ursprüngliche Bild war; dabei versucht man zugleich, mit dem eigenen Köder Stimmen anzuziehen.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Mehrdeutige Hinweise erfinden",
+        "explanation": "Ein guter Hinweis muss verständlich genug sein, um nicht völlig ins Leere zu laufen, aber offen genug, damit das richtige Bild nicht von allen erkannt wird."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Gemeinsame Assoziationen einschätzen",
+        "explanation": "Man überlegt, welche kulturellen Bezüge, Erinnerungen und Denkweisen die konkrete Gruppe teilt und wie einzelne Personen einen Hinweis wahrscheinlich deuten."
+      },
+      {
+        "type": "bluffing",
+        "label": "Glaubwürdige Bildköder legen",
+        "explanation": "Die Ratenden wählen aus ihrer Hand ein Bild, das den Hinweis überzeugend aufgreift und dadurch Stimmen vom Original abziehen kann."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gedankenwelten der Gruppe entdecken",
+        "explanation": "Auflösungen führen häufig zu Gesprächen darüber, warum ein Hinweis oder Bild auf eine bestimmte Weise verstanden wurde."
+      }
+    ],
+    "distinctive_traits": [
+      "Harmonies fügt keine neuen Regeln hinzu, sondern erweitert gezielt den visuellen Wortschatz des Dixit-Systems.",
+      "Paul Echegoyens detailreiche, traumartige Illustrationen bieten mehrere Motive und mögliche Lesarten innerhalb eines Bildes.",
+      "Die Karten funktionieren sowohl als Ausgangspunkt für Hinweise als auch als irreführende, aber plausible Antworten.",
+      "Da die Bilder keinen Text tragen, entstehen Bedeutung und Schwierigkeit fast vollständig aus den Assoziationen der jeweiligen Gruppe."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 6,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jeder Hinweis richtet sich an das gemeinsame Vorwissen der Gruppe, und jede eingereichte Karte verändert die Auswahl, die alle anderen interpretieren müssen. Die Interaktion ist indirekt und psychologisch statt konfrontativ.",
+    "tension": "Spannung entsteht vor allem bei der Abstimmung: Die erzählende Person hofft auf eine ausgewogene Verteilung, während die anderen zwischen mehreren plausiblen Bildern schwanken. Der Druck bleibt meist leicht und sozial.",
+    "confrontation": "Man versucht, andere mit Köderkarten fehlzuleiten und konkurriert um Punkte, greift aber weder Besitz noch Positionen direkt an.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Entscheidend ist, aus der aktuellen Kartenhand auf den Hinweis zu reagieren oder einen Hinweis an die momentane Bildauswahl und die Gruppe anzupassen.",
+    "uncertainty_and_luck": "Verdeckte Karten, subjektive Deutungen und die unbekannte Auswahl der anderen erzeugen hohe Unsicherheit. Das Kartenziehen beeinflusst die verfügbaren Ausdrucks- und Täuschungsmöglichkeiten, entscheidet aber selten allein über den Erfolg.",
+    "communication": "Freie Hinweise und die anschließenden Reaktionen sind der Kern des Erlebnisses. Strategisch relevante Kommunikation während der Auswahl bleibt begrenzt, doch Auflösungen regen regelmäßig Gespräche an.",
+    "downtime_and_parallel_play": "Nach dem Hinweis suchen alle gleichzeitig eine Karte aus und stimmen anschließend gleichzeitig ab. Nur das Erfinden eines Hinweises kann bei zögerlichen Personen eine kurze Pause erzeugen.",
+    "humor": "Komik entsteht häufig durch unerwartete Bildzuordnungen, missverstandene Anspielungen und die Erklärungen nach der Auflösung. Wie oft das geschieht, hängt stark von der Gruppe ab.",
+    "emotional_intensity": "Überraschung, Freude über einen treffenden Hinweis und leichte Schadenfreude über erfolgreiche Köder sind üblich. Das Spiel erzeugt selten anhaltenden Stress oder harte Rivalität.",
+    "theme": "Harmonies besitzt keine fortlaufende Handlung oder feste Rollenwelt. Die surrealen Illustrationen tragen jedoch stark zur Atmosphäre bei und können in einzelnen Runden kleine gedankliche Geschichten auslösen.",
+    "player_agency": "Die freie Wahl von Hinweis und Köderkarte lässt viel persönlichen Ausdruck zu. Die Wirkung bleibt davon abhängig, welche Karten verfügbar sind und ob die Gruppe die beabsichtigte Verbindung nachvollzieht.",
+    "mistakes_and_recovery": "Ein zu offensichtlicher, zu privater oder unpassender Hinweis kostet gewöhnlich nur in der aktuellen Runde Punkte. Da die Wertung episodisch ist, bleiben Rückstände meist aufholbar."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die erzählende Person braucht eine geteilte, aber nicht universell erkennbare Verbindung zum Bild. Die übrigen Personen konkurrieren darum, mit ihren Karten glaubwürdige Alternativen zu schaffen, und lesen bei der Abstimmung sowohl den Hinweis als auch die Denkweise der erzählenden Person. Das gemeinsame Betrachten und spätere Erklären der Bilder macht die Interaktion sichtbar, obwohl niemand direkt angegriffen wird.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "hand_management",
+      "tactical_adaptation",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind kompakt, aber offen: Als erzählende Person wählt man Bild und Hinweis sowie den Grad der Eindeutigkeit. Als ratende Person entscheidet man, welche Handkarte den Hinweis am glaubwürdigsten imitiert, und später, welches ausliegende Bild am ehesten zur Denkweise der erzählenden Person passt.",
+    "interesting_dilemmas": "Der zentrale Zielkonflikt besteht darin, weder zu klar noch zu obskur zu kommunizieren. Bei der Köderwahl muss man abwägen, ob eine offensichtlich passende Karte viele Stimmen erhält oder gerade deshalb als zu auffällig ausscheidet.",
+    "mistake_impact": "low",
+    "mistake_description": "Ein misslungener Hinweis oder schwacher Köder betrifft hauptsächlich eine einzelne Wertungsrunde. Wiederholte Hinweise, die nicht zum gemeinsamen Bezugsrahmen passen, können sich summieren, führen aber selten zu einem unumkehrbaren Nachteil.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "asymmetric_information"
+    ],
+    "description": "Man kennt weder die eingereichten Karten noch die Stimmen der anderen und kann subjektive Assoziationen nur annähernd vorhersagen. Auch die eigene Kartenhand begrenzt, welche Verbindung oder Täuschung gerade möglich ist.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Surreale, poetische und symbolreiche Bildwelten ohne zusammenhängende Handlung",
+    "integration_level": "supported",
+    "description": "Die Illustrationen sind nicht bloß Dekoration, weil ihre Motive und Mehrdeutigkeiten das gesamte Assoziationsspiel tragen. Dennoch verkörpert man keine feste Rolle und erlebt keine konsistente Welt; jede Karte eröffnet vielmehr einen eigenständigen Deutungsraum.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "conversational",
+      "playful",
+      "creative_expression",
+      "focused"
+    ],
+    "what_happens_between_turns": "Alle betrachten ihre Karten, suchen gleichzeitig nach passenden Motiven und beobachten bei der Auslage die Reaktionen der anderen. Nach der Abstimmung werden überraschende Zuordnungen häufig kommentiert oder erklärt, bevor die nächste Person den Hinweis gibt.",
+    "communication_style": [
+      "creative_expression",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "surprise",
+      "cleverness",
+      "delight"
+    ],
+    "secondary": [
+      "laughter",
+      "anticipation",
+      "satisfaction",
+      "schadenfreude",
+      "frustration"
+    ],
+    "description": "Das Spiel belohnt das Gefühl, eine Person mit einem feinen Hinweis verstanden oder andere mit einer passenden Karte getäuscht zu haben. Überraschende Fehlinterpretationen erzeugen oft Freude und Gelächter; sehr private oder unverständliche Hinweise können dagegen kurzzeitig frustrieren."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads",
+      "absurd_situations"
+    ],
+    "description": "Die Erweiterung schreibt keine Witze vor. Humor entsteht aus unerwarteten Assoziationen, absurd passenden Bildkombinationen und dem Kontrast zwischen beabsichtigter und tatsächlicher Deutung.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "bluffing"
+    ],
+    "description": "Der Wettbewerb besteht im Irreführen durch passende Bildkarten und im Erkennen fremder Absichten. Es gibt keine Angriffe, Zerstörung oder dauerhafte Behinderung.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden folgen einem klaren Rhythmus aus Hinweis, gleichzeitiger Kartenauswahl, gemeinsamer Bildbetrachtung, Abstimmung und Auflösung. Harmonies fügt diesem Ablauf keine zusätzlichen Schritte oder Unterbrechungen hinzu.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Entscheidungen erfolgen gleichzeitig und fremde Auslagen sind unmittelbar relevant. Wahrnehmbare Wartezeit entsteht vor allem, wenn die erzählende Person lange nach einem Hinweis sucht oder jemand seine Karten übermäßig gründlich abwägt.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Ablauf ist schnell erfassbar; Können zeigt sich weniger in Regelbeherrschung als im Kalibrieren von Hinweisen, im Lesen der Gruppe und im flexiblen Nutzen einer begrenzten Kartenhand.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Hinweise dienen oft dazu, den gemeinsamen Bezugsrahmen und den Stil der Gruppe abzutasten.",
+    "midgame": "Mit wachsendem Wissen über typische Anspielungen und Denkweisen werden Hinweise gezielter, während Köderkarten bewusster auf erwartete Deutungen zugeschnitten werden.",
+    "endgame": "Die letzte Phase bleibt strukturell ähnlich; ein knapper Punktestand kann die Abstimmungen spannender machen, ohne dass sich das System zu einem großen Finale zuspitzt.",
+    "tension_curve": "variable",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die zusätzlichen Bilder lassen sich mit zahlreichen Hinweisen und in wechselnden Kombinationen verwenden. Der Ablauf selbst bleibt unverändert, doch andere Kartenhände, Hinweise und Gruppen erzeugen stark unterschiedliche Deutungen. Bei sehr häufiger Nutzung mit derselben Gruppe können bekannte Hinweise und etablierte Bildassoziationen die Überraschung verringern; das Mischen mit anderen Dixit-Karten erweitert den Raum erneut."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamem Vorwissen und Assoziationsstil",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche kulturelle Bezüge oder eine zurückhaltende Gruppe können dazu führen, dass Hinweise regelmäßig zu privat, zu offensichtlich oder kaum nachvollziehbar sind.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Keine neuen Mechanismen gegenüber Dixit",
+      "why_it_may_bother_some_players": "Wer von einer Erweiterung neue Regeln oder eine veränderte Spielstruktur erwartet, erhält hier ausschließlich zusätzliche Bildkarten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Abhängigkeit von der zufällig verfügbaren Kartenhand",
+      "why_it_may_bother_some_players": "Manchmal enthält die eigene Hand keinen überzeugenden Köder oder keine Karte, zu der sich ein ausgewogener Hinweis formulieren lässt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Subjektive Bewertung erfolgreicher Kommunikation",
+      "why_it_may_bother_some_players": "Spieler, die eindeutige Logik und objektiv prüfbare Lösungen bevorzugen, können die offenen Bilddeutungen willkürlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Zögerliche Hinweissuche",
+      "why_it_may_bother_some_players": "Personen mit hohem Anspruch an den perfekten Hinweis können den ansonsten flüssigen Rundenrhythmus bremsen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrdeutige Bilder interpretieren und eigene Assoziationen formulieren",
+      "Freude daran haben, gemeinsame kulturelle Bezüge und Denkweisen einer Gruppe auszuloten",
+      "leichte Täuschung ohne direkte Konfrontation mögen",
+      "kreative Entscheidungen lieber treffen als langfristige Strategien auszuarbeiten",
+      "über überraschende Fehlinterpretationen und ungewöhnliche Gedankengänge lachen können",
+      "bereits Dixit spielen und vor allem mehr visuelle Vielfalt wünschen"
+    ],
+    "less_suitable_for_players_who": [
+      "von einer Erweiterung neue Regeln oder zusätzliche strategische Systeme erwarten",
+      "objektiv lösbare Aufgaben gegenüber subjektiven Deutungen bevorzugen",
+      "sich bei freiem Formulieren von Hinweisen unwohl fühlen",
+      "stark kontrollierbare Ergebnisse und geringe Gruppenabhängigkeit wünschen",
+      "mit surrealen, symbolreichen Illustrationen wenig anfangen können"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "creative",
+      "bluff_heavy",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "playful",
+      "reactive",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "creative_association_game",
+      "social_image_interpretation",
+      "light_social_bluffing",
+      "conversational_party_game"
+    ],
+    "primary_experience_family": "Kreatives soziales Assoziationsspiel",
+    "secondary_experience_families": [
+      "Bildinterpretationsspiel",
+      "Leichtes Bluffspiel",
+      "Kommunikatives Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dixit: Harmonies ist eine reine Kartenerweiterung, die Dixit um surreal-detailreiche Illustrationen von Paul Echegoyen ergänzt, aber keine Regeln verändert. Eine Person verbindet eine eigene Bildkarte mit einem freien Hinweis; die anderen legen passende Köderbilder und versuchen anschließend, das Original zu identifizieren. Der Kernreiz liegt in der Balance zwischen Verständlichkeit und Mehrdeutigkeit sowie im Lesen gemeinsamer kultureller Bezüge. Die Interaktion ist hoch, sozial und psychologisch, aber kaum konfrontativ. Langfristige Planung spielt keine Rolle; Kartenhand, fremde Auswahl und subjektive Deutungen verlangen taktische Kreativität. Zufall begrenzt die verfügbaren Bilder, während die Entscheidungen dennoch spürbar bleiben. Harmonies passt besonders zu Gruppen, die offene Bildinterpretation, leichte Täuschung und Gespräche über überraschende Assoziationen mögen. Wer neue Mechanismen, objektive Lösungen oder geringe Gruppenabhängigkeit sucht, erhält wenig zusätzlichen Reiz.",
+    "preference_match_signals": [
+      "mag kreative Assoziationen",
+      "mag soziale Bildinterpretation",
+      "mag leichte Täuschung ohne direkte Angriffe",
+      "mag gruppenabhängige Kommunikation",
+      "mag simultane Entscheidungen",
+      "sucht mehr Kartenvielfalt für Dixit"
+    ],
+    "preference_mismatch_signals": [
+      "erwartet neue Erweiterungsmechanismen",
+      "mag keine subjektiven Deutungen",
+      "möchte geringe Gruppenabhängigkeit",
+      "mag kein freies Formulieren von Hinweisen",
+      "bevorzugt langfristige strategische Planung"
+    ],
+    "comparison_keywords": [
+      "creative_association",
+      "image_interpretation",
+      "social_reading",
+      "bluffing",
+      "high_interaction",
+      "group_dependent",
+      "simultaneous",
+      "low_confrontation",
+      "low_downtime",
+      "surreal_art",
+      "expansion_cards"
+    ],
+    "embedding_text": "Dixit: Harmonies erweitert Dixit ausschließlich um neue, wortlose Bildkarten und verändert den bekannten Ablauf nicht. Die Illustrationen von Paul Echegoyen sind surreal, detailreich und symbolisch mehrdeutig. Als erzählende Person wählt man ein Bild und formuliert einen Hinweis, der von einigen, aber möglichst nicht von allen verstanden werden soll. Die übrigen Personen reagieren gleichzeitig mit eigenen, möglichst glaubwürdigen Köderkarten und stimmen danach darüber ab, welches Bild ursprünglich gemeint war. Zentrale Entscheidungen betreffen den Grad der Eindeutigkeit, die psychologische Einschätzung gemeinsamer kultureller Bezüge und die Frage, welche Karte fremde Stimmen anziehen könnte. Das Erlebnis ist hochgradig interaktiv, kommunikativ und gruppenabhängig, bleibt aber wenig konfrontativ. Langfristige Planung fehlt fast vollständig; stattdessen dominieren taktische Kreativität, soziale Wahrnehmung und Anpassung an die aktuelle Hand. Unsicherheit entsteht durch verdeckte Einreichungen, subjektive Deutungen und unbekannte Stimmen. Kartenziehen kann die Ausdrucksmöglichkeiten einschränken, ohne die Entscheidungen vollständig zu überlagern. Die Atmosphäre ist meist spielerisch, neugierig und gesprächig; Humor entsteht aus Fehlinterpretationen und unerwarteten Bildverbindungen. Die Bilder tragen das Spiel funktional, bilden aber keine zusammenhängende Themenwelt oder feste Rollen. Reibung entsteht für Gruppen ohne gemeinsamen Bezugsrahmen, für Menschen mit Unbehagen bei freier Kreativität und für Spieler, die objektive Lösungen oder neue Erweiterungsregeln erwarten. Besonders passend ist Harmonies für bestehende Dixit-Gruppen, die mehr visuelle Vielfalt, leichte Täuschung und Gespräche über unterschiedliche Gedankenwelten suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Wirkung des spezifischen Illustrationsstils und die empfundene Vieldeutigkeit einzelner Karten sind subjektiv.",
+      "Skalen zu Dramaturgie, Humor und Gruppenabhängigkeit beziehen sich auf die Nutzung der Karten im regulären Dixit-System, da Harmonies keine eigenständigen Regeln besitzt."
+    ]
+  }
+}

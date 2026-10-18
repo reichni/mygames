@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Top Ten Adventures",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Top Ten Adventures ist ein kooperatives Kommunikationsspiel, in dem die Gruppe eine fortlaufende Abenteuergeschichte durch Antworten auf vorgegebene Situationen ausgestaltet. Jede Person formuliert ihre Antwort passend zu einer geheimen Intensitätszahl; anschließend versucht der Captain, alle Beiträge von niedrig nach hoch zu ordnen. Der Reiz liegt weniger im Lösen eines strategischen Problems als in kreativen Einfällen, gegenseitigem Einschätzen und den komischen oder dramatischen Szenen, die aus den abgestuften Antworten entstehen.",
+    "core_hook": "Geheime Intensitätswerte verwandeln kreative Antworten in eine gemeinsam erzählte Abenteuergeschichte und zugleich in eine soziale Sortieraufgabe.",
+    "player_mindset": "Welche Antwort passt zu meiner geheimen Intensität, fügt sich in die laufende Geschichte ein und gibt dem Captain genug Anhaltspunkte, ohne die Zahl direkt zu verraten?",
+    "one_paragraph_summary": "Das Spiel verbindet das bekannte Top-Ten-Prinzip aus geheimen Zahlen, improvisierten Antworten und anschließendem Sortieren mit zusammenhängenden Abenteuerszenarien. Die Gruppe erlebt keine taktische Kampagne im klassischen Sinn, sondern erzeugt durch Sprache, Übertreibung und gegenseitige Bezugnahmen eine episodische Geschichte. Während Antwortende vor allem kreativ kalibrieren, muss der Captain Tonfall, Wortwahl und Gruppenkenntnis interpretieren. Erfolg und Unterhaltung hängen stark davon ab, wie bereitwillig die Gruppe improvisiert und wie ähnlich sie Intensitäten versteht."
+  },
+  "core_experience": {
+    "what_you_do": "Die Gruppe folgt einem Abenteuer aus aufeinander bezogenen Situationen. Zu jeder Aufgabe erhalten die Beteiligten geheime Zahlen auf einer Intensitätsskala und geben nacheinander passende verbale Antworten oder spielen kurze Reaktionen aus. Der Captain hört zu, vergleicht die Beiträge und ordnet die Personen anschließend nach der vermuteten Zahlenfolge; Fehler belasten den gemeinsamen Erfolg.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Kreative Intensitätsabstufung",
+        "explanation": "Man sucht eine Antwort, die nicht nur witzig oder passend ist, sondern genau die Stärke der eigenen geheimen Zahl vermittelt."
+      },
+      {
+        "type": "storytelling",
+        "label": "Gemeinsam entstehendes Abenteuer",
+        "explanation": "Aufeinanderfolgende Situationen geben den improvisierten Antworten einen erzählerischen Zusammenhang und lassen wiederkehrende Figuren, Motive und Running Gags entstehen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Menschen statt Fakten lesen",
+        "explanation": "Der Captain muss einschätzen, wie die Mitspielenden Begriffe wie schwach, gefährlich oder spektakulär persönlich interpretieren."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsame Kalibrierung",
+        "explanation": "Alle wollen unterscheidbare Hinweise liefern und die Reihenfolge gemeinsam bewältigen, obwohl niemand seine Zahl offen nennen darf."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gruppenkomik und Anschlussfähigkeit",
+        "explanation": "Die stärksten Momente entstehen, wenn Antworten aufeinander reagieren, Erwartungen unterlaufen oder die gemeinsame Geschichte unerwartet weiterdrehen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die einzelnen Kreativaufgaben sind in Abenteuer eingebettet, sodass Antworten stärker als bei einer losen Fragensammlung auf vorherige Szenen Bezug nehmen können.",
+      "Jede Äußerung erfüllt gleichzeitig drei Funktionen: Sie charakterisiert die Szene, soll unterhalten und muss eine geheime Position auf einer Skala erkennbar machen.",
+      "Der Captain löst keine objektiv eindeutige Reihenfolge, sondern rekonstruiert die subjektiven Intensitätsvorstellungen der Gruppe.",
+      "Die kooperative Wertung hält den Grundton gemeinschaftlich, obwohl Fehlinterpretationen unmittelbar sichtbar und oft komisch werden.",
+      "Erzählqualität und Erfolg entstehen weniger aus Systemtiefe als aus sprachlicher Spontaneität, Gruppenkenntnis und der Bereitschaft, Ideen anderer aufzugreifen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 5,
+    "confrontation": 1,
+    "planning": 1,
+    "tactical_adaptation": 5,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 8,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast der gesamte Inhalt besteht aus Beiträgen der Mitspielenden und deren Interpretation. Antworten werden miteinander verglichen, können aufeinander aufbauen und beeinflussen direkt die Sortierentscheidung des Captains.",
+    "tension": "Leichter Druck entsteht beim Offenlegen der Reihenfolge: War die eigene Abstufung verständlich, und hat der Captain die Gruppe richtig gelesen? Die Spannung bleibt meist spielerisch und wird häufig durch Gelächter aufgelöst.",
+    "confrontation": "Die Gruppe verfolgt ein gemeinsames Ziel. Meinungsverschiedenheiten betreffen vor allem die Interpretation von Antworten und sind keine systematisch geförderten Angriffe.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Wichtig ist, spontan auf die aktuelle Situation, die geheime Zahl und gegebenenfalls bereits gehörte Antworten zu reagieren, ohne die Intensität zu offensichtlich zu benennen.",
+    "uncertainty_and_luck": "Die geheime Zahlenverteilung schafft wechselnde Ausgangslagen, doch die größere Unsicherheit liegt in subjektiver Sprache und sozialer Interpretation. Zufall setzt die Aufgabe; ob sie gelingt, hängt überwiegend von Ausdruck und Menschenkenntnis ab.",
+    "communication": "Verbale oder darstellerische Beiträge sind der Kern des Spiels. Tonfall, Übertreibung, Wortwahl und gemeinsame Referenzen tragen ebenso viele Informationen wie der wörtliche Inhalt.",
+    "downtime_and_parallel_play": "Alle können ihre Antwort gedanklich vorbereiten, während andere sprechen, und die Beiträge selbst sind unterhaltsamer Spielinhalt. Kurze Wartephasen entstehen höchstens, wenn jemand lange nach einer Idee sucht oder der Captain ausgiebig abwägt.",
+    "humor": "Komik entsteht aus absurden Abenteuersituationen, bewusst über- oder untertriebenen Antworten, Fehlkalibrierungen und wiederkehrenden Gruppenwitzen. Wie zuverlässig das funktioniert, hängt deutlich von der Spielfreude der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem Vorfreude, Überraschung, Erleichterung und gemeinsames Lachen. Die kooperative Fehlerwertung kann kurz Druck erzeugen, bleibt aber gewöhnlich weniger hart als die soziale Wirkung einer besonders missverständlichen Antwort.",
+    "theme": "Die Abenteuerstruktur gibt den Aufgaben Zusammenhang und fördert fortlaufende Figuren und Ereignisse. Die zentrale Sortiermechanik bleibt jedoch als abstrakte Intensitätsskala erkennbar; das Thema trägt die Improvisation stärker als die eigentliche Herausforderung.",
+    "player_agency": "Die Qualität und Verständlichkeit der eigenen Antwort liegen weitgehend in der eigenen Hand. Gleichzeitig kann eine gute Idee durch unterschiedliche Maßstäbe oder eine unerwartete Interpretation des Captains falsch eingeordnet werden.",
+    "mistakes_and_recovery": "Ein Sortierfehler kostet gemeinsamen Spielraum, zerstört aber weder eine persönliche Position noch einen langfristigen Plan. Spätere Aufgaben bieten neue Chancen, und Fehlversuche sind häufig selbst Teil der Unterhaltung."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "indirect_competition"
+    ],
+    "description": "Die Beteiligten erzeugen füreinander zugleich Hinweise, Unterhaltung und erzählerischen Inhalt. Der Captain ist vollständig auf die Ausdrucksweise der Gruppe angewiesen, während die Antwortenden ihre Beiträge so kalibrieren müssen, dass sie relativ zueinander unterscheidbar bleiben. Die Interaktion ist intensiv, aber fast vollständig kooperativ und sozial statt konfrontativ.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "tactical_adaptation",
+      "cooperation",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind sprachlich und sozial: Welche Idee passt zur Szene, wie stark darf sie ausfallen, welche Formulierung signalisiert die Intensität und wie lässt sie sich von den mutmaßlichen Antworten der anderen abgrenzen? Der Captain vergleicht anschließend feine Unterschiede und muss entscheiden, welche Beiträge eher niedrige oder hohe Werte verkörpern.",
+    "interesting_dilemmas": "Eine besonders originelle Antwort kann die Geschichte bereichern, aber als Intensitätshinweis unklar sein. Eine sehr eindeutige Antwort erleichtert das Sortieren, kann dagegen banal wirken oder die Skala zu direkt umschreiben. Zudem muss man entscheiden, ob man auf vorherige Beiträge aufbaut oder einen klareren eigenen Bezugspunkt setzt.",
+    "mistake_impact": "low",
+    "mistake_description": "Missverständliche Antworten oder falsche Sortierungen verursachen einen begrenzten kooperativen Rückschlag. Sie wirken nicht über eine persönliche Engine oder Position fort und werden oft zu einem erinnerungswürdigen Witz.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die geheimen Zahlen sind asymmetrisch verteilt, und niemand weiß genau, welche sprachlichen Maßstäbe die anderen anlegen. Selbst scheinbar klare Antworten können unterschiedlich gelesen werden. Die Unsicherheit ist daher vor allem sozial und semantisch, nicht durch starke zufällige Ergebnisschwankungen geprägt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Kooperativ improvisierte Abenteuer mit wechselnden Gefahren, Begegnungen und erzählerischen Situationen",
+    "integration_level": "supported",
+    "description": "Die Abenteuer liefern einen fortlaufenden Rahmen, in dem Antworten als Handlungen, Reaktionen oder Beschreibungen innerhalb einer Geschichte funktionieren. Dadurch können frühere Einfälle später wieder aufgegriffen werden. Die geheime Intensitätsskala und das Sortieren bleiben dennoch als übergeordnetes Partyspielgerüst sichtbar.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "playful",
+      "conversational",
+      "collaborative",
+      "dramatic",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Man hört den Antworten aufmerksam zu, vergleicht sie innerlich mit der eigenen Zahl, reagiert auf Pointen und verfolgt, wie sich die Abenteuerszene entwickelt. Häufig entstehen spontane Anschlussideen oder Running Gags; der Captain sammelt zugleich Hinweise für die spätere Reihenfolge.",
+    "communication_style": [
+      "table_talk",
+      "creative_expression",
+      "information_sharing",
+      "roleplay",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "anticipation",
+      "surprise",
+      "camaraderie",
+      "cleverness"
+    ],
+    "secondary": [
+      "tension",
+      "relief",
+      "delight",
+      "frustration",
+      "accomplishment"
+    ],
+    "description": "Die typische Runde lebt von der Erwartung, wie andere eine Situation interpretieren, und von der Auflösung beim Sortieren. Treffende Abstufungen vermitteln gemeinsames Verständnis und Cleverness; Fehlinterpretationen erzeugen kurze Frustration, aber oft zugleich die stärksten Lacher."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "creative_expression",
+      "unexpected_outcomes",
+      "social_misreads",
+      "theme",
+      "roleplay"
+    ],
+    "description": "Das System liefert Anlässe für Übertreibung und Kontraste, doch die konkrete Komik wird von den Antworten der Gruppe erzeugt. Besonders wirksam sind unerwartete Interpretationen, drastische Sprünge zwischen Intensitäten und spätere Rückbezüge auf frühere Szenen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen vorgesehenen direkten Konflikt zwischen den Beteiligten. Sozialer Druck kann entstehen, wenn eine Antwort schwer verständlich war, doch das System richtet alle auf einen gemeinsamen Erfolg aus.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden wechseln zügig zwischen Situation, kurzer Ideenfindung, Beiträgen und Sortierauflösung. Dieser Rhythmus ist leicht zugänglich und hält alle über Zuhören und Reagieren beteiligt. Stockungen entstehen eher aus Kreativblockaden oder langem Grübeln des Captains als aus administrativen Abläufen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Während andere antworten, bleibt man durch die Geschichte, die Komik und den Vergleich der Intensitäten eingebunden. Da eigene Ideen parallel vorbereitet werden können, ist die wahrgenommene Wartezeit meist gering; zurückhaltende oder perfektionistische Gruppen können den Rhythmus jedoch bremsen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Das Grundprinzip ist schnell verständlich. Meisterschaft bedeutet weniger Regelkenntnis als ein Gefühl für sprachliche Abstufungen, die Ausdrucksweise der Gruppe und das richtige Verhältnis zwischen Klarheit und Originalität.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Gruppe etabliert den Ton des Abenteuers und findet heraus, wie ernst, absurd oder darstellerisch sie die Situationen behandeln möchte.",
+    "midgame": "Wiederkehrende Motive und Figuren verdichten sich; die Beteiligten kennen die Ausdrucksweise der anderen besser, während frühere Antworten Material für Anschlusswitze und erzählerische Rückbezüge liefern.",
+    "endgame": "Der verbleibende Fehlerspielraum macht die letzten Sortierungen spürbar wichtiger, zugleich kann die Geschichte auf eine abschließende Szene zulaufen. Die emotionale Wirkung hängt stärker von der gemeinsam erzeugten Erzählung als von einer komplexen Schlusswertung ab.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "very_high",
+    "description": "Neue Situationen und wechselnde geheime Zahlen sorgen für inhaltliche Abwechslung, doch das mechanische Muster bleibt konstant. Den größten Unterschied machen die Beteiligten: Andere Assoziationen, Ausdrucksweisen und gemeinsame Referenzen können dieselbe Aufgabe völlig anders verlaufen lassen. Bereits bekannte Abenteuer verlieren etwas Überraschung, können mit einer anderen Gruppe aber weiterhin neue Geschichten erzeugen."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Kreativität und Spielfreude der Gruppe",
+      "why_it_may_bother_some_players": "Wenn Beteiligte nur knappe, sachliche Antworten geben oder ungern improvisieren, verliert das Abenteuer sowohl an Komik als auch an erzählerischem Zusammenhang.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Spontanes Formulieren vor der Gruppe",
+      "why_it_may_bother_some_players": "Zurückhaltende Personen können sich unter Druck gesetzt fühlen, schnell eine originelle oder darstellerisch überzeugende Antwort liefern zu müssen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Subjektive Interpretation der Intensität",
+      "why_it_may_bother_some_players": "Eine aus eigener Sicht präzise Antwort kann falsch eingeordnet werden, weil der Captain Begriffe, Tonfall oder Humor anders gewichtet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstantes Antwort-und-Sortier-Grundmuster",
+      "why_it_may_bother_some_players": "Trotz wechselnder Szenen bleibt die zentrale Aufgabe ähnlich; wer mechanische Entwicklung oder strategische Vielfalt erwartet, kann den Ablauf als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Starke Persönlichkeiten können den Erzählton prägen",
+      "why_it_may_bother_some_players": "Sehr expressive Personen können Running Gags und Stil der Geschichte dominieren, sodass leisere Beiträge weniger Raum oder Aufmerksamkeit erhalten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne spontan kreative Antworten formulieren und mit sprachlichen Abstufungen spielen",
+      "kooperative Partyspiele ohne direkte Konfrontation mögen",
+      "Freude an improvisierten Geschichten, Running Gags und absurden Situationen haben",
+      "Mitspielende aufmerksam beobachten und deren Denkweise einschätzen möchten",
+      "ein leichtes Regelgerüst bevorzugen, das vor allem soziale und kreative Fähigkeiten fordert",
+      "Fehlinterpretationen eher als komischen Moment denn als unfairen Rückschlag erleben"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern vor einer Gruppe improvisieren oder kurze Rollen ausspielen",
+      "objektiv überprüfbare Lösungen statt subjektiver Deutung bevorzugen",
+      "langfristige Strategie, Ressourcenplanung oder mechanische Entwicklung suchen",
+      "stark gruppenabhängige Spiele vermeiden möchten",
+      "ein wiederkehrendes Antwort-und-Sortier-Muster schnell als repetitiv empfinden",
+      "bei missverstandenen Hinweisen ein starkes Gefühl von Kontrollverlust erleben"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "funny",
+      "cooperative",
+      "story_generating",
+      "group_dependent",
+      "table_talk_heavy",
+      "low_downtime",
+      "reactive",
+      "playful",
+      "creative"
+    ],
+    "similar_experience_tags": [
+      "cooperative_creative_communication",
+      "social_ordering_game",
+      "improvised_story_game",
+      "group_reading_party_game",
+      "subjective_scale_game"
+    ],
+    "primary_experience_family": "Kooperatives kreatives Kommunikationsspiel",
+    "secondary_experience_families": [
+      "Improvisiertes Erzählspiel",
+      "Soziales Einschätzungs- und Sortierspiel",
+      "Humorvolles Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Top Ten Adventures verbindet kooperative Kreativaufgaben mit einer fortlaufenden Abenteuergeschichte. Zu jeder Situation formulieren die Beteiligten Antworten passend zu geheimen Intensitätszahlen; ein Captain muss die Beiträge anschließend in die richtige Reihenfolge bringen. Der Kernreiz liegt in sprachlicher Kalibrierung, Menschenkenntnis und den komischen oder dramatischen Szenen, die aus den Antworten entstehen. Das Spiel ist sehr interaktiv, kommunikationsintensiv und kaum konfrontativ. Langfristige Planung fehlt fast vollständig; stattdessen reagiert man spontan auf die Szene, die eigene Zahl und die Ideen der Gruppe. Zufall verteilt Ausgangslagen, während Erfolg überwiegend von Ausdruck und subjektiver Interpretation abhängt. Besonders passend ist es für Gruppen, die improvisieren, gemeinsam lachen und aus einem einfachen Regelgerüst eine Geschichte entwickeln möchten.",
+    "preference_match_signals": [
+      "mag kreative Kommunikation",
+      "mag kooperative Partyspiele",
+      "mag emergente Geschichten",
+      "mag Humor durch Spielerinteraktion",
+      "mag psychologisches Einschätzen",
+      "mag geringe Downtime",
+      "mag spontane Improvisation"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine gruppenabhängigen Spiele",
+      "improvisiert ungern vor anderen",
+      "bevorzugt objektiv eindeutige Lösungen",
+      "sucht langfristige Strategie",
+      "mag keine subjektive Hinweisinterpretation",
+      "empfindet wiederkehrende Rundenstrukturen als repetitiv"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "creative_communication",
+      "storytelling",
+      "subjective_scale",
+      "social_reading",
+      "humor",
+      "improvisation",
+      "high_interaction",
+      "low_confrontation",
+      "group_dependent",
+      "low_downtime",
+      "hidden_numbers"
+    ],
+    "embedding_text": "Top Ten Adventures ist ein kooperatives Kommunikations- und Improvisationsspiel, das geheime Intensitätszahlen mit einer fortlaufenden Abenteuergeschichte verbindet. In jeder Szene formulieren die Beteiligten eine Antwort, Handlung oder Reaktion, deren Stärke zur eigenen verdeckten Zahl passen soll. Der Captain hört alle Beiträge und versucht anschließend, sie von niedriger zu hoher Intensität zu ordnen. Die zentrale Entscheidung besteht darin, eine Antwort zugleich thematisch passend, unterhaltsam und als Skalenhinweis verständlich zu gestalten. Zu originelle Beiträge können mehrdeutig sein, während sehr eindeutige Hinweise erzählerisch flach wirken können. Das Erlebnis ist sehr interaktiv und kommunikationsabhängig, aber kaum konfrontativ: Alle arbeiten auf denselben Erfolg hin und erzeugen gemeinsam Figuren, Running Gags und unerwartete Wendungen. Langfristige Planung spielt praktisch keine Rolle; gefragt sind spontane Anpassung, kreative Ideen und das Lesen der Ausdrucksweise anderer. Zufall bestimmt vor allem die geheimen Ausgangswerte, während die größere Unsicherheit aus subjektiven Bedeutungen, Tonfall und unterschiedlichen Intensitätsmaßstäben entsteht. Die Atmosphäre ist meist verspielt, humorvoll und gemeinschaftlich, mit leichter Spannung bei der Sortierauflösung. Das Abenteuerthema stützt die Mechanik, indem aufeinanderfolgende Aufgaben erzählerisch verbunden werden, bleibt aber um das erkennbare Antwort-und-Sortier-Gerüst gebaut. Geringe Downtime entsteht, weil Zuhören und Reagieren selbst unterhaltsam sind. Reibungspunkte sind hoher Gruppeneinfluss, sozialer Improvisationsdruck, mögliche Fehlinterpretationen und ein mechanisch wiederkehrender Ablauf. Es passt besonders zu Gruppen, die kreative Kommunikation, gemeinsames Erzählen und subjektive soziale Aufgaben mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Kampagnen- beziehungsweise Abenteuerstruktur und die konkrete Ausgestaltung des kooperativen Fehlersystems konnten nicht anhand eines offiziellen Regelwerks verifiziert werden.",
+      "Die Einschätzung stützt sich teilweise auf das etablierte Grundsystem der Top-Ten-Reihe und die bekannte Abenteuerprämisse dieser Ausgabe.",
+      "Umfang und Wiederverwendbarkeit der enthaltenen Abenteuer können editions- oder sprachabhängig variieren."
+    ]
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dobble",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle Karten zeigen mehrere Symbole, wobei jedes Kartenpaar genau ein gemeinsames Symbol besitzt. Man versucht, dieses gemeinsame Bild schneller als die anderen zu entdecken und zu benennen, je nach Variante Karten loszuwerden oder zu sammeln. Das Ergebnis ist ein hektisches, unmittelbar verständliches Wahrnehmungsrennen mit kurzen Triumph- und Frustmomenten.",
+    "core_hook": "Zwischen je zwei Karten existiert genau ein gemeinsames Symbol, doch wechselnde Grössen und Positionen machen dessen Entdeckung unter Zeitdruck überraschend schwierig.",
+    "player_mindset": "Wo ist das eine identische Symbol, und kann ich es erkennen und aussprechen, bevor jemand anderes es tut?",
+    "one_paragraph_summary": "Dobble konzentriert sich fast vollständig auf visuelle Mustererkennung, Reaktionsgeschwindigkeit und das schnelle Benennen von Symbolen. Strategische Planung spielt kaum eine Rolle; entscheidend sind Aufmerksamkeit, Verarbeitungsgeschwindigkeit und die Fähigkeit, unter sozialem Zeitdruck ruhig zu bleiben. Alle beobachten meist gleichzeitig dieselben Karten, wodurch kaum formale Wartezeit entsteht und jeder Treffer unmittelbar Konkurrenz erzeugt. Die Kartenreihenfolge bringt Unsicherheit, doch innerhalb einer einzelnen Begegnung entscheidet überwiegend die Wahrnehmungsleistung. Unterschiedliche Minispiele verändern Zielrichtung und Kartenfluss, nicht aber den zentralen Suchreiz."
+  },
+  "core_experience": {
+    "what_you_do": "Man vergleicht gleichzeitig sichtbare Karten, sucht das einzige übereinstimmende Symbol, ruft dessen Namen und bewegt anschliessend entsprechend der gewählten Variante eine Karte. Dieser Ablauf wiederholt sich in rascher Folge, wobei neue Symbolkombinationen die visuelle Suche jeweils zurücksetzen.",
+    "central_appeal": [
+      {
+        "type": "racing",
+        "label": "Simultanes Wahrnehmungsrennen",
+        "explanation": "Alle suchen zur selben Zeit nach derselben Art von Lösung; oft entscheiden Sekundenbruchteile darüber, wer eine Karte gewinnt oder abgibt."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Visuelle Mustererkennung",
+        "explanation": "Der Reiz liegt darin, das garantiert vorhandene gemeinsame Symbol trotz unterschiedlicher Grössen, Ausrichtungen und Positionen aus dem Bildgewirr herauszufiltern."
+      },
+      {
+        "type": "information_management",
+        "label": "Aufmerksamkeit unter Zeitdruck",
+        "explanation": "Man muss relevante visuelle Information schnell isolieren und den Fund korrekt verbalisieren, während konkurrierende Zurufe die Konzentration belasten."
+      }
+    ],
+    "distinctive_traits": [
+      "Jedes beliebige Kartenpaar besitzt exakt ein gemeinsames Symbol, sodass die Lösung sicher existiert und die Herausforderung allein im schnellen Finden liegt.",
+      "Unterschiedliche Symbolgrössen und Positionen erschweren die Suche, obwohl keine verdeckte logische Information aufgelöst werden muss.",
+      "Fast alle Beteiligten sind gleichzeitig aktiv; ein einzelner Treffer verändert sofort die nächste Suchaufgabe.",
+      "Mehrere Minispiele nutzen denselben Wahrnehmungskern für leicht unterschiedliche Sammel-, Abgabe- oder Vermeidungsziele.",
+      "Die Leistung kann stark von visueller Verarbeitung, Wortabruf und Vertrautheit mit den Symbolen abhängen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 0,
+    "tactical_adaptation": 3,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 5,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 5,
+    "emotional_intensity": 7,
+    "thematic_integration": 0,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 0,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion besteht vor allem aus einem direkten Geschwindigkeitsrennen um denselben Fund. Andere verändern nicht die eigene Suchmethode, nehmen einem aber fortlaufend Treffer weg und erzeugen durch ihre Zurufe zusätzlichen Druck.",
+    "tension": "Da die Lösung sichtbar und garantiert vorhanden ist, entsteht ein ständiges Gefühl, sie jeden Moment entdecken zu können. Gleichzeitig kann ein anderer Spieler jederzeit zuvorkommen.",
+    "confrontation": "Die Konkurrenz ist unmittelbar, aber nicht destruktiv: Man greift keine langfristig aufgebaute Position an, sondern gewinnt einzelne Wahrnehmungsduelle.",
+    "planning_vs_reacting": "Langfristige Planung ist praktisch bedeutungslos. Man reagiert auf jede neu aufgedeckte oder bewegte Karte, wobei Anpassung eher ein erneutes visuelles Erfassen als eine taktische Kursänderung bedeutet.",
+    "uncertainty_and_luck": "Die Kartenreihenfolge bestimmt, welche Symbole und Kombinationen erscheinen und wem bestimmte Motive leichter ins Auge fallen. Der Ausgang wird dennoch stärker durch Wahrnehmungs- und Reaktionsleistung als durch Zufall bestimmt.",
+    "communication": "Das gefundene Symbol muss üblicherweise laut benannt werden. Darüber hinaus ist strategische Kommunikation unnötig; Zurufe, Versprecher und gegenseitige Ablenkung prägen jedoch die Atmosphäre.",
+    "downtime_and_parallel_play": "Fast alle suchen gleichzeitig, sodass kaum Wartezeit entsteht. Nur kurze Momente für Kartenbewegung oder die Klärung eines strittigen Zurufs unterbrechen den Fluss.",
+    "humor": "Komik entsteht häufig aus offensichtlichen Symbolen, die niemand sieht, aus Versprechern und aus hektischen Fehlrufen. Wie stark dies trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Die kurzen Runden verdichten Triumph, Frust, Überraschung und Schadenfreude. Wiederholtes Zu-spät-Kommen kann trotz geringer Konsequenzen emotional spürbar sein.",
+    "theme": "Die Symbole bilden keine zusammenhängende Welt oder Rolle. Sie dienen als visuelles Suchmaterial; Thema und Erzählung sind nicht Teil des Spielerlebnisses.",
+    "player_agency": "Erfolg fühlt sich meist als Folge eigener Aufmerksamkeit und Geschwindigkeit an. Individuelle Unterschiede in Wahrnehmung, Sprache oder Symbolvertrautheit können die gefühlte Kontrolle allerdings stark beeinflussen.",
+    "mistakes_and_recovery": "Ein Fehlruf oder übersehenes Symbol kostet meist nur eine einzelne Gelegenheit. Da viele kurze Duelle folgen und Varianten oft einen wechselhaften Kartenfluss haben, bleibt Erholung grundsätzlich möglich."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "racing",
+      "indirect_competition"
+    ],
+    "description": "Alle konkurrieren simultan um die schnellste korrekte Erkennung. Die Interaktion ist eng und permanent, aber schmal: Sie besteht weder aus Verhandlung noch aus Positionsspiel, sondern aus dem wiederholten Wegschnappen derselben Gelegenheit.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "information_management"
+    ],
+    "description": "Der klassische strategische Entscheidungsraum ist sehr klein. Man entscheidet allenfalls implizit, ob man systematisch scannt, auffällige Formen priorisiert oder den Blick zwischen Karten wandern lässt; entscheidend ist die Ausführung dieser Suche.",
+    "interesting_dilemmas": "Das zentrale Spannungsfeld liegt zwischen sorgfältigem Prüfen und schnellem Rufen: Wer zu lange verifiziert, wird geschlagen, wer vorschnell ruft, riskiert einen Fehler. Darüber hinaus gibt es kaum echte Abwägungen.",
+    "mistake_impact": "low",
+    "mistake_description": "Ein falscher oder verspäteter Zuruf wirkt lokal und kostet gewöhnlich nur den aktuellen Treffer; er zerstört keinen langfristigen Plan.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "very_common",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions"
+    ],
+    "description": "Unbekannt ist vor allem, welche Symbolkombination als Nächstes erscheint und wie schnell die anderen sie erkennen. Die Lösung selbst ist nicht zufällig oder mehrdeutig: Zwischen den relevanten Karten gibt es genau eine Übereinstimmung.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine Sammlung leicht benennbarer, nicht narrativ verbundener Symbole",
+    "integration_level": "decorative",
+    "description": "Die Bildmotive liefern unterscheidbares Suchmaterial, bilden aber weder eine Handlung noch eine thematische Simulation. Ihre konkrete Gestaltung beeinflusst Erkennbarkeit und Benennung, nicht eine dargestellte Rolle.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "energetic",
+      "competitive",
+      "tense",
+      "playful",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge fehlen weitgehend: Alle scannen gleichzeitig die Karten, reagieren auf Zurufe und richten ihre Aufmerksamkeit nach jedem Treffer sofort auf die neue Kombination. Kurze Regel- oder Trefferklärungen sind die wichtigsten Unterbrechungen.",
+    "communication_style": [
+      "simultaneous_discussion",
+      "table_talk"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "pressure",
+      "triumph",
+      "frustration"
+    ],
+    "secondary": [
+      "surprise",
+      "laughter",
+      "schadenfreude",
+      "relief",
+      "rivalry"
+    ],
+    "description": "Jeder Fund erzeugt einen kleinen Triumph, während ein Sekundenbruchteil zu spätes Erkennen unmittelbar frustrieren kann. Besonders prägend ist das paradoxe Gefühl, dass das gesuchte Symbol sichtbar sein muss und dennoch nicht ins Auge fällt."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "social_misreads",
+      "unexpected_outcomes",
+      "schadenfreude"
+    ],
+    "description": "Humor entsteht nicht aus einer erzählten Pointe, sondern aus hektischen Versprechern, falschen Benennungen und Situationen, in denen ein grosses oder offensichtliches Symbol kollektiv übersehen wird.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt ist ein offenes Reaktionsrennen um einzelne Karten. Niemand zerstört Besitz oder blockiert einen Plan, doch jeder korrekte Zuruf nimmt den anderen unmittelbar die aktuelle Chance.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in sehr kurzen Schleifen aus Suchen, Rufen und Kartenbewegen. Sobald die Abläufe sitzen, entsteht ein schneller Rhythmus, der nur durch Unklarheiten über den ersten korrekten Zuruf oder durch Fehlerkontrollen gebremst wird.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Da die Suche simultan erfolgt, gibt es nahezu keine passive Wartezeit. Selbst nach einem verlorenen Duell beginnt unmittelbar die nächste visuelle Aufgabe.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundidee ist schnell erfassbar, während bessere Leistung vor allem aus visueller Verarbeitung, Konzentration, Symbolvertrautheit und Übung entsteht, nicht aus tieferem Regelverständnis.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Das Wahrnehmungsrennen beginnt ohne Aufbauphase; bereits die erste Kartenkombination verlangt volle Aufmerksamkeit.",
+    "midgame": "Der Rhythmus beschleunigt sich, sobald alle die Symbole und den Ablauf verinnerlicht haben. Serien schneller Treffer können Selbstvertrauen und Gruppendruck verstärken.",
+    "endgame": "Das Ende ergibt sich aus dem Ziel des gewählten Minispiels und kann als knappes letztes Duell oder als nüchterner Abschluss nach der letzten relevanten Karte wirken.",
+    "tension_curve": "flat",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "low",
+    "strategic_variety": "very_low",
+    "group_variability": "high",
+    "description": "Neue Kartenfolgen und mehrere Minispiele variieren Zielrichtung und konkrete Suchbilder, doch die Kernhandlung bleibt nahezu unverändert. Langfristige Abwechslung entsteht stärker durch wechselnde Gegner, Leistungsunterschiede und Gruppendynamik als durch neue Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "other",
+      "aspect": "Starke Abhängigkeit von Wahrnehmungs- und Reaktionsgeschwindigkeit",
+      "why_it_may_bother_some_players": "Deutliche Leistungsunterschiede können dazu führen, dass dieselbe Person viele Duelle gewinnt und langsamere Beteiligte kaum Erfolgserlebnisse haben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Hektisches Rufen unter Beobachtung",
+      "why_it_may_bother_some_players": "Zeitdruck, konkurrierende Stimmen und die Pflicht zur schnellen Benennung können stressig sein, besonders bei Sprach-, Seh- oder Verarbeitungsbarrieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Sehr schmaler Kernablauf",
+      "why_it_may_bother_some_players": "Die Varianten ändern den Kartenfluss, aber kaum die eigentliche Tätigkeit des Suchens und Rufens; wer strategische Entwicklung erwartet, kann die Wiederholung schnell spüren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Empfindlichkeit gegenüber Leistungsunterschieden",
+      "why_it_may_bother_some_players": "Eine ausgeglichene Konkurrenz erzeugt mehr Spannung; bei stark unterschiedlichen Fähigkeiten kann das Rennen vorhersehbar und für langsamere Personen entmutigend werden.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "simultane Spiele ohne nennenswerte Wartezeit mögen",
+      "Freude an visueller Mustererkennung und schnellen Reaktionen haben",
+      "kurze, unmittelbar verständliche Konkurrenzduelle schätzen",
+      "mit hektischen Zurufen und spielerischem Zeitdruck gut umgehen können",
+      "leichte Schadenfreude und Versprecher als Teil der Tischunterhaltung mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Planung, strategische Entwicklung oder vielfältige Entscheidungen suchen",
+      "Reaktionsgeschwindigkeit ungern als entscheidenden Leistungsfaktor erleben",
+      "durch visuelle Reizdichte, Zeitdruck oder mehrere gleichzeitige Stimmen belastet werden",
+      "stark unterschiedliche Wahrnehmungsfähigkeiten in der Gruppe ausgleichen möchten",
+      "einen thematischen oder erzählerischen Spielverlauf erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "simultaneous",
+      "race_like",
+      "low_downtime",
+      "energetic",
+      "competitive",
+      "reactive",
+      "social",
+      "funny",
+      "group_dependent",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "visual_perception_race",
+      "simultaneous_reaction_game",
+      "real_time_pattern_matching",
+      "family_speed_game"
+    ],
+    "primary_experience_family": "Simultanes visuelles Reaktions- und Mustererkennungsspiel",
+    "secondary_experience_families": [
+      "Echtzeit-Wettbewerb",
+      "Leichtes Partyspiel",
+      "Wahrnehmungsrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dobble ist ein simultanes visuelles Wahrnehmungsrennen: Zwischen zwei relevanten Karten gibt es genau ein gemeinsames Symbol, das schneller als von den anderen gefunden und laut benannt werden muss. Verschiedene Minispiele verändern, ob Karten gesammelt, abgegeben oder vermieden werden, während der Kernablauf gleich bleibt. Die Interaktion ist hoch, aber auf direkte Geschwindigkeitskonkurrenz beschränkt; Planung, Verhandlung und Aufbau fehlen nahezu vollständig. Kartenreihenfolge und individuelle Symbolvertrautheit erzeugen Unsicherheit, doch Aufmerksamkeit und Reaktionsgeschwindigkeit bestimmen den Erfolg stärker als Glück. Das Spiel fühlt sich hektisch, angespannt und oft komisch an, bietet fast keine Downtime und kann bei grossen Leistungsunterschieden einseitig werden. Es passt besonders zu Gruppen, die kurze, laute und unmittelbar zugängliche Reaktionsduelle mögen.",
+    "preference_match_signals": [
+      "mag simultanes Spielen",
+      "mag visuelle Mustererkennung",
+      "mag schnelle Reaktionsspiele",
+      "mag direkte Geschwindigkeitskonkurrenz",
+      "möchte sehr wenig Downtime",
+      "mag kurze, energetische Spielabläufe",
+      "mag gruppenabhängigen Situationshumor"
+    ],
+    "preference_mismatch_signals": [
+      "sucht langfristige Strategie",
+      "mag keinen Zeit- oder Reaktionsdruck",
+      "möchte ruhige, kontrollierte Spielabläufe",
+      "mag keine lauten gleichzeitigen Zurufe",
+      "sucht thematische Immersion",
+      "möchte Leistungsunterschiede bei Wahrnehmung vermeiden",
+      "mag keine repetitiven Kernabläufe"
+    ],
+    "comparison_keywords": [
+      "visual_perception",
+      "pattern_matching",
+      "real_time",
+      "simultaneous",
+      "reaction_speed",
+      "racing",
+      "low_downtime",
+      "high_interaction",
+      "symbol_recognition",
+      "energetic",
+      "group_dependent"
+    ],
+    "embedding_text": "Dobble ist ein simultanes Reaktions- und Mustererkennungsspiel, bei dem jedes Kartenpaar genau ein gemeinsames Symbol besitzt. Alle suchen gleichzeitig nach dieser Übereinstimmung, benennen sie laut und bewegen abhängig vom gewählten Minispiel eine Karte. Der zentrale Reiz ist nicht strategische Planung, sondern das schnelle Herausfiltern eines garantiert vorhandenen Bildes aus unterschiedlich grossen, gedrehten und verteilten Symbolen. Die Interaktion ist unmittelbar: Jeder konkurriert um denselben Treffer, und ein fremder Zuruf beendet die aktuelle Gelegenheit sofort. Dadurch entstehen hoher Zeitdruck, kurze Triumphmomente, Frust über knapp verpasste Funde und häufig Situationskomik durch Versprecher oder kollektiv übersehene Symbole. Es gibt nahezu keine Downtime, weil alle fortlaufend beteiligt sind. Zufall bestimmt Kartenfolge und konkrete Symbolkombinationen, beeinflusst das Ergebnis aber weniger als Aufmerksamkeit, Reaktionsgeschwindigkeit und Vertrautheit mit den Motiven. Kommunikation beschränkt sich überwiegend auf Zurufe; Verhandlung, Aufbau und langfristige Entscheidungen fehlen. Das Thema ist rein dekorativ, narrative Entwicklung entsteht kaum. Mehrere Varianten verändern Ziel und Kartenfluss, nicht die grundlegende Suchhandlung. Reibung entsteht durch Wiederholung, visuelle Reizdichte und deutliche Leistungsunterschiede: Schnellere Personen können dominieren, während Sprach-, Seh- oder Verarbeitungsbarrieren den Wettbewerb erschweren. Das Spiel passt zu Gruppen, die kurze, hektische, laute und leicht zugängliche Wahrnehmungsrennen mit direkter Konkurrenz mögen, weniger zu Spielern, die ruhige Planung, thematische Immersion oder einen breiten Entscheidungsraum suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Dramaturgie und das Comeback-Potenzial unterscheiden sich zwischen den enthaltenen Minispielen.",
+      "Humor und empfundener Stress hängen stark von Gruppenton, Leistungsabstand und individuellen Wahrnehmungsfähigkeiten ab."
+    ]
+  }
+}

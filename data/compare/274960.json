@@ -1,0 +1,112 @@
+{
+  "id": 274960,
+  "name": "Punktesalat",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2019,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 15,
+  "maxPlaytime": 30,
+  "complexity": 1.15,
+  "rating": 7.08,
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 4,
+    "confrontation": 2,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 3,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag Set Collection mit variablen Wertungen",
+    "mag offene Kartenauslagen",
+    "mag kompakte Optimierungsentscheidungen",
+    "mag indirekte Konkurrenz",
+    "mag geringe Downtime",
+    "mag leicht zugängliche Kombinationsspiele"
+  ],
+  "preference_mismatch_signals": [
+    "sucht starke thematische Immersion",
+    "mag keine zufällig wechselnden Kartenangebote",
+    "möchte direkte Konfrontation",
+    "möchte intensive Kommunikation oder Verhandlung",
+    "mag keine laufenden Punktevergleiche"
+  ],
+  "comparison_keywords": [
+    "card_drafting",
+    "set_collection",
+    "variable_scoring",
+    "open_market",
+    "tactical",
+    "optimization",
+    "indirect_competition",
+    "combo_scoring",
+    "low_downtime",
+    "high_agency",
+    "reactive",
+    "lightweight"
+  ],
+  "short_profile": {
+    "elevator_description": "Man sammelt offen ausliegende Gemüsekarten und kombiniert sie mit persönlichen Wertungsbedingungen. Da jede Karte entweder Gemüse oder eine Wertungsregel darstellt und umgedreht werden kann, wägt man laufend zwischen sofort passenden Symbolen und neuen Punktewegen ab. Das Spiel fühlt sich flott, zugänglich und opportunistisch an, bietet aber genug Konkurrenz um Karten, um die Auslage der anderen im Blick zu behalten.",
+    "core_hook": "Dieselben Karten sind auf einer Seite Gemüse und auf der anderen eine Wertungsregel, sodass man während der Partie zugleich sein Wertungssystem und das dafür benötigte Kartenset zusammenstellt.",
+    "player_mindset": "Welche offen ausliegenden Karten verbessern mehrere meiner Wertungen zugleich, welche sollte ich den anderen nicht überlassen, und wann ist eine Wertung wertvoller als zwei Gemüsekarten?"
+  },
+  "compact_summary": "Punktesalat ist ein zugängliches, überwiegend taktisches Drafting- und Set-Collection-Spiel. Man nimmt entweder eine Wertungskarte oder zwei Gemüsekarten aus einer offenen gemeinsamen Auslage und versucht, Karten zu sammeln, die mehrere persönliche Wertungen zugleich erfüllen. Weil jede Karte auf der Rückseite ein Gemüse zeigt, können unpraktische Wertungen dauerhaft in Ressourcen umgewandelt werden. Die Interaktion ist mittelstark und indirekt: Alle Bedürfnisse sind sichtbar, Karten können vor anderen genommen werden, direkte Angriffe fehlen jedoch. Das wechselnde Angebot verlangt mehr Anpassung als langfristige Planung; Zufall beeinflusst die verfügbaren Möglichkeiten, während die offene Auswahl ein gutes Kontrollgefühl erhält. Die Partie wirkt flott, analytisch und leicht kompetitiv. Sie passt besonders zu Spielern, die variable Punkteformeln, kompakte Optimierungsentscheidungen und geringe Downtime mögen, aber keine starke thematische Einbettung oder intensive Konfrontation benötigen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einer kleinen offenen Auswahl den jeweils effizientesten Zug finden",
+      "Freude an überlappenden Set-Collection- und Wertungskombinationen haben",
+      "taktische Anpassung gegenüber langfristig festgelegten Strategien bevorzugen",
+      "leichte indirekte Konkurrenz mögen, ohne angegriffen oder aus dem Spiel geworfen zu werden",
+      "offene Informationen und kurze, zügige Züge schätzen",
+      "variable Optimierungsaufgaben mit wenigen Regeln mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark thematische Handlung oder ein ausgeprägtes Rollengefühl suchen",
+      "direkte Konfrontation, Verhandlungen oder intensive soziale Dynamik erwarten",
+      "ihren langfristigen Plan unabhängig vom zufälligen Kartenangebot verfolgen möchten",
+      "laufendes Vergleichen mehrerer Wertungsformeln anstrengend finden",
+      "bei offenen Drafting-Spielen deutlich mehr Kontrolle über das künftige Angebot wünschen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Interaktion beschränkt sich weitgehend auf die gemeinsame Auslage",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer direkte Eingriffe, Verhandlungen oder starke Positionskämpfe erwartet, kann das Beobachten und Wegnehmen offener Karten als zu indirekt empfinden."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Passende Karten erscheinen nicht verlässlich",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine früh gewählte Wertung kann schwächer ausfallen, wenn die benötigten Gemüsesorten ungünstig nachrücken oder vor dem eigenen Zug genommen werden."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl überlappender Wertungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Gegen Ende kann der Vergleich aller Karten mit mehreren Punktebedingungen und gegnerischen Bedürfnissen einfache Züge unnötig verlängern."
+    }
+  ]
+}

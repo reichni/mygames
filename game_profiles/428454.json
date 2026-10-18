@@ -1,0 +1,333 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Emberleaf: Trophäen & Boni",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese kleine Erweiterung ergänzt Emberleaf um zusätzliche Trophäen und Boni, die neue Ziele und Belohnungsanreize in das bestehende Karten- und Dorfaufbauspiel bringen. Man entwickelt weiterhin seine Gemeinschaft durch Kartenaktionen, Ressourcenverarbeitung und räumlichen Ausbau, richtet Entscheidungen nun aber an einer breiteren Auswahl möglicher Zusatzbelohnungen aus. Das Spielgefühl bleibt überwiegend planungs- und optimierungsorientiert, erhält jedoch etwas mehr Variabilität und situative Schwerpunktsetzung.",
+    "core_hook": "Zusätzliche Trophäen und Boni verändern, welche Leistungen besonders attraktiv sind, ohne den grundlegenden Aktions- und Aufbaufluss von Emberleaf umzubauen.",
+    "player_mindset": "Welche zusätzlichen Ziele passen zu meiner aktuellen Kartenkombination und meinem Ausbau, und wann lohnt es sich, dafür von meinem effizientesten Grundplan abzuweichen?",
+    "one_paragraph_summary": "Trophäen & Boni ist eine modulare Inhaltserweiterung, deren Wirkung vor allem in neuen Anreizen liegt: Zusätzliche Ziele und Belohnungen können bestimmte Entwicklungswege aufwerten und die Prioritäten einer Partie verschieben. Der Kern von Emberleaf bleibt das effiziente Nutzen mehrfunktionaler Karten, das Verarbeiten von Ressourcen und der räumlich sinnvolle Aufbau des eigenen Dorfes. Die Erweiterung erhöht eher die Vielfalt und den Optimierungsraum als die direkte Konfrontation. Ihre Bedeutung hängt davon ab, wie stark die jeweils verwendeten Trophäen und Boni die Entscheidungen gegenüber dem Grundspiel tatsächlich umlenken."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Emberleaf mit zusätzlichen Trophäen und Boni: Karten werden für unterschiedliche Aktionen eingesetzt, Ressourcen werden aufgebaut und verarbeitet, und das eigene Dorf wird räumlich entwickelt. Die neuen Inhalte setzen ergänzende Leistungsziele oder Belohnungsanreize, sodass man den eigenen Aufbau stärker darauf prüft, welche Nebenbedingungen sich effizient mitverfolgen lassen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Zusatzbelohnungen effizient einbinden",
+        "explanation": "Der Reiz liegt darin, neue Trophäen und Boni möglichst ohne grosse Effizienzverluste in den ohnehin geplanten Aufbau einzuflechten."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Neue Entwicklungsschwerpunkte",
+        "explanation": "Zusätzliche Ziele können beeinflussen, welche Kartenfunktionen, Ressourcenketten oder Ausbaurichtungen früh priorisiert werden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Situative Chancen erkennen",
+        "explanation": "Je nach verfügbarer Kombination aus Karten, Dorfstruktur und Zusatzbelohnungen muss man beurteilen, welche Ziele realistisch und lohnend bleiben."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Dorfaufbau mit Nebenbedingungen",
+        "explanation": "Soweit die neuen Anreize an den Ausbau anknüpfen, gewinnen Platzierung und räumliche Vorbereitung zusätzliche Bedeutung."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert vor allem Anreize und Zielsetzungen, nicht den grundlegenden Spielablauf.",
+      "Neue Belohnungen können vertraute Karten- und Ausbauentscheidungen anders gewichten.",
+      "Der zusätzliche Inhalt erhöht die Partienvielfalt, ohne ein eigenständiges Subsystem in den Vordergrund zu stellen.",
+      "Die Erweiterung richtet sich eher an Spieler, die mehr Zielvariation wünschen, als an solche, die eine deutlich interaktivere oder dramatischere Variante suchen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 6,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Erweiterung scheint die überwiegend indirekte Konkurrenz des Grundspiels beizubehalten. Andere beeinflussen die Verfügbarkeit und Attraktivität von Optionen, während der eigentliche Dorfaufbau weitgehend im eigenen Bereich stattfindet.",
+    "tension": "Spannung entsteht aus knappen Aktionen, dem Wettlauf um effiziente Entwicklung und der Frage, ob sich ein zusätzlicher Trophäen- oder Bonuspfad noch rechtzeitig auszahlt.",
+    "confrontation": "Die neuen Inhalte erzeugen voraussichtlich keine ausgeprägten Angriffe. Konkurrenz zeigt sich eher als Rennen, Opportunitätsdruck und indirekter Vergleich.",
+    "planning_vs_reacting": "Langfristige Planung bleibt wichtig, weil Kartenverwendung, Ressourcenketten und Dorfstruktur aufeinander abgestimmt werden müssen. Neue Ziele erhöhen zugleich den Bedarf, Prioritäten an die konkrete Partie anzupassen.",
+    "uncertainty_and_luck": "Unsicherheit entsteht vor allem durch variable Auslagen, verfügbare Karten oder Ziele und die Entscheidungen der Mitspieler. Zufall setzt Rahmenbedingungen, dominiert aber nicht die Qualität der eigenen Entscheidungen.",
+    "communication": "Verbaler Austausch ist für das Funktionieren der Erweiterung kaum erforderlich. Gespräche dienen eher der Begleitung der Partie als einem mechanischen Zweck.",
+    "downtime_and_parallel_play": "Vieles lässt sich im eigenen Bereich vorausplanen, doch fremde Entscheidungen können verfügbare Optionen verändern. Zusätzliche Zielprüfungen können Grübelphasen etwas verlängern.",
+    "humor": "Die Erweiterung ist nicht auf Komik ausgelegt; humorvolle Momente entstehen höchstens beiläufig aus der Gruppe.",
+    "emotional_intensity": "Das Erlebnis ist eher konzentriert und befriedigend als dramatisch. Emotionale Spitzen entstehen durch gelungene Kombinationen, knapp erreichte Ziele oder verpasste Belohnungen.",
+    "theme": "Trophäen und Boni passen als Anerkennung für Leistungen zum Aufbau einer Gemeinschaft. Ihre thematische Wirkung hängt jedoch davon ab, wie konkret die einzelnen Bedingungen mit den dargestellten Tätigkeiten verknüpft sind.",
+    "player_agency": "Die Ergebnisse werden überwiegend durch Priorisierung, Kartennutzung und Aufbauentscheidungen bestimmt. Die zusätzlichen Ziele erweitern den Entscheidungsraum, ohne die Kontrolle grundsätzlich zu schwächen.",
+    "mistakes_and_recovery": "Frühe Fehlpriorisierungen oder ein schlecht vorbereiteter Dorfaufbau können spätere Boni unzugänglich machen. Taktische Alternativen bleiben vorhanden, doch verlorene Effizienz lässt sich nicht immer vollständig aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "drafting_competition"
+    ],
+    "description": "Die Erweiterung verstärkt primär den Vergleich und das Rennen um effiziente Zielerfüllung. Man beobachtet, welche Belohnungen andere verfolgen und welche Optionen dadurch dringlicher werden, greift aber nur begrenzt direkt in deren Dorf ein.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "resource_management",
+      "spatial_reasoning",
+      "hand_management",
+      "action_efficiency",
+      "prioritization",
+      "timing"
+    ],
+    "description": "Die zusätzlichen Inhalte erweitern die bestehende Frage, wie Karten, Ressourcen und Dorfplätze möglichst effizient ineinandergreifen. Man muss entscheiden, ob eine Trophäe oder ein Bonus den Aufwand rechtfertigt, ob er mit dem eigenen Aufbau harmoniert und wann eine kurzfristig schwächere Aktion langfristig mehr Ertrag verspricht.",
+    "interesting_dilemmas": "Häufig steht die direkte Verbesserung der eigenen Engine gegen das Verfolgen einer Zusatzbedingung. Ein attraktiver Bonus kann einen Umweg rechtfertigen, bindet aber Aktionen und Raum, die andernfalls den Kernaufbau beschleunigen würden.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer sich früh auf unpassende Ziele festlegt oder räumliche und wirtschaftliche Voraussetzungen falsch einschätzt, kann mehrere Aktionen verlieren. Die Erweiterung macht solche Fehlbewertungen eher sichtbarer, ohne sie zwingend irreparabel zu machen.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die konkrete Kombination aus verfügbaren Karten, Trophäen und Boni verändert, welche Entwicklungswege effizient sind. Mitspieler können begehrte Optionen vorwegnehmen, während die eigene Planung dennoch auf weitgehend kontrollierbaren Entscheidungen beruht.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine Gemeinschaft tierischer Emberlings entwickelt und erweitert ihr Dorf; Trophäen und Boni würdigen besondere Leistungen oder Entwicklungsziele.",
+    "integration_level": "supported",
+    "description": "Die Zusatzbelohnungen passen nachvollziehbar zum Gedanken, für bestimmte Leistungen Anerkennung zu erhalten. Sie unterstützen das Thema, wirken aber in erster Linie als spielmechanische Ziel- und Effizienzanreize.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man prüft, welche Karten oder Belohnungen noch verfügbar sind, beobachtet die Entwicklungsrichtung der anderen und plant die nächsten Schritte im eigenen Dorf. Da sich Optionen ändern können, ist vollständiges Vorausplanen nicht immer möglich.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "regret",
+      "frustration",
+      "pride"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn eine zusätzliche Belohnung genau mit einer ohnehin effizienten Kartenfolge oder Dorfstruktur zusammenfällt. Verpasste Ziele erzeugen eher nüchternen Effizienzfrust als starke persönliche Konfrontation."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil der Erweiterung und hängt fast vollständig von den Mitspielern ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht indirekt, wenn mehrere Spieler ähnliche Optionen oder Belohnungen verfolgen. Die Erweiterung legt den Schwerpunkt nicht auf Angriffe, Zerstörung oder Take-that.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Erweiterung fügt sich voraussichtlich in den bestehenden Aktionsrhythmus ein und verlangt vor allem zusätzliche Bewertung statt separater Phasen. Der Ablauf bleibt methodisch, kann aber durch das Abwägen mehrerer Bonuspfade etwas langsamer werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Während fremder Züge kann man den eigenen Aufbau prüfen und Optionen vergleichen. Bei Spielern, die jede Trophäen- und Bonuskombination vollständig durchrechnen, können dennoch merkliche Denkpausen entstehen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die zusätzlichen Regeln dürften weniger ins Gewicht fallen als die Frage, wann ein Bonus den dafür nötigen Umweg wert ist. Meisterschaft zeigt sich im Erkennen von Synergien und im Vermeiden überambitionierter Nebenpläne.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn bewertet man, welche zusätzlichen Ziele mit den verfügbaren Karten und der geplanten Dorfstruktur vereinbar erscheinen.",
+    "midgame": "Die gewählten Schwerpunkte werden konkreter; nun zeigt sich, ob Trophäen und Boni organisch mit dem Aufbau zusammenpassen oder kostspielige Umwege verlangen.",
+    "endgame": "Gegen Ende werden verbleibende Aktionen auf das Abschliessen von Entwicklungsplänen und das Sichern erreichbarer Zusatzbelohnungen verdichtet.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Der Hauptbeitrag der Erweiterung liegt in zusätzlicher Inhalts- und Zielvariation. Unterschiedliche Kombinationen können andere Karten, Ressourcenwege und räumliche Prioritäten attraktiv machen, während das zugrunde liegende System vertraut bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr Ziel- und Bonusoptionen müssen gegeneinander bewertet werden",
+      "why_it_may_bother_some_players": "Wer alle langfristigen Auswirkungen vollständig berechnen möchte, kann durch die zusätzlichen Anreize länger für einzelne Entscheidungen benötigen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Zusätzliche Ziele konzentrieren sich überwiegend auf den eigenen Aufbau",
+      "why_it_may_bother_some_players": "Spieler, die von einer Erweiterung mehr direkte Eingriffe oder stärkere politische Dynamik erwarten, erhalten vor allem weitere Optimierungsaufgaben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Unpassende Zusatzpläne können mehrere Aktionen binden",
+      "why_it_may_bother_some_players": "Ein früh verfolgter Bonus kann sich später als ineffizient erweisen, wenn Voraussetzungen oder Synergien falsch eingeschätzt wurden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Begrenzte strukturelle Veränderung",
+      "why_it_may_bother_some_players": "Wer ein grundlegend neues Modul oder ein deutlich anderes Spielgefühl sucht, könnte die Erweiterung als zu inkrementell empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Emberleaf vor allem wegen seiner Kartenoptimierung und seines Dorfaufbaus mögen",
+      "gerne zusätzliche Ziele in einen bestehenden Effizienzplan integrieren",
+      "Freude daran haben, bekannte Systeme durch neue Anreize erneut zu erkunden",
+      "langfristige Planung mit situativer Anpassung verbinden möchten",
+      "mehr Partienvielfalt wünschen, ohne den Kernablauf stark zu verändern"
+    ],
+    "less_suitable_for_players_who": [
+      "von einer Erweiterung ein grundlegend neues Subsystem erwarten",
+      "direkte Konfrontation oder starke Eingriffe in fremde Spielbereiche suchen",
+      "zusätzliche Wertungs- und Bonusbedingungen als unnötige Denklast empfinden",
+      "möglichst wenige parallele Ziele verfolgen möchten",
+      "das Grundspiel bereits als zu solitär oder zu optimierungsorientiert empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "methodical",
+      "puzzle_like",
+      "high_agency",
+      "reactive",
+      "spatial",
+      "controlled",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "spatial_optimization_game",
+      "objective_driven_euro",
+      "tactical_resource_management",
+      "variable_goal_expansion"
+    ],
+    "primary_experience_family": "Zielorientierte Eurogame-Optimierung",
+    "secondary_experience_families": [
+      "Räumlicher Dorfaufbau",
+      "Mehrfunktionale Kartenplanung",
+      "Variable Zielerfüllung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Trophäen & Boni erweitert Emberleaf um zusätzliche Ziele und Belohnungsanreize. Der Kern bleibt das effiziente Einsetzen mehrfunktionaler Karten, das Verwalten und Verarbeiten von Ressourcen sowie der räumlich durchdachte Aufbau des eigenen Dorfes. Die neuen Inhalte verändern vor allem Prioritäten: Spieler prüfen, welche Trophäen oder Boni sich organisch in ihren Plan integrieren lassen und wann ein Umweg genügend Ertrag verspricht. Die Interaktion bleibt überwiegend indirekt und entsteht durch Konkurrenz um verfügbare Optionen sowie durch Rennen um effiziente Entwicklung. Planung ist wichtig, doch variable Auslagen und gegnerische Entscheidungen verlangen Anpassung. Die Erweiterung passt besonders zu Spielern, die am Grundspiel dessen Optimierungsrätsel mögen und mehr Zielvariation wünschen, weniger zu Gruppen, die neue direkte Konflikte oder ein grundlegend anderes System erwarten.",
+    "preference_match_signals": [
+      "mag strategische Optimierung",
+      "mag variable Ziele",
+      "mag räumlichen Aufbau",
+      "mag hohe Entscheidungskontrolle",
+      "mag taktische Anpassung",
+      "mag indirekte Konkurrenz",
+      "mag modulare Erweiterungsinhalte"
+    ],
+    "preference_mismatch_signals": [
+      "sucht direkte Konfrontation",
+      "mag keine zusätzlichen Wertungsbedingungen",
+      "möchte ein grundlegend neues Erweiterungssystem",
+      "mag keine Analyseparalyse",
+      "bevorzugt stark kommunikative Spiele",
+      "empfindet überwiegend eigenen Aufbau als zu solitär"
+    ],
+    "comparison_keywords": [
+      "objective_variability",
+      "bonus_optimization",
+      "resource_management",
+      "spatial_building",
+      "card_action_selection",
+      "indirect_competition",
+      "strategic_planning",
+      "tactical_adaptation",
+      "high_agency",
+      "euro_expansion"
+    ],
+    "embedding_text": "Emberleaf: Trophäen & Boni ist eine kleine Inhaltserweiterung, die das bestehende Dorfaufbau- und Kartenoptimierungsspiel durch zusätzliche Trophäen und Bonusanreize variiert. Spieler nutzen weiterhin mehrfunktionale Karten, entwickeln Ressourcenketten und ordnen ihren Dorfaufbau räumlich sinnvoll. Die Erweiterung stellt dabei zusätzliche Fragen: Welche Belohnung passt zur eigenen Ausgangslage, wie viel Aufwand rechtfertigt sie, und lässt sie sich nebenbei erreichen oder verlangt sie einen riskanten Umweg? Das Erlebnis bleibt analytisch, methodisch und überwiegend kontrolliert. Langfristige Planung ist wichtig, weil frühe Karten-, Ressourcen- und Platzierungsentscheidungen spätere Möglichkeiten vorbereiten; variable Angebote und die Entscheidungen der Mitspieler erfordern zugleich taktische Anpassung. Interaktion findet hauptsächlich indirekt über Konkurrenz um Optionen, Timing und Entwicklungsrennen statt. Direkte Angriffe, Verhandlungen und Take-that stehen nicht im Mittelpunkt, Kommunikation ist mechanisch kaum nötig. Spannung entsteht durch knappe Aktionen, konkurrierende Prioritäten und die Frage, ob ein Zusatzplan rechtzeitig aufgeht. Gelungene Synergien erzeugen Zufriedenheit und das Gefühl cleverer Effizienz, während falsch eingeschätzte Ziele mehrere Aktionen kosten können. Die Erweiterung erhöht vor allem Inhalts- und Strategievariation, verändert aber nicht grundsätzlich den Ablauf. Sie passt zu Spielern, die variable Ziele, räumliche Optimierung und hohe Eigenverantwortung mögen. Weniger passend ist sie für Gruppen, die stärkere Konfrontation, soziale Dynamik oder ein umfangreiches neues Subsystem erwarten."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Der genaue Inhalt und die konkreten Regeln der Trophäen und Boni konnten nicht zuverlässig verifiziert werden.",
+      "Die Bewertung stützt sich teilweise auf das bekannte Grundspielerlebnis von Emberleaf und auf den Titel beziehungsweise die Einordnung als Erweiterung.",
+      "Es ist unklar, ob einzelne Trophäen oder Boni exklusiv beansprucht werden und dadurch stärkere Renn- oder Blockiereffekte erzeugen.",
+      "Die Stärke der zusätzlichen Variabilität und der Analyseparalyse hängt von Anzahl, Auswahlverfahren und konkreter Wirkung der enthaltenen Module ab.",
+      "Skalen zu Interaktion, Dramaturgie und Wiederspielbarkeit beschreiben die voraussichtliche Wirkung im Zusammenspiel mit dem Grundspiel, nicht ein eigenständig spielbares Produkt."
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Targi – Die Erweiterung",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt das taktische Duell von Targi um Wasser als neue Ressource, Targia-Figuren mit zusätzlichen Aktionen, Sanddünenkarten und einen wandernden Räuber. Man setzt weiterhin Figuren am Rand eines Kartenrasters ein und nutzt deren Schnittpunkte, muss nun aber mehr Sonderaktionen, flexible Ausweichmöglichkeiten und die Bewegung des Räubers einkalkulieren. Das Grundgefühl bleibt konfrontativ und planungsorientiert, wird jedoch variabler, beweglicher und etwas weniger strikt.",
+    "core_hook": "Neue Aktionswege und eine zweite bewegliche Bedrohung lockern das enge Blockadeduell auf, ohne den Kampf um Randfelder und Schnittpunkte aufzugeben.",
+    "player_mindset": "Welche Kombination aus Randaktionen und Schnittpunkten bringt mir jetzt den grössten Vorteil, was kann mein Gegenüber blockieren, und wann lohnt es sich, Wasser oder eine flexible Sonderaktion für später zu bewahren?",
+    "one_paragraph_summary": "Targi – Die Erweiterung verbreitert den Entscheidungsraum des Grundspiels, statt dessen Kern zu ersetzen. Wasser eröffnet neue Kosten- und Tauschbeziehungen, Targia-Figuren bieten zusätzliche Aktionsmöglichkeiten, Sanddünen schaffen flexible Kartenoptionen und der wandernde Räuber erhöht den räumlichen Druck. Dadurch gibt es häufiger Alternativen, wenn der Gegner einen offensichtlichen Plan durchkreuzt, zugleich aber auch mehr Informationen und Sondermöglichkeiten abzuwägen. Das Ergebnis ist weiterhin ein hochinteraktives, weitgehend deterministisches Duell, das genaue Beobachtung, Timing und effiziente Ressourcenplanung belohnt, nun mit höherer Variabilität und etwas grösserem Risiko für längere Denkpausen."
+  },
+  "core_experience": {
+    "what_you_do": "Man platziert seine Targi auf freien Randkarten, bestimmt über die Kreuzungslinien zusätzliche Innenkarten und führt die daraus entstehenden Aktionen aus. Dabei sammelt und tauscht man Waren, Gold und nun auch Wasser, erwirbt Stammeskarten für die eigene Auslage und nutzt neue Sonderoptionen über Targia-Figuren und Sanddünen. Gleichzeitig beobachtet man die gegnerischen Prioritäten, blockiert wichtige Positionen und plant um die Bewegungen von Räuber und Stammesräuber herum.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Mehrschichtige Figurenplatzierung",
+        "explanation": "Jede Randposition bestimmt nicht nur eine Aktion, sondern auch mögliche Schnittpunkte im Zentrum. Die Erweiterung ergänzt weitere räumliche Zwänge und Ausweichwege, sodass Positionierung noch stärker als vernetztes Problem erscheint."
+      },
+      {
+        "type": "interaction",
+        "label": "Enges taktisches Duell",
+        "explanation": "Beide Seiten konkurrieren um dieselben Randfelder, Innenkarten und Ressourcenwege. Fast jede Platzierung verändert unmittelbar, welche Kombinationen dem Gegenüber noch offenstehen."
+      },
+      {
+        "type": "resource_management",
+        "label": "Erweiterte Ressourcenökonomie",
+        "explanation": "Wasser fügt eine weitere knappe Ressource und neue Umwandlungsmöglichkeiten hinzu. Dadurch entstehen zusätzliche Abwägungen zwischen kurzfristiger Aktionsstärke und dem Aufbau späterer Kaufoptionen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Flexible Reaktion auf Blockaden",
+        "explanation": "Targia- und Sanddünenoptionen bieten Alternativen zu den normalen Aktionswegen. Das reduziert Sackgassen, verlangt aber, den grösseren Werkzeugkasten situationsgerecht einzusetzen."
+      },
+      {
+        "type": "timing",
+        "label": "Timing unter wanderndem Druck",
+        "explanation": "Die Bewegungen der Räuber verändern verfügbare Felder und drohende Kosten. Gute Züge berücksichtigen daher nicht nur den aktuellen Ertrag, sondern auch die unmittelbar bevorstehende Brettlage."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung bewahrt das charakteristische System, bei dem Randplatzierungen zugleich zentrale Schnittpunktaktionen festlegen.",
+      "Targia-Figuren schaffen zusätzliche Aktionsmöglichkeiten und machen blockierte Pläne häufiger noch reparierbar.",
+      "Sanddünenkarten erweitern den Zugriff auf Karten und erhöhen die taktische Flexibilität ausserhalb des normalen Rasters.",
+      "Wasser ist nicht nur eine weitere Ware, sondern bindet neue Aktionen und Entscheidungen in die bestehende Ressourcenökonomie ein.",
+      "Der wandernde Räuber ergänzt den festen Umlauf des Stammesräubers um eine dynamischere räumliche Bedrohung.",
+      "Der grössere Optionsraum macht das Duell variabler, aber auch kognitiv anspruchsvoller als das Grundspiel."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gegenseitige Beeinflussung ist zentral: Randfelder werden exklusiv besetzt, Schnittpunkte verändert, begehrte Karten genommen und Ressourcenwege abgeschnitten. Die neuen Module bieten zwar Ausweichmöglichkeiten, beseitigen den Positionskampf aber nicht.",
+    "tension": "Spannung entsteht aus knappen Aktionsfenstern, sichtbaren gegnerischen Absichten und der Frage, ob man einen wertvollen Zug sofort sichern oder zunächst eine effizientere Kombination vorbereiten soll. Die Räuberbewegungen setzen zusätzliche zeitliche Grenzen.",
+    "confrontation": "Der Konflikt ist überwiegend strukturell statt destruktiv. Man greift selten einen aufgebauten Bereich direkt an, kann aber durch Platzierung und Kartenzug sehr gezielt Pläne vereiteln.",
+    "planning_vs_reacting": "Langfristige Planung betrifft die Stammesauslage, Ressourcenketten und Wertungsbedingungen. Da jede gegnerische Platzierung die verfügbaren Schnittpunkte verändert und neue Module situative Chancen eröffnen, bleibt häufige taktische Anpassung unverzichtbar.",
+    "uncertainty_and_luck": "Zufall entsteht vor allem durch die wechselnden Karten im Raster und in den zusätzlichen Auslagen. Weil viele Informationen offenliegen und mehrere Aktionswege verfügbar sind, prägen Entscheidungen das Ergebnis deutlich stärker als Kartenglück.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Das Duell lebt eher vom Lesen der gegnerischen Prioritäten, gelegentlichen Kommentaren zu Blockaden und der stillen Spannung sichtbarer Absichten.",
+    "downtime_and_parallel_play": "Während des gegnerischen Zuges muss man aufmerksam bleiben, weil jede Platzierung die eigene Geometrie verändert. Vorausplanung ist möglich, aber nur eingeschränkt parallel, und der erweiterte Optionsraum kann bei gründlichen Spielern zu längeren Denkpausen führen.",
+    "humor": "Das Spiel erzeugt kaum systematischen Humor. Gelegentliche Schadenfreude über eine gelungene Blockade hängt von der persönlichen Tischkultur ab.",
+    "emotional_intensity": "Gelungene Mehrfachaktionen und präzise Blockaden erzeugen Befriedigung und Triumph, während knapp verlorene Karten oder übersehene Schnittpunkte spürbaren Ärger auslösen können. Die Intensität bleibt kontrolliert und analytisch.",
+    "theme": "Handel, Wasserknappheit, Stammesausbau und Räuberbewegungen werden mechanisch nachvollziehbar abgebildet. Dennoch bleibt das Erlebnis primär ein abstraktes Positions- und Effizienzduell, nicht eine ausgeprägte Rollen- oder Erzählungssimulation.",
+    "player_agency": "Die offene Brettlage, die geringe Zufallsdominanz und die Vielzahl kombinierbarer Aktionen vermitteln hohe Kontrolle. Der Gegner kann Pläne stören, doch die Erweiterung stellt häufiger alternative Wege bereit.",
+    "mistakes_and_recovery": "Fehler bei Platzierung, Ressourcenplanung oder Kartentiming können mehrere Aktionen entwerten und einen dauerhaften Effizienzverlust verursachen. Neue flexible Optionen erleichtern kleinere Reparaturen, gleichen einen deutlichen Rückstand aber nicht zuverlässig aus."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht aus einem vollständig geteilten Aktionsraum. Eine Randfigur reserviert ein Feld, verändert mögliche Schnittpunkte und kann zugleich eine gegnerische Kombination verhindern. Auch offen ausliegende Karten, knappe Ressourcen und die zeitliche Entwicklung der Räuber werden gemeinsam umkämpft. Die Erweiterung macht das System flexibler, aber nicht solitärer.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden räumliche Platzierung, Ressourcenökonomie und zeitliche Prioritäten. Man bewertet nicht nur den unmittelbaren Ertrag eines Randfeldes, sondern auch die daraus entstehenden Schnittpunkte, gegnerische Antworten, spätere Kartenkäufe und die Nutzung der neuen Sonderaktionen.",
+    "interesting_dilemmas": "Häufig konkurrieren Sicherung und Effizienz: Nimmt man eine wichtige Position früh, bevor sie blockiert wird, oder wartet man auf eine stärkere Kombination? Gibt man Wasser für einen unmittelbaren Vorteil aus oder hält man es für spätere Optionen zurück? Nutzt man flexible Targia- oder Sanddünenaktionen zur Reparatur eines Plans oder spart man sie für einen noch wertvolleren Moment?",
+    "mistake_impact": "high",
+    "mistake_description": "Eine ungenaue erste Platzierung kann mehrere spätere Schnittpunkte schwächen. Ebenso können falsch gehaltene Ressourcen oder ein übersehener Räuberschritt dazu führen, dass eine geplante Stammeskarte nicht mehr rechtzeitig erreichbar ist.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Kartenfolge und die Entscheidungen des Gegenübers verhindern vollständige Vorausberechnung über die gesamte Partie. Innerhalb einer Runde ist jedoch vieles offen sichtbar, sodass Unsicherheit eher aus Konkurrenz und wechselnden Gelegenheiten als aus starken Zufallsschlägen entsteht.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Tuareg-Gemeinschaften handeln mit Waren und Wasser, erweitern ihren Stamm und bewegen sich unter dem Druck von Räubern durch die Wüste.",
+    "integration_level": "supported",
+    "description": "Wasserknappheit, Handel, Stammeskarten und Räuber ergeben ein stimmiges begriffliches und mechanisches Gefüge. Die neuen Elemente vertiefen diese Zusammenhänge, doch die zentralen Entscheidungen werden weiterhin vor allem als geometrische Platzierung und Ressourcenoptimierung erlebt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede gegnerische Platzierung, berechnet neu entstehende oder verlorene Schnittpunkte, prüft offene Karten und antizipiert die nächsten Räuberpositionen. Mentale Beteiligung bleibt hoch, auch wenn keine formalen Reaktionen ausserhalb des eigenen Zuges stattfinden.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "regret",
+      "triumph",
+      "relief"
+    ],
+    "description": "Das Spiel erzeugt vor allem die konzentrierte Spannung eines offenen taktischen Duells. Besonders befriedigend sind Züge, die mehrere wertvolle Aktionen verbinden oder einen gegnerischen Plan elegant einschränken. Umgekehrt können übersehene Blockaden und knapp verpasste Karten deutlich frustrieren."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens aus freundschaftlicher Schadenfreude über Blockaden oder aus Kommentaren zum gegenseitigen Durchkreuzen von Plänen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt wird über den gemeinsamen Aktionsraum ausgetragen. Man nimmt Positionen, Karten und wirtschaftliche Gelegenheiten weg, statt gegnerische Auslagen direkt zu zerstören. Die Erweiterung mildert manche Blockade durch alternative Aktionen, erhält aber den konfrontativen Kern.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die abwechselnde Figurenplatzierung erzeugt einen klaren, spannenden Rhythmus aus Aktion und unmittelbarer Antwort. Die anschliessende Auswertung kann flüssig verlaufen, verlangt mit den zusätzlichen Modulen aber mehr Prüfung von Reihenfolge, Kosten und Sonderoptionen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Wartezeiten bleiben begrenzt, weil die Züge abwechselnd erfolgen und gegnerische Entscheidungen relevant sind. Grübler können den Spielfluss dennoch bremsen: Mehr Aktionsquellen und Wechselwirkungen erhöhen die Zahl sinnvoller Varianten, die vor einer Platzierung verglichen werden können.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die zusätzlichen Regeln sind modular und bauen auf dem bekannten Grundsystem auf. Die eigentliche Herausforderung liegt weniger im Verstehen einzelner Effekte als darin, ihre Wechselwirkungen mit Schnittpunkten, Ressourcen und gegnerischen Plänen effizient zu beherrschen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Ressourcenwege, frühe Stammeskarten und die ersten Positionen der neuen Elemente bewertet. Die grössere Zahl möglicher Ansätze macht die Eröffnung variabler, ohne den unmittelbaren Kampf um gute Randfelder zu beseitigen.",
+    "midgame": "Im Mittelspiel greifen Stammesauslage, Wasserwirtschaft, Sonderaktionen und räumliche Blockaden ineinander. Hier ist die Flexibilität am höchsten, zugleich werden frühe wirtschaftliche Entscheidungen zunehmend sichtbar.",
+    "endgame": "Gegen Ende verschärfen sich Rennen um passende Stammeskarten, vollständige Reihen und letzte Wertungschancen. Räuberfortschritt und begrenzte verbleibende Aktionsfenster erhöhen den Zeitdruck, während Rückstände schwerer aufzuholen sind.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Neue Karten, Ressourcenbeziehungen, Targia-Aktionen, Sanddünen und der wandernde Räuber vergrössern die Zahl möglicher Brettlagen und Lösungswege deutlich. Die stärkste Variabilität entsteht aus der Kombination wechselnder Kartenauslagen mit den Platzierungsentscheidungen des Gegenübers; das Grundgefühl des engen Effizienzduells bleibt dabei konstant."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Deutlich vergrösserter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Zusätzliche Aktionsquellen, Ressourcen und räumliche Wechselwirkungen können dazu verleiten, vor jeder Platzierung viele Varianten vollständig durchzurechnen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Mehrstufige Folgen kleiner Platzierungsfehler",
+      "why_it_may_bother_some_players": "Ein übersehener Schnittpunkt oder ein falsch eingeschätzter Ressourcenbedarf kann nicht nur eine Aktion, sondern einen ganzen Karten- oder Wertungsplan schwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmechanismen",
+      "why_it_may_bother_some_players": "Wer bei Ressourcen und Stammesauslage zurückfällt, erhält zwar flexible Werkzeuge, aber keinen starken automatischen Ausgleich.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Ständiges gegenseitiges Blockieren",
+      "why_it_may_bother_some_players": "Auch ohne direkte Zerstörung kann es frustrierend sein, wenn ein sichtbarer Plan durch eine einzige gegnerische Platzierung an Effizienz verliert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche Module und Sonderaktionen",
+      "why_it_may_bother_some_players": "Wer die strenge Eleganz des Grundspiels bevorzugt, kann die neuen Aktionswege und Detailregeln als unnötige Verdichtung empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das enge Positionsduell des Grundspiels mögen und mehr taktische Ausweichmöglichkeiten wünschen",
+      "gerne jede gegnerische Platzierung beobachten und ihre eigenen Pläne sofort neu berechnen",
+      "räumliche Logik mit Ressourcenmanagement und Kartenkombinationen verbinden möchten",
+      "weitgehend offene, entscheidungsgetriebene Spiele mit geringem Zufallseinfluss bevorzugen",
+      "Freude an effizienten Mehrfachaktionen und langfristig aufgebauten Wertungsstrukturen haben",
+      "komplexere Erweiterungen mögen, die den Kern eines Spiels erhalten statt ihn zu ersetzen"
+    ],
+    "less_suitable_for_players_who": [
+      "das Grundspiel gerade wegen seiner strengeren Reduktion und geringeren Zahl an Sonderoptionen bevorzugen",
+      "gegenseitiges Blockieren als unangenehm oder unfair empfinden",
+      "bei vielen offen sichtbaren Möglichkeiten leicht in lange Berechnungen geraten",
+      "starke Aufholmechanismen oder häufige dramatische Zufallswendungen erwarten",
+      "ein kommunikatives, erzählerisches oder humorvolles Spielerlebnis suchen",
+      "eine Erweiterung unabhängig vom Grundspiel nutzen möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "methodical",
+      "spatial",
+      "high_agency",
+      "controlled",
+      "optimization_heavy",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "high_interaction_euro",
+      "tactical_resource_management",
+      "blocking_driven_optimization",
+      "open_information_duel"
+    ],
+    "primary_experience_family": "Hochinteraktives räumliches Euro-Duell",
+    "secondary_experience_families": [
+      "Taktisches Ressourcenmanagement",
+      "Aktionsauswahl mit Blockadedruck",
+      "Offenes Optimierungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Targi – Die Erweiterung ergänzt das räumliche Aktionsauswahl-Duell des Grundspiels um Wasser, Targia-Figuren, Sanddünenkarten und einen wandernden Räuber. Weiterhin setzt man Figuren auf Randfelder, erzeugt dadurch Schnittpunkte im Zentrum und verbindet deren Aktionen zu Ressourcen- und Kartenketten. Der Kern bleibt sehr interaktiv: Jede Platzierung kann gegnerische Felder, Karten oder Kombinationen blockieren. Die neuen Module schaffen mehr taktische Ausweichwege und erhöhen die Variabilität, machen die Entscheidungen aber auch verzweigter. Zufall beeinflusst vor allem die Kartenauslage; offene Informationen und präzise Planung sorgen für hohe Kontrolle. Das Spielgefühl ist konzentriert, konfrontativ und methodisch, mit begrenzten Aufholmöglichkeiten. Besonders passend ist die Erweiterung für Spieler, die das Grundsystem mögen, mehr Flexibilität suchen und Freude daran haben, räumliche Planung ständig an gegnerische Züge anzupassen.",
+    "preference_match_signals": [
+      "mag sehr direkte indirekte Spielerinteraktion",
+      "mag räumliche Planung und Blockaden",
+      "mag taktische Anpassung bei hoher Kontrolle",
+      "mag Ressourcenoptimierung und Kartenkombinationen",
+      "mag offene Informationen",
+      "mag anspruchsvolle Duelle",
+      "mag variable Erweiterungsmodule"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine konfrontativen Blockaden",
+      "möchte einen kleinen und reduzierten Entscheidungsraum",
+      "mag keine hohe Bestrafung von Planungsfehlern",
+      "erwartet starke Aufholmechanismen",
+      "sucht viel Kommunikation oder emergente Geschichten",
+      "mag keine analyseanfälligen Spiele"
+    ],
+    "comparison_keywords": [
+      "spatial_duel",
+      "high_interaction",
+      "blocking",
+      "resource_management",
+      "open_information",
+      "tactical_adaptation",
+      "long_term_planning",
+      "high_agency",
+      "low_luck",
+      "analysis_paralysis",
+      "water_resource",
+      "modular_expansion",
+      "positional_pressure"
+    ],
+    "embedding_text": "Targi – Die Erweiterung vertieft das offene, räumliche Duell des Grundspiels. Die Spieler setzen weiterhin Figuren auf Randkarten eines Rasters und bestimmen über deren Kreuzungslinien zusätzliche Aktionen im Zentrum. Sie sammeln und tauschen Ressourcen, erwerben Stammeskarten und bauen eine wertende Auslage auf. Wasser erweitert die Ökonomie, Targia-Figuren eröffnen zusätzliche Aktionen, Sanddünenkarten schaffen flexible Kartenoptionen und ein wandernder Räuber erhöht den räumlichen sowie zeitlichen Druck. Der zentrale Reiz bleibt die enge gegenseitige Beeinflussung: Jede Randplatzierung reserviert eine Aktion, verändert Schnittpunkte und kann einen sichtbaren gegnerischen Plan blockieren. Die Erweiterung bietet mehr Ausweichwege als das Grundspiel, ohne dessen konfrontativen Kern aufzulösen. Langfristige Planung von Ressourcen und Stammeskarten verbindet sich mit ständiger taktischer Reaktion auf gegnerische Züge, Kartenauslagen und Räuberpositionen. Zufall erzeugt hauptsächlich wechselnde Gelegenheiten; offene Informationen und viele steuerbare Optionen vermitteln hohe Kontrolle. Die Atmosphäre ist konzentriert, analytisch und angespannt, Kommunikation spielt kaum eine Rolle. Gelungene Mehrfachaktionen erzeugen Befriedigung, während übersehene Schnittpunkte oder knapp verlorene Karten frustrieren können. Der grössere Optionsraum erhöht Variabilität und strategische Vielfalt, aber auch Analyseparalyse. Fehler können langfristig nachwirken, und starke Aufholmechanismen fehlen. Passend ist die Erweiterung für Spieler, die räumliche Blockaden, Ressourcenoptimierung, geringe Zufallsdominanz und ein anspruchsvolles, reaktives Duell mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Komplexitätssteigerung und Analyseparalyse hängen stark davon ab, wie vertraut beide Seiten mit dem Grundspiel und den Erweiterungsmodulen sind.",
+      "Die genaue Stärke einzelner Module kann je nach verwendeter Regelvariante und Kombination der Erweiterungselemente unterschiedlich wahrgenommen werden."
+    ]
+  }
+}

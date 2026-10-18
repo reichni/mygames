@@ -1,0 +1,148 @@
+{
+  "id": 148931,
+  "name": "Coup - Reformation",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2013,
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "recommendedPlayersRaw": "4-8",
+  "bestPlayersRaw": "6",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.6,
+  "rating": 7.25,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 9,
+    "planning": 4,
+    "tactical_adaptation": 9,
+    "uncertainty": 9,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 7,
+    "emotional_intensity": 9,
+    "thematic_integration": 6,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag soziales Bluffen",
+    "mag direkte Spielerinteraktion",
+    "mag wechselnde Bündnisse",
+    "mag politische Positionierung",
+    "mag taktische Anpassung",
+    "mag psychologisches Lesen",
+    "mag hohe emotionale Spannung",
+    "mag lebhaftes Tischgespräch"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "mag keine frühe Eliminierung",
+    "mag keine harten Fehlerfolgen",
+    "mag keine gruppenabhängigen Spiele",
+    "mag kein Bluffen oder Lügen",
+    "mag kein Kingmaking",
+    "bevorzugt langfristig planbare Strategien"
+  ],
+  "comparison_keywords": [
+    "social_bluffing",
+    "high_interaction",
+    "political",
+    "shifting_loyalties",
+    "hidden_information",
+    "direct_conflict",
+    "player_elimination",
+    "table_talk",
+    "psychological_reading",
+    "tactical",
+    "unforgiving",
+    "alliances"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Coup um wechselnde Loyalitäten, eine gemeinsame Schatzkammer und den Inquisitor als alternative Rolle. Man blufft weiterhin über verdeckte Einflüsse, fordert Behauptungen heraus und versucht, die Konkurrenz auszuschalten, muss Angriffe nun aber zusätzlich an Fraktionsgrenzen und mögliche Seitenwechsel anpassen. Das Ergebnis ist politischer, gruppenabhängiger und unberechenbarer als das Grundspiel.",
+    "core_hook": "Wechselbare Fraktionszugehörigkeiten bestimmen, wen man angreifen darf, und machen aus dem direkten Bluffduell ein bewegliches Geflecht aus Zweckgemeinschaften.",
+    "player_mindset": "Wer gehört gerade zu welcher Fraktion, welche Rollenbehauptung ist glaubwürdig, und lohnt sich ein Angriff, eine Herausforderung oder ein taktischer Seitenwechsel?"
+  },
+  "compact_summary": "Coup: Reformation erweitert Coup um offene Loyalitätsfraktionen, Konversionen, eine gemeinsame Schatzkammer und den Inquisitor. Man behauptet weiterhin verdeckte Rollen, führt deren Aktionen aus, blockiert und fordert mutmaßliche Lügen heraus; verlorene Auseinandersetzungen kosten dauerhaft Einfluss. Fraktionen begrenzen feindliche Aktionen auf das jeweils andere Lager, können aber gegen Bezahlung gewechselt oder bei anderen verändert werden. Dadurch entstehen instabile Zweckgemeinschaften, politische Schutzräume und neue Möglichkeiten, Ziele zu isolieren. Das Spiel ist extrem interaktiv, konfrontativ und taktisch, mit hoher Unsicherheit durch Bluff und Menschenkenntnis, aber nur mäßigem Zufallseinfluss. Es passt zu Gruppen, die lebhaft diskutieren, direkte Angriffe vertragen und opportunistische Bündnisse mögen. Harte Fehler, frühe Eliminierung, Kingmaking und starke Gruppenabhängigkeit können abschrecken.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne bluffen und fremde Rollenbehauptungen aktiv anzweifeln",
+      "direkte Konfrontation und dauerhafte Konsequenzen einzelner Entscheidungen mögen",
+      "wechselnde Bündnisse und opportunistische politische Positionierung reizvoll finden",
+      "auch außerhalb des eigenen Zuges aufmerksam beobachten und reagieren möchten",
+      "Freude an psychologischem Lesen, Drohungen und lebhaftem Tischgespräch haben",
+      "kurze taktische Entscheidungen mit hoher emotionaler Tragweite mögen",
+      "akzeptieren, dass soziale Dynamik wichtiger als vollständige Berechenbarkeit ist"
+    ],
+    "less_suitable_for_players_who": [
+      "Lügen, Anschuldigungen oder persönliche Zielwahl unangenehm finden",
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "frühe Eliminierung und harte Fehlerbestrafung vermeiden wollen",
+      "politische Bündnisse, Kingmaking oder gemeinsames Vorgehen gegen Führende ablehnen",
+      "ein weitgehend gruppenunabhängiges Spielerlebnis bevorzugen",
+      "verdeckte Information und psychologische Unsicherheit als unfair empfinden",
+      "Coup vor allem wegen seiner besonders reduzierten Struktur mögen und keine zusätzliche politische Ebene wünschen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Angriffe und persönliche Zielwahl",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Einfluss wird gezielt vernichtet, und Fraktionspolitik kann einzelne Personen sichtbar zum bevorzugten Ziel machen."
+    },
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen und Lügen als Kernkompetenz",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer ungern täuscht, Anschuldigungen ausspricht oder Körpersprache interpretiert, kann einen wesentlichen Teil des Entscheidungsspielraums als unangenehm empfinden."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächskultur und Risikobereitschaft",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Schweigsame, sehr vorsichtige oder persönlich nachtragende Gruppen können die politische Dynamik abschwächen oder Konflikte unangenehm werden lassen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Hoher Preis falscher Herausforderungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine einzige Fehleinschätzung kann dauerhaft Einfluss kosten und die eigene Ausschaltung unmittelbar vorbereiten."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Einfluss auf den Ausgang trotz schwacher eigener Position",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Angriffe, Herausforderungen und Konversionen können entscheiden, welcher Rivale den Endkampf erreicht, auch wenn die handelnde Person selbst kaum noch gewinnen kann."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Politische Konzentration auf erkennbare Bedrohungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine starke Geld- oder Einflussposition kann offene Koalitionen und wiederholte Angriffe auslösen."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Endgültige frühe Ausschaltung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer früh beide Einflüsse verliert, nimmt am restlichen Spiel nicht mehr aktiv teil."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Fraktionswirkung hängt von der konkreten Runde ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ungleich verteilte Loyalitäten und opportunistische Konversionen können Schutz und Zielauswahl zeitweise asymmetrisch wirken lassen; dies ist Teil der politischen Dynamik, fühlt sich aber nicht immer fair an."
+    }
+  ]
+}

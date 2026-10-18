@@ -1,0 +1,360 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Brass: Birmingham",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man baut im industriellen Birmingham ein Netzwerk aus Kanälen und Eisenbahnen, errichtet Betriebe und verkauft deren Erzeugnisse über erreichbare Märkte. Der zentrale Reiz liegt in einem eng verflochtenen Wirtschaftssystem, in dem fremde Infrastruktur und Ressourcen oft nützlich sind, zugleich aber Chancen wegnehmen können. Die Partie wirkt strategisch, angespannt und opportunistisch, mit viel indirekter, aber ständig spürbarer Interaktion.",
+    "core_hook": "Das gemeinsame Wirtschaftsnetz macht gegnerische Kohle, Eisen und Verkehrswege zugleich zu willkommenen Hilfsmitteln und umkämpften Gelegenheiten.",
+    "player_mindset": "Welche langfristige Entwicklung lohnt sich, welche Gelegenheit muss ich sofort nutzen, und wie kann ich von den Investitionen der anderen profitieren, ohne ihnen den entscheidenden Vorteil zu überlassen?",
+    "one_paragraph_summary": "Brass: Birmingham ist ein interaktives Wirtschaftsspiel über Netzwerkbau, Industrieentwicklung und Timing. Karten begrenzen, wo oder was man bauen kann, während Kredite, Einkommen und knappe Aktionen zu harter Priorisierung zwingen. Kohle, Eisen und Verkehrsverbindungen bilden eine gemeinsame wirtschaftliche Landschaft: Man nutzt häufig gegnerische Ressourcen oder Infrastruktur und kann deren Betriebe dadurch sogar aufwerten. Langfristige Planung ist wichtig, doch Marktveränderungen, fremde Züge und die Zäsur zwischen Kanal- und Eisenbahnära verlangen laufende Anpassung. Zufall beeinflusst vor allem die Kartenhand, während Erfolg überwiegend aus effizienter Planung, gutem Timing und genauer Beobachtung der Mitspieler entsteht."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Karten, um Industrien oder Verkehrsverbindungen zu bauen, entwickelt schwächere Industrien aus dem eigenen Tableau, nimmt Kredite auf und verkauft Waren über ein gemeinsames Netzwerk. Dabei plant man über zwei Epochen hinweg, verwaltet Geld und Einkommen und entscheidet fortlaufend, ob man die eigene Position ausbaut oder eine durch andere Spieler entstandene Gelegenheit nutzt.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Epochenübergreifende Industrieplanung",
+        "explanation": "Investitionen müssen nicht nur kurzfristig Einkommen erzeugen, sondern auch den Übergang von der Kanal- zur Eisenbahnära und die Schlusswertung vorbereiten."
+      },
+      {
+        "type": "interaction",
+        "label": "Gemeinsam genutzte Wirtschaft",
+        "explanation": "Netzwerke und Ressourcen gehören einzelnen Spielern, werden aber von allen genutzt; dadurch verändert fast jeder Bauzug die Optionen und Anreize der gesamten Runde."
+      },
+      {
+        "type": "timing",
+        "label": "Timing knapper Gelegenheiten",
+        "explanation": "Märkte, Verbindungen, Ressourcen und lukrative Bauplätze können sich schnell verändern, sodass die Reihenfolge guter Aktionen oft ebenso wichtig ist wie der Plan selbst."
+      },
+      {
+        "type": "resource_management",
+        "label": "Finanzielle und logistische Effizienz",
+        "explanation": "Geld, Einkommen, Karten, Ressourcen und Aktionen greifen eng ineinander; Kredite sind ein normales Werkzeug, aber ihr Zeitpunkt und ihre Folgekosten müssen sorgfältig abgewogen werden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Opportunistische Anpassung",
+        "explanation": "Fremde Züge können plötzlich billige Ressourcen, neue Reichweite oder Absatzmöglichkeiten schaffen und verlangen häufig eine Neubewertung der eigenen Prioritäten."
+      }
+    ],
+    "distinctive_traits": [
+      "Gegnerische Kohle- und Eisenbetriebe können bewusst genutzt und dadurch für deren Besitzer aufgewertet werden, sodass Konkurrenz und gegenseitiger Nutzen untrennbar verbunden sind.",
+      "Die Kanalära ist zugleich eigenständiger Wettbewerb und Vorbereitung: Viele frühe Betriebe verschwinden, während entwickelte Technologien und bestimmte Industrien in die Eisenbahnära hineinwirken.",
+      "Die Zugreihenfolge richtet sich nach den Ausgaben der vorherigen Runde, wodurch teure Züge häufig mit einer späteren Position bezahlt werden.",
+      "Bier ist eine flexible, aber knappe Voraussetzung für Verkäufe und kann lokal oder über das Netzwerk verfügbar sein, was Brauereien zu strategischen Scharnieren macht.",
+      "Karten beschränken Bauorte oder Industriezweige, lassen sich aber durch Netzwerkentwicklung und flexible Aktionen so steuern, dass die Hand eher ein Planungsrahmen als bloßer Zufall ist."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Interaktion entsteht vor allem durch gemeinsam nutzbare Ressourcen und Verkehrsnetze, Konkurrenz um Bauplätze, Märkte und Bier sowie die wechselnde Zugreihenfolge. Man greift selten direkt an, beeinflusst aber ständig Kosten, Reichweite und Timing der anderen.",
+    "tension": "Knappe Aktionen, begrenztes Geld, verschwindende Marktchancen und die Gefahr, dass ein Mitspieler den benötigten Bauplatz oder das letzte Bier nutzt, erzeugen anhaltenden Druck.",
+    "confrontation": "Die Gegnerschaft ist wirtschaftlich und positional statt destruktiv. Blockieren und Wegnehmen von Gelegenheiten sind wichtig, doch fremde Investitionen können zugleich nützlich sein.",
+    "planning_vs_reacting": "Langfristige Industrieentwicklung und Netzplanung sind zentral, aber starre Pläne scheitern leicht an Kartenhand, Zugreihenfolge und gegnerischen Aktionen. Starkes Spiel verbindet einen epochenübergreifenden Plan mit opportunistischen Kurswechseln.",
+    "uncertainty_and_luck": "Die Kartenhand und die Aktionen der Mitspieler schaffen Unsicherheit. Kartenzufall kann unbequem sein, wird jedoch durch zwei Kartentypen, Netzwerkbau, Entwicklung und planbare Nachziehzyklen deutlich abgefedert; Entscheidungen dominieren das Ergebnis.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Absprachen oder Hinweise auf gegenseitigen Nutzen können vorkommen, doch die wesentliche Interaktion wird über den Spielplan und die wirtschaftlichen Anreize vermittelt.",
+    "downtime_and_parallel_play": "Vorausplanung ist möglich, aber fremde Züge verändern häufig Ressourcen, Netzreichweite und attraktive Aktionen. Dadurch bleibt Beobachtung wichtig; zugleich können komplexe Aktionsketten einzelner Spieler spürbare Denkpausen erzeugen.",
+    "humor": "Das Spiel erzeugt kaum systematischen Humor und fördert eine überwiegend konzentrierte, ernste Atmosphäre.",
+    "emotional_intensity": "Gelungene Verkäufe, effiziente Kettenzüge und knapp erreichte Verbindungen sind befriedigend; blockierte Pläne oder ein verpasstes Zeitfenster können deutlich frustrieren. Die Intensität bleibt meist kontrolliert statt theatralisch.",
+    "theme": "Netzwerke, lokale Ressourcen, Kredite, technologische Entwicklung und wechselnde Transportepochen bilden industrielle Zusammenhänge nachvollziehbar ab. Die Darstellung bleibt jedoch stark abstrahiert und auf wirtschaftliche Optimierung konzentriert.",
+    "player_agency": "Trotz Kartenhand und gegnerischer Eingriffe bestehen meist mehrere wirksame Handlungswege. Gute Planung, Timing und Anpassung haben großen Einfluss auf das Ergebnis.",
+    "mistakes_and_recovery": "Fehlinvestitionen, schlechte Entwicklung oder verpasste Verkäufe können über lange Zeit nachwirken. Kredite und opportunistische Nutzung fremder Infrastruktur bieten begrenzte Erholung, doch große Effizienzverluste sind schwer vollständig aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "shared_incentives"
+    ],
+    "description": "Die Spieler bauen in derselben Wirtschaftslandschaft. Wer fremde Kohle oder fremdes Eisen verbraucht, hilft dem Besitzer beim Aufwerten, erhält aber selbst oft die günstigste Ressource. Verkehrswege können mitgenutzt werden, während Bauplätze, Märkte und Bier umkämpft bleiben. Diese Mischung aus Konkurrenz und unbeabsichtigter Kooperation verlangt ständige Beobachtung, ohne dass Verhandlungen oder direkte Angriffe den Kern bilden.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "resource_management",
+      "timing",
+      "logistics",
+      "action_efficiency",
+      "tempo_management",
+      "hand_management",
+      "prioritization",
+      "opportunism"
+    ],
+    "description": "Jede Runde verlangt die Abstimmung von Kartenhand, Geld, Netzwerkreichweite, Ressourcenlage und Industrieentwicklung. Man entscheidet nicht nur, was langfristig wertvoll ist, sondern auch, welche Gelegenheit vor dem nächsten gegnerischen Zug verschwinden könnte.",
+    "interesting_dilemmas": "Typische Dilemmata sind, ob man früh Einkommen oder spätere Siegpunkte priorisiert, eine gegnerische Ressource aufwertet, um selbst effizient zu bauen, Geld für einen starken Zug ausgibt und dadurch die nächste Zugreihenfolge verschlechtert oder eine geplante Aktion vorzieht, weil Markt, Bier oder Bauplatz knapp werden.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlecht platzierte Industrien, unpassende Technologieentwicklung und ineffiziente Aktionsfolgen können Kapital und mehrere Züge binden. Besonders problematisch sind Betriebe, die nicht rechtzeitig aufgewertet werden, oder eine Eisenbahnstruktur mit schwacher Verbindung zu wertvollen Standorten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die eigene Kartenhand begrenzt Bauoptionen, während Mitspieler Ressourcen verbrauchen, Verbindungen schaffen, Märkte bedienen und die Reihenfolge künftiger Züge beeinflussen. Die Unsicherheit ist überwiegend strukturell und interaktiv; sie verändert die Effizienz von Plänen, ohne das Spiel in starke Zufallsschwankungen zu treiben.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Industrialisierung der Region Birmingham mit Kohle, Eisen, Manufakturen, Töpfereien, Baumwolle, Brauereien sowie Kanal- und Eisenbahnnetzen.",
+    "integration_level": "supported",
+    "description": "Die Mechanismen vermitteln eine vernetzte Industriewirtschaft: Rohstoffe werden lokal oder über Verkehrswege bezogen, Kredite finanzieren Expansion, technologische Entwicklung ersetzt veraltete Betriebe und der Wechsel von Kanälen zu Eisenbahnen strukturiert die Partie. Die wirtschaftlichen Beziehungen wirken thematisch plausibel, bleiben aber als präzises Optimierungssystem abstrahiert.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Ressourcen verbraucht werden, welche Betriebe aufgewertet werden, wo neue Netzanschlüsse entstehen und ob Bier, Märkte oder Bauplätze verschwinden. Vorausplanung ist sinnvoll, muss aber nach relevanten gegnerischen Zügen oft angepasst werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "triumph",
+      "rivalry",
+      "accomplishment"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Spannung und die Befriedigung, mehrere wirtschaftliche Abhängigkeiten in einer effizienten Aktionsfolge zusammenzuführen. Emotionale Spitzen entstehen, wenn eine knappe Ressource oder Verbindung gerade noch verfügbar ist, ein Gegner einen Plan unbeabsichtigt ermöglicht oder eine langfristige Investition nicht rechtzeitig trägt."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [],
+    "description": "Humor ist kein vorgesehener Bestandteil des Spielerlebnisses; gelegentliche Tischkomik entsteht fast ausschließlich aus der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich im Wettlauf um Standorte, Ressourcen, Bier, Märkte und wertvolle Netzverbindungen. Die Spieler zerstören einander nichts, können aber Pläne verteuern oder Zeitfenster schließen. Weil die Nutzung gegnerischer Infrastruktur häufig beiden Seiten nützt, ist der Konflikt ambivalent statt rein feindselig.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in klaren Aktionspaaren und gewinnt mit wachsendem Netzwerk an Tempo und Komplexität. Der Epochenwechsel setzt einen deutlichen Schnitt: Kanäle und niedrigstufige Industrien verschwinden, danach werden Eisenbahnbau, Bierlogistik und Schlusswertung zunehmend dominant.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da ein Zug meist aus zwei Aktionen besteht, kann er bei erfahrenen Spielern zügig verlaufen. Die hohe Verflechtung erschwert jedoch vollständige Vorausplanung, und gründliche Spieler können vor komplexen Bau-, Verkaufs- oder Eisenbahnzügen längere Denkpausen verursachen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Aktionsstruktur ist überschaubar, doch die Beherrschung der Netzwerkregeln, Ressourcenlogistik, Kartenökonomie, Epochenplanung und Wertungsanreize verlangt viel Erfahrung. Die strategische Tiefe liegt stärker in den Wechselwirkungen als in einer großen Zahl verschiedener Aktionen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Kanalära beginnt mit knappen Mitteln und dem Aufbau erster Industrien, Einkommen und Verbindungen. Frühe Entscheidungen bestimmen, welche Technologien übersprungen werden und welche Positionen in die zweite Epoche hineinreichen.",
+    "midgame": "Der Epochenwechsel räumt einen Teil des Plans ab und eröffnet eine dichtere Eisenbahnwirtschaft. Netzwerke verbinden sich stärker, Ressourcen zirkulieren schneller und die gegenseitige Abhängigkeit nimmt zu.",
+    "endgame": "Im letzten Abschnitt werden hochstufige Industrien aufgewertet, wertvolle Eisenbahnverbindungen verdichtet und verbleibende Bier- oder Marktfenster umkämpft. Die Schlusswertung belohnt sowohl aufgewertete Betriebe als auch gut angeschlossene Verbindungen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Der Spielplan und die grundlegenden Systeme bleiben konstant, doch Kartenverteilung, Marktentwicklung, Zugreihenfolge und vor allem die gegenseitig geschaffene Infrastruktur erzeugen stark unterschiedliche wirtschaftliche Landschaften. Verschiedene Industrieschwerpunkte sind möglich, müssen aber an Karten, Konkurrenz und Absatzchancen angepasst werden."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Stark verzweigter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Viele Aktionen verändern Geld, Einkommen, Kartenhand, Netzwerk, Ressourcen und künftige Zugreihenfolge zugleich; gründliche Spieler können dadurch lange rechnen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Fehlentscheidungen",
+      "why_it_may_bother_some_players": "Unpassende Entwicklung, schlecht erreichbare Betriebe oder ineffiziente Kredite können mehrere spätere Züge schwächen und sind nur begrenzt zu korrigieren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmechanismen",
+      "why_it_may_bother_some_players": "Wer bei Einkommen, Technologie und Position deutlich zurückfällt, erhält keine starke systemische Hilfe und muss auf gegnerisch geschaffene Chancen hoffen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Unintuitive Detailregeln der Ressourcen- und Netzwerklogistik",
+      "why_it_may_bother_some_players": "Unterschiede zwischen Kohle, Eisen und Bier sowie die Bedingungen für Netzwerkzugang und Verkauf sind thematisch begründbar, werden aber anfangs leicht verwechselt.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Zurückhaltende frühe Entwicklung",
+      "why_it_may_bother_some_players": "Die Kanalära kann im Vergleich zur dichten Eisenbahnära vorsichtig und vorbereitend wirken, besonders bevor die wirtschaftlichen Wechselwirkungen vertraut sind.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erfahrungsunterschiede wirken sich stark aus",
+      "why_it_may_bother_some_players": "Kenntnis der Industrieplättchen, Epochenübergänge und typischen Wertungshebel verschafft erfahrenen Spielern einen erheblichen Vorteil.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Wirtschaftsplanung mit häufigen taktischen Anpassungen verbinden",
+      "Freude an indirekter, aber ständig relevanter Spielerinteraktion haben",
+      "gemeinsam genutzte Infrastruktur und ambivalente gegenseitige Vorteile interessant finden",
+      "knappe Aktionen, Kredite und Ressourcen auf hohe Effizienz optimieren möchten",
+      "während fremder Züge aufmerksam beobachten, wie sich ihre Optionen verändern",
+      "anspruchsvolle Spiele mögen, deren Tiefe aus vernetzten Systemen statt aus Zufall entsteht"
+    ],
+    "less_suitable_for_players_who": [
+      "einen langfristigen Plan möglichst ohne Eingriffe anderer ausführen möchten",
+      "frühe Fehler leicht korrigieren oder durch starke Aufholmechanismen ausgleichen wollen",
+      "lange Denkpausen bei komplexen Zügen stark stören",
+      "eine stark erzählerische oder emotional immersive Wirtschaftssimulation erwarten",
+      "indirekte Konkurrenz als zu wenig konfrontativ oder schwer lesbar empfinden",
+      "Karteneinschränkungen trotz geringer Ergebnisvarianz grundsätzlich ablehnen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "opportunistic",
+      "methodical",
+      "optimization_heavy",
+      "high_agency",
+      "unforgiving",
+      "reactive",
+      "serious",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "network_economic_game",
+      "shared_infrastructure_game",
+      "strategic_optimization_game",
+      "opportunistic_resource_competition"
+    ],
+    "primary_experience_family": "Interaktives strategisches Wirtschaftsspiel",
+    "secondary_experience_families": [
+      "Netzwerkaufbau",
+      "Ressourcenlogistik",
+      "Industrieentwicklung",
+      "Aktionsoptimierung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Brass: Birmingham ist ein strategisches Wirtschaftsspiel, in dem man Industrien und Verkehrsnetze errichtet, Kredite nutzt, Technologien entwickelt und Waren über erreichbare Märkte verkauft. Sein Kernreiz liegt in der gemeinsam genutzten Wirtschaftslandschaft: Gegnerische Kohle, Eisen und Verbindungen können den eigenen Zug ermöglichen, während ihre Nutzung zugleich dem Besitzer hilft. Dadurch ist das Spiel hoch interaktiv, obwohl direkte Angriffe fehlen. Langfristige Planung über Kanal- und Eisenbahnära ist entscheidend, muss aber ständig an Kartenhand, Zugreihenfolge, knappe Ressourcen und gegnerische Aktionen angepasst werden. Zufall schafft vor allem taktische Einschränkungen; Entscheidungen bestimmen den Verlauf deutlich stärker. Das Spiel passt zu Spielern, die anspruchsvolle Optimierung, indirekten Wettbewerb, genaue Gegnerbeobachtung und harte Konsequenzen mögen. Lange Denkphasen, Erfahrungsunterschiede und begrenzte Aufholmöglichkeiten können stören.",
+    "preference_match_signals": [
+      "mag strategische Wirtschaftsplanung",
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag gemeinsam genutzte Infrastruktur",
+      "mag Ressourcenlogistik und Aktionsoptimierung",
+      "mag hohe Entscheidungsfreiheit",
+      "mag geringe Zufallsdominanz"
+    ],
+    "preference_mismatch_signals": [
+      "möchte wenig Analyseparalyse",
+      "mag keine langfristig harten Fehlerfolgen",
+      "möchte starke Aufholmechanismen",
+      "bevorzugt weitgehend ungestörte Einzelplanung",
+      "erwartet starke narrative Immersion",
+      "mag keine Karteneinschränkungen"
+    ],
+    "comparison_keywords": [
+      "economic_network",
+      "high_interaction",
+      "shared_infrastructure",
+      "resource_logistics",
+      "strategic",
+      "tactical",
+      "opportunistic",
+      "optimization",
+      "low_luck",
+      "high_agency",
+      "indirect_conflict",
+      "unforgiving",
+      "era_transition"
+    ],
+    "embedding_text": "Brass: Birmingham ist ein interaktives Wirtschaftsspiel über Industrieentwicklung, Ressourcenlogistik und den Aufbau von Kanal- und Eisenbahnnetzen. Spieler errichten Kohlebergwerke, Eisenhütten, Brauereien und verarbeitende Betriebe, entwickeln Technologien, nehmen Kredite auf und verkaufen Waren über erreichbare Märkte. Die zentrale Besonderheit ist die gemeinsam genutzte Wirtschaftslandschaft: Kohle, Eisen und Verkehrswege anderer Spieler können eigene Aktionen ermöglichen, doch ihre Nutzung wertet häufig zugleich gegnerische Betriebe auf. Interaktion entsteht daher weniger durch Angriffe als durch Ressourcenwettbewerb, Blockieren, Positionsdruck, Rennen um Märkte und ambivalente gemeinsame Anreize. Langfristige Planung über zwei Epochen ist wichtig, insbesondere bei Technologie, Einkommen und wertvollen Verbindungen. Gleichzeitig verlangen Kartenhand, wechselnde Zugreihenfolge, knappe Bierbestände und gegnerische Züge hohe taktische Anpassung. Zufall beeinflusst die verfügbaren Karten, dominiert das Ergebnis aber nicht; das Kontrollgefühl bleibt hoch. Die Atmosphäre ist konzentriert, analytisch, angespannt und opportunistisch, mit wenig notwendiger Kommunikation und kaum systematischem Humor. Befriedigung entsteht aus effizienten Aktionsketten und der geschickten Nutzung fremder Investitionen. Reibungspunkte sind ein hohes Analyseparalysepotenzial, schwer korrigierbare Fehler, deutliche Erfahrungsvorteile und begrenzte Aufholmöglichkeiten. Das Spiel passt besonders zu Spielern, die vernetzte Wirtschaftssysteme, indirekte Konkurrenz, genaue Gegnerbeobachtung und anspruchsvolle Optimierung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

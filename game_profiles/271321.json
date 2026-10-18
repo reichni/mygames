@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "CABO (Second Edition)",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In CABO versucht man, den Gesamtwert von vier überwiegend verdeckten eigenen Karten möglichst niedrig zu halten. Durch Ziehen, Tauschen, Ausspähen und gelegentliches Manipulieren fremder Karten verbessert man die eigene Auslage, muss sich deren Werte aber im Gedächtnis merken. Der Reiz liegt im knappen Zusammenspiel aus Erinnerung, Wahrscheinlichkeitsabwägung und dem riskanten Entschluss, CABO auszurufen.",
+    "core_hook": "Man optimiert eine verdeckte Kartenauslage, deren Werte man nur teilweise kennt und im Kopf behalten muss, und entscheidet selbst, wann man mit einem CABO-Ruf die Runde auf ein riskantes Ende zusteuert.",
+    "player_mindset": "Welche Werte liegen vermutlich in meiner Auslage, was wissen die anderen über ihre Karten, und ist meine Hand bereits niedrig genug, um CABO zu rufen, bevor jemand sie noch verbessert oder mich unterbietet?",
+    "one_paragraph_summary": "CABO ist ein kompaktes Gedächtnis- und Risikospiel um möglichst niedrige Kartenwerte. Anfangs kennt man nur einen Teil der eigenen Auslage; anschließend tauscht man Karten aus, nutzt Aktionskarten zum Nachsehen, Spionieren oder Tauschen und versucht, veraltete Informationen nicht zu verwechseln. Die Entscheidungen sind leicht zugänglich, gewinnen aber durch unbekannte Karten, beobachtbare Züge und den Zeitpunkt des CABO-Rufs an Spannung. Direkte Eingriffe kommen vor, doch meist konkurriert man indirekt darum, die eigene Auslage schneller und verlässlicher zu verbessern. Glück ist deutlich spürbar, wird aber durch Gedächtnis, Wahrscheinlichkeiten und gutes Timing begrenzt."
+  },
+  "core_experience": {
+    "what_you_do": "Man verwaltet vier verdeckte Karten vor sich und versucht, ihre Wertsumme zu senken. Im Zug zieht man eine Karte und entscheidet, ob man sie gegen eine eigene verdeckte Karte austauscht oder abwirft; bestimmte abgeworfene Karten erlauben das Ansehen eigener oder fremder Karten beziehungsweise einen Kartentausch. Dabei verfolgt man bekannte Werte, beobachtet gegnerische Verbesserungen und ruft CABO, sobald man glaubt, am Ende der Runde den niedrigsten Wert zu besitzen.",
+    "central_appeal": [
+      {
+        "type": "information_management",
+        "label": "Flüchtiges Wissen verwalten",
+        "explanation": "Die eigene Auslage ist nicht dauerhaft einsehbar. Man muss bekannte Kartenwerte behalten und nach Tauschaktionen korrekt aktualisieren, wodurch selbst einfache Züge eine Gedächtniskomponente erhalten."
+      },
+      {
+        "type": "risk_management",
+        "label": "Den richtigen Endzeitpunkt einschätzen",
+        "explanation": "Ein CABO-Ruf ist eine Wette darauf, dass die eigene Summe bereits niedrig genug ist. Zu frühes Beenden riskiert eine Niederlage, zu langes Warten gibt den anderen weitere Verbesserungsmöglichkeiten."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit unvollständiger Information improvisieren",
+        "explanation": "Kartenziehen und gegnerische Aktionen verändern laufend, welche Verbesserung realistisch ist. Man reagiert stärker auf aktuelle Gelegenheiten, als einen langfristigen Aufbauplan abzuarbeiten."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Gegnerische Sicherheit deuten",
+        "explanation": "Tauschentscheidungen, Spionage und ein möglicher CABO-Ruf liefern Hinweise darauf, wie zufrieden andere mit ihrer Auslage sind, ohne deren tatsächliche Summe offenzulegen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die eigenen Karten sind zugleich persönlicher Spielbereich und verborgenes Informationsproblem: Man kann selbst vergessen, was vor einem liegt.",
+      "Aktionskarten sind nicht als separate Effekte verfügbar, sondern müssen passend gezogen und abgeworfen werden, sodass ihr Einsatz opportunistisch bleibt.",
+      "Der CABO-Ruf verbindet Selbsteinschätzung und Tempodruck, weil die Konkurrenz danach nur noch begrenzt reagieren kann.",
+      "Niedrige Karten sind nicht nur wertvoll, sondern können über passende Paare besonders effiziente Austauschaktionen ermöglichen.",
+      "Direkte Kartentausche können sorgfältig gepflegtes Wissen entwerten und erzeugen kleine, aber spürbare Störungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 2,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die meisten Züge verbessern zunächst die eigene Auslage, doch Spionage, Kartentausch, Konkurrenz um sichtbare Ablagen und der CABO-Ruf beeinflussen die anderen unmittelbar. Wer aufmerksam beobachtet, kann außerdem aus gegnerischen Entscheidungen Informationen ableiten.",
+    "tension": "Spannung entsteht aus der Unsicherheit über die tatsächlichen Summen und aus der Frage, wann jemand CABO ruft. Besonders gegen Rundenende wächst der Druck, noch eine Verbesserung zu finden oder mit dem vorhandenen Stand ins Ergebnis zu gehen.",
+    "confrontation": "Direkte Eingriffe sind möglich, insbesondere durch das Ansehen und Tauschen fremder Karten, bleiben aber punktuell. Das Spiel ist eher ein nervöses Wettrennen um niedrige Werte als ein dauernder Schlagabtausch.",
+    "planning_vs_reacting": "Langfristige Planung ist wegen zufälliger Ziehungen und verdeckter Werte begrenzt. Erfolgreiches Spiel verlangt vor allem, aktuelle Karten effizient zu nutzen, bekannte Informationen zu aktualisieren und den Endzeitpunkt flexibel einzuschätzen.",
+    "uncertainty_and_luck": "Verdeckte Karten und zufälliges Ziehen prägen jede Runde deutlich. Gute Erinnerung, Wahrscheinlichkeitsabwägung und die Nutzung sichtbarer Informationen schaffen Kontrolle, können aber ungünstige Kartenfolgen oder überraschend niedrige gegnerische Auslagen nicht vollständig ausgleichen.",
+    "communication": "Verbale Kommunikation ist regeltechnisch kaum nötig. Tischgespräche, Kommentare und kleine Täuschungsversuche können die Atmosphäre bereichern, sind aber nicht der Kern des Systems.",
+    "downtime_and_parallel_play": "Die Züge sind meist kurz, und währenddessen kann man die eigene Auslage rekonstruieren sowie gegnerische Tauschaktionen beobachten. Ein Teil der Überlegung lässt sich parallel erledigen, obwohl die gezogene Karte erst im eigenen Zug die konkrete Entscheidung bestimmt.",
+    "humor": "Komik entsteht vor allem durch Gedächtnisfehler, überraschend schlechte Enthüllungen und misslungene CABO-Rufe. Sie ist eher ein Nebenprodukt der Gruppe als ein ausdrücklich komisches Spieldesign.",
+    "emotional_intensity": "Die kurzen Risikospitzen beim Aufdecken, Tauschen und Rundenende erzeugen Vorfreude, Erleichterung oder Frust. Die Intensität bleibt kompakt, kann bei einem selbstbewussten, aber falschen CABO-Ruf jedoch deutlich ansteigen.",
+    "theme": "Die Bildwelt und die Suche nach CABO geben dem Spiel eine freundliche Identität, erklären die abstrakte Jagd nach niedrigen Zahlen aber kaum. Das Erlebnis wird primär von Kartenwerten und Informationsverwaltung getragen.",
+    "player_agency": "Man entscheidet über Tausche, Aktionsnutzung und den Zeitpunkt des Rundenendes und kann dadurch die eigenen Chancen deutlich beeinflussen. Die verfügbaren Optionen hängen jedoch stark von gezogenen Karten und unbekannten Werten ab.",
+    "mistakes_and_recovery": "Ein vergessener Kartenwert oder ein schlechter Tausch kann bis zur Wertung nachwirken, ist innerhalb einer Runde aber häufig noch korrigierbar. Über mehrere Runden lassen Zufall und neue Ausgangslagen Rückstände grundsätzlich aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "indirect_competition",
+      "racing",
+      "information_exchange",
+      "take_that"
+    ],
+    "description": "CABO verbindet überwiegend persönliche Auslagenoptimierung mit punktuellen Eingriffen. Man beobachtet, welche Karten andere behalten oder abwerfen, kann fremde Karten ausspähen und gelegentlich Auslagen manipulieren. Der wichtigste gemeinsame Druck entsteht durch das Rennen zum CABO-Ruf: Sobald jemand das Ende einleitet, müssen alle ihre verbleibende Gelegenheit nutzen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "information_management",
+      "hand_management",
+      "opportunism"
+    ],
+    "description": "Die Entscheidungen sind lokal und schnell: eine gezogene Karte behalten oder abwerfen, den richtigen eigenen Platz für einen Tausch wählen, einen Aktionswert nutzen und abschätzen, ob die eigene Auslage bereits konkurrenzfähig ist. Weil Informationen unvollständig und teilweise nur erinnert sind, arbeitet man eher mit plausiblen Annahmen als mit exakter Berechnung.",
+    "interesting_dilemmas": "Eine mittelgute Karte kann eine unbekannte eigene Karte sicher verbessern oder versehentlich eine bereits sehr niedrige Karte ersetzen. Aktionskarten bieten Information oder Störung, während ihr Zahlenwert selbst ebenfalls nützlich sein kann. Beim CABO-Ruf steht die Chance auf ein rechtzeitiges Ende gegen das Risiko, von einer noch niedrigeren Auslage überrascht zu werden.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Gedächtnisfehler und unbedachte Tausche können eine Runde kosten, besonders wenn eine gute Karte irrtümlich ersetzt oder eine hohe Karte vergessen wird. Die Folgen sind spürbar, aber selten über die gesamte Partie unumkehrbar.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Man kennt zunächst nur einen Teil der eigenen Karten und meist noch weniger von den gegnerischen Auslagen. Neue Karten kommen zufällig, Informationen können durch Tausche veralten, und die sichtbare Ablage schafft wechselnde Gelegenheiten. Dadurch bleibt selbst eine scheinbar gute Position unsicher.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine stilisierte Reise beziehungsweise Suche nach dem sagenhaften Ort CABO, getragen von farbenfrohen Kartenmotiven.",
+    "integration_level": "decorative",
+    "description": "Die thematische Rahmung verleiht den Karten Atmosphäre, doch das Senken einer verdeckten Zahlensumme, das Ausspähen und der CABO-Ruf bilden keine besonders konkrete Reisehandlung ab. Mechanisch bleibt CABO ein abstraktes Informations- und Risikokartenspiel.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tense",
+      "tactical",
+      "competitive",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man wiederholt mental die bekannten Werte der eigenen Auslage, verfolgt, welche Karten andere austauschen oder ansehen, und achtet auf Anzeichen eines bevorstehenden CABO-Rufs. Da Züge kurz sind, bleibt wenig reine Wartezeit.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "uncertainty",
+      "satisfaction",
+      "surprise"
+    ],
+    "secondary": [
+      "relief",
+      "frustration",
+      "cleverness",
+      "regret",
+      "hope",
+      "schadenfreude"
+    ],
+    "description": "Das Spiel erzeugt kleine, häufige Spannungsspitzen: eine unbekannte Karte wird ersetzt, ein Wert wird heimlich geprüft oder jemand ruft überraschend CABO. Gelungene Erinnerung und ein knapp richtig gewählter Endzeitpunkt fühlen sich clever an; vergessene hohe Karten und selbstsichere Fehlrufe führen zu Frust, Reue oder gemeinsamer Schadenfreude."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht meist, wenn jemand seine eigene Auslage falsch erinnert, einen vermeintlich starken CABO-Ruf verliert oder durch einen Tausch unerwartet bestraft wird. Ohne lebhafte Tischreaktionen bleibt das Spiel eher konzentriert als komisch.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "take_that",
+      "information_warfare"
+    ],
+    "description": "Der Grundkonflikt ist ein Rennen um die niedrigste Auslage und den richtigen Zeitpunkt des Rundenendes. Aktionskarten erlauben begrenzte Informationsvorteile und direkte Tausche, die gegnerische Pläne stören können. Dauerhafte Zerstörung oder aggressive Angriffe stehen nicht im Mittelpunkt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen, wiederkehrenden Zügen aus Ziehen, Entscheiden und gegebenenfalls Tauschen. Die einfache Grundstruktur hält das Tempo hoch; kurze Unterbrechungen entstehen, wenn Aktionskarten aufgelöst oder mehrere Karten über passende Werte ausgetauscht werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit ist gering, weil einzelne Entscheidungen meist knapp sind und gegnerische Züge relevante Informationen liefern. Nur besonders vorsichtige Spieler können das Tempo durch wiederholtes Rekonstruieren verdeckter Werte bremsen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Zuglogik ist schnell erfassbar, während bessere Ergebnisse aus sauberer Erinnerung, dem Lesen sichtbarer Hinweise, Wahrscheinlichkeitsgefühl und präzisem Timing entstehen. Meisterschaft zeigt sich weniger in komplexen Kombinationen als in der Vermeidung kleiner Informationsfehler.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn prägt man sich die wenigen bekannten eigenen Karten ein und versucht, erste hohe oder unbekannte Werte durch sichere Verbesserungen zu ersetzen.",
+    "midgame": "Die Informationslage wird zugleich reicher und unübersichtlicher: Karten wurden getauscht, Aktionskarten enthüllen Teilwissen, und man schätzt zunehmend die Qualität gegnerischer Auslagen ein.",
+    "endgame": "Ein CABO-Ruf verdichtet die Runde zu einer letzten Reaktionsmöglichkeit und anschließenden Enthüllung. Die Spannung liegt darin, ob die Selbsteinschätzung stimmt oder eine vergessene beziehungsweise gegnerische Karte das Ergebnis kippt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Das Kartenset und die grundlegenden Aktionen bleiben konstant, doch zufällige Auslagen, wechselnde Informationsstände und unterschiedliche Zeitpunkte für CABO erzeugen variierende Runden. Die strategische Bandbreite ist begrenzt; der Wiederspielreiz kommt vor allem aus kurzen taktischen Situationen, Gedächtnisleistung und Risikoeinschätzung."
+  },
+  "friction_points": [
+    {
+      "type": "memory_burden",
+      "aspect": "Eigene Kartenwerte müssen im Gedächtnis bleiben",
+      "why_it_may_bother_some_players": "Wer Gedächtnisaufgaben nicht mag oder Informationen ungern durch bloßes Vergessen verliert, kann den zentralen Reiz als willkürliche Belastung empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss der gezogenen und verdeckt erhaltenen Karten",
+      "why_it_may_bother_some_players": "Gute Entscheidungen garantieren keine günstigen Tauschmöglichkeiten, und eine unerwartet niedrige gegnerische Auslage kann eine sorgfältige Einschätzung übertreffen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Punktuelle Manipulation fremder Auslagen",
+      "why_it_may_bother_some_players": "Ein direkter Tausch kann gespeichertes Wissen entwerten oder eine gute Position verschlechtern, obwohl solche Eingriffe nicht ständig auftreten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Schleife aus Ziehen, Tauschen und Erinnern",
+      "why_it_may_bother_some_players": "Wer starke strategische Entwicklung oder viele unterschiedliche Aktionsarten erwartet, kann die wiederkehrende Rundenstruktur als schmal empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstrakte Zahlenoptimierung",
+      "why_it_may_bother_some_players": "Die Bildwelt trägt wenig dazu bei, die Entscheidungen als konkrete thematische Handlung erlebbar zu machen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit schnell verständlichen, aber nicht völlig trivialen Entscheidungen mögen",
+      "Freude daran haben, verdeckte Informationen im Gedächtnis zu verwalten",
+      "gerne Wahrscheinlichkeiten und den richtigen Zeitpunkt für ein riskantes Rundenende einschätzen",
+      "taktische Anpassung wichtiger finden als langfristigen Engine-Aufbau",
+      "punktuelle direkte Eingriffe vertragen, ohne ein dauerhaft konfrontatives Spiel zu suchen",
+      "Spannung aus Enthüllungen und knappen Fehleinschätzungen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "Gedächtnisleistung nicht als spielerische Entscheidungskompetenz erleben möchten",
+      "möglichst vollständige Information und langfristig planbare Strategien bevorzugen",
+      "deutlichen Kartenzieh-Zufall als unfair empfinden",
+      "eine stark integrierte Geschichte oder ausgeprägtes Rollengefühl suchen",
+      "vielschichtige strategische Entwicklung statt einer wiederholten taktischen Kernschleife erwarten",
+      "jede Manipulation des eigenen Spielbereichs frustrierend finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "memory_driven",
+      "push_your_luck",
+      "low_downtime",
+      "hidden_information",
+      "race_like",
+      "controlled_randomness",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "hidden_information_card_game",
+      "memory_based_set_management",
+      "tactical_low_score_race",
+      "timing_driven_push_your_luck",
+      "light_take_that_card_game"
+    ],
+    "primary_experience_family": "Taktisches Gedächtnis- und Risikokartenspiel",
+    "secondary_experience_families": [
+      "Verdeckte Auslagenoptimierung",
+      "Timing-basiertes Wettrennen",
+      "Leichtes Take-that-Spiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "CABO ist ein taktisches Kartenspiel, in dem man die Summe einer überwiegend verdeckten eigenen Auslage senkt. Man zieht und tauscht Karten, nutzt gelegentliche Effekte zum Nachsehen, Spionieren oder Manipulieren und muss bekannte Werte im Gedächtnis behalten. Der Kernreiz ist die Verbindung aus Informationsverwaltung und Timing: Wer CABO ruft, wettet darauf, bereits die niedrigste Summe zu besitzen, und setzt die anderen unter unmittelbaren Enddruck. Die Interaktion ist mittelstark und besteht aus Beobachtung, Rennen, Informationsvorteilen und punktuellen direkten Tauschen. Zufälliges Ziehen und unbekannte Karten sorgen für deutliche Unsicherheit, während Erinnerung und Wahrscheinlichkeitsgefühl Kontrolle schaffen. Das Spiel passt besonders zu Spielern, die kurze taktische Entscheidungen, Enthüllungsspannung und moderate Schadenfreude mögen, weniger zu Fans vollständiger Planbarkeit oder stark integrierter Themen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag verdeckte Informationen",
+      "mag Gedächtniselemente",
+      "mag Risikomanagement und Timing",
+      "mag kurze Züge und wenig Downtime",
+      "mag punktuelle direkte Interaktion",
+      "mag spannende Enthüllungen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Gedächtnisaufgaben",
+      "mag keinen deutlichen Kartenzieh-Zufall",
+      "möchte langfristige strategische Planung",
+      "mag keine Manipulation der eigenen Auslage",
+      "sucht starke thematische Immersion",
+      "möchte hohe strategische Vielfalt"
+    ],
+    "comparison_keywords": [
+      "hidden_information",
+      "memory",
+      "low_score",
+      "card_swapping",
+      "timing",
+      "push_your_luck",
+      "tactical",
+      "reactive",
+      "moderate_interaction",
+      "take_that",
+      "low_downtime",
+      "uncertainty"
+    ],
+    "embedding_text": "CABO ist ein kompaktes taktisches Kartenspiel über die Optimierung einer überwiegend verdeckten persönlichen Auslage. Ziel ist eine möglichst niedrige Wertsumme. Man zieht Karten, ersetzt damit eigene verdeckte Karten oder wirft sie ab; bestimmte Karten ermöglichen das Ansehen eigener oder fremder Werte sowie direkte Tauschaktionen. Weil die Auslage nicht jederzeit geprüft werden darf, muss man bekannte Werte im Gedächtnis behalten und nach jedem Tausch korrekt aktualisieren. Die zentralen Entscheidungen betreffen sichere gegen spekulative Verbesserungen, die Nutzung situativer Aktionskarten und den Zeitpunkt des CABO-Rufs. Dieser Ruf leitet das Rundenende ein und ist eine Wette darauf, bereits besser als die Konkurrenz zu stehen. Interaktion entsteht durch Beobachtung gegnerischer Tausche, das Rennen zum Endzeitpunkt, Informationsvorteile und punktuelle Manipulation fremder Auslagen. Das Spiel fühlt sich flott, fokussiert, leicht nervös und gelegentlich schadenfroh an. Zufälliges Ziehen und unbekannte Karten haben deutlichen Einfluss, werden aber durch Erinnerung, Wahrscheinlichkeitsabwägung und Timing begrenzt. Langfristige Planung spielt eine geringe Rolle; taktische Reaktion dominiert. Kommunikation ist optional, während Aufmerksamkeit außerhalb des eigenen Zuges nützlich bleibt. Das Thema ist überwiegend dekorativ. Typische Emotionen sind Spannung, Vorfreude, Erleichterung, Überraschung und Reue nach einem falschen CABO-Ruf. Reibungspunkte sind die zentrale Gedächtnisanforderung, Kartenglück, gelegentliches Take-that und eine auf Dauer schmale Aktionsschleife. Passend ist CABO für Spieler, die kurze Züge, verdeckte Information, Risikoeinschätzung und dramatische Enthüllungen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke direkter Interaktion hängt davon ab, wie häufig die entsprechenden Aktionskarten in einer konkreten Runde verfügbar und genutzt werden.",
+      "Humor und psychologisches Lesen sind stärker von der Tischkultur abhängig als von zwingenden Regeln."
+    ]
+  }
+}

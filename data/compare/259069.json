@@ -1,0 +1,120 @@
+{
+  "id": 259069,
+  "name": "Punto",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2018,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.07,
+  "rating": 6.57,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 4,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 0,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag räumliche Mustererkennung",
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag abstrakte Spiele",
+    "mag kurze und relevante Züge",
+    "mag Blockieren und Positionskampf",
+    "akzeptiert moderates Ziehglück"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen Zufall in abstrakten Spielen",
+    "mag kein gezieltes Blockieren",
+    "sucht starke thematische Einbettung",
+    "bevorzugt langfristigen Engine-Aufbau",
+    "möchte hohe strategische Asymmetrie",
+    "findet übersehene Sofortdrohungen frustrierend"
+  ],
+  "comparison_keywords": [
+    "abstract",
+    "spatial",
+    "connection",
+    "pattern_building",
+    "shared_grid",
+    "blocking",
+    "overwriting",
+    "tactical",
+    "high_interaction",
+    "card_draw",
+    "low_downtime",
+    "race",
+    "positional_pressure"
+  ],
+  "short_profile": {
+    "elevator_description": "In Punto legt man nacheinander Karten mit farbigen Punktwerten in ein gemeinsames, begrenztes Raster und versucht, eine zusammenhängende Reihe der eigenen Farbe zu bilden. Karten dürfen freie Plätze belegen oder schwächere Karten überdecken, sodass jeder Zug zugleich die eigene Linie erweitert und gegnerische Pläne stören kann. Das Ergebnis ist ein schnelles, abstraktes Positionsduell mit hoher Übersicht, etwas Ziehglück und überraschenden Wendungen.",
+    "core_hook": "Das Überdecken niedrigerer Karten verwandelt ein schlichtes Reihenpuzzle in einen fortlaufenden Kampf darum, welche Positionen im gemeinsamen Raster überhaupt Bestand haben.",
+    "player_mindset": "Wo kann ich meine Reihe mit mehreren Anschlussmöglichkeiten entwickeln, ohne den Gegnern eine unmittelbare Linie zu öffnen, und welche sichtbare Karte lässt sich später wahrscheinlich überdecken?"
+  },
+  "compact_summary": "Punto ist ein abstraktes, räumliches Kartenspiel, in dem alle Beteiligten Karten in eine gemeinsame begrenzte Auslage legen und eine zusammenhängende Reihe der eigenen Farbe bilden wollen. Höhere Punktwerte dürfen niedrigere Karten überdecken; dadurch sind Positionen nicht dauerhaft sicher und jeder Zug kann zugleich aufbauen, blockieren oder ein umkämpftes Feld übernehmen. Die Interaktion ist hoch, aber fast vollständig nonverbal und positional. Langfristige Linienplanung hilft, doch die zufällige Reihenfolge der eigenen Karten und gegnerische Eingriffe verlangen vor allem taktische Anpassung. Züge sind kurz, die Wartezeit gering und sichtbare Drohungen erzeugen eine stetig steigende Spannung. Das Spiel passt besonders zu Personen, die einfache Regeln, Mustererkennung, direkte Konkurrenz und etwas Ziehunsicherheit mögen, weniger zu Gruppen, die Thema, langfristigen Aufbau oder deterministische abstrakte Duelle suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte abstrakte Spiele mit direkter räumlicher Konkurrenz mögen",
+      "gerne horizontale, vertikale und diagonale Drohungen gleichzeitig beobachten",
+      "taktische Anpassung an einen zufällig verfügbaren Kartenwert reizvoll finden",
+      "Blockieren und Überdecken als befriedigende Interaktion erleben",
+      "kurze Züge und eine ständig relevante gemeinsame Auslage schätzen",
+      "einfache Regeln mit wachsender Mustererkennung bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "von abstrakten Spielen vollständige Berechenbarkeit ohne Ziehglück erwarten",
+      "ein starkes Thema oder erzählerische Entwicklung suchen",
+      "gezieltes Blockieren und das Überdecken eigener Karten frustrierend finden",
+      "langfristige Aufbaupläne gegenüber kurzfristiger Positionsanpassung bevorzugen",
+      "viel strategische Vielfalt durch unterschiedliche Fähigkeiten oder Ziele wünschen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Zufällige Reihenfolge der eigenen Kartenwerte",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein gerade benötigter hoher Wert kann ausbleiben, während ein Gegner passend überdecken kann. Wer von abstrakten Spielen weitgehende Determiniertheit erwartet, kann dies als störend empfinden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Unmittelbare Folgen übersehener Reihen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine nicht bemerkte horizontale, vertikale oder diagonale Drohung kann einen Durchgang ohne weitere Korrekturmöglichkeit beenden."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernaufgabe",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Jeder Zug bleibt eine einzelne Platzierung mit demselben Reihenziel. Wer wechselnde Fähigkeiten, Ziele oder Entwicklungsbögen sucht, kann die Variation als zu schmal empfinden."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Selektives Blockieren bei mehreren konkurrierenden Farben",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wenn mehrere Personen gleichzeitig drohen, kann die Entscheidung, welche Linie blockiert wird, den Erfolg einer anderen Person indirekt bestimmen."
+    }
+  ]
+}

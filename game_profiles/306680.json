@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Gold",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Kartenspiel deckt man Karten aus einer Auslage auf und versucht, mit Minenkarten gleicher oder höherer Stärke wertvolle Goldkarten zu erbeuten. Dabei können auch gegnerische Minen verschwinden, sodass jede Aufdeckung zwischen Beutechance, Informationsgewinn und unfreiwilliger Hilfe für andere schwankt. Das Erlebnis ist schnell, leicht zugänglich und deutlich von Glück, Erinnerung und kleinen Schadenfreude-Momenten geprägt.",
+    "core_hook": "Das Aufdecken einer Karte kann Gold sichern, eine gegnerische Mine entfernen oder die Auslage nur für den nächsten Spieler verbessern.",
+    "player_mindset": "Wo liegen vermutlich passende Goldkarten, welche Minenfarben profitieren von meiner Aufdeckung, und ist der mögliche Gewinn das Risiko wert, einem Gegner eine Vorlage zu liefern?",
+    "one_paragraph_summary": "Gold ist ein kurzes Aufdeck- und Merkspiel mit Push-your-Luck-Charakter. Die verdeckte Auslage erzeugt Unsicherheit, doch bereits gesehene Karten erlauben gezielte Entscheidungen und belohnen Aufmerksamkeit. Interaktion entsteht vor allem dadurch, dass Minenkarten gegnerischer Farben entfernt werden können und jede offenliegende Information allen zugutekommt. Langfristige Planung bleibt begrenzt; wichtiger sind Erinnerung, Wahrscheinlichkeitsgefühl und das taktische Nutzen der aktuellen Auslage. Glück beeinflusst einzelne Züge und oft auch den Ausgang deutlich, während die Kürze und die sichtbaren Wendungen für ein lebhaftes, gelegentlich schadenfrohes Spielgefühl sorgen."
+  },
+  "core_experience": {
+    "what_you_do": "Man deckt Karten aus einer gemeinsamen verdeckten Auslage auf. Eine Mine kann eine ausreichend niedrige Goldkarte erbeuten, während aufgedeckte Minen anderer Farben aus dem Spiel genommen werden können; nicht sofort nutzbare Informationen versucht man sich für spätere Züge zu merken. Dadurch wägt man fortlaufend zwischen bekannten Zielen und riskanten Aufdeckungen ab.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Riskantes Aufdecken",
+        "explanation": "Unbekannte Karten können wertvolles Gold liefern, aber ebenso einen Zug verpuffen lassen oder einem Gegner nützliche Informationen verschaffen."
+      },
+      {
+        "type": "information_management",
+        "label": "Gemeinsames Gedächtnisfeld",
+        "explanation": "Aufgedeckte und wieder verdeckte Karten verwandeln die zunächst zufällige Auslage schrittweise in ein Gedächtnispuzzle."
+      },
+      {
+        "type": "interaction",
+        "label": "Kleine direkte Eingriffe",
+        "explanation": "Gegnerische Minenkarten können aus der Auslage entfernt werden, wodurch man deren künftige Chancen unmittelbar beschneidet."
+      },
+      {
+        "type": "probability_management",
+        "label": "Abwägen von Fundchancen",
+        "explanation": "Wenn sichere Informationen fehlen, entscheidet man anhand der verbliebenen Karten und möglichen Werte, welches verdeckte Ziel am aussichtsreichsten ist."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Memory-Prinzip dient nicht nur dem Finden von Paaren, sondern verbindet bekannte Positionen mit Wertvergleichen zwischen Minen und Gold.",
+      "Eine aufgedeckte Karte kann für verschiedene Farben völlig unterschiedliche Folgen haben, wodurch auch einfache Züge interaktive Nebenwirkungen besitzen.",
+      "Die gemeinsame Auslage wird im Verlauf berechenbarer, kann durch entfernte Karten aber zugleich ihre taktische Struktur verändern.",
+      "Kurze Glücksmomente und gezielte Gedächtniszüge stehen unmittelbar nebeneinander, ohne sich zu einem langfristigen Strategiespiel zu entwickeln."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 5,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle greifen auf dieselbe Auslage zu, profitieren von gemeinsam erzeugter Information und können Minen gegnerischer Farben entfernen. Die Eingriffe sind konkret, bleiben aber klein und kurzfristig.",
+    "tension": "Spannung entsteht vor allem beim Aufdecken unbekannter Karten und bei der Frage, ob eine gemerkte Position noch stimmt beziehungsweise vor dem eigenen nächsten Zug genutzt wird.",
+    "confrontation": "Das Entfernen gegnerischer Minen ist ein direkter Nachteil für deren Besitzer, wirkt jedoch eher neckisch als zerstörerisch und erlaubt keine umfassenden Angriffspläne.",
+    "planning_vs_reacting": "Mehrzügige Planung ist wegen der verdeckten Auslage und der Eingriffe anderer begrenzt. Erfolgreiches Spiel verlangt vor allem, neue Informationen sofort einzuordnen und bekannte Karten im passenden Moment zu nutzen.",
+    "uncertainty_and_luck": "Zu Beginn dominiert das blinde Aufdecken; später reduziert gutes Erinnern die Unsicherheit. Zufall bleibt ein wichtiger Ergebnisfaktor, wird aber durch Gedächtnis, Wahrscheinlichkeitsabschätzung und die Wahl zwischen bekannten und unbekannten Karten teilweise kontrollierbar.",
+    "communication": "Verbale Absprachen sind mechanisch nicht erforderlich. Kommentare, Sticheleien und Reaktionen auf glückliche Funde können die Partie beleben, verändern aber nicht ihren Kern.",
+    "downtime_and_parallel_play": "Züge sind kurz, und fremde Aufdeckungen sind für das eigene Gedächtnis unmittelbar relevant. Parallel planen lässt sich nur eingeschränkt, weil jede neue Karte die beste Wahl verändern kann.",
+    "humor": "Komik entsteht gelegentlich durch Fehlgriffe, vergessene Positionen, überraschende Funde und das Entfernen einer gegnerischen Mine. Sie hängt stärker von den Reaktionen der Gruppe als vom Thema ab.",
+    "emotional_intensity": "Die Partie erzeugt kleine Spitzen aus Hoffnung, Überraschung, Ärger und Schadenfreude, bleibt wegen ihrer kompakten Entscheidungen aber emotional überschaubar.",
+    "theme": "Minen unterschiedlicher Stärke fördern Gold mit passenden Werten, was das Thema funktional unterstützt. Das Spiel vermittelt jedoch kaum das Gefühl eines tatsächlichen Goldrauschs oder einer wirtschaftlichen Entwicklung.",
+    "player_agency": "Bei bekannten Karten sind Entscheidungen gezielt und wirksam; bei unbekannten Karten kann der Ausgang stark vom Aufdecken abhängen. Das Kontrollgefühl wächst typischerweise mit der verfügbaren Information.",
+    "mistakes_and_recovery": "Vergessene Karten oder ein schlecht gewähltes Ziel kosten Chancen, führen aber selten zu einer langen Abwärtsspirale. Neue Funde und gegnerische Fehlgriffe ermöglichen weiterhin Anschluss."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "direct_conflict",
+      "resource_competition",
+      "indirect_competition",
+      "take_that",
+      "information_exchange"
+    ],
+    "description": "Die gemeinsame Auslage verbindet alle Entscheidungen: Wer eine Karte aufdeckt, verändert den Informationsstand für die gesamte Runde, und begehrtes Gold kann vor dem eigenen Zug verschwinden. Das Entfernen fremder Minenkarten schafft direkte, aber begrenzte Konfrontation. Es gibt keine Verhandlungen oder komplexe politische Dynamik; Interaktion entsteht aus Zugriffskonkurrenz, offen erzeugter Information und kleinen gezielten Störungen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "information_management",
+      "timing",
+      "opportunism"
+    ],
+    "description": "Die zentrale Wahl ist, ob man eine bekannte, wahrscheinlich passende Karte nutzt oder eine unbekannte Position aufdeckt. Dabei zählen die Stärke und Farbe sichtbarer beziehungsweise erinnerter Minen, mögliche Goldwerte und die Gefahr, eine Gelegenheit für andere zu schaffen.",
+    "interesting_dilemmas": "Ein sicherer kleiner Gewinn kann attraktiver sein als die Suche nach höherwertigem Gold; zugleich kann das Aufdecken einer gegnerischen Mine deren Möglichkeiten schwächen. Wer eine wertvolle Position kennt, muss außerdem damit rechnen, dass sie vor dem nächsten eigenen Zug verschwindet.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Gedächtnisfehler und übersehene Wertbeziehungen verschenken einzelne Züge oder liefern Gegnern Informationen. Wegen der kurzen taktischen Reichweite sind solche Fehler spürbar, aber meist nicht dauerhaft vernichtend.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die zufällig angeordnete, verdeckte Auslage ist die wichtigste Unsicherheitsquelle. Aufdeckungen machen Positionen zeitweise bekannt, doch andere können Karten entfernen oder bekannte Ziele vorwegnehmen. Dadurch wechselt das Spiel zwischen blindem Risiko und gezielter Nutzung gemeinsam sichtbarer Informationen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Goldsuche mit Minen unterschiedlicher Stärke",
+    "integration_level": "supported",
+    "description": "Stärkere Minen können ein breiteres Spektrum an Goldwerten fördern, wodurch die Zahlenbeziehung thematisch nachvollziehbar wird. Das Entfernen konkurrierender Minen passt lose zum Wettstreit um Fundstellen. Darüber hinaus bleibt das Geschehen abstrakt und erzeugt weder wirtschaftliche Entwicklung noch ausgeprägte Rollenidentität.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "playful",
+      "competitive",
+      "opportunistic",
+      "focused"
+    ],
+    "what_happens_between_turns": "Man beobachtet jede aufgedeckte Karte, versucht sich ihre Position und ihren Wert zu merken und prüft, ob ein anderer die eigene geplante Beute nimmt oder eine relevante Mine entfernt. Dadurch bleiben auch fremde Züge kurz und bedeutsam.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "surprise",
+      "satisfaction",
+      "frustration"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "cleverness",
+      "regret",
+      "hope"
+    ],
+    "description": "Ein passender Fund erzeugt unmittelbare Befriedigung, besonders wenn er auf guter Erinnerung beruht. Fehlgriffe und knapp zuvor entwendete Ziele sorgen für kurzen Ärger, während das Entfernen fremder Minen oder ein unerwartet wertvoller Fund Schadenfreude und Überraschung auslösen kann."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Das System ist nicht auf Gags ausgelegt, produziert aber leichte Komik, wenn jemand selbstsicher die falsche Karte aufdeckt, eine Position verwechselt oder einem anderen unbeabsichtigt eine gute Vorlage liefert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "take_that",
+      "racing"
+    ],
+    "description": "Spieler konkurrieren um dieselben Goldkarten und können Minenkarten gegnerischer Farben aus dem Spiel entfernen. Der Konflikt ist unmittelbar sichtbar, aber kleinteilig; langfristige Vernichtung, Gebietsdominanz oder Bündnisse spielen keine Rolle.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, klaren Aufdeckentscheidungen. Mit wachsendem Wissen werden Züge gezielter, während entfernte Karten und gegnerische Funde die Lage laufend verändern. Der Rhythmus bleibt meist zügig und wird eher durch Erinnern als durch komplexes Berechnen gebremst.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist gering, und fremde Züge liefern Informationen, die man aktiv verfolgen sollte. Nur bei sehr gründlichem Rekonstruieren bekannter Positionen können kurze Denkpausen entstehen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidungen sind schnell verständlich; bessere Ergebnisse entstehen vor allem durch zuverlässiges Erinnern, Aufmerksamkeit für entfernte Karten und ein Gefühl dafür, wann ein unbekannter Fund das Risiko wert ist.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist die Auslage weitgehend unbekannt, sodass Aufdeckungen stark vom Glück geprägt sind und zunächst vor allem Informationen erzeugen.",
+    "midgame": "Bekannte Positionen, bereits entfernte Minen und verfügbare Goldziele schaffen zunehmend gezielte taktische Chancen. Konkurrenz um erinnerte Karten wird wichtiger.",
+    "endgame": "Mit schrumpfender Auslage steigt die Berechenbarkeit, zugleich können die verbleibenden Wert- und Farbkombinationen einzelne Spieler begünstigen. Die letzten Funde entscheiden oft knapp, ohne einen grossen inszenierten Höhepunkt zu erzeugen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Die Kartenfunktionen und grundlegenden Entscheidungen bleiben von Partie zu Partie ähnlich. Die zufällige Anordnung, wechselnde Fundreihenfolge und unterschiedliche Gedächtnisleistung erzeugen dennoch neue taktische Verläufe. Die Abwechslung liegt stärker in den konkreten Aufdeckungen als in verschiedenen Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss früher Blindaufdeckungen",
+      "why_it_may_bother_some_players": "Wertvolle Funde können ohne vorherige Information zufällig gelingen, sodass gutes Erinnern nicht in jeder Partie den Ausschlag gibt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Gedächtnis als wesentlicher Leistungsvorteil",
+      "why_it_may_bother_some_players": "Wer sich Positionen und Werte schlechter merken kann, ist strukturell benachteiligt und erlebt bekannte Informationen möglicherweise trotzdem als unzugänglich.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Entfernen gegnerischer Minenkarten",
+      "why_it_may_bother_some_players": "Auch wenn die Eingriffe klein sind, kann ein gezielter Verlust ohne unmittelbare Gegenwehr als unnötig ärgerlich empfunden werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Enger Entscheidungsrahmen",
+      "why_it_may_bother_some_players": "Die wiederkehrende Wahl zwischen bekannten und unbekannten Karten bietet wenig langfristige Strategie oder grundsätzlich verschiedene Spielweisen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze Kartenspiele mit einer Mischung aus Erinnerung und Glück mögen",
+      "gerne jede fremde Aufdeckung aufmerksam verfolgen",
+      "kleine direkte Störungen und Schadenfreude nicht scheuen",
+      "taktische Entscheidungen gegenüber langfristigem Aufbau bevorzugen",
+      "Unsicherheit mögen, die im Verlauf durch gemeinsam sichtbare Informationen abnimmt"
+    ],
+    "less_suitable_for_players_who": [
+      "ein reines Strategiespiel mit langfristig planbaren Zügen suchen",
+      "Gedächtnisaufgaben als anstrengend oder unfair empfinden",
+      "starken Einfluss zufälliger Blindaufdeckungen vermeiden möchten",
+      "das Entfernen eigener Möglichkeiten durch andere frustrierend finden",
+      "viel strategische Vielfalt oder thematische Immersion erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "opportunistic",
+      "push_your_luck",
+      "reactive",
+      "controlled",
+      "low_downtime",
+      "highly_variable",
+      "playful",
+      "memory_focused"
+    ],
+    "similar_experience_tags": [
+      "tactical_memory_game",
+      "shared_display_push_your_luck",
+      "light_take_that_card_game",
+      "information_revealing_filler"
+    ],
+    "primary_experience_family": "Taktisches Memory- und Aufdeckspiel",
+    "secondary_experience_families": [
+      "Push-your-Luck-Kartenspiel",
+      "Leichtes interaktives Sammelspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Gold ist ein kompaktes Aufdeck- und Gedächtniskartenspiel um eine gemeinsame verdeckte Auslage. Minenkarten erbeuten Goldkarten passender Stärke und können zugleich gegnerische Minen aus dem Spiel nehmen. Der Kernreiz liegt im Wechsel zwischen blindem Risiko und gezieltem Zugriff auf zuvor gesehene Karten. Alle Aufdeckungen liefern gemeinsame Information, weshalb man fremde Züge aufmerksam verfolgt; direkte Interaktion bleibt auf Zugriffskonkurrenz und kleine Störaktionen begrenzt. Langfristige Planung spielt kaum eine Rolle, taktische Anpassung und Erinnerung dagegen deutlich. Zufall prägt besonders die frühen Funde und kann das Ergebnis merklich beeinflussen. Das Spiel passt zu Gruppen, die kurze, leicht konfrontative Kartenspiele mit Push-your-Luck, Memory und gelegentlicher Schadenfreude mögen, weniger zu Spielern, die hohe Kontrolle, strategische Tiefe oder starke thematische Immersion suchen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag Memory-Elemente",
+      "mag Push-your-Luck",
+      "mag kurze direkte Interaktion",
+      "mag geringe Downtime",
+      "mag gemeinsam erzeugte Information"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen deutlichen Zufallseinfluss",
+      "mag keine Gedächtnisaufgaben",
+      "mag kein leichtes Take-that",
+      "sucht langfristige strategische Planung",
+      "sucht starke thematische Immersion",
+      "sucht hohe strategische Vielfalt"
+    ],
+    "comparison_keywords": [
+      "memory",
+      "card_reveal",
+      "push_your_luck",
+      "shared_display",
+      "tactical",
+      "hidden_information",
+      "take_that",
+      "resource_competition",
+      "low_downtime",
+      "luck_driven",
+      "opportunistic"
+    ],
+    "embedding_text": "Gold ist ein leichtes taktisches Kartenspiel, in dem Spieler Karten aus einer gemeinsamen verdeckten Auslage aufdecken. Minenkarten unterschiedlicher Stärke können passende Goldkarten erbeuten; aufgedeckte Minen gegnerischer Farben lassen sich entfernen. Dadurch ist jede Wahl zugleich Fundversuch, Informationsgewinn und möglicher Eingriff in die Chancen anderer. Anfangs dominiert das blinde Aufdecken, später werden gemerkte Positionen und Werte zu gezielt nutzbaren Informationen. Die wichtigsten Entscheidungen betreffen das Verhältnis zwischen einem bekannten, eher sicheren Ziel und der Chance auf einen besseren unbekannten Fund. Langfristige Planung ist schwach ausgeprägt, während taktische Anpassung, Aufmerksamkeit, Gedächtnis und einfache Wahrscheinlichkeitsabschätzung zählen. Interaktion entsteht durch die gemeinsame Auslage, Konkurrenz um bekannte Goldkarten und kleine Take-that-Momente; Verhandlung und intensive Kommunikation sind unwichtig. Fremde Züge bleiben relevant, weil jede Aufdeckung den gemeinsamen Wissensstand verändert, sodass wenig wahrgenommene Wartezeit entsteht. Das Thema der Goldsuche wird durch stärkere und schwächere Minen funktional unterstützt, bleibt aber abstrakt und erzeugt kaum Geschichten. Typische Emotionen sind Erwartung, Überraschung, kurze Frustration, Befriedigung über einen erinnerten Fund und gelegentliche Schadenfreude. Zufall kann besonders bei frühen Blindaufdeckungen stark wirken, und gute Gedächtnisleistung verschafft einen klaren Vorteil. Geeignet ist das Spiel für Menschen, die kurze, reaktive Memory-Spiele mit Push-your-Luck und milder Konfrontation mögen; weniger passend ist es bei Wunsch nach hoher Kontrolle, strategischer Tiefe oder ausgeprägter Immersion."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Interaktions- und Auflösungsdetails kann je nach Regelauslegung beziehungsweise Ausgabe leicht variieren.",
+      "Die Wahrnehmung des Zufallseinflusses hängt stark davon ab, wie zuverlässig die Gruppe bereits aufgedeckte Karten erinnert."
+    ]
+  }
+}

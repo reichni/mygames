@@ -1,0 +1,337 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "MicroMacro: Crime City",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Gemeinsam untersucht man Kriminalfälle auf einem riesigen, detailreichen Stadtplan, indem man Figuren sucht und ihre Wege durch verschiedene Zeitpunkte verfolgt. Der zentrale Reiz liegt weniger in komplexer Schlusslogik als im genauen Beobachten, räumlichen Verfolgen und gemeinsamen Entdecken kleiner Bildgeschichten. Die Partie fühlt sich konzentriert, neugierig und häufig überraschend an.",
+    "core_hook": "Ein einziger Stadtplan zeigt Orte und Figuren mehrfach zu verschiedenen Zeitpunkten, sodass man komplette Tatabläufe durch visuelles Zurückverfolgen rekonstruiert.",
+    "player_mindset": "Wo ist diese Figur als Nächstes oder zuvor zu sehen, welchen Weg hat sie genommen, und welches Bilddetail beantwortet die aktuelle Frage?",
+    "one_paragraph_summary": "MicroMacro: Crime City ist ein kooperatives Such- und Ermittlungsspiel, dessen Fälle vollständig auf einem dicht illustrierten Stadtplan stattfinden. Karten stellen nacheinander Fragen zu Tatorten, Motiven, Wegen und Abläufen; die Gruppe sucht passende Szenen und verfolgt Figuren über mehrere räumlich angeordnete Zeitpunkte. Das erzeugt ein zugängliches Gemeinschaftspuzzle mit Aha-Momenten, lebhaften Hinweisen und gelegentlichem schwarzem Humor. Die Herausforderung beruht vor allem auf visueller Aufmerksamkeit und Orientierung, weniger auf vielschichtiger Deduktion. Weil alle denselben Plan betrachten, hängt die Beteiligung stark davon ab, ob die Gruppe Entdeckungen fair teilt oder eine schnelle Person die Untersuchung dominiert."
+  },
+  "core_experience": {
+    "what_you_do": "Man deckt einen Fall schrittweise über Aufgabenkarten auf, lokalisiert Personen und Orte auf dem gemeinsamen Stadtplan und verfolgt Figuren entlang ihrer mehrfach abgebildeten Wege. Aus Positionen, Handlungen und kleinen visuellen Details rekonstruiert man gemeinsam, was vor, während und nach einem Verbrechen geschehen ist.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Visuelle Fallrekonstruktion",
+        "explanation": "Die Lösung entsteht durch das Zusammensetzen räumlich verteilter Bildszenen zu einem zeitlichen Ablauf."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Wege durch Raum und Zeit verfolgen",
+        "explanation": "Figuren erscheinen mehrfach auf dem Plan; ihre Bewegungsrichtung und Zwischenstationen führen zur nächsten relevanten Szene."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Absuchen und Kombinieren",
+        "explanation": "Mehrere Augen können verschiedene Bereiche prüfen, Beobachtungen austauschen und gefundene Spuren gemeinsam deuten."
+      },
+      {
+        "type": "storytelling",
+        "label": "Bildgeschichten entdecken",
+        "explanation": "Die Fälle werden nicht erzählt, sondern beim Verfolgen der Figuren als kleine, oft überraschende Handlungsabläufe sichtbar."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Stadtplan bildet Raum und Zeit zugleich ab: Dieselbe Figur taucht entlang ihres Weges in mehreren Momenten auf.",
+      "Die Ermittlungsarbeit geschieht fast vollständig durch genaues Hinsehen statt durch Tabellen, Würfel oder Ressourcenverwaltung.",
+      "Ein dichtes Gewimmel aus relevanten Spuren, Nebenszenen und wiederkehrenden Figuren macht den Plan zugleich Spielfeld und Erzählmedium.",
+      "Die Fallkarten können als schrittweise Führung oder anspruchsvoller als zurückgehaltener Fragenkatalog verwendet werden.",
+      "Die Kooperation ist offen und informell; es gibt keine getrennten Rollen oder privaten Informationen, die Beteiligung erzwingen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 4,
+    "confrontation": 0,
+    "planning": 2,
+    "tactical_adaptation": 4,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 7,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 5,
+    "emotional_intensity": 4,
+    "thematic_integration": 8,
+    "narrative_emergence": 6,
+    "player_agency": 7,
+    "replay_variability": 2,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 1,
+    "comeback_potential": 0
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist kooperativ und kommunikativ: Man teilt Fundstellen, zeigt Wege und prüft Vermutungen. Mechanisch könnten einzelne Personen jedoch vieles allein lösen; die Stärke der Interaktion hängt daher von der Gesprächskultur ab.",
+    "tension": "Spannung entsteht aus der Suche nach einer schwer auffindbaren Fortsetzung und aus der Erwartung, wie ein Fall tatsächlich ablief. Es gibt normalerweise keinen Zeitdruck und kaum drohende spielmechanische Konsequenzen.",
+    "confrontation": "Es gibt keine Gegnerschaft zwischen den Beteiligten. Unterschiedliche Vermutungen können diskutiert werden, führen aber nicht zu Angriffen, Konkurrenz oder Ressourcenentzug.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Man reagiert auf die aktuelle Frage, entscheidet, wo gesucht wird, und passt die Suchrichtung an neue visuelle Hinweise an.",
+    "uncertainty_and_luck": "Die Lösungen sind fest vorgegeben; Würfel, Kartenziehen oder zufällige Ereignisse beeinflussen sie nicht. Unsicherheit entsteht ausschließlich daraus, dass relevante Details noch nicht gefunden oder richtig verbunden wurden.",
+    "communication": "Hinweise wie Richtung, markante Gebäude und Bewegungsfolgen werden laufend beschrieben. Eine Gruppe kann Aufgabenbereiche verteilen, sollte aber vermeiden, dass Entdeckungen ungefragt vorweggenommen werden.",
+    "downtime_and_parallel_play": "Alle können gleichzeitig denselben Plan absuchen, weshalb formale Wartezeit gering ist. Praktisch können Sichtwinkel, Platz am Tisch oder eine besonders schnelle suchende Person andere zeitweise zu Zuschauern machen.",
+    "humor": "Der Plan enthält zahlreiche skurrile Nebenszenen und die Fälle arbeiten teilweise mit schwarzem, makabrem Humor. Wie stark darüber gelacht wird, hängt von Aufmerksamkeit und Gruppenton ab.",
+    "emotional_intensity": "Typisch sind Neugier, kurze Frustration bei übersehenen Details und befriedigende Aha-Momente. Die emotionale Intensität bleibt wegen fehlender Zeitnot und geringer Bestrafung meist moderat.",
+    "theme": "Das Ermitteln wird direkt durch Beobachten, Verfolgen und Rekonstruieren umgesetzt. Die Stadt ist nicht bloß Kulisse, sondern trägt sämtliche Spuren und erzählt die Verbrechen visuell, auch wenn die Logik oft eher suchbildartig als kriminalistisch komplex ist.",
+    "player_agency": "Die Gruppe entscheidet selbst, wie sie den Plan absucht und ob sie Karten schrittweise oder mit weniger Hilfestellung nutzt. Innerhalb eines Falls gibt es jedoch nur eine festgelegte Ereigniskette und keine verzweigten Lösungen.",
+    "mistakes_and_recovery": "Falsche Vermutungen kosten meist nur Suchzeit und können ohne dauerhafte Nachteile korrigiert werden. Ein klassischer Rückstand oder Comeback-Mechanismus ist im kooperativen, nicht kompetitiven Ablauf nicht anwendbar."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "cooperation",
+      "information_exchange"
+    ],
+    "description": "Alle arbeiten am selben Fall und tauschen Beobachtungen offen aus. Die Zusammenarbeit besteht vor allem darin, Suchbereiche zu koordinieren, Fundstellen zu beschreiben und gemeinsam zu prüfen, ob eine Bildfolge die Frage beantwortet. Da es weder individuelle Fähigkeiten noch geheime Informationen gibt, ist Kooperation hilfreich, aber strukturell nur schwach abgesichert.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "deduction",
+      "information_management",
+      "cooperation",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen betreffen vor allem Suchstrategie und Interpretation: Welcher Planbereich passt zur Frage, in welche Richtung bewegt sich eine Figur, welche frühere oder spätere Darstellung gehört zu ihr, und wann ist die Beweislage eindeutig genug? Die eigentliche Lösung ist meist durch sichtbare Details objektiv festgelegt.",
+    "interesting_dilemmas": "Das wichtigste Dilemma ist, wie viel Hilfestellung man sich durch die nächste Karte geben lässt. In der Gruppe muss außerdem abgewogen werden, ob ein Fund sofort genannt oder anderen Zeit zum eigenen Entdecken gelassen wird.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehlinterpretationen lassen sich gewöhnlich durch erneutes Suchen oder Abgleichen korrigieren. Dauerhafte spielmechanische Schäden entstehen nicht; problematischer ist versehentliches Vorblättern oder Spoilern.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information"
+    ],
+    "description": "Die Unsicherheit ist epistemisch: Alle benötigten Informationen befinden sich auf dem Plan, sind aber im visuellen Gewimmel verborgen und müssen entdeckt werden. Die Fallkarten geben Fragen und bei Bedarf schrittweise Orientierung; Zufall verändert weder Spuren noch Lösung.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ermittlung von Verbrechen und Rekonstruktion der Wege von Tätern, Opfern und Zeugen in einer belebten Stadt",
+    "integration_level": "integrated",
+    "description": "Suchen, Beschatten und Rekonstruieren sind zugleich Mechanik und thematische Handlung. Der Stadtplan zeigt nicht nur Schauplätze, sondern zeitlich versetzte Szenen, aus denen Tathergänge und Motive hervorgehen. Die Fälle umfassen Mord und andere erwachsene oder makabre Inhalte, trotz des freundlichen Wimmelbildstils.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "focused",
+      "conversational",
+      "puzzle_like",
+      "playful",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klassische Züge. Alle suchen gleichzeitig, folgen mit dem Finger möglichen Wegen, hören Fundmeldungen zu und prüfen gemeinsam, ob die aktuelle Frage beantwortet ist.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "surprise"
+    ],
+    "secondary": [
+      "frustration",
+      "delight",
+      "accomplishment",
+      "laughter"
+    ],
+    "description": "Das typische emotionale Muster wechselt zwischen konzentrierter Suche, dem Ärger über ein offenbar unsichtbares Detail und einem klaren Aha-Moment, sobald eine Figur oder Verbindung entdeckt wird. Überraschung entsteht häufig durch die visuell rekonstruierte Wendung eines Falls oder durch absurde Nebenszenen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Skurrile Alltagsszenen, visuelle Nebenhandlungen und makabre Pointen erzeugen einen trockenen, teilweise schwarzen Humor. Dieser steht nicht in jedem Fall im Mittelpunkt und kann angesichts der behandelten Verbrechen unterschiedlich aufgenommen werden.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern besteht kein regelbasierter Konflikt. Reibung kann lediglich sozial entstehen, wenn jemand Lösungen vorsagt, den Plan physisch vereinnahmt oder anderen keine eigene Entdeckungszeit lässt.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Ein Fall verläuft als Folge kurzer Fragen: lesen, suchen, Fund diskutieren, Antwort prüfen und zur nächsten Frage übergehen. Leicht auffindbare Spuren erzeugen einen schnellen Rhythmus; ein übersehenes Detail kann den Ablauf vorübergehend vollständig anhalten.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Durch simultanes Suchen gibt es wenig formale Wartezeit. Wer den Plan schlecht sehen kann oder bei visueller Suche langsamer ist, kann dennoch passiv werden, besonders wenn andere Funde sofort ausrufen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Regeln treten schnell in den Hintergrund. Besser wird man vor allem darin, Bewegungsrichtungen zu erkennen, markante Orientierungspunkte zu nutzen und den dicht illustrierten Plan systematisch statt wahllos abzusuchen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Ein Fall beginnt mit einer Ausgangsszene oder einem Verbrechen, das zunächst auf dem Plan lokalisiert werden muss. Die erste Fundstelle etabliert beteiligte Figuren und mögliche Bewegungsrichtungen.",
+    "midgame": "Die Gruppe verfolgt Wege vorwärts oder rückwärts, entdeckt Zwischenstationen und verbindet einzelne Szenen zu einer verständlichen Ereigniskette. Stockungen entstehen, wenn eine kleine oder ähnlich aussehende Figur verloren geht.",
+    "endgame": "Die letzten Fragen klären meist Täter, Motiv oder entscheidenden Ablauf und liefern einen abschließenden Aha-Moment. Die Auflösung ist eher die Bestätigung einer gefundenen Bildgeschichte als ein mechanischer Höhepunkt.",
+    "tension_curve": "variable",
+    "comeback_potential": "very_low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_low",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Die enthaltenen Fälle bieten beim ersten Durchspielen unterschiedliche Figuren, Wege und Geschichten, verwenden aber stets denselben grundlegenden Suchprozess. Gelöste Fälle verlieren stark an Reiz, weil Fundorte und Abläufe bekannt bleiben. Der Stadtplan kann weiterhin frei erkundet oder mit anderen Gruppen betrachtet werden, doch echte Fallwiederholung bietet wenig neue Herausforderung."
+  },
+  "friction_points": [
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Eine schnelle suchende Person kann die meisten Entdeckungen vorwegnehmen",
+      "why_it_may_bother_some_players": "Da alle Informationen offen sind und keine Rollen die Beteiligung verteilen, können langsamere oder zurückhaltende Personen zu Zuschauern werden.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Gleichförmiger Kernablauf über viele Fälle",
+      "why_it_may_bother_some_players": "Fast jede Aufgabe besteht aus Lokalisieren, Verfolgen und Abgleichen; wer stärkere mechanische oder deduktive Abwechslung erwartet, kann den Ablauf repetitiv finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Visuelle Suche dominiert die Ermittlungslogik",
+      "why_it_may_bother_some_players": "Viele Lösungen verlangen eher scharfe Augen und räumliches Verfolgen als komplexes Schlussfolgern aus widersprüchlichen Indizien.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Begrenzte Wiederholbarkeit gelöster Fälle",
+      "why_it_may_bother_some_players": "Sobald Fundorte und Ereignisfolgen bekannt sind, lässt sich die ursprüngliche Such- und Überraschungserfahrung kaum wiederherstellen.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "other",
+      "aspect": "Makabre Inhalte im freundlichen Wimmelbildstil",
+      "why_it_may_bother_some_players": "Mord, Tod und weitere erwachsene Delikte können trotz der cartoonhaften Darstellung unangenehm wirken oder mit der optischen Zugänglichkeit kollidieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Physische Sicht- und Zugangsprobleme am großen gemeinsamen Plan",
+      "why_it_may_bother_some_players": "Kleine Details, ungünstige Blickwinkel und begrenzter Platz am Plan können die Beteiligung erschweren; eingeschränktes Sehvermögen wirkt sich besonders stark aus.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam Wimmelbilder systematisch absuchen",
+      "Freude daran haben, Figurenwege räumlich und zeitlich zu verfolgen",
+      "kooperative Rätsel ohne Zeitdruck und harte Bestrafung mögen",
+      "Aha-Momente aus visuellen Details stärker schätzen als komplexe Regellogik",
+      "kleine, makabre Bildgeschichten und trockenen schwarzen Humor mögen",
+      "offen kommunizieren und Entdeckungen fair mit der Gruppe teilen"
+    ],
+    "less_suitable_for_players_who": [
+      "komplexe Deduktion mit mehreren plausiblen Hypothesen erwarten",
+      "gelöste Inhalte häufig erneut spielen möchten",
+      "visuelle Suchaufgaben anstrengend oder frustrierend finden",
+      "eine starke individuelle Rolle oder asymmetrische Fähigkeiten in kooperativen Spielen benötigen",
+      "bei makabren Kriminalthemen empfindlich sind",
+      "sich in offenen Kooperationsspielen leicht von schnelleren Mitspielern übergangen fühlen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "puzzle_like",
+      "spatial",
+      "simultaneous",
+      "low_downtime",
+      "thematic",
+      "story_generating",
+      "group_dependent",
+      "controlled",
+      "focused"
+    ],
+    "similar_experience_tags": [
+      "cooperative_visual_puzzle",
+      "shared_observation_game",
+      "spatial_deduction",
+      "guided_case_investigation",
+      "picture_search_story_game"
+    ],
+    "primary_experience_family": "Kooperatives visuelles Such- und Ermittlungsrätsel",
+    "secondary_experience_families": [
+      "Räumliche Deduktion",
+      "Gemeinsames Wimmelbildspiel",
+      "Geführtes Fallspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "MicroMacro: Crime City ist ein kooperatives visuelles Ermittlungsrätsel auf einem großen, dicht illustrierten Stadtplan. Die Gruppe beantwortet Fallfragen, indem sie Personen und Orte findet, Figuren über mehrere zeitlich versetzte Darstellungen verfolgt und daraus Verbrechen rekonstruiert. Der Kernreiz sind genaue Beobachtung, räumliche Orientierung und gemeinsame Aha-Momente; komplexe Deduktion oder langfristige Planung stehen weniger im Vordergrund. Zufall spielt praktisch keine Rolle, und alle können gleichzeitig suchen. Kommunikation ist hilfreich, aber die offene Informationslage erlaubt einer schnellen Person, Lösungen zu dominieren. Das Spiel wirkt konzentriert, neugierig, zugänglich und gelegentlich makaber-humorvoll. Es passt besonders zu Gruppen, die Wimmelbilder, visuelle Details und kooperative Rätsel ohne Zeitdruck mögen, bietet gelösten Fällen jedoch nur geringe Wiederholbarkeit.",
+    "preference_match_signals": [
+      "mag kooperative visuelle Rätsel",
+      "mag genaue Beobachtung",
+      "mag räumliches Verfolgen",
+      "mag gemeinsame Aha-Momente",
+      "mag Spiele ohne Zufall",
+      "mag simultanes Spielen",
+      "mag bildgestützte Kriminalgeschichten"
+    ],
+    "preference_mismatch_signals": [
+      "erwartet komplexe logische Deduktion",
+      "möchte hohe Wiederholbarkeit derselben Inhalte",
+      "mag keine visuellen Suchaufgaben",
+      "mag keine makabren Kriminalthemen",
+      "möchte klar getrennte Spielerrollen",
+      "mag keine gruppenabhängige Kooperation"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "visual_search",
+      "hidden_object",
+      "spatial_tracking",
+      "crime_investigation",
+      "shared_map",
+      "simultaneous",
+      "low_luck",
+      "guided_cases",
+      "observation",
+      "group_dependent",
+      "limited_replayability"
+    ],
+    "embedding_text": "MicroMacro: Crime City ist ein kooperatives Such- und Ermittlungsspiel, bei dem sämtliche Fälle auf einem großen, dicht illustrierten Stadtplan gelöst werden. Die Gruppe liest Fallfragen, lokalisiert Personen und Schauplätze und verfolgt Figuren über mehrere Darstellungen hinweg. Der Plan bildet Raum und Zeit gleichzeitig ab: Eine Person erscheint entlang ihres Weges wiederholt, sodass sich Tatvorbereitung, Verbrechen und Folgen als visuelle Ereigniskette rekonstruieren lassen. Die wichtigsten Fähigkeiten sind genaue Beobachtung, räumliche Orientierung und das Erkennen kleiner Bilddetails. Deduktion ist vorhanden, bleibt aber meist geradliniger als in komplexen Logik- oder Kriminalspielen. Es gibt praktisch keinen Zufall, keine langfristige Planung und keine Bestrafung für falsche Vermutungen. Spannung entsteht durch schwer auffindbare Spuren, überraschende Zusammenhänge und befriedigende Aha-Momente, nicht durch Zeitdruck. Alle können gleichzeitig suchen und Beobachtungen austauschen, wodurch wenig formale Wartezeit entsteht. Die offene Kooperation ist jedoch stark gruppenabhängig: Eine schnelle oder dominante Person kann Lösungen vorwegnehmen und andere zu Zuschauern machen. Der freundliche Wimmelbildstil trägt makabre Verbrechen, schwarzen Humor und zahlreiche skurrile Nebenszenen. Die Fälle erzeugen kleine, klar rekonstruierbare Geschichten, sind nach ihrer Lösung aber nur begrenzt wiederholbar. Das Spiel passt zu Menschen, die gemeinsame Wimmelbilder, visuelle Rätsel, kontrollierte Kooperation und kriminalistische Bildgeschichten mögen; weniger zu Gruppen, die vielschichtige Hypothesenbildung, individuelle Rollen oder dauerhaft wiederspielbare Systeme suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit und der Anteil echter Deduktion unterscheiden sich deutlich zwischen den einzelnen Fällen und je nachdem, ob die Karten schrittweise oder mit weniger Hilfestellung genutzt werden.",
+      "Humor und emotionale Wirkung der makabren Inhalte hängen stark von Gruppe und persönlicher Sensibilität ab."
+    ]
+  }
+}

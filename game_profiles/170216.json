@@ -1,0 +1,398 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Blood Rage",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Blood Rage führt man einen asymmetrisch entwickelten Wikingerclan durch drei Zeitalter, draftet Karten, verbessert Einheiten und kämpft um Provinzen des untergehenden Midgard. Der Reiz liegt darin, aus Kartenkombinationen, Mehrheiten und bewusst gewählten Schlachten möglichst viel Ruhm zu gewinnen. Die Partie fühlt sich konfrontativ, taktisch und zunehmend explosiv an, wobei selbst Niederlagen Teil eines starken Plans sein können.",
+    "core_hook": "Schlachten und der unvermeidliche Weltuntergang werden zu planbaren Wertungswerkzeugen, sodass eine absichtlich verlorene Armee ebenso wertvoll sein kann wie ein militärischer Sieg.",
+    "player_mindset": "Welche Kartenkombination trägt meine Strategie, wo kann ich Mehrheiten erzwingen oder bluffen, und wann lohnt es sich mehr, eine Schlacht zu verlieren als sie zu gewinnen?",
+    "one_paragraph_summary": "Blood Rage verbindet Kartendrafting, asymmetrische Clanentwicklung und enges Area Control zu einem konfliktbetonten Optimierungsspiel. Karten bestimmen nicht nur die Stärke im Kampf, sondern eröffnen unterschiedliche Wege zu Ruhm: siegreiche Schlachten, erfüllte Aufträge, Plünderungen, Aufwertungen oder lukrative Verluste. Da Provinzen knapp sind, Ragnarök Gebiete dauerhaft vernichtet und Einheiten Plätze belegen, beeinflussen die Mitspieler fast jede Entscheidung. Zufall spielt nach dem Draft nur eine geringe Rolle; Unsicherheit entsteht vor allem durch verdeckte Kampfkarten, unbekannte Draftentscheidungen und gegnerische Kombinationen. Gute Partien belohnen sowohl langfristigen Aufbau als auch opportunistisches Timing."
+  },
+  "core_experience": {
+    "what_you_do": "Über drei Zeitalter draftet man Karten, setzt Einheiten in Provinzen ein, verbessert Clanwerte und Fähigkeiten, erfüllt geheime Aufträge und plündert Gebiete. Bei Plünderungen können mehrere Clans in eine Schlacht hineingezogen werden; verdeckt gewählte Kampfkarten, Einheitenstärke und Karteneffekte entscheiden den Ausgang. Gleichzeitig plant man um Ragnarök herum, das am Ende jedes Zeitalters eine Provinz zerstört und dort stehende Figuren nach Walhall schickt.",
+    "central_appeal": [
+      {
+        "type": "combo_building",
+        "label": "Clanstrategie aus Kartenkombinationen",
+        "explanation": "Gedraftete Aufwertungen, Kampfkarten und Aufträge lassen sich zu deutlich unterschiedlichen Strategien verbinden, etwa militärischer Dominanz, Auftragswertung oder Ruhm durch Verluste."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Dichte Kämpfe um knappen Raum",
+        "explanation": "Einheiten belegen begrenzte Plätze, Plünderungen lösen Mehrparteienkämpfe aus und starke Belohnungen können den Gegnern unmittelbar vorenthalten werden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Opportunistisches Timing",
+        "explanation": "Die Reihenfolge von Invasionen, Aufwertungen und Plünderungen muss laufend an besetzte Provinzen, verbleibende Wut und erkennbare gegnerische Pläne angepasst werden."
+      },
+      {
+        "type": "risk_management",
+        "label": "Produktive Niederlagen",
+        "explanation": "Verluste sind nicht automatisch Rückschläge: Mit passenden Karten oder einer Position in einer Ragnarök-Provinz können gefallene Figuren erheblichen Ruhm erzeugen."
+      },
+      {
+        "type": "drafting_competition",
+        "label": "Umkämpfter Kartendraft",
+        "explanation": "Jede gewählte Karte stärkt den eigenen Plan und entzieht zugleich anderen mögliche Kombinationen; Kenntnis der Karten erhöht die Bedeutung defensiver Draftentscheidungen."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Kartendraft legt in jedem Zeitalter zugleich Aktionsmöglichkeiten, Kampfstärke, Aufträge und langfristige Clanentwicklung fest.",
+      "Niederlagen können durch Loki-orientierte Effekte und Walhall-Synergien zu einer eigenständigen, konkurrenzfähigen Strategie werden.",
+      "Ragnarök verkleinert den Spielplan schrittweise und macht die verbleibenden Provinzen immer umkämpfter.",
+      "Kämpfe sind weitgehend deterministisch, bleiben aber durch verdeckte Kampfkarten und mögliche Verstärkungen psychologisch unsicher.",
+      "Monster und Clanaufwertungen verändern Kosten, Stärke und Einsatzregeln so stark, dass sich Clans im Verlauf deutlich auseinanderentwickeln.",
+      "Wut ist zugleich Aktionsbudget und Temporessource: Wer sie schlecht einteilt, kann ein Zeitalter frühzeitig nur noch beobachten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 3,
+    "group_dependency": 5,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 7,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Provinzplätze, Plünderungsbelohnungen und Karten sind knapp. Gegner können Gebiete besetzen, Schlachten verstärken, wichtige Karten wegdraften und durch ihr Timing ganze Aktionsfolgen verändern.",
+    "tension": "Spannung entsteht aus drohenden Plünderungen, verdeckten Kampfkarten, knapper Wut und dem Wissen, dass Ragnarök den Raum dauerhaft verengt. Besonders im letzten Zeitalter können einzelne Kämpfe sehr hohe Ruhmwerte bewegen.",
+    "confrontation": "Der Kampf um Provinzen ist zentral und ausdrücklich aggressiv. Figuren werden regelmäßig vernichtet, Belohnungen verweigert und Mehrheiten unmittelbar angegriffen, auch wenn Verluste weniger endgültig sind als in vielen Konfliktspielen.",
+    "planning_vs_reacting": "Der Draft und die Clanaufwertungen verlangen einen langfristigen strategischen Rahmen. Die konkrete Zugfolge bleibt jedoch taktisch, weil Besetzungen, gegnerische Wutreserven und überraschende Kampfkarten laufend Reaktionen erzwingen.",
+    "uncertainty_and_luck": "Der Kartendraft enthält eine zufällige Verteilung, doch die Karten werden bewusst ausgewählt und weitergegeben. Im Kampf werden keine Würfel geworfen; Unsicherheit entsteht hauptsächlich aus verdeckten Händen, gegnerischen Entscheidungen und noch unbekannten Kombinationen.",
+    "communication": "Absprachen und Drohungen sind möglich, aber nicht regelnotwendig. Der wichtigste Austausch erfolgt über Positionierung, sichtbare Aufwertungen, provozierte Kämpfe und das Lesen gegnerischer Absichten.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, doch Ketten aus Aufwertungen, Invasionen und Kämpfen können Denkpausen erzeugen. Fremde Züge sind relevant und sollten beobachtet werden; echtes paralleles Planen ist begrenzt, weil sich die Lage häufig verändert.",
+    "humor": "Komik entsteht gelegentlich aus überdimensionierten Monstern, überraschenden Kampfkarten oder einer Armee, die absichtlich in den Untergang marschiert. Humor ist jedoch kein tragendes Spielelement.",
+    "emotional_intensity": "Große Schlachten, Bluffmomente und hohe Wertungssprünge erzeugen Triumph, Schadenfreude und Frustration. Dass ein vermeintlich erfolgreicher Angriff dem Verlierer nützen kann, verstärkt die emotionalen Wendungen.",
+    "theme": "Der Kampf um Ruhm vor dem unausweichlichen Weltende wird mechanisch durch Ragnarök, Walhall, Plünderungen und die Belohnung heroischer Verluste getragen. Die Kartenkombinationen bleiben zugleich klar als optimierbares Eurogame-System erkennbar.",
+    "player_agency": "Nach dem Draft werden Ergebnisse überwiegend durch Kartenwahl, Positionierung, Ressourcenmanagement und Timing bestimmt. Verdeckte Informationen begrenzen die Berechenbarkeit, ohne Entscheidungen durch starken Zufall zu ersetzen.",
+    "mistakes_and_recovery": "Ein schwacher Draft, verschwendete Wut oder eine schlecht getimte Schlacht kann ein ganzes Zeitalter beeinträchtigen und langfristige Synergien kosten. Spätere Karten und hohe Endwertungen erlauben Aufholbewegungen, doch ein gut aufgebauter Vorsprung ist schwer vollständig einzuholen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "drafting_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Interaktion durchzieht Draft und Spielplan. Man konkurriert um Karten, Provinzplätze, Mehrheiten und einmalige Plünderungsbelohnungen; eine Plünderung lädt Gegner zudem ein, den Kampf durch Verstärkungen zu beeinflussen. Selbst scheinbar passive Positionierung kann Räume blockieren oder einen Gegner zu einer ungünstigen Schlacht zwingen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "risk_management",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "opportunism",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Man entscheidet, welche Karten eine tragfähige Strategie bilden, wann Wut in Aufwertungen oder Präsenz investiert wird, welche Provinzen eine Plünderung wert sind und welche Kampfkarten für spätere Konflikte zurückgehalten werden. Sichtbare Clanwerte und Aufwertungen erlauben Berechnung, während verdeckte Hände und gegnerisches Timing vollständige Sicherheit verhindern.",
+    "interesting_dilemmas": "Eine starke Karte kann den eigenen Plan verbessern oder defensiv gewählt werden, damit ein Gegner seine Kombination nicht vollendet. Auf dem Spielplan steht häufig eine sichere kleine Belohnung gegen einen riskanten großen Kampf, und manchmal ist die entscheidende Frage nicht, ob man gewinnen kann, sondern ob eine Niederlage mehr Ruhm bringt.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler im frühen Draft oder bei Clanaufwertungen können eine Strategie über mehrere Zeitalter schwächen. Wer Wut zu schnell ausgibt, verliert Handlungsspielraum; wer sie zu lange spart, kann wichtige Provinzen und Belohnungen verpassen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die verfügbaren Karten eines Zeitalters und ihre Verteilung variieren, werden aber durch Draftentscheidungen kontrolliert. Auf dem Spielplan sind Stärke und Aufwertungen sichtbar; verborgen bleiben vor allem Kampfkarten, Aufträge und die genaue Absicht der Gegner.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Wikingerclans kämpfen während Ragnarök um Ruhm, plündern Midgard und schicken gefallene Krieger nach Walhall.",
+    "integration_level": "integrated",
+    "description": "Der bevorstehende Untergang ist kein bloßer Hintergrund: Provinzen werden vernichtet, gefallene Figuren kehren aus Walhall zurück und heroische Verluste können Ruhm bringen. Plünderungen, Clanaufwertungen und mythologische Monster stützen das Gefühl eines letzten, eskalierenden Ringens, auch wenn die präzise Kartenoptimierung stets sichtbar bleibt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Provinzen sich füllen, wie viel Wut die Gegner noch besitzen, welche Aufwertungen offenliegen und ob eine Plünderung vorbereitet wird. Bei Kämpfen prüft man mögliche Verstärkungen und versucht aus früher gespielten oder gedrafteten Karten auf gegnerische Hände zu schließen.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "triumph",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "anticipation",
+      "regret",
+      "confidence",
+      "uncertainty"
+    ],
+    "description": "Die Partie erzeugt vor allem kämpferische Spannung und das befriedigende Gefühl, eine Kartenkombination oder einen Bluff richtig eingesetzt zu haben. Große Wertungssprünge und unerwartet profitable Niederlagen sorgen für Überraschung; blockierte Pläne oder ein verlorener Schlüsselkampf können entsprechend frustrieren."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Humor tritt eher punktuell auf, etwa wenn ein scheinbarer Verlierer durch seinen Untergang mehr Ruhm erhält als der Sieger oder ein Monster eine Provinz unerwartet kippt. Die Grundstimmung bleibt ernsthaft kompetitiv.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt entsteht durch das Besetzen begrenzter Provinzplätze und durch Plünderungen, bei denen Einheiten vernichtet und Belohnungen gewonnen werden. Der Kampf ist direkt, aber nicht rein destruktiv, weil gefallene Figuren zurückkehren und manche Strategien gerade vom Verlieren profitieren.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen schnellem Draft, kurzen Einzelaktionen und konzentrierten Kampfauflösungen. Mit zunehmender Kartenkenntnis wird der Ablauf flüssiger, doch komplexe Kombinationen und die Reihenfolge mehrerer möglicher Aktionen können das Tempo bremsen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Einzelne Aktionen sind meist knapp, und die veränderliche Brettlage hält fremde Züge relevant. Längere Pausen entstehen vor allem, wenn jemand zahlreiche Kartenoptionen bewertet oder ein Mehrparteienkampf mehrere Verstärkungs- und Kartenschritte umfasst; wer seine Wut früh verbraucht, kann den Rest eines Zeitalters nur noch beobachten.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der grundlegende Aktionsablauf ist geradlinig, doch Meisterschaft verlangt Kenntnis des Kartenpools, möglicher Synergien, Kampfkarten und der ungewöhnlichen Wertlogik von Niederlagen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Das erste Zeitalter dient dem Aufbau einer strategischen Richtung, doch frühe Aufwertungen und Plünderungen können bereits wichtige Clanwerte und Tempovorteile sichern.",
+    "midgame": "Im zweiten Zeitalter werden Kombinationen deutlicher, Provinzen knapper und gegnerische Strategien lesbarer. Konflikte um Schlüsselbelohnungen nehmen zu.",
+    "endgame": "Das letzte Zeitalter bietet hohe Ruhmwerte, starke Karten und wenig Raum. Große Schlachten, vervielfachte Clanwerte und der finale Ragnarök können die Wertung stark verschieben.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Draftverteilungen, Kartenkombinationen, Monster, Aufträge und gegnerische Strategien erzeugen wechselnde Clanprofile. Der feste Grundrhythmus bleibt erkennbar, doch die Frage, welche Synergien verfügbar sind und wie aggressiv die Gruppe um Provinzen kämpft, verändert den Verlauf deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkter Kampf um Provinzen und Belohnungen",
+      "why_it_may_bother_some_players": "Eigene Figuren werden regelmäßig vernichtet, Pläne blockiert und wertvolle Plünderungen unmittelbar bestritten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen eines schwachen Drafts oder Wutmanagements",
+      "why_it_may_bother_some_players": "Eine unpassende Kartenbasis oder früh verbrauchte Wut kann den Handlungsspielraum eines ganzen Zeitalters und spätere Synergien deutlich einschränken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Timing- und Kombinationsentscheidungen",
+      "why_it_may_bother_some_players": "Wer alle Kampfkarten, Mehrheiten und möglichen Reaktionen berechnen möchte, kann den ansonsten knappen Zugrhythmus merklich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Vorteil durch Kenntnis des Kartenpools",
+      "why_it_may_bother_some_players": "Erfahrene Spieler erkennen starke Synergien und defensive Draftentscheidungen früher; Neulinge können Karten weitergeben, deren Bedeutung sie noch nicht einschätzen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Einfluss auf entscheidende Mehrparteienkämpfe",
+      "why_it_may_bother_some_players": "Späte Verstärkungen oder die Wahl eines Angriffsziels können mitentscheiden, welcher andere Clan eine wichtige Belohnung oder Wertung erhält.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Frühes Ausscheiden aus einem Zeitalter durch verbrauchte Wut",
+      "why_it_may_bother_some_players": "Wer keine bezahlbaren Aktionen mehr ausführen kann, bleibt bis zum Ende des Zeitalters überwiegend Beobachter, während andere weiter agieren.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Konkurrenz um Raum, Mehrheiten und Belohnungen mögen",
+      "gerne Karten draften und daraus langfristige Kombinationen entwickeln",
+      "strategische Planung mit häufigen taktischen Anpassungen verbinden möchten",
+      "verdeckte Kampfkarten und psychologisches Lesen spannender als Würfelkämpfe finden",
+      "ungewöhnliche Wertungslogiken mögen, bei denen auch Verluste produktiv sein können",
+      "während fremder Züge aufmerksam Positionen, Ressourcen und mögliche Angriffe beobachten",
+      "thematische Konfliktspiele mit klarer Eurogame-Optimierung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "direkte Angriffe und die Vernichtung eigener Einheiten frustrierend finden",
+      "möglichst ungestört einen persönlichen Aufbauplan verfolgen möchten",
+      "Kartendrafting mit deutlichem Wissensvorteil erfahrener Spieler nicht mögen",
+      "eine vollständig berechenbare Brettlage ohne verdeckte Kampfkarten bevorzugen",
+      "Fehler ohne längerfristige Folgen korrigieren können möchten",
+      "starke Wertungssprünge im letzten Zeitalter als unbefriedigend empfinden",
+      "bei verbrauchtem Aktionsbudget nicht auf das Ende einer Runde warten möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "opportunistic",
+      "combo_driven",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "reactive",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "draft_driven_area_control",
+      "high_interaction_euro",
+      "tactical_conflict_game",
+      "combo_driven_majority_game",
+      "deterministic_combat_bluffing"
+    ],
+    "primary_experience_family": "Kartengesteuertes Area-Control- und Konfliktspiel",
+    "secondary_experience_families": [
+      "Drafting mit Kombinationsaufbau",
+      "Asymmetrische Clanentwicklung",
+      "Mehrheiten- und Positionskampf",
+      "Taktisches Handmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Blood Rage ist ein kartengesteuertes Area-Control-Spiel, in dem Wikingerclans über drei Zeitalter Karten draften, Einheiten und Clanwerte verbessern, Provinzen plündern und Aufträge erfüllen. Der Kernreiz liegt in der Verbindung aus langfristigem Kombinationsaufbau und unmittelbarem Positionskampf: Karten können Siege, Aufträge oder sogar absichtliche Verluste besonders wertvoll machen. Die Interaktion ist sehr hoch, weil Provinzplätze, Plünderungsbelohnungen und Draftkarten knapp sind. Kämpfe verwenden keine Würfel; Unsicherheit entsteht durch verdeckte Kampfkarten, gegnerische Entscheidungen und wechselnde Kartenverteilungen. Ragnarök zerstört schrittweise Provinzen und lässt die Partie räumlich wie emotional eskalieren. Das Spiel passt besonders zu Spielern, die direkte Konfrontation, taktische Anpassung, Drafting und hohe Entscheidungskontrolle mögen und bereit sind, gegnerische Kombinationen aufmerksam zu lesen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag Area Control und Mehrheitenkämpfe",
+      "mag Kartendrafting",
+      "mag Combo-Aufbau",
+      "mag taktische Anpassung",
+      "mag hohe Entscheidungskontrolle",
+      "mag verdeckte Kampfkarten statt Würfelkämpfen",
+      "mag thematisch eingebettete Konflikte"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "möchte ungestört einen eigenen Aufbau verfolgen",
+      "mag keine destruktiven Kämpfe",
+      "möchte geringe Vorteile durch Kartenkenntnis",
+      "mag keine langfristig wirksamen Fehler",
+      "möchte jederzeit gleichmäßig viele Aktionen ausführen",
+      "mag keine starken Wertungssprünge"
+    ],
+    "comparison_keywords": [
+      "area_control",
+      "card_drafting",
+      "high_interaction",
+      "direct_conflict",
+      "combo_building",
+      "deterministic_combat",
+      "hidden_combat_cards",
+      "asymmetric_development",
+      "resource_management",
+      "tactical",
+      "strategic",
+      "ragnarok",
+      "productive_losses",
+      "high_agency"
+    ],
+    "embedding_text": "Blood Rage verbindet Kartendrafting, asymmetrische Clanentwicklung und Area Control in einem stark interaktiven Konfliktspiel. Über drei Zeitalter wählen die Spieler Aufwertungen, Kampfkarten und geheime Aufträge, setzen Einheiten in knappe Provinzen ein und plündern Gebiete für dauerhafte Verbesserungen. Zentrale Entscheidungen betreffen den Aufbau tragfähiger Kartenkombinationen, das Management der begrenzten Wut, das Timing von Invasionen und Plünderungen sowie die Frage, welche Schlachten gewonnen oder bewusst verloren werden sollen. Kämpfe kommen ohne Würfel aus; sichtbare Einheitenstärke wird durch verdeckte Kampfkarten, Verstärkungen und psychologisches Lesen ergänzt. Dadurch bleibt die Kontrolle hoch, obwohl gegnerische Hände und Absichten Unsicherheit erzeugen. Ragnarök vernichtet nach jedem Zeitalter eine Provinz, schickt dortige Figuren nach Walhall und verengt den Spielraum, wodurch Konflikt und Spannung stetig eskalieren. Das Thema des ruhmsuchenden Wikingerclans ist eng mit Plünderungen, heroischen Verlusten, wiederkehrenden Kriegern und dem unvermeidlichen Weltende verbunden. Typische Emotionen sind Spannung, Triumph, Schadenfreude, Überraschung und Frustration über blockierte Pläne. Reibung entsteht durch direkte Zerstörung, langfristig wirksame Draftfehler, Vorteile aus Kartenkenntnis und mögliche Wartezeit nach früh verbrauchter Wut. Das Erlebnis passt zu Spielern, die konfrontative Mehrheitenkämpfe, taktische Anpassung, Combo-Aufbau und hohe Agency mögen, weniger zu Gruppen, die friedlichen Parallelaufbau oder folgenarme Fehler bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Downtime, Kingmaking-Potenzial und die wahrgenommene Stärke einzelner Kartenstrategien variieren merklich mit Gruppengröße, Erfahrung und Spielstil."
+    ]
+  }
+}

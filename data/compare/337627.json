@@ -1,0 +1,141 @@
+{
+  "id": 337627,
+  "name": "Voidfall",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Cooperative"
+  ],
+  "year": 2023,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "1",
+  "minPlaytime": 90,
+  "maxPlaytime": 240,
+  "complexity": 4.62,
+  "rating": 8.5,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 2,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 6,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 5,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 9,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag langfristige strategische Planung",
+    "mag komplexe Ressourcenoptimierung",
+    "mag deterministische Konfliktauflösung",
+    "mag räumliche Logistik und Gebietsdruck",
+    "mag asymmetrische Fraktionen",
+    "mag hohe Spielerautonomie",
+    "mag variable Szenarien",
+    "mag anspruchsvolle Engine- und Combo-Planung"
+  ],
+  "preference_mismatch_signals": [
+    "möchte sehr kurze und intuitive Züge",
+    "möchte wenig Downtime",
+    "mag keine hohe Regeldichte",
+    "mag keine harten Planungsfehler",
+    "erwartet stark zufallsgeprägte Schlachten",
+    "bevorzugt charakterzentriertes Storytelling",
+    "mag keine umfangreiche Zustandsverwaltung"
+  ],
+  "comparison_keywords": [
+    "space_strategy",
+    "deterministic_combat",
+    "high_agency",
+    "optimization",
+    "asymmetry",
+    "area_control",
+    "civilization_building",
+    "spatial_logistics",
+    "scenario_variability",
+    "focus_card_actions",
+    "low_luck",
+    "analysis_paralysis",
+    "tableau_development"
+  ],
+  "short_profile": {
+    "elevator_description": "In Voidfall führt man ein asymmetrisches Haus durch eine galaktische Krise, entwickelt Technologien, baut Sektoren aus und setzt Flotten ein, um Einfluss und sichere Grenzen zu schaffen. Der Kern ist kein würfelgetriebener Eroberungskrieg, sondern ein eng verzahntes Optimierungs- und Logistikpuzzle mit deterministisch aufgelösten Kämpfen. Das Spiel fühlt sich strategisch, anspruchsvoll und kontrolliert an, verlangt aber fortlaufend taktische Anpassung an Mitspieler, Szenarioziele und die Bedrohung durch die Voidborn.",
+    "core_hook": "Ein episch inszenierter Weltraumkonflikt wird als weitgehend deterministisches Eurogame gespielt, in dem selbst Schlachten vor allem Fragen effizienter Vorbereitung, Logistik und Aktionsökonomie sind.",
+    "player_mindset": "Welche wenigen Aktionen bringen meinen langfristigen Aufbau, die aktuellen Wertungsziele und meine militärische Position gleichzeitig voran, ohne eine verwundbare Grenze oder ineffiziente Produktionskette zu hinterlassen?"
+  },
+  "compact_summary": "Voidfall ist ein komplexes Weltraum-Strategiespiel, in dem asymmetrische Häuser über Fokus-Karten Technologien entwickeln, Ressourcen und Bevölkerung verwalten, Sektoren ausbauen und Flotten bewegen. Sein Kernreiz liegt in der Verbindung aus langfristigem Zivilisationsaufbau, räumlicher Logistik und sehr dichter Aktionsoptimierung. Kämpfe werden weitgehend deterministisch aufgelöst; Spannung entsteht daher weniger durch Würfelglück als durch Vorbereitung, Grenzdruck, knappe Aktionen und gegnerische Reaktionen. Die gemeinsame Karte sorgt für hohe Interaktion, obwohl ein beträchtlicher Teil der Wirtschaft im eigenen Tableau optimiert wird. Das Spiel bietet hohe Kontrolle, starke Variabilität und anspruchsvolle strategische Planung, verlangt aber genaue Regelkenntnis und kann durch lange Denkzüge erhebliche Downtime erzeugen. Es passt besonders zu Spielern, die komplexe Eurogame-Systeme, kalkulierbaren Konflikt und wiederholt erkundbare Asymmetrie mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Aufbaupläne mit taktischer Karten- und Grenzbeobachtung verbinden",
+      "deterministische Kämpfe und hohe Kontrolle gegenüber würfelgetriebenen Schlachten bevorzugen",
+      "Freude an komplexen Aktionsketten, Ressourcenlogistik und Effizienzoptimierung haben",
+      "asymmetrische Fraktionen und stark variable Szenarien wiederholt erkunden möchten",
+      "Konflikt als kalkulierte strategische Investition statt als permanentes Take-that mögen",
+      "bereit sind, ein symbol- und detailreiches System über mehrere Partien zu meistern"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Züge ohne umfangreiche Vorausberechnung bevorzugen",
+      "bei fremden Optimierungszügen möglichst wenig warten möchten",
+      "Weltraumkonflikte vor allem wegen dramatischer Würfelwürfe und überraschender Schlachtergebnisse spielen",
+      "Fehler gern schnell und ohne hohe Opportunitätskosten korrigieren möchten",
+      "eine stark erzählerische Kampagne oder charakterzentrierte Geschichte erwarten",
+      "umfangreiche Symbolik, Zustandsverwaltung und Regeldetails als belastend empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr grosser, verzahnter Entscheidungsraum",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Viele Aktionen haben Voraussetzungen, Folgeeffekte und langfristige Konsequenzen. Gründliche Spieler können deshalb lange rechnen, bevor sie eine Fokus-Karte festlegen."
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Hohe Dichte an Symbolen, Technologien und Sondereffekten",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Systeme lieber intuitiv erfasst, kann die präzise Prüfung von Begriffen, Reichweiten und Karteneffekten als belastend empfinden."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Optimierungszüge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Mehrteilige Aktionsketten und Kampfberechnungen können fremde Züge verlängern, besonders solange das System noch nicht verinnerlicht ist."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Teure Planungsfehler",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine fehlende Voraussetzung oder schlecht gewählte Fokus-Reihenfolge kann mehrere spätere Aktionen schwächen, ohne dass Zufall oder starke Aufholmechanismen den Fehler leicht ausgleichen."
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Verwaltung zahlreicher miteinander verbundener Zustände",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ressourcen, Bevölkerung, Technologien, Flottenstärke, Korruption und Sektoreffekte müssen präzise verfolgt werden, was den Spielfluss für manche Gruppen technisch wirken lässt."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung nach strukturellem Rückstand",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer bei Wirtschaft, Position und Aktionsökonomie zurückfällt, muss knappe Züge für Reparaturen verwenden und kann einen gut aufgebauten Vorsprung nur schwer einholen."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Eingriffe in umkämpfte Sektoren",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ein Spieler ohne realistische Siegchance kann durch Angriffe oder Positionsentscheidungen beeinflussen, welcher Konkurrent wichtige Punkte oder Gebiete erhält."
+    }
+  ]
+}

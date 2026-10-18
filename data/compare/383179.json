@@ -1,0 +1,134 @@
+{
+  "id": 383179,
+  "name": "Age of Innovation",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "1-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 40,
+  "maxPlaytime": 200,
+  "complexity": 4.27,
+  "rating": 8.42,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 4,
+    "luck_influence": 1,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag langfristige strategische Planung",
+    "mag anspruchsvolle Ressourcenoptimierung",
+    "mag räumlichen Wettbewerb und Blockieren",
+    "mag variable asymmetrische Fähigkeiten",
+    "mag hohe Kontrolle und wenig Zufall",
+    "mag taktische Anpassung innerhalb eines langfristigen Plans",
+    "mag verzahnte Wirtschaftssysteme"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine harten Folgen früher Fehler",
+    "möchte geringes Analyseparalyse-Risiko",
+    "mag keine räumlichen Blockaden",
+    "möchte starke Aufholmechanismen",
+    "sucht starkes narratives Eintauchen",
+    "bevorzugt einfache und unmittelbar lesbare Strategien"
+  ],
+  "comparison_keywords": [
+    "high_interaction_euro",
+    "terraforming",
+    "spatial_competition",
+    "asymmetry",
+    "resource_optimization",
+    "engine_building",
+    "technology_tracks",
+    "city_building",
+    "low_luck",
+    "high_agency",
+    "long_term_planning",
+    "blocking",
+    "variable_setup",
+    "unforgiving"
+  ],
+  "short_profile": {
+    "elevator_description": "Man entwickelt eine asymmetrische Fraktion auf einer eng umkämpften Landschaft, terraformt Gelände, errichtet Gebäude und verbindet sie zu Städten. Einkommen, Aktionsökonomie, Forschung und wechselnde Rundenziele müssen langfristig aufeinander abgestimmt werden, während gegnerische Expansion den eigenen Raum laufend verändert. Das Spiel fühlt sich dicht, kontrolliert und stark strategisch an, verlangt aber regelmäßig taktische Kurskorrekturen.",
+    "core_hook": "Die frei kombinierbaren Fraktions-, Heimatgelände- und Palastfähigkeiten machen aus einem hochgradig verzahnten Gebietsentwicklungsspiel in jeder Partie ein neues strategisches Optimierungsproblem.",
+    "player_mindset": "Wie verzahne ich Expansion, Einkommenszyklen, Forschung, Städtebau und Rundenziele so, dass ich effizient wachse, ohne mir wichtige Räume oder Aktionsfenster nehmen zu lassen?"
+  },
+  "compact_summary": "Age of Innovation ist ein dichtes, weitgehend deterministisches Strategiespiel über Terraforming, Gebäudewachstum, Städtebau, Forschung und Innovationen. Man entwickelt eine variable asymmetrische Fraktion, baut eine Einkommensökonomie auf und versucht, räumliche Expansion mit wechselnden Rundenzielen und langfristigen Wertungen zu verzahnen. Die Interaktion ist hoch, aber überwiegend indirekt: Gegner besetzen Gelände, konkurrieren um gemeinsame Aktionen und verändern durch ihre Bautätigkeit Kosten und Machtgewinn. Langfristige Planung dominiert, muss jedoch wegen Blockaden, Passreihenfolge und knapper Optionen taktisch angepasst werden. Zufall beeinflusst vor allem den variablen Aufbau, nicht die Ausführung. Das Spiel passt zu Menschen, die anspruchsvolle Ressourcenoptimierung, offene Information, asymmetrische Synergien und folgenreichen Raumwettbewerb mögen; frühe Fehler, Grübelpotenzial und geringe Aufholhilfe können abschrecken.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Wirtschafts- und Expansionspläne über mehrere Runden aufbauen",
+      "Freude an knapper Ressourcenoptimierung und effizienten Aktionsketten haben",
+      "indirekten, aber folgenreichen Wettbewerb auf einem gemeinsamen Spielplan mögen",
+      "variable asymmetrische Fähigkeiten erkunden und ihre Synergien selbst erschließen möchten",
+      "mit sehr wenig Zufall und hoher Verantwortung für eigene Entscheidungen spielen wollen",
+      "bereit sind, gegnerische Pläne ständig zu beobachten und die eigene Zugfolge anzupassen"
+    ],
+    "less_suitable_for_players_who": [
+      "frühe Fehler schnell und großzügig ausgleichen können möchten",
+      "lange Optimierungsüberlegungen und Rechenpausen am Tisch vermeiden wollen",
+      "räumliche Blockaden als besonders frustrierend empfinden",
+      "eine stark erzählerische oder emotional immersive Zivilisationserfahrung suchen",
+      "lieber durch überraschende Karten oder Würfel als durch offene Systemkomplexität improvisieren",
+      "ein leicht lesbares Kräfteverhältnis ohne variable asymmetrische Kombinationen bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Hohe Zahl miteinander verknüpfter Folgen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Vor wichtigen Aktionen müssen Ressourcen, Einkommen, Macht, Forschung, Wertungen und räumliche Konsequenzen gleichzeitig geprüft werden, was bei gründlichen Spielern lange Denkpausen erzeugen kann."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Fehlentscheidungen wirken lange nach",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine schwache Einkommensstruktur oder ungünstige Expansion kostet nicht nur sofort Effizienz, sondern kann mehrere spätere Runden einschränken."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmöglichkeiten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Das Spiel bietet wenig künstliche Unterstützung für Zurückliegende; ein wirtschaftlicher oder räumlicher Rückstand wird häufig durch geringere spätere Optionen verstärkt."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Räumliche Blockaden ohne direkte Angriffe",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Auch ohne Zerstörung kann das Besetzen eines einzigen Feldes einen langfristig vorbereiteten Stadt- oder Expansionsplan stark verteuern."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Erleben trotz Fantasy-Zivilisationsrahmen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer aus Fraktionen und Innovationen eine starke Geschichte oder Rollenidentität erwartet, erlebt vor allem ein anspruchsvolles Optimierungssystem."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Variable Kombinationen und unterschiedliche Einstiegshürden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die modulare Asymmetrie erzeugt reizvolle Vielfalt, kann aber Kombinationen hervorbringen, deren Stärke oder sinnvoller Spielplan für unerfahrene Spieler schwer einzuschätzen ist."
+    }
+  ]
+}

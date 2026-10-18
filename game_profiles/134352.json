@@ -1,0 +1,383 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Two Rooms and a Boom",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei räumlich getrennte Gruppen versuchen durch Gespräche, Rolleninformationen und Geiseltausch dafür zu sorgen, dass Präsident und Bomber am Ende getrennt beziehungsweise gemeinsam im selben Raum landen. Die meisten Beteiligten kennen nur ihre eigene Rolle und müssen Loyalitäten aus Aussagen, Teilenthüllungen und beobachtetem Verhalten ableiten. Das Erlebnis ist laut, sozial und zeitkritisch: Überzeugungskraft und Gruppenkoordination zählen stärker als stille Deduktion.",
+    "core_hook": "Die entscheidende Information und die entscheidenden Personen sind auf zwei Räume verteilt, sodass jede Gruppe unter Zeitdruck Menschen austauschen muss, ohne die Lage auf der anderen Seite vollständig zu kennen.",
+    "player_mindset": "Wem kann ich vertrauen, wie viel meiner Rolle sollte ich zeigen, und wen müssen wir in den anderen Raum schicken oder unbedingt hierbehalten?",
+    "one_paragraph_summary": "Two Rooms and a Boom ist ein teambasiertes Social-Deduction-Spiel mit simultanen Gesprächen in zwei getrennten Räumen. Die rote Seite will den Bomber am Ende zum blauen Präsidenten bringen, während Blau genau das verhindern möchte; Sonderrollen können zusätzliche Ziele und Informationslagen schaffen. Statt einer streng geführten Befragungsrunde entstehen mehrere parallele Gespräche, Bündnisse und Informationsketten. Der Reiz liegt weniger in logisch eindeutigen Schlüssen als im politischen Umgang mit unvollständigem Wissen: Rollen können ganz oder teilweise offengelegt, Behauptungen überprüft und verdächtige Personen als Geiseln ausgetauscht werden. Dadurch hängt die Partie stark von Gesprächsbereitschaft, räumlicher Organisation und der Fähigkeit der Gruppe ab, unter Zeitdruck belastbare Entscheidungen zu treffen."
+  },
+  "core_experience": {
+    "what_you_do": "Man bewegt sich innerhalb des eigenen Raums zwischen Gesprächen, tauscht Behauptungen oder Rolleninformationen aus, bildet Vertrauensgruppen und versucht, die Zusammensetzung beider Räume zu beeinflussen. In jeder Runde bestimmen die Räume Anführer und schicken ausgewählte Geiseln in den jeweils anderen Raum. Da Informationen beim Wechsel verloren gehen, verfälscht werden oder verspätet eintreffen können, muss man zugleich ermitteln, überzeugen und koordinieren.",
+    "central_appeal": [
+      {
+        "type": "social_dynamics",
+        "label": "Parallele politische Gruppendynamik",
+        "explanation": "Mehrere Gespräche und Bündnisse laufen gleichzeitig, sodass Einfluss nicht nur aus guten Argumenten, sondern auch aus Präsenz, Vernetzung und dem richtigen Gesprächspartner entsteht."
+      },
+      {
+        "type": "information_management",
+        "label": "Dosierte Rollenoffenlegung",
+        "explanation": "Man entscheidet fortlaufend, ob man nur die Teamfarbe, die ganze Karte oder gar nichts zeigt und wem diese Information anvertraut werden kann."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Vertrauen unter Zeitdruck",
+        "explanation": "Aussagen, Verhalten und soziale Verbindungen müssen schnell bewertet werden, obwohl viele Behauptungen weder vollständig beweisbar noch eindeutig verdächtig sind."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Kontrolle über den Geiseltausch",
+        "explanation": "Die zentrale Machtfrage lautet, wer über die ausgetauschten Personen entscheidet und welche Koalition den jeweiligen Raumführer beeinflusst."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Sonderrollen und abweichende Ziele",
+        "explanation": "Zusätzliche Rollen verändern Informationsrechte, Loyalitäten oder Siegbedingungen und können die scheinbar klare Teamstruktur gezielt verkomplizieren."
+      }
+    ],
+    "distinctive_traits": [
+      "Die physische Trennung in zwei Räume macht Informationsverlust zu einem realen sozialen Problem statt zu einer bloßen Regel für verdeckte Karten.",
+      "Geiseltausch übersetzt Gespräche unmittelbar in eine räumliche Entscheidung: Verdacht allein genügt nicht, wenn die Gruppe die falschen Personen bewegt.",
+      "Rolleninformationen können abgestuft geteilt werden, wodurch Vertrauen aktiv ausgehandelt statt nur behauptet wird.",
+      "Fast alle handeln und sprechen gleichzeitig; es gibt kaum klassische Züge, aber dafür einen hohen Bedarf an Selbstorganisation.",
+      "Das Grundziel ist leicht verständlich, während Sonderrollen die soziale Lage von klarer Teamkonfrontation bis zu widersprüchlichen Nebeninteressen verändern können."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 4,
+    "tactical_adaptation": 9,
+    "uncertainty": 9,
+    "luck_influence": 2,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 6,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Das Spiel besteht nahezu vollständig aus Gesprächen, Informationshandel, Koalitionsbildung, Führungsentscheidungen und der gemeinsamen Auswahl von Geiseln. Selbst zurückgehaltene Information beeinflusst unmittelbar andere Personen.",
+    "tension": "Die ablaufende Zeit, die unbekannte Lage im anderen Raum und die endgültige Position von Präsident und Bomber erzeugen stetigen Druck. Späte Wechsel können die gesamte Partie entscheiden.",
+    "confrontation": "Die Teams verfolgen direkt entgegengesetzte Ziele und kämpfen um Führung sowie Geiselauswahl. Die Konfrontation bleibt überwiegend verbal und politisch; persönliche Angriffe sind mechanisch nicht vorgesehen.",
+    "planning_vs_reacting": "Eine grobe Strategie für Informationsnetzwerke und Raumkontrolle ist möglich, doch neue Ankömmlinge, Enthüllungen und Führungswechsel erzwingen häufig sofortige Anpassung. Langfristige Pläne sind wegen der getrennten Informationsräume fragil.",
+    "uncertainty_and_luck": "Unsicherheit entsteht vor allem aus geheimen Rollen, möglichen Lügen, unvollständiger Weitergabe und simultanen Entscheidungen. Zufall prägt hauptsächlich Rollenverteilung und Ausgangslage; danach bestimmen soziale Entscheidungen den Verlauf weit stärker.",
+    "communication": "Verbaler Austausch ist nicht nur hilfreich, sondern das zentrale Spielmaterial. Wer Informationen nicht beschafft, weitergibt oder glaubwürdig einordnet, kann sein Team kaum wirksam unterstützen.",
+    "downtime_and_parallel_play": "Nahezu alle können gleichzeitig sprechen, beobachten oder Koalitionen bilden. Formale Wartezeit ist gering, allerdings können zurückhaltende Personen in einer dominanten Gruppe sozial an den Rand geraten.",
+    "humor": "Komik entsteht aus übertriebener Geheimhaltung, hektischen Verdächtigungen, überraschenden Rollenenthüllungen und fehlgeleiteten Vertrauensketten. Wie lustig dies wirkt, hängt stark von der Gruppe ab.",
+    "emotional_intensity": "Zeitdruck, öffentliche Machtkämpfe und die finale Enthüllung erzeugen Aufregung, Misstrauen, Triumph und gelegentlich deutliche Frustration. Die kurze soziale Eskalation kann intensiver wirken als die mechanische Komplexität vermuten lässt.",
+    "theme": "Die räumliche Trennung, der Geiseltausch und das Ziel, Präsident und Bomber zusammenzubringen oder zu trennen, tragen die Mechanismen nachvollziehbar. Viele Sonderrollen sind jedoch eher spielerische Variationen als realistische Figuren.",
+    "player_agency": "Die Gruppe kontrolliert Informationsfreigabe, Führung und Transfers weitgehend selbst. Einzelne Personen können dennoch durch Mehrheitsentscheidungen, soziale Lautstärke oder einen unerwarteten Transfer an Einfluss verlieren.",
+    "mistakes_and_recovery": "Eine falsche Vertrauensentscheidung oder ein schlecht gewählter Geiseltausch kann Informationen und Schlüsselrollen dauerhaft auf die falsche Seite bringen. Spätere Transfers erlauben Korrekturen, doch die schrumpfende Zeit macht sie zunehmend schwieriger."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "negotiation",
+      "bluffing",
+      "information_exchange",
+      "alliances",
+      "voting",
+      "betrayal",
+      "shared_incentives",
+      "positional_pressure"
+    ],
+    "description": "Interaktion ist das gesamte System: Spieler prüfen Loyalitäten, handeln Offenlegung aus, organisieren Abstimmungen und beeinflussen, wer den Raum wechseln muss. Teammitglieder haben gemeinsame Ziele, kennen einander aber zunächst nicht sicher; Sonderrollen können zusätzliche Bündnisse oder Verrat erzeugen. Die physische Trennung verhindert eine zentrale Gesamtdiskussion und macht lokale Machtverhältnisse entscheidend.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "information_management",
+      "psychological_reading",
+      "political_positioning",
+      "negotiation",
+      "threat_assessment",
+      "tactical_adaptation",
+      "timing",
+      "cooperation"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen nicht Ressourcen, sondern Vertrauen und Informationsfluss: Wem zeigt man welche Kartenseite, welche Behauptung wird weitergetragen, wer soll führen und welche Personen müssen den Raum wechseln? Gute Entscheidungen verbinden soziale Einschätzung mit einer groben Bilanz darüber, wo sich Schlüsselrollen wahrscheinlich befinden.",
+    "interesting_dilemmas": "Volle Offenlegung schafft überprüfbares Vertrauen, kann aber dem gegnerischen Team entscheidende Ziele verraten. Geheimhaltung schützt Schlüsselrollen, erschwert jedoch die eigene Koordination. Beim Geiseltausch muss man zwischen vermeintlich sicheren Teammitgliedern, verdächtigen Gegnern und Personen mit wertvollen Informationen wählen, ohne die Lage im anderen Raum vollständig zu kennen.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer dem falschen Netzwerk vertraut, eine Schlüsselrolle enttarnt oder einen ungünstigen Transfer unterstützt, kann dem Gegner dauerhaft Kontrolle geben. Fehler sind nicht immer eindeutig zurechenbar, wirken aber besonders in den letzten Runden stark.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_setup",
+      "asymmetric_information",
+      "unknown_objectives"
+    ],
+    "description": "Man kennt zunächst nur die eigene Rolle und erhält Informationen selektiv aus Gesprächen oder Kartenteilungen. Da die Räume getrennt sind, bleibt selbst wahre Information lokal und kann beim Transfer verspätet, verkürzt oder absichtlich falsch ankommen. Sonderrollen können zusätzliche Ziele und Ausnahmen einführen.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability",
+      "tactical_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "very_low"
+  },
+  "theme": {
+    "theme": "Ein Attentatsszenario, in dem ein Präsident und ein Bomber durch Geiseltausch zwischen zwei getrennten Räumen zusammengebracht oder voneinander ferngehalten werden.",
+    "integration_level": "integrated",
+    "description": "Die Kernmechanik bildet das Szenario direkt ab: Zwei isolierte Gruppen verfügen über unvollständige Informationen und tauschen Personen aus, während gegnerische Teams um die Position zweier Schlüsselfiguren ringen. Das erzeugt glaubwürdige Geheimhaltung, Infiltration und Krisenkoordination, auch wenn zahlreiche optionale Rollen bewusst verspielt oder abstrakt wirken.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "energetic",
+      "suspicious",
+      "political",
+      "conversational",
+      "chaotic",
+      "dramatic"
+    ],
+    "what_happens_between_turns": "Es gibt kaum individuelle Züge. Während der zeitlich begrenzten Runden sprechen alle parallel, wechseln Gesprächsgruppen, zeigen ausgewählten Personen Karteninformationen, beobachten Bündnisse und versuchen, die bevorstehende Geiselauswahl zu beeinflussen.",
+    "communication_style": [
+      "table_talk",
+      "negotiation",
+      "persuasion",
+      "bluffing",
+      "information_sharing",
+      "alliance_building",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "suspicion",
+      "excitement",
+      "pressure",
+      "uncertainty",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "surprise",
+      "laughter",
+      "betrayal",
+      "relief",
+      "regret"
+    ],
+    "description": "Die Partie lebt von hektischem Misstrauen und dem Gefühl, dass eine einzige glaubwürdige oder irreführende Information den letzten Transfer kippen kann. Die Schlussenthüllung bündelt die Emotionen in Triumph, Erleichterung oder Bedauern; Sonderrollen sorgen häufig für zusätzliche Überraschungen und soziale Komik."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "social_misreads",
+      "unexpected_outcomes",
+      "absurd_situations"
+    ],
+    "description": "Humor entsteht meist aus der Gruppe: aus dramatisch vorgetragenen Loyalitätsbehauptungen, widersprüchlichen Informationsketten und dem Moment, in dem eine vermeintlich sichere Einschätzung spektakulär scheitert. Das System unterstützt solche Situationen, verlangt aber keinen komödiantischen Spielstil.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "negotiation_pressure",
+      "alliance_conflict",
+      "voting",
+      "information_warfare",
+      "bluffing",
+      "positional_pressure",
+      "betrayal"
+    ],
+    "description": "Der Konflikt ist direkt in den Zielen, aber überwiegend sozial in der Ausführung. Teams konkurrieren um Raumführung, Informationshoheit und die Platzierung von Schlüsselpersonen. Man kann andere öffentlich verdächtigen, überstimmen oder gegen ihren Willen transferieren, ohne Figuren anzugreifen oder Besitz zu zerstören.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Kurze, simultane Gesprächsphasen wechseln mit knappen Führungs- und Transferentscheidungen. Die Runden werden zunehmend kürzer, wodurch ausführliche Prüfung in hektische Priorisierung übergeht. Der Ablauf ist flüssig, wenn alle die Offenlegungsregeln und Führungsstruktur verstanden haben; unklare Moderation kann ihn dagegen bremsen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Mechanische Wartezeit ist nahezu nicht vorhanden, weil alle gleichzeitig sprechen und beobachten können. Wahrgenommene Passivität entsteht eher sozial: Wer keinen Gesprächszugang findet oder von einer dominanten Koalition ignoriert wird, kann trotz laufender Aktivität wenig Einfluss erleben.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell erfassbar, doch gutes Spiel verlangt Übung im Aufbau verlässlicher Informationsnetze, in abgestufter Offenlegung und in der politischen Kontrolle des Raumführers. Zusätzliche Rollen erhöhen vor allem die soziale und kombinatorische Unübersichtlichkeit.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden vorsichtig erste Kontakte geknüpft, Teamfarben geprüft und kleine Vertrauensgruppen gebildet. Frühe Offenlegung kann schnell Ordnung schaffen, aber auch Schlüsselrollen gefährden.",
+    "midgame": "Neue Geiseln bringen Informationen und Desinformation aus dem anderen Raum. Führungskoalitionen verfestigen sich oder brechen auf, während beide Teams versuchen, die wahrscheinliche Position von Präsident und Bomber zu rekonstruieren.",
+    "endgame": "Die verkürzte Zeit zwingt zu schnellen, oft unvollständig abgesicherten Entscheidungen. Der letzte Geiseltausch und die anschließende Rollenenthüllung erzeugen einen klaren Höhepunkt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Schon die wechselnde Rollenverteilung und die Entscheidungen der Beteiligten erzeugen andere Informationsnetze und Machtverhältnisse. Eine große Auswahl optionaler Rollen kann Ziele, Offenlegungsregeln und Teamstrukturen deutlich verändern. Der stärkste Unterschied entsteht jedoch durch die Gruppe selbst: Gesprächsstil, Risikobereitschaft und politische Dynamik prägen jede Partie."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Gesprächsbereitschaft und Selbstorganisation",
+      "why_it_may_bother_some_players": "Eine passive, unaufmerksame oder regelunsichere Gruppe kann den Informationsfluss und damit den Kern des Spiels stark abschwächen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Lautstärke und soziale Durchsetzungskraft können politischen Einfluss ersetzen",
+      "why_it_may_bother_some_players": "Sehr präsente Personen können Gespräche, Führungswahlen und Geiselauswahl dominieren, während zurückhaltende Spieler trotz guter Informationen übergangen werden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Ständiges Ansprechen, Überzeugen und Misstrauen",
+      "why_it_may_bother_some_players": "Wer ungern fremde Personen anspricht, lügt oder öffentlich Position bezieht, kann sich überfordert oder ausgeschlossen fühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt häufig mehrdeutig",
+      "why_it_may_bother_some_players": "Viele Schlüsse beruhen auf Glaubwürdigkeit und lokalen Informationsketten statt auf logisch eindeutigen Beweisen; dadurch können richtige Entscheidungen zufällig oder schwer nachvollziehbar wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Sonderrollenauswahl beeinflusst Klarheit und Ausgewogenheit",
+      "why_it_may_bother_some_players": "Unpassende oder zu komplexe Rollenkombinationen können einzelne Ziele schwer lesbar machen und den klaren Teamkonflikt verwässern.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Abweichende Ziele können die Teamentscheidung überlagern",
+      "why_it_may_bother_some_players": "Bestimmte Sonderrollen oder bereits schwer erreichbare persönliche Ziele können dazu führen, dass einzelne Personen den Ausgang zwischen den Hauptteams entscheidend beeinflussen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gleichzeitig mit mehreren Personen verhandeln und Informationen vergleichen",
+      "Social Deduction lieber als offene, bewegte Gruppendynamik denn als streng moderierte Gesprächsrunde erleben",
+      "Freude an Bluff, Teilwahrheiten und psychologischer Einschätzung haben",
+      "unter Zeitdruck taktisch improvisieren und unvollständige Informationen akzeptieren",
+      "politische Mehrheiten und informelle Bündnisse als zentralen Spielreiz mögen",
+      "emergente Geschichten aus Fehlannahmen, Transfers und späten Enthüllungen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "stille, individuelle Planung und klar abgegrenzte Züge bevorzugen",
+      "ungern fremde Personen ansprechen, bluffen oder öffentlich überzeugen",
+      "logisch eindeutige Deduktion statt sozialer Glaubwürdigkeitsurteile erwarten",
+      "empfindlich darauf reagieren, von Mehrheiten überstimmt oder gegen den eigenen Willen verschoben zu werden",
+      "chaotische, laute und räumlich verteilte Kommunikation anstrengend finden",
+      "möchten, dass alle Beteiligten unabhängig von Durchsetzungsvermögen ähnlich viel Einfluss erhalten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "table_talk_heavy",
+      "group_dependent",
+      "political",
+      "bluff_heavy",
+      "simultaneous",
+      "low_downtime",
+      "reactive",
+      "thematic",
+      "story_generating",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "team_social_deduction",
+      "political_information_game",
+      "simultaneous_negotiation",
+      "hidden_role_conflict",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Teambasierte Social Deduction mit räumlich getrennter Kommunikation",
+    "secondary_experience_families": [
+      "Politisches Verhandlungsspiel",
+      "Hidden-Role-Spiel",
+      "Simultanes Informationsmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Two Rooms and a Boom ist ein simultanes Social-Deduction-Spiel, in dem zwei getrennte Räume durch wiederholten Geiseltausch die Endposition von Präsident und Bomber beeinflussen. Spieler sprechen, bluffen, zeigen ausgewählten Personen ihre Teamfarbe oder ganze Rolle und kämpfen politisch um die Kontrolle der Transfers. Die Interaktion ist maximal und die Wartezeit gering, weil fast alle Gespräche parallel stattfinden. Planung bleibt grob; neue Informationen, wechselnde Mehrheiten und Ankömmlinge verlangen ständige taktische Anpassung. Zufall bestimmt vor allem Rollen und Ausgangslage, während der Verlauf überwiegend aus sozialen Entscheidungen entsteht. Das Spiel fühlt sich hektisch, misstrauisch, laut und zum Ende hin zunehmend angespannt an. Es passt besonders zu kommunikativen Gruppen, die unvollständige Information, Bluff und politische Dynamik mögen, ist aber stark von Gruppenkultur und sozialer Durchsetzungskraft abhängig.",
+    "preference_match_signals": [
+      "mag sehr hohe Spielerinteraktion",
+      "mag Social Deduction und versteckte Rollen",
+      "mag Bluff und psychologische Einschätzung",
+      "mag politische Mehrheiten und Verhandlungen",
+      "mag simultanes Spielen mit wenig Downtime",
+      "mag taktische Anpassung unter Zeitdruck",
+      "mag emergente Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine gruppenabhängigen Spiele",
+      "mag keinen hohen sozialen Druck",
+      "bevorzugt logisch eindeutige Deduktion",
+      "mag keine laute oder chaotische Kommunikation",
+      "möchte langfristig und kontrolliert planen",
+      "mag keine dominanten Persönlichkeiten am Spieltisch",
+      "möchte nicht bluffen oder öffentlich überzeugen"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_roles",
+      "team_conflict",
+      "two_rooms",
+      "hostage_exchange",
+      "simultaneous",
+      "negotiation",
+      "bluffing",
+      "information_sharing",
+      "political",
+      "high_interaction",
+      "time_pressure",
+      "group_dependent",
+      "low_downtime"
+    ],
+    "embedding_text": "Two Rooms and a Boom ist ein teambasiertes Social-Deduction- und Verhandlungsspiel, dessen Beteiligte physisch auf zwei Räume verteilt sind. Die rote Seite versucht, Bomber und Präsident am Ende zusammenzubringen, während Blau sie trennen will. In zeitlich begrenzten Runden führen alle parallel Gespräche, tauschen Behauptungen aus, zeigen ausgewählten Personen Teamfarbe oder vollständige Rolle und bilden lokale Vertrauensnetzwerke. Anschließend bestimmen die Räume Anführer und schicken Geiseln auf die andere Seite. Der Kernreiz liegt im Management unvollständiger, räumlich fragmentierter Information: Eine wahre Erkenntnis hilft wenig, wenn sie nicht rechtzeitig den richtigen Raum oder die entscheidende Koalition erreicht. Interaktion, Kommunikation und politische Positionierung sind extrem hoch; klassische Downtime gibt es kaum. Langfristige Planung ist nur begrenzt stabil, weil neue Ankömmlinge, Führungswechsel, Lügen und Sonderrollen ständige taktische Anpassung verlangen. Zufall wirkt hauptsächlich über Rollenverteilung und Aufbau, nicht über laufende Ergebniswürfe. Das Spiel erzeugt Misstrauen, Zeitdruck, Aufregung, überraschende Enthüllungen und häufig gruppenabhängigen Humor. Die Attentats- und Geiseltauschthematik ist eng mit Raumtrennung und Transfers verbunden, während optionale Rollen teils verspielter wirken. Reibung entsteht durch hohe soziale Anforderungen, mehrdeutige Deduktion und das Risiko, dass laute oder durchsetzungsstarke Personen zurückhaltende Spieler übergehen. Besonders passend ist es für kommunikative Gruppen, die Bluff, Mehrheiten, simultane Gespräche und emergente Geschichten mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Ausgewogenheit, Kingmaking-Potenzial und thematische Wirkung variieren deutlich mit der verwendeten Auswahl optionaler Rollen.",
+      "Humor, soziale Zugänglichkeit und Einfluss dominanter Persönlichkeiten hängen außergewöhnlich stark von Gruppengröße, Raumaufteilung und Gruppenkultur ab."
+    ]
+  }
+}

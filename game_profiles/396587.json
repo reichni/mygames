@@ -1,0 +1,355 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Colossal Cat in the Box",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein kompetitives Stichspiel, in dem die Farbe einer ausgespielten Karte erst beim Ausspielen festgelegt wird. Dabei beansprucht man den entsprechenden Wert auf einer gemeinsamen Matrix, sagt die eigene Stichzahl voraus und versucht, eine zusammenhängende Markierungsgruppe aufzubauen. Die ungewöhnlich flexible Handhabung der Farben erzeugt ein taktisches, interaktives Spiel voller Wahrscheinlichkeitsabwägungen und drohender Paradoxa.",
+    "core_hook": "Karten besitzen zunächst keine feste Farbe, doch jede erklärte Kartenidentität wird auf einer gemeinsamen Matrix exklusiv belegt und schränkt damit alle späteren Möglichkeiten ein.",
+    "player_mindset": "Welche Farbe kann ich dieser Zahl jetzt glaubwürdig und regelkonform geben, wie sichere ich meine Stichprognose, und welche Identitäten bleiben mir später noch offen, ohne ein Paradox auszulösen?",
+    "one_paragraph_summary": "Colossal Cat in the Box verbindet klassisches Stichspiel-Denken mit einer gemeinsamen Matrix, auf der jede ausgespielte Kombination aus Farbe und Wert exklusiv markiert wird. Dadurch ist eine Karte nicht allein durch ihren Zahlenwert definiert: Ihre Farbe entsteht erst im Moment des Ausspielens, während frühere Entscheidungen die später möglichen Identitäten zunehmend verengen. Man plant auf die angekündigte Stichzahl und räumliche Bonuspunkte hin, liest die Hände indirekt aus dem Spielverlauf und versucht zugleich, nicht in ein Paradox zu geraten. Das Ergebnis ist kontrollierter als ein gewöhnliches Stichspiel, aber keineswegs vollständig berechenbar, weil gegnerische Entscheidungen den gemeinsamen Möglichkeitsraum fortlaufend verändern."
+  },
+  "core_experience": {
+    "what_you_do": "Zu Beginn einer Runde prognostiziert man die eigene Stichzahl. Anschließend spielt man Zahlenkarten in Stiche und erklärt jeweils eine zulässige Farbe, wobei die entsprechende Kombination auf der gemeinsamen Matrix noch frei sein muss. Man versucht, Stiche gezielt zu gewinnen oder abzugeben, eigene Marker benachbart zu platzieren und die Hand so abzubauen, dass keine Karte durch bereits belegte Identitäten unspielbar wird.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Flexible Kartenidentitäten verwalten",
+        "explanation": "Jede Karte kann beim Ausspielen unterschiedliche Farben annehmen. Diese Freiheit ist jedoch endlich, weil jede erklärte Identität auf der Matrix exklusiv belegt wird und spätere Optionen dadurch verschwinden."
+      },
+      {
+        "type": "probability_management",
+        "label": "Stiche unter veränderlichen Annahmen kalkulieren",
+        "explanation": "Man schätzt nicht nur Zahlenverteilungen ein, sondern auch, welche Farben andere noch erklären können oder wollen. Dadurch bleiben selbst bekannte Werte taktisch mehrdeutig."
+      },
+      {
+        "type": "risk_management",
+        "label": "Prognose und Paradoxrisiko ausbalancieren",
+        "explanation": "Eine ambitionierte Stichansage verspricht Punkte, doch jeder gewonnene Stich und jede belegte Matrixposition kann die eigene Hand schwerer kontrollierbar machen."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Markergruppen auf der Matrix formen",
+        "explanation": "Die Wahl einer Kartenidentität beeinflusst zugleich die räumliche Wertung. Gute Züge müssen daher Stichkontrolle und zusammenhängende Markerpositionen verbinden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf einen schrumpfenden Möglichkeitsraum reagieren",
+        "explanation": "Da alle dieselbe Matrix verändern, können gegnerische Züge geplante Kartenidentitäten blockieren und kurzfristige Neuplanung erzwingen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Farbe ist keine feste Karteneigenschaft, sondern eine Entscheidung beim Ausspielen.",
+      "Die gemeinsame Matrix macht jede deklarierte Kombination aus Farbe und Wert zu einer knappen, exklusiven Ressource.",
+      "Ein Paradox ist nicht bloß ein schlechter Stich, sondern kann die Runde vorzeitig beenden und die Wertung deutlich verschieben.",
+      "Stichprognose und räumliche Gruppenbildung verlangen zwei miteinander konkurrierende Arten der Optimierung.",
+      "Information entsteht schrittweise daraus, welche Farben Spieler bedienen, aufgeben oder durch Marker dauerhaft ausschließen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Markierung auf der gemeinsamen Matrix entfernt eine Kartenidentität aus dem verfügbaren Raum. Gegner beeinflussen damit unmittelbar, welche Farben man später noch erklären kann, zusätzlich zur üblichen Konkurrenz um Stiche.",
+    "tension": "Die Spannung steigt, wenn die Hand kleiner und die Matrix voller wird: Die eigene Prognose muss noch getroffen werden, während mögliche Kartenidentitäten verschwinden und ein Paradox zunehmend wahrscheinlicher wird.",
+    "confrontation": "Die Konkurrenz ist deutlich, aber überwiegend indirekt. Man kann wertvolle Felder belegen, Stiche erzwingen oder Optionen verengen, greift jedoch keinen persönlichen Spielbereich im klassischen Sinn an.",
+    "planning_vs_reacting": "Die Stichprognose und gewünschte Markergruppe geben eine mittelfristige Richtung vor. Weil jeder fremde Zug die Matrix verändert und neue Informationen liefert, muss dieser Plan fast ständig taktisch angepasst werden.",
+    "uncertainty_and_luck": "Die Kartenverteilung schafft relevante Ausgangsunsicherheit, entscheidet aber selten allein. Flexible Farbwahl, Beobachtung und Timing geben viel Kontrolle; zugleich bleiben gegnerische Hände und Deklarationen schwer vollständig vorhersehbar.",
+    "communication": "Verbale Verhandlung ist mechanisch nicht erforderlich. Die wesentliche Kommunikation erfolgt über ausgespielte Werte, erklärte Farben, Markerpositionen und die daraus ableitbaren Einschränkungen.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und fremde Karten verändern die eigenen Möglichkeiten unmittelbar. Vorausplanung ist möglich, aber nur vorläufig, weshalb man den Tisch aufmerksam verfolgen sollte.",
+    "humor": "Komik entsteht gelegentlich aus dem Katzenthema, überraschenden Farbdeklarationen oder einem spektakulären Paradox. Sie ist jedoch kein tragender Bestandteil des Systems.",
+    "emotional_intensity": "Knapp verfehlte Prognosen, erzwungene Stiche und ein plötzliches Paradox können starke Erleichterung, Frustration oder Schadenfreude auslösen, obwohl die Präsentation insgesamt abstrakt und kontrolliert bleibt.",
+    "theme": "Die unbestimmte Farbe und das Paradox übersetzen die Idee einer Katze in quantenmechanischer Überlagerung elegant in Regeln. Jenseits dieses zentralen Einfalls bleibt das Erlebnis jedoch vor allem ein abstraktes Stich- und Positionsspiel.",
+    "player_agency": "Die flexible Farbdeklaration eröffnet ungewöhnlich viele Möglichkeiten, eine Hand zu steuern. Diese Freiheit wird durch Bedienpflicht, belegte Matrixfelder und gegnerische Entscheidungen begrenzt, sodass Entscheidungen meist spürbare Folgen haben.",
+    "mistakes_and_recovery": "Eine unbedachte Farbaufgabe, ein schlecht platzierter Marker oder eine zu optimistische Prognose kann über die ganze Runde nachwirken. Über mehrere Runden bleibt Erholung möglich, doch ein Paradox kann einen erheblichen Punkterückschlag verursachen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht aus Stichen und einem gemeinsam veränderten Möglichkeitsraum. Wer eine Kombination aus Farbe und Wert markiert, nimmt sie allen anderen; zugleich können Farbentscheidungen Gegner dazu bringen, Informationen preiszugeben, unerwünschte Stiche zu gewinnen oder riskante Restkarten zu behalten. Das ist stark interaktiv, ohne primär aggressiv zu wirken.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "probability_assessment",
+      "risk_management",
+      "timing",
+      "hand_management",
+      "spatial_reasoning",
+      "information_management",
+      "threat_assessment"
+    ],
+    "description": "Bei fast jeder Karte entscheidet man gleichzeitig über Stichstärke, erklärte Farbe, Informationspreisgabe, Matrixposition und spätere Spielbarkeit der Hand. Die Optionen sind lokal überschaubar, ihre Folgewirkungen aber eng miteinander verknüpft.",
+    "interesting_dilemmas": "Soll man eine starke Karte früh in einer günstigen Farbe deklarieren, um einen Stich und ein wichtiges Matrixfeld zu sichern, oder diese Identität für später offenhalten? Ebenso konkurrieren die exakte Stichprognose, eine wertvolle Markergruppe und die Vermeidung gefährlicher Restkarten miteinander.",
+    "mistake_impact": "high",
+    "mistake_description": "Frühe Deklarationen können eine Farbe faktisch aufgeben oder spätere Identitäten blockieren. Solche Entscheidungen sind oft nicht rückgängig zu machen und können zu einer verfehlten Prognose oder sogar zum Paradox führen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Man kennt die eigene Hand und den öffentlichen Matrixzustand, aber nicht die genaue Verteilung der übrigen Zahlenkarten oder die beabsichtigten Farbdeklarationen. Mit jedem Stich wächst die Information, während der legale Aktionsraum gleichzeitig schrumpft.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine Katze befindet sich in quantenmechanischer Überlagerung; Karten erhalten erst durch Beobachtung beziehungsweise Ausspielen eine bestimmte Farbe, während widersprüchliche Zustände ein Paradox erzeugen.",
+    "integration_level": "supported",
+    "description": "Der zentrale Mechanismus bildet die Themenidee überzeugend ab: Karten sind farblich unbestimmt, bis ein Spieler ihren Zustand festlegt, und die Matrix dokumentiert bereits beobachtete Identitäten. Das Paradox passt ebenfalls zum Konzept. Die konkreten Entscheidungen fühlen sich dennoch stärker wie abstrakte Stichlogik als wie eine fortlaufende thematische Handlung an.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede Farbdeklaration, prüft neu belegte Matrixfelder, merkt sich aufgegebene Farben und schätzt ab, wie sich die eigene Prognose und das Paradoxrisiko verändert haben. Fremde Züge sind daher meist relevant und selten bloße Wartezeit.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "anticipation",
+      "pressure",
+      "satisfaction"
+    ],
+    "secondary": [
+      "surprise",
+      "relief",
+      "frustration",
+      "regret",
+      "schadenfreude"
+    ],
+    "description": "Das Spiel erzeugt vor allem den Druck, eine scheinbar flexible Hand unter immer engeren Bedingungen sauber zu Ende zu spielen. Gelungene Deklarationen fühlen sich clever an; eine exakt erfüllte Prognose bringt Befriedigung, während ein unerwartetes Paradox die Runde abrupt emotional zuspitzen kann."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "schadenfreude",
+      "theme"
+    ],
+    "description": "Das Katzenthema und überraschende Paradoxa können für leichte Komik sorgen. Meist dominiert jedoch konzentriertes taktisches Spiel, und stärkerer Humor entsteht eher durch die Reaktionen der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch das Wegnehmen exklusiver Matrixfelder, die Konkurrenz um Stiche und das taktische Verengen gegnerischer Optionen. Die Wirkung kann scharf sein, bleibt aber systemisch und richtet sich selten als offener Angriff gegen eine einzelne Person.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Stichfolge verläuft grundsätzlich zügig, doch jede Deklaration kann eine kurze Neubewertung der Matrix auslösen. Mit zunehmender Füllung des Tableaus werden die Entscheidungen enger, informationsreicher und gelegentlich langsamer.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die eigentliche Ausführung eines Zuges ist kurz. Da jede ausgespielte Karte die Legalität und Attraktivität eigener Optionen verändern kann, bleibt man während fremder Züge gedanklich beteiligt; nur stark grübelnde Gruppen bremsen den Rhythmus merklich.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Das Grundprinzip ist kompakt, aber die Konsequenzen von Farbdeklaration, Bedienpflicht, Prognose, räumlicher Wertung und Paradox erschließen sich erst durch wiederholtes Spielen. Meisterschaft liegt stärker im Lesen des Zustands als im Lernen zusätzlicher Regeln.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Prognose setzt ein Ziel, während die noch weitgehend freie Matrix viele plausible Identitäten bietet. Frühe Züge dienen zugleich dem Informationsgewinn und der Vorbereitung einer Markergruppe.",
+    "midgame": "Farben werden aufgegeben, Muster in den Händen werden lesbarer und begehrte Matrixfelder verschwinden. Die ursprüngliche Prognose muss nun gegen taktische Zwänge verteidigt werden.",
+    "endgame": "Mit wenigen Handkarten und einer vollen Matrix steigt das Paradoxrisiko stark. Jeder Stich kann die Prognose erfüllen oder zerstören, und die Runde kann entweder kontrolliert auslaufen oder durch eine unspielbare Karte plötzlich kippen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Die materielle Struktur bleibt konstant, doch Kartenverteilung, Prognosen, Farbdeklarationen und die Reihenfolge der Matrixbelegung erzeugen stark unterschiedliche Zwänge. Mit Erfahrung verändern sich Risikobereitschaft, Informationsspiel und der Umgang mit Paradoxa deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Irreversible Farb- und Matrixentscheidungen",
+      "why_it_may_bother_some_players": "Eine früh unbedacht erklärte Farbe kann erst viel später als Ursache einer unspielbaren Restkarte oder verfehlten Prognose sichtbar werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Mehrere gekoppelte Wertungsziele",
+      "why_it_may_bother_some_players": "Stichprognose, gewonnene Stiche, Markergruppe und Paradoxfolgen sind anfangs schwer gleichzeitig einzuschätzen, sodass gute Züge weniger intuitiv wirken können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl miteinander verknüpfter Folgen",
+      "why_it_may_bother_some_players": "Wer jede mögliche Farbidentität, Stichfolge und räumliche Wertung vollständig durchrechnen möchte, kann den ansonsten flotten Stichrhythmus bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Ungleich günstige Kartenverteilungen",
+      "why_it_may_bother_some_players": "Bestimmte Zahlenkombinationen lassen sich leichter kontrollieren oder räumlich verwerten als andere, auch wenn flexible Farben den Einfluss des Austeilens deutlich abfedern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Rundenende durch Paradox",
+      "why_it_may_bother_some_players": "Eine Runde kann enden, bevor alle ihre geplanten Karten ausspielen, wodurch Prognosen und Wertungen plötzlich kippen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "klassische Stichspiele mögen, aber ungewöhnlich flexible Kartenidentitäten erkunden möchten",
+      "gerne aus öffentlichen Zügen auf verdeckte Hände und verbleibende Optionen schließen",
+      "taktische Anpassung und Wahrscheinlichkeitsabwägung stärker schätzen als starre Langzeitpläne",
+      "Freude an gemeinsamen Spielräumen haben, in denen jeder Zug die Möglichkeiten aller verändert",
+      "mehrere gekoppelte Ziele wie Stichprognose, Handkontrolle und räumliche Wertung gleichzeitig optimieren möchten",
+      "Spannung aus knappen, potenziell folgenreichen Entscheidungen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein leicht intuitives oder weitgehend traditionelles Stichspiel erwarten",
+      "irreversible Fehler und plötzlich ausgelöste Rundenenden frustrierend finden",
+      "während eines Stichspiels möglichst wenig rechnen oder den gemeinsamen Zustand analysieren möchten",
+      "starke thematische Immersion oder fortlaufendes Erzählen suchen",
+      "eine vollständig planbare Partie ohne verdeckte Karteninformation bevorzugen",
+      "räumliche Zusatzwertungen in Stichspielen als unnötige Belastung empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "controlled",
+      "high_agency",
+      "highly_variable",
+      "analytical",
+      "unforgiving",
+      "spatial",
+      "low_downtime",
+      "opportunistic"
+    ],
+    "similar_experience_tags": [
+      "tactical_trick_taking",
+      "prediction_trick_taking",
+      "shared_board_card_game",
+      "spatial_hand_management",
+      "high_interaction_trick_taking"
+    ],
+    "primary_experience_family": "Taktisches Stichspiel mit deklarierter Kartenidentität",
+    "secondary_experience_families": [
+      "Prognose- und Risikomanagementspiel",
+      "Räumliches Mehrheiten- beziehungsweise Gruppierungsrätsel",
+      "Informations- und Handmanagementspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Colossal Cat in the Box ist ein kompetitives Stichspiel, in dem Zahlenkarten erst beim Ausspielen eine Farbe erhalten. Jede erklärte Kombination aus Farbe und Wert wird auf einer gemeinsamen Matrix exklusiv markiert; dadurch verändern fremde Züge unmittelbar die eigenen späteren Möglichkeiten. Man prognostiziert die Zahl der gewonnenen Stiche, versucht eigene Marker räumlich zu verbinden und muss zugleich verhindern, dass eine Restkarte keine legale Identität mehr besitzt und ein Paradox auslöst. Das Spiel ist hoch interaktiv, analytisch und zunehmend angespannt, aber nur mäßig konfrontativ. Kartenverteilung und verdeckte Hände erzeugen Unsicherheit, während flexible Farbwahl viel Entscheidungskontrolle bietet. Es passt besonders zu Spielern, die anspruchsvolle Stichspiele, taktische Anpassung, Wahrscheinlichkeitsabwägung und gemeinsam veränderte Aktionsräume mögen.",
+    "preference_match_signals": [
+      "mag taktische Stichspiele",
+      "mag hohe indirekte Interaktion",
+      "mag flexible Handverwaltung",
+      "mag Wahrscheinlichkeitsabwägung",
+      "mag räumliche Zusatzentscheidungen",
+      "mag steigende Spannung",
+      "mag hohe Spielerautonomie"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine folgenreichen frühen Fehler",
+      "mag keine verdeckte Karteninformation",
+      "möchte ein traditionelles Stichspiel",
+      "mag keine abrupt endenden Runden",
+      "möchte wenig Zustandsanalyse",
+      "sucht starke thematische Immersion"
+    ],
+    "comparison_keywords": [
+      "trick_taking",
+      "color_declaration",
+      "prediction",
+      "shared_matrix",
+      "blocking",
+      "hidden_information",
+      "spatial_scoring",
+      "paradox_risk",
+      "tactical",
+      "high_interaction",
+      "hand_management",
+      "probability_management",
+      "low_downtime"
+    ],
+    "embedding_text": "Colossal Cat in the Box ist ein taktisches Stichspiel, bei dem Karten nur einen Zahlenwert besitzen und ihre Farbe erst beim Ausspielen festgelegt wird. Jede deklarierte Kombination aus Farbe und Wert wird mit einem Marker auf einer gemeinsamen Matrix exklusiv belegt. Dadurch ist die Farbwahl zugleich Stichentscheidung, räumliche Positionierung, Informationssignal und Eingriff in den künftigen Möglichkeitsraum aller Beteiligten. Zu Rundenbeginn prognostiziert man die eigene Stichzahl; anschließend versucht man, genau diese Zahl zu erreichen, eine zusammenhängende Markergruppe aufzubauen und keine unspielbare Restkarte zu erzeugen. Wenn eine Karte keine legale Identität mehr annehmen kann, entsteht ein Paradox, das die Runde vorzeitig beendet und die Wertung deutlich beeinflusst. Die Interaktion ist hoch, aber überwiegend indirekt: Gegner blockieren Identitäten, verändern Bedienmöglichkeiten und erzwingen unerwünschte Stiche, ohne klassische Angriffe auszuführen. Kartenverteilung und verdeckte Hände schaffen Unsicherheit, doch die flexible Farbdeklaration vermittelt viel Kontrolle und belohnt Beobachtung, Timing sowie Wahrscheinlichkeitsabwägung. Das Spiel beginnt offen und wird mit wachsender Matrix zunehmend eng, analytisch und angespannt. Fremde Züge bleiben relevant, weshalb die wahrgenommene Wartezeit meist gering ist. Reibung entsteht durch irreversible Entscheidungen, gekoppelte Wertungsziele, mögliche Grübelphasen und abrupt ausgelöste Rundenenden. Das quantenmechanische Katzenthema erklärt die unbestimmten Kartenfarben und Paradoxa elegant, bleibt im eigentlichen Spielgefühl jedoch eher unterstützende Rahmung als immersive Erzählung. Besonders passend ist es für Spieler, die innovative Stichspiele, taktische Anpassung, Handmanagement und gemeinsam veränderte Aktionsräume mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Kingmaking, Bash-the-Leader und gruppenabhängiger Dynamik kann je nach Besetzung und Erfahrung variieren.",
+      "Die Wahrnehmung von Analyseparalyse hängt stark davon ab, wie gründlich die Gruppe mögliche Stichfolgen und Matrixpositionen berechnet."
+    ]
+  }
+}

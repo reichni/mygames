@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Catan Duel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei rivalisierende Fürstentümer wachsen Karte für Karte aus Straßen, Siedlungen, Städten und Ausbauten. Würfelerträge und eine wechselnde Kartenhand bestimmen die verfügbaren Möglichkeiten, während man Ressourcen umwandelt, Aktionskarten einsetzt und um Handels- sowie Rittervorteile ringt. Das Spiel verbindet langfristigen Aufbau mit deutlicher Zufallsabhängigkeit und gezielten Störungen des Gegenübers.",
+    "core_hook": "Man baut ein persönliches Catan-Fürstentum als räumliche Kartenauslage auf, deren Gebäude, Landschaften und Figuren zugleich Produktionsmaschine und Schauplatz eines direkten Duells sind.",
+    "player_mindset": "Welche Ausbauten tragen meine Wirtschaft, wie nutze ich meine aktuellen Würfel- und Kartenmöglichkeiten, und wann sichere oder entreiße ich meinem Gegenüber die umkämpften Vorteile?",
+    "one_paragraph_summary": "Catan Duel überträgt Produktion, Handel und Siedlungsbau in ein eigenständiges Kartenduell. Beide Seiten entwickeln weitgehend ihre eigene Auslage, doch Aktionskarten, begrenzte Kartenangebote und der Wettstreit um Handels- und Ritterstärke sorgen für fortlaufende Bezugnahme auf das Gegenüber. Würfelproduktion, Ereignisse und Kartenziehen verhindern vollständige Planbarkeit; gute Entscheidungen bestehen daher ebenso aus wirtschaftlicher Vorbereitung wie aus Anpassung. Das Ergebnis ist ein methodisches, thematisch nachvollziehbares Aufbauspiel mit punktuellen Angriffen, spürbaren Glücksschwankungen und einer allmählich komplexer werdenden Engine."
+  },
+  "core_experience": {
+    "what_you_do": "Man würfelt Produktion und Ereignis ab, verteilt Rohstoffe auf Landschaftskarten, baut Straßen, Siedlungen und Städte und ergänzt das eigene Fürstentum um Gebäude, Einheiten und weitere Ausbauten. Karten werden aus mehreren Stapeln gezogen oder gezielt gesucht, Rohstoffe gehandelt und Aktionskarten genutzt, um den eigenen Aufbau zu beschleunigen oder den gegnerischen zu behindern. Neben regulären Siegpunkten konkurriert man um Vorteile aus Handels- und Ritterstärke.",
+    "central_appeal": [
+      {
+        "type": "engine_building",
+        "label": "Ein wachsendes Kartenfürstentum",
+        "explanation": "Neue Landschaften, Gebäude und Figuren erweitern Produktion, Lagerung, Umwandlung und Wertung. Die Auslage wird sichtbar leistungsfähiger und eröffnet zunehmend verknüpfte Möglichkeiten."
+      },
+      {
+        "type": "resource_management",
+        "label": "Rohstoffwirtschaft unter schwankender Produktion",
+        "explanation": "Rohstoffe entstehen durch Würfelwürfe und müssen zwischen Expansion, Ausbauten und taktischen Karten priorisiert werden. Begrenzte Lagerung und ungleichmäßige Erträge machen Timing wichtig."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit Karten und Würfelerträgen",
+        "explanation": "Nicht jede benötigte Karte oder Ressource erscheint rechtzeitig. Man passt Baufolgen an, nutzt Ersatzwege und entscheidet, wann sich gezieltes Kartensuchen oder Tauschen lohnt."
+      },
+      {
+        "type": "interaction",
+        "label": "Konkurrenz und gezielte Eingriffe",
+        "explanation": "Der Aufbau findet zwar in getrennten Auslagen statt, doch Aktionskarten, gemeinsame Kartenstapel und umkämpfte Vorteile erlauben relevante Störungen und Positionswechsel."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Langfristige Entwicklungslinien",
+        "explanation": "Frühe Produktions- und Ausbauentscheidungen prägen, welche Karten später bezahlbar und welche Wertungswege realistisch werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Das eigene Reich entsteht als räumlich angeordnete Kartenlandschaft, in der Straßen, Siedlungen, Städte und Landschaften funktional miteinander verbunden sind.",
+      "Rohstoffe werden direkt auf den produzierenden Landschaften gelagert, wodurch Ertrag, Kapazität und Verwundbarkeit unmittelbar sichtbar bleiben.",
+      "Handels- und Ritterstärke sind bewegliche Vorteile: Investitionen können zusätzliche Punkte und Privilegien bringen, aber vom Gegenüber überboten werden.",
+      "Mehrere Zugstapel verbinden zufälliges Nachziehen mit begrenzter gezielter Suche, sodass Kartenverfügbarkeit weder völlig offen noch völlig blind ist.",
+      "Das Grundspiel lässt sich als Einführungsspiel oder mit thematischen Kartensätzen spielen, wodurch Interaktion und strategische Verknüpfung deutlich zunehmen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Beide Seiten bauen primär eigene Fürstentümer, müssen aber gegnerische Stärke, Kartenbedarf und mögliche Aktionskarten beachten. Gemeinsame Kartenstapel, der Wettstreit um Handels- und Rittervorteile sowie direkte Störeffekte verhindern ein rein solitäres Optimieren.",
+    "tension": "Spannung entsteht aus knappen Rohstoffen, unsicherer Produktion, dem Rennen um Punkte und der Frage, ob das Gegenüber einen Vorteil übernimmt oder eine störende Karte ausspielt. Sie wächst meist mit der Leistungsfähigkeit beider Auslagen.",
+    "confrontation": "Konflikt ist punktuell statt dauerhaft. Angriffe und Entzugseffekte können schmerzen, doch der Schwerpunkt bleibt der Aufbau des eigenen Fürstentums und nicht dessen vollständige Zerstörung.",
+    "planning_vs_reacting": "Eine tragfähige Produktionsbasis und passende Kartenkombinationen verlangen langfristige Planung. Würfel, Ereignisse, Kartenziehen und gegnerische Eingriffe erzwingen jedoch regelmäßig Umwege und kurzfristige Neupriorisierung.",
+    "uncertainty_and_luck": "Produktions- und Ereigniswürfel sowie verdeckte Kartenstapel beeinflussen Tempo und Optionen deutlich. Handel, Lagerung, Kartensuche und alternative Bauvorhaben geben Gegenmittel, beseitigen Ertragsunterschiede aber nicht vollständig.",
+    "communication": "Verbale Kommunikation ist spielmechanisch kaum erforderlich. Das Duell lebt von beobachtbaren Auslagen und Kartenaktionen, nicht von Verhandlung, Bluff oder sozialer Überzeugung.",
+    "downtime_and_parallel_play": "Während des gegnerischen Zuges beobachtet man dessen Ausbau und kann den eigenen Plan vorbereiten, führt aber normalerweise wenig selbst aus. Mit wachsender Auslage können Such-, Tausch- und Kombinationsentscheidungen einzelne Züge verlängern.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über misslungene Produktion oder überraschende Störungen hängt vor allem von der persönlichen Tischkultur ab.",
+    "emotional_intensity": "Erfolgreiche Produktionsketten und passende Karten erzeugen Befriedigung, während schlechte Würfelserien, Kartenpech oder Ressourcenverluste frustrieren können. Die Intensität bleibt meist kontrolliert, kann bei knappen Endphasen aber deutlich steigen.",
+    "theme": "Produzierende Landschaften, verbindende Straßen, wachsende Siedlungen und spezialisierte Stadtausbauten bilden die Entwicklung eines Fürstentums nachvollziehbar ab. Abstrakte Karten- und Würfelprozesse bleiben sichtbar, tragen das Thema aber überzeugend.",
+    "player_agency": "Die Wahl von Ausbauten, Tauschvorgängen, Kartenstapeln und Aktionszeitpunkten prägt die Entwicklung stark. Zufall kann Pläne verzögern oder beschleunigen, nimmt den Spielern jedoch selten alle sinnvollen Alternativen.",
+    "mistakes_and_recovery": "Eine unausgewogene Produktion oder schlecht abgestimmte Ausbauten wirken über viele Runden nach. Karteneffekte und wechselnde Erträge ermöglichen Aufholbewegungen, doch eine effizientere gegnerische Engine kann einen Vorsprung zunehmend stabilisieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "take_that",
+      "positional_pressure"
+    ],
+    "description": "Die getrennten Auslagen reduzieren räumliches Blockieren, aber nicht die Konkurrenz. Beide Seiten greifen auf gemeinsame Kartenstapel zu, verfolgen die gegnerische Produktion und kämpfen um Handels- und Rittervorteile. Aktionskarten können Ressourcen, Gebäude oder Figuren betreffen und dadurch konkrete Rückschläge verursachen. Wie scharf das Duell wirkt, hängt vom verwendeten Kartensatz und der Bereitschaft ab, offensive Effekte konsequent einzusetzen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "resource_management",
+      "engine_building",
+      "hand_management",
+      "timing",
+      "prioritization",
+      "risk_management"
+    ],
+    "description": "Man entscheidet, welche Rohstoffproduktion ausgebaut, welche Kartenlinie verfolgt und wann von wirtschaftlicher Entwicklung auf Siegpunkte umgeschaltet wird. Dazu kommen Handkartenmanagement, die Wahl eines Zugstapels, gezielte Kartensuche, Handel und das Timing offensiver oder defensiver Aktionen.",
+    "interesting_dilemmas": "Besonders häufig steht man vor der Wahl zwischen robuster Infrastruktur und unmittelbarem Punktgewinn. Auch die Investition in Handels- oder Ritterstärke ist ambivalent: Sie kann einen wertvollen Vorteil sichern, bindet aber Ressourcen und lädt das Gegenüber zum Überbieten ein. Eine starke Karte sofort zu spielen kann Tempo bringen, während das Aufbewahren einen späteren, wirkungsvolleren Einsatz ermöglicht.",
+    "mistake_impact": "high",
+    "mistake_description": "Frühe Produktionslücken, einseitige Rohstoffabhängigkeit oder Karten ohne wirtschaftliche Synergie können die gesamte Entwicklung verlangsamen. Einzelne taktische Fehler sind oft reparierbar, strukturelle Fehlentscheidungen kosten jedoch mehrere Züge.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "random_events",
+      "opponent_actions",
+      "shared_supply",
+      "variable_setup"
+    ],
+    "description": "Jeder Zug beginnt mit Produktions- und Ereigniswürfeln, wodurch Rohstoffzufluss und besondere Effekte schwanken. Karten werden aus mehreren verdeckten Stapeln bezogen; deren ungefähre Zusammensetzung kann bekannt sein, die konkrete Reihenfolge jedoch nicht. Hinzu kommen gegnerische Aktionskarten und der Zugriff auf dieselben Angebote.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "uncertainty_creation",
+      "replay_variability",
+      "strategic_disruption"
+    ],
+    "control_feeling": "medium",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Entwicklung zweier rivalisierender Fürstentümer auf Catan",
+    "integration_level": "integrated",
+    "description": "Landschaften erzeugen konkrete Rohstoffe, Straßen erschließen neue Siedlungsplätze, Siedlungen wachsen zu Städten und erhalten spezialisierte Ausbauten. Handel, Ritter und Ereignisse beeinflussen die Entwicklung auf thematisch nachvollziehbare Weise. Die Kartenmatrix vermittelt ein sichtbares Territorium, auch wenn Produktion und Konflikt weiterhin durch abstrakte Würfel- und Karteneffekte geregelt werden.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "competitive",
+      "methodical",
+      "tactical",
+      "strategic",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Rohstoffe das Gegenüber erhält, welche Ausbauten entstehen und ob sich Handels- oder Ritterstärke verschiebt. Gleichzeitig plant man mit der eigenen Hand und Produktion vor, muss den Plan nach gegnerischen Kartenaktionen aber gelegentlich revidieren.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "tension",
+      "frustration",
+      "accomplishment"
+    ],
+    "secondary": [
+      "cleverness",
+      "surprise",
+      "regret",
+      "rivalry",
+      "schadenfreude"
+    ],
+    "description": "Der befriedigendste Moment ist häufig, wenn Produktion und Ausbauten ineinandergreifen und mehrere Optionen eröffnen. Unsichere Würfelerträge erzeugen Erwartung, während gezielte Störungen oder wiederholt unpassende Ergebnisse Frust auslösen können. Knappe Rennen um Vorteile und den letzten Siegpunkt verstärken die Rivalität."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "schadenfreude"
+    ],
+    "description": "Humor entsteht höchstens beiläufig aus extremen Würfelfolgen, überraschenden Ereignissen oder dem Timing einer Störkarte. Er ist kein tragender Bestandteil des Designs.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "take_that",
+      "economic_pressure",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt äußert sich durch das Wegnehmen oder Beeinträchtigen von Ressourcen und Karten, durch Angriffe auf Teile des gegnerischen Fürstentums und durch das Überbieten bei Handels- und Ritterstärke. Die Intensität variiert mit den eingesetzten Kartensätzen; der wirtschaftliche Aufbau bleibt dennoch zentral.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie beginnt übersichtlich und gewinnt mit jeder neuen Karte an Verzweigung. Würfeln, Produzieren und eine Hauptaktion geben dem Zug einen klaren Rhythmus, während Kartensuche, Handel und wachsende Effektketten später mehr Denkzeit beanspruchen können.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da die Züge abwechselnd stattfinden und nur begrenzte Reaktionen außerhalb des eigenen Zuges möglich sind, entsteht echte Wartezeit. Sie bleibt meist moderat, weil die gegnerische Entwicklung relevant ist und der nächste Zug vorbereitet werden kann; gründliche Kartensuche oder komplexe Auslagen können sie erhöhen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegende Abfolge ist klar, doch gutes Spiel verlangt Kenntnis der Kartensätze, ihrer Synergien und der Wahrscheinlichkeiten, bestimmte Karten zu finden. Meisterschaft zeigt sich stärker in Aufbauplanung, Anpassung und Timing als im bloßen Beherrschen der Regeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zunächst werden Produktionsbasis und räumliche Expansion vorbereitet. Die begrenzten Rohstoffe machen frühe Baufolgen wichtig, während die Auslagen noch gut überschaubar sind.",
+    "midgame": "Städte und spezialisierte Ausbauten verdichten die Engines. Konkurrenz um Vorteile, Kartensuche und gezielte Aktionen nehmen zu, und unterschiedliche Entwicklungsrichtungen werden klar erkennbar.",
+    "endgame": "Beide Seiten versuchen, ihre aufgebauten Systeme in die fehlenden Siegpunkte umzusetzen. Das Rennen kann durch einen überraschenden Karten- oder Würfeleffekt kippen, gelegentlich aber auch durch einen bereits etablierten Effizienzvorsprung entschieden wirken.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Verschiedene thematische Kartensätze, wechselnde Kartenreihenfolgen, Würfelergebnisse und unterschiedliche Ausbaukombinationen erzeugen merklich andere Partien. Die strategische Vielfalt wächst mit der Nutzung der vollständigen Kartensätze. Da Kommunikation kaum eine Rolle spielt, verändert die Persönlichkeit des Gegenübers das Erlebnis weniger als dessen Spielstil und Kartenkenntnis."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Schwankende Rohstoffproduktion und Ereignisse",
+      "why_it_may_bother_some_players": "Wiederholt unpassende Würfelergebnisse können Baupläne verzögern und einen wirtschaftlichen Abstand erzeugen, obwohl Gegenmaßnahmen vorhanden sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Stör- und Angriffskarten",
+      "why_it_may_bother_some_players": "Der Verlust mühsam aufgebauter Ressourcen oder Ausbauten kann sich persönlicher und härter anfühlen als die sonst überwiegend wirtschaftliche Konkurrenz.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Abwechselnde Züge mit wachsender Entscheidungsbreite",
+      "why_it_may_bother_some_players": "Späte Züge können durch Kartensuche, Tauschüberlegungen und Effektprüfung länger dauern, während die andere Seite nur beobachtet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "snowballing",
+      "aspect": "Produktionsvorteile verstärken weitere Entwicklung",
+      "why_it_may_bother_some_players": "Eine früh effizientere Rohstoffbasis kann schneller neue Ausbauten finanzieren und dadurch den Abstand weiter vergrößern.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Ausbauentscheidungen",
+      "why_it_may_bother_some_players": "Unpassende Produktionsschwerpunkte oder schlecht kombinierte Karten lassen sich oft nur langsam korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Große, sich verändernde Kartenauslage",
+      "why_it_may_bother_some_players": "Rohstoffmarker, Kartenpositionen und zahlreiche laufende Effekte verlangen Aufmerksamkeit und können den Spielfluss gelegentlich bremsen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne eine sichtbare Wirtschaftsmaschine aus Karten aufbauen und schrittweise verbessern",
+      "langfristige Entwicklungspläne mögen, aber auf Würfel- und Kartenlagen flexibel reagieren können",
+      "ein Duell mit spürbarer Konkurrenz und punktuellen Angriffen suchen, ohne permanenten Gebietskampf zu benötigen",
+      "Freude an Rohstoffmanagement, Kartenkombinationen und dem Timing von Ausbauten haben",
+      "thematisch nachvollziehbare Aufbauprozesse wichtiger finden als vollständige Deterministik",
+      "bereit sind, gegnerische Produktion und mögliche Kartenaktionen aufmerksam zu beobachten"
+    ],
+    "less_suitable_for_players_who": [
+      "Würfelproduktion und zufälliges Kartenziehen als unfair empfinden",
+      "direkte Eingriffe in die eigene mühsam aufgebaute Auslage vermeiden möchten",
+      "ein vollständig offenes, berechenbares Strategiespiel suchen",
+      "während gegnerischer Züge möglichst immer aktiv handeln möchten",
+      "vor allem Verhandlung, Bluff oder lebhafte Kommunikation von einem Duell erwarten",
+      "langfristige Nachteile aus frühen Aufbaufehlern stark frustrierend finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "engine_builder",
+      "strategic",
+      "tactical",
+      "reactive",
+      "methodical",
+      "thematic",
+      "competitive",
+      "high_agency",
+      "opportunistic",
+      "story_generating"
+    ],
+    "similar_experience_tags": [
+      "competitive_engine_builder",
+      "resource_management_duel",
+      "tableau_building_duel",
+      "tactical_economic_race",
+      "interactive_card_engine"
+    ],
+    "primary_experience_family": "Kompetitives Tableau- und Engine-Building-Duell",
+    "secondary_experience_families": [
+      "Rohstoffmanagement",
+      "Taktisches Kartenduell",
+      "Thematischer Fürstentumsaufbau"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Catan Duel ist ein kompetitives Karten-Aufbauspiel, in dem beide Seiten ein Fürstentum aus Landschaften, Straßen, Siedlungen, Städten und Ausbauten entwickeln. Würfel erzeugen Rohstoffe und Ereignisse; Karten erweitern Produktion, Umwandlung, Verteidigung und Wertung. Der Kernreiz liegt im sichtbaren Wachstum einer wirtschaftlichen Engine und in der Balance zwischen Infrastruktur und unmittelbaren Siegpunkten. Die Interaktion ist mittelstark: getrennte Auslagen fördern eigenen Aufbau, doch gemeinsame Kartenstapel, Handels- und Rittervorteile sowie Störkarten verlangen ständige Beobachtung. Langfristige Planung ist wichtig, wird aber durch Würfel, Kartenziehen und gegnerische Aktionen regelmäßig angepasst. Das Spiel passt zu Spielern, die thematisches Ressourcenmanagement, Kartenkombinationen und ein kontrolliert konfrontatives Duell mögen und Zufall als Anlass zur Improvisation akzeptieren.",
+    "preference_match_signals": [
+      "mag Engine Building",
+      "mag Ressourcenmanagement",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag kompetitive Kartenduelle",
+      "mag thematisch nachvollziehbaren Aufbau",
+      "mag punktuelle direkte Interaktion",
+      "akzeptiert Würfel- und Kartenzufall"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Zufall",
+      "mag keine Angriffe auf die eigene Auslage",
+      "möchte vollständig offene Information und Berechenbarkeit",
+      "möchte sehr wenig Downtime",
+      "sucht verhandlungs- oder kommunikationsintensive Spiele",
+      "mag keine langfristigen Folgen früher Fehler"
+    ],
+    "comparison_keywords": [
+      "engine_building",
+      "tableau_building",
+      "resource_management",
+      "card_duel",
+      "dice_production",
+      "tactical_adaptation",
+      "shared_card_supply",
+      "take_that",
+      "economic_race",
+      "thematic",
+      "medium_interaction",
+      "long_term_planning"
+    ],
+    "embedding_text": "Catan Duel ist ein kompetitives Tableau- und Engine-Building-Spiel über zwei rivalisierende Fürstentümer. Jede Seite legt Landschaften, Straßen, Siedlungen, Städte, Gebäude und Figuren zu einer wachsenden Kartenlandschaft aus. Produktionswürfel liefern Rohstoffe auf den Landschaften, ein Ereigniswürfel verändert die Lage, und Karten werden gebaut, getauscht oder aus mehreren Stapeln gesucht. Zentrale Entscheidungen betreffen die Balance zwischen Produktionsausbau, räumlicher Expansion, Kartenkombinationen, Verteidigung und unmittelbaren Siegpunkten. Langfristige Planung wird belohnt, doch schwankende Erträge, verdeckte Kartenreihenfolgen und gegnerische Aktionen verlangen häufig taktische Anpassung. Die Auslagen sind getrennt, weshalb ein Teil des Spiels aus eigenständiger Optimierung besteht; gemeinsame Kartenstapel, der Wettstreit um Handels- und Ritterstärke sowie gezielte Störkarten erzeugen dennoch relevante Interaktion. Kommunikation und Bluff sind unwichtig, aufmerksame Beobachtung des Gegenübers dagegen wertvoll. Das Thema ist eng mit dem System verbunden: Landschaften produzieren, Straßen erschließen Siedlungen, Städte tragen spezialisierte Ausbauten, und das Fürstentum wird sichtbar komplexer. Typische Emotionen sind Befriedigung über funktionierende Produktionsketten, Spannung im Punkterennen, Frust über schlechte Würfelfolgen und Schadenfreude bei gelungenen Eingriffen. Reibung entsteht durch Glücksschwankungen, punktuelles Take-that, mögliche Schneeballeffekte und längere Denkzüge in großen Auslagen. Geeignet ist das Spiel für Spieler, die Ressourcenmanagement, Kartenengines und ein methodisches, moderat konfrontatives Duell mögen und bereit sind, Pläne unter Unsicherheit anzupassen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Interaktionsgrad, Konfrontation und Wiederspielvariabilität unterscheiden sich merklich zwischen dem Einführungsspiel und den verwendeten thematischen Kartensätzen.",
+      "Die Bezeichnung „Catan Duel“ kann je nach Markt oder Sammlungstitel variieren; analysiert wurde das Spiel mit BGG-ID 66056, englisch „Rivals for Catan“."
+    ]
+  }
+}

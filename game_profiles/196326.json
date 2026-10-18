@@ -1,0 +1,369 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Love Letter Big Box",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man zieht eine Karte, spielt eine von zwei Handkarten aus und versucht, gegnerische Rollen sowie deren Absichten aus wenigen sichtbaren Hinweisen abzuleiten. Karteneffekte erlauben Nachfragen, Vergleiche, Schutz und gezieltes Ausschalten; alternativ gewinnt am Rundenende die höchste verbliebene Rolle. Die Premium Edition erweitert das knappe Deduktions- und Risikospiel um zusätzliche Rollen und eine Variante für größere Gruppen, wodurch die Runden lebhafter und weniger vollständig berechenbar werden.",
+    "core_hook": "Aus nur einer gehaltenen Karte und einer gespielten Karte pro Zug entsteht ein schnelles Geflecht aus Deduktion, Bluff, Risiko und plötzlichem Ausscheiden.",
+    "player_mindset": "Welche Karten sind bereits bekannt, was verrät das Verhalten der anderen, und welche meiner zwei Karten spiele ich, ohne meine verbleibende Rolle zu entlarven oder mich unnötig angreifbar zu machen?",
+    "one_paragraph_summary": "Love Letter: Premium Edition bleibt im Kern ein stark verdichtetes Kartenspiel: Jeder Zug ist einfach, doch die begrenzte Kartenverteilung macht ausgespielte Rollen, Behauptungen und Zielentscheidungen informativ. Man versucht, andere gezielt auszuschalten oder mit einer hohen Karte bis zum Rundenende zu überleben. Die zusätzlichen Rollen der Premium Edition erhöhen Vielfalt, Interaktion und Unvorhersehbarkeit, besonders in der erweiterten Variante, verwässern aber etwas die elegante Berechenbarkeit des ursprünglichen Kartensatzes. Das Erlebnis ist schnell, konfrontativ und häufig schadenfroh; frühes Ausscheiden ist wegen der kurzen Einzelrunden meist erträglich, bleibt aber ein prägender Reibungspunkt."
+  },
+  "core_experience": {
+    "what_you_do": "Zu Beginn eines Zuges zieht man eine Karte und spielt anschließend eine der nun zwei Handkarten. Deren Effekt liefert Informationen, schützt, verändert Hände oder kann einen Mitspieler unmittelbar aus der laufenden Runde werfen. Dabei verfolgt man ausgespielte Karten, deutet Zielwahl und Verhalten, schützt die eigene Identität und entscheidet, ob man aggressiv auf einen Ausschluss spielt oder eine wertvolle Karte für den Vergleich am Rundenende bewahrt.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Verdichtete Kartendeduktion",
+        "explanation": "Da der Kartenpool klein und viele ausgespielte Rollen offen sichtbar sind, lassen sich gegnerische Hände zunehmend eingrenzen. Die Premium-Karten vergrößern den Möglichkeitsraum und machen Schlussfolgerungen weniger eindeutig als im Grundspiel."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Bluff und Verhaltensdeutung",
+        "explanation": "Zielwahl, Zögern und scheinbar unlogische Spielzüge können Hinweise geben oder bewusst täuschen. Gute Entscheidungen verbinden Kartenwissen mit der Einschätzung, wie die Mitspieler denken."
+      },
+      {
+        "type": "risk_management",
+        "label": "Risiko mit nur einer Handkarte",
+        "explanation": "Man muss ständig zwischen einem nützlichen Effekt und dem Behalten einer hohen oder taktisch wichtigen Karte abwägen. Ein einziger riskanter Zug kann die Runde entscheiden."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Schnelle, persönliche Angriffe",
+        "explanation": "Viele Effekte richten sich unmittelbar gegen einzelne Personen und können sie sofort ausschalten. Dadurch entstehen Rivalitäten, Vergeltung und kurze dramatische Wendungen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Beschränkung auf eine Handkarte macht jeden Zug leicht ausführbar, aber zugleich ungewöhnlich informationsreich.",
+      "Ausscheiden kann durch eine korrekte Schlussfolgerung, einen Bluff oder schlicht einen glücklichen Treffer erfolgen.",
+      "Die Premium Edition ergänzt den klassischen Kartensatz um neue Rollen und eine erweiterte Variante, die größere und chaotischere Runden ermöglicht.",
+      "Mehrere kurze Runden verwandeln einzelne Glückstreffer und frühe Ausschlüsse in eine fortlaufende Rivalität um gewonnene Gunstmarker.",
+      "Offene Ablageinformationen und soziale Signale greifen eng ineinander: Reine Kartenlogik hilft, reicht aber nicht immer aus."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 4,
+    "narrative_emergence": 4,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jeder Karteneffekt betrifft Informationen über andere, verändert eine fremde Hand, schützt vor Zugriff oder greift eine bestimmte Person an. Selbst ohne direkten Effekt beeinflussen sichtbare Ablagen und vermutete Hände die Zielwahl.",
+    "tension": "Eine verdeckte Handkarte kann jederzeit erraten, verglichen oder durch einen Effekt gefährdet werden. Besonders gegen Ende einer Runde steigt der Druck, weil mehr Karten bekannt sind und hohe Rollen zugleich wertvoll und riskant sein können.",
+    "confrontation": "Gezielte Angriffe und sofortiges Ausscheiden sind zentral. Die Konfrontation bleibt durch die Kürze der Runden leichtgewichtig, kann sich über mehrere Runden aber in persönlichen Rivalitäten und Vergeltungszügen fortsetzen.",
+    "planning_vs_reacting": "Langfristige Pläne sind wegen des Kartenziehens und der schnellen Veränderungen begrenzt. Entscheidend ist, aus den aktuell zwei Karten, den offenen Ablagen und den unmittelbar vorherigen Aktionen den besten taktischen Zug zu bilden.",
+    "uncertainty_and_luck": "Kartenziehen und verdeckte Hände erzeugen erhebliche Unsicherheit; manche Ausschlüsse beruhen auf einem glücklichen Raten oder einer ungünstigen Ziehfolge. Kartenzählen, Schlussfolgern und geschicktes Timing geben dennoch spürbaren Einfluss. Der größere Premium-Kartensatz macht exakte Deduktion tendenziell schwieriger.",
+    "communication": "Regelseitig ist umfangreiche Kommunikation nicht nötig, doch Anschuldigungen, Täuschungsversuche, Kommentare und Reaktionen prägen viele Partien. Wie viel Bluff und Tischgespräch entsteht, hängt stark von der Gruppe ab.",
+    "downtime_and_parallel_play": "Züge bestehen meist nur aus Ziehen, Ausspielen und Ausführen eines Effekts. Man kann wenig formal parallel erledigen, bleibt aber durch neue Informationen und mögliche Angriffe aufmerksam; nur ausgeschiedene Personen warten bis zur nächsten Runde.",
+    "humor": "Komik entsteht vor allem durch selbstsichere Fehlvermutungen, überraschende Ausschlüsse, wiederholte Angriffe und Schadenfreude. Sie ist eher sozial und situationsbedingt als im Regeltext verankert.",
+    "emotional_intensity": "Die Einsätze einer einzelnen Runde sind klein, doch plötzliche Ausschlüsse erzeugen Triumph, Frust, Erleichterung und Schadenfreude in schneller Folge. Wiederkehrende Rivalitäten verstärken diese Reaktionen.",
+    "theme": "Die Rollen und ihre Effekte sind teilweise nachvollziehbar mit höfischer Einflussnahme, Schutz und Informationsgewinn verbunden. Im tatsächlichen Spiel dominieren jedoch Kartenwerte und Funktionen; das Überbringen eines Liebesbriefs bleibt überwiegend eine charmante Rahmung.",
+    "player_agency": "Zielwahl, Kartenzählen, Bluff und das Timing von Effekten sind bedeutsam. Gleichzeitig können eine schlechte Starthand, ein erzwungener Spielzug oder ein zufälliger Treffer die eigene Runde beenden, bevor viel Einfluss möglich war.",
+    "mistakes_and_recovery": "Das Preisgeben einer wichtigen Information oder das Behalten einer gefährlichen Karte kann sofort bestraft werden. Innerhalb einer Runde ist Erholung nach dem Ausscheiden unmöglich, doch die kurze Mehr-Runden-Struktur bietet rasch neue Chancen und begrenzt den langfristigen Schaden."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "deduction",
+      "bluffing",
+      "take_that",
+      "information_exchange",
+      "racing",
+      "indirect_competition"
+    ],
+    "description": "Die Spieler greifen einander mit Rolleneffekten an, prüfen oder tauschen Hände, erzwingen Abwürfe und versuchen, Rollen korrekt zu benennen. Offene Ablagen und Aussagen verändern laufend, wer als plausibles oder gefährliches Ziel gilt. Die Premium-Variante erweitert das Spektrum der Effekte und kann die Interaktion unübersichtlicher sowie chaotischer machen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "risk_management",
+      "tactical_adaptation",
+      "probability_assessment",
+      "hand_management",
+      "timing",
+      "threat_assessment"
+    ],
+    "description": "Der formale Entscheidungsraum ist klein: Man wählt eine von zwei Karten und gegebenenfalls ein Ziel oder eine Vermutung. Tiefe entsteht daraus, dass jede Wahl Informationen preisgibt, die eigene Restkarte festlegt und auf einen teilweise rekonstruierbaren Kartenpool trifft.",
+    "interesting_dilemmas": "Soll man eine hohe Karte für den Rundenvergleich behalten, obwohl sie durch bestimmte Effekte besonders gefährlich ist? Nutzt man eine Informationskarte sofort, schützt man sich, oder greift man einen vermeintlich gefährlichen Gegner an? Ebenso wichtig ist, ob man einer logischen Schlussfolgerung folgt oder mit einem ungewöhnlichen Zug falsche Signale sendet.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine falsche Zielwahl oder ein verräterischer Abwurf kann den eigenen Ausschluss vorbereiten oder einen Gegner direkt gewinnen lassen. Der Schaden ist innerhalb der laufenden Runde hoch, über die gesamte Partie wegen der schnellen Folgerunden aber begrenzt.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die eigene nächste Karte, gegnerische Hände und die Absichten hinter ihren Zügen bleiben unsicher. Aus offenen Ablagen und Effekten kann man den Möglichkeitsraum verkleinern, doch in der Premium-Variante erschweren zusätzliche Rollen und Effekte eine vollständige Rekonstruktion.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Höfische Figuren versuchen, einen Liebesbrief zur Prinzessin zu bringen und konkurrieren um ihre Gunst.",
+    "integration_level": "supported",
+    "description": "Rollen wie Wächter, Priester, Baron oder Prinzessin besitzen Effekte, die grob zu Beobachtung, Einfluss, Rang und Schutz passen. Diese Zuordnung erleichtert das Verständnis und gibt den Angriffen Charakter, doch die Entscheidungen werden primär durch Kartenwerte, Wahrscheinlichkeiten und Informationslogik bestimmt.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "humorous",
+      "competitive",
+      "tactical",
+      "suspicious",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt ausgespielte Karten, aktualisiert Vermutungen über verbleibende Rollen, beobachtet Reaktionen und hofft, nicht zum nächsten Ziel zu werden. Ausgeschiedene Spieler können die kurze Runde nur noch beobachten, erhalten aber oft bald eine neue Chance.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "accusation",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "suspicion",
+      "surprise",
+      "cleverness",
+      "schadenfreude"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "relief",
+      "laughter",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Das Spiel wechselt rasch zwischen vorsichtiger Vermutung und plötzlicher Auflösung. Ein korrekt gelesener Gegner vermittelt Cleverness und Triumph; ein zufälliger Treffer oder erzwungener Ausschluss kann ebenso schnell Frust auslösen. Weil die nächste Runde bald beginnt, kippen negative Momente häufig in Gelächter, Vergeltung oder neue Rivalität."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht, wenn eine überzeugend vorgetragene Vermutung völlig danebenliegt, jemand unmittelbar nach einer Prahlerei ausscheidet oder dieselbe Person wiederholt zum Ziel wird. Das System liefert die Pointen, doch die Gruppe entscheidet, ob daraus lebhaftes Tischgespräch oder nur nüchterne Kartenlogik wird.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "take_that",
+      "information_warfare",
+      "bluffing",
+      "racing"
+    ],
+    "description": "Konflikt erfolgt über gezielte Karteneffekte und das Erraten, Vergleichen oder Manipulieren gegnerischer Hände. Angriffe können eine Person ohne Vorwarnung aus der Runde entfernen. Die Kürze der Runden mildert die Härte, beseitigt aber nicht das persönliche Gefühl, ausgewählt oder wiederholt verfolgt zu werden.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Zugfolge ist schnell und klar: ziehen, eine Karte wählen, Effekt ausführen. Der Spielfluss wird nur kurz durch Nachfragen, Zielentscheidungen oder die Auflösung ungewöhnlicher Premium-Effekte unterbrochen. Mit wachsender Gruppe wird die Runde lebhafter, aber auch weniger elegant überschaubar.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Aktive Spieler warten meist nur kurz und gewinnen aus jedem fremden Zug neue Informationen. Wer früh ausscheidet, hat bis zum Ende der Runde keine Handlungsmöglichkeit; bei einer längeren, größeren Runde kann sich diese Wartezeit deutlicher bemerkbar machen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidung ist sofort verständlich, doch gutes Spiel verlangt Erinnerung an Kartenverteilung, probabilistisches Denken, das Lesen sozialer Signale und ein Gefühl dafür, wann ein scheinbar suboptimaler Zug als Bluff nützlich ist. Die zusätzlichen Premium-Rollen erhöhen die Regelausnahmen und erschweren die Deduktion etwas.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind Informationen knapp; Vermutungen beruhen stärker auf Wahrscheinlichkeiten, frühen Effekten und sozialen Signalen. Ein glücklicher Treffer kann dennoch sofort jemanden ausschalten.",
+    "midgame": "Mit jeder offenen Karte werden mögliche Hände enger. Schutz, Informationsgewinn und gezielte Angriffe erzeugen wechselnde Bedrohungen, während die Zahl der verbleibenden Personen sinkt.",
+    "endgame": "Die letzten Züge sind oft besonders angespannt, weil Kartenwissen präziser wird und ein direkter Ausschluss oder der Vergleich der verbliebenen Karten unmittelbar entscheidet.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Die Premium Edition bietet durch zusätzliche Rollen und unterschiedliche Kartenzusammenstellungen mehr inhaltliche Abwechslung als das ursprüngliche Spiel. Das Grundgerüst bleibt bewusst schmal, doch wechselnde Ziehfolgen, Zielentscheidungen, Bluffs und Gruppendynamiken erzeugen unterschiedliche Runden. Die strategische Bandbreite ist begrenzter als die situative und soziale Vielfalt."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Glückstreffer und ungünstige Kartenfolgen",
+      "why_it_may_bother_some_players": "Eine Rolle kann ohne belastbare Information korrekt erraten werden, und manche Kartenkombinationen lassen nur wenig sinnvolle Wahl. Wer Deduktion mit verlässlich kontrollierbaren Ergebnissen verbindet, kann solche Ausschlüsse als willkürlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte persönliche Angriffe",
+      "why_it_may_bother_some_players": "Viele Effekte verlangen die Auswahl einer konkreten Person und können sie sofort aus der Runde werfen. Wiederholtes Anvisieren kann sich trotz des leichten Formats persönlich anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Warten nach frühem Ausscheiden",
+      "why_it_may_bother_some_players": "Ausgeschiedene Personen treffen bis zur nächsten Runde keine Entscheidungen mehr. In größeren Premium-Runden kann diese Pause länger ausfallen als im besonders knappen Grundspiel.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Erinnerung an Kartenverteilung und offene Informationen",
+      "why_it_may_bother_some_players": "Wer ausgespielte Rollen und erhaltene Hinweise nicht verfolgt, verliert einen wesentlichen Teil der Deduktion. Der erweiterte Kartensatz erhöht diese Belastung gegenüber der klassischen Version.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von Tischgespräch und Spielhaltung",
+      "why_it_may_bother_some_players": "In einer sehr stillen Gruppe bleibt ein funktionales Deduktionsspiel, aber Bluff, Rivalität und Komik treten deutlich zurück. Empfindliche Gruppen können gezielte Angriffe dagegen stärker gewichten als beabsichtigt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Weniger elegante Berechenbarkeit der Premium-Rollen",
+      "why_it_may_bother_some_players": "Die zusätzlichen Rollen schaffen Vielfalt und ermöglichen größere Runden, erhöhen aber Ausnahmen, Zufall und schwerer bewertbare Effekte. Spieler, die gerade die strenge Klarheit des ursprünglichen Kartensatzes schätzen, können die Erweiterung als verwässernd empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, stark interaktive Runden mit unmittelbaren Konsequenzen mögen",
+      "gerne aus wenigen offenen Informationen auf verdeckte Karten schließen",
+      "Bluff, soziale Signale und Kartenzählen miteinander verbinden möchten",
+      "gezielte Angriffe und etwas Schadenfreude als spielerischen Spaß verstehen",
+      "taktische Anpassung einer langfristig kontrollierbaren Strategie vorziehen",
+      "mehr Rollenvielfalt und lebhaftere Gruppendynamik gegenüber maximaler Eleganz bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "zufällige oder sehr frühe Ausschlüsse als besonders frustrierend empfinden",
+      "direkte Angriffe auf einzelne Personen vermeiden möchten",
+      "einen langfristigen Plan mit hoher Ergebniskontrolle verfolgen wollen",
+      "nach dem Ausscheiden nicht auf das Ende einer Runde warten möchten",
+      "ungern Kartenverteilungen und bereits ausgespielte Informationen im Gedächtnis behalten",
+      "die minimalistische Berechenbarkeit des ursprünglichen Kartensatzes gegenüber zusätzlichen Rollen bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "bluff_heavy",
+      "social",
+      "low_downtime",
+      "swingy",
+      "group_dependent",
+      "funny",
+      "opportunistic"
+    ],
+    "similar_experience_tags": [
+      "social_deduction_card_game",
+      "tactical_hidden_information",
+      "bluff_driven_elimination",
+      "high_interaction_filler",
+      "probabilistic_hand_deduction"
+    ],
+    "primary_experience_family": "Kompaktes soziales Deduktions- und Bluffspiel",
+    "secondary_experience_families": [
+      "Taktisches Handmanagement",
+      "Direktes Eliminationsspiel",
+      "Leichtes Wahrscheinlichkeits- und Gedächtnisspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Love Letter: Premium Edition ist ein verdichtetes Karten-, Deduktions- und Bluffspiel. Pro Zug zieht man eine Karte und spielt eine von zwei Handkarten; deren Effekt liefert Informationen, schützt, manipuliert Hände oder wirft eine bestimmte Person aus der Runde. Der Reiz liegt darin, offene Ablagen, Wahrscheinlichkeiten und soziale Signale zu verbinden, während man die eigene Restkarte möglichst wenig verrät. Die Interaktion ist sehr hoch und häufig direkt konfrontativ. Planung bleibt kurzfristig, weil Kartenziehen und gegnerische Effekte laufend Anpassung verlangen; Glück kann einzelne Runden deutlich entscheiden. Die Premium-Rollen erhöhen Vielfalt und ermöglichen lebhaftere, größere Runden, machen die Deduktion aber weniger elegant berechenbar. Passend ist das Spiel für Gruppen, die schnelle Rivalität, Bluff, Schadenfreude und kurze dramatische Wendungen mögen und frühes Ausscheiden nicht überbewerten.",
+    "preference_match_signals": [
+      "mag sehr direkte Spielerinteraktion",
+      "mag Deduktion aus knappen Informationen",
+      "mag Bluff und soziale Signale",
+      "mag schnelle taktische Anpassung",
+      "mag kurze Runden mit dramatischen Wendungen",
+      "mag gezielte Angriffe und spielerische Rivalität",
+      "mag variable Rollen und Karteneffekte"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufallseinfluss",
+      "mag keine direkte Konfrontation",
+      "mag kein frühes Ausscheiden",
+      "möchte langfristig und kontrolliert planen",
+      "mag keine Gedächtnisanforderungen",
+      "bevorzugt stille Spiele ohne soziale Deutung",
+      "bevorzugt minimalistische Systeme ohne zusätzliche Ausnahmen"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_information",
+      "bluffing",
+      "high_interaction",
+      "direct_conflict",
+      "player_elimination",
+      "card_counting",
+      "tactical",
+      "swingy",
+      "take_that",
+      "short_rounds",
+      "group_dependent",
+      "role_variability"
+    ],
+    "embedding_text": "Love Letter: Premium Edition ist ein kompaktes, stark interaktives Kartenspiel über verdeckte Rollen, Deduktion und Bluff. In jedem Zug zieht man eine Karte, hält damit kurz zwei Karten und spielt eine davon aus. Effekte erlauben das Erraten, Ansehen, Vergleichen oder Verändern fremder Hände, gewähren Schutz oder führen unmittelbar zum Ausscheiden. Zentral ist die Entscheidung, welchen Effekt man jetzt benötigt und welche Karte man behalten kann, ohne die eigene Identität zu verraten. Offene Ablagen, bekannte Kartenverteilung, Zielwahl und soziale Reaktionen liefern Hinweise auf gegnerische Hände. Langfristige Planung ist begrenzt; taktische Anpassung, Wahrscheinlichkeitsabschätzung, Timing und psychologisches Lesen dominieren. Kartenziehen und glückliche Vermutungen können einzelne Runden stark beeinflussen, während gutes Beobachten die Chancen verbessert. Die Premium Edition ergänzt Rollen und eine Variante für größere Gruppen. Das erhöht Abwechslung, Interaktion und chaotische Wendungen, reduziert aber die strenge Berechenbarkeit und Eleganz des ursprünglichen Kartensatzes. Die Atmosphäre ist angespannt, verspielt und konfrontativ, oft begleitet von Anschuldigungen, Bluff, Schadenfreude und Gelächter. Das höfische Liebesbrief-Thema unterstützt die Rollenfunktionen, bleibt jedoch hinter der abstrakten Kartenlogik zurück. Reibung entsteht durch gezielte Angriffe, frühes Ausscheiden, Gedächtnisbedarf und deutliche Glücksschwankungen. Geeignet ist das Spiel für Gruppen, die kurze taktische Runden, direkte Rivalität, soziale Deutung und plötzliche Wendungen mögen; weniger passend ist es für Spieler, die hohe Kontrolle, langfristige Strategie oder konfliktarmes Spielen suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Wahrnehmung von Balance, Chaos und Deduktion hängt davon ab, welche Premium-Rollen beziehungsweise Variante verwendet werden.",
+      "Humor, Bluffintensität und empfundene Härte gezielter Angriffe variieren deutlich mit der Spielgruppe."
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": 184287,
+  "name": "Frantic",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2015,
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "recommendedPlayersRaw": "3-8",
+  "bestPlayersRaw": "4-6",
+  "minPlaytime": 5,
+  "maxPlaytime": 45,
+  "complexity": 1.53,
+  "rating": 6.41,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 5,
+    "group_dependency": 8,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 8,
+    "emotional_intensity": 8,
+    "thematic_integration": 2,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 8
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag chaotische Kartenkombinationen",
+    "mag Schadenfreude und überraschende Wendungen",
+    "mag schnelle Ablegespiele",
+    "akzeptiert starken Zufall",
+    "mag Rennen mit hohem Aufholpotenzial"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkten Angriffe",
+    "mag keinen starken Zufall",
+    "möchte langfristig planbare Strategie",
+    "mag keine gruppenabhängigen Spiele",
+    "findet Bash-the-Leader frustrierend",
+    "möchte den eigenen Fortschritt zuverlässig schützen"
+  ],
+  "comparison_keywords": [
+    "shedding",
+    "take_that",
+    "high_interaction",
+    "chaotic",
+    "tactical",
+    "swingy",
+    "card_events",
+    "bash_the_leader",
+    "comeback_friendly",
+    "schadenfreude",
+    "group_dependent",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "Frantic ist ein konfrontatives Ablegespiel, in dem man seine Hand loswerden will, während Sonderkarten und Ereignisse die Lage fortlaufend verändern. Statt nur passende Farben oder Zahlen auszuspielen, verteilt man gezielt zusätzliche Karten, tauscht Hände und löst Effekte aus, die einzelne Gegner oder die ganze Runde treffen. Das Ergebnis ist schnell, schadenfroh und bewusst wenig kontrollierbar.",
+    "core_hook": "Ein vertraut wirkendes Ablegespiel wird durch aggressive Sonderkarten und globale Ereignisse zu einem chaotischen Schlagabtausch, in dem ein sicher geglaubter Vorsprung jederzeit zerfallen kann.",
+    "player_mindset": "Welche Karte werde ich jetzt los, wen kann ich dabei ausbremsen, und sollte ich meinen stärksten Störeffekt sofort einsetzen oder für einen gefährlicheren Moment aufheben?"
+  },
+  "compact_summary": "Frantic ist ein hochinteraktives Ablegespiel: Man versucht, die eigene Hand zu leeren, während Sonderkarten Gegner mit zusätzlichen Karten, Handveränderungen und anderen Nachteilen treffen. Ereignisse greifen zusätzlich in die Runde ein und sorgen für abrupte Wendungen. Entscheidungen betreffen vor allem Timing, Zielwahl, Handmanagement und die Frage, wie ein fast fertiger Gegner noch gestoppt werden kann. Langfristige Planung ist begrenzt; Kartenziehen, verdeckte Hände und starke Fremdeffekte verlangen laufende Improvisation. Das Spiel fühlt sich schnell, chaotisch, konfrontativ und häufig schadenfroh an. Es passt zu Gruppen, die direkte Angriffe, Zufallsschwankungen und gemeinsames Lachen über Rückschläge mögen. Wer kontrollierte Strategie, geschützten Fortschritt oder geringe persönliche Konfrontation bevorzugt, dürfte die starken Take-that-Effekte als frustrierend erleben.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "aggressive Ablegespiele mit vielen direkten Eingriffen mögen",
+      "über plötzliche Rückschläge und Schadenfreude gemeinsam lachen können",
+      "taktische Improvisation einer langfristig kontrollierbaren Strategie vorziehen",
+      "gerne beobachten, wer gerade führt, und ihre Störkarten entsprechend einsetzen",
+      "starke Zufallsschwankungen als Quelle von Spannung und Abwechslung akzeptieren",
+      "kurze, leicht erfassbare Entscheidungen mit lebhafter Tischreaktion mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ihren Fortschritt möglichst vor direkten Angriffen geschützt wissen möchten",
+      "starken Zufall oder abrupte Ergebnisänderungen als unfair empfinden",
+      "einen langfristigen Plan aufbauen und zuverlässig umsetzen möchten",
+      "persönliche Zielwahl, Revanchen oder gemeinsames Vorgehen gegen Führende unangenehm finden",
+      "von einem Kartenspiel tiefe strategische Entwicklung oder ein stark eingebundenes Thema erwarten",
+      "bei wiederholten Rückschlägen kurz vor dem Ziel schnell frustriert werden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Gezielte und teils drastische Angriffe",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eigener Fortschritt kann durch eine einzelne gegnerische Karte stark zurückgesetzt werden, häufig gerade kurz vor dem Rundensieg."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Starke Wendungen durch Karten und Ereignisse",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Gute Entscheidungen können von Kartenglück oder einem unerwarteten globalen Effekt überlagert werden, sodass Ergebnisse nur begrenzt planbar wirken."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Fokus auf Spieler mit wenigen Handkarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer sichtbar führt, kann wiederholt von mehreren Seiten angegriffen werden und den Eindruck gewinnen, für gutes Spiel bestraft zu werden."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Humor und Härte hängen von der Tischkultur ab",
+      "severity": "major",
+      "why_it_may_bother_some_players": "In empfindlichen oder sehr verbissenen Gruppen können persönliche Zielwahl und Schadenfreude eher Ärger als gemeinsames Gelächter erzeugen."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Absicherung langfristiger Pläne",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Handtausch, Nachziehen und Fremdeffekte lassen nur wenig Raum für einen stabilen, über mehrere Züge verfolgten Plan."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Grundaufgabe des Kartenablegens",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Trotz vielfältiger Effekte bleibt die zentrale Tätigkeit einfach; wer strategische Entwicklung sucht, kann die wiederkehrende Struktur als flach empfinden."
+    }
+  ]
+}

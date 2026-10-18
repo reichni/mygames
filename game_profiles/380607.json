@@ -1,0 +1,365 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Great Western Trail: New Zealand",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man treibt Schafe über einen gemeinsam ausgebauten Rundkurs nach Wellington, verbessert unterwegs das eigene Deck und verschifft Herden zu entfernten Zielen. Der Reiz entsteht aus der Verzahnung von Handmanagement, Streckenplanung, Gebäudeausbau und langfristiger Spezialisierung. Das Spiel fühlt sich strategisch, dicht und wettbewerbsorientiert an, verlangt wegen wechselnder Kartenhände und gegnerischer Eingriffe aber fortlaufende Anpassung.",
+    "core_hook": "Ein wiederholt durchlaufener, von allen mitgestalteter Aktionspfad verbindet Deckbau und Schafzucht mit einer Schifffahrtsentwicklung, die neue Aktionen und Wertungsmöglichkeiten erschließt.",
+    "player_mindset": "Wie takte ich Bewegung, Kartenhand, Gebäude und Schifffahrt so, dass jeder Durchlauf nach Wellington effizienter wird, ohne mir wichtige Orte oder Ziele von der Konkurrenz nehmen zu lassen?",
+    "one_paragraph_summary": "Great Western Trail: New Zealand ist ein anspruchsvolles strategisches Optimierungsspiel, in dem mehrere Entwicklungssysteme ineinandergreifen. Die eigene Figur bewegt sich über einen gemeinsamen Pfad, dessen Gebäude die verfügbaren Aktionen bestimmen; zugleich wird das Schafdeck verbessert, die Herde gezüchtet, Personal eingestellt und ein Schiff über eine eigene Route entwickelt. Langfristige Planung ist wichtig, doch die aktuelle Kartenhand, die Lage auf dem Pfad, wechselnde Angebote und gegnerische Entscheidungen erzwingen taktische Umwege. Die Interaktion bleibt überwiegend indirekt, ist aber durch Gebäudestandorte, Konkurrenz um begrenzte Angebote und das gemeinsame Spieltempo ständig spürbar."
+  },
+  "core_experience": {
+    "what_you_do": "Man bewegt den eigenen Hirten entlang eines gemeinsamen Rundkurses, nutzt an einem gewählten Gebäude dessen Aktionen und versucht, Wellington mit einer möglichst wertvollen Hand unterschiedlicher Schafe zu erreichen. Mit Geld und Aktionen kauft man bessere Karten, züchtet Schafe, stellt Personal ein, errichtet eigene Gebäude, räumt Hindernisse und entwickelt die persönliche Schifffahrt. Jeder abgeschlossene Durchlauf setzt Teile des Systems zurück, bringt Einkommen und eröffnet weitere Liefer-, Reise- und Wertungsmöglichkeiten.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Verzahnte Langfristentwicklung",
+        "explanation": "Gebäude, Deck, Personal, Schafzucht und Schifffahrt entwickeln sich nicht unabhängig: Investitionen in ein System verändern, welche Aktionen und Wertungen in späteren Runden attraktiv werden."
+      },
+      {
+        "type": "optimization",
+        "label": "Effiziente Rundläufe",
+        "explanation": "Jeder Weg nach Wellington ist eine Optimierungsaufgabe aus Bewegungstempo, Aktionsreihenfolge, Geldfluss und Vorbereitung der passenden Kartenhand."
+      },
+      {
+        "type": "hand_management",
+        "label": "Herde als wandelbares Kartendeck",
+        "explanation": "Man versucht, unterschiedliche und wertvolle Schafe zum richtigen Zeitpunkt auf der Hand zu halten, schwache Karten loszuwerden und durch Zucht sowie Kauf die Qualität des Decks zu steigern."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an Pfad und Angebote",
+        "explanation": "Die gezogene Hand, veränderte Gebäude, knappe Arbeitskräfte und gegnerisch beanspruchte Möglichkeiten verhindern, dass ein langfristiger Plan unverändert abgearbeitet werden kann."
+      },
+      {
+        "type": "engine_building",
+        "label": "Wachsende Aktionsmaschine",
+        "explanation": "Eigene Gebäude, Personal und freigeschaltete Schifffahrtsoptionen machen spätere Durchläufe produktiver und ermöglichen zunehmend starke Aktionsketten."
+      }
+    ],
+    "distinctive_traits": [
+      "Der gemeinsame Pfad ist zugleich Aktionsauswahl, räumliches Timingproblem und von den Spielern veränderbare Infrastruktur.",
+      "Die Schafzucht ergänzt den klassischen Deckausbau um Karten, deren Wert und Nutzen durch gezielte Entwicklung gesteigert werden können.",
+      "Die Schifffahrt bildet einen umfangreichen zweiten Entwicklungsraum mit Zwischenstopps, Freischaltungen und entfernten Wertungszielen.",
+      "Das Tempo ist selbst gewählt: Weite Bewegung beschleunigt den nächsten Abschluss in Wellington, lässt aber wertvolle Aktionen aus.",
+      "Viele Wertungswege sind miteinander verbunden, sodass Spezialisierung möglich ist, vollständige Vernachlässigung zentraler Systeme jedoch oft Effizienz kostet."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Konkurrenz wirkt vor allem über den gemeinsam veränderten Pfad, begrenzte Karten- und Personalangebote, begehrte Gebäudeplätze, Schifffahrtsziele und das Tempo bis zum Spielende. Direkte Angriffe sind selten, doch fremde Entscheidungen verändern regelmäßig die eigenen Prioritäten.",
+    "tension": "Spannung entsteht aus knappen Aktionsfenstern, der Frage nach dem richtigen Zeitpunkt für Wellington und dem Wettlauf um begrenzte Entwicklungsoptionen. Sie ist eher kalkulatorisch als dramatisch.",
+    "confrontation": "Man kann Wege verteuern, attraktive Positionen besetzen und Angebote wegnehmen, zerstört aber normalerweise keine gegnerische Engine. Die Gegnerschaft ist deutlich, bleibt jedoch überwiegend wirtschaftlich und positional.",
+    "planning_vs_reacting": "Eine langfristige Ausrichtung auf bestimmte Personalarten, Gebäude, Zucht- oder Schifffahrtsziele ist zentral. Gleichzeitig verlangen Kartenreihenfolge, Marktveränderungen und gegnerische Bauten häufig eine Anpassung der nächsten Route.",
+    "uncertainty_and_luck": "Kartenziehen und wechselnde offene Angebote erzeugen Varianz, werden aber durch Deckpflege, Handmanipulation und alternative Aktionen stark abgefedert. Gegnerische Entscheidungen sind meist die wichtigere Quelle kurzfristiger Unsicherheit.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Typisch sind kurze Hinweise auf Konkurrenz, Kommentare zu weggenommenen Optionen oder gemeinsames Nachvollziehen komplexer Aktionsfolgen.",
+    "downtime_and_parallel_play": "Eigene Pläne lassen sich teilweise während fremder Züge vorbereiten, doch Marktveränderungen und Pfadbewegungen können sie entwerten. Bei erfahrenen Spielern bleibt der Ablauf ordentlich, während lange Aktionsketten und gründliche Optimierer merkliche Wartezeiten verursachen können.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik; gelegentliche Heiterkeit entsteht eher aus unerwartet unpassenden Kartenhänden oder aus Tischkommentaren.",
+    "emotional_intensity": "Das Erlebnis ist überwiegend konzentriert und befriedigend. Emotionale Spitzen entstehen durch besonders effiziente Züge, knapp verpasste Angebote oder spät erkannte Planungsfehler, nicht durch spektakuläre Zufallsschwünge.",
+    "theme": "Das Treiben und Verbessern einer Schafherde, die Reise nach Wellington und die anschließende Verschiffung werden mechanisch nachvollziehbar abgebildet. Viele Detailaktionen bleiben dennoch abstrakte Effizienzentscheidungen, weshalb das Thema unterstützt, aber nicht vollständig simuliert wird.",
+    "player_agency": "Die Vielzahl sinnvoller Entwicklungswege, das selbst bestimmte Bewegungstempo und zahlreiche Möglichkeiten zur Deck- und Enginepflege geben hohe Kontrolle. Zufall beeinflusst die konkrete Taktik stärker als die grundsätzliche strategische Richtung.",
+    "mistakes_and_recovery": "Unpassende Personalinvestitionen, ein schlecht gebautes Deck oder versäumte Freischaltungen können über mehrere Rundläufe nachwirken. Kleine taktische Fehler sind korrigierbar, ein struktureller Rückstand gegen effiziente Engines lässt sich jedoch nur schwer aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler teilen sich einen Pfad und mehrere Märkte, entwickeln aber jeweils ihre eigene Engine. Eigene Gebäude verändern die Route für alle, können attraktive Aktionspunkte schaffen und gegnerische Durchläufe verteuern. Hinzu kommen Konkurrenz um Personal, Schafe, Zuchtmöglichkeiten, Schifffahrtsziele und das Spieltempo. Man muss die Konkurrenz beobachten, obwohl die meisten Züge primär den eigenen Aufbau voranbringen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "resource_management",
+      "engine_building",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "timing"
+    ],
+    "description": "Fast jeder Zug verbindet die Wahl des Zielgebäudes mit der Frage, welche Ressourcen jetzt ausgegeben und welche Entwicklung für spätere Rundläufe vorbereitet werden soll. Die Systeme bieten viele Hebel, aber Geld, Bewegung und Aktionsgelegenheiten sind knapp genug, dass nicht alles gleichzeitig verfolgt werden kann.",
+    "interesting_dilemmas": "Man wägt ab, ob man langsam viele Gebäude nutzt oder schnell Wellington erreicht, ob Geld in sofortige Effizienz oder langfristige Spezialisierung fließt, wie stark das Deck verbessert werden muss und wann Schifffahrt wichtiger wird als der Landweg. Häufig ist eine Aktion lokal stark, passt aber schlecht zum Rhythmus der aktuellen Hand oder zur geplanten Wertungsrichtung.",
+    "mistake_impact": "high",
+    "mistake_description": "Frühe Investitionen prägen die gesamte Engine. Ein unausgewogenes Deck, Personal ohne passende Nutzung oder schlecht platzierte Gebäude kosten nicht nur einmalig, sondern können mehrere spätere Durchläufe schwächen.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge der eigenen Schafkarten bestimmt, welche Herdenwerte und Nebenaktionen kurzfristig erreichbar sind. Offene Angebote und der gemeinsame Pfad verändern sich durch Käufe, Gebäude und Bewegung der Konkurrenz. Diese Unsicherheit ist sichtbar oder statistisch beeinflussbar und selten völlig unkontrollierbar.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Schafwirtschaft und Viehtrieb im neuseeländischen Umfeld, verbunden mit Zucht, regionaler Entwicklung und Überseeschifffahrt.",
+    "integration_level": "supported",
+    "description": "Das Deck stellt die eigene Herde dar, Zucht verbessert einzelne Schafe, der wiederholte Weg nach Wellington bündelt den Viehtrieb und die Schifffahrt erweitert den wirtschaftlichen Horizont. Diese Zusammenhänge geben den Systemen thematische Logik, auch wenn die Partie im Kern als abstrakte Optimierung von Aktionen, Einkommen und Wertungspunkten erlebt wird.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Angebote verschwinden, wo neue Gebäude entstehen, wie schnell die Konkurrenz voranschreitet und welche Schifffahrts- oder Wertungsziele umkämpft werden. Gleichzeitig plant man die nächsten Haltepunkte, muss diesen Plan nach gegnerischen Zügen aber gelegentlich neu berechnen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "rivalry",
+      "confidence"
+    ],
+    "description": "Die stärksten positiven Momente entstehen, wenn Kartenhand, Route und Engine in einer effizienten Aktionsfolge zusammenpassen. Frust und Bedauern kommen eher aus selbst verursachten Engpässen oder knapp weggenommenen Möglichkeiten als aus plötzlichen Zufallsereignissen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil des Designs. Er entsteht hauptsächlich durch Kommentare der Gruppe oder durch eine Kartenhand, die im ungünstigsten Moment nicht zur geplanten Lieferung passt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt wird über knappe Märkte, Gebäudeplätze, Gebühren und das Rennen um Entwicklungs- und Wertungsoptionen ausgetragen. Er kann Pläne spürbar stören, bleibt aber meist indirekt und greift selten zerstörerisch in bereits aufgebaute Systeme ein.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus Bewegen, einem Ort nutzen und den nächsten Durchlauf vorbereiten ist klar, doch einzelne Züge können umfangreiche Aktionsketten auslösen. Mit wachsender Engine werden die Züge produktiver und komplexer, während der wiederkehrende Abschluss in Wellington der Partie Struktur gibt.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Kurze Bewegungszüge wechseln mit längeren Kombinationszügen. Vorausplanung ist möglich, aber nicht vollständig parallel, weil Käufe, Gebäude und Marktauffüllungen die eigene Lage verändern können. Grübler oder ungeübte Spieler erhöhen die Wartezeit deutlich.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die wiederkehrende Zugstruktur ist leichter zu erfassen als ihre strategischen Folgen. Meisterschaft verlangt ein Verständnis dafür, wie Deckrhythmus, Personal, Gebäude, Schifffahrt und Spieltempo über mehrere Rundläufe zusammenwirken.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden strategische Weichen gestellt: erste Personalentscheidungen, Deckverbesserungen und Gebäude bestimmen, welche Entwicklung später effizient wird. Die Möglichkeiten sind bereits zahlreich, die Engine aber noch langsam.",
+    "midgame": "Die Spezialisierungen werden sichtbar, eigene Gebäude verändern den Pfad und die Schifffahrt eröffnet zusätzliche Aktions- und Wertungsräume. Konkurrenz um passende Angebote und Positionen nimmt zu.",
+    "endgame": "Die letzten Durchläufe werden zu einer dichten Optimierung aus verbleibenden Lieferungen, Schifffahrtszielen und Wertungsvorbereitung. Das Ende ist grundsätzlich absehbar, kann durch das Tempo der Konkurrenz aber früher eintreten, als der eigene Aufbau idealerweise bräuchte.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Variable Auslagen, unterschiedliche Gebäudeentwicklungen, Kartenreihenfolgen und mehrere miteinander kombinierbare Spezialisierungen verändern die effizienten Wege von Partie zu Partie. Besonders die Gewichtung von Deckausbau, Zucht, Personal, Gebäuden und Schifffahrt bietet strategische Vielfalt, auch wenn der grundlegende Rundlauf konstant bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele eng gekoppelte Optimierungsoptionen",
+      "why_it_may_bother_some_players": "Die Folgen eines Zuges reichen oft über mehrere Systeme und spätere Rundläufe, wodurch gründliche Spieler lange rechnen können.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Aktionsketten einzelner Spieler",
+      "why_it_may_bother_some_players": "Ausgebaute Engines ermöglichen Züge mit mehreren Teilschritten; da Markt und Pfad sich dabei ändern können, lässt sich die eigene Planung nicht immer vollständig parallel erledigen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Entwicklungsentscheidungen",
+      "why_it_may_bother_some_players": "Unpassende Investitionen in Personal, Deck oder Gebäude können über mehrere Rundläufe Effizienz kosten und sind später nur teuer zu korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Wachsende Effizienzunterschiede",
+      "why_it_may_bother_some_players": "Eine gut abgestimmte Engine produziert zunehmend bessere Züge, während das System nur begrenzt gezielte Aufholhilfen bietet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Großer Anteil persönlicher Engineoptimierung",
+      "why_it_may_bother_some_players": "Obwohl gemeinsame Märkte und der Pfad relevant sind, verbringen Spieler viel Aufmerksamkeit mit dem eigenen Deck und den eigenen Entwicklungsleisten statt mit direktem Austausch.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Hohe Systemdichte und viele kleine Effizienzschritte",
+      "why_it_may_bother_some_players": "Mehrere Entwicklungsbereiche, Freischaltungen und Aktionsfolgen müssen gleichzeitig im Blick behalten und korrekt abgewickelt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrere langfristige Entwicklungssysteme zu einer effizienten Gesamtstrategie verzahnen",
+      "Deckbau und Handmanagement lieber als planbares Optimierungswerkzeug denn als stark zufälliges Kartenspiel erleben",
+      "Freude daran haben, Routen und Aktionsreihenfolgen über mehrere Rundläufe zu planen",
+      "indirekte Konkurrenz um Märkte, Positionen und Tempo aufmerksam beobachten",
+      "komplexe Eurogames mit hoher Entscheidungsfreiheit und mehreren Spezialisierungswegen mögen",
+      "bereit sind, einen langfristigen Plan regelmäßig an Kartenhand und gegnerische Entscheidungen anzupassen"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Züge ohne umfangreiche Vorausberechnung bevorzugen",
+      "direkte Angriffe, Verhandlungen oder starke soziale Interaktion als Hauptreiz suchen",
+      "frühe Fehlentscheidungen ohne langfristige Folgen korrigieren möchten",
+      "während fremder Züge möglichst nie auf längere Aktionsketten warten möchten",
+      "ein stark erzählerisches oder emotional dramatisches Thema erwarten",
+      "von vielen parallelen Entwicklungsleisten und Effizienzdetails schnell überfordert oder ermüdet werden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "engine_builder",
+      "methodical",
+      "high_agency",
+      "reactive",
+      "highly_variable",
+      "race_like",
+      "analytical",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "route_based_engine_builder",
+      "deck_building_euro",
+      "high_interaction_euro",
+      "multi_system_optimization",
+      "strategic_action_efficiency"
+    ],
+    "primary_experience_family": "Strategisches Eurogame mit Routen- und Engineoptimierung",
+    "secondary_experience_families": [
+      "Deckbuilding und Handmanagement",
+      "Gemeinsamer Aktionspfad",
+      "Wirtschaftlicher Wettlauf",
+      "Mehrgleisige Engineentwicklung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Great Western Trail: New Zealand ist ein dichtes strategisches Eurogame, in dem Spieler Schafe über einen gemeinsam ausgebauten Pfad nach Wellington treiben, ihr Kartendeck verbessern, Tiere züchten, Personal einstellen, Gebäude errichten und eine Schifffahrtsroute entwickeln. Der Kernreiz liegt in der Verzahnung dieser Systeme und im Timing wiederholter Rundläufe: langsam viele Aktionen nutzen oder schnell liefern und den nächsten Zyklus beginnen. Interaktion entsteht indirekt durch Gebäude, Gebühren, knappe Märkte, Schifffahrtsziele und das Spieltempo. Langfristige Planung wird stark belohnt, doch Kartenhand und gegnerische Entscheidungen verlangen taktische Anpassung. Zufall erzeugt Varianz, dominiert aber selten. Das Spiel passt besonders zu Spielern, die komplexe Effizienzpuzzles, hohe Kontrolle und konkurrierende Engines mögen; lange Denkphasen, harte frühe Fehler und begrenzte Aufholmöglichkeiten können stören.",
+    "preference_match_signals": [
+      "mag langfristige strategische Planung",
+      "mag komplexe Engineoptimierung",
+      "mag Deckbau und Handmanagement",
+      "mag indirekte Spielerinteraktion",
+      "mag hohe Entscheidungsfreiheit",
+      "mag taktische Anpassung innerhalb langfristiger Pläne",
+      "mag mehrere konkurrierende Entwicklungswege"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr kurze und intuitive Züge",
+      "mag keine Analyseparalyse",
+      "möchte hohe Comeback-Chancen",
+      "mag keine langfristig wirksamen Fehler",
+      "sucht starke direkte Konfrontation",
+      "sucht ein stark erzählerisches Spielerlebnis",
+      "möchte möglichst wenig Downtime"
+    ],
+    "comparison_keywords": [
+      "engine_building",
+      "deck_building",
+      "hand_management",
+      "route_optimization",
+      "shared_action_path",
+      "indirect_interaction",
+      "strategic",
+      "tactical_adaptation",
+      "high_agency",
+      "market_competition",
+      "shipping_development",
+      "action_efficiency",
+      "analysis_paralysis"
+    ],
+    "embedding_text": "Great Western Trail: New Zealand ist ein strategisches Eurogame über wiederholte Viehtriebe nach Wellington. Spieler bewegen ihre Figur über einen gemeinsamen, im Verlauf durch Gebäude veränderten Aktionspfad. Sie verbessern ein Deck aus Schafkarten, züchten Tiere, stellen spezialisiertes Personal ein, bauen eine effizientere Infrastruktur und entwickeln eine Schifffahrtsroute mit zusätzlichen Aktionen und Wertungszielen. Zentrale Entscheidungen betreffen das Bewegungstempo, die Reihenfolge der Haltepunkte, den Einsatz knappen Geldes und die Abstimmung mehrerer langfristiger Entwicklungsbereiche. Wer langsam zieht, nutzt mehr Aktionen; wer schnell Wellington erreicht, erhält früher Einkommen und beginnt den nächsten Durchlauf. Die Interaktion ist überwiegend indirekt, aber relevant: Gebäudeplätze, Gebühren, offene Märkte, begrenzte Angebote, Schifffahrtsziele und das Spieltempo beeinflussen die Pläne aller. Langfristige Strategie dominiert, während Kartenreihenfolge, wechselnde Auslagen und gegnerische Eingriffe taktische Anpassung verlangen. Zufall schafft Varianz, lässt sich durch Deckpflege und flexible Planung jedoch deutlich kontrollieren. Die Atmosphäre ist konzentriert, analytisch und wettbewerbsorientiert; Kommunikation spielt nur eine Nebenrolle. Befriedigung entsteht aus effizienten Aktionsketten und einer sichtbar wachsenden Engine. Reibungspunkte sind hohe Systemdichte, Analyseparalyse, längere Einzelzüge, langfristig wirksame Fehlentscheidungen und geringe Aufholmöglichkeiten. Das Spiel passt zu Spielern, die komplexe Optimierung, Handmanagement, hohe Kontrolle und indirekte Konkurrenz mögen, weniger zu Gruppen, die direkte soziale Dynamik, starke Narration oder einen schnellen, fehlerverzeihenden Ablauf suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktionsstärke und Downtime schwanken deutlich mit Erfahrung, Spielstil und Besetzung.",
+      "Die relative Stärke einzelner strategischer Spezialisierungen kann von Aufbau, Konkurrenz und Kenntnisstand abhängen."
+    ]
+  }
+}

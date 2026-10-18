@@ -1,0 +1,121 @@
+{
+  "id": 406854,
+  "name": "Odin",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.23,
+  "rating": 6.85,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag Handmanagement",
+    "mag kompakte Climbing-Spiele",
+    "mag indirekte Spielerinteraktion",
+    "mag Timing- und Tempoentscheidungen",
+    "mag kurze Züge und geringe Downtime",
+    "akzeptiert moderates Kartenglück"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen relevanten Kartenzufall",
+    "erwartet starke thematische Integration",
+    "mag keine abrupten Rundenenden",
+    "sucht langfristigen Engine-Aufbau",
+    "möchte Verhandlung oder Bluff",
+    "bevorzugt vollständig planbare Spiele"
+  ],
+  "comparison_keywords": [
+    "climbing",
+    "shedding",
+    "hand_management",
+    "tactical",
+    "reactive",
+    "timing",
+    "tempo",
+    "indirect_interaction",
+    "card_combinations",
+    "racing",
+    "moderate_luck",
+    "low_downtime",
+    "abstract"
+  ],
+  "short_profile": {
+    "elevator_description": "Odin ist ein schnelles Ablegespiel, in dem man einzelne Karten oder gleichfarbige beziehungsweise gleichwertige Kartengruppen ausspielt und dabei den zuletzt gelegten Zahlenwert übertreffen muss. Nach jedem Zug nimmt man eine Karte der vorherigen Auslage auf, sodass das Verbessern der eigenen Hand zugleich neue Probleme schafft. Der Reiz liegt in knapper Handplanung, gutem Timing und plötzlichen Wendungen kurz vor dem Rundenende.",
+    "core_hook": "Jeder erfolgreiche Angriff auf die Auslage zwingt einen, eine Karte daraus zurückzunehmen, wodurch starke Kombinationen zugleich den nächsten Zug vorbereiten oder die eigene Hand wieder verschlechtern.",
+    "player_mindset": "Welche Karten kann ich jetzt als möglichst starke Gruppe abwerfen, welche Karte muss ich dafür zurücknehmen, und wie verhindere ich, dass jemand vor meinem nächsten Zug die Runde beendet?"
+  },
+  "compact_summary": "Odin ist ein kompaktes Climbing- und Ablegespiel, in dem einzelne Karten oder Gruppen gleicher Farbe beziehungsweise gleichen Werts eine bestehende Zahl überbieten. Die Ziffern einer Gruppe dürfen angeordnet werden, doch nach jedem erfolgreichen Zug muss eine Karte der alten Auslage aufgenommen werden. Dadurch verbindet jeder Abwurf unmittelbaren Fortschritt mit der Frage, welche Resthand und welche Anschlusskombination entstehen. Die Interaktion ist indirekt, aber relevant: Fremde Züge setzen die nächste Hürde, verändern verfügbare Rücknahmekarten und können die Runde überraschend beenden. Planung ist möglich, bleibt jedoch taktisch und flexibel, weil Kartenverteilung und Gegneraktionen den Verlauf prägen. Das Spiel passt zu Menschen, die schnelles Handmanagement, Timing, moderate Varianz und ein angespanntes Rennen ohne direkte Angriffe mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit schnell wechselnden taktischen Problemen mögen",
+      "gerne Kartenhände nach mehreren überlappenden Gruppierungsmerkmalen optimieren",
+      "den Zeitpunkt eines großen Abwurfs wichtiger finden als langfristigen Engine-Aufbau",
+      "indirekte Interaktion und ein sichtbares Rennen ohne persönliche Angriffe bevorzugen",
+      "mit moderatem Kartenglück leben können, solange Entscheidungen über Timing und Handstruktur relevant bleiben",
+      "kurze Züge und geringe Wartezeit schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig planbare oder nahezu deterministische Kartenspiele suchen",
+      "ein stark thematisches Erlebnis mit Rollen- oder Geschichtenbildung erwarten",
+      "zufällige Anfangshände und Nachziehkarten als grundsätzlich unfair empfinden",
+      "abrupte Rundenenden durch überraschende Mehrkartenzüge nicht mögen",
+      "Verhandlungen, Bluff oder intensive soziale Kommunikation als Kern eines Kartenspiels wünschen",
+      "eine langfristig wachsende Strategie statt wiederholter taktischer Handprobleme bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleich starke Kartenhände und Nachziehkarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Manche Hände bilden früh große, gut verknüpfte Gruppen, während andere stärker auf passende Auslagen oder glückliches Nachziehen angewiesen sind."
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Runden können überraschend enden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein großer Mehrkartenzug kann die Runde beenden, bevor andere ihre teuren Restkarten noch einmal ausspielen können."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ungünstige Restkarten nach einem schlecht getimten Zug",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer eine flexible Gruppe zu früh auflöst oder eine unpassende Karte zurücknimmt, kann mit wenigen, aber schwer spielbaren und punkteträchtigen Karten zurückbleiben."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstrakte Umsetzung des nordischen Themas",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer aus dem Titel ein erzählerisches oder atmosphärisch stark eingebundenes Wikingerspiel erwartet, findet hauptsächlich ein Zahlen- und Farbkartenspiel."
+    }
+  ]
+}

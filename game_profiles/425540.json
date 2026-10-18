@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Rebel Princess: Verborgene Kräfte",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Rebel Princess um zusätzliche variable Kräfte, die den bekannten Stichvermeidungs-Kern gezielt verändern. Man versucht weiterhin, unerwünschte Heiratsanträge in Form bestimmter Karten und Stiche abzuwehren, muss dabei aber neue Sonderfähigkeiten der Prinzessinnen und wechselnde Regelbedingungen einkalkulieren. Das Spielgefühl bleibt interaktiv, taktisch und leicht chaotisch, wird jedoch variabler und verlangt mehr Anpassung.",
+    "core_hook": "Neue verborgene Kräfte verändern die taktischen Möglichkeiten einzelner Prinzessinnen und machen das Lesen von Händen, Rollen und Sonderregeln noch weniger berechenbar.",
+    "player_mindset": "Welche Karten kann ich gefahrlos abwerfen, wer könnte einen gefährlichen Stich übernehmen, und wie nutze oder umspiele ich die aktuellen Sonderkräfte?",
+    "one_paragraph_summary": "Verborgene Kräfte erweitert das kompetitive Stichvermeidungsspiel Rebel Princess, ohne dessen Grundgefühl zu ersetzen: Gefährliche Karten sollen möglichst bei anderen landen, während Bedienpflicht, Kartenverteilung und wechselnde Regeln die eigenen Optionen begrenzen. Zusätzliche Kräfte erhöhen die Asymmetrie und sorgen dafür, dass vertraute Situationen anders bewertet werden müssen. Die Partie lebt von genauer Beobachtung, taktischem Timing, Wahrscheinlichkeitsabschätzung und den überraschenden Folgen ungewöhnlicher Fähigkeiten. Kontrolle bleibt vorhanden, ist aber durch unbekannte Hände, gegnerische Entscheidungen und Sonderregeln begrenzt."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt innerhalb des Stichspielsystems von Rebel Princess Karten aus, versucht belastende Karten und Stiche zu vermeiden und nutzt zusätzliche variable Kräfte, um den normalen Ablauf zu beeinflussen. Dabei verfolgt man ausgespielte Karten, schätzt gegnerische Hände ein und entscheidet, wann eine Fähigkeit den grössten taktischen Nutzen bringt.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an wechselnde Kräfte",
+        "explanation": "Die zusätzlichen Fähigkeiten verändern den Wert von Karten und Standardsituationen, sodass eingeübte Spielmuster regelmässig neu bewertet werden müssen."
+      },
+      {
+        "type": "hand_management",
+        "label": "Gefährliche Karten kontrolliert loswerden",
+        "explanation": "Der Kernreiz bleibt, die eigene Hand so zu steuern, dass unerwünschte Karten möglichst in günstigen Momenten verschwinden, ohne selbst belastende Stiche zu übernehmen."
+      },
+      {
+        "type": "information_management",
+        "label": "Aus gespielten Karten Schlüsse ziehen",
+        "explanation": "Erfolgreiches Spiel verlangt, Farbenverteilungen, bereits gespielte Karten und mögliche gegnerische Optionen im Blick zu behalten."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Variable Prinzessinnenfähigkeiten",
+        "explanation": "Unterschiedliche Kräfte geben den Beteiligten besondere taktische Werkzeuge und verändern ihre jeweiligen Möglichkeiten."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung legt eine zusätzliche Schicht variabler Fähigkeiten über ein bereits regelvariables Stichvermeidungsspiel.",
+      "Bekannte Kartenkonstellationen können durch Sonderkräfte unerwartet kippen, ohne den grundlegenden Stichspielcharakter aufzugeben.",
+      "Die märchenhafte Umkehr klassischer Prinzessinnenrollen bleibt eng mit dem Vermeiden unerwünschter Heiratsanträge verbunden.",
+      "Der Mehrwert liegt vor allem in zusätzlicher Varianz und neuen taktischen Ausnahmen, nicht in einem eigenständigen Spielsystem."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 5,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede ausgespielte Karte verändert, wer einen Stich übernehmen muss und welche sicheren Auswege den anderen noch bleiben. Die neuen Kräfte verstärken diese gegenseitige Abhängigkeit.",
+    "tension": "Spannung entsteht vor allem dann, wenn gefährliche Karten noch nicht gefallen sind, Farben knapp werden oder eine Sonderkraft einen vermeintlich sicheren Stich verändern könnte.",
+    "confrontation": "Die Konkurrenz ist klar spürbar, bleibt aber überwiegend indirekt: Man zwingt anderen ungünstige Stiche auf, statt deren Spielbereich dauerhaft zu zerstören.",
+    "planning_vs_reacting": "Kartenzählen und Handplanung sind wichtig, doch gegnerische Züge, unbekannte Verteilungen und variable Kräfte verlangen häufig kurzfristige Neubewertungen.",
+    "uncertainty_and_luck": "Die ausgeteilte Hand beeinflusst die Ausgangslage deutlich. Geschick zeigt sich darin, aus einer schwierigen Verteilung durch Timing, Beobachtung und Fähigkeitsnutzung möglichst wenig Schaden mitzunehmen.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Kommentare, Schadenfreude und Reaktionen auf überraschende Wendungen können die Atmosphäre beleben, haben aber normalerweise keine regeltechnische Funktion.",
+    "downtime_and_parallel_play": "Die einzelnen Kartenentscheidungen sind meist kurz, und fremde Züge liefern relevante Informationen. Vorausplanung ist möglich, muss jedoch nach fast jeder ausgespielten Karte angepasst werden.",
+    "humor": "Komik entsteht aus der rebellischen Märchenprämisse, unerwarteten Fähigkeitskombinationen und dem Moment, in dem jemand einen besonders unangenehmen Stich übernehmen muss.",
+    "emotional_intensity": "Knappe Ausweichmanöver, erzwungene Stiche und überraschende Kräfte erzeugen Schadenfreude, Erleichterung und gelegentliche Frustration, ohne typischerweise extrem konfrontativ zu werden.",
+    "theme": "Das Vermeiden von Heiratsanträgen wird mechanisch durch das Meiden bestimmter Karten und Stiche getragen. Die Kräfte stärken die individuellen Figuren, bleiben aber überwiegend abstrakte Eingriffe in ein Kartenspiel.",
+    "player_agency": "Trotz zufälliger Kartenverteilung bestehen regelmässig bedeutsame Entscheidungen über Timing, Kartenabwurf und Fähigkeitsnutzung. Manche Hände begrenzen die realistischen Auswege jedoch stark.",
+    "mistakes_and_recovery": "Ein schlecht getimter Abwurf oder eine falsch eingeschätzte Farbverteilung kann mehrere Strafkarten kosten. Über weitere Hände und wechselnde Bedingungen bleiben Aufholchancen grundsätzlich vorhanden."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "positional_pressure",
+      "racing",
+      "take_that"
+    ],
+    "description": "Die Interaktion entsteht unmittelbar über jeden Stich: Wer führt, welche Farbe verlangt wird und wer den Stich nehmen muss, hängt von den Entscheidungen aller Beteiligten ab. Sonderkräfte können sichere Erwartungen aufbrechen und gezielt Druck erzeugen. Das ist stark interaktiv, obwohl kaum verhandelt oder offen angegriffen wird.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "hand_management",
+      "timing",
+      "probability_assessment",
+      "information_management",
+      "risk_management"
+    ],
+    "description": "Entscheidungen drehen sich um das kontrollierte Leeren problematischer Farben, das Einschätzen möglicher Kartenverteilungen und den richtigen Zeitpunkt für besondere Kräfte. Der aktuelle Stich ist wichtig, zugleich muss man spätere Gefahren vorbereiten.",
+    "interesting_dilemmas": "Eine kurzfristig sichere Karte kann eine spätere Falle vorbereiten; eine starke Fähigkeit lässt sich sofort zur Schadensbegrenzung einsetzen oder für eine gefährlichere Situation aufheben. Oft muss man zwischen dem Schutz der eigenen Hand und dem gezielten Belasten eines Gegners wählen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler beim Kartenzählen oder beim Timing einer Kraft können einen grossen Strafstich erzwingen. Da Informationen und Handoptionen begrenzt sind, ist nicht jeder schlechte Ausgang eindeutig auf einen Fehler zurückzuführen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die eigene Hand ist bekannt, gegnerische Hände bleiben verborgen und werden erst durch Bedienverhalten und ausgespielte Karten lesbarer. Variable Kräfte erweitern den Raum möglicher Wendungen und erschweren starre Prognosen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Rebellische Märchenprinzessinnen wehren unerwünschte Heiratsanträge mit individuellen verborgenen Kräften ab.",
+    "integration_level": "supported",
+    "description": "Das Stichvermeiden bildet das Abwehren von Anträgen verständlich ab, und individuelle Kräfte geben den Figuren zusätzliche Eigenheiten. Dennoch bleiben viele Entscheidungen primär durch abstrakte Kartenwerte, Farben und Stichregeln bestimmt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "competitive",
+      "playful",
+      "tense",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten und Farben bereits gespielt wurden, beobachtet Bedienfehler beziehungsweise Farblücken und prüft, ob eine gegnerische Kraft den eigenen Plan gefährdet. Dadurch bleibt man auch ohne aktive Karte gedanklich beteiligt.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "relief",
+      "frustration"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "surprise",
+      "anticipation",
+      "rivalry",
+      "satisfaction"
+    ],
+    "description": "Das Spiel erzeugt vor allem die angespannte Hoffnung, einen gefährlichen Stich noch weiterreichen zu können. Gelungene Ausweichmanöver fühlen sich clever an, während erzwungene Strafstiche Frust und bei den anderen häufig Schadenfreude auslösen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "theme",
+      "unexpected_outcomes",
+      "schadenfreude",
+      "player_interaction"
+    ],
+    "description": "Der Humor liegt in der Märchenumkehr und in plötzlichen Wendungen, bei denen eine vermeintlich sichere Person doch einen unerwünschten Stich erhält. Wie stark dies am Tisch ausgespielt wird, hängt deutlich von der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "positional_pressure",
+      "racing",
+      "take_that"
+    ],
+    "description": "Konflikt entsteht durch das gezielte Ausspielen und Weiterreichen gefährlicher Karten sowie durch Kräfte, die Erwartungen oder Stichausgänge verändern. Die Angriffe sind situativ und kartengebunden, nicht dauerhaft destruktiv.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Der Ablauf bleibt grundsätzlich zügig: Karte wählen, ausspielen und den Stich auswerten. Zusätzliche Kräfte erzeugen gelegentliche Prüfpausen und Ausnahmen, erhöhen aber vor allem die taktische Aufmerksamkeit statt den Spielfluss grundlegend zu bremsen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil einzelne Züge kurz sind und jede Karte neue Informationen liefert. Nur bei ungewohnten Kräften oder besonders verzweigten Situationen können Entscheidungen merklich länger dauern.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur eines Stichspiels ist schnell erfassbar; Meisterschaft entsteht durch Kartenzählen, Wahrscheinlichkeitsabschätzung und das Verständnis der Wechselwirkungen zwischen Kräften und wechselnden Regeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Handstruktur, aktuelle Sonderbedingungen und Kräfte eingeschätzt; viele gegnerische Verteilungen sind noch völlig offen.",
+    "midgame": "Farblücken werden sichtbar, gefährliche Karten lassen sich genauer lokalisieren und Kräfte gewinnen durch bessere Information an taktischer Schärfe.",
+    "endgame": "Mit wenigen verbleibenden Karten werden Zwänge deutlicher. Frühere Abwürfe zahlen sich aus oder führen zu kaum noch vermeidbaren Strafstichen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Erweiterung zielt ausdrücklich auf zusätzliche Varianz: Andere Kräfte verändern Kartenbewertungen, Timingfenster und taktische Prioritäten. Zusammen mit wechselnden Händen und den bereits variablen Bedingungen des Grundspiels entstehen deutlich unterschiedliche Konstellationen, auch wenn der Kern stets Stichvermeidung bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche Sonderkräfte überlagern vertraute Stichregeln",
+      "why_it_may_bother_some_players": "Wer an Stichspielen vor allem klare, elegante Grundregeln schätzt, kann die zusätzlichen Ausnahmen als unnötige Unruhe oder Gedächtnislast empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Ungleich günstige Kartenverteilungen",
+      "why_it_may_bother_some_players": "Einige Hände bieten deutlich bessere Möglichkeiten, gefährliche Karten kontrolliert loszuwerden; Fähigkeiten mildern dies nicht in jeder Situation.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Variable Kräfte können unterschiedlich situativ wirken",
+      "why_it_may_bother_some_players": "Der Nutzen einer Kraft hängt von Kartenverteilung, Sonderregel und gegnerischen Möglichkeiten ab, sodass sich nicht jede Kombination gleich wirksam anfühlt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Zuschieben unangenehmer Stiche",
+      "why_it_may_bother_some_players": "Wer persönliche Zielwahl oder Schadenfreude in Kartenspielen nicht mag, kann einzelne Wendungen als gehässig statt spielerisch empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Kartenzählen und Überwachen zusätzlicher Fähigkeiten",
+      "why_it_may_bother_some_players": "Die Kombination aus gespielten Karten, Farblücken und Sonderkräften verlangt mehr Aufmerksamkeit als ein schlichtes Stichspiel.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Stichvermeidung mögen und dem Grundspiel zusätzliche Varianz geben möchten",
+      "gerne aus ausgespielten Karten auf verborgene Hände schliessen",
+      "taktische Anpassung stärker schätzen als langfristig stabile Pläne",
+      "Freude an asymmetrischen Sonderfähigkeiten und ungewöhnlichen Kartenkombinationen haben",
+      "spielerische Schadenfreude und überraschende Stichwendungen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein möglichst puristisches Stichspiel ohne Sonderausnahmen bevorzugen",
+      "zufällige Kartenverteilungen als starken Kontrollverlust empfinden",
+      "gezieltes Zuschieben negativer Karten unangenehm finden",
+      "Sonderfähigkeiten nicht fortlaufend mitbeobachten möchten",
+      "ein eigenständiges Spiel statt zusätzlicher Module für ein Grundspiel suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "highly_variable",
+      "low_downtime",
+      "group_dependent",
+      "playful",
+      "take_that",
+      "asymmetric"
+    ],
+    "similar_experience_tags": [
+      "tactical_trick_avoidance",
+      "asymmetric_card_play",
+      "variable_power_trick_taking",
+      "interactive_hand_management",
+      "reactive_take_that_card_game"
+    ],
+    "primary_experience_family": "Taktisches Stichvermeidungsspiel mit variablen Kräften",
+    "secondary_experience_families": [
+      "Asymmetrisches Kartenspiel",
+      "Interaktives Handmanagement",
+      "Regelvariables Stichspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Verborgene Kräfte ist eine Erweiterung für Rebel Princess und ergänzt dessen Stichvermeidungs-System um weitere variable Fähigkeiten. Die Beteiligten versuchen weiterhin, gefährliche Karten und unerwünschte Stiche bei anderen unterzubringen, verfolgen ausgespielte Farben und leiten aus Bedienverhalten mögliche Handverteilungen ab. Neue Kräfte verändern Timing, Kartenwerte und vermeintlich sichere Situationen, wodurch das Spiel reaktiver, asymmetrischer und weniger vorhersehbar wird. Die Interaktion ist hoch, aber überwiegend indirekt; Kommunikation ist nicht nötig. Zufällige Hände beeinflussen die Ausgangslage, während Kartenzählen, Risikoeinschätzung und geschickte Fähigkeitsnutzung spürbare Kontrolle geben. Geeignet ist die Erweiterung besonders für Gruppen, die das Grundspiel mögen und mehr Varianz, Sonderregeln und überraschende Wendungen wünschen.",
+    "preference_match_signals": [
+      "mag interaktive Stichspiele",
+      "mag taktische Anpassung",
+      "mag variable Spielerfähigkeiten",
+      "mag Kartenzählen und verborgene Information",
+      "mag überraschende Wendungen",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Sonderausnahmen in Stichspielen",
+      "mag keinen Einfluss zufälliger Kartenverteilung",
+      "mag kein gezieltes Zuschieben negativer Karten",
+      "bevorzugt langfristig stabile Planung",
+      "möchte keine zusätzlichen Fähigkeiten überwachen"
+    ],
+    "comparison_keywords": [
+      "trick_avoidance",
+      "trick_taking",
+      "variable_powers",
+      "asymmetry",
+      "high_interaction",
+      "tactical",
+      "reactive",
+      "hidden_information",
+      "hand_management",
+      "card_counting",
+      "take_that",
+      "low_downtime",
+      "expansion"
+    ],
+    "embedding_text": "Rebel Princess: Verborgene Kräfte erweitert ein kompetitives Stichvermeidungsspiel um zusätzliche variable Fähigkeiten. Die Kernaktivität bleibt, Karten regelgerecht in Stiche zu spielen, gefährliche Heiratsanträge möglichst nicht selbst zu übernehmen und problematische Karten im richtigen Moment loszuwerden. Entscheidungen betreffen Handmanagement, Timing, Kartenzählen, Wahrscheinlichkeitsabschätzung und die Frage, wann eine besondere Kraft eingesetzt oder umspielt werden sollte. Die Interaktion ist hoch, weil jede ausgespielte Karte die Optionen der anderen verändert und ungünstige Stiche gezielt weitergereicht werden können. Sie wirkt eher indirekt und opportunistisch als dauerhaft destruktiv. Verborgene Hände, zufällige Kartenverteilung, gegnerische Entscheidungen und variable Kräfte erzeugen deutliche Unsicherheit; gute Beobachtung und taktische Anpassung erhalten dennoch relevante Kontrolle. Kommunikation ist nicht erforderlich, während fremder Züge verfolgt man Farben, Farblücken und mögliche Fähigkeiten, sodass wenig Downtime entsteht. Das rebellische Märchenthema unterstützt das mechanische Vermeiden unerwünschter Anträge, bleibt aber teilweise abstrakt. Typische Emotionen sind Spannung, Erleichterung, Schadenfreude, Überraschung und Frustration über erzwungene Stiche. Reibung entsteht für Spieler, die puristische Stichspiele, hohe Planbarkeit oder wenige Regelausnahmen bevorzugen. Die Erweiterung passt besonders zu Gruppen, die Rebel Princess bereits schätzen und mehr Asymmetrie, Varianz und taktische Wendungen suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Zusammensetzung und Funktionsweise aller in dieser Erweiterung enthaltenen Kräfte konnte nicht verlässlich im Detail geprüft werden.",
+      "Einzelne Bewertungen zu Balance, Take-that-Intensität und Fähigkeitsasymmetrie können je nach verwendeter Modulkombination variieren.",
+      "Das Profil bewertet die Erweiterung im Kontext des erforderlichen Grundspiels, da sie kein eigenständiges Spielerlebnis darstellt."
+    ]
+  }
+}

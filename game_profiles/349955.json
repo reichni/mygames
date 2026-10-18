@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Quacksalber Mega Box",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle ziehen gleichzeitig Zutaten aus ihrem eigenen Beutel und legen sie in einen zunehmend wertvollen Trankkessel. Jede weitere Zutat bringt bessere Belohnungen näher, erhöht aber das Risiko, dass der Kessel durch zu viele Knallerbsen explodiert. Der Reiz liegt im Wechsel aus Beutelverbesserung, Wahrscheinlichkeitsabwägung und emotionalem Push-your-Luck, ergänzt durch die Varianten und Module der enthaltenen Erweiterungen.",
+    "core_hook": "Ein selbst zusammengestellter Zutatenbeutel verwandelt jede Ziehung in die Frage, ob man den wachsenden Trank absichert oder für die nächste Belohnungsstufe eine Explosion riskiert.",
+    "player_mindset": "Welche Zutaten stecken noch in meinem Beutel, wie wahrscheinlich ist eine Explosion, und ist der mögliche Fortschritt eine weitere Ziehung wert?",
+    "one_paragraph_summary": "Die Mega Box bündelt das Grundspiel mit den Erweiterungen Die Kräuterhexen und Die Alchemisten und bietet damit ein variables Push-your-Luck-Erlebnis mit Bag Building. Man kauft Zutaten, verbessert so die Wahrscheinlichkeiten des eigenen Beutels und zieht in jeder Runde gleichzeitig Plättchen, bis man freiwillig stoppt oder der Kessel explodiert. Die Interaktion bleibt überwiegend indirekt: Man vergleicht Kesselstände, jagt Bonuswürfel und reagiert auf Rennen und Aufholeffekte, greift aber selten unmittelbar in fremde Beutel ein. Das Spiel erzeugt Spannung vor allem durch selbst gewählten Risikodruck, überraschende Ziehfolgen und die sichtbaren Reaktionen am Tisch; die Erweiterungsmodule erhöhen Vielfalt, Kombinationsmöglichkeiten und Regelumfang."
+  },
+  "core_experience": {
+    "what_you_do": "In mehreren Runden zieht man Zutatenplättchen einzeln aus einem persönlichen Beutel und legt sie entlang der eigenen Kesselleiste aus. Man entscheidet nach fast jeder Ziehung, ob man aufhört oder weiterzieht, obwohl zusätzliche weisse Knallerbsen den Kessel explodieren lassen können. Anschliessend erhält man abhängig von der erreichten Position Punkte und Kaufkraft, erwirbt neue Zutaten mit unterschiedlichen Effekten und verändert dadurch die Zusammensetzung und Leistungsfähigkeit des Beutels. Die Mega Box ergänzt diesen Kern um weitere Zutatenbücher, einmalige Hexenfähigkeiten, zusätzliche Kessel- und Zutatenoptionen sowie Alchemistenmodule mit individuellen Beschwerden und Essenzen.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Selbst gewähltes Explosionsrisiko",
+        "explanation": "Fast jede Ziehung stellt eine verständliche, emotional aufgeladene Entscheidung zwischen sicherem Ertrag und einer besseren Kesselposition dar."
+      },
+      {
+        "type": "probability_management",
+        "label": "Den eigenen Beutel formen",
+        "explanation": "Durch Einkäufe verändert man die Chancen zukünftiger Ziehungen und versucht, riskante Knallerbsen mit starken Zutaten und Schutzwirkungen auszugleichen."
+      },
+      {
+        "type": "combo_building",
+        "label": "Zutatenwirkungen kombinieren",
+        "explanation": "Unterschiedliche Bücher und Erweiterungsmodule ermöglichen Kombinationen, bei denen Platzierung, Reihenfolge und Zusammensetzung des Beutels zunehmend wichtig werden."
+      },
+      {
+        "type": "risk_management",
+        "label": "Risiko gegen Belohnung abwägen",
+        "explanation": "Der aktuelle Kesselstand, verbleibende Plättchen, mögliche Boni und die Position der Konkurrenz bestimmen, wie viel Risiko sinnvoll erscheint."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit Ziehfolgen improvisieren",
+        "explanation": "Auch ein gut aufgebauter Beutel liefert keine feste Reihenfolge; man muss aus günstigen wie ungünstigen Ziehungen kurzfristig das Beste machen."
+      }
+    ],
+    "distinctive_traits": [
+      "Bag Building und Push-your-Luck greifen unmittelbar ineinander: Einkäufe verbessern nicht nur eine abstrakte Engine, sondern verändern das fühlbare Risiko jeder späteren Ziehung.",
+      "Alle brauen weitgehend gleichzeitig, wodurch individuelle Spannungsmomente ohne lange Zugfolge entstehen.",
+      "Die sichtbare Kesselleiste macht Fortschritt und Risikobereitschaft der anderen sofort vergleichbar, obwohl direkte Eingriffe selten sind.",
+      "Explodieren bedeutet meist einen schmerzhaften Zielkonflikt statt vollständigen Rundenverlust, weil man gewöhnlich zwischen Punkten und Einkauf wählen muss.",
+      "Die Mega Box erweitert den zugänglichen Grundrhythmus um zahlreiche Zutatenbücher, Hexenfähigkeiten und Alchemistenmodule, sodass sich Komplexität und Varianz dosieren lassen.",
+      "Aufholmechanismen unterstützen zurückliegende Personen, ohne die Zufallsabhängigkeit oder das Wettrennen vollständig aufzuheben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 8,
+    "confrontation": 2,
+    "planning": 5,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 3,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 6,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die meisten Entscheidungen betreffen den eigenen Beutel und Kessel. Andere beeinflussen das Risiko dennoch durch sichtbare Vergleichspositionen, den Bonus für den besten Kessel, begrenzte Rennanreize und die Frage, ob man mit einem sicheren Ergebnis zufrieden sein kann.",
+    "tension": "Die Spannung steigt innerhalb jeder Brauphase mit jeder gezogenen Knallerbse. Besonders intensiv sind Situationen, in denen nur noch wenige sichere Plättchen im Beutel liegen, die nächste Position aber einen deutlichen Bonus verspricht.",
+    "confrontation": "Direkte Angriffe und Zerstörung spielen kaum eine Rolle. Konkurrenz entsteht vor allem durch Rennen, Leistungsvergleich und einzelne Zutaten- oder Moduleffekte, nicht durch dauerhafte Eingriffe in fremde Spielbereiche.",
+    "planning_vs_reacting": "Beim Einkauf plant man die langfristige Zusammensetzung des Beutels und mögliche Zutatenkombinationen. Während des Brauens dominiert taktische Anpassung an eine zufällige Ziehfolge; langfristige Pläne erhöhen Chancen, garantieren aber keine konkrete Runde.",
+    "uncertainty_and_luck": "Der verdeckte Beutelinhalt ist grundsätzlich bekannt oder abschätzbar, die Reihenfolge bleibt jedoch zufällig. Glück beeinflusst einzelne Runden und kann deutliche Ausschläge erzeugen, während Einkäufe, Stoppentscheidungen, Flasche, Hexen und weitere Effekte begrenzte Kontrolle bieten.",
+    "communication": "Verbale Kommunikation ist regeltechnisch kaum nötig. Typisch sind spontane Kommentare, gegenseitiges Anfeuern, Warnungen und Schadenfreude bei riskanten Ziehungen; das Spiel funktioniert aber auch mit wenig Tischgespräch.",
+    "downtime_and_parallel_play": "Das Brauen erfolgt gleichzeitig und hält die Wartezeit niedrig. Kurze Pausen entstehen bei Auswertung, Einkauf, dem Nachschlagen ungewohnter Zutatenbücher oder wenn einzelne Personen ihre Risikoentscheidung deutlich länger auskosten.",
+    "humor": "Komik entsteht vor allem aus selbstverschuldeten Explosionen, unwahrscheinlichen Ziehserien und den Reaktionen der Gruppe. Das System liefert dafür regelmässig Vorlagen, die Stärke des Humors hängt aber vom Tisch ab.",
+    "emotional_intensity": "Hoffnung, Gier, Erleichterung und Frust wechseln schnell. Eine perfekte Zutat im richtigen Moment oder eine Explosion trotz vermeintlich guter Chancen kann starke, aber meist kurzlebige Reaktionen auslösen.",
+    "theme": "Das Brauen eines immer wertvolleren, aber instabilen Tranks wird durch das Ziehen und Platzieren der Zutaten gut vermittelt. Viele Zutatenwirkungen sind eher spielmechanisch als stofflich erklärt, weshalb das Thema unterstützt, aber nicht vollständig simuliert wird.",
+    "player_agency": "Spieler bestimmen ihre Einkäufe, Kombinationen und den Zeitpunkt des Aufhörens selbst. Die zufällige Ziehreihenfolge begrenzt die Kontrolle deutlich, doch viele schlechte Ergebnisse entstehen zumindest teilweise aus bewusst eingegangenen Risiken.",
+    "mistakes_and_recovery": "Unpassende Einkäufe können den Beutel mehrere Runden schwächen, sind aber selten endgültig. Explosionen kosten Tempo, während Rattenschwänze und weitere Aufholelemente Rückstände abfedern und erneute Risikoversuche ermöglichen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure"
+    ],
+    "description": "Das Spiel ist überwiegend ein paralleles Wettrennen persönlicher Beutel. Man beobachtet, wie weit andere ihre Kessel treiben, weil dies Bonuschancen und die eigene Bereitschaft zum Weiterziehen beeinflusst. Die Konkurrenz ist sichtbar und emotional präsent, mechanisch aber meist indirekt; die enthaltenen Module können punktuell zusätzliche Wechselwirkungen schaffen.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "resource_management",
+      "combo_building",
+      "tactical_adaptation",
+      "timing",
+      "prioritization"
+    ],
+    "description": "Die wichtigsten Entscheidungen sind, welche Zutaten den Beutel langfristig verbessern, welche Wirkungen miteinander harmonieren und wann das aktuelle Ergebnis sicher genug ist. Während der Ziehphase ist der Entscheidungsbaum meist schmal, aber emotional schwierig: stoppen oder noch ein Plättchen riskieren. Erweiterungsmodule schaffen zusätzliche Ressourcen, Sonderfähigkeiten und Ziele, die den Einkauf und den Einsatzzeitpunkt anspruchsvoller machen.",
+    "interesting_dilemmas": "Starke Zutaten können teuer sein, während mehrere günstige Plättchen den Beutel schneller verdünnen. Beim Brauen konkurrieren sichere Punkte und Kaufkraft mit der Chance auf bessere Felder; nach einer Explosion muss man zudem typischerweise zwischen Wertungsfortschritt und wirtschaftlicher Entwicklung wählen. Einmalige Hexenfähigkeiten werfen die Frage auf, ob man einen schlechten Moment rettet oder sie für eine spätere, wertvollere Runde bewahrt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schwache Käufe oder ein unnötig aggressives Weiterziehen können mehrere Runden kosten, führen aber selten allein zur sicheren Niederlage. Zufall und Aufholmechanismen können Fehler teilweise überdecken oder ihre Folgen abschwächen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "push_your_luck"
+    ],
+    "description": "Die zentrale Unsicherheit ist die Reihenfolge der bekannten, aber verdeckt gemischten Zutaten im eigenen Beutel. Hinzu kommen die Stoppentscheidungen der Konkurrenz und die stark variablen Kombinationen aus Zutatenbüchern und Erweiterungsmodulen. Wahrscheinlichkeiten lassen sich abschätzen, konkrete Ziehfolgen jedoch nicht zuverlässig planen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "comeback_support"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Kurpfuscher brauen auf einem Jahrmarkt in Quedlinburg wundersame Tränke aus zunehmend wirkungsvollen, aber potenziell explosiven Zutaten.",
+    "integration_level": "supported",
+    "description": "Das schrittweise Einwerfen von Zutaten, der wachsende Kesselwert und die Explosionsgefahr bilden das Trankbrauen anschaulich ab. Einkäufe fühlen sich wie die Verbesserung eines persönlichen Zutatenvorrats an. Einzelne Wirkungen und die Alchemistenbeschwerden sind thematisch benannt und gerahmt, funktionieren im Kern jedoch als abstrakte Bonus- und Kombinationsregeln.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "playful",
+      "competitive",
+      "energetic",
+      "opportunistic",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es während des Brauens kaum, weil alle gleichzeitig ziehen. Man verfolgt dennoch die Kessel der anderen, reagiert auf Explosionen und entscheidet anhand des sichtbaren Rennens, ob das eigene Risiko noch gerechtfertigt ist. Bei Auswertung und Einkauf vergleicht man Ergebnisse und plant die nächste Beutelverbesserung.",
+    "communication_style": [
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "greed",
+      "excitement",
+      "relief"
+    ],
+    "secondary": [
+      "frustration",
+      "surprise",
+      "satisfaction",
+      "schadenfreude",
+      "hope",
+      "regret"
+    ],
+    "description": "Das Spiel lebt von kurzen emotionalen Bögen innerhalb jeder Runde: vorsichtiger Aufbau, wachsende Gier, angespannte Ziehungen und schliesslich Erleichterung oder Explosion. Gute Kombinationen erzeugen Befriedigung, während statistisch unwahrscheinliche Fehlschläge Frust und häufig zugleich gemeinsames Gelächter auslösen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Explodierende Kessel, übertriebene Risikobereitschaft und unwahrscheinliche Serien erzeugen natürliche Pointen. Das Spiel erzwingt keine Comedy, bietet einer gesprächigen Gruppe aber häufig Anlass für Neckereien und Schadenfreude.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt zeigt sich hauptsächlich als Wettrennen um Fortschritt und als psychologischer Druck durch weiter vorgerückte Kessel. Der persönliche Beutel bleibt weitgehend geschützt; direkte Schädigung ist nicht der Kern des Systems.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Jede Runde besitzt einen klaren Rhythmus aus gleichzeitigem Brauen, Auswertung und Einkauf. Das Ziehen läuft schnell und intuitiv, während neue Zutatenbücher und Erweiterungsmodule anfangs kurze Nachschlagepausen verursachen können. Mit wachsendem Beutel werden die Brauphase und ihre Entscheidungen dramatischer, ohne grundsätzlich komplizierter zu werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Durch simultanes Ziehen ist die wahrgenommene Wartezeit gering. Verzögerungen entstehen vor allem, wenn jemand nach dem Stoppen auf die übrigen Brauenden wartet, beim Einkauf lange Kombinationen prüft oder unbekannte Module erklärt werden müssen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Grundablauf ist schnell verständlich; Meisterschaft liegt weniger in komplexen Zugfolgen als in Beutelbewertung, Kaufprioritäten, Kombinationskenntnis und diszipliniertem Risikomanagement. Die Mega-Box-Module erhöhen die Regelbreite und verlangen Erfahrung mit wechselnden Zutatenwirkungen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Runden dienen dem Aufbau des Beutels. Kleine Kessel und wenige starke Zutaten machen die Entscheidungen übersichtlich, während frühe Käufe die spätere Ausrichtung vorbereiten.",
+    "midgame": "Zutatenkombinationen greifen häufiger, die Beutel unterscheiden sich stärker und die Kessel erreichen wertvollere Bereiche. Das sichtbare Rennen erhöht den Druck, gute Ziehfolgen konsequent auszunutzen.",
+    "endgame": "Höhere Punktwerte und leistungsfähigere Beutel verleiten zu aggressiveren Ziehungen. Da verbleibende Entwicklung weniger Zeit zum Wirken hat, gewinnen unmittelbare Punkte, einmalige Fähigkeiten und kalkulierte Schlussrisiken an Bedeutung.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Mega Box bietet zahlreiche Kombinationen aus Zutatenbüchern sowie die Module aus Die Kräuterhexen und Die Alchemisten. Dadurch ändern sich Wertigkeiten, Synergien, Sonderfähigkeiten und zusätzliche Ziele deutlich. Zufällige Ziehfolgen sorgen auch bei identischem Aufbau für andere Risikoverläufe; der grundlegende Rhythmus aus Ziehen, Stoppen und Kaufen bleibt jedoch konstant."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Deutliche Ausschläge durch die Ziehreihenfolge",
+      "why_it_may_bother_some_players": "Ein gut aufgebauter Beutel kann in einer wichtigen Runde früh explodieren, während ein riskanterer Beutel eine aussergewöhnlich günstige Serie zieht. Wer Ergebnisse eng an planbare Leistung koppeln möchte, kann dies als unfair empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Beutel und Kessel",
+      "why_it_may_bother_some_players": "Die Konkurrenz ist sichtbar, doch viele Entscheidungen würden ohne die anderen ähnlich ausfallen. Wer starke direkte Wechselwirkungen erwartet, kann das parallele Wettrennen als zu solitär erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rundenkern aus Ziehen, Auswerten und Kaufen",
+      "why_it_may_bother_some_players": "Die Module verändern Wirkungen und Kombinationen, nicht aber den grundlegenden Ablauf. Wer in jeder Runde neue Aktionsstrukturen erwartet, kann den Rhythmus als wiederholend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Viele Module und wechselnde Zutatenbücher",
+      "why_it_may_bother_some_players": "Die Mega Box lädt zum Kombinieren zahlreicher Inhalte ein. Zu viele gleichzeitig eingesetzte Module können den eleganten Grundablauf mit Symbolprüfung, Sonderregeln und zusätzlicher Verwaltung belasten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Kontrolle über die konkrete Ziehfolge",
+      "why_it_may_bother_some_players": "Beutelbau verbessert Wahrscheinlichkeiten, erlaubt aber keine verlässliche Reihenfolge. Spieler, die ihre Engine präzise ausführen möchten, können die wiederholte Abhängigkeit vom Ziehen als unbefriedigend erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck-Entscheidungen mit klar sichtbarem Risiko mögen",
+      "gerne Wahrscheinlichkeiten durch den Aufbau eines eigenen Beutels beeinflussen",
+      "Spannung und überraschende Wendungen wichtiger finden als vollständige Planbarkeit",
+      "gleichzeitiges Spielen und geringe Wartezeiten schätzen",
+      "Freude an wechselnden Zutatenkombinationen und modularer Vielfalt haben",
+      "leichte Schadenfreude und emotionale Reaktionen am Tisch mögen",
+      "ein zugängliches Wettrennen mit begrenzter direkter Konfrontation suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "starken Zufall als unfair empfinden",
+      "eine langfristige Strategie möglichst exakt ausführen möchten",
+      "direkte Angriffe, Verhandlungen oder intensive gegenseitige Eingriffe erwarten",
+      "wiederkehrende Rundenabläufe schnell monoton finden",
+      "bei selbst gewählten Risiken dennoch stark über schlechte Ziehfolgen frustriert sind",
+      "möglichst wenige Module, Sonderfähigkeiten und wechselnde Effekte verwalten möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "tactical",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "swingy",
+      "highly_variable",
+      "race_like",
+      "playful",
+      "story_generating"
+    ],
+    "similar_experience_tags": [
+      "bag_building_push_your_luck",
+      "simultaneous_risk_race",
+      "probability_management_game",
+      "modular_combo_builder",
+      "light_indirect_competition"
+    ],
+    "primary_experience_family": "Push-your-Luck mit Bag Building",
+    "secondary_experience_families": [
+      "Taktisches Kombinationsspiel",
+      "Simultanes Wettrennen",
+      "Modulares Familienspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Quacksalber Mega Box verbindet Bag Building mit simultanem Push-your-Luck. Alle ziehen Zutaten aus ihrem persönlichen Beutel, legen sie in den Kessel und entscheiden fortlaufend, ob sie stoppen oder für bessere Punkte und Kaufkraft eine Explosion riskieren. Einkäufe verändern die Wahrscheinlichkeiten und ermöglichen Kombinationen, doch die konkrete Ziehfolge bleibt glücksabhängig. Interaktion entsteht hauptsächlich durch sichtbare Kesselstände, Rennen und Bonusdruck; direkte Angriffe sind selten. Das Spiel fühlt sich schnell, verspielt, spannend und gelegentlich schadenfroh an, mit wenig Downtime und deutlichen Glücksschwankungen. Die enthaltenen Erweiterungen liefern viele Zutatenbücher, Hexenfähigkeiten und Alchemistenmodule, wodurch Varianz und Regelbreite steigen. Es passt besonders zu Spielern, die kalkuliertes Risiko, überraschende Wendungen und modulare Vielfalt mögen, ohne intensive Konfrontation zu verlangen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag Bag Building",
+      "mag Wahrscheinlichkeitsmanagement",
+      "mag taktische Anpassung",
+      "mag simultanes Spielen",
+      "mag geringe Downtime",
+      "mag modulare Vielfalt",
+      "mag indirekte Konkurrenz"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte hohe langfristige Planbarkeit",
+      "sucht direkte Spielerinteraktion",
+      "mag keine wiederkehrenden Rundenabläufe",
+      "möchte wenig Sondermodule verwalten",
+      "reagiert empfindlich auf Glücksschwankungen"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "bag_building",
+      "probability_management",
+      "simultaneous",
+      "low_downtime",
+      "indirect_competition",
+      "tactical",
+      "swingy",
+      "modular",
+      "combo_building",
+      "race",
+      "comeback_support"
+    ],
+    "embedding_text": "Quacksalber Mega Box ist ein simultanes Push-your-Luck-Spiel mit Bag Building. Spieler ziehen Zutaten einzeln aus ihrem persönlichen Beutel und legen sie entlang eines Kessels aus. Jede Zutat verbessert die erreichbaren Punkte und die Kaufkraft, doch zu viele weisse Knallerbsen lassen den Kessel explodieren. Die zentrale Entscheidung lautet deshalb wiederholt: mit dem aktuellen Ertrag aufhören oder für die nächste wertvolle Position weiterziehen. Zwischen den Brauphase kauft man neue Zutaten, verändert damit die Wahrscheinlichkeiten des Beutels und entwickelt Kombinationen aus unterschiedlichen Wirkungen. Langfristige Planung betrifft vor allem Kaufprioritäten und Synergien; während des Brauens dominieren Risikobewertung und taktische Reaktion auf zufällige Ziehfolgen. Die Interaktion ist überwiegend indirekt. Sichtbare Kesselstände, Bonusrennen und der Fortschritt der Konkurrenz erzeugen Druck, während direkte Angriffe selten bleiben. Da alle gleichzeitig ziehen, ist die Downtime gering. Typische Emotionen sind Spannung, Gier, Hoffnung, Erleichterung, Frust und Schadenfreude. Das Jahrmarkt- und Trankbrauerthema unterstützt den Ablauf anschaulich, bleibt bei vielen Zutatenwirkungen jedoch mechanisch. Die Mega Box enthält zahlreiche Zutatenbücher sowie Hexen- und Alchemistenmodule, die Kombinationen, Sonderfähigkeiten und Varianz stark erweitern. Reibung entsteht durch deutliche Glücksschwankungen, begrenzte Kontrolle über die Ziehreihenfolge, den wiederkehrenden Rundenrhythmus und potenziell kleinteilige Modulverwaltung. Das Erlebnis passt zu Spielern, die kalkuliertes Risiko, überraschende Wendungen, paralleles Spielen und variable Kombinationen mögen, weniger zu Gruppen, die direkte Konfrontation oder präzise strategische Planbarkeit suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Interaktions-, Konflikt- und Verwaltungsaspekte variiert mit der gewählten Kombination aus Zutatenbüchern und Erweiterungsmodulen.",
+      "Humor und emotionale Lautstärke hängen merklich von der Spielgruppe ab."
+    ]
+  }
+}

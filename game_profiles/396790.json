@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Nukleum",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In einem industriellen Sachsen baut man ein Netz aus Eisenbahnen und Stromleitungen auf, errichtet Gebäude, entwickelt Technologien und versorgt Städte mit Energie. Multifunktionale Aktionsplättchen dienen entweder als persönliche Aktionspaare oder werden dauerhaft als Gleise auf die gemeinsame Karte gelegt. Der Reiz liegt in eng verzahnten Effizienzentscheidungen, langfristiger Infrastrukturplanung und opportunistischer Nutzung fremder Netze.",
+    "core_hook": "Jedes Aktionsplättchen ist zugleich ein flexibles Aktionspaar und ein potenzielles Gleisstück, sodass kurzfristige Effizienz ständig gegen dauerhaften Netzwerkaufbau abgewogen wird.",
+    "player_mindset": "Welche Aktionskombination bringt meinen Plan voran, welches Plättchen kann ich dauerhaft ins Netz investieren, und wie nutze ich die gemeinsame Infrastruktur, ohne der Konkurrenz zu viel zu schenken?",
+    "one_paragraph_summary": "Nukleum ist ein anspruchsvolles, stark verzahntes Wirtschafts- und Netzwerkspiel mit hoher Entscheidungsdichte. Man plant Produktionsketten, Einkommen, Technologien, Gebäude und Aufträge, muss diese Vorhaben aber an eine umkämpfte Karte und die wechselnden Möglichkeiten der Aktionsplättchen anpassen. Interaktion entsteht weniger durch Angriffe als durch Konkurrenz um Bauplätze, Verbindungen, Aufträge und Meilensteine sowie durch die Möglichkeit, fremde Infrastruktur mitzubenutzen. Das Spiel belohnt langfristige Planung, verlangt jedoch laufend taktische Kurskorrekturen und kann durch seine vielen Abhängigkeiten zu langen Denkpausen führen."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Aktionsplättchen für jeweils zwei Aktionen aus oder verbaut sie als Schienenverbindung auf der Karte. Damit errichtet und elektrifiziert man Gebäude, baut Minen und Turbinen, entwickelt Technologien, erfüllt Aufträge und erweitert ein Netz, über das Kohle, Uran und Strom wirtschaftlich nutzbar werden. Regelmäßige Aufladephasen bringen Einkommen und die ausgespielten Plättchen zurück, kosten aber Tempo und müssen sorgfältig terminiert werden.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Verzahnte Langfristplanung",
+        "explanation": "Gebäude, Netzanschlüsse, Energieversorgung, Technologien und Wertungsziele greifen ineinander. Erfolgreiche Pläne bestehen aus mehreren vorbereitenden Schritten und müssen räumlich wie wirtschaftlich zusammenpassen."
+      },
+      {
+        "type": "optimization",
+        "label": "Multifunktionale Aktionsökonomie",
+        "explanation": "Aktionsplättchen kombinieren zwei Aktionen und können alternativ dauerhaft als Gleise eingesetzt werden. Dadurch ist fast jeder Einsatz eine Abwägung zwischen unmittelbarer Effizienz, späterer Verfügbarkeit und Netzwerkwert."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Gemeinsamer Infrastrukturaufbau",
+        "explanation": "Die Lage von Städten, Ressourcen und Verbindungen bestimmt, welche Projekte erreichbar und wirtschaftlich sind. Fremde Netze können helfen, doch zentrale Bauplätze und Strecken bleiben umkämpft."
+      },
+      {
+        "type": "engine_building",
+        "label": "Industrielle Entwicklung",
+        "explanation": "Technologien, Einkommen und Produktionsmöglichkeiten erweitern den Handlungsspielraum. Die Engine ist kein isoliertes Tableau, sondern muss über die gemeinsame Karte tatsächlich angeschlossen und mit Energie versorgt werden."
+      },
+      {
+        "type": "timing",
+        "label": "Aufladen und Tempo",
+        "explanation": "Das Zurückholen der Plättchen aktiviert Einkommen, verbraucht aber einen Zug und beeinflusst das Spieltempo. Zu frühes oder zu spätes Aufladen kann ganze Aktionsketten ausbremsen."
+      }
+    ],
+    "distinctive_traits": [
+      "Aktionsplättchen fungieren sowohl als persönliche Aktionsauswahl als auch als dauerhaftes Material des gemeinsamen Eisenbahnnetzes.",
+      "Die Karte ist interaktiv, ohne dass Besitz strikt exklusiv bleibt: Fremde Infrastruktur kann gegen Kosten mitgenutzt werden, wodurch Konkurrenz und gegenseitige Abhängigkeit gleichzeitig entstehen.",
+      "Gebäude werden erst durch passende Energieversorgung voll wirksam, sodass räumlicher Ausbau und wirtschaftliche Produktion eng gekoppelt sind.",
+      "Asymmetrische Experimente verändern Aktionsmöglichkeiten und strategische Schwerpunkte, ohne das gemeinsame Grundsystem aufzulösen.",
+      "Das Aufladen ersetzt eine automatische Rundenstruktur und macht Einkommen, Aktionsrückgewinnung und Tempo zu einer bewussten Entscheidung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 2,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 6,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Karte erzeugt Konkurrenz um günstige Bauplätze, Strecken, Ressourcenstandorte und Verbindungen. Zusätzlich konkurriert man um Aufträge, Meilensteine und Wertungsgelegenheiten; fremde Netze können jedoch gegen Kosten genutzt werden, sodass gegnerischer Ausbau zugleich Chance und Bedrohung ist.",
+    "tension": "Spannung entsteht durch knappe Aktionsfolgen, begrenzte Plätze, das Rennen um Ziele und die Frage, ob eine vorbereitete Produktions- oder Elektrifizierungskette rechtzeitig funktioniert. Da viele Vorhaben mehrere Voraussetzungen haben, kann ein gegnerischer Zug erhebliche Umplanung erzwingen.",
+    "confrontation": "Es gibt keine klassische Zerstörung oder direkte Angriffe. Konfrontation äußert sich vor allem als Blockieren, Wegnehmen günstiger Positionen und wirtschaftlicher Druck auf der gemeinsamen Karte.",
+    "planning_vs_reacting": "Langfristige Planung ist zentral, weil Infrastruktur und Technologien über viele Züge aufgebaut werden. Gleichzeitig muss man auf belegte Orte, neue Netzanschlüsse, gegnerische Zielerfüllung und die aktuelle Verfügbarkeit eigener Aktionssymbole reagieren.",
+    "uncertainty_and_luck": "Zufall prägt vor allem Aufbau und variable Angebote, nicht die unmittelbare Aktionsauflösung. Die größere Unsicherheit entsteht aus gegnerischen Entscheidungen und der Frage, welche gemeinsamen Verbindungen oder Ziele zuerst beansprucht werden.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche drehen sich meist um Regelfragen, Absichten oder die Folgen gemeinsamer Infrastruktur, nicht um formale Verhandlungen.",
+    "downtime_and_parallel_play": "Eigene Aktionsketten lassen sich teilweise vorausplanen, doch gegnerische Kartenaktionen können relevante Voraussetzungen verändern. Die hohe Zahl möglicher Kombinationen und Folgewirkungen führt bei gründlichen Spielern dennoch zu merklichen Denkpausen.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik; gelegentliche Schadenfreude über blockierte Pläne ist gruppenabhängig und nicht Teil seiner Identität.",
+    "emotional_intensity": "Das Erlebnis ist überwiegend konzentriert und analytisch. Emotionale Spitzen entstehen, wenn eine lange vorbereitete Kette aufgeht, ein wichtiger Platz verloren geht oder eine knappe Elektrifizierung mehrere Ziele zugleich erfüllt.",
+    "theme": "Netzbau, Rohstoffförderung, Stromerzeugung und Elektrifizierung bilden eine nachvollziehbare industrielle Kette. Einige Wertungs- und Aktionsdetails bleiben abstrakt, doch die zentralen Abhängigkeiten werden thematisch plausibel vermittelt.",
+    "player_agency": "Die Ergebnisse werden stark durch Aktionsreihenfolge, Plättchennutzung, Positionierung und Investitionsentscheidungen bestimmt. Variable Ausgangslagen setzen Rahmenbedingungen, nehmen den Spielern aber selten die Kontrolle über ihre Entwicklung.",
+    "mistakes_and_recovery": "Fehlende Anschlüsse, schlecht getaktetes Aufladen oder eine unpassende Technologieausrichtung können mehrere Züge kosten. Eine taktische Neuorientierung bleibt möglich, doch verlorenes Tempo und ineffiziente Infrastruktur lassen sich nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist überwiegend strukturell und räumlich. Spieler bauen auf derselben Karte, konkurrieren um wertvolle Standorte und Ziele und verändern mit jeder Verbindung die wirtschaftlichen Möglichkeiten aller. Weil fremde Gleise nutzbar sind, ist gegnerischer Ausbau nicht nur hinderlich: Er kann eigene Pläne ermöglichen, verlangt aber Zahlungen und kann dem Erbauer Vorteile verschaffen. Das macht genaue Beobachtung wichtiger als Tischgespräche.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Der Entscheidungsraum verbindet Aktionsökonomie, räumlichen Netzbau und langfristige Entwicklung. Man wählt nicht nur eine Aktion, sondern entscheidet, welche Symbolkombination genutzt, welches Plättchen möglicherweise dauerhaft geopfert und welche Voraussetzung für spätere Züge geschaffen wird. Viele Entscheidungen haben gleichzeitig wirtschaftliche, räumliche und zeitliche Folgen.",
+    "interesting_dilemmas": "Soll ein starkes Plättchen jetzt für zwei Aktionen genutzt oder als dringend benötigte Verbindung verbaut werden? Lohnt sich eine eigene Strecke, oder ist die kostenpflichtige Nutzung eines fremden Netzes effizienter? Sollte man früh aufladen, um Einkommen und Plättchen zurückzugewinnen, oder noch einen ineffizienten Zug einschieben, um Tempo zu halten? Hinzu kommt die Abwägung zwischen eigener Engine, öffentlichen Zielen und dem Blockieren gegnerischer Chancen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler wirken häufig über mehrere Systeme hinweg: Eine ungünstige Strecke kann dauerhaft wenig Nutzen bringen, ein fehlendes Aktionssymbol eine Kette verzögern und ein schlecht gewählter Entwicklungspfad Ressourcen binden. Einzelne taktische Fehler sind reparierbar, strategische Fehlallokationen kosten jedoch erhebliches Tempo.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die Lage ist weitgehend offen und berechenbar, aber nicht stabil. Andere Spieler können Standorte, Aufträge oder Meilensteine vorwegnehmen und durch neue Strecken den Wert geplanter Routen verändern. Variable Experimente, Ziele und Angebote sorgen dafür, dass nicht jede Partie dieselben Prioritäten besitzt.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Industrialisierung und Elektrifizierung Sachsens durch Eisenbahnnetze, Rohstoffförderung und die Nutzung einer neuen Energiequelle",
+    "integration_level": "integrated",
+    "description": "Minen liefern Brennstoffe, Turbinen erzeugen Strom, Netze verbinden Standorte und Gebäude müssen elektrifiziert werden, bevor sie ihren vollen wirtschaftlichen Nutzen entfalten. Diese Abhängigkeiten vermitteln überzeugend den Aufbau eines industriellen Energiesystems. Aktionsplättchen und manche Wertungsbedingungen sind stärker abstrahiert, weshalb das Rollengefühl hinter der Systemoptimierung zurücktritt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Standorte und Ziele gefährdet sind, ob neue fremde Verbindungen nutzbar werden und wie sich die eigene Aktionsfolge anpassen muss. Vorausplanung ist sinnvoll, kann aber durch relevante Kartenaktionen teilweise entwertet werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "triumph",
+      "rivalry"
+    ],
+    "description": "Die stärksten positiven Momente entstehen aus effizienten Mehrfachzügen, gelungenen Netzanschlüssen und Produktionsketten, die mehrere Ziele gleichzeitig erfüllen. Druck und Frustration kommen auf, wenn ein benötigter Platz verschwindet, das eigene Plättchenangebot nicht zur geplanten Reihenfolge passt oder eine frühe Investition dauerhaft wenig trägt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Humor entsteht höchstens beiläufig durch Tischreaktionen auf blockierte Pläne oder unerwartet profitable Mitnutzung fremder Infrastruktur. Das System selbst ist ernst und auf Optimierung ausgerichtet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt findet über knappe Orte, Strecken, Ziele und wirtschaftliche Positionen statt. Man kann gegnerische Pläne empfindlich stören, ohne deren Besitz direkt zu zerstören. Die Mitnutzung fremder Netze mildert harte Abschottung, schafft aber Kosten und strategische Nebenwirkungen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Züge sind formal kompakt, können aber umfangreiche Folgen auslösen und sorgfältige Prüfung verlangen. Das Spiel entwickelt einen Rhythmus aus Aktionsketten, Netzbau und individuell gewählten Aufladezügen; dadurch gibt es keine gleichförmigen Runden, sondern unterschiedliche persönliche Tempi.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Bei entschlossenen Spielern bleibt der Ablauf ordentlich, weil viele Vorüberlegungen während fremder Züge möglich sind. Die Vielzahl an Aktionskombinationen, Voraussetzungen und Kartenfolgen kann jedoch zu langen Einzelzügen führen, besonders wenn ein vorheriger Zug die Lage verändert hat.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundaktionen sind systematisch, doch ihre Verzahnung ist anspruchsvoll. Meisterschaft entsteht weniger durch das Erinnern von Regeln als durch Timing, räumliche Planung, Bewertung der Experimente und das Erkennen effizienter Aktionsketten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man strategische Schwerpunkte fest, erschließt erste Standorte und versucht, aus Experiment, Technologien und Karte einen tragfähigen Entwicklungsweg abzuleiten. Frühe Infrastrukturentscheidungen prägen die späteren Optionen stark.",
+    "midgame": "Netze treffen aufeinander, Gebäude werden elektrifiziert und Engines beginnen, spürbare Erträge zu liefern. Konkurrenz um Ziele und Schlüsselpositionen nimmt zu, während die Aktionsökonomie komplexer und effizienter wird.",
+    "endgame": "Die Schlussphase ist ein Rennen um letzte Aufträge, Meilensteine, Elektrifizierungen und Wertungsschritte. Spieler versuchen, vorbereitete Ressourcen in möglichst punktreiche Ketten umzuwandeln; das Ende kann schneller eintreten, als ein langfristiger Plan vollständig abgeschlossen ist.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Experimente, Technologien, Aufträge, Meilensteine und variable Kartenbedingungen verschieben die wirtschaftlichen und räumlichen Prioritäten. Noch wichtiger ist die systemische Varianz: Das gemeinsam entstehende Netz verändert Zugänge und Kosten in jeder Partie. Strategien sind dennoch nicht beliebig, da Elektrifizierung, Einkommen und effiziente Aktionsnutzung stets zentrale Anforderungen bleiben."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr verzweigter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Fast jede Aktion berührt mehrere Systeme, und die Folgen eines Plättcheneinsatzes reichen oft weit voraus. Gründliche Spieler können dadurch erheblich länger über einzelne Züge nachdenken.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Denkphasen einzelner Spieler",
+      "why_it_may_bother_some_players": "Obwohl Beobachtung wichtig ist, kann man während komplexer Optimierungszüge anderer nur begrenzt aktiv eingreifen. In langsam spielenden Gruppen steigt die wahrgenommene Wartezeit deutlich.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Infrastruktur- und Entwicklungsentscheidungen",
+      "why_it_may_bother_some_players": "Schlecht platzierte Verbindungen oder eine unpassende Spezialisierung binden Ressourcen dauerhaft und können später nur teuer kompensiert werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Vorsprünge in Einkommen und Infrastruktur verstärken spätere Effizienz",
+      "why_it_may_bother_some_players": "Wer früh Tempo verliert, verfügt oft auch später über weniger flexible Aktionsketten und wirtschaftliche Mittel. Es gibt nur begrenzte systemische Hilfe für deutlich Zurückliegende.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Viele Voraussetzungen und wirtschaftliche Abhängigkeiten",
+      "why_it_may_bother_some_players": "Netzreichweite, Besitz, Energieketten, Einkommen, Technologien und Zielbedingungen müssen gleichzeitig im Blick behalten werden. Das kann sich administrativ und kognitiv dicht anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Ende kann vorbereitete Pläne abschneiden",
+      "why_it_may_bother_some_players": "Da mehrere Spieler das Spielende vorantreiben, kann eine geplante letzte Produktions- oder Wertungskette nicht mehr rechtzeitig zum Abschluss kommen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Wirtschaftsplanung mit taktischer Anpassung verbinden",
+      "Freude an multifunktionalen Aktionssystemen und schwierigen Opportunitätskosten haben",
+      "gemeinsame Karten mögen, auf denen Konkurrenz ohne direkte Zerstörung entsteht",
+      "gerne Produktionsketten, Einkommen und Aktionsfolgen effizient verzahnen",
+      "bereit sind, gegnerische Infrastruktur und Zielsetzungen aufmerksam zu beobachten",
+      "asymmetrische Entwicklungspfade und variable strategische Ausgangslagen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Entscheidungen ohne umfangreiche Vorausberechnung bevorzugen",
+      "während fremder Züge möglichst wenig warten möchten",
+      "Fehlentscheidungen schnell und ohne langfristige Folgen korrigieren wollen",
+      "starke thematische Erzählungen oder ausgeprägtes Rollenspiel erwarten",
+      "direkte Verhandlungen, Bluff oder emotionalen Konflikt als Hauptquelle der Interaktion suchen",
+      "komplexe Abhängigkeiten und mehrstufige Produktionsplanung als anstrengend empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "high_agency",
+      "methodical",
+      "spatial",
+      "engine_builder",
+      "highly_variable",
+      "reactive",
+      "unforgiving",
+      "thematic",
+      "high_downtime"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "economic_network_builder",
+      "spatial_engine_builder",
+      "multifunction_action_optimization",
+      "shared_infrastructure_game"
+    ],
+    "primary_experience_family": "Strategisches Wirtschafts- und Netzwerkspiel",
+    "secondary_experience_families": [
+      "Aktionsplättchen-Optimierung",
+      "Räumlicher Infrastrukturaufbau",
+      "Asymmetrisches Engine Building"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Nukleum ist ein dicht verzahntes Wirtschafts- und Netzwerkspiel, in dem Aktionsplättchen entweder zwei Aktionen auslösen oder dauerhaft als Gleise auf der gemeinsamen Karte verbaut werden. Spieler errichten Gebäude, fördern Brennstoffe, erzeugen Strom, entwickeln Technologien und elektrifizieren ihre Industrie. Der Kernreiz liegt in langfristigen Aktionsketten, räumlicher Planung und schwierigen Opportunitätskosten. Die Interaktion ist hoch für ein Eurogame, aber überwiegend indirekt: Bauplätze, Verbindungen und Ziele sind umkämpft, während fremde Infrastruktur gegen Kosten mitgenutzt werden kann. Zufall spielt eine geringe Rolle; Unsicherheit entsteht vor allem durch gegnerische Entscheidungen und variable Ausgangslagen. Das Spiel fühlt sich analytisch, kontrolliert und zunehmend angespannt an. Es passt besonders zu Spielern, die komplexe Optimierung, hohe Eigenverantwortung und gemeinsame Karten mögen, verlangt aber Geduld mit Denkpausen und bestraft ineffiziente frühe Entscheidungen.",
+    "preference_match_signals": [
+      "mag langfristige strategische Planung",
+      "mag komplexe Optimierung",
+      "mag räumlichen Netzwerkaufbau",
+      "mag hohe Spielerautonomie",
+      "mag indirekte Interaktion auf einer gemeinsamen Karte",
+      "mag Engine Building mit wirtschaftlichen Abhängigkeiten",
+      "mag variable asymmetrische Entwicklung"
+    ],
+    "preference_mismatch_signals": [
+      "möchte wenig Downtime",
+      "mag keine hohe Entscheidungsdichte",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starke narrative Erlebnisse",
+      "bevorzugt einfache und intuitive Aktionsfolgen",
+      "sucht Verhandlung oder direkte Angriffe"
+    ],
+    "comparison_keywords": [
+      "economic_network",
+      "action_tiles",
+      "shared_infrastructure",
+      "high_interaction_euro",
+      "engine_building",
+      "spatial_planning",
+      "optimization",
+      "asymmetry",
+      "high_agency",
+      "low_luck",
+      "resource_conversion",
+      "electrification",
+      "analysis_paralysis",
+      "strategic_timing"
+    ],
+    "embedding_text": "Nukleum ist ein strategisches Wirtschafts- und Netzwerkspiel über Industrialisierung, Energieerzeugung und Elektrifizierung. Spieler nutzen multifunktionale Plättchen entweder für jeweils zwei Aktionen oder verbauen sie dauerhaft als Eisenbahnverbindungen auf einer gemeinsamen Karte. Sie errichten Minen, Turbinen und Gebäude, entwickeln Technologien, erfüllen Aufträge und organisieren Brennstoff- und Stromketten. Die zentrale Entscheidung ist ständig, ob ein Plättchen kurzfristig als flexible Aktion wertvoller ist oder langfristig das Netz erweitern soll. Planung ist stark langfristig geprägt, doch belegte Standorte, konkurrierende Ziele und neu entstehende Verbindungen verlangen taktische Anpassung. Interaktion entsteht durch räumliches Blockieren, Rennen um Aufträge und Meilensteine sowie wirtschaftliche Abhängigkeit: Fremde Infrastruktur kann gegen Kosten genutzt werden und ist daher zugleich Hilfe und Konkurrenzvorteil. Zufall beeinflusst das Ergebnis wenig; Unsicherheit stammt hauptsächlich aus gegnerischen Entscheidungen, variablen Experimenten und wechselnden Angeboten. Das Spielgefühl ist analytisch, methodisch, kontrolliert und zunehmend angespannt. Gelungene Aktionsketten und mehrfache Elektrifizierungen erzeugen starke Befriedigung, während schlecht getaktetes Aufladen oder dauerhaft ineffiziente Infrastruktur frustrieren kann. Das Thema wird durch nachvollziehbare Netze, Rohstoffförderung und Energieversorgung gut getragen, erzeugt aber nur wenig Geschichte. Hohe Entscheidungsdichte, langfristig wirksame Fehler und mögliche Denkpausen sind zentrale Reibungspunkte. Besonders passend ist es für Spieler, die komplexe Eurogames, räumliche Wirtschaftsplanung, asymmetrische Entwicklung und hohe Eigenverantwortung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen stark von Erfahrung und Entscheidungstempo der Gruppe ab.",
+      "Die Stärke einzelner strategischer Wege variiert mit Experiment, Karte und verwendeter Spielkonfiguration."
+    ]
+  }
+}

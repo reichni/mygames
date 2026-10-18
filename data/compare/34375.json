@@ -1,0 +1,123 @@
+{
+  "id": 34375,
+  "name": "Auf die Nüsse!",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2008,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.05,
+  "rating": 6.4,
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 7,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 5,
+    "uncertainty": 9,
+    "luck_influence": 9,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag Push-your-Luck",
+    "mag würfelbasiertes Risikomanagement",
+    "mag kurze taktische Entscheidungen",
+    "mag starke Ergebnisschwankungen",
+    "mag Schadenfreude und Tischkommentare",
+    "mag indirekte Wettrennen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "möchte langfristig planen",
+    "sucht direkte Spielerinteraktion",
+    "möchte hohe strategische Vielfalt",
+    "mag keine wiederholten Kernabläufe",
+    "möchte außerhalb des eigenen Zuges mechanisch beteiligt sein"
+  ],
+  "comparison_keywords": [
+    "push_your_luck",
+    "dice",
+    "risk_management",
+    "high_luck",
+    "swingy",
+    "low_interaction",
+    "racing",
+    "schadenfreude",
+    "tactical",
+    "stop_or_continue"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem kleinen Würfelspiel versucht man, mit wiederholten Würfen möglichst viele Nüsse zu sammeln, ohne den eigenen Zug durch ein schlechtes Ergebnis zu ruinieren. Nach jedem Wurf steht die einfache, aber zunehmend unangenehme Frage im Raum, ob man den bisherigen Ertrag sichert oder für mehr Punkte erneut würfelt. Das Erlebnis ist schnell, glücksbetont und vor allem von Schadenfreude sowie kurzen dramatischen Wendungen geprägt.",
+    "core_hook": "Jeder zusätzliche Wurf verspricht mehr Nüsse, kann aber den gesamten noch ungesicherten Ertrag des Zuges zunichtemachen.",
+    "player_mindset": "Ist der aktuelle Ertrag schon gut genug, oder rechtfertigt die Chance auf mehr Nüsse das Risiko, alles Ungesicherte zu verlieren?"
+  },
+  "compact_summary": "Auf die Nüsse! ist ein kompaktes Würfel- und Push-your-Luck-Spiel, in dem man einen wachsenden Nussertrag aufbaut und nach jedem Ergebnis entscheidet, ob man sichert oder weiterwürfelt. Der Kernreiz ist die steigende Fallhöhe: Jeder zusätzliche Versuch kann mehr Punkte bringen, aber den ungesicherten Zug auch ruinieren. Mechanische Interaktion ist gering und besteht hauptsächlich aus einem Punkterennen; die Mitspieler beeinflussen jedoch, welches Risiko nötig erscheint, und verfolgen die Würfe oft mit Anfeuern oder Schadenfreude. Langfristige Planung spielt kaum eine Rolle, während Würfelglück, taktische Risikoanpassung und der richtige Aufhörzeitpunkt dominieren. Geeignet ist es besonders für Spieler, die starke Varianz, einfache Entscheidungen und kurze dramatische Glücksserien mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "einfache, wiederkehrende Push-your-Luck-Entscheidungen mögen",
+      "mit starkem Würfelglück und deutlichen Ergebnisschwankungen gut umgehen können",
+      "Freude daran haben, Mitspieler beim Überreizen ihres Glücks zu beobachten",
+      "kurze taktische Risikoabwägungen langfristiger Planung vorziehen",
+      "ein leichtes Wettrennen ohne direkte Angriffe suchen",
+      "Schadenfreude und kommentierende Tischgespräche als Teil des Erlebnisses mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "den Ausgang überwiegend durch langfristige Strategie bestimmen möchten",
+      "starken Zufall als unfair oder unbefriedigend empfinden",
+      "direkte Interaktion, Blockaden oder Angriffe erwarten",
+      "viel strategische Vielfalt und wechselnde Entscheidungstypen suchen",
+      "während fremder Züge selbst mechanisch beteiligt sein möchten",
+      "wiederholte Stopp-oder-Weiter-Entscheidungen schnell eintönig finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Sehr hoher Einfluss der Würfelergebnisse",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Gutes Risikomanagement verbessert Entscheidungen, verhindert aber nicht, dass Glücksserien oder Fehlschläge den Ausgang stark prägen."
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Kaum direkte mechanische Interaktion",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Gegner aktiv blockieren, angreifen oder manipulieren möchte, findet hauptsächlich ein paralleles Punkterennen mit sozialer Begleitung."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederholung derselben Kernentscheidung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Das Spiel variiert vor allem die Würfelergebnisse und die Höhe des Risikos; neue strategische Ebenen oder stark unterschiedliche Wege entstehen kaum."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzter Einfluss jenseits des Aufhörzeitpunkts",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Spieler können das Risiko wählen, aber weder die Würfelergebnisse noch den Aufbau komplexer Alternativpläne kontrollieren."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Serielle Einzelzüge",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Während eines fremden Zuges gibt es keine eigene mechanische Aktion und kaum sinnvolle Vorausplanung, auch wenn das Zuschauen Spannung erzeugen kann."
+    }
+  ]
+}

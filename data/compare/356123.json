@@ -1,0 +1,127 @@
+{
+  "id": 356123,
+  "name": "Turing Machine - Der Lochkartencomputer",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "1",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 2.53,
+  "rating": 7.59,
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 6,
+    "confrontation": 1,
+    "planning": 7,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 1,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag formale Deduktion",
+    "mag deterministische Spiele mit hoher Kontrolle",
+    "mag informationsreiche Entscheidungen",
+    "mag paralleles Spielen mit wenig Downtime",
+    "mag kompetitive Logikrätsel",
+    "mag abstraktes Codeknacken",
+    "mag Aha-Momente durch Schlussfolgerungen"
+  ],
+  "preference_mismatch_signals": [
+    "möchte starke direkte Spielerinteraktion",
+    "mag keine zahlenbasierten Logikrätsel",
+    "möchte viel Kommunikation am Tisch",
+    "sucht emergente Geschichten",
+    "mag kein systematisches Notieren",
+    "möchte Fehler leicht korrigieren können"
+  ],
+  "comparison_keywords": [
+    "deduction",
+    "logic_puzzle",
+    "code_breaking",
+    "parallel_play",
+    "low_interaction",
+    "racing",
+    "deterministic",
+    "high_agency",
+    "information_efficiency",
+    "low_luck",
+    "low_downtime",
+    "analytical",
+    "punch_cards"
+  ],
+  "short_profile": {
+    "elevator_description": "Man versucht, einen geheimen dreistelligen Zahlencode zu bestimmen, indem man eigene Vermutungen mit mehreren analogen Prüfern testet. Jeder Prüfer beantwortet genau eine logische Teilfrage, sodass man aus wenigen Ja-Nein-Auskünften möglichst viele Schlüsse ziehen muss. Das Spiel fühlt sich wie ein konzentriertes, elegantes Logikrätsel mit Wettrenncharakter an.",
+    "core_hook": "Übereinandergelegte Lochkarten bilden einen rein analogen Computer, der komplexe Codevermutungen zuverlässig mit Ja oder Nein beantwortet.",
+    "player_mindset": "Welche Vermutung trennt die noch möglichen Codes am effizientesten, und was kann ich aus den Antworten aller Prüfer gemeinsam ableiten?"
+  },
+  "compact_summary": "Turing Machine ist ein weitgehend paralleles Deduktionsrennen um einen geheimen dreistelligen Code. Spieler bilden Vermutungen und lassen sie von analogen Lochkarten-Prüfern mit Ja oder Nein bewerten. Entscheidend ist nicht bloß, plausible Codes auszuprobieren, sondern Vermutungen zu konstruieren, die bei mehreren Prüfern möglichst viele Hypothesen trennen. Das feste Rätsel ist deterministisch; Zufall beeinflusst die Lösung praktisch nicht, während Logik, Notation und Informationsökonomie den Erfolg bestimmen. Interaktion bleibt gering und besteht vor allem aus dem Druck, vor den anderen zu lösen. Das Spiel wirkt konzentriert, methodisch und abstrakt, bietet starke Aha-Momente und wenig Downtime. Es passt besonders zu Menschen, die formale Logik, hohe Kontrolle und eigenständiges Knobeln mögen, weniger zu Gruppen, die direkte Konflikte, Gespräche oder Geschichten suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Freude an formaler Logik, Ausschlussverfahren und eindeutig lösbaren Rätseln haben",
+      "gerne Tests entwerfen, die mit möglichst wenigen Fragen viel Information erzeugen",
+      "ein kontrolliertes Spiel ohne nennenswerten Zufall bevorzugen",
+      "konzentriertes paralleles Denken mit geringem Gesprächsbedarf mögen",
+      "aus einem Wettlauf zusätzlichen Druck ziehen, ohne direkte Angriffe zu benötigen",
+      "Aha-Momente und elegante Schlussketten wichtiger finden als Geschichte oder Rollenverkörperung"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Einfluss auf fremde Pläne erwarten",
+      "während einer Partie viel verhandeln, erzählen oder gemeinsam lachen möchten",
+      "abstrakte Zahlenlogik und systematisches Notieren anstrengend finden",
+      "kleine Denkfehler nicht über längere Schlussketten hinweg nachverfolgen möchten",
+      "ein atmosphärisches Thema oder emergente Geschichten suchen",
+      "bei offenen Optimierungsfragen leicht lange nach der perfekten Informationsabfrage suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend unabhängige Parallelrätsel",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer von einem kompetitiven Spiel direkte Wechselwirkungen, Blockaden oder lebhafte Tischgespräche erwartet, erhält hauptsächlich ein Rennen zwischen getrennten Denkprozessen."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Suche nach dem theoretisch besten Test",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die vielen Kombinationen aus Vermutung und Prüferwahl können dazu verleiten, den Informationswert jeder Option lange im Kopf durchzurechnen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fortpflanzung kleiner Logik- und Notationsfehler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine falsch übertragene Antwort oder vorschnelle Annahme kann mehrere spätere Schlüsse entwerten, ohne dass die Fehlerquelle sofort sichtbar wird."
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Reines Logikrätsel statt breiter Spielhandlung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Das Erlebnis konzentriert sich fast vollständig auf formale Deduktion und bietet kaum soziale, narrative oder kreative Ausweichmöglichkeiten."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Prüf- und Auswertungszyklus",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Obwohl die Rätsel wechseln, bleibt die Tätigkeit aus Vermuten, Prüfen und Notieren strukturell ähnlich."
+    }
+  ]
+}

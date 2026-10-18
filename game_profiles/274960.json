@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Punktesalat",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man sammelt offen ausliegende Gemüsekarten und kombiniert sie mit persönlichen Wertungsbedingungen. Da jede Karte entweder Gemüse oder eine Wertungsregel darstellt und umgedreht werden kann, wägt man laufend zwischen sofort passenden Symbolen und neuen Punktewegen ab. Das Spiel fühlt sich flott, zugänglich und opportunistisch an, bietet aber genug Konkurrenz um Karten, um die Auslage der anderen im Blick zu behalten.",
+    "core_hook": "Dieselben Karten sind auf einer Seite Gemüse und auf der anderen eine Wertungsregel, sodass man während der Partie zugleich sein Wertungssystem und das dafür benötigte Kartenset zusammenstellt.",
+    "player_mindset": "Welche offen ausliegenden Karten verbessern mehrere meiner Wertungen zugleich, welche sollte ich den anderen nicht überlassen, und wann ist eine Wertung wertvoller als zwei Gemüsekarten?",
+    "one_paragraph_summary": "Punktesalat ist ein kompaktes Drafting- und Set-Collection-Spiel, in dem die Ziele nicht vorgegeben sind, sondern während der Partie mitgesammelt werden. Die Entscheidungen beruhen vor allem auf Synergien: Eine Gemüsesorte kann mehrere Wertungskarten gleichzeitig bedienen, während manche Bedingungen einander widersprechen oder Minuspunkte erzeugen. Die offene Auslage macht den Verlauf gut lesbar, doch wechselnde Karten und gegnerische Entnahmen verlangen taktische Anpassung. Direkte Angriffe fehlen; Interaktion entsteht durch Konkurrenz um dieselben Karten, gelegentliches Wegnehmen und das Beobachten fremder Wertungen. Das Ergebnis ist ein schnelles Optimierungsspiel mit hoher Zugänglichkeit, überschaubarer Kontrolle und variablen kleinen Kombinationsaufgaben."
+  },
+  "core_experience": {
+    "what_you_do": "In jedem Zug nimmt man entweder eine Wertungskarte oder zwei offen verfügbare Gemüsekarten. Wertungskarten definieren, welche Sorten, Mehrheiten, Mengenverhältnisse oder Kombinationen am Ende Punkte beziehungsweise Abzüge bringen. Einmal pro Zug darf man zudem eine eigene Wertungskarte dauerhaft auf ihre Gemüseseite drehen. Dadurch baut man schrittweise ein persönliches Geflecht aus Wertungsbedingungen auf und sammelt die Karten, die möglichst viele dieser Bedingungen gleichzeitig erfüllen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Überlappende Wertungen optimieren",
+        "explanation": "Der grösste Reiz liegt darin, Gemüsekarten zu finden, die mehrere eigene Wertungsbedingungen gleichzeitig bedienen und dadurch überproportional wertvoll werden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Aus der wechselnden Auslage improvisieren",
+        "explanation": "Da andere Spieler Karten entfernen und neue Karten nachrücken, muss man seine Prioritäten häufig an das aktuell verfügbare Angebot anpassen."
+      },
+      {
+        "type": "drafting_competition",
+        "label": "Offene Kartenkonkurrenz",
+        "explanation": "Die Wertungen aller sind sichtbar, sodass man erkennen kann, welche Karten besonders begehrt sind, und zwischen Eigennutzen und Wegnehmen abwägt."
+      },
+      {
+        "type": "combo_building",
+        "label": "Kleine Wertungskombinationen aufbauen",
+        "explanation": "Interessante Momente entstehen, wenn mehrere zunächst unabhängige Wertungskarten zu einem effizienten gemeinsamen Sammelplan zusammenfinden."
+      }
+    ],
+    "distinctive_traits": [
+      "Jede Karte kann entweder als Wertungsbedingung oder als Gemüse dienen, wodurch Ziele und Ressourcen aus demselben Kartenbestand stammen.",
+      "Die persönliche Punkteformel entsteht erst während der Partie und kann sich von Zug zu Zug in eine neue Richtung entwickeln.",
+      "Wertungskarten lassen sich dauerhaft in Gemüse umwandeln, wenn eine Bedingung unpraktisch wird oder ein Symbol dringender gebraucht wird.",
+      "Die offene Information erlaubt gezieltes Beobachten und Wegnehmen, ohne das Spiel in direkte Konfrontation zu verwandeln.",
+      "Viele Wertungen überschneiden sich, sodass der Wert einer Karte stark vom eigenen, zunehmend individuellen Kartengeflecht abhängt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 4,
+    "confrontation": 2,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 3,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle Wertungen und gesammelten Gemüse sind sichtbar, und die Spieler greifen auf dieselbe Auslage zu. Dadurch beeinflussen fremde Bedürfnisse die Dringlichkeit eigener Entnahmen; die Interaktion bleibt jedoch indirekt und besteht überwiegend aus Konkurrenz statt Angriffen.",
+    "tension": "Leichter Druck entsteht, wenn eine besonders passende Karte offenliegt und wahrscheinlich vor dem nächsten eigenen Zug verschwindet. Die kurzen Züge und begrenzten Konsequenzen halten die Spannung eher moderat.",
+    "confrontation": "Man kann anderen begehrte Karten wegnehmen, zerstört aber keine Auslage und greift keine bereits gesammelten Karten an. Gezieltes Verhindern ist möglich, meist jedoch weniger effizient als die Verbesserung des eigenen Sets.",
+    "planning_vs_reacting": "Frühe Wertungskarten geben eine Richtung vor, doch langfristige Pläne bleiben wegen der wechselnden Auslage unsicher. Erfolgreiches Spiel verlangt vor allem, neue Synergien zu erkennen und auf verfügbare Karten umzuschwenken.",
+    "uncertainty_and_luck": "Die Kartenreihenfolge bestimmt, welche Wertungen und Gemüse wann verfügbar werden. Da die Auslage offen ist und stets mehrere Optionen bietet, kann man den Zufall meist taktisch verarbeiten, aber nicht vollständig kontrollieren.",
+    "communication": "Verbale Kommunikation ist spielmechanisch kaum erforderlich. Hinweise auf begehrte Karten, lockere Kommentare und gelegentliche Schadenfreude können auftreten, tragen aber nicht die Partie.",
+    "downtime_and_parallel_play": "Züge bestehen aus einer kleinen Auswahl und sind meist kurz. Man kann während fremder Züge die eigenen Wertungen prüfen, gegnerische Bedürfnisse beobachten und mögliche Entnahmen vorbereiten, muss den Plan nach Veränderungen aber gegebenenfalls aktualisieren.",
+    "humor": "Der spielerische Titel und manche ungewöhnlichen Punktebedingungen können ein Schmunzeln erzeugen. Humor ist weder mechanischer Kern noch verlässlich präsent.",
+    "emotional_intensity": "Die Partie erzeugt eher kleine Momente von Zufriedenheit, Bedauern und freundlicher Rivalität als starke emotionale Ausschläge. Besonders befriedigend sind Karten, die mehrere Wertungen zugleich erfüllen.",
+    "theme": "Das Gemüse sorgt für klare, leicht erkennbare Kategorien, doch Sammeln und Wertungsformeln bilden keine ausgeprägte thematische Handlung ab. Das Thema ist überwiegend funktionale und freundliche Kulisse.",
+    "player_agency": "Die offene Auswahl und die Möglichkeit, unpassende Wertungskarten umzudrehen, geben regelmässig sinnvolle Alternativen. Die Kartenreihenfolge begrenzt die Auswahl, Entscheidungen bestimmen aber deutlich, wie effizient das eigene Wertungsnetz wird.",
+    "mistakes_and_recovery": "Unpassende Wertungen oder übersehene Synergien kosten Punkte, führen aber selten früh zu einem uneinholbaren Rückstand. Das Umdrehen einer Wertung und neu auftauchende Karten ermöglichen Kurskorrekturen, ohne frühere Entscheidungen völlig folgenlos zu machen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "drafting_competition",
+      "racing"
+    ],
+    "description": "Die Spieler konkurrieren um eine gemeinsame offene Auslage. Weil persönliche Wertungen sichtbar sind, lässt sich abschätzen, welche Gemüse oder Punktebedingungen für andere besonders wertvoll sind. Das erzeugt Timingdruck und gelegentlich defensives Drafting, doch meist ist die beste Entnahme diejenige, die das eigene Punktesystem verbessert.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "opportunism",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug stellt eine kompakte Wahl zwischen einer neuen Wertungsbedingung und zwei Gemüsekarten dar. Dabei vergleicht man unmittelbaren Punktwert, künftiges Synergiepotenzial, Verfügbarkeit und die Bedürfnisse der Konkurrenz. Die Regeln sind einfach, aber die wechselnden relativen Kartenwerte verhindern eine rein automatische Auswahl.",
+    "interesting_dilemmas": "Eine attraktive Wertung kann den eigenen Plan erweitern, kostet aber den Zugriff auf zwei Gemüse. Umgekehrt können zwei sofort nützliche Karten eine seltene Wertungsbedingung entgehen lassen. Zusätzlich stellt sich die Frage, ob man eine starke Karte selbst nimmt, eine gegnerische Schlüsselkarte entfernt oder eine inzwischen hinderliche Wertung in Gemüse umwandelt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Einzelne ineffiziente Entnahmen sind meist verkraftbar, doch widersprüchliche Wertungen oder das wiederholte Sammeln nur einfach punktender Karten summieren sich. Wer die offen sichtbaren Bedürfnisse der Konkurrenz ignoriert, verliert zudem häufiger besonders wertvolle Gelegenheiten.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die aktuelle Auslage ist vollständig sichtbar, aber nach Entnahmen werden Karten aus verdeckten Stapeln nachgelegt. Man kennt daher die unmittelbaren Optionen, nicht jedoch das künftige Angebot oder die Entscheidungen der anderen. Unsicherheit betrifft vor allem die Verfügbarkeit passender Karten, nicht verdeckte Tricks oder plötzliche Ereignisse.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Das Sammeln verschiedener Gemüsesorten für einen persönlichen Punktesalat.",
+    "integration_level": "decorative",
+    "description": "Gemüsesorten dienen als anschauliche Symbole für Sets, Mehrheiten und Mengenverhältnisse. Die doppelseitigen Karten sind mechanisch elegant, erzählen aber keine glaubhafte Handlung rund um Anbau, Handel oder Zubereitung. Das Thema erleichtert Erkennung und Zugang, bleibt jedoch austauschbar.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man prüft, welche offenen Karten nach den Entnahmen übrig bleiben, berechnet deren Nutzen für die eigenen Wertungen und beobachtet, welche Sorten die anderen sammeln. Da sich die Auslage laufend verändert, ist Vorausplanung sinnvoll, aber nicht immer bis zum eigenen Zug stabil.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "regret",
+      "rivalry",
+      "frustration",
+      "delight"
+    ],
+    "description": "Das häufigste positive Gefühl ist die Befriedigung, eine Karte zu nehmen, die gleich mehrere Wertungen verbessert. Kleine Ärgernisse entstehen, wenn eine passende Karte unmittelbar vor dem eigenen Zug verschwindet oder eine früh gewählte Wertung kaum Unterstützung erhält. Die Emotionen bleiben meist leicht und kurzlebig."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "table_talk",
+      "schadenfreude"
+    ],
+    "description": "Der Gemüsebezug und Kommentare über besonders einseitige Sammlungen können für lockere Komik sorgen. Das System selbst produziert jedoch selten absurde oder erzählerisch komische Situationen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt entsteht ausschliesslich über die gemeinsame Kartenauslage. Man kann eine Karte nehmen, die ein anderer dringend benötigt, doch es gibt keine Angriffe, kein Stehlen aus fertigen Sammlungen und keine Zerstörung. Defensives Drafting ist am stärksten, wenn eine gegnerische Schlüsselkarte zugleich einen brauchbaren Eigennutzen bietet.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, klaren Zügen mit raschem Wechsel. Anfangs werden Richtungen durch erste Wertungen gesetzt; danach verdichten sich die Entscheidungen, weil jede neue Karte gegen mehrere eigene Bedingungen geprüft wird. Trotz wachsender Rechenarbeit bleibt der Ablauf meist flüssig.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Auswahl ist begrenzt und Entnahmen werden schnell abgewickelt. Während fremder Züge kann man sinnvoll rechnen und beobachten; nur bei Spielern, die jede Wertung und gegnerische Konsequenz vollständig vergleichen, entstehen merkliche Pausen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Zugregeln sind unmittelbar verständlich. Erfahrung zeigt sich weniger in Regelkenntnis als darin, Wertungsüberschneidungen schnell zu erkennen, flexible Ziele zu wählen und den relativen Wert offener Karten korrekt einzuschätzen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Wertungskarten und Gemüsesorten legen lose Schwerpunkte fest, ohne einen endgültigen Plan zu erzwingen. Frühe Entscheidungen sind richtungsweisend, aber noch gut korrigierbar.",
+    "midgame": "Die persönliche Punkteformel wird dichter, und Karten erhalten durch Mehrfachsynergien sehr unterschiedliche Werte. Konkurrenz um bestimmte Sorten wird sichtbarer, während neue Wertungen alternative Wege eröffnen.",
+    "endgame": "Mit schrumpfenden Stapeln wird genauer gerechnet, welche Entnahme den grössten letzten Punktezuwachs bringt. Das Ende ist absehbar und führt zu einem abschliessenden Optimierungsrennen, bleibt aber eher rechnerisch als dramatisch.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die zahlreichen unterschiedlichen Wertungsbedingungen und ihre wechselnden Kombinationen erzeugen immer neue kleine Optimierungsaufgaben. Die Grundstruktur bleibt konstant, doch verfügbare Synergien, begehrte Sorten und persönliche Sammelrichtungen unterscheiden sich deutlich. Gruppen, die stärker defensiv draften, erhöhen die Interaktion; eigennützig spielende Gruppen erleben es solitärer."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Interaktion beschränkt sich weitgehend auf die gemeinsame Auslage",
+      "why_it_may_bother_some_players": "Wer direkte Eingriffe, Verhandlungen oder starke Positionskämpfe erwartet, kann das Beobachten und Wegnehmen offener Karten als zu indirekt empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Passende Karten erscheinen nicht verlässlich",
+      "why_it_may_bother_some_players": "Eine früh gewählte Wertung kann schwächer ausfallen, wenn die benötigten Gemüsesorten ungünstig nachrücken oder vor dem eigenen Zug genommen werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl überlappender Wertungen",
+      "why_it_may_bother_some_players": "Gegen Ende kann der Vergleich aller Karten mit mehreren Punktebedingungen und gegnerischen Bedürfnissen einfache Züge unnötig verlängern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Gemüse als funktionale Symbolik statt erlebtes Thema",
+      "why_it_may_bother_some_players": "Wer eine thematische Handlung oder ein ausgeprägtes Rollengefühl sucht, findet hauptsächlich abstrakte Set- und Wertungsoptimierung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Zwischenstände sind nur mit wiederholtem Nachrechnen klar",
+      "why_it_may_bother_some_players": "Mehrere unterschiedliche Wertungsformeln machen es mühsam, die genaue Rangfolge während der Partie zu erfassen, obwohl alle Informationen offenliegen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einer kleinen offenen Auswahl den jeweils effizientesten Zug finden",
+      "Freude an überlappenden Set-Collection- und Wertungskombinationen haben",
+      "taktische Anpassung gegenüber langfristig festgelegten Strategien bevorzugen",
+      "leichte indirekte Konkurrenz mögen, ohne angegriffen oder aus dem Spiel geworfen zu werden",
+      "offene Informationen und kurze, zügige Züge schätzen",
+      "variable Optimierungsaufgaben mit wenigen Regeln mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark thematische Handlung oder ein ausgeprägtes Rollengefühl suchen",
+      "direkte Konfrontation, Verhandlungen oder intensive soziale Dynamik erwarten",
+      "ihren langfristigen Plan unabhängig vom zufälligen Kartenangebot verfolgen möchten",
+      "laufendes Vergleichen mehrerer Wertungsformeln anstrengend finden",
+      "bei offenen Drafting-Spielen deutlich mehr Kontrolle über das künftige Angebot wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "opportunistic",
+      "optimization_heavy",
+      "reactive",
+      "controlled",
+      "low_downtime",
+      "high_agency",
+      "highly_variable",
+      "race_like",
+      "abstract"
+    ],
+    "similar_experience_tags": [
+      "open_market_set_collection",
+      "tactical_card_drafting",
+      "variable_scoring_optimization",
+      "light_indirect_competition",
+      "combo_scoring_puzzle"
+    ],
+    "primary_experience_family": "Taktisches Drafting- und Set-Collection-Spiel mit variablen persönlichen Wertungen",
+    "secondary_experience_families": [
+      "Offene Marktoptimierung",
+      "Leichtes Kombinationsspiel",
+      "Indirektes Kartenrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Punktesalat ist ein zugängliches, überwiegend taktisches Drafting- und Set-Collection-Spiel. Man nimmt entweder eine Wertungskarte oder zwei Gemüsekarten aus einer offenen gemeinsamen Auslage und versucht, Karten zu sammeln, die mehrere persönliche Wertungen zugleich erfüllen. Weil jede Karte auf der Rückseite ein Gemüse zeigt, können unpraktische Wertungen dauerhaft in Ressourcen umgewandelt werden. Die Interaktion ist mittelstark und indirekt: Alle Bedürfnisse sind sichtbar, Karten können vor anderen genommen werden, direkte Angriffe fehlen jedoch. Das wechselnde Angebot verlangt mehr Anpassung als langfristige Planung; Zufall beeinflusst die verfügbaren Möglichkeiten, während die offene Auswahl ein gutes Kontrollgefühl erhält. Die Partie wirkt flott, analytisch und leicht kompetitiv. Sie passt besonders zu Spielern, die variable Punkteformeln, kompakte Optimierungsentscheidungen und geringe Downtime mögen, aber keine starke thematische Einbettung oder intensive Konfrontation benötigen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag Set Collection mit variablen Wertungen",
+      "mag offene Kartenauslagen",
+      "mag kompakte Optimierungsentscheidungen",
+      "mag indirekte Konkurrenz",
+      "mag geringe Downtime",
+      "mag leicht zugängliche Kombinationsspiele"
+    ],
+    "preference_mismatch_signals": [
+      "sucht starke thematische Immersion",
+      "mag keine zufällig wechselnden Kartenangebote",
+      "möchte direkte Konfrontation",
+      "möchte intensive Kommunikation oder Verhandlung",
+      "mag keine laufenden Punktevergleiche"
+    ],
+    "comparison_keywords": [
+      "card_drafting",
+      "set_collection",
+      "variable_scoring",
+      "open_market",
+      "tactical",
+      "optimization",
+      "indirect_competition",
+      "combo_scoring",
+      "low_downtime",
+      "high_agency",
+      "reactive",
+      "lightweight"
+    ],
+    "embedding_text": "Punktesalat ist ein taktisches Karten-Drafting- und Set-Collection-Spiel, in dem die Spieler ihre persönlichen Wertungsregeln erst während der Partie zusammenstellen. Pro Zug nimmt man entweder eine offen ausliegende Wertungskarte oder zwei Gemüsekarten. Der zentrale Reiz besteht darin, Gemüse zu sammeln, das mehrere eigene Bedingungen gleichzeitig erfüllt, und dadurch kleine, effiziente Wertungskombinationen aufzubauen. Jede Karte besitzt eine Wertungs- und eine Gemüseseite; eine eigene Wertung kann dauerhaft umgedreht werden, wenn sie nicht mehr zum Plan passt oder das Gemüse nützlicher ist. Die gemeinsame offene Auslage erzeugt indirekte Interaktion: Man erkennt die Bedürfnisse der anderen, konkurriert um Schlüsselgemüse und kann gelegentlich defensiv draften, ohne bereits gesammelte Karten anzugreifen. Planung ist möglich, bleibt aber kurzfristig, weil gegnerische Entnahmen und zufällig nachrückende Karten das Angebot verändern. Die offene Information und mehrere Wahlmöglichkeiten vermitteln dennoch ein hohes Mass an Kontrolle. Züge sind kurz, Downtime ist gering, und während fremder Züge kann man Synergien berechnen und die Konkurrenz beobachten. Typische Gefühle sind Befriedigung über Mehrfachwertungen, leichte Rivalität und Bedauern über knapp verlorene Karten. Das Gemüsethema erleichtert die Orientierung, bleibt aber dekorativ und erzeugt weder Rollen noch Geschichten. Reibung kann durch ungünstiges Nachziehen, zunehmende Rechnerei und die eher indirekte Interaktion entstehen. Das Spiel passt zu Vorlieben für zugängliche Optimierung, variable Punkteziele, taktische Anpassung und kompakte Drafting-Entscheidungen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktion variiert danach, wie häufig eine Gruppe defensiv draftet statt ausschliesslich den eigenen Punktwert zu maximieren.",
+      "Analyseparalyse und Downtime hängen merklich davon ab, wie gründlich Spieler alle überlappenden Wertungen nachrechnen."
+    ]
+  }
+}

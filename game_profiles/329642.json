@@ -1,0 +1,355 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Frantic: Pandora's Box",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Frantic um weitere Karten und Module, die das ohnehin konfrontative Ablegespiel noch unberechenbarer machen. Man versucht weiterhin, die eigene Hand loszuwerden, während Sonderkarten, Ereignisse und gezielte Störungen Pläne abrupt durchkreuzen. Das Ergebnis ist ein lautes, schadenfrohes und bewusst chaotisches Erlebnis, dessen Reiz stärker in überraschenden Wendungen als in verlässlicher Kontrolle liegt.",
+    "core_hook": "Die Erweiterung öffnet zusätzliche Quellen für eskalierende Karteneffekte und macht aus einem bereits boshaften Ablegespiel eine noch variablere Kette aus Gegenaktionen, Rückschlägen und Schadenfreude.",
+    "player_mindset": "Welche Karte werde ich jetzt los, welche Gemeinheit halte ich für den richtigen Moment zurück, und wie kann ich verhindern, dass mich die nächste Effektkette selbst trifft?",
+    "one_paragraph_summary": "Pandora's Box ist kein eigenständiges Spiel, sondern erweitert das Grundspiel Frantic um zusätzliche Abwechslung und weitere disruptive Effekte. Der Kern bleibt ein leicht zugängliches Handmanagement- und Ablegespiel, in dem die Mitspielenden durch Angriffe, Richtungswechsel, erzwungene Kartenaufnahmen und andere Überraschungen erheblichen Einfluss aufeinander nehmen. Langfristige Planung ist nur begrenzt möglich; wichtiger sind Timing, kurzfristige Anpassung und die Bereitschaft, Kontrollverlust als Teil des Vergnügens zu akzeptieren. Die Erweiterung passt vor allem zu Gruppen, die direkte Sticheleien, laute Reaktionen und wechselhafte Partien mögen."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt passende Karten aus, nutzt Sonderkarten gegen andere und versucht, die eigene Hand vor den Mitspielenden zu leeren. Die Erweiterungsinhalte werden in das Grundspiel integriert und erhöhen die Zahl möglicher Effekte, Kombinationen und unerwarteter Wendungen.",
+    "central_appeal": [
+      {
+        "type": "interaction",
+        "label": "Ständige gegenseitige Störung",
+        "explanation": "Viele Karten verändern unmittelbar die Lage anderer Personen, sodass kaum jemand seinen Plan unbehelligt verfolgen kann."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation im Kartenchaos",
+        "explanation": "Handkarten, Zugreihenfolge und Ziele können sich schnell ändern; erfolgreiches Spiel verlangt vor allem kurzfristige Reaktionen."
+      },
+      {
+        "type": "timing",
+        "label": "Gemeinheiten im richtigen Moment",
+        "explanation": "Starke Effekte sind besonders wertvoll, wenn sie einen fast fertigen Gegner zurückwerfen oder eine gefährliche Situation abwenden."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Unvorhersehbare Effektketten",
+        "explanation": "Das Zusammenspiel der zusätzlichen Karten erzeugt wechselhafte Situationen, die häufig wichtiger und erinnerungswürdiger sind als eine langfristige Strategie."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verstärkt gezielt den chaotischen und konfrontativen Charakter des Grundspiels, statt ihn strategisch zu glätten.",
+      "Neue Inhalte lassen sich in ein vertrautes Ablegespiel integrieren und erhöhen vor allem die Vielfalt möglicher Überraschungen.",
+      "Der Unterhaltungswert entsteht häufig aus drastischen Rückschlägen, Gegenaktionen und den Reaktionen der Gruppe.",
+      "Ein sicher geglaubter Vorsprung kann durch einzelne Effekte oder Effektfolgen rasch verschwinden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 5,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 8,
+    "emotional_intensity": 8,
+    "thematic_integration": 2,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 8
+  },
+  "experience_profile_explanations": {
+    "interaction": "Gezielte Sonderkarten, erzwungene Kartenaufnahmen und Veränderungen der Zuglage sorgen dafür, dass die Mitspielenden den eigenen Fortschritt fortlaufend beeinflussen.",
+    "tension": "Wer nur noch wenige Karten hält, wird zum sichtbaren Ziel. Gleichzeitig bleibt unsicher, ob ein Vorsprung bis zum nächsten eigenen Zug Bestand hat.",
+    "confrontation": "Die Erweiterung lebt von offen gegen andere gerichteten Effekten. Angriffe sind keine Randerscheinung, sondern ein wesentlicher Teil der Tischdynamik.",
+    "planning_vs_reacting": "Man kann Karten für günstige Momente zurückhalten und die eigene Handfolge etwas vorbereiten, doch neue Karten und disruptive Effekte erzwingen häufig eine sofortige Neuorientierung.",
+    "uncertainty_and_luck": "Kartenziehen, unbekannte gegnerische Hände und wechselhafte Effekte haben großen Einfluss. Geschick zeigt sich eher im Umgang mit der Unsicherheit als in ihrer vollständigen Kontrolle.",
+    "communication": "Regelnotwendige Kommunikation ist begrenzt, doch Angriffe, Drohungen, Beschwerden und Schadenfreude erzeugen typischerweise viel Tischgespräch.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und gegnerische Aktionen sind relevant, weil sie die eigene Hand oder Zugchance verändern können. Umfangreiche parallele Planung ist wegen der instabilen Lage kaum sinnvoll.",
+    "humor": "Komik entsteht vor allem aus überzogenen Rückschlägen, unerwarteten Effektfolgen und den sozialen Reaktionen darauf. Sie funktioniert am besten, wenn die Gruppe spielerische Boshaftigkeit nicht persönlich nimmt.",
+    "emotional_intensity": "Knappes Entkommen, plötzliche Rückschläge und gezielte Angriffe erzeugen starke Ausschläge zwischen Triumph, Frust und Schadenfreude.",
+    "theme": "Der Pandora-Bezug rahmt das Freisetzen zusätzlicher Unruhe und Überraschungen passend ein, bleibt mechanisch aber überwiegend eine humorvolle Kulisse für Karteneffekte.",
+    "player_agency": "Die Wahl des Zeitpunkts und des Ziels einer Karte ist bedeutsam, doch Kartenglück und fremde Eingriffe begrenzen die Kontrolle über den Gesamtverlauf deutlich.",
+    "mistakes_and_recovery": "Ungünstiges Timing kann schmerzen, ist aber selten allein entscheidend. Die hohe Varianz ermöglicht sowohl unerwartete Rückschläge als auch schnelle Aufholbewegungen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "racing",
+      "take_that",
+      "indirect_competition"
+    ],
+    "description": "Alle verfolgen das gleiche unmittelbare Ziel, ihre Karten zuerst loszuwerden, können den Fortschritt anderer aber gezielt sabotieren. Besonders Personen mit kleiner Hand ziehen Angriffe auf sich. Dadurch wechseln Ziele und kurzfristige Rivalitäten häufig, ohne dass formelle Verhandlungen nötig wären.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "timing",
+      "hand_management",
+      "opportunism",
+      "threat_assessment",
+      "risk_management"
+    ],
+    "description": "Die Entscheidungen sind meist unmittelbar: Welche Karte passt, welcher Effekt ist jetzt am wertvollsten, wen sollte man treffen und welche starke Karte lohnt sich für später aufzuheben? Die wechselhafte Lage begrenzt tiefe Vorausplanung.",
+    "interesting_dilemmas": "Starke Angriffskarten können einen führenden Gegner sofort bremsen, fehlen dann aber möglicherweise in einer noch gefährlicheren Situation. Auch das schnelle Leeren der Hand kann einen sichtbar zum gemeinsamen Ziel machen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schlechtes Timing oder ein unklug gewähltes Ziel kann den eigenen Vorteil verschenken. Wegen der hohen Varianz werden Fehler jedoch teilweise von späteren Kartenereignissen überlagert.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "random_events",
+      "player_order"
+    ],
+    "description": "Die eigene Kartenhand bietet nur einen kurzfristigen Handlungsspielraum. Unbekannte gegnerische Karten, neue Ziehergebnisse und disruptive Effekte machen den weiteren Verlauf schwer vorhersehbar.",
+    "luck_function": [
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "low",
+    "predictability": "very_low"
+  },
+  "theme": {
+    "theme": "Das Öffnen von Pandoras Büchse setzt zusätzliche Unruhe, Überraschungen und spielerische Katastrophen frei.",
+    "integration_level": "decorative",
+    "description": "Der Titel passt zur Idee, weitere chaotische Effekte in das Grundspiel zu entlassen. Die konkreten Entscheidungen bleiben jedoch abstraktes Ausspielen und Manipulieren von Karten, ohne ausgeprägtes Rollen- oder Weltgefühl.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "chaotic",
+      "humorous",
+      "confrontational",
+      "energetic",
+      "competitive",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wer kurz vor dem Ausgehen steht, reagiert auf Angriffe und prüft, ob fremde Effekte die eigene Hand oder den nächsten Zug verändern. Häufig kommentiert die Gruppe Rückschläge und überraschende Wendungen unmittelbar.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "surprise",
+      "schadenfreude",
+      "frustration",
+      "excitement"
+    ],
+    "secondary": [
+      "tension",
+      "triumph",
+      "relief",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Das Spiel erzeugt schnelle emotionale Wechsel. Ein gelungener Angriff kann sofortige Genugtuung auslösen, während ein sicher geglaubter Sieg durch eine einzige Wendung in Frust oder Gelächter umschlagen kann."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Der Humor beruht weniger auf erzählten Witzen als auf überzogenen Karteneffekten, schlechtem Timing und der Schadenfreude über spektakuläre Rückschläge. In empfindlichen oder sehr ernsten Gruppen kann dieselbe Dynamik statt komisch eher frustrierend wirken.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "take_that",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch gezielte negative Effekte und das gemeinsame Interesse, führende Personen am Ausgehen zu hindern. Die Angriffe sind kurzfristig und spielerisch, können sich aber wiederholt gegen dieselbe Person richten.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "very_high"
+  },
+  "flow": {
+    "description": "Das Grundtempo ist zügig und zugänglich, wird aber bewusst durch Sonderwirkungen und Effektauflösungen aufgebrochen. Die Erweiterung erhöht eher die Ereignisdichte als die strategische Schwere.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Einzelne Züge sind gewöhnlich kurz. Zudem bleibt man aufmerksam, weil Angriffe, Zugrichtungsänderungen und andere Effekte die eigene Situation vor dem nächsten Zug verändern können.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidungen bleiben leicht verständlich; Erfahrung verbessert vor allem Timing, Kartenkenntnis und die Einschätzung, wann ein Gegner gefährlich wird. Die zusätzlichen Effekte erhöhen den Erklärungs- und Nachschlagebedarf etwas.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn steht das Sortieren und erste Reduzieren der Hand im Vordergrund; starke Effekte werden häufig noch zurückgehalten.",
+    "midgame": "Mit sinkenden Handgrößen werden Ziele klarer, Angriffe bewusster gesetzt und Effektketten prägen den wechselhaften Verlauf.",
+    "endgame": "Sobald jemand nur noch wenige Karten besitzt, steigt der Druck deutlich. Die Gruppe versucht, das Ausgehen zu verhindern, wodurch das Ende entweder dramatisch kippt oder plötzlich eintritt.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die zusätzlichen Karten und ihre wechselnden Kombinationen erhöhen die Vielfalt der Situationen. Die grundlegende Strategie bleibt relativ konstant, doch Kartenreihenfolge, Zielwahl und die Bereitschaft der Gruppe zu spielerischen Angriffen verändern den Verlauf stark."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Hoher Einfluss der gezogenen Karten",
+      "why_it_may_bother_some_players": "Gute Entscheidungen können durch ungünstige Karten oder überraschende Effekte überlagert werden, sodass sich Ergebnisse nicht vollständig verdient anfühlen müssen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte negative Effekte",
+      "why_it_may_bother_some_players": "Wer direkte Angriffe persönlich nimmt oder ungern Fortschritt verliert, kann die zentrale Schadenfreude als unangenehm erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Fokus auf Personen mit wenigen Handkarten",
+      "why_it_may_bother_some_players": "Ein sichtbarer Vorsprung macht eine Person zum naheliegenden Ziel und kann zu wiederholten Angriffen führen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte langfristige Planbarkeit",
+      "why_it_may_bother_some_players": "Die Lage kann sich zwischen zwei eigenen Zügen so stark ändern, dass vorbereitete Pläne kaum noch relevant sind.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Humor setzt eine passende Konfliktkultur voraus",
+      "why_it_may_bother_some_players": "Die Partie funktioniert am besten, wenn alle über Rückschläge lachen können und gezielte Gemeinheiten als Teil des Spiels akzeptieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche Karteneffekte",
+      "why_it_may_bother_some_players": "Die Erweiterung erhöht die Zahl besonderer Wirkungen und kann dadurch mehr Rückfragen oder Nachschlagen verursachen als das Grundspiel allein.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte, spielerisch gemeine Karteninteraktion mögen",
+      "über eigene Rückschläge ebenso lachen können wie über die der anderen",
+      "taktische Improvisation einer langfristig kontrollierbaren Strategie vorziehen",
+      "starke Wendungen und unsichere Führungen unterhaltsam finden",
+      "ein vertrautes Ablegespiel mit mehr Effekten und Abwechslung erweitern möchten",
+      "lebhaftes Tischgespräch und Schadenfreude als Teil des Erlebnisses schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "gezielte Angriffe oder wiederholtes Zurückwerfen frustrierend finden",
+      "starken Kartenzufall als unfair empfinden",
+      "vor allem strategische Tiefe und verlässliche Kontrolle suchen",
+      "eine ruhige, konfliktarme Tischatmosphäre bevorzugen",
+      "das Grundspiel Frantic nicht besitzen oder dessen Kerngefühl nicht mögen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "chaotic",
+      "funny",
+      "swingy",
+      "reactive",
+      "group_dependent",
+      "low_downtime",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "chaotic_take_that",
+      "interactive_shedding_game",
+      "tactical_card_race",
+      "swingy_party_card_game",
+      "schadenfreude_driven_conflict"
+    ],
+    "primary_experience_family": "Konfrontatives und chaotisches Ablegekartenspiel",
+    "secondary_experience_families": [
+      "Take-that-Kartenspiel",
+      "Taktisches Handmanagement",
+      "Schadenfreude-orientiertes Gruppenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Pandora's Box erweitert Frantic und setzt das Grundspiel voraus. Man versucht weiterhin, die eigene Kartenhand durch passendes Ausspielen zu leeren, erhält aber zusätzliche Effekte und Variationsmöglichkeiten, die Angriffe, Rückschläge und überraschende Wendungen verstärken. Die Interaktion ist sehr hoch und häufig direkt: Führende Personen werden gezielt gebremst, während starke Karten für den passenden Moment zurückgehalten werden. Langfristige Planung bleibt begrenzt; wichtiger sind Timing, Handmanagement, Zielwahl und schnelle Anpassung an eine instabile Lage. Kartenglück und fremde Eingriffe prägen den Verlauf stark, ermöglichen aber auch Aufholbewegungen. Das Spielgefühl ist lebhaft, konfrontativ, schadenfroh und gruppenabhängig. Die Erweiterung passt zu Gruppen, die chaotische Ablegespiele und spielerische Gemeinheiten mögen, nicht zu Personen, die hohe Kontrolle oder konfliktarmes Optimieren suchen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Take-that-Effekte",
+      "mag starke Wendungen",
+      "mag Schadenfreude und lebhaftes Tischgespräch",
+      "mag kurze, unmittelbare Entscheidungen",
+      "mag variable Karteneffekte"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Kartenzufall",
+      "mag keine direkte Konfrontation",
+      "möchte langfristig verlässlich planen",
+      "mag keinen Verlust bereits erzielten Fortschritts",
+      "bevorzugt ruhige Optimierung",
+      "mag keine gruppenabhängige Schadenfreude"
+    ],
+    "comparison_keywords": [
+      "expansion",
+      "shedding_game",
+      "high_interaction",
+      "take_that",
+      "tactical",
+      "chaotic",
+      "swingy",
+      "card_luck",
+      "bash_the_leader",
+      "low_downtime",
+      "group_dependent",
+      "schadenfreude",
+      "reactive"
+    ],
+    "embedding_text": "Frantic: Pandora's Box ist eine Erweiterung für das konfrontative Ablegekartenspiel Frantic. Die Kernaktivität bleibt, passende Karten auszuspielen und die eigene Hand vor den anderen zu leeren. Zusätzliche Karten und Effekte erhöhen die Variabilität und verstärken das bewusste Chaos: Fortschritt wird sabotiert, führende Personen werden zurückgeworfen und eine scheinbar sichere Lage kann durch eine überraschende Effektfolge kippen. Entscheidungen betreffen vor allem kurzfristiges Handmanagement, Timing, Zielwahl und die Frage, ob eine starke Gemeinheit sofort eingesetzt oder für einen gefährlicheren Moment aufgehoben wird. Die Interaktion ist sehr hoch, direkt und häufig von Take-that geprägt. Langfristige Planung ist nur eingeschränkt möglich, weil Kartenziehen, unbekannte gegnerische Hände und fremde Aktionen die Situation laufend verändern. Dadurch ist die Kontrolle begrenzt, während taktische Anpassung und Aufholchancen hoch bleiben. Züge sind meist kurz; zwischen den eigenen Zügen beobachtet man, wer dem Ausgehen nahekommt und wie Effekte die eigene Lage verändern. Das Spielgefühl ist lebhaft, chaotisch, schadenfroh und emotional wechselhaft. Humor entsteht aus drastischen Rückschlägen, unerwarteten Wendungen und den Reaktionen am Tisch, ist aber stark von einer Gruppe abhängig, die spielerische Boshaftigkeit akzeptiert. Das Pandora-Thema rahmt die freigesetzte Unordnung passend ein, bleibt jedoch überwiegend dekorativ. Geeignet ist die Erweiterung für Fans des Grundspiels, die mehr Varianz, direkte Angriffe und taktische Improvisation wünschen; ungeeignet für kontrollorientierte oder konfliktscheue Gruppen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Zusammensetzung und Funktionsweise einzelner Erweiterungsmodule und Karten wurde bewusst nicht detailliert beschrieben, da sie nicht mit ausreichender Sicherheit verifiziert werden konnte.",
+      "Die Intensitätswerte beziehen sich auf das typische Erlebnis des Grundspiels mit integrierter Erweiterung; die konkrete Kartenauswahl kann einzelne Partien merklich verändern."
+    ]
+  }
+}

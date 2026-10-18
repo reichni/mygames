@@ -1,0 +1,334 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne: Burgen & Brücken",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt das bekannte Landschaftslegen und Mehrheitenwerten von Carcassonne um Burgen und Brücken. Man legt weiterhin Plättchen an, besetzt lukrative Gebiete und wägt unmittelbare Punkte gegen langfristige Bindung ab, erhält aber zusätzliche Möglichkeiten, Landschaften zu entwickeln und schwierige Situationen zu nutzen. Das Spielgefühl bleibt zugänglich und taktisch, wird jedoch etwas variabler und räumlich flexibler.",
+    "core_hook": "Burgen und Brücken erweitern das vertraute Carcassonne-Puzzle um neue räumliche und wertungsbezogene Optionen, ohne dessen taktischen Kern zu ersetzen.",
+    "player_mindset": "Wo passt mein gezogenes Plättchen am gewinnbringendsten, welche Gebiete kann ich sichern oder mitbenutzen, und wann lohnt sich eine neue Burg- oder Brückenoption mehr als ein konventioneller Zug?",
+    "one_paragraph_summary": "Burgen & Brücken ist eine modulare Erweiterung für Carcassonne, deren Erlebnis auf dem Grundspiel aufbaut: Plättchen werden gezogen und passend angelegt, Gefolgsleute konkurrieren um Wertungen, und jede neue Landschaft verändert Chancen und Risiken. Die zusätzlichen Elemente schaffen weitere Wege, mit der entstehenden Karte umzugehen, und erhöhen damit taktische Anpassung, räumliche Planung und situative Konkurrenz. Der Zufall des Plättchenziehens bleibt relevant, doch gute Platzierung, Timing und das Beobachten gegnerischer Projekte bestimmen weiterhin wesentlich, wer aus den verfügbaren Möglichkeiten den größten Nutzen zieht."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht Landschaftsplättchen, fügt sie regelkonform in die gemeinsame Karte ein und entscheidet, ob und wo man Gefolgsleute einsetzt. Dabei versucht man, eigene Gebiete effizient abzuschließen, sich an fremden Wertungen zu beteiligen, gegnerische Vorhaben räumlich einzuengen und die zusätzlichen Burg- und Brückenmöglichkeiten taktisch zu nutzen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Gemeinsames Landschaftspuzzle",
+        "explanation": "Jedes Plättchen verändert eine gemeinsam aufgebaute Karte und kann mehrere Projekte zugleich öffnen, verbinden, absichern oder erschweren."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit dem gezogenen Plättchen",
+        "explanation": "Da das konkrete Plättchen nicht frei gewählt wird, besteht der Reiz darin, aus einer wechselnden räumlichen Situation möglichst viel herauszuholen."
+      },
+      {
+        "type": "interaction",
+        "label": "Konkurrenz um Wertungen",
+        "explanation": "Mitspieler können sich in Gebiete einklinken, Mehrheiten angreifen und durch ihre Platzierungen beeinflussen, ob Projekte leicht oder überhaupt abgeschlossen werden."
+      },
+      {
+        "type": "timing",
+        "label": "Bindung und Rückgewinnung von Figuren",
+        "explanation": "Das Einsetzen einer Figur verspricht Punkte, bindet aber eine knappe Ressource; Abschlusszeitpunkt und Rückkehr der Figur sind daher entscheidend."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert ein bereits stark interaktives gemeinsames Kartenpuzzle, statt einen separaten Nebenmechanismus aufzubauen.",
+      "Brücken schaffen zusätzliche räumliche Flexibilität und können Platzierungen ermöglichen, die im reinen Grundspiel weniger naheliegend wären.",
+      "Burgen ergänzen die Wertungslandschaft um neue situative Anreize und machen die Umgebung entstehender Bauwerke bedeutsamer.",
+      "Die neuen Optionen bleiben in das kurze, taktische Zugmuster des Grundspiels eingebettet."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle bauen an derselben Landschaft. Konkurrenz entsteht durch Mehrheiten, das Mitbesetzen wertvoller Gebiete, räumliches Blockieren und die Frage, wem ein Abschluss nützt.",
+    "tension": "Spannung entsteht vor allem durch offene Projekte, gebundene Figuren und die Hoffnung auf passende Plättchen, bevor andere die Lage zu ihren Gunsten verändern.",
+    "confrontation": "Konflikt ist meist indirekt und räumlich, kann aber durch das Eindringen in große Gebiete oder gezieltes Erschweren eines Abschlusses deutlich spürbar werden.",
+    "planning_vs_reacting": "Man kann Projekte und Mehrheiten über mehrere Züge vorbereiten, muss den Plan aber ständig an gezogene Plättchen und gegnerische Platzierungen anpassen. Die Erweiterung erhöht vor allem die Zahl situativer Optionen.",
+    "uncertainty_and_luck": "Das zufällige Ziehen von Landschaftsplättchen beeinflusst, welche Vorhaben sich wann umsetzen lassen. Geschick zeigt sich darin, mehrere brauchbare Anschlussmöglichkeiten offenzuhalten und auch ungünstige Plättchen produktiv einzusetzen.",
+    "communication": "Verbale Kommunikation ist nicht erforderlich; Kommentare, Warnungen und informelle Absprachen können vorkommen, sind aber nicht systemtragend.",
+    "downtime_and_parallel_play": "Züge sind strukturell kurz, doch bei einer komplexen Landschaft können Platzierung und Figurenentscheidung länger dauern. Vorausplanung ist nur begrenzt möglich, weil fremde Züge die Karte verändern, weshalb Beobachtung wichtiger ist als echtes Parallelspiel.",
+    "humor": "Humor entsteht höchstens beiläufig durch überraschende Blockaden, glückliche Plättchen oder Schadenfreude und ist kein Kern des Systems.",
+    "emotional_intensity": "Gelungene Abschlüsse und Mehrheitsübernahmen erzeugen Befriedigung oder Triumph; unpassende Plättchen und dauerhaft gebundene Figuren können merklich frustrieren.",
+    "theme": "Burgen, Straßen und Brücken sind räumlich nachvollziehbar dargestellt, doch die Entscheidungen bleiben überwiegend abstrakte Platzierungs- und Wertungsoptimierung.",
+    "player_agency": "Trotz zufälliger Plättchenwahl bestehen meist mehrere sinnvolle Platzierungen und strategische Ziele. Die zusätzlichen Elemente erweitern den Handlungsspielraum, ohne den Zufall zu beseitigen.",
+    "mistakes_and_recovery": "Eine schlecht gebundene Figur oder verlorene Mehrheit kann lange nachwirken. Neue Plättchen und opportunistische Beteiligungen ermöglichen Erholung, garantieren sie aber nicht."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "majority_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht aus der gemeinsam wachsenden Landschaft. Jede Platzierung kann Anschlüsse besetzen, Projekte verlängern, Mehrheiten verändern oder gegnerische Figuren festsetzen. Direkte Zerstörung gibt es nicht, doch räumliche Eingriffe können ebenso folgenreich sein.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "risk_management",
+      "opportunism",
+      "resource_management",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug verlangt zunächst eine räumliche Platzierung und anschließend die Entscheidung, ob eine begrenzte Figur eingesetzt werden soll. Dabei konkurrieren sofortige Punkte, langfristige Projekte, Mehrheitskämpfe, Blockademöglichkeiten und die besonderen Optionen der Erweiterung.",
+    "interesting_dilemmas": "Soll man ein eigenes Gebiet sicher abschließen, sich in ein wertvolleres fremdes Projekt einklinken oder eine Platzierung nutzen, um gegnerische Pläne zu erschweren? Ebenso wichtig ist die Frage, ob eine Figur jetzt gebunden werden darf oder für eine bessere Gelegenheit verfügbar bleiben sollte.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlplatzierungen sind dauerhaft, und eine Figur in einem schwer abschließbaren Gebiet kann über einen großen Teil der Partie fehlen. Auch eine unterschätzte Mehrheitsübernahme lässt sich nicht immer reparieren.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge der Landschaftsplättchen ist unbekannt, und gegnerische Züge verändern fortlaufend die verfügbaren Anschlüsse. Man kennt die grundsätzlichen Möglichkeiten des Systems, kann aber weder das nächste Plättchen noch die Entwicklung umkämpfter Gebiete sicher vorhersagen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Mittelalterlicher Landschaftsbau mit Städten, Straßen, Burgen und Brücken",
+    "integration_level": "supported",
+    "description": "Die Landschaft entsteht räumlich plausibel, und Brücken erweitern nachvollziehbar Straßenverläufe. Dennoch werden Burgen und andere Bauwerke primär als Wertungs- und Platzierungsstrukturen behandelt; das Thema unterstützt die Lesbarkeit stärker als ein ausgeprägtes Rollengefühl.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Anschlüsse verschwinden, wo Mehrheiten kippen und ob eigene Projekte leichter oder schwerer abschließbar werden. Konkrete Vorausplanung bleibt vorläufig, weil sich die Landschaft bis zum nächsten Zug verändern kann.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "tension",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "triumph",
+      "regret",
+      "rivalry",
+      "surprise"
+    ],
+    "description": "Das Spiel belohnt elegante Plättchenplatzierungen und rechtzeitig abgeschlossene Projekte mit unmittelbarer Befriedigung. Spannung und Rivalität steigen, wenn mehrere Figuren um dieselbe Wertung kämpfen oder ein benötigter Anschluss ausbleibt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Komische Momente entstehen eher aus der Gruppe, etwa wenn ein scheinbar sicherer Plan durch eine unerwartete Platzierung scheitert. Das System selbst zielt nicht auf Humor.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure"
+    ],
+    "description": "Konflikt wird über die Karte ausgetragen: Spieler konkurrieren um Mehrheiten, nehmen attraktive Anschlüsse in Anspruch und können Projekte absichtlich unhandlich machen. Die Wirkung ist deutlich, obwohl keine Figuren direkt angegriffen oder entfernt werden.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus Ziehen, Legen und optionalem Einsetzen bleibt klar und zügig. Die Erweiterung fügt zusätzliche Prüfungen und Optionen hinzu, ohne den Ablauf grundsätzlich aufzubrechen; auf einer dichten Karte können einzelne Züge jedoch merklich länger werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Meist bleibt die Wartezeit überschaubar, und fremde Züge sind wegen ihrer Auswirkungen auf die gemeinsame Karte relevant. Grübler können den Fluss bremsen, weil jedes Plättchen viele mögliche Positionen und Folgewirkungen haben kann.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Zugstruktur ist leicht erfassbar, doch gutes Spiel verlangt Erfahrung mit Plättchenverteilung, Mehrheitskämpfen, Figurenökonomie und dem richtigen Einsatz der Erweiterungselemente.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn entstehen mehrere kleine Projekte, und Spieler sichern sich flexible Ausgangspositionen, ohne bereits zu wissen, welche Landschaftsbereiche besonders wertvoll werden.",
+    "midgame": "Die Karte verdichtet sich, Figuren werden knapper und Mehrheitskämpfe sowie die neuen Burg- und Brückenoptionen gewinnen an Bedeutung.",
+    "endgame": "Verbleibende Plättchen und offene Projekte werden zunehmend kalkulierbar. Spieler versuchen, Figuren zurückzugewinnen, Wertungen noch auszulösen oder gegnerische Großprojekte unvollendet zu lassen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die zufällige Plättchenreihenfolge und die gemeinsam erzeugte Landschaft sorgen dafür, dass Anschlussprobleme, Mehrheitskämpfe und Wertungschancen in jeder Partie anders verteilt sind. Die Erweiterung vergrößert den taktischen Lösungsraum; wie aggressiv dieser genutzt wird, hängt zusätzlich von der Gruppe ab."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit vom gezogenen Landschaftsplättchen",
+      "why_it_may_bother_some_players": "Ein dringend benötigter Anschluss kann ausbleiben, während ein Mitspieler zufällig genau das passende Plättchen erhält.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Platzierungen und langfristig gebundene Figuren",
+      "why_it_may_bother_some_players": "Eine frühe Fehlentscheidung kann die eigene Figurenverfügbarkeit und Wertung über viele Züge beeinträchtigen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Optionen",
+      "why_it_may_bother_some_players": "Auf einer großen Landschaft können die Suche nach allen legalen Positionen und die Bewertung der Burg- und Brückenfolgen einzelne Züge verlängern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Eingriffe in fremde Projekte",
+      "why_it_may_bother_some_players": "Das Mitbesetzen, Blockieren oder absichtliche Erschweren eines Abschlusses kann persönlicher wirken, als die abstrakte Präsentation vermuten lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Zusätzliche Module verändern die Gewichtung des Grundspiels",
+      "why_it_may_bother_some_players": "Wer die besonders schlanke Balance des Grundspiels bevorzugt, kann die zusätzlichen Optionen als unnötige Verdichtung empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne an einem gemeinsamen räumlichen Puzzle arbeiten und dabei gegnerische Pläne beobachten",
+      "taktische Improvisation mit zufällig verfügbaren Optionen mögen",
+      "indirekte Konkurrenz, Mehrheitskämpfe und räumliches Blockieren reizvoll finden",
+      "das Carcassonne-Grundsystem um zusätzliche Entscheidungen erweitern möchten",
+      "mit begrenzten Figuren haushalten und den richtigen Einsatzzeitpunkt abwägen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig planbare Züge ohne zufälliges Ziehen bevorzugen",
+      "Eingriffe in eigene Projekte oder umkämpfte Mehrheiten frustrierend finden",
+      "Carcassonne bewusst in seiner schlichtesten Form spielen möchten",
+      "bei räumlichen Optimierungsfragen schnell zu langen Denkpausen neigen",
+      "ein stark erzählerisches oder immersives Burgenthema erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "spatial",
+      "reactive",
+      "opportunistic",
+      "highly_interactive",
+      "controlled",
+      "competitive",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying",
+      "shared_map_competition",
+      "spatial_majority_game",
+      "opportunistic_area_building"
+    ],
+    "primary_experience_family": "Taktisches Plättchenlegen auf einer gemeinsamen Landschaft",
+    "secondary_experience_families": [
+      "Räumlicher Mehrheitenwettbewerb",
+      "Opportunistische Gebiets- und Figurenoptimierung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Burgen & Brücken erweitert Carcassonne um zusätzliche räumliche und wertungsbezogene Möglichkeiten, während der Kern aus Plättchenziehen, Landschaftsbau und dem Einsatz begrenzter Gefolgsleute erhalten bleibt. Man versucht, eigene Projekte abzuschließen, sich an wertvollen fremden Gebieten zu beteiligen und gegnerische Pläne durch Platzierung oder Mehrheitsdruck zu beeinflussen. Die gemeinsame Karte erzeugt hohe indirekte Interaktion; Kommunikation ist dagegen kaum nötig. Langfristige Absichten sind möglich, doch zufällige Plättchen und gegnerische Züge verlangen vor allem taktische Anpassung. Brücken erhöhen die räumliche Flexibilität, Burgen schaffen zusätzliche situative Wertungsanreize. Passend ist die Erweiterung für Spieler, die das zugängliche Carcassonne-System mögen, aber mehr Optionen, Konkurrenz und räumliche Knobelei wünschen.",
+    "preference_match_signals": [
+      "mag taktisches Plättchenlegen",
+      "mag räumliche Optimierung",
+      "mag indirekte Spielerinteraktion",
+      "mag Mehrheitskämpfe",
+      "mag taktische Anpassung",
+      "mag variable gemeinsame Spielpläne"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Ziehzufall",
+      "mag keine Eingriffe in eigene Projekte",
+      "bevorzugt das möglichst schlanke Grundspiel",
+      "möchte ein stark immersives Thema",
+      "möchte Entscheidungen vollständig vorausplanen"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "spatial",
+      "shared_map",
+      "majority_competition",
+      "blocking",
+      "tactical",
+      "reactive",
+      "random_draw",
+      "meeple_management",
+      "indirect_conflict",
+      "modular_expansion"
+    ],
+    "embedding_text": "Carcassonne: Burgen & Brücken ist eine Erweiterung für das taktische Landschaftslegen des Grundspiels. Spieler ziehen Landschaftsplättchen, legen sie an die gemeinsame Karte und entscheiden, ob sie begrenzte Gefolgsleute in entstehende Wertungsgebiete einsetzen. Burgen und Brücken ergänzen dieses System um weitere Wertungsanreize und räumliche Möglichkeiten; insbesondere Brücken erhöhen die Flexibilität beim Umgang mit Straßen und schwierigen Anschlusslagen. Der Kernreiz bleibt die Abwägung zwischen sicherem Abschluss, langfristigem Großprojekt, opportunistischem Einstieg in fremde Gebiete und gezieltem räumlichem Druck. Interaktion ist hoch, aber überwiegend indirekt: Mehrheiten werden angegriffen, Anschlüsse besetzt und Projekte verlängert oder blockiert. Kommunikation ist optional und für gutes Spiel nicht erforderlich. Die zufällige Plättchenreihenfolge erzeugt relevante Unsicherheit und kann einzelne Pläne begünstigen oder behindern, während geschickte Spieler durch flexible Projekte, gutes Timing und Figurenmanagement viel Kontrolle behalten. Das Spielgefühl ist fokussiert, kompetitiv, räumlich und reaktiv. Befriedigung entsteht durch elegante Platzierungen und rechtzeitige Abschlüsse; Frust kann aus unpassenden Plättchen, verlorenen Mehrheiten oder lange gebundenen Figuren entstehen. Das mittelalterliche Thema unterstützt die räumliche Logik, bleibt aber stärker funktionale Kulisse als Rollenspiel. Geeignet ist die Erweiterung für Spieler, die Carcassonne mit mehr taktischen Optionen und Konkurrenz wünschen; weniger passend ist sie für Gruppen, die maximale Planbarkeit, konfliktarmes Bauen oder die besondere Schlichtheit des Grundspiels bevorzugen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die Erweiterung ist vergleichsweise neu; langfristig gefestigte Einschätzungen zu Balance, Gruppendynamik und strategischer Tiefe sind daher begrenzt.",
+      "Die genaue Stärke einzelner Burg- und Brückeneffekte kann je nach verwendeter Regelversion, Kombination mit weiteren Erweiterungen und Partieverlauf variieren.",
+      "Das Profil bewertet die Erweiterung im Kontext des Carcassonne-Grundspiels; isoliert ist sie nicht spielbar."
+    ]
+  }
+}

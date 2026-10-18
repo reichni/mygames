@@ -1,0 +1,337 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sea Salt & Paper",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man sammelt Karten aus einem offenen und einem verdeckten Nachziehbereich, bildet punkteträchtige Sets und nutzt Paare für kleine Sonderaktionen. Der besondere Reiz liegt darin, den richtigen Moment für das Rundenende zu wählen: Wer mindestens sieben Punkte erreicht, kann sicher werten oder darauf wetten, allein vorne zu liegen. Das Spiel fühlt sich kompakt, taktisch und zunehmend angespannt an.",
+    "core_hook": "Beim Auslösen des Rundenendes entscheidet man zwischen sicherer Wertung und einer riskanten Ansage, deren Erfolg davon abhängt, ob die eigene verdeckte Auslage tatsächlich besser ist als alle anderen.",
+    "player_mindset": "Welche offen sichtbare Karte verbessert meine Hand, was sammeln die anderen vermutlich, und bin ich schon weit genug vorne, um die Runde sicher oder riskant zu beenden?",
+    "one_paragraph_summary": "Sea Salt & Paper verbindet zugängliches Set-Sammeln mit Handmanagement, sichtbarer Kartenkonkurrenz und einem kleinen Push-your-Luck-Finale. Offene Ablagestapel liefern Informationen über begehrte Karten, während verdecktes Ziehen Unsicherheit und taktische Chancen erzeugt. Kartenpaare bringen Punkte und Aktionen, können aber zugleich Informationen preisgeben oder den Mitspielern Zugriff auf neue Karten eröffnen. Sobald jemand genügend Punkte besitzt, wird aus dem Sammelspiel eine Einschätzung der verdeckten Kräfteverhältnisse: sicher werten oder mit einer riskanten Ansage auf den alleinigen Rundensieg setzen."
+  },
+  "core_experience": {
+    "what_you_do": "In jedem Zug nimmt man entweder zwei verdeckte Karten und behält eine davon oder zieht die oberste Karte eines offenen Ablagestapels. Man sammelt Paare, Mehrheiten und Sets, spielt bestimmte Paare für Aktionen aus und beobachtet, welche Karten die anderen nehmen oder offen auslegen. Ab sieben Handpunkten kann man die Runde beenden und zwischen einer sicheren sowie einer riskanten Wertungsansage wählen.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Kompaktes Set- und Handmanagement",
+        "explanation": "Jede Karte kann Teil unterschiedlicher Wertungsmuster sein, sodass man laufend zwischen unmittelbaren Paaren, langfristigen Sets und flexiblen Anschlussmöglichkeiten abwägt."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Riskantes Beenden der Runde",
+        "explanation": "Nach Erreichen der Schwelle muss man einschätzen, ob man bereits vorne liegt oder den anderen noch einen letzten Zug zugestehen kann, um eine deutlich bessere Wertung zu versuchen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf wechselnde Kartenangebote",
+        "explanation": "Die offenen Ablagestapel und die Kartenaktionen verändern ständig, welche Sets realistisch sind und welche Karte man den anderen zugänglich macht."
+      },
+      {
+        "type": "information_management",
+        "label": "Lesen unvollständiger Informationen",
+        "explanation": "Offen gespielte Paare und genommene Ablagekarten geben Hinweise, doch die tatsächliche Handstärke bleibt bis zum Rundenende verborgen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Rundenende ist eine aktive Spielerentscheidung und kein blosses Erschöpfen des Kartenstapels.",
+      "Die riskante Schlussansage verwandelt eine kleine Punkteschwelle in einen psychologischen Wettlauf um die vermutete Führung.",
+      "Ausgespielte Paare sind zugleich Punkte, Aktionen und sichtbare Informationen über die eigene Position.",
+      "Die beiden offenen Ablagestapel erzeugen einen kleinen, aber relevanten gemeinsamen Kartenmarkt, dessen oberste Karten sich laufend verändern.",
+      "Die Wertung kombiniert einfache Paare mit unterschiedlich strukturierten Sammlungen, wodurch Karten selten nur eine einzige Funktion besitzen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler greifen einander selten direkt an, konkurrieren aber um offene Karten, verändern die Ablagestapel und beeinflussen durch Paaraktionen sowie das Auslösen des Rundenendes die Optionen aller. Besonders wichtig ist das Einschätzen der gegnerischen Handstärke.",
+    "tension": "Die Spannung steigt deutlich, sobald jemand die Mindestpunktzahl erreicht haben könnte. Dann kann jeder weitere Zug die eigene Hand verbessern, zugleich aber einem Mitspieler die Gelegenheit geben, die Runde zu beenden.",
+    "confrontation": "Konflikt entsteht überwiegend indirekt durch Kartenentzug, Rennen und einzelne Aktionen wie das Stehlen einer zufälligen Handkarte. Dauerhafte Angriffe oder Zerstörung stehen nicht im Mittelpunkt.",
+    "planning_vs_reacting": "Bestimmte Sets lassen sich gezielt verfolgen, doch das wechselnde Kartenangebot und die unbekannten Ziehkarten verlangen häufige Kurskorrekturen. Langfristige Pläne bleiben eher Leitlinien als verlässliche Aufbauprogramme.",
+    "uncertainty_and_luck": "Verdecktes Ziehen, zufälliges Stehlen und unbekannte gegnerische Hände erzeugen spürbare Unsicherheit. Die Wahl zwischen offenen und verdeckten Karten, flexible Set-Ziele und das Timing des Rundenendes geben dennoch relevante Kontrolle.",
+    "communication": "Verbale Kommunikation ist regeltechnisch kaum nötig. Kommentare, kleine Bluffs und Reaktionen auf Schlussansagen können die Atmosphäre beleben, sind aber nicht der Kern des Systems.",
+    "downtime_and_parallel_play": "Die Züge sind meist kurz, und man kann währenddessen die offenen Stapel sowie gegnerische Auslagen beobachten. Vorausplanung ist möglich, bleibt wegen der schnell wechselnden Kartenlage jedoch vorläufig.",
+    "humor": "Humor entsteht höchstens beiläufig durch glückliche Züge, misslungene Ansagen oder eine überraschend gestohlene Karte. Das Spiel selbst ist nicht auf Komik ausgerichtet.",
+    "emotional_intensity": "Die meisten Züge wirken leicht und taktisch, doch riskante Schlussansagen, knappe Punktvergleiche und unerwartete Kartenwechsel erzeugen kurze Spitzen aus Hoffnung, Triumph und Frustration.",
+    "theme": "Die Meeresmotive und Origami-Fotografien geben den Karten eine klare Identität, doch Sammeln, Stehlen und Rundenende bilden keine ausgeprägte maritime Handlung ab. Das Thema unterstützt vor allem Atmosphäre und Lesbarkeit.",
+    "player_agency": "Spieler entscheiden zwischen sicherem offenen Zugriff und riskanterem verdecktem Ziehen, wählen ihre Set-Ziele und kontrollieren häufig selbst das Rundenende. Kartenglück kann einzelne Pläne durchkreuzen, nimmt diese Entscheidungen aber nicht weg.",
+    "mistakes_and_recovery": "Unpassende Set-Entscheidungen oder eine falsch eingeschätzte Schlussansage können eine Runde deutlich kosten. Da über mehrere Runden gespielt wird und riskante Wertungen Schwankungen erzeugen, bleibt eine Aufholchance grundsätzlich bestehen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "take_that",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist überwiegend indirekt, aber ständig relevant. Man nimmt begehrte Karten aus den offenen Stapeln, beobachtet ausgespielte Paare, kann mit bestimmten Aktionen Karten stehlen oder zusätzliche Züge erhalten und entscheidet möglicherweise, wann alle werten müssen. Die verdeckten Hände verhindern vollständige Berechenbarkeit und machen das Lesen des Tempos wichtiger als offene Konfrontation.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "opportunism",
+      "information_management",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind lokal überschaubar, aber mehrdeutig: offene Karte oder verdeckte Auswahl, welches Wertungsmuster verfolgt wird, ob ein Paar sofort für seine Aktion ausgespielt werden soll und wann die eigene Hand stark genug für das Rundenende ist. Die begrenzte Information verlangt eher gute Wahrscheinlichkeits- und Tempoeinschätzung als langfristige Berechnung.",
+    "interesting_dilemmas": "Eine offen passende Karte ist sicher, während zwei verdeckte Karten mehr Auswahl, aber keine garantierte Verbesserung bieten. Ein ausgespieltes Paar aktiviert eine nützliche Aktion und bleibt wertbar, verrät jedoch einen Teil der eigenen Sammlung. Beim Rundenende steht eine sichere, begrenzte Wertung gegen die Chance auf einen grösseren Vorsprung mit erheblichem Fehlschlagsrisiko.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein ineffizienter Kartenpick kostet meist nur Tempo, doch eine verfrühte oder übermütige Schlussansage kann die gesamte Rundenwertung stark verschieben. Wiederholte Fehlbewertungen summieren sich über mehrere Runden.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "push_your_luck",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge des Kartenstapels und die verdeckten Hände sind unbekannt, während nur die obersten Ablagekarten und ausgespielten Paare sichtbar sind. Dadurch kann man Wahrscheinlichkeiten und gegnerische Interessen abschätzen, aber weder die nächste Ziehauswahl noch die tatsächliche Führung sicher kennen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine poetisch-abstrakte Unterwasserwelt aus fotografierten Papier-Origami, in der maritime Motive als Kartenfamilien und Aktionssymbole dienen.",
+    "integration_level": "supported",
+    "description": "Einige Kartenfunktionen sind anschaulich an Motive wie Krabben, Boote, Fische oder Haie gekoppelt, und die Bildsprache schafft eine ruhige maritime Atmosphäre. Das eigentliche Erlebnis bleibt jedoch ein abstraktes Karten- und Set-Sammelspiel ohne ausgeprägte Rollenhandlung.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic",
+      "tense",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten aus den Ablagestapeln verschwinden, welche Paare offen ausgespielt werden und ob jemand bereits nahe an einer Schlussansage sein könnte. Gleichzeitig plant man einen bevorzugten nächsten Pick, muss diesen Plan aber oft nach jedem fremden Zug anpassen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "uncertainty",
+      "cleverness"
+    ],
+    "secondary": [
+      "surprise",
+      "triumph",
+      "frustration",
+      "regret",
+      "hope",
+      "rivalry"
+    ],
+    "description": "Passende Karten und elegante Set-Kombinationen erzeugen unmittelbare Befriedigung. Die stärksten Emotionen entstehen beim Rundenende: Man hofft, die verdeckten Hände richtig gelesen zu haben, und erlebt je nach Ausgang Triumph, Erleichterung oder Reue über eine zu riskante Ansage."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes",
+      "schadenfreude"
+    ],
+    "description": "Gelegentliche Komik entsteht durch überraschend schlechte Schlussansagen, glückliche Kartenfunde oder gezielte kleine Störungen. Sie ist ein Nebenprodukt der Gruppe und nicht das Ziel des Designs.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "stealing",
+      "racing",
+      "take_that"
+    ],
+    "description": "Der Konflikt bleibt kompakt und meist indirekt: Karten werden vor anderen genommen, das Rundenende setzt alle unter Zeitdruck, und einzelne Paare erlauben zufälliges Stehlen. Die Eingriffe sind spürbar, zerstören aber normalerweise keine umfangreich aufgebaute Position.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Kurze Züge und ein kleines Aktionsmenü sorgen für einen flüssigen Rhythmus. Das Tempo beschleunigt sich gefühlt, sobald die ersten starken Auslagen sichtbar werden und jederzeit eine Schlussansage droht.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeiten sind meist gering. Fremde Züge bleiben relevant, weil sie das offene Kartenangebot verändern und Hinweise auf Sammlungen geben; nur bei sehr gründlichem Abwägen kann der Rhythmus kurz stocken.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundentscheidungen sind schnell verständlich, doch gutes Spiel verlangt Erfahrung mit Kartenverteilung, Set-Wahrscheinlichkeiten, gegnerischen Signalen und dem Wert verschiedener Schlussansagen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sucht man flexible Karten und erste Paar- oder Setansätze, ohne die gegnerischen Pläne schon zuverlässig lesen zu können.",
+    "midgame": "Sammlungen werden erkennbarer, Aktionspaare verändern Kartenangebot und Tempo, und die Frage nach der verbleibenden Distanz zur Wertungsschwelle gewinnt an Bedeutung.",
+    "endgame": "Sobald eine Hand sieben Punkte erreichen könnte, wird jeder Zug zum Timing-Risiko. Eine sichere oder riskante Schlussansage führt unmittelbar zum verdeckten Vergleich und bildet den emotionalen Höhepunkt der Runde.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Der Kartenbestand bleibt gleich, doch Reihenfolge, offene Angebote, Set-Verteilungen und der Zeitpunkt der Schlussansagen erzeugen deutlich unterschiedliche Runden. Die grundlegenden Strategien sind nicht grenzenlos, aber taktische Kartenwege und Risikoprofile wechseln häufig."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Spürbarer Einfluss der Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Verdecktes Ziehen kann genau passende Karten liefern oder nur unbrauchbare Optionen bieten, wodurch ähnlich gute Entscheidungen kurzfristig unterschiedlich belohnt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Schlussansagen beruhen auf unvollständiger Information",
+      "why_it_may_bother_some_players": "Die zentrale Risikowertung verlangt eine Einschätzung verdeckter Hände; wer vollständige Berechenbarkeit bevorzugt, kann einen Fehlschlag als schwer kontrollierbar empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Zufälliges Stehlen einzelner Handkarten",
+      "why_it_may_bother_some_players": "Eine gestohlene Schlüsselkarte kann ein geplantes Set aufbrechen, obwohl der Angreifer die konkrete Karte nicht gezielt auswählen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Kern aus Ziehen, Sammeln und Werten",
+      "why_it_may_bother_some_players": "Wer starke Entwicklung, viele neue Effekte oder langfristigen Engine-Aufbau erwartet, könnte die bewusst schlanke Rundenschleife nach vielen Partien als gleichförmig erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit schnellen, aber nicht trivialen Entscheidungen mögen",
+      "gerne Sets sammeln und ihre Ziele an ein wechselndes Kartenangebot anpassen",
+      "Freude an Push-your-Luck-Entscheidungen mit unvollständiger Information haben",
+      "gegnerische Auslagen und Kartennahmen aufmerksam beobachten",
+      "indirekte Konkurrenz und kleine taktische Eingriffe direkter Zerstörung vorziehen",
+      "ein flüssiges Spiel mit kurzen Zügen und klarer Spannungskurve suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ohne Kartenglück und verdeckte Information spielen möchten",
+      "langfristige strategische Entwicklung oder umfangreichen Engine-Aufbau erwarten",
+      "das zufällige Stehlen einer wichtigen Handkarte stark frustrierend finden",
+      "ein stark erzählerisches oder tief in Rollen verankertes Thema suchen",
+      "bei Schlusswertungen keine riskanten Einschätzungen gegnerischer Hände treffen möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "opportunistic",
+      "push_your_luck",
+      "reactive",
+      "race_like",
+      "controlled",
+      "low_downtime",
+      "high_agency",
+      "competitive"
+    ],
+    "similar_experience_tags": [
+      "tactical_set_collection",
+      "push_your_luck_card_game",
+      "hidden_information_race",
+      "shared_market_hand_management",
+      "timing_driven_card_game"
+    ],
+    "primary_experience_family": "Taktisches Set-Sammelspiel mit Push-your-Luck-Rundenende",
+    "secondary_experience_families": [
+      "Handmanagement",
+      "Indirektes Wettrennen",
+      "Informations- und Timing-Spiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Sea Salt & Paper ist ein kompaktes Set-Sammel- und Handmanagementspiel. Man wählt zwischen sicheren Karten aus offenen Ablagestapeln und einer verdeckten Auswahl, bildet Wertungskombinationen und spielt Paare für kleine Aktionen aus. Die Interaktion entsteht durch Konkurrenz um offene Karten, sichtbare Hinweise, gelegentliches Stehlen und vor allem das selbst ausgelöste Rundenende. Ab einer Punkteschwelle entscheidet man zwischen sicherer Wertung und einer riskanten Ansage, die nur bei alleiniger Führung voll belohnt wird. Dadurch steigt die Spannung gegen Rundenende deutlich. Kartenglück ist spürbar, wird aber durch Auswahlmöglichkeiten, flexible Sets und Timing-Entscheidungen begrenzt. Das Spiel passt besonders zu Spielern, die kurze taktische Züge, unvollständige Information und kalkuliertes Risiko mögen, ohne dauerhafte direkte Konfrontation zu suchen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag Set Collection und Handmanagement",
+      "mag kalkuliertes Push-your-Luck",
+      "mag kurze Züge und geringe Downtime",
+      "mag indirekte Spielerinteraktion",
+      "mag das Lesen unvollständiger Informationen",
+      "mag selbstbestimmtes Endspiel-Timing"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Kartenzufall",
+      "möchte vollständige Planbarkeit",
+      "mag kein zufälliges Stehlen",
+      "sucht langfristigen Engine-Aufbau",
+      "sucht starke thematische Immersion",
+      "mag keine riskanten Schlussansagen"
+    ],
+    "comparison_keywords": [
+      "set_collection",
+      "hand_management",
+      "push_your_luck",
+      "hidden_information",
+      "tactical",
+      "shared_market",
+      "timing",
+      "indirect_interaction",
+      "race",
+      "low_downtime",
+      "card_draw",
+      "risk_assessment"
+    ],
+    "embedding_text": "Sea Salt & Paper ist ein taktisches Kartenspiel über Set Collection, Handmanagement und das richtige Timing des Rundenendes. In jedem Zug nimmt man eine sichtbare Karte aus einem gemeinsamen Ablageangebot oder zieht zwei verdeckte Karten und behält eine. Karten werden zu Paaren, Mehrheiten und Sammlungen kombiniert; bestimmte Paare können ausgespielt werden, um zusätzliche Karten zu nehmen, Ablagestapel zu durchsuchen oder eine zufällige gegnerische Handkarte zu stehlen. Dadurch bleibt die Interaktion überwiegend indirekt, aber relevant: Man konkurriert um offene Karten, liest ausgespielte Informationen und beobachtet, wer vermutlich die Wertungsschwelle erreicht. Der zentrale Spannungsmoment beginnt ab sieben Handpunkten. Dann kann man sicher werten oder den anderen einen letzten Zug geben und darauf wetten, anschliessend allein vorne zu liegen. Diese Entscheidung verbindet Push-your-Luck, Wahrscheinlichkeitsgefühl und psychologisches Lesen. Verdecktes Ziehen und unbekannte Hände erzeugen spürbaren Zufall, während offene Alternativen, flexible Set-Ziele und selbstbestimmtes Endspiel-Timing ein hohes Mass an Handlungsspielraum erhalten. Die Züge sind kurz, die Downtime gering und die Spannung steigt innerhalb jeder Runde. Das maritime Origami-Thema schafft Atmosphäre, bleibt mechanisch jedoch eher unterstützend als immersiv. Mögliche Reibungspunkte sind glücksabhängige Kartenangebote, zufälliges Stehlen und Fehlschläge bei riskanten Schlussansagen. Besonders passend ist das Spiel für Menschen, die kompakte, reaktive Kartenspiele, indirekte Konkurrenz und kalkuliertes Risiko mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

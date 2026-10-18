@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Welcome to the Moon",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In acht aufeinander aufbauenden Flip-and-Write-Abenteuern kombiniert man gleichzeitig aufgedeckte Zahlen mit Aktionen und trägt sie nach jeweils eigenen Platzierungsregeln auf dem persönlichen Blatt ein. Der Reiz liegt darin, aus denselben Angeboten effizientere Ketten, Mehrheiten und Zielerfüllungen als die Konkurrenz zu entwickeln. Das Spiel fühlt sich überwiegend konzentriert und puzzelig an, gewinnt durch wechselnde Szenarien und die Kampagne aber an Abwechslung und erzählerischem Zusammenhang.",
+    "core_hook": "Acht deutlich unterschiedliche Szenarien verwandeln dasselbe simultane Zahlen-und-Aktions-System immer wieder in ein neues räumliches oder kombinatorisches Puzzle.",
+    "player_mindset": "Welche der verfügbaren Zahlen-Aktions-Kombinationen passt jetzt am besten in meine Struktur, ohne spätere Einträge zu verbauen, und welche Ziele oder Mehrheiten muss ich vor den anderen sichern?",
+    "one_paragraph_summary": "Welcome to the Moon ist ein umfangreich variables Flip-and-Write, dessen acht Abenteuer den Weg von der Vorbereitung des Raumflugs bis zur Besiedlung des Mondes abbilden. Alle wählen gleichzeitig aus denselben drei Zahlen-Aktions-Paaren, bearbeiten jedoch getrennte Blätter mit jeweils eigenen Regeln. Dadurch entstehen wenig direkte Konfrontation, aber spürbare Rennen um gemeinsame Ziele, Mehrheiten und knappe Wertungen. Langfristige Strukturplanung trifft auf regelmäßige taktische Anpassung an das Kartenangebot. Die Kampagne verbindet Partien durch Ereignisse, Entscheidungen und freigeschaltete Inhalte, während jedes Abenteuer auch eigenständig funktioniert."
+  },
+  "core_experience": {
+    "what_you_do": "Pro Runde werden drei Zahlenkarten mit drei Aktionskarten gekoppelt. Alle wählen gleichzeitig eine Kombination, tragen die Zahl nach den Regeln des aktuellen Abenteuers ein und können die zugehörige Aktion nutzen. Dabei baut man Zahlenfolgen oder räumliche Strukturen auf, aktiviert Ketteneffekte, erfüllt Missionen und konkurriert je nach Szenario um Ziele, Mehrheiten oder Positionen.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Wechselnde Eintragspuzzles",
+        "explanation": "Jedes Abenteuer interpretiert das gemeinsame Kartensystem anders und verlangt neue räumliche, sequenzielle oder kombinatorische Überlegungen."
+      },
+      {
+        "type": "optimization",
+        "label": "Effiziente Aktionsketten",
+        "explanation": "Gute Züge erfüllen mehrere Zwecke zugleich: Sie verbessern die eigene Struktur, lösen Aktionen aus, bringen Ziele näher und halten zukünftige Optionen offen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an ein gemeinsames Angebot",
+        "explanation": "Die verfügbaren Zahlen und Aktionen wechseln ständig, sodass ein Grundplan regelmäßig an das aktuelle Angebot angepasst werden muss."
+      },
+      {
+        "type": "racing",
+        "label": "Rennen um Ziele und Mehrheiten",
+        "explanation": "Gemeinsame Missionen und szenariospezifische Wettbewerbe belohnen häufig frühes Erreichen oder eine bessere relative Position."
+      },
+      {
+        "type": "storytelling",
+        "label": "Kampagnenfortschritt",
+        "explanation": "Ereignisse, Entscheidungen und freigeschaltete Regeln verbinden die einzelnen Puzzles zu einer leichten, verzweigten Weltraumerzählung."
+      }
+    ],
+    "distinctive_traits": [
+      "Acht wiederverwendbare Abenteuer verändern nicht nur die Wertung, sondern auch die Logik des Eintragens und die zentralen Prioritäten.",
+      "Alle arbeiten mit demselben Kartenangebot, ohne dass eine gewählte Kombination den anderen weggenommen wird.",
+      "Die Kampagne ergänzt ein grundsätzlich abstraktes Optimierungssystem um Ereignisse, Entscheidungen und dauerhafte Freischaltungen.",
+      "Kettenzüge können aus einem einzigen Eintrag mehrere Folgeeffekte erzeugen und bilden häufig die befriedigendsten Momente.",
+      "Die Szenarien steigern und variieren die Anforderungen, statt lediglich mehr Sonderregeln auf dasselbe Blatt zu legen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 5,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die persönlichen Blätter bleiben unangetastet, doch gemeinsame Missionen, Mehrheiten und einzelne szenariospezifische Rennen machen den Fortschritt der Konkurrenz relevant. Das gemeinsame Angebot erzeugt Vergleichbarkeit, aber keine exklusive Auswahl.",
+    "tension": "Spannung entsteht aus zunehmend engen Eintragsmöglichkeiten, dem Wettlauf um Ziele und der Frage, ob passende Zahlen oder Aktionen rechtzeitig erscheinen. Gegen Ende können einzelne Karten darüber entscheiden, ob eine vorbereitete Kette gelingt.",
+    "confrontation": "Direkte Angriffe sind selten oder fehlen ganz. Konkurrenz zeigt sich überwiegend als Rennen, Mehrheitswertung und indirekter Punktedruck.",
+    "planning_vs_reacting": "Man legt früh Strukturen und Prioritäten an, muss diese aber fortlaufend an die drei aktuellen Kombinationen anpassen. Erfolgreiches Spiel verlangt daher sowohl langfristige Offenheit als auch taktische Verwertung unvollkommener Angebote.",
+    "uncertainty_and_luck": "Die Kartenreihenfolge ist unbekannt und kann konkrete Pläne begünstigen oder erschweren. Da jede Runde drei Optionen bietet und Aktionen Flexibilität schaffen, bleibt der Zufall meist ein Anpassungsproblem statt reiner Ergebnislotterie.",
+    "communication": "Verbaler Austausch ist spielmechanisch kaum nötig. Gespräche bestehen typischerweise aus Vergleichen, Reaktionen auf Kettenzüge oder Kampagnenentscheidungen.",
+    "downtime_and_parallel_play": "Alle wählen und schreiben gleichzeitig, sodass formale Wartezeit fast vollständig entfällt. Nur bei komplexen Ketten, Regelfragen oder unterschiedlich schnellem Grübeln kann die Gruppe kurz auf Einzelne warten.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Lacher entstehen eher aus misslungenen Plänen, überraschenden Kampagnenereignissen oder dem Vergleich sehr unterschiedlicher Blätter.",
+    "emotional_intensity": "Das Grundgefühl ist konzentriert und befriedigend, mit punktueller Anspannung bei knappen Zielen und vorbereiteten Ketten. Die emotionale Wirkung bleibt meist kontrollierter als bei direktem Konflikt.",
+    "theme": "Die Abenteuer bilden Stationen einer Mondmission ab, und ihre Regeln greifen Tätigkeiten wie Flugplanung, Navigation, Besiedlung oder Ressourcenorganisation nachvollziehbar auf. Das Eintragen von Zahlen bleibt dennoch als abstrakter Systemkern deutlich sichtbar.",
+    "player_agency": "Mehrere Optionen pro Runde, flexible Aktionen und unterschiedliche Wertungswege geben viel Kontrolle. Einschränkungen entstehen vor allem durch früh verbaute Felder und das wechselnde Kartenangebot.",
+    "mistakes_and_recovery": "Ungünstige Einträge können dauerhaft Räume schließen, Reihenfolgen beschädigen oder Ketten verhindern. Aktionen bieten begrenzte Korrekturen, doch ein struktureller Fehler lässt sich später oft nur teuer kompensieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist überwiegend indirekt. Man beobachtet, wer gemeinsame Missionen bald erfüllt, wie Mehrheiten verteilt sind und wann ein Rennen zu kippen droht. Da alle dieselben Kombinationen nutzen dürfen und persönliche Einträge nicht zerstört werden, bleibt der eigene Puzzlebereich geschützt.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "action_efficiency",
+      "prioritization",
+      "risk_management"
+    ],
+    "description": "Jede Runde verlangt die Wahl zwischen drei Zahlen-Aktions-Paaren und die Entscheidung, wo der Eintrag den größten unmittelbaren und zukünftigen Nutzen erzeugt. Je nach Abenteuer stehen Reihenfolgen, räumliche Verbindungen, Ressourcen, Mehrheiten oder Ketteneffekte im Vordergrund.",
+    "interesting_dilemmas": "Häufig konkurrieren ein kurzfristig starker Aktionsbonus, ein dringend benötigter Zahleneintrag und der Fortschritt bei einem gemeinsamen Ziel miteinander. Wer zu eng auf eine perfekte Struktur plant, riskiert unbrauchbare spätere Angebote; wer nur opportunistisch punktet, verliert langfristige Synergien.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falsch platzierter Wert kann dauerhaft Lücken, blockierte Reihen oder ineffiziente Wege erzeugen. Frühe Fehler sind nicht automatisch entscheidend, wirken aber oft über viele Runden nach.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "opponent_actions"
+    ],
+    "description": "Die Reihenfolge der Zahlen- und Aktionskarten bestimmt, welche Kombinationen verfügbar werden. Zusätzlich bleibt offen, wann Konkurrenten gemeinsame Ziele erreichen oder Mehrheiten übernehmen. Kampagneninhalte und unterschiedliche Abenteuer verändern die Rahmenbedingungen zwischen Partien.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Planung, Durchführung und Folgen einer bemannten Mondmission",
+    "integration_level": "supported",
+    "description": "Die acht Abenteuer folgen einer nachvollziehbaren Reise von der Missionsvorbereitung bis zur Besiedlung und geben ihren jeweiligen Eintragsregeln thematische Bedeutung. Kampagnenereignisse und Entscheidungen verstärken den Zusammenhang. Dennoch erlebt man die meiste Zeit primär ein Zahlen- und Optimierungspuzzle, nicht eine vollständig simulierte Raumfahrtmission.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "competitive",
+      "methodical",
+      "tactical"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es kaum: Alle prüfen gleichzeitig dieselben drei Angebote, planen ihren Eintrag und verfolgen bei Bedarf den Fortschritt der Konkurrenz. Nach dem Aufdecken neuer Karten entsteht oft eine kurze gemeinsame Reaktion, bevor jeder wieder in sein Blatt eintaucht.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "surprise",
+      "rivalry"
+    ],
+    "description": "Gelungene Ketten und effizient gefüllte Strukturen erzeugen deutliche Befriedigung. Spannung und gelegentliche Frustration entstehen, wenn ein benötigter Wert ausbleibt, ein Ziel knapp verloren geht oder eine frühere Platzierung spätere Möglichkeiten blockiert."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht allenfalls aus überraschenden Kampagnenwendungen, selbstverschuldeten Sackgassen oder Kommentaren über die unterschiedlichen Ergebnisse.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "majority_fighting",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt bleibt indirekt und konzentriert sich auf gemeinsame Ziele, Mehrheiten und relative Positionen. Niemand verändert fremde Einträge oder nimmt anderen die gewählte Kartenkombination weg.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Das gleichzeitige Auswählen und Eintragen erzeugt einen zügigen Rhythmus aus Aufdecken, Abwägen und Ausführen. Kettenaktionen können einzelne Runden verdichten, während neue Szenarioregeln anfangs etwas Nachschlagen oder Kontrollieren erfordern.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da alle parallel spielen, ist die Wartezeit sehr gering. Verzögerungen entstehen hauptsächlich, wenn eine Person komplexe Folgeaktionen berechnet oder die Gruppe die besonderen Regeln eines Abenteuers prüft.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Das Grundsystem ist schnell verständlich, doch jedes Abenteuer verlangt das Erlernen einer neuen räumlichen oder wertungsbezogenen Logik. Meisterschaft zeigt sich weniger im Regelwissen als im Erkennen langfristiger Folgen und effizienter Aktionsketten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man flexible Strukturen an, wählt erste Schwerpunkte und versucht, sich nicht durch zu enge Einträge festzulegen.",
+    "midgame": "Synergien und Ketten werden sichtbar, gemeinsame Ziele rücken näher und die Unterschiede zwischen den persönlichen Strategien treten hervor.",
+    "endgame": "Freie Felder und passende Optionen werden knapper; vorbereitete Ketten, Mehrheiten und letzte Missionen erzeugen einen konzentrierten Schlussspurt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die acht Abenteuer bieten deutlich verschiedene Eintrags- und Wertungslogiken, während die Kampagne zusätzliche Ereignisse, Regeln und Verzweigungen einführt. Auch außerhalb der Kampagne sorgen wechselnde Kartenfolgen und unterschiedliche Zielkombinationen für Variation. Innerhalb eines einzelnen Abenteuers können sich mit häufiger Wiederholung bevorzugte Muster herausbilden, doch das Gesamtpaket bleibt ungewöhnlich breit."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Puzzles",
+      "why_it_may_bother_some_players": "Wer laufend in fremde Pläne eingreifen oder auf direkte Aktionen reagieren möchte, findet neben Rennen und Mehrheiten nur begrenzte Interaktion.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele Folgen eines Eintrags",
+      "why_it_may_bother_some_players": "Drei Kombinationen können jeweils mehrere Platzierungen und Ketten eröffnen; gründliche Optimierer können dadurch den sonst schnellen Parallelrhythmus bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Einträge",
+      "why_it_may_bother_some_players": "Frühe Platzierungen lassen sich meist nicht zurücknehmen und können erst deutlich später als struktureller Fehler erkennbar werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Ein sorgfältig vorbereiteter Plan kann an ausbleibenden Zahlen oder unpassenden Aktionskopplungen scheitern, obwohl mehrere Wahlmöglichkeiten den Effekt abfedern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Neue Sonderlogik in jedem Abenteuer",
+      "why_it_may_bother_some_players": "Die Vielfalt verlangt wiederholtes Erlernen und gelegentliches Nachschlagen, statt ein einziges System über viele Partien unverändert zu vertiefen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakter Zahlenkern trotz Kampagnenthema",
+      "why_it_may_bother_some_players": "Wer eine immersive Raumfahrtsimulation erwartet, kann die thematische Rahmung als weniger präsent empfinden als das sichtbare Zahlenpuzzle.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einem begrenzten gemeinsamen Angebot effiziente Kombinationen bilden",
+      "räumliche und numerische Puzzles mit dauerhaften Entscheidungen mögen",
+      "langfristige Strukturen planen, aber regelmäßig taktisch improvisieren möchten",
+      "simultanes Spielen mit sehr wenig Wartezeit schätzen",
+      "Abwechslung durch deutlich unterschiedliche Szenarien und eine leichte Kampagne suchen",
+      "indirekte Rennen und Mehrheiten direkter Konfrontation vorziehen",
+      "Befriedigung aus Kettenreaktionen und mehrfach genutzten Aktionen ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Angriffe auf fremde Spielbereiche erwarten",
+      "dauerhafte Einträge und schwer korrigierbare frühe Fehler frustrierend finden",
+      "ein vollständig planbares Puzzle ohne zufällige Angebotsreihenfolge möchten",
+      "ungern für jedes Szenario neue Sonderregeln lernen",
+      "eine stark immersive oder simulationsnahe Weltraumerfahrung suchen",
+      "Optimierungspuzzles grundsätzlich als zu solitär empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "optimization_heavy",
+      "tactical",
+      "strategic",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "high_agency",
+      "highly_variable",
+      "multiplayer_solitaire",
+      "race_like",
+      "methodical"
+    ],
+    "similar_experience_tags": [
+      "simultaneous_optimization_puzzle",
+      "scenario_driven_flip_and_write",
+      "indirect_competitive_puzzle",
+      "campaign_puzzle_game",
+      "tactical_number_placement"
+    ],
+    "primary_experience_family": "Szenariobasiertes Flip-and-Write-Optimierungspuzzle",
+    "secondary_experience_families": [
+      "Simultanes Zahlenplatzierungsspiel",
+      "Kampagnen-Puzzlespiel",
+      "Indirektes Zielrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Welcome to the Moon ist ein simultanes Flip-and-Write mit acht deutlich unterschiedlichen Abenteuern und einer verbindenden Kampagne. In jeder Runde wählen alle aus denselben drei Zahlen-Aktions-Kombinationen und tragen ihre Wahl nach den Regeln des aktuellen Szenarios auf dem eigenen Blatt ein. Der Kernreiz liegt in langfristig tragfähigen Strukturen, effizienten Kettenzügen und der taktischen Anpassung an wechselnde Karten. Direkte Angriffe fehlen; Interaktion entsteht vor allem durch gemeinsame Missionen, Mehrheiten und Rennen, weshalb das Spiel eine deutliche Multiplayer-Solitaire-Tendenz besitzt. Die Kartenreihenfolge erzeugt Unsicherheit, doch mehrere Optionen und flexible Aktionen erhalten ein hohes Kontrollgefühl. Es passt besonders zu Spielern, die abwechslungsreiche Optimierungspuzzles, paralleles Spiel und indirekten Wettbewerb mögen.",
+    "preference_match_signals": [
+      "mag simultane Optimierungspuzzles",
+      "mag taktische Anpassung an ein wechselndes Angebot",
+      "mag langfristige Planung mit räumlichen Einschränkungen",
+      "mag Kettenreaktionen und effiziente Kombinationszüge",
+      "mag wenig Downtime",
+      "mag Szenariovielfalt und Kampagnenfortschritt",
+      "mag indirekte Konkurrenz"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Multiplayer-Solitaire-Tendenz",
+      "möchte direkte Konfrontation",
+      "mag keine dauerhaften Einträge",
+      "möchte keinen Einfluss zufälliger Kartenreihenfolgen",
+      "lernt ungern neue Szenarioregeln",
+      "sucht starke thematische Immersion"
+    ],
+    "comparison_keywords": [
+      "flip_and_write",
+      "simultaneous",
+      "optimization",
+      "number_placement",
+      "scenario_driven",
+      "campaign",
+      "low_downtime",
+      "indirect_competition",
+      "tactical_adaptation",
+      "spatial_puzzle",
+      "combo_chains",
+      "shared_goals",
+      "high_variability"
+    ],
+    "embedding_text": "Welcome to the Moon ist ein simultanes Flip-and-Write-Optimierungsspiel, in dem alle aus denselben drei Kombinationen aus Zahl und Aktion wählen, ohne einander diese Optionen wegzunehmen. Die gewählte Zahl wird auf einem persönlichen Blatt eingetragen; Platzierungsregeln, Wertungen und Aktionsketten ändern sich über acht deutlich unterschiedliche Abenteuer. Entscheidungen verbinden langfristige Strukturplanung mit taktischer Anpassung: Ein Eintrag soll aktuelle Punkte oder Aktionen liefern, gemeinsame Missionen voranbringen und zugleich spätere Zahlen nicht blockieren. Interaktion bleibt indirekt und entsteht durch Rennen um Ziele, Mehrheiten und relative Positionen. Direkte Angriffe, Verhandlungen und Take-that fehlen, weshalb das Erlebnis trotz relevanter Konkurrenz stark puzzelig und teilweise solitär wirkt. Die unbekannte Kartenreihenfolge erzeugt Unsicherheit und kann konkrete Pläne stören, doch drei Optionen pro Runde und flexible Aktionen vermitteln meist hohe Kontrolle. Alle spielen parallel, wodurch kaum Downtime entsteht; gründliche Optimierer können den Rhythmus dennoch bremsen. Die Kampagne verbindet die Abenteuer durch Ereignisse, Entscheidungen und Freischaltungen und erzeugt eine leichte Mondmissionsgeschichte, während der abstrakte Zahlenkern stets sichtbar bleibt. Typische Emotionen sind Befriedigung durch effiziente Ketten, Anspannung bei knappen Zielen und Bedauern über dauerhaft ungünstige Einträge. Das Spiel passt zu Menschen, die variable Szenarien, räumliche Zahlenpuzzles, indirekten Wettbewerb und taktische Improvisation mögen, weniger zu Gruppen, die direkte Konfrontation oder starke thematische Immersion suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Mehrheits- und Renninteraktion variiert deutlich zwischen den acht Abenteuern.",
+      "Kampagnenentscheidungen und freigeschaltete Inhalte können einzelne Partien stärker thematisch oder konfrontativ wirken lassen als das Grundprofil."
+    ]
+  }
+}

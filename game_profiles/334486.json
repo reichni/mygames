@@ -1,0 +1,378 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root: Wahrzeichen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese kleine Erweiterung ergänzt Root um vier besondere Waldlichtungen, deren öffentliche Fähigkeiten die strategische Geografie der Karte verändern. Wer die jeweilige Lichtung beherrscht oder dort präsent ist, erhält je nach Wahrzeichen neue Möglichkeiten rund um Karten, Gegenstände, Bewegung oder Rekrutierung. Das Grundgefühl bleibt konfrontativ und asymmetrisch, doch einzelne Orte werden wichtiger und erzeugen zusätzliche Brennpunkte.",
+    "core_hook": "Vier öffentliche Orte verleihen einzelnen Lichtungen dauerhafte Sonderfunktionen und machen die Kontrolle über die Karte strategisch ungleichwertiger.",
+    "player_mindset": "Welches Wahrzeichen unterstützt meine Fraktion, wie lange lohnt sich der Kampf um seine Lichtung, und wem darf ich seinen Nutzen keinesfalls überlassen?",
+    "one_paragraph_summary": "Das Wahrzeichen-Pack verändert Root nicht durch ein neues Subsystem, sondern durch gezielte Eingriffe in die Karte. Der Ältestenbaum, die Schwarze Markthalle, die Verlorene Stadt und das Legendäre Schmiedewerk schaffen jeweils einen besonderen Ort, um den sich Bewegung, Präsenz und Konflikt neu ordnen. Manche Fraktionen können bestimmte Effekte leichter oder häufiger nutzen als andere, sodass die Wahrzeichen bestehende asymmetrische Stärken verstärken oder neue Gegenstrategien eröffnen können. Die Erweiterung erhöht vor allem die räumliche und taktische Varianz; Verhandlung, direkte Konfrontation und die hohe Gruppenabhängigkeit stammen weiterhin aus dem Grundspiel."
+  },
+  "core_experience": {
+    "what_you_do": "Vor der Partie wird ein Wahrzeichen in eine passende Lichtung gelegt. Während des Spiels bezieht man dessen öffentliche Sonderregel in Bewegung, Kartenmanagement, Rekrutierung, Herstellung und Gebietskontrolle ein und entscheidet, ob sich Präsenz oder Herrschaft an diesem Ort lohnt.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Neue geografische Brennpunkte",
+        "explanation": "Eine einzelne Lichtung erhält eine besondere Funktion und kann dadurch für Routen, Herrschaft und militärische Präsenz deutlich wichtiger werden als ihre Nachbarn."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an eine veränderte Karte",
+        "explanation": "Jedes Wahrzeichen verändert andere Teile des Entscheidungsraums, sodass vertraute Fraktionen ihre Prioritäten und Eröffnungen anpassen müssen."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Fraktionsabhängiger Nutzen",
+        "explanation": "Die öffentlichen Effekte sind nicht für alle Fraktionen gleich wertvoll; Reichweite, Rekrutierungslogik, Kartenbedarf und Herstellungsfähigkeit bestimmen, wer besonders profitiert."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Kleine Regel, weitreichende Folgen",
+        "explanation": "Ein lokal begrenzter Effekt kann Bündnisse, Angriffsziele und die politische Bewertung der Kartenposition verändern, ohne Root um ein umfangreiches Zusatzsystem zu erweitern."
+      }
+    ],
+    "distinctive_traits": [
+      "Jede Partie verwendet normalerweise nur eines der vier Wahrzeichen, wodurch eine einzelne Sonderregel die Karte klar prägt, statt mehrere Zusatzmodule zu überlagern.",
+      "Die Verlorene Stadt verändert die Zugehörigkeit ihrer Lichtung zu den Farben und erweitert dadurch Karten-, Bewegungs- und Herstellungsoptionen.",
+      "Die Schwarze Markthalle schafft einen besonderen Kartenumschlag, bei dem Karten verdeckt angeboten und später von dort genommen werden können.",
+      "Das Legendäre Schmiedewerk macht Gegenstände an einem konkreten Ort verfügbar und lenkt dadurch Herstellung und Zugriff auf den Gegenstandsvorrat räumlich.",
+      "Der Ältestenbaum eröffnet eine besondere Rekrutierungsmöglichkeit und macht seine Lichtung zu einem potenziellen Ausgangspunkt für zusätzliche Präsenz.",
+      "Die Auswirkungen sind wegen Roots Fraktionsasymmetrie und Kartenlayout nicht vollständig symmetrisch oder gleich stark."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 7,
+    "group_dependency": 9,
+    "downtime": 5,
+    "parallel_play": 2,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Wahrzeichen liegen auf der gemeinsamen Karte und ihre Vorteile können nicht isoliert genutzt werden. Präsenz, Herrschaft, Bewegung und Angriffe anderer Fraktionen bestimmen fortlaufend, wer Zugang erhält und wie sicher dieser Zugang ist.",
+    "tension": "Ein attraktives Wahrzeichen kann eine Lichtung zum Brennpunkt machen, doch sein Wert schwankt mit Fraktionen, Kartenlage und Partiephase. Spannung entsteht aus der Frage, ob man Ressourcen in seine Kontrolle investiert oder einen Rivalen dort gewähren lässt.",
+    "confrontation": "Die Erweiterung fügt keine grundsätzlich neue Angriffsform hinzu, gibt bestehenden Kämpfen aber zusätzliche Ziele. Besonders wertvolle Wahrzeichen können direkte Angriffe, Blockaden und politische Gegenreaktionen provozieren.",
+    "planning_vs_reacting": "Root belohnt weiterhin langfristige Fraktionsplanung, doch das gewählte Wahrzeichen verändert Routen, Kartenökonomie und Prioritäten. Da Gegner den Ort besetzen oder seinen Effekt ebenfalls nutzen können, bleibt kurzfristige Anpassung zentral.",
+    "uncertainty_and_luck": "Karten, Kampfwürfel und gegnerische Absichten erzeugen die übliche Unsicherheit des Grundspiels. Die Wahrzeichen selbst sind überwiegend offene, planbare Regeln; die Schwarze Markthalle ergänzt jedoch verdeckten Kartenumschlag.",
+    "communication": "Die Effekte verlangen formal kaum zusätzliche Kommunikation, liefern aber neue Argumente für Drohungen, Absprachen und gemeinsame Eindämmung. Wie stark dies ausgespielt wird, hängt deutlich von der Gruppe ab.",
+    "downtime_and_parallel_play": "Die Erweiterung verändert Roots überwiegend sequenziellen Ablauf kaum. Fremde Züge bleiben relevant, weil sich Herrschaft und Zugang zum Wahrzeichen ändern können, doch komplexe Fraktionszüge können weiterhin Wartezeit erzeugen.",
+    "humor": "Humor ist kein Ziel des Moduls. Er entsteht höchstens aus Tischgesprächen, überraschenden Machtwechseln oder dem Missverhältnis zwischen einem scheinbar kleinen Ort und dem heftigen Streit darum.",
+    "emotional_intensity": "Der Gewinn oder Verlust einer wichtigen Lichtung kann Triumph, Frustration und Schadenfreude auslösen. Die Wahrzeichen verstärken solche Momente punktuell, während die grundlegende Intensität aus Root selbst stammt.",
+    "theme": "Die Orte besitzen Funktionen, die zu ihrer Identität passen: Markt, Stadt, Schmiede und Baum wirken wie besondere Einrichtungen des Waldlands. Ihre Regeln greifen nachvollziehbar in Handel, Zugehörigkeit, Herstellung und Rekrutierung ein.",
+    "player_agency": "Die Effekte sind offen und können strategisch eingeplant werden. Dennoch begrenzen Fraktionsfähigkeiten, Kartenlage und die Reaktionen mehrerer Gegner, wie frei man den Vorteil tatsächlich nutzen kann.",
+    "mistakes_and_recovery": "Wer die Bedeutung eines Wahrzeichens falsch einschätzt, kann Position, Tempo oder Kartenökonomie verlieren. Eine Rückkehr bleibt durch Diplomatie und gegenseitige Eindämmung möglich, ist aber stark von der Tischlage abhängig."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "negotiation",
+      "shared_incentives",
+      "indirect_competition",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Wahrzeichen sind öffentliche Ressourcen auf einer umkämpften Karte. Mehrere Fraktionen können von ihnen profitieren, doch Zugang und Sicherheit hängen von Position, Herrschaft und der Bereitschaft anderer ab, einen Vorteil zu dulden. Dadurch entstehen neue Konfliktachsen und politische Fragen: Ist der aktuelle Nutzer wirklich die grösste Bedrohung, lohnt ein gemeinsamer Angriff, oder bindet der Kampf nur Kräfte zugunsten eines Dritten?",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "political_positioning",
+      "opportunism",
+      "tempo_management",
+      "threat_assessment"
+    ],
+    "description": "Das Modul ergänzt die üblichen Root-Entscheidungen um die Bewertung eines besonderen Ortes. Man wägt ab, ob sein Effekt den Aufwand für Bewegung, Präsenz oder Verteidigung rechtfertigt, wie er mit der eigenen Fraktion zusammenspielt und ob ein Gegner durch ihn gefährlich beschleunigt wird.",
+    "interesting_dilemmas": "Ein Wahrzeichen kann nützlich sein, ohne dass dauerhafte Kontrolle effizient wäre. Häufig muss man zwischen kurzfristigem Zugriff, langfristiger Sicherung und dem Angriff auf einen Rivalen wählen; zu viel Aufmerksamkeit für den besonderen Ort kann andere Teile der Karte preisgeben.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine falsche Einschätzung des fraktionsabhängigen Nutzens kann einem Gegner zusätzliche Karten, Rekrutierung, Herstellungsmöglichkeiten oder räumliche Flexibilität überlassen. Da Root Tempoverluste und schlecht geschützte Positionen hart bestrafen kann, wirken solche Fehler oft über mehrere Züge nach.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Das Wahrzeichen und seine Regel sind offen, doch sein tatsächlicher Wert hängt von Fraktionskombination, Kartenlayout, Kartenhänden und gegnerischen Plänen ab. Die Schwarze Markthalle bringt zusätzlich verdeckte Karten in einen öffentlichen Umschlag. Der grösste Unsicherheitsfaktor bleibt, wie andere Fraktionen auf einen entstehenden Vorteil reagieren.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Besondere Orte im Waldland, die Handel, Rekrutierung, Herstellung und die Identität einer Lichtung beeinflussen",
+    "integration_level": "integrated",
+    "description": "Die Wahrzeichen funktionieren nicht nur als benannte Bonusfelder. Die Verlorene Stadt besitzt eine besondere kulturelle Zugehörigkeit, die Markthalle verändert den Kartenverkehr, die Schmiede stellt Gegenstände bereit und der Ältestenbaum unterstützt Präsenz durch Rekrutierung. Diese Funktionen sind abstrakt, erzeugen aber thematisch nachvollziehbare Gründe, bestimmte Orte aufzusuchen und um sie zu kämpfen.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wer das Wahrzeichen erreicht, wer seine Lichtung beherrscht und welche Fraktion durch den Effekt beschleunigt wird. Gleichzeitig werden mögliche Gegenmassnahmen, Bündnisse und die Glaubwürdigkeit von Bedrohungsbehauptungen bewertet.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "rivalry",
+      "pressure",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "regret"
+    ],
+    "description": "Die Wahrzeichen erzeugen zusätzliche Momente des Begehrens und der Bedrohungsbewertung. Ein rechtzeitig eroberter oder geschickt genutzter Ort fühlt sich clever an; sein Verlust kann besonders ärgerlich sein, wenn dadurch eine ganze Zugfolge oder Fraktionsstrategie gestört wird."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Modul erzeugt keinen verlässlichen Systemhumor. Komik entsteht vor allem, wenn die Gruppe die politische Überhöhung eines Wahrzeichens kommentiert oder ein aufwendig erkämpfter Vorteil sofort wieder verloren geht.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "area_control",
+      "positional_pressure",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "economic_pressure"
+    ],
+    "description": "Die Erweiterung setzt neue Anreize für den bereits zentralen Konflikt von Root. Ein Wahrzeichen kann zum militärischen Ziel, zum Durchgangsknoten oder zum politischen Streitpunkt werden. Nicht jeder Effekt verlangt formale Herrschaft, doch Gegner können Zugang durch Präsenz, Angriffe und räumlichen Druck erschweren.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "very_high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Das Modul fügt nur eine kompakte öffentliche Sonderregel hinzu und verändert den grundlegenden Rhythmus von Root kaum. Es erhöht jedoch die Zahl räumlicher und politischer Faktoren, die vor einem Zug geprüft werden, besonders wenn mehrere Fraktionen denselben Ort nutzen oder bedrohen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Die Züge bleiben nacheinander und können bei komplexen Fraktionen oder gründlichen Spielern länger dauern. Das Wahrzeichen hält die Aufmerksamkeit teilweise hoch, weil fremde Bewegungen und Kämpfe seinen Zugang verändern; echte parallele Abwicklung entsteht aber nicht.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die einzelne Wahrzeichenregel ist überschaubar. Anspruchsvoll ist nicht ihr Verständnis, sondern die Einschätzung ihrer Wechselwirkungen mit unterschiedlichen Fraktionen, Karten und politischen Lagen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Schon die Platzierung und Art des Wahrzeichens beeinflussen Eröffnungsrouten und die Bewertung benachbarter Lichtungen. Manche Fraktionen können früh profitieren, während andere zunächst beobachten oder Gegenpositionen aufbauen.",
+    "midgame": "Mit wachsender Präsenz wird deutlicher, wer den Effekt am effizientesten nutzt. Das Wahrzeichen kann zum Brennpunkt von Angriffen und Absprachen werden oder als opportunistisch genutzte Infrastruktur im Hintergrund bleiben.",
+    "endgame": "Späte Nutzung kann entscheidende Karten, Gegenstände, Rekrutierung oder Bewegungsoptionen liefern. Gleichzeitig kann ein Kampf um das Wahrzeichen vom eigentlichen Siegpfad ablenken, sodass seine Bedeutung bis zum Ende situationsabhängig bleibt.",
+    "tension_curve": "variable",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Vier deutlich unterschiedliche Wahrzeichen treffen auf wechselnde Karten, Fraktionskombinationen und Sitzreihenfolgen. Da jede Fraktion die Effekte anders bewertet und Gruppen unterschiedlich aggressiv auf Vorteile reagieren, kann dasselbe Wahrzeichen verschiedene Konfliktmuster erzeugen. Die Erweiterung steigert die Varianz gezielt, ohne den Kernablauf auszutauschen."
+  },
+  "friction_points": [
+    {
+      "type": "balance_dependency",
+      "aspect": "Fraktionsabhängig ungleicher Nutzen",
+      "why_it_may_bother_some_players": "Bestimmte Fraktionen können ein Wahrzeichen leichter erreichen oder seinen Effekt effizienter verwerten. Wer möglichst symmetrische Zusatzmodule erwartet, kann diese bewusst ungleiche Wirkung als störend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Zusätzlicher umkämpfter Brennpunkt",
+      "why_it_may_bother_some_players": "Ein attraktives Wahrzeichen kann Angriffe und Blockaden auf eine bestimmte Lichtung konzentrieren und dadurch bereits exponierte Fraktionen stärker unter Druck setzen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Politische Korrektur bleibt Sache der Gruppe",
+      "why_it_may_bother_some_players": "Wenn die Gruppe den überproportionalen Nutzen einer Fraktion nicht erkennt oder nicht eindämmen will, kann das Wahrzeichen bestehende Vorteile verstärken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr Wechselwirkungen auf der Karte",
+      "why_it_may_bother_some_players": "Die zusätzliche Ortsregel ist einfach, erweitert aber die ohnehin anspruchsvolle Bewertung von Reichweite, Herrschaft, Karten und Fraktionsfähigkeiten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Sonderregel für eine einzelne Lichtung",
+      "why_it_may_bother_some_players": "Die Verlorene Stadt und andere Wahrzeichen verändern gewohnte Annahmen über Lichtungen, Karten oder Aktionen. Wer Root möglichst ohne lokale Ausnahmen spielen möchte, erhält zusätzlichen Prüfaufwand.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezieltes Gewähren oder Verweigern des Zugangs",
+      "why_it_may_bother_some_players": "Spät in der Partie kann die Entscheidung, wen man an einem wichtigen Wahrzeichen angreift oder duldet, den Ausgang zwischen anderen Fraktionen beeinflussen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root-Partien mit einer kleinen, aber strategisch weitreichenden Kartenveränderung variieren möchten",
+      "gerne beobachten, welche Fraktion aus einer öffentlichen Fähigkeit den grössten Nutzen zieht",
+      "räumliche Brennpunkte und Kämpfe um besondere Orte mögen",
+      "Freude an taktischer Anpassung an Fraktionskombination und Kartenlage haben",
+      "politische Diskussionen über Bedrohungen und gemeinsame Eindämmung schätzen",
+      "asymmetrische Wechselwirkungen interessanter finden als vollkommen gleichmässige Vorteile"
+    ],
+    "less_suitable_for_players_who": [
+      "Root möglichst ohne zusätzliche lokale Sonderregeln spielen möchten",
+      "ungleiche Vorteile zwischen Fraktionen grundsätzlich störend finden",
+      "direkte Konflikte um strategisch wichtige Orte vermeiden möchten",
+      "eine umfangreiche neue Fraktion oder ein grosses eigenständiges Subsystem erwarten",
+      "politische Selbstregulierung durch die Spielgruppe ungern als Teil der Balance akzeptieren",
+      "bereits die räumlichen und regeltechnischen Wechselwirkungen des Grundspiels als überfordernd empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "confrontational",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "group_dependent",
+      "political",
+      "highly_variable",
+      "spatial"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "tactical_area_control",
+      "political_map_control",
+      "shared_incentive_game",
+      "high_interaction_strategy"
+    ],
+    "primary_experience_family": "Modulare Erweiterung für asymmetrischen Kartenkonflikt",
+    "secondary_experience_families": [
+      "Taktische Gebietskontrolle",
+      "Politische Mehrparteienkonfrontation",
+      "Variable Karteninfrastruktur"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Root: Wahrzeichen ergänzt Root um vier alternative besondere Orte, von denen jeweils einer eine Lichtung und damit die strategische Geografie der Karte verändert. Je nach Wahrzeichen entstehen neue Möglichkeiten für Kartenumschlag, Rekrutierung, Gegenstände oder die farbliche Zugehörigkeit einer Lichtung. Der Kernreiz liegt darin, den fraktionsabhängigen Wert dieses öffentlichen Effekts richtig einzuschätzen: selbst nutzen, militärisch sichern, nur kurzfristig aufsuchen oder einem gefährlichen Gegner verwehren. Die Erweiterung bleibt sehr interaktiv, konfrontativ und politisch, weil Zugang und Kontrolle von der gemeinsamen Kartenlage abhängen. Ihre Regeln sind kompakt, ihre Wechselwirkungen mit asymmetrischen Fraktionen jedoch anspruchsvoll und nicht immer gleichmässig. Sie passt besonders zu Gruppen, die Root bereits mögen und mit wenig Zusatzaufwand mehr räumliche Varianz, taktische Anpassung und neue Konfliktgeschichten wünschen.",
+    "preference_match_signals": [
+      "mag asymmetrische Konfliktspiele",
+      "mag hohe Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag räumliche Brennpunkte",
+      "mag politische Bedrohungsbewertung",
+      "mag modulare Variabilität",
+      "mag emergente Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keine fraktionsabhängig ungleichen Vorteile",
+      "mag keine gruppenabhängige Balance",
+      "möchte keine zusätzlichen Regelausnahmen",
+      "bevorzugt weitgehend solitäre Optimierung",
+      "erwartet eine umfangreiche neue Fraktion"
+    ],
+    "comparison_keywords": [
+      "landmarks",
+      "asymmetric_conflict",
+      "area_control",
+      "map_variability",
+      "positional_pressure",
+      "public_powers",
+      "political",
+      "high_interaction",
+      "tactical",
+      "faction_synergy",
+      "shared_incentives",
+      "modular_expansion"
+    ],
+    "embedding_text": "Root: Wahrzeichen ist eine kompakte modulare Erweiterung, die eine einzelne Lichtung der gemeinsamen Karte mit einer besonderen öffentlichen Funktion versieht. Die vier alternativen Orte verändern Kartenumschlag, Rekrutierung, Gegenstandsverfügbarkeit oder die farbliche Zugehörigkeit einer Lichtung. Dadurch wird die Karte strategisch ungleichwertiger: Spieler müssen entscheiden, ob sie den Ort früh erreichen, dauerhaft sichern, nur situativ nutzen oder einem Rivalen verwehren. Der Wert eines Wahrzeichens hängt stark von Fraktion, Kartenlayout, Kartenhand und Partiephase ab. Manche Fraktionen profitieren leichter oder stärker, weshalb Bedrohungsbewertung und politische Selbstregulierung der Gruppe wichtig bleiben. Die Erweiterung erzeugt hohe Interaktion durch Gebietskontrolle, Blockaden, direkte Angriffe, räumlichen Druck und Verhandlungen, ohne ein umfangreiches neues Subsystem einzuführen. Planung bleibt wichtig, doch gegnerische Bewegungen und wechselnde Herrschaft verlangen häufige taktische Anpassung. Zufall stammt vor allem aus Karten und Kämpfen des Grundspiels; die Wahrzeichen selbst sind überwiegend offen und planbar, während die Schwarze Markthalle verdeckten Kartenumschlag ergänzt. Thematisch wirken Markt, Stadt, Schmiede und Baum als nachvollziehbare Einrichtungen des Waldlands. Typische Emotionen sind Spannung, Rivalität, Triumph und Frustration beim Gewinn oder Verlust eines Brennpunkts. Reibung entsteht durch fraktionsabhängig ungleiche Vorteile, zusätzliche lokale Ausnahmen, mögliche Analyseparalyse und Kingmaking. Geeignet ist das Modul für erfahrene Root-Gruppen, die mit wenig Regelaufwand mehr räumliche Varianz, politische Konflikte und emergente Geschichten suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die konkrete Stärke einzelner Wahrzeichen variiert erheblich mit Karte, Fraktionskombination und Regelauslegung der verwendeten Root-Fassung.",
+      "Downtime, Kommunikationsintensität und Kingmaking-Potenzial werden überwiegend vom Grundspiel und der jeweiligen Gruppe bestimmt; das Wahrzeichen-Pack verändert sie nur indirekt."
+    ]
+  }
+}

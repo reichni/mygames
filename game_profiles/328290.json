@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die Tavernen im Tiefen Thal: Zimmer frei!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt das Tavernen-Deckbuilding um zusätzliche Gäste, Personal und Ausbauoptionen, die neue Wege für Einkommen, Bier und Siegpunkte eröffnen. Man zieht weiterhin Karten in die eigene Taverne, setzt Würfel auf passende Aktionsplätze und verbessert schrittweise Deck und Tableau. Der Reiz liegt in mehr Kombinationsmöglichkeiten und variableren Entwicklungswegen, allerdings auch in einer höheren Dichte kleiner Effizienzentscheidungen.",
+    "core_hook": "Die Erweiterung öffnet zusätzliche Entwicklungswege für die eigene Taverne und macht aus dem geradlinigen Deckbau ein variableres Optimierungsgefüge.",
+    "player_mindset": "Welche neuen Gäste, Mitarbeiter und Ausbauten passen zu meinem Deck, und wie verwandle ich die aktuelle Kartenauslage und meine Würfel möglichst effizient in eine stärkere Taverne?",
+    "one_paragraph_summary": "Zimmer frei! erweitert das Grundspiel, ohne dessen Kern zu ersetzen: Karten bestimmen, welche Bereiche der eigenen Taverne in einer Runde aktiv werden, Würfel verteilen die verfügbaren Aktionen, und neue Karten sowie Ausbauten verbessern den künftigen Ertrag. Die zusätzlichen Inhalte erhöhen strategische Vielfalt und Kombinationspotenzial, verlangen aber weiterhin viel taktische Anpassung an Kartenziehen, Würfel und Marktangebot. Die Konkurrenz bleibt überwiegend indirekt; andere beeinflussen vor allem die gemeinsame Auslage und einzelne knappe Gelegenheiten. Das Erlebnis ist daher vor allem ein ruhiges, belohnendes Optimierungspuzzle mit wachsender Engine und moderatem Zufall."
+  },
+  "core_experience": {
+    "what_you_do": "Man entwickelt die eigene Taverne über mehrere Runden weiter, indem man gezogene Gäste und Personal auslegt, Würfel auf aktivierte Bereiche verteilt, Einkommen und Bier erzeugt, neue Karten erwirbt und zusätzliche Ausbauoptionen der Erweiterung in die eigene Engine einbindet. Dabei wägt man kurzfristige Erträge gegen Deckqualität, Synergien und spätere Wertung ab.",
+    "central_appeal": [
+      {
+        "type": "engine_building",
+        "label": "Eine vielseitigere Taverne entwickeln",
+        "explanation": "Neue Karten und Ausbauoptionen erweitern die Wege, auf denen sich Einkommen, Bier, Kartennachschub und Punkte gegenseitig verstärken."
+      },
+      {
+        "type": "optimization",
+        "label": "Kartenauslage und Würfel effizient verzahnen",
+        "explanation": "Jede Runde stellt ein neues Puzzle dar: Die gezogenen Karten legen die verfügbaren Arbeitsplätze fest, während die Würfel möglichst ertragreich darauf verteilt werden müssen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit wechselnden Möglichkeiten arbeiten",
+        "explanation": "Kartenziehen, Würfelergebnisse und das aktuelle Angebot verhindern einen vollständig festen Plan und belohnen flexible Nutzung der gerade verfügbaren Kombinationen."
+      },
+      {
+        "type": "combo_building",
+        "label": "Neue Synergien entdecken",
+        "explanation": "Die Erweiterungsmodule schaffen zusätzliche Verbindungen zwischen Gästen, Personal und Tavernenentwicklung, wodurch spezialisierte Decks und befriedigende Kettenzüge wahrscheinlicher werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verbreitert die Entwicklungswege des Grundspiels, statt dessen Deckbau- und Würfelpuzzle grundsätzlich zu verändern.",
+      "Neue Inhalte lassen sich modular in ein bereits modulares Grundspiel integrieren, sodass die gewünschte Dichte des Optimierungspuzzles angepasst werden kann.",
+      "Die eigene Taverne bleibt zugleich Kartenauslage, Aktionsplan und Engine; Verbesserungen verändern daher unmittelbar, welche Züge künftig möglich werden.",
+      "Mehr Karten- und Ausbauoptionen erhöhen die strategische Vielfalt, aber auch den Aufwand, Synergien und langfristige Folgen einzuschätzen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 5,
+    "confrontation": 1,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 2,
+    "downtime": 4,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die meisten Entscheidungen betreffen die eigene Taverne. Konkurrenz entsteht vor allem über das gemeinsame Kartenangebot und dadurch, dass begehrte Optionen vor dem eigenen Zugriff verschwinden können; direkte Eingriffe sind kaum prägend.",
+    "tension": "Spannung entsteht aus der Frage, welche Karten aufgedeckt werden, ob die Würfel zu den aktivierten Bereichen passen und ob eine geplante Anschaffung rechtzeitig gelingt. Sie bleibt eher puzzelartig als konfrontativ.",
+    "confrontation": "Die Erweiterung macht das System nicht zu einem Angriffsspiel. Andere können Pläne indirekt durch ihre Käufe beeinflussen, beschädigen aber die eigene Engine normalerweise nicht.",
+    "planning_vs_reacting": "Deckzusammensetzung und Tavernenentwicklung verlangen einen mehrstufigen Plan, doch jede Runde muss dieser an die gezogenen Karten, Würfel und das verfügbare Angebot angepasst werden. Die Erweiterung erhöht sowohl die Zahl langfristiger Richtungen als auch die taktischen Abzweigungen.",
+    "uncertainty_and_luck": "Kartenziehen und Würfel bestimmen die konkrete Ausgangslage einer Runde. Deckbau, Personal, Ausbauten und flexible Würfelverwendung erlauben jedoch, Wahrscheinlichkeiten zu verbessern und ungünstige Ergebnisse teilweise abzufedern.",
+    "communication": "Verbaler Austausch ist für das Funktionieren des Spiels kaum nötig. Gespräche drehen sich typischerweise um überraschende Auslagen, starke Kombinationen oder den Vergleich der Tavernen, nicht um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Viele Überlegungen zur eigenen Auslage können parallel erfolgen. Sobald Käufe, Sonderfähigkeiten oder komplexere Kombinationen nacheinander abgewickelt werden, kann die zusätzliche Entscheidungsdichte dennoch zu merklichen Pausen führen.",
+    "humor": "Das Wirtshausmotiv kann gelegentlich charmante oder leicht komische Situationen erzeugen, doch Humor ist weder mechanischer Kern noch verlässlich präsent.",
+    "emotional_intensity": "Gelungene Ketten und besonders produktive Runden erzeugen Zufriedenheit und Vorfreude. Frust entsteht eher durch unpassende Zieh- oder Würfelergebnisse als durch Aktionen der Mitspieler.",
+    "theme": "Gäste bringen Einnahmen, Bier lockt neue Kundschaft an, Personal verbessert Abläufe und Ausbauten machen die Taverne leistungsfähiger. Diese Zusammenhänge sind nachvollziehbar, bleiben aber deutlich von abstrakter Effizienzoptimierung geprägt.",
+    "player_agency": "Trotz Zufall entscheiden Deckzusammensetzung, Ausbauprioritäten und Würfelverteilung wesentlich über den Erfolg. Die Erweiterung vergrößert den Handlungsspielraum, ohne die zufällige Rundenauslage vollständig kontrollierbar zu machen.",
+    "mistakes_and_recovery": "Unpassende Käufe oder ein unausgewogenes Deck wirken über mehrere Runden nach, sind aber selten sofort vernichtend. Späte Kurswechsel sind möglich, verlieren jedoch an Wert, weil neue Karten und Ausbauten weniger oft genutzt werden können."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing"
+    ],
+    "description": "Die Erweiterung bleibt überwiegend auf die Optimierung persönlicher Tavernen ausgerichtet. Mitspieler sind vor allem deshalb relevant, weil sie Karten oder andere offen verfügbare Optionen nehmen und das Tempo des Punktewettlaufs vorgeben. Wer starke direkte Wechselwirkungen sucht, findet hier nur begrenzte Konkurrenz.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "resource_management",
+      "engine_building",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Entscheidungen verbinden Deckpflege, Tavernenentwicklung und die effiziente Nutzung der aktuellen Würfel. Die Erweiterung fügt weitere Investitionsziele und Synergien hinzu, sodass man häufiger zwischen sofortigem Ertrag, besserer Deckstruktur und langfristiger Spezialisierung abwägt.",
+    "interesting_dilemmas": "Soll man eine sofort starke Karte kaufen oder eine weniger spektakuläre Option wählen, die das Deck langfristig konsistenter macht? Ist ein Ausbau jetzt den entgangenen kurzfristigen Ertrag wert? Nutzt man Würfel für sichere Ressourcen oder versucht man, eine anspruchsvollere Kombination vorzubereiten?",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schwache Kartenkäufe verdünnen das Deck, und zu spät erworbene Verbesserungen amortisieren sich kaum. Einzelne ineffiziente Runden sind meist verkraftbar, wiederholte Fehlpriorisierungen führen jedoch zu einem spürbaren Rückstand.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "variable_market",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Das eigene Deck begrenzt und formt die möglichen Kartenauslagen, bleibt aber in seiner Reihenfolge ungewiss. Würfel und wechselnde Kaufoptionen erzeugen zusätzliche Schwankungen. Die Erweiterung erhöht die Vielfalt möglicher Situationen und damit den Anpassungsbedarf.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Betrieb einer wachsenden mittelalterlichen Taverne mit Gästen, Personal, Bierwirtschaft und zusätzlichen Räumen beziehungsweise Ausbauoptionen.",
+    "integration_level": "supported",
+    "description": "Die ökonomischen Kreisläufe sind thematisch gut lesbar: Gäste erzeugen Einnahmen, Bier dient der Kundengewinnung, Personal verbessert den Betrieb und neue Bereiche erweitern die Taverne. Im Detail werden Entscheidungen jedoch vor allem als Karten-, Würfel- und Effizienzpuzzle erlebt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "puzzle_like",
+      "methodical",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man prüft die eigene Kartenauslage, plant mögliche Würfelzuweisungen, beobachtet Veränderungen im gemeinsamen Angebot und vergleicht grob die Entwicklung der anderen Tavernen. Viele Überlegungen sind parallel möglich, doch fremde Käufe können eine Neubewertung erzwingen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "surprise",
+      "frustration",
+      "regret",
+      "delight"
+    ],
+    "description": "Das Spiel belohnt vor allem mit dem Gefühl, eine immer produktivere Taverne gebaut und eine schwierige Auslage effizient genutzt zu haben. Überraschung und gelegentlicher Frust kommen durch Kartenziehen und Würfel hinzu; offene Rivalität oder starke soziale Emotionen bleiben selten."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Komik entsteht gelegentlich aus ungewöhnlichen Gästekombinationen, glücklichen oder unglücklichen Auslagen und Kommentaren am Tisch. Das System zielt jedoch primär auf Optimierung statt auf Pointen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt äußert sich hauptsächlich darin, dass Mitspieler begehrte Optionen aus dem gemeinsamen Angebot nehmen oder beim Aufbau ihrer Punkte-Engine schneller vorankommen. Direkte Angriffe, Zerstörung und Take-that spielen keine prägende Rolle.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die vertraute Abfolge aus Kartenaufdecken, Würfelwahl, Aktionsnutzung und Investitionen bleibt erhalten. Zusätzliche Module machen einzelne Runden gehaltvoller und können den Spielfluss verlangsamen, wenn mehrere neue Effekte und Ausbaupfade gleichzeitig geprüft werden.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da jeder hauptsächlich die eigene Taverne löst, kann viel parallel geplant werden. Bei entscheidungsfreudigen Gruppen bleibt die Wartezeit moderat; gründliche Optimierer können durch die größere Zahl an Optionen und Kombinationsprüfungen längere Pausen verursachen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die neuen Regeln erweitern ein bekanntes Grundgerüst, doch ihre effiziente Verzahnung mit Deckzusammensetzung, Würfelökonomie und den bereits vorhandenen Modulen erschließt sich erst über mehrere Partien.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Entwicklungsrichtung und erste Deckverbesserungen festgelegt. Neue Optionen der Erweiterung machen diese Weichenstellung variabler, ohne sofort große Erträge zu liefern.",
+    "midgame": "Die Taverne beginnt verlässlichere Kombinationen zu erzeugen, und Entscheidungen zwischen Spezialisierung, Deckpflege und weiteren Ausbauten werden dichter. Hier zeigt sich am stärksten, ob die gewählten Elemente zusammenarbeiten.",
+    "endgame": "Späte Runden konzentrieren sich auf große Ertragsketten und die Umwandlung der aufgebauten Engine in Punkte. Neue Investitionen müssen sich sofort lohnen, wodurch kurzfristige Optimierung die langfristige Entwicklung ablöst.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Zusätzliche Karten, Ausbauwege und modular kombinierbare Inhalte erhöhen die Zahl sinnvoller Entwicklungsrichtungen deutlich. Unterschiedliche Ziehfolgen und Angebote verändern die taktische Umsetzung, während die geringe soziale Interaktion dafür sorgt, dass die konkrete Gruppe das Erlebnis weniger stark verändert."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weiterhin geringe direkte Wechselwirkung",
+      "why_it_may_bother_some_players": "Die zusätzlichen Systeme vertiefen vor allem das persönliche Optimierungspuzzle; wer durch eine Erweiterung mehr Konflikt oder gemeinsame Dynamik erwartet, erhält davon nur wenig.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr Optionen und Synergien pro Runde",
+      "why_it_may_bother_some_players": "Die größere Zahl an Karten, Ausbauten und möglichen Kombinationen kann gründliche Spieler zu langen Effizienzberechnungen verleiten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von Kartenziehen und Würfeln",
+      "why_it_may_bother_some_players": "Auch ein gut geplantes Deck liefert nicht immer die gewünschte Auslage, und unpassende Würfel können eine vorbereitete Runde abschwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Höhere Systemdichte durch zusätzliche Module",
+      "why_it_may_bother_some_players": "Wer bereits das vollständige Grundspiel als ausreichend dicht empfindet, kann die zusätzlichen Effekte und Entwicklungspfade als unnötige Verwaltungs- und Prüflast erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Frühe Enginevorteile wirken über mehrere Runden",
+      "why_it_may_bother_some_players": "Eine effizient aufgebaute Taverne profitiert wiederholt von ihren Verbesserungen, während späte Korrekturen weniger Zeit haben, ihren Aufwand zurückzuzahlen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das Grundspiel mögen und vor allem mehr strategische Wege statt grundlegend neuer Interaktion suchen",
+      "gerne Deckbau, Würfelplatzierung und Tableauentwicklung in einem persönlichen Optimierungspuzzle verzahnen",
+      "langfristig eine Engine planen, aber jede Runde auf Kartenziehen und Würfelergebnisse reagieren möchten",
+      "Freude daran haben, neue Synergien zwischen Gästen, Personal und Ausbauten zu entdecken",
+      "modulare Erweiterungen schätzen, mit denen sich die gewünschte Systemdichte anpassen lässt"
+    ],
+    "less_suitable_for_players_who": [
+      "von einer Erweiterung deutlich mehr direkte Spielerinteraktion oder Konflikt erwarten",
+      "Kartenziehen und Würfel als störenden Kontrollverlust empfinden",
+      "möglichst wenige Sonderoptionen und ein schlankes Optimierungspuzzle bevorzugen",
+      "bei fremden Optimierungszügen möglichst gar nicht warten möchten",
+      "starke Aufholmechanismen oder häufige Führungswechsel wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "engine_builder",
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "reactive",
+      "puzzle_like",
+      "multiplayer_solitaire",
+      "methodical",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "deck_building_optimization",
+      "dice_allocation_puzzle",
+      "low_interaction_euro",
+      "modular_tableau_builder"
+    ],
+    "primary_experience_family": "Deckbaugestütztes Engine-Building und Effizienzoptimierung",
+    "secondary_experience_families": [
+      "Würfelplatzierungspuzzle",
+      "Modulare Tableauentwicklung",
+      "Taktische Ressourcenökonomie"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Zimmer frei! ist eine modulare Erweiterung für Die Tavernen im Tiefen Thal und vertieft dessen Verbindung aus Deckbau, Würfelplatzierung und Tavernenentwicklung. Spieler decken Gäste und Personal aus ihrem eigenen Deck auf, verteilen Würfel auf aktivierte Bereiche und investieren Erträge in neue Karten sowie zusätzliche Entwicklungsmöglichkeiten. Der Kernreiz liegt in mehr Synergien, Spezialisierungen und langfristigen Ausbaupfaden, die jede Runde mit einer wechselnden Kartenauslage und Würfelergebnissen in Einklang gebracht werden müssen. Die Interaktion bleibt gering und überwiegend auf Konkurrenz um offen verfügbare Optionen beschränkt. Das Spielgefühl ist analytisch, belohnend und puzzelartig, mit hoher eigener Gestaltungsmacht, aber moderatem Zufall. Besonders passend ist die Erweiterung für Gruppen, die das Grundsystem bereits mögen und mehr strategische Vielfalt wünschen, ohne stärkere Konfrontation zu benötigen.",
+    "preference_match_signals": [
+      "mag Engine Building",
+      "mag Deckbau mit Tableauentwicklung",
+      "mag taktische Anpassung an Zufall",
+      "mag langfristige Optimierung",
+      "mag geringe direkte Konfrontation",
+      "mag modulare Erweiterungen",
+      "mag variable Entwicklungswege"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine geringe Spielerinteraktion",
+      "mag keinen Zufall durch Karten und Würfel",
+      "möchte ein möglichst schlankes Regelsystem",
+      "mag keine längeren Optimierungszüge",
+      "erwartet starke Aufholmechanismen",
+      "sucht direkte Angriffe oder Verhandlungen"
+    ],
+    "comparison_keywords": [
+      "deck_building",
+      "engine_building",
+      "dice_allocation",
+      "tableau_development",
+      "optimization",
+      "low_interaction",
+      "modular_expansion",
+      "tactical_adaptation",
+      "resource_management",
+      "variable_paths"
+    ],
+    "embedding_text": "Die Tavernen im Tiefen Thal: Zimmer frei! erweitert das persönliche Tavernenpuzzle des Grundspiels um zusätzliche Gäste, Personal und Entwicklungsmöglichkeiten. Spieler decken Karten aus ihrem eigenen Deck auf, aktivieren damit Bereiche ihrer Taverne, verteilen Würfel auf verfügbare Aktionen und erzeugen Geld, Bier oder weitere Vorteile. Diese Erträge fließen in neue Karten und Ausbauten, die spätere Runden effizienter oder punkteträchtiger machen. Die zentralen Entscheidungen betreffen Deckqualität, Spezialisierung, Investitionstempo und die Frage, wie sich eine zufällige Kartenauslage mit den aktuellen Würfeln optimal nutzen lässt. Langfristige Planung ist wichtig, wird aber regelmäßig durch Ziehreihenfolge, Würfelergebnisse und wechselnde Kaufoptionen angepasst. Die Erweiterung erhöht vor allem strategische Vielfalt, Kombinationspotenzial und Systemdichte; sie verändert den weitgehend solitären Charakter des Grundspiels kaum. Interaktion entsteht hauptsächlich durch Konkurrenz um offen verfügbare Karten und den indirekten Punktewettlauf. Kommunikation ist nicht erforderlich, und viele Überlegungen können parallel stattfinden. Das Wirtshausthema unterstützt die Mechanismen nachvollziehbar, doch das Erlebnis bleibt stärker Effizienzpuzzle als Rollenspiel oder Erzählung. Typische Emotionen sind Zufriedenheit über produktive Ketten, Vorfreude auf ein verbessertes Deck und gelegentlicher Frust über unpassende Zieh- oder Würfelergebnisse. Mögliche Reibungspunkte sind Analyseparalyse, zusätzliche Verwaltungsdichte, moderate Zufallsabhängigkeit und begrenzte Aufholmöglichkeiten. Passend ist die Erweiterung für Spieler, die das Grundsystem mögen, Engines optimieren und neue modulare Entwicklungswege erkunden möchten."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Gewichtung einzelner Erweiterungsmodule kann je nach gewählter Kombination mit den Modulen des Grundspiels variieren.",
+      "Downtime und Analyseparalyse hängen deutlich davon ab, wie viele Module gleichzeitig verwendet werden und wie gründlich die Gruppe optimiert.",
+      "Einzelne lokalisierte Bezeichnungen der neuen Karten und Tavernenbereiche können editionsabhängig abweichen."
+    ]
+  }
+}

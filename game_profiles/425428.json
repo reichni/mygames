@@ -1,0 +1,374 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Survive The Island",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man versucht, die eigenen Abenteurer von einer zerfallenden Insel auf sichere Nachbarinseln zu bringen, während Gelände versinkt und Kreaturen die Fluchtwege bedrohen. Da die Figuren unterschiedlich wertvoll sind und ihre Werte verborgen bleiben, muss man retten, täuschen und gezielt gegnerische Pläne sabotieren. Das Ergebnis ist ein zugängliches, turbulentes Fluchtspiel mit viel Schadenfreude und deutlichen Zufallsspitzen.",
+    "core_hook": "Die Insel verschwindet Stück für Stück, während alle dieselben Boote und Kreaturen nutzen, um eigene wertvolle Figuren zu retten und gegnerische Fluchten zu vereiteln.",
+    "player_mindset": "Welche meiner Figuren muss ich jetzt retten, welchen gemeinsamen Fluchtweg kann ich ausnutzen, und wo richte ich mit einer Kreatur den grössten Schaden an, ohne mein wichtigstes Personal zu verraten?",
+    "one_paragraph_summary": "Survive The Island verbindet ein räumliches Wettrennen mit direkter Sabotage. Eigene Abenteurer werden über eine zunehmend gefährliche Karte zu sicheren Inseln bewegt, oft in Booten, die mehrere Parteien gemeinsam nutzen oder um deren Kontrolle gestritten wird. Das Entfernen von Gelände verengt die Optionen, während Kreaturen und zufällige Effekte Pläne abrupt durchkreuzen können. Weil die Figuren verdeckt unterschiedliche Punktwerte besitzen, ist nicht immer erkennbar, welcher Verlust wirklich schmerzt. Die Partie lebt weniger von langfristiger Optimierung als von Timing, taktischer Anpassung, Bluff und der Bereitschaft, Rückschläge mit Humor zu nehmen."
+  },
+  "core_experience": {
+    "what_you_do": "Man bewegt eigene Abenteurer und Boote in Richtung sicherer Inseln, entfernt nach und nach Gelände der zentralen Insel und setzt die dadurch ausgelösten Effekte sowie bewegliche Kreaturen ein. Dabei teilt oder kapert man Transportwege, schützt wertvolle Figuren und versucht, gegnerische Abenteurer zu fressen, zu blockieren oder in gefährlichen Gewässern zurückzulassen.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisieren auf einer zerfallenden Karte",
+        "explanation": "Jedes entfernte Geländeteil und jede Kreaturenbewegung kann sichere Routen verändern, sodass Pläne laufend angepasst werden müssen."
+      },
+      {
+        "type": "interaction",
+        "label": "Umkämpfte gemeinsame Fluchtwege",
+        "explanation": "Boote, Wasserwege und sichere Ziele werden von allen genutzt; fremde Bewegungen können helfen, blockieren oder die Kontrolle über einen Transportweg verändern."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Gezielte Sabotage",
+        "explanation": "Kreaturen und bestimmte Effekte erlauben es, gegnerische Figuren oder Boote bewusst zu bedrohen, wodurch Schadenfreude und Vergeltung zum typischen Tischgeschehen gehören."
+      },
+      {
+        "type": "information_management",
+        "label": "Verdeckte Figurenwerte",
+        "explanation": "Da nur der Besitzer weiss, welche seiner Figuren besonders wertvoll sind, werden Rettungsprioritäten verschleiert und gegnerische Ziele aus ihrem Verhalten abgeleitet."
+      },
+      {
+        "type": "racing",
+        "label": "Flucht unter wachsendem Zeitdruck",
+        "explanation": "Mit jedem versinkenden Teil schrumpft der sichere Raum, sodass Zögern zunehmend riskant wird und die Partie auf eine hektischere Schlussphase zuläuft."
+      }
+    ],
+    "distinctive_traits": [
+      "Die gemeinsame Insel wird physisch und spielerisch immer kleiner, wodurch der räumliche Druck sichtbar zunimmt.",
+      "Boote sind keine rein persönlichen Transportmittel: Mitfahrgelegenheiten und wechselnde Kontrolle verbinden Kooperation aus Eigeninteresse mit Konkurrenz.",
+      "Verdeckte Punktwerte machen identisch aussehende Figuren strategisch ungleich wichtig und verleihen Bewegungen eine Bluffkomponente.",
+      "Kreaturen sind zugleich Umweltgefahr und von Spielern steuerbare Waffen, sodass Zufall und gezielte Gemeinheit ineinandergreifen.",
+      "Die neue Fassung erweitert das bekannte Fluchtprinzip um zusätzliche Kreaturen und sichere Zielinseln, ohne den chaotisch-konfrontativen Kern zu verändern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 4,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 6,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede relevante Position ist gemeinsam umkämpft. Spieler teilen Boote, verändern Fluchtwege, entfernen Gelände und lenken Kreaturen gegen konkrete Ziele; fremde Entscheidungen bestimmen daher unmittelbar, welche Figuren noch zu retten sind.",
+    "tension": "Die Insel schrumpft unumkehrbar, Figuren geraten ins Wasser und sichere Routen können plötzlich verschwinden. Verdeckte Werte erhöhen den Druck, weil die anderen nicht genau wissen, wie bedeutsam ein drohender Verlust ist.",
+    "confrontation": "Das Spiel lädt ausdrücklich dazu ein, gegnerische Figuren und Boote mit Kreaturen anzugreifen oder ihnen Transportmöglichkeiten zu entziehen. Angriffe sind häufig, persönlich spürbar und oft mit Vergeltung verbunden.",
+    "planning_vs_reacting": "Eine grobe Rettungsreihenfolge und günstige Routen lassen sich planen, doch Geländeenthüllungen, Kreaturen, Würfelergebnisse und gegnerische Eingriffe erzwingen häufig kurzfristige Kurswechsel. Taktische Anpassung wiegt deutlich schwerer als ein starrer Langzeitplan.",
+    "uncertainty_and_luck": "Verdeckte Geländeeffekte, Würfel und gegnerische Entscheidungen erzeugen erhebliche Unsicherheit. Zufall entscheidet nicht allein, weil Positionierung, Priorisierung und Zielwahl wichtig bleiben, kann aber einzelne Figuren oder ganze Fluchtversuche abrupt treffen.",
+    "communication": "Regeln erzwingen keine Verhandlung, doch Drohungen, Bitten um Mitnahme, kurzfristige Absprachen und Kommentare zu Angriffen entstehen leicht. Die soziale Dynamik verstärkt das Erlebnis, ist aber nicht für die Funktionsfähigkeit des Systems notwendig.",
+    "downtime_and_parallel_play": "Züge sind meist überschaubar, und gegnerische Aktionen sind relevant, weil sie die gemeinsame Karte verändern. Vollständig parallel lässt sich kaum planen, doch die Beobachtung fremder Züge hält die wahrgenommene Wartezeit niedrig.",
+    "humor": "Komik entsteht vor allem aus spektakulär scheiternden Rettungsversuchen, unerwarteten Kreaturenangriffen und Schadenfreude. Sie hängt davon ab, ob die Gruppe direkte Rückschläge spielerisch statt persönlich nimmt.",
+    "emotional_intensity": "Knapp entkommene Figuren, zerstörte Boote und gezielte Angriffe erzeugen Jubel, Frust, Erleichterung und Revanchegelüste. Die Emotionen sind eher turbulent und spielerisch als ernsthaft strategisch.",
+    "theme": "Das schrittweise Versinken, die überfüllten Boote und die Kreaturenbedrohung bilden die Fluchtgeschichte unmittelbar ab. Mechanische Entscheidungen fühlen sich meist wie Rettung, Panik, Opportunismus oder Sabotage an.",
+    "player_agency": "Spieler treffen bedeutsame Entscheidungen über Bewegung, Rettungsprioritäten und Angriffsziele. Die Wirkung dieser Entscheidungen kann jedoch durch Zufall und mehrere gegnerische Eingriffe stark verändert werden.",
+    "mistakes_and_recovery": "Schlecht positionierte oder zu spät bewegte Figuren können dauerhaft verloren sein, besonders wenn sie hohe verdeckte Werte tragen. Da die tatsächlichen Punktstände unklar bleiben und Angriffe auch Führende treffen können, sind Aufholbewegungen dennoch möglich."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "racing",
+      "take_that",
+      "shared_board_pressure",
+      "positional_pressure",
+      "shared_incentives",
+      "indirect_competition"
+    ],
+    "description": "Die gemeinsame Karte, begrenzte Boote und steuerbare Kreaturen sorgen für dauernde gegenseitige Einwirkung. Kurzfristige Zweckgemeinschaften entstehen, wenn mehrere Figuren dasselbe Boot nutzen, können aber sofort enden, sobald Kontrolle, Route oder Angriffsziele wechseln. Selbst ohne verbale Absprachen muss man ständig einschätzen, wer welche Figur retten will und wo ein Angriff wahrscheinlich ist.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "timing",
+      "prioritization",
+      "threat_assessment",
+      "psychological_reading",
+      "opportunism"
+    ],
+    "description": "Die Entscheidungen drehen sich um Bewegungsökonomie, sichere und schnelle Routen, die Reihenfolge der zu rettenden Figuren sowie den offensiven Einsatz von Kreaturen. Weil Figurenwerte verborgen sind, gehört auch das Lesen gegnerischer Prioritäten dazu. Viele Entscheidungen sind lokal und taktisch, haben durch irreversible Verluste aber dauerhafte Folgen.",
+    "interesting_dilemmas": "Soll man eine wertvolle Figur früh und auffällig retten oder sie unauffällig zurückhalten? Nutzt man eine Aktion für die eigene Flucht oder für einen Angriff, der einen Rivalen stärker zurückwirft? Teilt man ein Boot, obwohl der andere Spieler später dessen Route kontrollieren könnte? Und ist der kurze Wasserweg das Risiko eines Kreaturenangriffs wert?",
+    "mistake_impact": "high",
+    "mistake_description": "Zu spätes Evakuieren, schlechte Bootspositionen oder das Offenlegen eigener Prioritäten können wertvolle Figuren unwiederbringlich kosten. Einzelne Fehler sind nicht immer spielentscheidend, doch verlorene Figuren lassen sich nicht zurückholen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "random_events",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Unsicherheit entsteht aus verdeckten Figurenwerten, unbekannten Geländeeffekten, zufälliger Kreaturenbewegung und den schwer vorhersehbaren Angriffszielen der Mitspieler. Die grobe Entwicklung der Insel ist sichtbar, der konkrete Verlauf einer Flucht bleibt jedoch volatil.",
+    "luck_function": [
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abenteurer fliehen von einer versinkenden Insel zu sicheren Nachbarinseln, während gefährliche Meeres- und Landkreaturen ihre Wege bedrohen.",
+    "integration_level": "integrated",
+    "description": "Das Entfernen von Gelände erzeugt tatsächlich eine schrumpfende Insel, Boote schaffen gemeinsame Fluchtprobleme und Kreaturen machen das Wasser sowie verbliebene Landwege gefährlich. Die Mechanismen erzählen keine ausgearbeitete Handlung, erzeugen aber glaubwürdige Rettungs-, Opfer- und Katastrophenszenen.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "competitive",
+      "tactical",
+      "dramatic",
+      "chaotic",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Geländeteile verschwinden, wer ein Boot kontrollieren kann, welche Figuren offenbar wichtig sind und wohin Kreaturen gelenkt werden könnten. Häufig wird kommentiert, gedroht, um Mitnahme gebeten oder über einen besonders gemeinen Angriff gelacht.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "strategic_discussion",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "schadenfreude",
+      "surprise",
+      "rivalry"
+    ],
+    "secondary": [
+      "relief",
+      "frustration",
+      "laughter",
+      "anticipation",
+      "regret",
+      "triumph"
+    ],
+    "description": "Die Partie wechselt zwischen angespannter Fluchtplanung und plötzlichen Katastrophen. Eine knapp gerettete wertvolle Figur kann grosse Erleichterung auslösen, während ein gezielter Kreaturenangriff Frust und Revanchegelüste erzeugt. Gruppen, die solche Rückschläge nicht zu ernst nehmen, erleben häufig viel Gelächter und erinnerungswürdige Wendungen."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Humor entsteht aus überfüllten oder fehlgeleiteten Booten, plötzlich auftauchenden Gefahren und dem spektakulären Scheitern vermeintlich sicherer Fluchten. Ein erheblicher Teil ist Schadenfreude und funktioniert nur gut, wenn die Gruppe Angriffe und Verluste sportlich nimmt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "blocking",
+      "destruction",
+      "positional_pressure",
+      "racing",
+      "take_that"
+    ],
+    "description": "Konflikt ist kein Nebeneffekt, sondern ein wesentlicher Teil der Flucht. Spieler können Kreaturen gezielt gegen gegnerische Figuren oder Boote einsetzen, Transportwege beeinflussen und Rivalen in gefährlichen Positionen zurücklassen. Die Angriffe sind klar sichtbar, während ihr tatsächlicher Punkteschaden wegen der verdeckten Figurenwerte oft ungewiss bleibt.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Züge bestehen aus wenigen, gut greifbaren Schritten, verändern aber regelmässig die gemeinsame Lage. Dadurch entsteht ein zügiger Wechsel aus eigener Rettungsplanung, Geländezerfall und Kreaturenchaos. Gegen Ende werden Entscheidungen dringlicher, weil sichere Positionen und Transportmöglichkeiten schwinden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Parallelität ist gering, doch fremde Züge sind kurz und fast immer relevant für die eigene Lage. Wartezeit fällt vor allem dann auf, wenn jemand jede mögliche Bewegung und jedes Angriffsziel ausführlich prüft.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht erfassbar; bessere Entscheidungen entstehen vor allem durch räumliches Timing, das Einschätzen von Risiken und das Verbergen eigener Prioritäten. Meisterschaft bleibt wegen der hohen Volatilität weniger deterministisch als in kontrollierten Strategiespielen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn verteilt man Aufmerksamkeit auf mehrere Figuren, sichert erste Bootsplätze und versucht, wertvolle Abenteurer zu bewegen, ohne ihre Bedeutung zu offensichtlich zu machen. Die Insel bietet noch Raum, doch frühe Positionierung beeinflusst spätere Fluchtchancen.",
+    "midgame": "Mit dem Verschwinden weiterer Geländeteile verdichten sich Figuren, Boote und Kreaturen. Zweckgemeinschaften werden instabil, Angriffe nehmen zu und zuvor sichere Routen können zusammenbrechen.",
+    "endgame": "Die verbleibenden Figuren stehen unter starkem Zeit- und Positionsdruck. Einzelne Kreaturenbewegungen oder Geländeeffekte können letzte Rettungsversuche entscheiden; das Ende wirkt häufig dramatisch, kann durch einen abrupt ausgelösten Schluss aber auch plötzlich kommen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Variable Geländeverteilung, zufällige Effekte, Kreaturenbewegungen und wechselnde Spielerziele erzeugen deutlich unterschiedliche Katastrophenverläufe. Die grundlegende Aufgabe bleibt konstant, doch Allianzen aus Eigeninteresse, Angriffsziele und spektakuläre Wendungen hängen stark von der Gruppe ab."
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Angriffe auf Figuren und Boote",
+      "why_it_may_bother_some_players": "Wertvolle Figuren können durch bewusste gegnerische Aktionen verloren gehen, was sich persönlicher anfühlt als rein indirekte Konkurrenz.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Abrupte Wendungen durch Gelände und Kreaturen",
+      "why_it_may_bother_some_players": "Ein plausibler Rettungsplan kann durch zufällige Effekte oder ungünstige Bewegungsmöglichkeiten stark beschädigt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Gemeinsamer Druck auf vermeintlich Führende",
+      "why_it_may_bother_some_players": "Sichtbar viele gerettete Figuren oder eine starke Position können koordinierte Angriffe auslösen, obwohl die verdeckten Werte den tatsächlichen Stand verschleiern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Angriffe können den Ausgang zwischen anderen entscheiden",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt mit Kreaturen oder Blockaden weiterhin Einfluss darauf, wessen wertvolle Figuren entkommen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Absicherung langfristiger Pläne",
+      "why_it_may_bother_some_players": "Mehrere Gegner und Zufallseffekte können dieselbe Route beeinflussen, sodass sorgfältige Planung keine verlässliche Sicherheit bietet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Schadenfreude als Teil des Erlebnisses",
+      "why_it_may_bother_some_players": "In Gruppen, die direkte Angriffe persönlich nehmen oder Vergeltung eskalieren lassen, kann die spielerische Katastrophenkomik in echten Ärger umschlagen.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Spielerinteraktion und gezielte Sabotage als unterhaltsamen Kern mögen",
+      "gerne taktisch auf eine ständig veränderte gemeinsame Karte reagieren",
+      "Schadenfreude, spektakuläre Rückschläge und Revanchen sportlich nehmen",
+      "räumliche Wettrennen mit gemeinsam genutzten Transportwegen mögen",
+      "verdeckte Werte und das Lesen gegnerischer Prioritäten interessant finden",
+      "emergente Katastrophengeschichten höher gewichten als vollständige Planbarkeit"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "direkte Angriffe auf eigene Figuren oder Fortschritte frustrierend finden",
+      "starke Zufallsspitzen und abrupt scheiternde Pläne als unfair empfinden",
+      "konfliktarme Optimierung oder weitgehend solitäres Aufbauen bevorzugen",
+      "Schadenfreude und gruppenabhängige Vergeltungsdynamiken nicht mögen",
+      "von einem Strategiespiel hohe Berechenbarkeit und vollständige Kontrolle erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "reactive",
+      "thematic",
+      "story_generating",
+      "swingy",
+      "race_like",
+      "spatial",
+      "funny",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "tactical_escape_race",
+      "take_that_survival_game",
+      "shared_transport_conflict",
+      "spatial_disaster_game",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Interaktives taktisches Flucht- und Überlebensspiel",
+    "secondary_experience_families": [
+      "Räumliches Wettrennen",
+      "Take-that-Konfliktspiel",
+      "Emergentes Katastrophenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Survive The Island ist ein stark interaktives Fluchtspiel auf einer schrittweise versinkenden Insel. Spieler bewegen eigene Abenteurer und gemeinsam nutzbare Boote zu sicheren Nachbarinseln, während sie Gelände entfernen und Kreaturen gegen gegnerische Figuren oder Transportwege einsetzen. Verdeckte Figurenwerte machen Rettungsprioritäten und den tatsächlichen Punktestand schwer lesbar. Der Kernreiz liegt in räumlichem Timing, taktischer Improvisation, opportunistischen Zweckgemeinschaften und direkter Sabotage. Zufällige Effekte und gegnerische Eingriffe können Pläne deutlich umwerfen, weshalb Kontrolle nur mittelstark und langfristige Planung begrenzt ist. Die Atmosphäre ist angespannt, turbulent und oft humorvoll, besonders wenn die Gruppe Schadenfreude und Revanchen sportlich nimmt. Es passt zu Spielern, die konfrontative Wettrennen, emergente Katastrophengeschichten und überraschende Wendungen mögen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag räumliche Wettrennen",
+      "mag Take-that und Sabotage",
+      "mag emergente Geschichten",
+      "mag verdeckte Werte und psychologisches Lesen",
+      "mag humorvolle Schadenfreude"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keinen starken Zufall",
+      "möchte langfristige Pläne verlässlich umsetzen",
+      "mag keine Angriffe auf eigene Figuren",
+      "möchte geringe Gruppenabhängigkeit",
+      "bevorzugt konfliktarme Optimierung"
+    ],
+    "comparison_keywords": [
+      "high_interaction",
+      "tactical",
+      "escape_race",
+      "take_that",
+      "shared_boats",
+      "hidden_values",
+      "spatial",
+      "sinking_island",
+      "creature_attacks",
+      "swingy",
+      "story_generating",
+      "group_dependent"
+    ],
+    "embedding_text": "Survive The Island ist ein taktisches, stark interaktives Flucht- und Überlebensspiel. Spieler bewegen eigene Abenteurer von einer zerfallenden Zentralinsel zu sicheren Nachbarinseln, nutzen gemeinsam umkämpfte Boote und entfernen Gelände, wodurch neue Effekte und Gefahren entstehen. Kreaturen können gezielt gegen gegnerische Figuren oder Boote gelenkt werden; direkte Sabotage, Blockaden und opportunistische Mitfahrgelegenheiten prägen daher fast jeden Zug. Die Figuren besitzen verdeckte, unterschiedlich hohe Werte. Dadurch muss man eigene Rettungsprioritäten verschleiern und aus gegnerischen Bewegungen ableiten, welche Ziele besonders lohnend sind. Langfristige Planung ist nur begrenzt verlässlich: Die schrumpfende Karte, zufällige Effekte, Würfel und mehrere Gegner erzwingen häufig taktische Anpassung. Entscheidungen bleiben bedeutsam, doch einzelne Fluchten können abrupt scheitern. Die Spannung steigt, weil sichere Räume und Transportwege kontinuierlich verschwinden. Zwischen den Zügen beobachtet man Bootsmehrheiten, gefährdete Figuren und mögliche Angriffsziele; Tischgespräche bestehen oft aus Drohungen, Bitten, kurzfristigen Absprachen und Revanchen. Das Thema ist eng mit den Mechanismen verbunden und erzeugt erinnerungswürdige Katastrophengeschichten, Erleichterung, Frust, Überraschung und Schadenfreude. Reibung entsteht durch Take-that, Zufallsspitzen, Bash-the-Leader und möglichen späten Einfluss auf den Sieger. Das Spiel passt besonders zu Gruppen, die direkte Konflikte, räumliche Wettrennen, chaotische Wendungen und spielerische Gemeinheiten mögen, weniger zu Spielern mit hohem Kontrollbedürfnis oder Abneigung gegen persönliche Angriffe."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner neuer Kreaturen und Sonderregeln kann je nach verwendeter Ausgabe oder optionalen Modulen leicht variieren.",
+      "Humor, Verhandlungsanteil und wahrgenommene Härte der Angriffe hängen besonders stark von der Spielgruppe ab."
+    ]
+  }
+}

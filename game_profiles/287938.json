@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Kitchen Rush (Revised Edition)",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Gemeinsam betreibt man unter Echtzeitdruck ein Restaurant: Bestellungen aufnehmen, Zutaten beschaffen, Gerichte zubereiten, würzen, servieren und nebenbei Finanzen sowie Sauberkeit im Griff behalten. Sanduhren dienen als Arbeiter und blockieren nach ihrem Einsatz vorübergehend Aktionsplätze, sodass Planung unmittelbar in hektische Koordination übergeht. Der Reiz liegt weniger in einem stillen Optimierungsrätsel als in der Frage, ob das Team seine sorgfältig verteilten Aufgaben unter Zeitdruck tatsächlich ausführen kann.",
+    "core_hook": "Die eigenen Arbeiter sind Sanduhren, deren ablaufende Zeit jede Aktion zugleich ausführt, verzögert und für andere blockiert.",
+    "player_mindset": "Welche Aufgabe ist jetzt am dringendsten, wer übernimmt sie, und welche Aktionsplätze oder Zutaten müssen frei bleiben, damit die gesamte Bestellkette nicht ins Stocken gerät?",
+    "one_paragraph_summary": "Kitchen Rush übersetzt Restaurantarbeit in ein kooperatives Echtzeit-Logistikspiel. Das Team muss Bestellungen als mehrstufige Arbeitsabläufe behandeln, Zuständigkeiten verteilen und Engpässe bei Zutaten, Aktionsplätzen, Geld und Zeit vermeiden. Weil eingesetzte Sanduhren erst nach Ablauf wieder verfügbar sind, haben selbst einfache Aktionen ein spürbares Timing und können Kollegen blockieren. Die Partie fühlt sich geschäftig, kommunikativ und zunehmend hektisch an; Erfolg entsteht aus klaren Absprachen, Priorisierung und der Fähigkeit, Fehler schnell aufzufangen. Zufall liefert vor allem wechselnde Anforderungen, während die Ausführung und Koordination weitgehend in der Hand des Teams liegen."
+  },
+  "core_experience": {
+    "what_you_do": "Das Team nimmt Kundenbestellungen an und führt für jedes Gericht eine Kette aus Beschaffung, Vorbereitung, Kochen, Würzen und Servieren aus. Dafür werden Sanduhren auf begrenzte Aktionsfelder gestellt; bis sie abgelaufen sind, bleiben sowohl der Arbeiter als auch der belegte Platz gebunden. Gleichzeitig müssen Geld, Vorräte, Teller und Sauberkeit so verwaltet werden, dass der Restaurantbetrieb nicht an einem einzelnen Engpass scheitert.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Koordination unter Echtzeitdruck",
+        "explanation": "Erfolg hängt davon ab, Aufgaben schnell und eindeutig zu verteilen, Fortschritte anzusagen und auf Überlastung anderer Arbeitsbereiche zu reagieren."
+      },
+      {
+        "type": "timing",
+        "label": "Sanduhren als Arbeitsrhythmus",
+        "explanation": "Jeder Einsatz bindet einen Arbeiter für reale Zeit und blockiert häufig einen Arbeitsplatz, wodurch Reihenfolge und Zeitpunkt ebenso wichtig werden wie die gewählte Aktion."
+      },
+      {
+        "type": "logistics",
+        "label": "Mehrstufige Bestelllogistik",
+        "explanation": "Gerichte entstehen über voneinander abhängige Arbeitsschritte; fehlende Zutaten, schmutzige Teller oder ein belegter Herd können ganze Abläufe verzögern."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation bei Engpässen",
+        "explanation": "Fehlende Ressourcen, übersehene Arbeitsschritte und gleichzeitig fällige Bestellungen verlangen schnelle Neuverteilung statt starrer Einzelpläne."
+      }
+    ],
+    "distinctive_traits": [
+      "Sanduhren sind nicht nur Timer, sondern physische Arbeiter, deren Einsatz Aktionsplätze für eine reale Zeitspanne besetzt.",
+      "Das Spiel bildet Restaurantarbeit als zusammenhängende Produktionskette ab, in der kleine Versäumnisse nachgelagerte Aufgaben verzögern.",
+      "Kommunikation muss zugleich präzise und knapp sein, weil ausführliche Diskussionen unmittelbar von der verfügbaren Arbeitszeit abgehen.",
+      "Die Schwierigkeit entsteht stark aus der praktischen Ausführung bekannter Pläne: Unter Druck werden selbst einfache Rezepte und Zuständigkeiten fehleranfällig.",
+      "Die überarbeitete Fassung strukturiert den Einstieg und die Herausforderungen über Szenarien, wodurch zusätzliche Anforderungen schrittweise in den Küchenbetrieb gelangen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 9,
+    "confrontation": 0,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 9,
+    "group_dependency": 9,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 6,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Obwohl es keinen Konflikt gibt, greifen die Handlungen aller eng ineinander. Spieler teilen Ressourcen und Arbeitsplätze, können einander blockieren und sind auf rechtzeitige Vorleistungen der anderen angewiesen.",
+    "tension": "Ablaufende Sanduhren, offene Bestellungen und mehrere gleichzeitig drohende Engpässe erzeugen fast durchgehend Zeitdruck. Die Spannung steigt besonders, wenn ein fehlender Arbeitsschritt eine ganze Bestellkette gefährdet.",
+    "confrontation": "Das Team verfolgt ein gemeinsames Ziel; Konkurrenz, Angriffe und persönliche Benachteiligung sind nicht Teil des vorgesehenen Erlebnisses.",
+    "planning_vs_reacting": "Vor einer Runde lassen sich Rollen, Rezeptketten und Prioritäten sinnvoll festlegen. Sobald die Zeit läuft, erzwingen belegte Plätze, vergessene Zutaten und unterschiedlich schnelle Fortschritte jedoch häufig taktische Umverteilung.",
+    "uncertainty_and_luck": "Variable Bestellungen und Szenarioanforderungen verändern den Bedarf, doch der stärkste Unsicherheitsfaktor ist die menschliche Ausführung unter Zeitdruck. Zufall beeinflusst die Aufgabe stärker als die Qualität einzelner Aktionen.",
+    "communication": "Kurze Statusmeldungen, Zuständigkeitsabsprachen und Hilferufe sind zentral. Schweigen führt leicht zu Doppelarbeit oder Lücken, während zu lange Diskussionen wertvolle Zeit verbrauchen.",
+    "downtime_and_parallel_play": "Fast alle arbeiten gleichzeitig, beobachten Timer oder bereiten den nächsten Schritt vor. Formale Wartezeit ist minimal, auch wenn ein eigener Arbeiter vorübergehend gebunden ist.",
+    "humor": "Komik entsteht aus hektischen Missverständnissen, vergessenen Zutaten und dem Kontrast zwischen professionellem Anspruch und chaotischer Ausführung. Wie stark dies als lustig statt stressig erlebt wird, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Knapp gerettete Bestellungen erzeugen Erleichterung und gemeinsamen Jubel; vermeidbare Fehler können ebenso deutlich Frust oder panische Betriebsamkeit auslösen.",
+    "theme": "Die Mechanismen bilden Arbeitsteilung, begrenzte Arbeitsstationen, Zubereitungsketten, Sauberkeit und wirtschaftlichen Druck nachvollziehbar ab. Der Echtzeitstress unterstützt das Gefühl eines überlasteten Restaurantbetriebs.",
+    "player_agency": "Das Team entscheidet über Aufgabenteilung, Reihenfolge und Ressourceneinsatz und kann seine Leistung durch bessere Abläufe klar steigern. Variable Anforderungen setzen den Rahmen, nehmen aber selten die Verantwortung für Erfolg oder Scheitern ab.",
+    "mistakes_and_recovery": "Ein früher kleiner Fehler kann mehrere spätere Schritte verzögern und unter Zeitdruck schwer zu korrigieren sein. Flexible Hilfe und klare Kommunikation erlauben begrenzte Rettungsaktionen, doch verlorene Echtzeit lässt sich nicht zurückholen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "blocking",
+      "resource_competition",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig kooperativ, aber sehr dicht. Alle greifen auf gemeinsame Vorräte und begrenzte Arbeitsstationen zu, während ihre Aufgaben voneinander abhängen. Ein unbedacht belegter Platz oder eine nicht kommunizierte Ressourcenentnahme kann den Ablauf eines Kollegen unmittelbar stören; gute Teams behandeln die Küche deshalb als gemeinsames System statt als Sammlung getrennter Aufgaben.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "timing",
+      "resource_management",
+      "logistics",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Entscheidungen betreffen vor allem die Reihenfolge abhängiger Arbeitsschritte, die Verteilung knapper Arbeiter und die Frage, welcher Engpass sofort behoben werden muss. Die Optionen sind einzeln meist verständlich; anspruchsvoll wird ihre zeitgleiche Abstimmung über das gesamte Team.",
+    "interesting_dilemmas": "Das Team muss abwägen, ob es weitere Bestellungen und damit Ertrag annimmt oder zunächst bestehende Abläufe stabilisiert. Ebenso konkurrieren unmittelbare Rezeptschritte mit unterstützenden Aufgaben wie Nachkauf, Abwasch oder Reinigung, deren Vernachlässigung erst später teuer wird.",
+    "mistake_impact": "high",
+    "mistake_description": "Falsche Zutaten, doppelt erledigte Aufgaben oder schlecht getimte Arbeitsplatzbelegung kosten nicht nur eine Aktion, sondern oft reale Zeit und können nachfolgende Schritte blockieren. Einzelne Fehler sind auffangbar, mehrere kleine Versäumnisse können sich jedoch schnell zu einem systemweiten Rückstand verbinden.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Bestellungen und Szenariovorgaben bestimmen wechselnde Anforderungen, doch vieles liegt offen und kann grundsätzlich geplant werden. Die praktisch wichtigste Unsicherheit entsteht daraus, ob das Team seinen Plan unter Echtzeitdruck fehlerfrei umsetzt und rechtzeitig auf Engpässe reagiert.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Gemeinsamer Betrieb einer hektischen Restaurantküche mit Bestellannahme, Warenbeschaffung, Zubereitung, Service, Reinigung und wirtschaftlicher Organisation.",
+    "integration_level": "integrated",
+    "description": "Die Aktionsketten entsprechen nachvollziehbaren Küchenabläufen, während Sanduhren Arbeitskräfte und Bearbeitungszeit zugleich darstellen. Begrenzte Stationen, gemeinsame Vorräte, schmutziges Geschirr und parallele Bestellungen erzeugen mechanisch genau jene Engpässe, die das Thema verspricht.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "collaborative",
+      "energetic",
+      "focused",
+      "chaotic",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es kaum. Alle setzen Sanduhren, überwachen deren Ablauf, bewegen Ressourcen, melden Fortschritte und prüfen, wo Hilfe oder ein freier Arbeitsplatz benötigt wird.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "excitement",
+      "relief",
+      "camaraderie"
+    ],
+    "secondary": [
+      "panic",
+      "frustration",
+      "satisfaction",
+      "laughter",
+      "accomplishment",
+      "regret"
+    ],
+    "description": "Die emotionale Kurve ähnelt einer gemeinsam bewältigten Stresssituation: konzentrierter Beginn, zunehmende Überlastung, hektische Rettungsversuche und schließlich Erleichterung oder Frust bei der Auswertung. Besonders erinnerlich sind Bestellungen, die im letzten Moment gelingen, sowie Fehlerketten, über die die Gruppe im Nachhinein lachen kann."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Regelwerk zielt nicht primär auf Witze, erzeugt aber regelmäßig situative Komik: Zwei Personen erledigen dieselbe Aufgabe, niemand wäscht Teller oder eine Bestellung scheitert an einer winzigen vergessenen Zutat. Stressresistente Gruppen erleben diese Pannen eher als lustig als als ärgerlich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen vorgesehenen Wettbewerb innerhalb des Teams. Reibung kann nur sozial entstehen, etwa durch unklare Zuständigkeiten, blockierte Arbeitsplätze oder unterschiedliche Vorstellungen davon, wer Anweisungen geben sollte.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Vorbereitungs- und Auswertungsphasen rahmen intensive Echtzeitabschnitte ein. Während der laufenden Runde entsteht ein kontinuierlicher Arbeitsfluss aus Sanduhrsetzen, Ressourcenbewegung und kurzen Zurufen; Engpässe können diesen Rhythmus abrupt in hektisches Umorganisieren verwandeln.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Durch simultanes Spielen gibt es praktisch keine klassische Wartezeit. Selbst wenn alle eigenen Sanduhren laufen, beobachtet man Bestellungen, plant Folgeschritte, kommuniziert oder kontrolliert gemeinsame Ressourcen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die einzelnen Aktionen sind relativ konkret, doch Meisterschaft entsteht durch Prozessdesign: sinnvolle Rollen, klare Sprache, vorausschauende Versorgung und das Vermeiden gegenseitiger Blockaden. Echtzeit begrenzt langes Grübeln, ersetzt es aber durch Ausführungsdruck.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Das Team verteilt Zuständigkeiten, nimmt erste Bestellungen an und versucht, stabile Arbeitsketten aufzubauen, bevor sich Rückstände bilden.",
+    "midgame": "Mehrere Bestellungen laufen parallel, Vorräte und Arbeitsstationen werden knapper, und unterstützende Aufgaben konkurrieren zunehmend mit dem unmittelbaren Kochen.",
+    "endgame": "Die letzten verfügbaren Sekunden führen häufig zu hektischen Rettungsaktionen, bei denen einzelne Zutaten, Teller oder Sanduhren über Erfolg und Misserfolg entscheiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Szenarien, wechselnde Bestellungen und zusätzliche Anforderungen verändern die konkrete Belastung der Küche. Das grundlegende Muster aus Beschaffen, Zubereiten und Servieren bleibt erkennbar, doch Rollenverteilung, Kommunikationskultur und Leistungsniveau der Gruppe prägen jede Partie stark. Wiederholungen dienen häufig auch dazu, Abläufe messbar zu verbessern."
+  },
+  "friction_points": [
+    {
+      "type": "high_social_pressure",
+      "aspect": "Permanenter Echtzeit- und Kommunikationsdruck",
+      "why_it_may_bother_some_players": "Wer unter Zeitdruck ungern spricht, Entscheidungen trifft oder mehrere Aufgaben verfolgt, kann die Partie eher als belastend denn als anregend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Teamorganisation und Temperament",
+      "why_it_may_bother_some_players": "Unterschiedliche Stressresistenz, Lautstärke oder Bereitschaft zur klaren Aufgabenteilung können das Erlebnis stärker beeinflussen als die eigentliche Strategie.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Risiko zentraler Kommandoführung",
+      "why_it_may_bother_some_players": "Eine dominante Person kann versuchen, alle Abläufe vorzugeben. Der Echtzeitdruck begrenzt zwar vollständige Kontrolle, kann einen befehlenden Kommunikationsstil aber zugleich verstärken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kaskadierende Folgen kleiner Ausführungsfehler",
+      "why_it_may_bother_some_players": "Ein übersehener Rezeptschritt oder eine blockierte Station kann mehrere Folgeaktionen entwerten, ohne dass verlorene Zeit vollständig zurückgewonnen werden kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Viele physische Handgriffe unter Zeitdruck",
+      "why_it_may_bother_some_players": "Sanduhren, Zutaten und Zustandsänderungen müssen schnell und korrekt gehandhabt werden; versehentliches Umstoßen oder unklare Ausführung kann den Spielfluss stören.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrende Produktionsketten",
+      "why_it_may_bother_some_players": "Trotz variabler Bestellungen besteht der Kern wiederholt aus ähnlichen Beschaffungs-, Koch- und Servierschritten. Wer vor allem neue strategische Systeme sucht, kann die Prozessoptimierung als repetitiv empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mögen, in denen alle gleichzeitig und sichtbar zum gemeinsamen Ergebnis beitragen",
+      "unter Zeitdruck gerne priorisieren und improvisieren",
+      "Freude an Logistik, Arbeitsteilung und der Optimierung wiederkehrender Abläufe haben",
+      "knappe, funktionale Kommunikation als Teil der Herausforderung schätzen",
+      "thematische Systeme mögen, deren Mechanismen den Stress und die Engpässe der dargestellten Tätigkeit erzeugen",
+      "gemeinsame Fehler und chaotische Rettungsaktionen als unterhaltsame Geschichten erleben können"
+    ],
+    "less_suitable_for_players_who": [
+      "in Ruhe nachdenken und Entscheidungen ohne Zeitlimit abwägen möchten",
+      "gleichzeitiges Reden, hektische Handgriffe oder akustische Unruhe anstrengend finden",
+      "ungern von der Leistung und Kommunikationsweise des gesamten Teams abhängig sind",
+      "bei kleinen Ausführungsfehlern schnell frustriert werden",
+      "kooperative Spiele mit klar getrennten, individuellen Verantwortungsbereichen bevorzugen",
+      "vor allem langfristige Strategie statt taktischer Prozesskoordination suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "simultaneous",
+      "low_downtime",
+      "thematic",
+      "reactive",
+      "group_dependent",
+      "high_agency",
+      "energetic",
+      "table_talk_heavy",
+      "story_generating",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "real_time_cooperative",
+      "cooperative_logistics_puzzle",
+      "simultaneous_task_coordination",
+      "time_pressure_resource_management",
+      "thematic_process_simulation"
+    ],
+    "primary_experience_family": "Kooperatives Echtzeit-Logistikspiel",
+    "secondary_experience_families": [
+      "Worker-Placement unter Zeitdruck",
+      "Gemeinsames Prozessoptimierungsspiel",
+      "Thematische Restaurant-Simulation"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Kitchen Rush ist ein kooperatives Echtzeit-Logistikspiel über den Betrieb eines Restaurants. Das Team nimmt Bestellungen an, beschafft Zutaten, kocht, würzt, serviert und hält unterstützende Abläufe wie Abwasch und Finanzen funktionsfähig. Sanduhren fungieren als Arbeiter: Ihr Einsatz bindet reale Zeit und blockiert begrenzte Aktionsplätze. Dadurch entstehen enge Abhängigkeiten, fast keine Downtime und hoher Kommunikationsbedarf. Vorabplanung hilft bei Rollen und Prioritäten, doch während der Runde dominieren taktische Anpassung und schnelle Hilfe bei Engpässen. Zufall variiert vor allem die Anforderungen; Erfolg oder Scheitern wird stärker durch Koordination und Ausführung bestimmt. Das Spiel passt zu Gruppen, die simultane Kooperation, Zeitdruck und Prozessoptimierung mögen. Wer Ruhe, individuelle Kontrolle oder fehlertolerante Abläufe bevorzugt, kann die Hektik und gruppenabhängige Belastung als anstrengend empfinden.",
+    "preference_match_signals": [
+      "mag kooperative Echtzeitspiele",
+      "mag simultanes Spielen mit wenig Downtime",
+      "mag taktische Anpassung unter Zeitdruck",
+      "mag Logistik und Prozessoptimierung",
+      "mag intensive Teamkommunikation",
+      "mag stark thematisch eingebundene Mechanismen",
+      "mag gemeinsame chaotische Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "möchte Entscheidungen ohne Zeitdruck treffen",
+      "mag keine hektische oder laute Tischatmosphäre",
+      "mag keine stark gruppenabhängigen Spiele",
+      "möchte Fehler leicht korrigieren können",
+      "bevorzugt langfristige Einzelplanung",
+      "mag keine vielen gleichzeitigen physischen Handgriffe"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "real_time",
+      "sand_timers",
+      "worker_placement",
+      "logistics",
+      "task_coordination",
+      "simultaneous",
+      "high_communication",
+      "low_downtime",
+      "time_pressure",
+      "resource_management",
+      "thematic",
+      "restaurant",
+      "reactive"
+    ],
+    "embedding_text": "Kitchen Rush ist ein kooperatives Echtzeitspiel, in dem ein Team einen Restaurantbetrieb als verzahnte Logistikkette organisiert. Bestellungen müssen angenommen, Zutaten beschafft, Gerichte vorbereitet, gekocht, gewürzt und serviert werden; zugleich dürfen unterstützende Aufgaben wie Abwasch, Reinigung, Vorratspflege und Finanzen nicht zusammenbrechen. Sanduhren dienen als Arbeiter und machen Zeit zu einer räumlich sichtbaren Ressource: Wer eine Sanduhr einsetzt, bindet sie und häufig auch den betreffenden Arbeitsplatz bis zum Ablauf. Dadurch beeinflussen sich alle ständig über gemeinsame Vorräte, begrenzte Stationen und voneinander abhängige Arbeitsschritte. Vor einer Runde sind Rollenverteilung und Prioritäten planbar, während im laufenden Betrieb taktische Anpassung, knappe Statusmeldungen und spontane Hilfe dominieren. Variable Bestellungen schaffen Unsicherheit, doch Zufall entscheidet weniger als Kommunikation, Aufmerksamkeit und fehlerarme Ausführung. Das Spiel fühlt sich hektisch, fokussiert, laut und gemeinschaftlich an, mit fast keiner Downtime und einer eskalierenden Spannungskurve. Knapp gerettete Gerichte erzeugen Erleichterung und Triumph; vergessene Zutaten oder Doppelarbeit führen zu Frust, Panik und oft situativer Komik. Thema und Mechanik sind eng verbunden, weil reale Wartezeiten, blockierte Arbeitsplätze und kaskadierende Engpässe den Stress einer Küche glaubhaft erzeugen. Reibung entsteht durch hohen sozialen Druck, dominante Koordination, viele physische Handgriffe und schwer rückholbare Zeitverluste. Besonders passend ist es für Gruppen, die Echtzeitkooperation, Prozessoptimierung und intensive Kommunikation mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Wahrnehmung von Wiederholungsgrad, Humor und dominantem Kommunikationsstil variiert stark mit Szenarioauswahl und Spielgruppe.",
+      "Die BGG-Zuordnung bezeichnet ausdrücklich die Revised Edition; da das Editionsfeld als null vorgegeben ist, wird diese Fassung im Spielnamen geführt."
+    ]
+  }
+}

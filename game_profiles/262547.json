@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Lass Dich nicht erwischen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Jede Person erhält geheime Aufgaben und versucht, andere im Verlauf eines Treffens zu bestimmten Handlungen oder Aussagen zu verleiten. Gespielt wird nebenbei statt in festen Zügen; entscheidend sind glaubwürdige Vorwände, gutes Timing und das Erkennen verdächtiger Situationen. Das Erlebnis ist sozial, schelmisch und stark davon abhängig, wie bereitwillig die Gruppe das Spiel in ihren Alltag oder Spieleabend einbindet.",
+    "core_hook": "Geheime Missionen verwandeln gewöhnliche Gespräche und Handlungen über längere Zeit in potenzielle Fallen.",
+    "player_mindset": "Wie kann ich meine Aufgabe beiläufig einfädeln, ohne Verdacht zu wecken, und versucht gerade jemand, mich zu etwas zu verleiten?",
+    "one_paragraph_summary": "Lass Dich nicht erwischen ist ein nebenher laufendes soziales Missionsspiel ohne klassische Zugstruktur. Man versucht, geheime Aufgaben an anderen Personen zu erfüllen, indem man passende Situationen erzeugt, glaubwürdige Vorwände findet und den richtigen Moment abwartet. Gleichzeitig beobachtet man ungewöhnliche Bitten und Gesprächsmanöver, weil hinter fast jeder Auffälligkeit eine fremde Mission stecken könnte. Der Reiz entsteht weniger aus strategischer Planung als aus Improvisation, Täuschung, sozialen Fehleinschätzungen und der Schadenfreude über gelungene oder entlarvte Fallen."
+  },
+  "core_experience": {
+    "what_you_do": "Man trägt mehrere geheime Missionen bei sich und versucht, andere Personen unauffällig zu den jeweils geforderten Reaktionen oder Handlungen zu bringen. Gelingt eine Mission, wird sie als Erfolg markiert; wird die Absicht rechtzeitig erkannt und ausdrücklich aufgedeckt, scheitert der Versuch. Da es keine regulären Züge gibt, sucht oder erzeugt man während normaler Gespräche und Aktivitäten passende Gelegenheiten.",
+    "central_appeal": [
+      {
+        "type": "social_dynamics",
+        "label": "Alltägliche Situationen werden verdächtig",
+        "explanation": "Gewöhnliche Bitten, Fragen und Gesten erhalten eine zweite Bedeutung, weil sie Teil einer geheimen Mission sein könnten."
+      },
+      {
+        "type": "creativity",
+        "label": "Glaubwürdige Vorwände erfinden",
+        "explanation": "Viele Aufgaben verlangen, spontan eine plausible Situation zu konstruieren, statt lediglich eine vorgegebene Aktion mechanisch auszuführen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Absichten lesen und verbergen",
+        "explanation": "Man beobachtet Tonfall, Timing und ungewöhnliches Verhalten, während man die eigene Absicht möglichst beiläufig erscheinen lässt."
+      },
+      {
+        "type": "timing",
+        "label": "Den unverdächtigen Moment abpassen",
+        "explanation": "Ein guter Versuch nutzt einen natürlichen Anlass oder wartet, bis die Aufmerksamkeit der anderen nachgelassen hat."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Spiel läuft über längere Zeit parallel zu Gesprächen, Essen oder anderen Aktivitäten und besitzt keine klassische Zugfolge.",
+      "Die Mitspielenden sind zugleich Zielpersonen und aufmerksame Gegenspieler, wodurch selbst harmlose Interaktionen misstrauisch betrachtet werden.",
+      "Missionen werden nicht durch abstrakte Ressourcen, sondern durch reale soziale Situationen und glaubwürdige Inszenierung erfüllt.",
+      "Ein misslungener Versuch kann ebenso unterhaltsam sein wie ein Erfolg, weil die konstruierte Falle öffentlich sichtbar wird.",
+      "Die Intensität schwankt stark: Zwischen kurzen, überraschenden Höhepunkten können längere Phasen des Wartens liegen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 9,
+    "group_dependency": 10,
+    "downtime": 3,
+    "parallel_play": 10,
+    "humor": 9,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Mission muss über eine andere Person erfüllt werden. Erfolg hängt unmittelbar davon ab, wie diese reagiert und ob sie die Absicht erkennt.",
+    "tension": "Spannung entsteht aus dem Risiko, kurz vor Abschluss einer Mission entlarvt zu werden, und aus dem dauernden Verdacht gegenüber ungewöhnlichen Bitten. Sie ist jedoch nicht konstant, sondern tritt in kurzen Spitzen auf.",
+    "confrontation": "Man täuscht und entlarvt einander, greift aber normalerweise weder Besitz noch langfristige Positionen direkt an. Die Gegnerschaft wirkt eher schelmisch als aggressiv.",
+    "planning_vs_reacting": "Man kann Vorwände vorbereiten und geeignete Zielpersonen auswählen, muss aber vor allem spontane Gelegenheiten erkennen und auf unerwartete Reaktionen improvisierend eingehen.",
+    "uncertainty_and_luck": "Die gezogenen Missionen bestimmen, welche Möglichkeiten man hat, und manche passen leichter zur aktuellen Umgebung oder Gruppe als andere. Noch wichtiger ist die schwer vorhersehbare Reaktion der Mitspielenden; Geschick kann viel ausgleichen, aber nicht jede Aufgabe ist unter allen Umständen gleich gut erfüllbar.",
+    "communication": "Gespräch, Überredung, Ablenkung und beiläufige Fragen sind das eigentliche Spielmaterial. Auch nonverbale Handlungen werden meist durch soziale Inszenierung vorbereitet.",
+    "downtime_and_parallel_play": "Alle können jederzeit an ihren Missionen arbeiten oder fremdes Verhalten beobachten. Es gibt keine formale Wartezeit, doch einzelne Personen können lange keine passende Gelegenheit finden und sich dadurch zeitweise wenig aktiv fühlen.",
+    "humor": "Komik entsteht aus absurden Vorwänden, übertriebenem Misstrauen, sozialen Fehldeutungen und der Enthüllung einer gelungenen Falle. Wie lustig dies wirkt, hängt stark von der Spielfreude der Gruppe ab.",
+    "emotional_intensity": "Gelungene Täuschungen erzeugen Triumph und Schadenfreude, Entlarvungen Überraschung oder spielerische Frustration. Die kurzen Höhepunkte können lebhaft sein, ohne dass das Spiel dauerhaft emotional belastend wird.",
+    "theme": "Das Agenten- beziehungsweise Geheimauftragsmotiv wird direkt durch verdeckte Missionen, Täuschung und Entlarvung getragen. Eine ausgearbeitete Welt oder Rollenverkörperung steht jedoch nicht im Mittelpunkt.",
+    "player_agency": "Kreativität, Timing und Menschenkenntnis beeinflussen den Erfolg deutlich. Die konkrete Missionsauswahl, die Umgebung und die Bereitschaft anderer Personen begrenzen allerdings, welche Pläne realistisch umsetzbar sind.",
+    "mistakes_and_recovery": "Ein zu auffälliger Versuch kann eine Mission kosten, beschädigt aber selten die gesamte Partie. Andere Aufgaben bleiben verfügbar, und Rückstände sind wegen der situativen Erfolge nicht zwingend endgültig."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion ist unmittelbar sozial: Man benötigt andere Personen zur Erfüllung der eigenen Missionen und versucht, deren Aufmerksamkeit und Erwartungen zu manipulieren. Gleichzeitig prüfen alle auffällige Fragen, Bitten und Handlungen auf verborgene Absichten. Es gibt wenig klassische Konfrontation, aber nahezu keine sinnvolle Aktivität ohne Bezug zu den Mitspielenden.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "psychological_reading",
+      "timing",
+      "creative_thinking",
+      "opportunism",
+      "information_management"
+    ],
+    "description": "Die Entscheidungen betreffen vor allem Zielperson, Zeitpunkt, Vorwand und Grad der Beharrlichkeit. Man wägt ab, ob eine natürliche Gelegenheit sicher genug ist, ob man eine Situation aktiv konstruieren sollte und wann ein verdächtig gewordener Versuch besser abgebrochen wird.",
+    "interesting_dilemmas": "Ein schneller, offensiver Versuch schafft mehr Gelegenheiten, macht die eigene Absicht aber leichter erkennbar. Geduld erhöht die Glaubwürdigkeit, kann jedoch dazu führen, dass eine Mission bis zum Ende nie passend einsetzbar ist. Auch beim Verteidigen muss man entscheiden, ob eine merkwürdige Situation wirklich eine Mission ist oder ob übertriebener Verdacht nur das normale Miteinander stört.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein unplausibler Vorwand oder verräterisches Verhalten kann eine konkrete Mission scheitern lassen und die Gruppe für ähnliche Versuche sensibilisieren. Meist bleibt man mit anderen Missionen dennoch konkurrenzfähig.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Niemand kennt die Missionen der anderen, und menschliche Reaktionen sind nur begrenzt vorhersehbar. Die zufällige Missionsauswahl kann unterschiedlich gut zur Umgebung, zu Beziehungen und zu laufenden Aktivitäten passen. Dadurch bleibt offen, wann sich eine Gelegenheit ergibt und ob ein scheinbar perfekter Plan tatsächlich funktioniert.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "narrative_generation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Geheime Agenten erfüllen verdeckte Missionen, ohne von den anderen entlarvt zu werden.",
+    "integration_level": "integrated",
+    "description": "Die zentrale Tätigkeit entspricht unmittelbar dem Thema: Man erhält geheime Aufträge, tarnt seine Absichten und versucht, verdächtige Aktionen anderer aufzudecken. Das Agentengefühl entsteht aus dem Verhalten am Tisch beziehungsweise im Raum, nicht aus einer detaillierten Handlung oder Welt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "suspicious",
+      "playful",
+      "opportunistic",
+      "conversational"
+    ],
+    "what_happens_between_turns": "Es gibt keine eigentlichen Züge. Man führt normale Gespräche und Aktivitäten fort, beobachtet die anderen, wartet auf passende Anlässe, bereitet Vorwände vor oder versucht jederzeit eine Mission auszulösen.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "bluffing",
+      "social_reading",
+      "roleplay"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "suspicion",
+      "anticipation",
+      "cleverness",
+      "surprise"
+    ],
+    "secondary": [
+      "triumph",
+      "schadenfreude",
+      "frustration",
+      "delight",
+      "uncertainty"
+    ],
+    "description": "Typisch ist eine Mischung aus gespannter Erwartung und spielerischem Misstrauen. Erfolgreiche Fallen fühlen sich clever an, während eine Entlarvung oft gleichzeitig Frust und Gelächter auslöst. Besonders erinnerlich sind Situationen, in denen ein völlig plausibler Anlass rückwirkend als sorgfältig vorbereitete Mission sichtbar wird."
+  },
+  "humor": {
+    "importance": "central",
+    "sources": [
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads",
+      "roleplay"
+    ],
+    "description": "Der Humor entsteht vor allem aus den improvisierten Erklärungen, dem übersteigerten Misstrauen und der Enthüllung, warum sich jemand zuvor so merkwürdig verhalten hat. Die Karten liefern Anlässe, doch die Gruppe erzeugt den grössten Teil der Komik selbst.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "bluffing",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt besteht darin, andere in eine Falle zu locken oder deren Falle rechtzeitig zu benennen. Er ist persönlich und direkt, aber meist kurzlebig und ohne Zerstörung bereits aufgebauter Positionen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Das Spiel besitzt keinen gleichmässigen Rundenrhythmus. Es läuft im Hintergrund und wechselt zwischen ruhigen Beobachtungsphasen und plötzlichen Versuchen, Entlarvungen oder Enthüllungen. Dadurch kann es sich sehr organisch anfühlen, aber auch zeitweise aus dem Bewusstsein einzelner Personen verschwinden.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formale Wartezeit existiert praktisch nicht, weil alle gleichzeitig handeln dürfen. Subjektive Inaktivität entsteht dennoch, wenn eine Mission kaum zur Situation passt oder jemand keine glaubwürdige Gelegenheit findet.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundidee ist schnell verständlich; Können zeigt sich weniger in Regelbeherrschung als in Improvisation, Timing, glaubwürdigem Auftreten und Kenntnis der Mitspielenden.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Missionen gelesen, mögliche Zielpersonen eingeschätzt und erste Vorwände gesucht. Frühe Versuche können funktionieren, solange die Gruppe noch nicht stark misstrauisch ist.",
+    "midgame": "Mit jeder Enthüllung wächst die Wachsamkeit. Bereits bekannte Arten von Fallen werden schwerer, während geduldig vorbereitete oder besonders natürliche Versuche an Wert gewinnen.",
+    "endgame": "Wenn jemand dem Sieg nahekommt oder die vereinbarte Spielphase endet, steigt der Druck, verbleibende Missionen offensiver anzugehen. Das Ende kann durch einen überraschenden Coup entstehen, aber auch davon abhängen, ob sich überhaupt noch eine passende Gelegenheit bietet.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Unterschiedliche Missionskombinationen und vor allem wechselnde Orte, Aktivitäten und Gruppen erzeugen stark verschiedene Situationen. Mit derselben Gruppe können bekannte Missionen oder wiederkehrende Tricks an Überraschung verlieren, doch gerade dieses Vorwissen kann neue Täuschungsebenen schaffen. Die Regeln selbst verändern sich kaum; die Varianz kommt überwiegend aus Menschen und Kontext."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Spielfreude und sozialer Offenheit",
+      "why_it_may_bother_some_players": "Wenn Personen Missionen vergessen, kaum miteinander interagieren oder sich ungern zum Ziel kleiner Täuschungen machen lassen, verliert das Spiel einen grossen Teil seiner Dynamik.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Missionen verlangen aktives Ansprechen, Täuschen und gelegentlich auffälliges Verhalten",
+      "why_it_may_bother_some_players": "Zurückhaltende Personen können sich beim Erfinden von Vorwänden oder beim Manipulieren alltäglicher Interaktionen unwohl fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Situativ unterschiedlich gut erfüllbare Missionen",
+      "why_it_may_bother_some_players": "Einige Aufgaben passen deutlich natürlicher zur jeweiligen Umgebung oder zu bestimmten Beziehungen als andere, wodurch die Erfolgschancen nicht immer gleich wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Dauerndes Misstrauen gegenüber gewöhnlichen Bitten",
+      "why_it_may_bother_some_players": "Die beabsichtigte Paranoia kann normale Gespräche hemmen oder dazu führen, dass harmlose Handlungen vorschnell als Mission abgewehrt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Unregelmässige Beteiligung ohne festen Spielrhythmus",
+      "why_it_may_bother_some_players": "Wer eine klar abgegrenzte Partie mit kontinuierlichen Entscheidungen erwartet, kann die langen Hintergrundphasen oder das offene Zeitfenster als diffus empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfolg hängt teilweise von Umgebung und persönlicher Vertrautheit ab",
+      "why_it_may_bother_some_players": "Menschen, die die Gewohnheiten der Gruppe gut kennen oder sich in der Umgebung frei bewegen können, finden mitunter leichter glaubwürdige Ansatzpunkte.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "soziale Täuschung und spielerisches Misstrauen mögen",
+      "gerne improvisieren und glaubwürdige Vorwände erfinden",
+      "ein Spiel neben Gesprächen, Essen oder anderen Aktivitäten laufen lassen möchten",
+      "Freude an kurzen Überraschungsmomenten und gemeinsamen Anekdoten haben",
+      "menschliche Reaktionen lieber lesen als abstrakte Systeme optimieren",
+      "auch gescheiterte Versuche als Teil der Unterhaltung betrachten"
+    ],
+    "less_suitable_for_players_who": [
+      "eine klar strukturierte Zugfolge und kontinuierliche strategische Entscheidungen erwarten",
+      "sich beim Täuschen, Überreden oder gezielten Hereinlegen anderer unwohl fühlen",
+      "stark ausgeglichene Ausgangsbedingungen und vollständig kontrollierbare Aufgaben verlangen",
+      "gewöhnliche Gespräche nicht durch spielerisches Misstrauen beeinflussen lassen möchten",
+      "in zurückhaltenden Gruppen spielen, die Missionen nur selten aktiv verfolgen",
+      "Humor und Spielfluss möglichst unabhängig von der konkreten Gruppe wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "funny",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "bluff_heavy",
+      "reactive",
+      "story_generating",
+      "opportunistic",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "social_mission_game",
+      "ambient_bluffing",
+      "real_world_hidden_objectives",
+      "improvisational_party_game",
+      "social_trickery"
+    ],
+    "primary_experience_family": "Soziales Missions- und Täuschungsspiel",
+    "secondary_experience_families": [
+      "Nebenher laufendes Partyspiel",
+      "Improvisationsspiel",
+      "Verdeckte-Ziele-Spiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Lass Dich nicht erwischen ist ein nebenher laufendes soziales Spiel, in dem alle geheime Missionen erfüllen, indem sie andere zu bestimmten Aussagen oder Handlungen verleiten. Es gibt keine Züge: Man beobachtet, improvisiert Vorwände, wartet auf natürliche Gelegenheiten und versucht zugleich, verdächtige Manöver der anderen zu entlarven. Die Interaktion ist sehr hoch, die Konfrontation dagegen meist spielerisch und kurzlebig. Planung hilft bei der Inszenierung, doch spontane Anpassung, Timing und Menschenkenntnis sind wichtiger. Zufällige Missionen und die jeweilige Umgebung beeinflussen, wie leicht sich Chancen ergeben. Das Spiel passt besonders zu kommunikativen Gruppen, die Täuschung, soziale Komik und gemeinsame Anekdoten mögen; bei zurückhaltenden oder wenig engagierten Gruppen kann es weitgehend versanden.",
+    "preference_match_signals": [
+      "mag sehr hohe soziale Interaktion",
+      "mag Bluff und spielerische Täuschung",
+      "mag Improvisation und kreative Vorwände",
+      "mag simultanes Spielen ohne Zugstruktur",
+      "mag gruppenabhängigen Humor",
+      "mag emergente Geschichten aus realen Situationen",
+      "mag taktisches Timing und Menschenkenntnis"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine soziale Täuschung",
+      "möchte eine klare Zug- und Rundenstruktur",
+      "mag keine stark gruppenabhängigen Spiele",
+      "möchte ausgeglichene und planbare Aufgaben",
+      "fühlt sich bei sozialem Druck unwohl",
+      "möchte gewöhnliche Gespräche nicht unter Generalverdacht stellen"
+    ],
+    "comparison_keywords": [
+      "social_missions",
+      "hidden_objectives",
+      "bluffing",
+      "improvisation",
+      "high_interaction",
+      "simultaneous",
+      "ambient_game",
+      "group_dependent",
+      "humorous",
+      "psychological_reading",
+      "real_world_actions",
+      "low_formal_downtime"
+    ],
+    "embedding_text": "Lass Dich nicht erwischen ist ein soziales Missionsspiel, das ohne klassische Züge parallel zu einem Treffen, Essen oder Spieleabend läuft. Jede Person besitzt geheime Aufgaben und versucht, andere durch glaubwürdige Bitten, Fragen oder inszenierte Situationen zu bestimmten Handlungen und Aussagen zu bringen. Die zentralen Entscheidungen betreffen Zielperson, Timing, Vorwand und die Frage, ob man eine Gelegenheit sofort nutzt oder geduldig auf einen natürlicheren Anlass wartet. Gleichzeitig beobachtet man ungewöhnliches Verhalten und versucht, fremde Missionen vor ihrem Abschluss zu entlarven. Dadurch werden alltägliche Interaktionen verdächtig und es entsteht eine spielerische Mischung aus Bluff, Menschenkenntnis, Improvisation und Paranoia. Planung ist möglich, doch taktische Anpassung und spontane Kreativität dominieren. Unsicherheit entsteht aus verdeckten Missionen, unvorhersehbaren Reaktionen und zufällig unterschiedlich gut zur Umgebung passenden Aufgaben. Formale Downtime gibt es kaum, weil alle jederzeit handeln können; dennoch können längere ruhige Phasen entstehen, wenn sich keine passende Gelegenheit bietet. Das Agententhema ist direkt in Täuschung und Geheimaufträge eingebunden, bleibt aber erzählerisch leicht. Typische Emotionen sind Erwartung, Misstrauen, Überraschung, Triumph, Schadenfreude und viel gruppenabhängiges Gelächter. Das Spiel eignet sich für kommunikative Gruppen, die soziale Tricks und gemeinsame Anekdoten mögen. Weniger passend ist es für Menschen, die klare Runden, strategische Kontrolle, geringe soziale Exponiertheit oder ein von der Gruppe unabhängiges Erlebnis bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Der deutsche Sammlungstitel kann sich auf eine lokalisierte Ausgabe mit abweichender Missionsauswahl oder Formulierung beziehen; das Profil beschreibt das Grundspiel Don't Get Got! mit BGG-ID 262547.",
+      "Die konkrete Dauer, Umgebung und Einbettung in andere Aktivitäten werden von der Gruppe festgelegt und können Flow, Spannung und Beteiligung deutlich verändern."
+    ]
+  }
+}

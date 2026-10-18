@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Heat: Pedal to the Metal",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem Rennspiel steuert man sein Auto über Handmanagement, wählt verdeckt Karten für die Geschwindigkeit und versucht, Kurven möglichst schnell zu durchfahren, ohne die Kontrolle zu verlieren. Der zentrale Reiz liegt darin, Hitze als zugleich belastende und taktisch nutzbare Ressource zu verwalten. Das Spielgefühl ist flott, zugänglich und spannungsreich, mit häufigen Positionswechseln und kalkulierten Risiken.",
+    "core_hook": "Geschwindigkeit entsteht durch Kartenmanagement, während jede aggressive Beschleunigung Hitze in das eigene Deck bringt und damit spätere Züge erschwert.",
+    "player_mindset": "Wie schnell kann ich diese Kurve nehmen, welche Karten brauche ich danach, und wann lohnt es sich, Hitze für einen entscheidenden Tempogewinn zu riskieren?",
+    "one_paragraph_summary": "Heat: Pedal to the Metal übersetzt Autorennen in ein zugängliches Handmanagementsystem: Alle wählen gleichzeitig Geschwindigkeitskarten, bewegen ihre Wagen und bewältigen anschließend Kurven, Windschatten und mögliche Überhitzung. Gute Züge hängen weniger von komplizierter Vorausberechnung als von Tempo, Kartenkenntnis und dem richtigen Zeitpunkt für kontrolliertes Risiko ab. Die Interaktion ist überwiegend positional: Fahrzeuge kämpfen um Reihenfolge, profitieren vom Windschatten und beeinflussen, welche Linien und Geschwindigkeiten attraktiv sind. Zufall beim Nachziehen sorgt für Improvisation, bleibt aber durch Deckkenntnis, Abkühlen und bewusstes Risikomanagement teilweise kontrollierbar."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt gleichzeitig Geschwindigkeitskarten aus der Hand, bewegt das eigene Auto um deren Gesamtwert und führt anschließend situationsabhängige Schritte wie Gangwechsel, Windschatten, Kurvenprüfung, Abkühlen und Nachziehen aus. Dabei plant man nicht nur die aktuelle Bewegung, sondern auch die Zusammensetzung der nächsten Hand: Hohe Geschwindigkeit und zusätzliche Leistung kosten häufig Hitze, die später als unbrauchbare Karte im Deck auftaucht. Entscheidend ist, Kurven mit möglichst wenig Tempoverlust zu bewältigen und Ressourcen für die wichtigen Streckenabschnitte aufzusparen.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Geschwindigkeit als Handmanagement",
+        "explanation": "Die Kartenhand bestimmt unmittelbar das Tempo. Weil ausgespielte Karten erst durch das Deck zirkulieren müssen, denkt man ständig darüber nach, welche Geschwindigkeiten aktuell verfügbar sind und wann wichtige Werte zurückkehren."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kontrolliertes Überhitzen",
+        "explanation": "Hitze ermöglicht aggressive Manöver, belastet danach aber die Kartenhand. Der Reiz liegt darin, diese Ressource nicht einfach zu vermeiden, sondern sie genau dann einzusetzen, wenn der Positionsgewinn den späteren Nachteil rechtfertigt."
+      },
+      {
+        "type": "timing",
+        "label": "Kurven und Gangwechsel richtig takten",
+        "explanation": "Vor Kurven muss Geschwindigkeit abgebaut oder Hitze bezahlt werden, während langsames Fahren auf Geraden Positionen kostet. Dadurch entsteht ein wiederkehrender Rhythmus aus Beschleunigen, Bremsen und erneutem Aufbau."
+      },
+      {
+        "type": "racing",
+        "label": "Dichtes Positionsrennen",
+        "explanation": "Windschatten, Aufholhilfe und die relative Position der Fahrzeuge halten das Feld häufig zusammen. Der Rennverlauf bleibt dadurch sichtbar und relevant, ohne dass direkte Angriffe den Kern bilden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit der aktuellen Hand",
+        "explanation": "Nachgezogene Karten, gegnerische Positionen und die nächste Kurve verlangen regelmäßig eine Anpassung des Plans. Gute Entscheidungen verbinden Streckenkenntnis mit pragmatischer Nutzung der verfügbaren Werte."
+      }
+    ],
+    "distinctive_traits": [
+      "Hitze ist zugleich Treibstoff für starke Manöver und Ballast im eigenen Deck, wodurch kurzfristige Aggression langfristige Handprobleme erzeugt.",
+      "Die verdeckte, gleichzeitige Kartenwahl hält den Ablauf zügig und erzeugt kleine Momente des Einschätzens, ohne ein eigentliches Bluffspiel zu werden.",
+      "Kurven werden nicht durch eine separate Geschicklichkeitsprobe, sondern durch das Verhältnis von Geschwindigkeit, Kurvenlimit und verfügbarer Hitze entschieden.",
+      "Windschatten und Aufholmechanismen fördern ein dichtes Feld und machen die Position zu anderen Fahrzeugen taktisch relevant.",
+      "Module wie Wetter, Streckenbedingungen, Fahrzeugverbesserungen und Meisterschaftsstruktur können das Grundrennen von zugänglich bis deutlich variabler und anspruchsvoller skalieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 8,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere Fahrzeuge beeinflussen Windschatten, relative Position, Überholmöglichkeiten und die Einschätzung des nötigen Tempos. Die Interaktion ist deutlich, aber überwiegend indirekt und räumlich; man zerstört selten gezielt gegnerische Pläne.",
+    "tension": "Spannung entsteht vor allem vor Kurven, bei knappen Hitzereserven und in der Schlussphase. Verdeckte Geschwindigkeitswahl und häufig geringe Abstände sorgen dafür, dass Positionswechsel bis spät relevant bleiben.",
+    "confrontation": "Das Rennen ist kompetitiv, aber nur mild konfrontativ. Man nutzt Positionen und Windschatten, kann andere jedoch nicht im üblichen Sinn angreifen oder dauerhaft blockieren.",
+    "planning_vs_reacting": "Streckenverlauf, Kurven und Deckzusammensetzung erlauben mittelfristige Planung. Die konkrete Hand, gegnerische Bewegungen und optionale Streckeneffekte verlangen zugleich häufige taktische Anpassung.",
+    "uncertainty_and_luck": "Unsicherheit entsteht durch das Nachziehen aus dem eigenen Deck, verdeckte Entscheidungen der Konkurrenz und je nach Modul durch Wetter oder Streckenbedingungen. Da das Deck klein und grundsätzlich bekannt ist, kann man Wahrscheinlichkeiten einschätzen und durch Abkühlen sowie Ressourcenmanagement gegensteuern.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Tischgespräche bestehen meist aus Reaktionen auf riskante Manöver, Positionswechsel und knappe Kurvenfahrten.",
+    "downtime_and_parallel_play": "Die zentrale Kartenwahl erfolgt gleichzeitig, und viele Verwaltungsabläufe können parallel erledigt werden. Kurze Wartezeiten entstehen bei der Auflösung einzelner Fahrzeuge oder wenn jemand seine Kartenkombination länger berechnet.",
+    "humor": "Humor ist kein Kernbestandteil, kann aber aus spektakulär misslungenen Kurven, unerwarteten Positionswechseln und selbstverschuldetem Überhitzen entstehen.",
+    "emotional_intensity": "Knappes Überleben einer Kurve, ein gelungener Windschattenzug oder ein entscheidender Sprint erzeugen spürbare Erleichterung und Triumph. Fehler können frustrieren, bleiben aber meist als nachvollziehbare Folge eigener Risikowahl lesbar.",
+    "theme": "Gangwahl, Beschleunigung, Bremsrhythmus, Windschatten und Motorhitze greifen mechanisch ineinander und vermitteln überzeugend den Rhythmus eines stilisierten Autorennens. Es handelt sich nicht um eine detaillierte Simulation, aber die Entscheidungen fühlen sich thematisch plausibel an.",
+    "player_agency": "Die meisten Ergebnisse lassen sich klar auf Kartenwahl, Gang, Hitzeeinsatz und Positionierung zurückführen. Kartenziehen begrenzt die Optionen, nimmt den Spielern aber selten vollständig die Möglichkeit zu einer sinnvollen Entscheidung.",
+    "mistakes_and_recovery": "Zu viel Hitze oder eine schlecht vorbereitete Kurve kann mehrere Züge nachwirken. Aufholhilfe und Windschatten ermöglichen jedoch Rückkehr ins Feld, solange der Rückstand nicht erst unmittelbar vor dem Ziel entsteht."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Fahrzeuge teilen sich die Strecke und reagieren auf ihre relative Position. Windschatten kann ein vorausfahrendes Auto zum taktischen Hilfsmittel machen, während die Reihenfolge beeinflusst, wer zuerst bestimmte Positionen erreicht. Da Fahrzeuge einander nicht dauerhaft sperren und keine direkten Angriffe existieren, bleibt die Interaktion sportlich und positional statt destruktiv.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "risk_management",
+      "timing",
+      "tactical_adaptation",
+      "probability_assessment",
+      "resource_management",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Auswahl passender Geschwindigkeitswerte, den Gang, den Einsatz von Hitze und die Vorbereitung kommender Kurven. Man wägt unmittelbaren Positionsgewinn gegen die Qualität zukünftiger Hände ab und entscheidet, ob man sicher fährt oder zusätzliche Leistung erzwingt.",
+    "interesting_dilemmas": "Wer früh Hitze investiert, kann eine günstige Position oder Windschatten erreichen, trägt aber später tote Karten mit sich. Vor einer Kurve muss man entscheiden, ob man Tempo opfert, Hitze bezahlt oder auf eine riskante Kartenkombination setzt. Ebenso wichtig ist die Frage, ob man an der Spitze fährt oder bewusst hinter anderen bleibt, um deren Windschatten zu nutzen.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein unpassender Gang, unnötig verbrauchte Hitze oder eine schlecht vorbereitete Kurve kann die Hand über mehrere Runden schwächen. Einzelne Fehler sind häufig reparierbar, doch wiederholtes Überhitzen reduziert die Flexibilität deutlich.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_setup",
+      "random_events"
+    ],
+    "description": "Das eigene Deck ist bekannt, aber die konkrete Kartenhand begrenzt, welche Geschwindigkeiten kombinierbar sind. Gegner wählen gleichzeitig und können dadurch überraschend beschleunigen oder zurückfallen. Optionale Wetter-, Strecken- und Meisterschaftselemente erhöhen die Variabilität und können zusätzliche Anpassung verlangen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Stilisierte Grand-Prix-Autorennen der 1960er-Jahre mit Fokus auf Geschwindigkeit, Gangwahl, Windschatten und Motortemperatur.",
+    "integration_level": "integrated",
+    "description": "Die Mechanismen bilden keinen technischen Rennsimulator, erzeugen aber einen glaubwürdigen Rennrhythmus. Hohe Gänge erlauben mehr Karten und damit mehr Geschwindigkeit, Kurven erzwingen kontrolliertes Abbremsen, und zusätzliche Leistung erzeugt Hitze, die später die Hand belastet. Windschatten und Aufholmechanismen unterstützen das Gefühl eines dicht fahrenden Feldes.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "energetic",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Da alle ihre Karten weitgehend gleichzeitig auswählen, plant man die eigene Geschwindigkeit und beobachtet anschließend aufmerksam die Auflösung des Feldes. Positionswechsel, Windschatten und Kurvenfehler bleiben auch dann interessant, wenn das eigene Auto bereits bewegt wurde.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "anticipation",
+      "satisfaction",
+      "pressure"
+    ],
+    "secondary": [
+      "triumph",
+      "relief",
+      "frustration",
+      "surprise",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Die stärksten Emotionen entstehen beim Aufdecken der Geschwindigkeiten, beim knappen Einhalten eines Kurvenlimits und im Sprint zur Ziellinie. Gelungene Risikozüge fühlen sich clever und dynamisch an; eine überhitzte Hand oder ein Dreher erzeugt dagegen nachvollziehbaren Ärger und Reue."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "unexpected_outcomes",
+      "schadenfreude"
+    ],
+    "description": "Komische Momente entstehen gelegentlich, wenn ein ambitionierter Zug in einem Dreher endet oder ein vermeintlich abgeschlagenes Auto plötzlich durch das Feld zieht. Das System zielt jedoch stärker auf Spannung als auf Humor.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt entsteht aus dem Rennen um die beste Position und dem taktischen Verhältnis zwischen vorausfahrenden und folgenden Autos. Es gibt kaum destruktive Eingriffe; Konkurrenz wird vor allem durch Tempo, Streckennutzung und Windschatten ausgetragen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die gleichzeitige Kartenwahl und die meist kurze Bewegungsauflösung erzeugen einen zügigen Rennrhythmus. Der Ablauf wiederholt sich klar, gewinnt aber durch wechselnde Kurven, Handlagen und Positionen an Dynamik. Optionale Module erhöhen die Zahl der zu prüfenden Effekte, ohne den Grundfluss vollständig zu verändern.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit bleibt meist gering, weil alle gleichzeitig planen und viele Schritte parallel ausführen können. Sie steigt, wenn einzelne Spieler zahlreiche Kartenkombinationen prüfen oder optionale Effekte sorgfältig abwickeln.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Grundablauf ist schnell verständlich; Meisterschaft entsteht durch Deckkenntnis, vorausschauendes Hitzemanagement, Streckenlesen und das richtige Timing von Windschatten und Zusatzleistung.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Positionen gesucht und erste Hitzereserven investiert, ohne das Deck zu früh zu belasten. Die erste anspruchsvolle Kurve zeigt häufig, wer den Streckenrhythmus gut vorbereitet hat.",
+    "midgame": "Das Feld dehnt sich aus und zieht sich durch Kurven, Windschatten und Aufholhilfe wieder zusammen. Hitzekarten zirkulieren nun spürbar durch die Decks, wodurch frühere Entscheidungen die aktuelle Flexibilität bestimmen.",
+    "endgame": "Die letzten Kurven und die Zielgerade verschieben den Fokus auf verbleibende Hitze, Handwerte und den Zeitpunkt des finalen Sprints. Ressourcen, die nach dem Ziel keinen Wert mehr haben, können aggressiv eingesetzt werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Strecken verlangen andere Brems- und Beschleunigungsrhythmen. Wetter, Streckenbedingungen, Fahrzeugverbesserungen, Meisterschaftselemente und automatisierte Legenden verändern Prioritäten und Rennverläufe zusätzlich. Das Grundsystem bleibt erkennbar, bietet aber genügend Kombinationen, um sowohl zugängliche Einzelrennen als auch variablere Serien zu tragen."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der gezogenen Kartenhand",
+      "why_it_may_bother_some_players": "Obwohl das eigene Deck bekannt ist, können ungünstige Kartenkombinationen genau vor einer wichtigen Kurve oder im Schlusssprint die gewünschten Geschwindigkeiten verhindern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Nachwirkende Folgen schlechten Hitzemanagements",
+      "why_it_may_bother_some_players": "Wer zu früh zu viel Hitze ausgibt oder sie nicht rechtzeitig abkühlt, kann mehrere Runden lang mit eingeschränkten Händen kämpfen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Berechnung vieler Kartenkombinationen",
+      "why_it_may_bother_some_players": "Grübler können trotz gleichzeitiger Auswahl den Rhythmus bremsen, indem sie zahlreiche Summen, Kurvenfolgen und mögliche gegnerische Geschwindigkeiten vergleichen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Zusätzliche Verwaltung durch optionale Module",
+      "why_it_may_bother_some_players": "Wetter, Streckeneffekte, Verbesserungen und Meisterschaftsregeln erhöhen die Abwechslung, verlangen aber mehr Prüfungen und Verwaltung als das schlanke Grundrennen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Aufholmechanismen relativieren herausgefahrene Vorsprünge",
+      "why_it_may_bother_some_players": "Wer ein Rennen als möglichst unverfälschten Leistungstest erwartet, kann Windschatten und Aufholhilfe als künstliche Verdichtung des Feldes empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Handmanagement mögen, bei dem ausgespielte Karten die Möglichkeiten späterer Züge verändern",
+      "gerne kalkulierte Risiken eingehen und eine belastende Ressource bewusst für Tempo einsetzen",
+      "taktische Rennen mit häufigen Positionswechseln und einem sichtbaren Spannungsbogen mögen",
+      "gleichzeitige Planung und geringe Wartezeiten schätzen",
+      "eine starke thematische Wirkung ohne detaillierte Simulation suchen",
+      "gerne zwischen sicherer Linienwahl und aggressivem Schlusssprint abwägen",
+      "variable Strecken und modulare Zusatzregeln für wiederholte Partien mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig deterministische Rennen ohne Kartenziehen bevorzugen",
+      "direkte Angriffe, Blockaden oder harte Konfrontation als Kern eines Rennspiels erwarten",
+      "Aufholmechanismen grundsätzlich als unfair empfinden",
+      "ungern Wahrscheinlichkeiten aus einem kleinen, zirkulierenden Deck einschätzen",
+      "nach einem frühen Fehler keine mehrere Züge anhaltenden Folgen akzeptieren möchten",
+      "ein technisch detailliertes Motorsport-Simulationsspiel suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "strategic",
+      "reactive",
+      "race_like",
+      "thematic",
+      "high_agency",
+      "low_downtime",
+      "simultaneous",
+      "opportunistic",
+      "highly_variable",
+      "controlled"
+    ],
+    "similar_experience_tags": [
+      "tactical_race",
+      "hand_management_racing",
+      "resource_management_race",
+      "simultaneous_action_selection",
+      "calculated_risk_game"
+    ],
+    "primary_experience_family": "Taktisches Handmanagement-Rennspiel",
+    "secondary_experience_families": [
+      "Ressourcenmanagement mit kalkuliertem Risiko",
+      "Simultane Aktionswahl",
+      "Modulares thematisches Strategiespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Heat: Pedal to the Metal ist ein taktisches Rennspiel, in dem Geschwindigkeit durch gleichzeitig gewählte Handkarten entsteht. Man steuert Gang, Tempo und Motortemperatur, bereitet Kurven vor und nutzt Windschatten sowie die Position anderer Fahrzeuge. Hitze ist der Kern des Systems: Sie ermöglicht starke Manöver, wandert danach aber als unbrauchbare Karte ins eigene Deck und erschwert spätere Hände. Die Interaktion ist deutlich, jedoch überwiegend indirekt und positional statt aggressiv. Das bekannte, kleine Deck erlaubt Planung, während Kartenziehen und verdeckte gegnerische Entscheidungen regelmäßige Anpassung verlangen. Der Ablauf ist flott und spannungsreich, besonders vor Kurven und im Schlusssprint. Es passt zu Spielern, die Handmanagement, kalkuliertes Risiko, geringe Downtime und thematisch nachvollziehbare Entscheidungen mögen, aber keine detaillierte Rennsimulation benötigen.",
+    "preference_match_signals": [
+      "mag taktisches Handmanagement",
+      "mag kalkuliertes Risiko",
+      "mag Rennspiele mit Positionsdruck",
+      "mag gleichzeitige Planung",
+      "mag geringe Downtime",
+      "mag thematisch integrierte Mechanismen",
+      "mag variable Strecken und Module",
+      "mag hohe Entscheidungsautonomie"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen Kartenzieh-Zufall",
+      "mag keine Aufholmechanismen",
+      "sucht direkte Konfrontation",
+      "sucht eine detaillierte Rennsimulation",
+      "mag keine nachwirkenden Ressourcenfehler",
+      "bevorzugt vollständig deterministische Planung"
+    ],
+    "comparison_keywords": [
+      "tactical_racing",
+      "hand_management",
+      "heat_management",
+      "simultaneous_selection",
+      "positional_interaction",
+      "slipstream",
+      "calculated_risk",
+      "low_downtime",
+      "high_agency",
+      "deck_cycling",
+      "corner_management",
+      "comeback_mechanisms",
+      "modular_variability"
+    ],
+    "embedding_text": "Heat: Pedal to the Metal ist ein taktisches Autorennspiel, das Geschwindigkeit über Handmanagement abbildet. Spieler wählen gleichzeitig Geschwindigkeitskarten, bewegen ihre Fahrzeuge und prüfen anschließend Kurven, Windschatten, Gang und Motortemperatur. Die zentrale Entscheidung besteht darin, kurzfristiges Tempo gegen die Qualität zukünftiger Hände abzuwägen. Hitze kann für zusätzliche Leistung oder zu schnelles Kurvenfahren ausgegeben werden, gelangt danach jedoch als unbrauchbare Karte ins eigene Deck und muss durch langsameres Fahren wieder entfernt werden. Dadurch erzeugen aggressive Manöver nachvollziehbare Langzeitfolgen. Die Interaktion ist mittel bis hoch, aber überwiegend positional: Andere Fahrzeuge beeinflussen Windschatten, Reihenfolge und attraktive Geschwindigkeiten, ohne direkte Angriffe oder Zerstörung. Gleichzeitige Kartenwahl hält die Downtime gering und erzeugt Spannung beim Aufdecken. Planung ist durch bekannte Strecke und überschaubares Deck möglich, doch Kartenziehen, gegnerische Entscheidungen und optionale Wetter- oder Streckeneffekte verlangen taktische Anpassung. Das Kontrollgefühl bleibt hoch, obwohl ungünstige Hände wichtige Momente erschweren können. Gangwahl, Kurvenlimits, Windschatten und Überhitzung vermitteln ein starkes, stilisiertes Renngefühl statt technischer Simulation. Typische Emotionen sind Anspannung vor Kurven, Erleichterung nach riskanten Manövern, Rivalität und Triumph im Schlusssprint. Reibungspunkte sind Aufholmechanismen, nachwirkende Fehler beim Hitzemanagement und gelegentliches Grübeln über Kartenkombinationen. Das Spiel passt besonders zu Spielern, die kalkuliertes Risiko, flüssige Abläufe, variable Strecken und ein interaktives Rennen ohne harte Konfrontation mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke von Aufholmechanismen und Zufall variiert mit Strecke, Modulauswahl und Erfahrung der Gruppe.",
+      "Analyseparalyse hängt stark davon ab, wie intensiv Spieler gegnerische Geschwindigkeiten und mögliche Kartenkombinationen berechnen."
+    ]
+  }
+}

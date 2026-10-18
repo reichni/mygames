@@ -1,0 +1,127 @@
+{
+  "id": 215,
+  "name": "Tichu",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1991,
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "recommendedPlayersRaw": "4-4",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 30,
+  "maxPlaytime": 90,
+  "complexity": 2.34,
+  "rating": 7.57,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 1,
+    "parallel_play": 4,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 1,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag hohe Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag partnerschaftliche Kooperation",
+    "mag anspruchsvolles Handmanagement",
+    "mag Kartenlesen und Gedächtnis",
+    "mag riskante Ansagen",
+    "mag geringe Downtime",
+    "mag Spiele mit wachsender Meisterschaft"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Teamabhängigkeit",
+    "mag keinen Einfluss zufälliger Kartenverteilung",
+    "möchte gespielte Karten nicht verfolgen",
+    "mag keine harten Timingfehler",
+    "sucht starke thematische Immersion",
+    "bevorzugt weitgehend solitäre Optimierung"
+  ],
+  "comparison_keywords": [
+    "climbing",
+    "partnership",
+    "hand_management",
+    "high_interaction",
+    "silent_cooperation",
+    "card_counting",
+    "timing",
+    "risk_reward",
+    "tactical",
+    "low_downtime",
+    "bombs",
+    "racing"
+  ],
+  "short_profile": {
+    "elevator_description": "Tichu ist ein partnerschaftliches Climbing-Spiel, in dem man Einzelkarten und Kombinationen ausspielt, überbietet und versucht, die eigene Hand vor den Gegnern zu leeren. Der Reiz liegt weniger im blossen Ablegen als im Lesen des Kartenflusses, im indirekten Zusammenspiel mit dem Partner und in riskanten Ansagen auf den eigenen Erfolg. Partien fühlen sich kompetitiv, taktisch und zunehmend psychologisch an.",
+    "core_hook": "Ein präzises Partnerspiel verbindet das Überbieten von Kartenkombinationen mit wortloser Kooperation, asymmetrischen Sonderkarten und riskanten Tichu-Ansagen.",
+    "player_mindset": "Welche hohen Karten und Kombinationen sind noch im Umlauf, wie kann ich meinem Partner die Führung zuspielen, und ist meine Hand stark genug für eine riskante Ansage?"
+  },
+  "compact_summary": "Tichu ist ein partnerschaftliches Climbing-Spiel, in dem Karten einzeln oder als Kombinationen überboten werden, bis die Beteiligten ihre Hände geleert haben. Der Kernreiz liegt in der Verbindung aus Handmanagement, Kartenlesen und wortloser Teamkoordination: Man passt bewusst, überlässt Führung, blockiert Gegner und deutet die Züge des Partners. Tichu-Ansagen setzen zusätzliche Punkte auf den eigenen frühen Ausstieg und erhöhen Risiko und Spannung. Zufällige Hände beeinflussen die Ausgangslage, doch Kartentausch, Timing, Gedächtnis und taktische Anpassung schaffen hohe Entscheidungswirksamkeit. Die Züge sind schnell und fremde Aktionen ständig relevant. Besonders passend ist das Spiel für Gruppen, die wiederholt zusammenspielen, kompetitive Partnerschaft, knappe Endphasen und wachsende Meisterschaft mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne feste Partnerschaften mit indirekter, wortloser Kooperation spielen",
+      "den Kartenfluss aufmerksam verfolgen und aus Pässen Informationen ableiten",
+      "taktische Anpassung mit längerfristigem Handmanagement verbinden möchten",
+      "riskante Ansagen und dadurch erhöhte emotionale Einsätze mögen",
+      "Freude an wiederholtem Spielen und wachsender gemeinsamer Meisterschaft haben",
+      "direkte Konkurrenz ohne destruktive Angriffe auf einen persönlichen Spielbereich schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein weitgehend solitäres oder entspanntes Kartenspiel suchen",
+      "ungern Verantwortung für einen Teampartner tragen",
+      "Kartenzählen und das Erinnern bereits gespielter Karten vermeiden möchten",
+      "ungleiche Ausgangshände grundsätzlich als unfair empfinden",
+      "irreversible Fehler und missverstandene Partnersignale stark frustrierend finden",
+      "ein ausgeprägtes Thema oder erzählerisches Rollengefühl erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von einer eingespielten und ähnlich erfahrenen Runde",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Starke Unterschiede bei Kartenkenntnis und Partnerspiel können eine Seite deutlich benachteiligen und die taktische Feinheit überdecken."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Vorteil durch Kartenzählen und Erinnern gespielter Kombinationen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer den Kartenfluss nicht verfolgen möchte oder kann, übersieht häufiger Bombengefahren, Restkarten und sichere Ausstiegslinien."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Irreversible Timing- und Partnerschaftsfehler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein unpassendes Überbieten oder das Aufbrechen einer wichtigen Kombination lässt sich innerhalb derselben Hand oft nicht mehr korrigieren."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Ungleich starke Ausgangshände",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Einzelne Hände können durch die Verteilung klar bessere Ansage- oder Ausstiegschancen bieten, auch wenn Können und mehrere Runden den Effekt abfedern."
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Sonderfälle bei Kombinationen und Spezialkarten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die vier Sonderkarten, Bomben und einzelne Kombinationsregeln erzeugen anfangs mehr Rückfragen, als die einfache Grundidee erwarten lässt."
+    }
+  ]
+}

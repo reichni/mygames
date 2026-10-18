@@ -1,0 +1,381 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Too Many Bones",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kooperativen Taktikspiel entwickelt man stark asymmetrische Gearlocs und führt sie durch eine Folge von Begegnungen bis zum Kampf gegen einen Tyrannen. Auf einem kleinen Gefechtsfeld entscheidet man über Positionierung, Zielprioritäten und den Einsatz zahlreicher Spezialwürfel, deren Fehlschläge oft noch als Ressource nutzbar sind. Das Erlebnis verbindet charakterbezogenen Ausbau mit anspruchsvollen, würfelgetriebenen Kämpfen und fühlt sich zugleich puzzelig, swingy und abenteuerlich an.",
+    "core_hook": "Jeder Gearloc besitzt ein eigenes Würfel- und Regelsystem, während misslungene Würfe über den Backup Plan in planbare Spezialaktionen umgewandelt werden können.",
+    "player_mindset": "Welche Fähigkeiten sollte ich für die kommenden Begegnungen entwickeln, welche Gegner müssen wir jetzt kontrollieren, und wie nutze ich selbst schlechte Würfe noch sinnvoll?"
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt gemeinsam Begegnungen und deren Belohnungen, verbessert individuelle Attribute oder Fähigkeiten und bestreitet taktische Kämpfe auf einem kompakten Raster. Im Kampf würfelt und verwaltet man Angriffs-, Verteidigungs- und Charakterwürfel, bewegt sich, priorisiert Gegner und stimmt Rollen sowie Aktionsreihenfolgen mit dem Team ab. Zwischen den Kämpfen muss man entscheiden, ob kurzfristige Stärke, robuste Grundwerte oder spezialisierte Fähigkeiten den besseren Weg zum Tyrannen eröffnen.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Radikal unterschiedliche Gearlocs",
+        "explanation": "Die Figuren unterscheiden sich nicht nur durch einzelne Fähigkeiten, sondern durch eigene Würfelsysteme, Ressourcen und taktische Rollen. Dadurch verändert die Charakterwahl grundlegend, worüber man nachdenkt und wie man dem Team hilft."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation unter Würfelunsicherheit",
+        "explanation": "Gegnerfähigkeiten, Initiative und Würfelergebnisse zwingen zu laufender Neubewertung. Gute Züge bestehen häufig darin, einen unvollkommenen Wurf in Schadensbegrenzung, Kontrolle oder Vorbereitung umzuwandeln."
+      },
+      {
+        "type": "cooperation",
+        "label": "Verzahnte Teamtaktik",
+        "explanation": "Positionierung, Zielwahl, Schutz und Statuswirkungen greifen ineinander. Erfolgreiche Gruppen koordinieren ihre Rollen, ohne dass alle Figuren dieselben Aufgaben erfüllen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Fehlschläge als Ressource",
+        "explanation": "Gewürfelte Bones sind zunächst Misserfolge, speisen aber den Backup Plan. Das mildert Pech nicht vollständig, erzeugt jedoch interessante Entscheidungen darüber, wann man Bones ansammelt oder für verlässliche Effekte ausgibt."
+      },
+      {
+        "type": "engine_building",
+        "label": "Kompakter Charakteraufbau",
+        "explanation": "Training verändert den eigenen Aktionsraum spürbar, doch die begrenzte Kampagne verlangt frühe Prioritäten. Spektakuläre Spezialwürfel konkurrieren mit weniger aufregenden, oft zuverlässigeren Attributssteigerungen."
+      }
+    ],
+    "distinctive_traits": [
+      "Jeder Gearloc funktioniert wie ein eigenes taktisches Subsystem mit individueller Lernkurve, statt nur eine Variante derselben Grundfigur zu sein.",
+      "Der Backup Plan macht Fehlwürfe teilweise produktiv und verbindet Zufall mit planbarer Ressourcenverwaltung.",
+      "Das sehr kleine Kampfraster verdichtet Bewegung und Reichweite zu unmittelbaren Engpässen; wenige Felder können über Schutz, Blockade oder Zielzugang entscheiden.",
+      "Begegnungen verbinden kurze narrative Entscheidungen mit mechanischen Konsequenzen, bleiben aber stärker taktische Szenarien als fortlaufende Geschichte.",
+      "Der Schwierigkeitsverlauf kann stark schwanken, weil Gegnerzusammenstellung, Initiative und Würfelresultate gemeinsam über die Härte eines Kampfes entscheiden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 7,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kooperation ist mechanisch eng: Figuren teilen das kleine Schlachtfeld, beeinflussen Zielzugänge und müssen Schaden, Kontrolle sowie Schutz aufeinander abstimmen. Außerhalb der Kämpfe werden Begegnungsoptionen und Entwicklungsprioritäten gemeinsam diskutiert.",
+    "tension": "Begrenzte Lebenspunkte, gefährliche Gegnerfähigkeiten, wechselnde Initiative und die Aussicht auf einen misslungenen Wurf erzeugen konstanten Druck. Besonders Bosskämpfe können durch einzelne Runden stark kippen.",
+    "confrontation": "Die Gegnerschaft richtet sich gegen das System, nicht gegeneinander. Reibung entsteht eher durch unterschiedliche taktische Einschätzungen oder durch zu starke Einflussnahme auf fremde Figuren.",
+    "planning_vs_reacting": "Der Charakterausbau und die Vorbereitung auf den bekannten Tyrannen belohnen langfristige Planung. Im Kampf dominieren jedoch Anpassungen an Gegneraufstellung, Initiative, Statuswirkungen und Würfelergebnisse.",
+    "uncertainty_and_luck": "Würfel bestimmen Treffer, Verteidigung, Fähigkeiten und teilweise Trainingserfolge; zufällig zusammengestellte Gegner und Begegnungen erhöhen die Varianz. Der Backup Plan, Wahrscheinlichkeitsabwägung und defensive Optionen geben Gegensteuerung, verhindern aber keine heftigen Ausschläge.",
+    "communication": "Zielprioritäten, Positionen, Reihenfolgen und Ressourceneinsatz werden sinnvollerweise offen besprochen. Die asymmetrischen Figuren fördern Spezialisierung, können aber auch dazu führen, dass erfahrene Personen anderen ihre optimalen Züge vorrechnen.",
+    "downtime_and_parallel_play": "Da sich der Zustand des Schlachtfelds laufend ändert, ist vollständige Vorausplanung schwierig. Fremde Züge bleiben relevant, doch komplexe Gearloc-Kombinationen und Regelfragen können einzelne Züge verlängern; echte simultane Abwicklung gibt es kaum.",
+    "humor": "Wortspiele, schrullige Gearlocs und absurde Begegnungstexte geben dem Abenteuer einen leichten Ton. Der Humor begleitet das Spiel, ist aber nicht sein zentraler Motor.",
+    "emotional_intensity": "Knapp überlebte Kämpfe, spektakuläre Würfe und plötzlich scheiternde Pläne erzeugen starke Erleichterung, Frustration und Triumph. Die hohe Einsatzhöhe einzelner Kämpfe verstärkt diese Ausschläge.",
+    "theme": "Fähigkeiten, Gegnermerkmale und Begegnungen vermitteln ein eigenwilliges Fantasy-Abenteuer, und die Gearlocs besitzen klare mechanische Identitäten. Viele Abläufe bleiben dennoch abstrakte Würfel- und Statusverwaltung statt einer vollständig simulierten Welt.",
+    "player_agency": "Build-Entscheidungen, Positionierung und Teamkoordination haben erheblichen Einfluss. Gleichzeitig können ungünstige Gegnerkombinationen, Initiative und Würfelserien gute Pläne überrollen, sodass sich Kontrolle nicht durchgehend vollständig anfühlt.",
+    "mistakes_and_recovery": "Schlechte Entwicklung, falsche Zielprioritäten oder unvorsichtige Positionierung können einen Kampf rasch unrettbar machen. Innerhalb eines Kampfes sind Erholungsmöglichkeiten begrenzt; über die Kampagne können Niederlagen je nach Fortschritt verkraftbar sein, kosten aber wertvolle Entwicklung."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler verfolgen ein gemeinsames Ziel und beeinflussen einander vor allem durch Positionierung, Schutz, Heilung, Kontrolle und abgestimmte Zielwahl. Weil das Gefechtsfeld eng ist und viele Fähigkeiten auf Reichweite oder Nachbarschaft reagieren, verändert fast jeder Zug die Optionen des Teams. Die Interaktion ist kooperativ und informationsoffen, nicht diplomatisch oder verräterisch.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "hand_management",
+      "prioritization",
+      "cooperation",
+      "threat_assessment",
+      "spatial_reasoning"
+    ],
+    "description": "Entscheidungen wechseln zwischen Charakterentwicklung und konkreter Gefechtstaktik. Man wägt robuste Attributssteigerungen gegen situative Spezialfähigkeiten ab, entscheidet über aktive Würfel und Backup-Plan-Ressourcen und muss Gegner nach Bedrohung, Initiative und Erreichbarkeit ordnen. Die geringe Fläche macht Positionierung verständlich, aber keineswegs trivial.",
+    "interesting_dilemmas": "Soll man einen starken Spezialwürfel früh einsetzen oder für einen gefährlicheren Moment bewahren? Ist ein weiterer Angriff wichtiger als Verteidigung oder Kontrolle? Beim Training konkurrieren reizvolle neue Fähigkeiten mit verlässlichen Grundwerten, während die begrenzte Zahl an Begegnungen verhindert, dass man alles entwickeln kann.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei Build, Positionierung oder Zielpriorität können mehrere Runden nachwirken und gegen explosive Gegner unmittelbar zur Niederlage führen. Manche Fehlentscheidungen werden durch gute Würfe kaschiert, andere durch schlechte Würfe überproportional bestraft.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "random_events",
+      "variable_setup",
+      "player_order"
+    ],
+    "description": "Begegnungskarten, zufällige Gegner, Initiative und zahlreiche Würfelwürfe sorgen dafür, dass weder Kampagnenverlauf noch einzelne Gefechte vollständig berechenbar sind. Der Tyrann und seine Besonderheiten sind bekannt genug, um darauf hinzuarbeiten, doch der Weg dorthin verlangt Improvisation.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine Gruppe eigenwilliger Gearloc-Abenteurer zieht durch Daelore, bewältigt Gefahren und entwickelt ihre Fähigkeiten für die Konfrontation mit einem Tyrannen.",
+    "integration_level": "supported",
+    "description": "Die individuellen Würfel und Ressourcen geben den Gearlocs erkennbare Rollen und Persönlichkeiten, während Gegnerfähigkeiten konkrete taktische Geschichten erzeugen. Begegnungstexte rahmen Entscheidungen als Reiseereignisse. Das System bleibt jedoch deutlich als abstrakter Kampf- und Würfelbaukasten sichtbar, weshalb das Thema stark unterstützt, aber nicht jede Regel natürlich erklärt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "dramatic",
+      "collaborative",
+      "puzzle_like",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Man verfolgt Gegnerbewegungen und Würfelergebnisse, aktualisiert die eigene Zielpriorität und berät über Schutz, Kontrolle oder Fokusfeuer. Da jeder Zug den gemeinsamen Raum verändert, bleibt Beobachtung wichtig; bei langen Überlegungen kann die Beteiligung dennoch in passives Mitrechnen übergehen.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "pressure",
+      "relief",
+      "triumph",
+      "frustration"
+    ],
+    "secondary": [
+      "anticipation",
+      "surprise",
+      "cleverness",
+      "camaraderie",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Das Spiel lebt von der Spannung zwischen sorgfältiger Vorbereitung und unzuverlässiger Ausführung. Ein gelungener Teamzug oder ein rechtzeitig aktivierter Backup Plan fühlt sich clever an; eine Serie schlechter Würfe oder eine unerwartet brutale Gegnerkombination kann dagegen deutlich frustrieren. Siege erzeugen oft echte Erleichterung, weil Kämpfe knapp und folgenreich sind."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "wordplay",
+      "absurd_situations",
+      "unexpected_outcomes"
+    ],
+    "description": "Die Welt nutzt Wortspiele, skurrile Figuren und leicht alberne Begegnungen, ohne die taktische Ernsthaftigkeit der Kämpfe aufzulösen. Zusätzliche Komik entsteht aus spektakulären Fehlschlägen und den Reaktionen der Gruppe.",
+    "group_dependent": false
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern gibt es keinen vorgesehenen Wettbewerb oder direkten Angriff. Konflikt besteht ausschließlich gegen automatisiert gesteuerte Gegner; mögliche Spannungen am Tisch entstehen aus Meinungsverschiedenheiten über die beste gemeinsame Linie.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen relativ kurzen Begegnungsentscheidungen, Charakterentwicklung und detaillierten taktischen Kämpfen. Sobald alle Beteiligten ihre Gearlocs und die Gegnerfähigkeiten kennen, entsteht ein konzentrierter Rhythmus; neue Figuren, viele Statussymbole oder Sonderregeln können ihn deutlich bremsen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Züge werden nacheinander abgewickelt und können durch Würfelauswahl, Positionsprüfung und Kombinationssuche länger dauern. Beobachtung bleibt taktisch relevant, doch es gibt wenig echte Parallelität. Mit regelkundigen, entscheidungsfreudigen Gruppen ist die Wartezeit moderat; bei Grüblern oder neuen Gearlocs steigt sie spürbar.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die grundlegende Zugstruktur ist überschaubar, aber Meisterschaft verlangt Kenntnis der individuellen Gearloc-Würfel, zahlreicher Gegnerfähigkeiten, Statuswirkungen und Timingfragen. Ein neuer Gearloc kann sich fast wie das Erlernen eines neuen Teilspiels anfühlen.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Begegnungen dienen dem Aufbau und können bereits entscheidend sein, weil frühe Trainingspunkte die Richtung des Gearlocs festlegen. Anfangs sind die Figuren vergleichsweise eingeschränkt, während die Gruppe ihre Rollenverteilung etabliert.",
+    "midgame": "Die Builds gewinnen Profil, neue Würfelkombinationen werden verfügbar und die Gegnergruppen werden komplexer. Hier zeigt sich, ob die Entwicklung flexibel genug war und ob das Team seine Synergien versteht.",
+    "endgame": "Der Tyrannenkampf bündelt die vorbereiteten Fähigkeiten in einem stark regelgeprägten Finale. Er kann als dramatische Prüfung funktionieren, aber je nach Build, Gegnerbesonderheit und Würfelverlauf auch überraschend kurz oder einseitig ausfallen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Gearlocs, Tyrannen, Begegnungen und Gegnerkombinationen verändern sowohl den Aufbau als auch die Gefechtstaktik. Besonders die asymmetrischen Figuren schaffen neue Denkweisen. Wiederholungen einzelner Begegnungen sind möglich, doch ihre Konsequenzen variieren durch Teamzusammenstellung, Build und Würfelverlauf."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Würfelabhängige Ausführung zentraler Aktionen",
+      "why_it_may_bother_some_players": "Auch gute Planung kann durch mehrere schlechte Würfe oder ungünstige Initiative erheblich entwertet werden. Der Backup Plan federt dies ab, beseitigt die Schwankungen aber nicht.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Viele individuelle Fähigkeiten und Timing-Sonderfälle",
+      "why_it_may_bother_some_players": "Gearlocs, Gegner und Statuswirkungen bringen zahlreiche spezifische Regeln mit. Häufiges Nachschlagen kann besonders in frühen Partien den taktischen Fluss unterbrechen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Breiter kombinatorischer Entscheidungsraum im Kampf",
+      "why_it_may_bother_some_players": "Würfelauswahl, Positionierung, Zielpriorität und Teamfolgen lassen sich intensiv durchrechnen. Grübelnde Gruppen können einzelne Runden stark verlängern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene Information und gemeinsam optimierbare Züge",
+      "why_it_may_bother_some_players": "Erfahrene Personen können die Entscheidungen anderer übernehmen oder detailliert vorgeben. Die komplexen individuellen Figuren begrenzen dies teilweise, verhindern es aber nicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlerhafte Entwicklung oder Zielpriorität",
+      "why_it_may_bother_some_players": "Die begrenzte Entwicklung macht frühe Entscheidungen folgenreich, und einzelne taktische Fehler können gegen starke Gegner sofort eskalieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Stark schwankende Härte verschiedener Kombinationen",
+      "why_it_may_bother_some_players": "Gearloc-, Tyrannen- und Gegnerkombinationen können sehr unterschiedlich fordernd wirken. Manche Begegnungen fühlen sich dadurch eher wie ein Härtesprung als wie eine gleichmäßige Prüfung an.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Verwaltung zahlreicher Würfel, Statuswirkungen und Gegnermerkmale",
+      "why_it_may_bother_some_players": "Das System verlangt laufende Zustandskontrolle und korrekte automatische Gegnerabwicklung. Wer taktische Tiefe ohne Verwaltungsaufwand sucht, kann dies als belastend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Kämpfe gerne als taktisches Teamrätsel lösen",
+      "stark asymmetrische Figuren mit eigener Lernkurve mögen",
+      "Würfelunsicherheit akzeptieren und Fehlschläge kreativ verwalten möchten",
+      "Charakterentwicklung mit kurzfristiger taktischer Improvisation verbinden wollen",
+      "gerne Gegnerfähigkeiten analysieren und Zielprioritäten gemeinsam abstimmen",
+      "Freude an knappen, emotionalen Kämpfen und emergenten Abenteuergeschichten haben",
+      "bereit sind, viele individuelle Fähigkeiten und Sonderfälle zu erlernen"
+    ],
+    "less_suitable_for_players_who": [
+      "Würfelergebnisse als möglichst geringen Einflussfaktor wünschen",
+      "ein kooperatives Spiel ohne Gefahr dominanter Zugberatung suchen",
+      "Regeln mit vielen individuellen Ausnahmen und Symbolen ungern nachschlagen",
+      "während fremder Züge möglichst wenig warten möchten",
+      "eine durchgehend erzählte Kampagnengeschichte statt taktisch gerahmter Begegnungen erwarten",
+      "frühe Build-Fehler problemlos korrigieren können möchten",
+      "gleichmäßig berechenbare Schwierigkeitskurven bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "tactical",
+      "highly_variable",
+      "reactive",
+      "thematic",
+      "story_generating",
+      "puzzle_like",
+      "swingy",
+      "group_dependent",
+      "high_agency",
+      "asymmetric",
+      "dice_driven"
+    ],
+    "similar_experience_tags": [
+      "cooperative_tactical_combat",
+      "asymmetric_character_builder",
+      "dice_driven_adventure",
+      "campaign_boss_battler",
+      "cooperative_combat_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives taktisches Abenteuer mit asymmetrischer Charakterentwicklung",
+    "secondary_experience_families": [
+      "Würfelgetriebenes Kampf-Puzzle",
+      "Boss-Battler",
+      "Charakterbasierter Engine Builder",
+      "Emergentes Abenteuerspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Too Many Bones ist ein kooperatives, würfelgetriebenes Taktikabenteuer, in dem stark asymmetrische Gearlocs durch Begegnungen entwickelt und schließlich gegen einen Tyrannen geführt werden. Auf einem kleinen Raster koordiniert das Team Positionierung, Zielprioritäten, Schutz und Spezialfähigkeiten. Jeder Gearloc besitzt ein eigenes Würfelsystem; gewürfelte Bones sind Fehlschläge, können aber über den Backup Plan in verlässliche Effekte umgewandelt werden. Langfristige Build-Entscheidungen treffen auf hohe taktische Anpassung, da Gegnerzusammenstellung, Initiative und Würfelresultate stark variieren. Das Spiel ist kommunikativ, angespannt und häufig dramatisch, kann jedoch durch Sonderregeln, Verwaltungsaufwand, Grübeln und deutliche Glücksschwankungen bremsen. Es passt besonders zu Gruppen, die kooperative Kampf-Puzzles, asymmetrische Figuren und improvisiertes Risikomanagement mögen.",
+    "preference_match_signals": [
+      "mag kooperative taktische Kämpfe",
+      "mag stark asymmetrische Charaktere",
+      "mag Charakterentwicklung und Build-Entscheidungen",
+      "mag Würfelmanagement und kalkuliertes Risiko",
+      "mag hohe taktische Anpassung",
+      "mag gemeinsame Zielpriorisierung",
+      "mag emergente Abenteuergeschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Würfeleinfluss",
+      "mag keine vielen Sonderregeln",
+      "möchte wenig Verwaltungsaufwand",
+      "möchte geringe Analyseparalyse",
+      "mag keine Gefahr dominanter Zugberatung",
+      "bevorzugt gleichmäßige Schwierigkeitskurven",
+      "erwartet eine stark fortlaufende Kampagnenerzählung"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "tactical_combat",
+      "asymmetric_characters",
+      "dice_management",
+      "character_building",
+      "backup_plan",
+      "boss_battle",
+      "high_variability",
+      "swingy",
+      "combat_puzzle",
+      "team_coordination",
+      "emergent_story"
+    ],
+    "embedding_text": "Too Many Bones ist ein kooperatives taktisches Abenteuerspiel, in dem eine Gruppe stark asymmetrischer Gearlocs Begegnungen bewältigt, Fähigkeiten entwickelt und auf einen abschließenden Tyrannenkampf hinarbeitet. Der Kern sind Kämpfe auf einem kleinen Raster: Spieler wählen Ziele, bewegen sich, koordinieren Schutz und Kontrolle und würfeln Angriffs-, Verteidigungs- sowie individuelle Spezialwürfel. Jeder Gearloc funktioniert als eigenes Subsystem mit charakteristischer Ressource und taktischer Rolle. Gewürfelte Bones bedeuten zunächst Fehlschläge, speisen jedoch den Backup Plan und können später verlässliche Spezialaktionen ermöglichen. Dadurch verbindet das Spiel deutlichen Würfelzufall mit Risikomanagement und teilweiser Schadensbegrenzung. Charakterentwicklung belohnt Planung, weil nur begrenzt viele Attribute und Fähigkeiten trainiert werden können; im Gefecht dominieren Anpassung, Bedrohungsanalyse und Zielpriorisierung. Zufällige Gegner, Initiative, Begegnungen und Würfelergebnisse erzeugen hohe Unsicherheit, dramatische Wendungen und gelegentlich harte Schwierigkeitsausschläge. Die offene Kooperation verlangt intensive strategische Diskussion, birgt aber ein Alpha-Spieler-Risiko. Fremde Züge bleiben wegen des gemeinsamen Schlachtfelds relevant, können bei komplexen Kombinationen und Regelfragen dennoch Wartezeit erzeugen. Das skurrile Fantasy-Thema wird durch individuelle Figuren, Gegnerfähigkeiten und Begegnungstexte unterstützt und erzeugt erinnerungswürdige Geschichten, bleibt aber sichtbar an ein abstraktes Würfel- und Statussystem gebunden. Passend ist das Spiel für Gruppen, die asymmetrische Charaktere, anspruchsvolle Kampf-Puzzles, Build-Entscheidungen und improvisiertes Würfelmanagement mögen. Weniger passend ist es bei Abneigung gegen Glücksschwankungen, Sonderregeln, Verwaltungsaufwand oder dominante Zugberatung."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit und Balance schwanken deutlich mit Gearloc-, Tyrannen- und Begegnungskombination sowie mit der Regelauslegung einzelner Sonderfälle.",
+      "Downtime und Alpha-Spieler-Risiko hängen stark von Gruppengröße, Erfahrung und Kommunikationsstil ab.",
+      "Die Bezeichnung Second Edition wird im bereitgestellten Spielnamen genannt, während das Editionsfeld ausdrücklich null ist; das Profil behandelt das Basisspiel mit BGG-ID 192135 allgemein."
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Blood on the Clocktower",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem moderierten Social-Deduction-Spiel versucht das gute Team durch offene Debatten, private Gespräche, Rollenfähigkeiten und Hinrichtungen den Dämon zu identifizieren, während das böse Team gezielt lügt und falsche Weltbilder konstruiert. Fast alle besitzen eine individuelle Fähigkeit, doch manche Informationen können durch Vergiftung oder Trunkenheit unzuverlässig sein. Das Ergebnis ist eine intensive, gesprächsgetriebene Partie voller Verdächtigungen, Bündnisse und überraschender Enthüllungen.",
+    "core_hook": "Ein allwissender Storyteller hält ein asymmetrisches Deduktionsdrama am Laufen, in dem selbst Tote weiterdiskutieren und mit einer letzten Stimme Einfluss nehmen können.",
+    "player_mindset": "Welche Aussagen passen zu meinen Informationen, wer könnte glaubwürdig lügen, und was sollte ich wann und gegenüber wem offenlegen?",
+    "one_paragraph_summary": "Blood on the Clocktower verbindet soziale Deduktion mit stark asymmetrischen Rollen, moderierter Informationsvergabe und einer ungewöhnlich hohen Beteiligung ausgeschiedener Personen. Tagsüber werden öffentlich oder in privaten Gruppen Behauptungen verglichen, Rollen angedeutet, Widersprüche gesucht und Hinrichtungen beschlossen; nachts löst der Storyteller Fähigkeiten und Angriffe ab. Gute Spieler müssen aus fragmentarischen, möglicherweise manipulierten Informationen ein stimmiges Gesamtbild bauen, während das böse Team plausible Alternativerklärungen erzeugt. Die Qualität hängt stark von Storyteller, Skript und Gesprächskultur ab. Gelungene Partien fühlen sich wie ein gemeinschaftlich konstruiertes Rätsel an, das zugleich von Bluff, Theater, Misstrauen und dramatischen Wendungen lebt."
+  },
+  "core_experience": {
+    "what_you_do": "Man erhält eine geheime Rolle und spricht tagsüber öffentlich sowie in privaten Gruppen über Beobachtungen, Rollenbehauptungen und Verdachtsmomente. Das gute Team versucht, Informationen zu verknüpfen und den Dämon hinzurichten; das böse Team täuscht, schützt den Dämon und lenkt Hinrichtungen auf falsche Ziele. Nachts führt der Storyteller Rollenfähigkeiten, Informationsabfragen und Angriffe aus, wobei manche Fähigkeiten falsche oder gestörte Informationen erzeugen können.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Gemeinschaftliche Weltrekonstruktion",
+        "explanation": "Viele kleine, asymmetrische Hinweise müssen zu einer plausiblen Rollenverteilung zusammengesetzt werden. Da Informationen fehlerhaft sein können, genügt kein einzelner Beweis; entscheidend ist die Konsistenz des Gesamtbildes."
+      },
+      {
+        "type": "bluffing",
+        "label": "Mehrschichtiges Bluffen",
+        "explanation": "Das böse Team erfindet Rollen, Informationen und Erklärungen, während gute Rollen ihre Identität ebenfalls verbergen oder bewusst irreführend auftreten können. Dadurch ist eine Lüge nicht automatisch ein Beleg für Bosheit."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Offene und private Gesprächspolitik",
+        "explanation": "Wer mit wem spricht, wem Informationen anvertraut werden und welche Behauptung öffentlich gemacht wird, prägt die Partie ebenso stark wie die Rollenfähigkeiten."
+      },
+      {
+        "type": "information_management",
+        "label": "Kontrollierte Offenlegung",
+        "explanation": "Informationen müssen rechtzeitig geteilt werden, ohne dem bösen Team zu früh wertvolle Ziele oder passende Gegenbluffs zu liefern."
+      },
+      {
+        "type": "storytelling",
+        "label": "Moderiertes Deduktionsdrama",
+        "explanation": "Der Storyteller verwaltet Regeln und Informationen, trifft innerhalb klarer Grenzen kuratorische Entscheidungen und fördert dadurch spannende, häufig bis zum Ende offene Verläufe."
+      }
+    ],
+    "distinctive_traits": [
+      "Ausgeschiedene Personen bleiben vollständig in Gespräche und Deduktion eingebunden und besitzen noch eine einzige Stimme, sodass frühes Ausscheiden nicht mit vollständiger Zuschauerrolle gleichzusetzen ist.",
+      "Der Storyteller ist kein neutraler Automat, sondern moderiert den Ablauf und trifft bei mehreren Fähigkeiten regelgebundene Entscheidungen, die Spannung und Balance beeinflussen.",
+      "Vergiftung und Trunkenheit können Fähigkeiten unbemerkt ausfallen oder falsche Informationen liefern, wodurch scheinbar widersprüchliche Aussagen nicht zwingend auf Lügen beruhen.",
+      "Private Gespräche sind ausdrücklich Teil des Systems und erzeugen wechselnde Informationsnetzwerke statt einer einzigen öffentlichen Debatte.",
+      "Der Dämon erhält sichere Bluffrollen, die nicht im Spiel sind, wodurch das böse Team belastbarere falsche Identitäten konstruieren kann.",
+      "Die verschiedenen Skripte verändern nicht nur Rollen, sondern auch die Art des Denkens: von zugänglicher sozialer Deduktion bis zu komplexen Ketten aus Fehlinformation, Rollenwechseln und alternativen Siegbedingungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 10,
+    "luck_influence": 4,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 9,
+    "thematic_integration": 7,
+    "narrative_emergence": 9,
+    "player_agency": 8,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede relevante Entscheidung betrifft Vertrauen, Informationsaustausch, Nominierungen oder Abstimmungen. Selbst Rollenfähigkeiten gewinnen ihren Wert meist erst durch die Reaktionen und Aussagen anderer.",
+    "tension": "Jede Hinrichtung kann das Spiel entscheiden oder dem bösen Team helfen, während neue Informationen frühere Gewissheiten erschüttern. Die Möglichkeit falscher Informationen hält Zweifel bis in die Schlussphase aufrecht.",
+    "confrontation": "Anschuldigungen, Verteidigungen und öffentliche Abstimmungen sind zentral, doch die Konfrontation ist überwiegend verbal und argumentativ. Die Intensität hängt stark davon ab, ob die Gruppe Verdächtigungen spielerisch oder persönlich behandelt.",
+    "planning_vs_reacting": "Rollenbehauptungen, Informationswege und langfristige Bluffs lassen sich vorbereiten, doch Todesfälle, neue Aussagen und unerwartete Nominierungen erzwingen laufend Anpassungen. Besonders das böse Team muss seine gemeinsame Geschichte konsistent halten und zugleich flexibel reagieren.",
+    "uncertainty_and_luck": "Unsicherheit entsteht vor allem durch geheime Rollen, Lügen, private Gespräche, gestörte Fähigkeiten und Storyteller-Entscheidungen. Zufällige Rollenverteilung und einzelne Setups beeinflussen die Ausgangslage, aber soziale Entscheidungen und Schlussfolgerungen bestimmen den Verlauf stärker als reiner Zufall.",
+    "communication": "Sprechen, Zuhören, Nachfragen, Überzeugen und gezieltes Verschweigen bilden den eigentlichen Spielraum. Wer kaum kommuniziert, kann zwar situativ eine Rolle spielen, nutzt aber einen großen Teil des Systems nicht.",
+    "downtime_and_parallel_play": "Tagsüber sind fast alle durch öffentliche Diskussionen oder parallele Privatgespräche beschäftigt. Nachts warten die meisten mit geschlossenen Augen, doch der Storyteller sollte diese Phase zügig führen; ausgeschiedene Personen bleiben tagsüber aktiv.",
+    "humor": "Komik entsteht häufig aus überzogenen Verteidigungen, dreisten Bluffs, sozialen Fehlinterpretationen und spektakulär falschen Theorien. Sie ist nicht zwingend und hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Vertrauen, Verrat, riskante Abstimmungen und späte Enthüllungen erzeugen starke Erleichterung, Triumph, Frustration oder ungläubiges Lachen. Persönliche Anschuldigungen können bei unpassender Gesprächskultur unangenehm werden.",
+    "theme": "Die Rollen eines verfluchten Dorfes, nächtliche Morde und öffentliche Hinrichtungen passen eng zur Tages-Nacht-Struktur und zur sozialen Jagd auf den Dämon. Viele konkrete Fähigkeiten sind thematisch plausibel, bleiben aber primär Informations- und Manipulationswerkzeuge.",
+    "player_agency": "Spieler bestimmen durch Gesprächsführung, Offenlegung, Bluff und Abstimmung wesentlich, welche Weltdeutung sich durchsetzt. Der Storyteller besitzt erheblichen Einfluss, soll diesen jedoch zur fairen und spannenden Moderation statt zur willkürlichen Ergebnissteuerung nutzen.",
+    "mistakes_and_recovery": "Eine unbedachte Rollenoffenlegung, ein inkonsistenter Bluff oder eine falsche Hinrichtung kann schwer wiegen. Dennoch bleiben Tote beteiligt, Fehlinformationen bieten plausible Erklärungen, und einzelne Fähigkeiten oder späte Abstimmungen können festgefahrene Lagen noch drehen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "cooperation",
+      "voting",
+      "information_exchange",
+      "alliances",
+      "betrayal",
+      "shared_incentives",
+      "information_warfare"
+    ],
+    "description": "Das Spiel besteht fast vollständig aus sozialer Interaktion. Gute Spieler kooperieren, ohne sicher zu wissen, wem sie vertrauen können; böse Spieler koordinieren Täuschungen und nutzen echte Widersprüche als Deckung. Private Gespräche schaffen lokale Bündnisse und Informationsasymmetrien, während Nominierungen und Abstimmungen alle wieder in eine gemeinsame Entscheidung zwingen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "information_management",
+      "threat_assessment",
+      "timing",
+      "cooperation",
+      "political_positioning",
+      "risk_management",
+      "tactical_adaptation"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen nicht die Auswahl aus formalen Aktionen, sondern den Umgang mit Menschen und Informationen: Wem erzählt man welche Rolle, wann wird eine Behauptung öffentlich, welche Widersprüche sind verdächtig, wer wird nominiert und welche Hinrichtung ist das Risiko wert? Rollenfähigkeiten setzen zusätzliche Prioritäten, doch ihr Nutzen hängt meist davon ab, wie ihre Ergebnisse sozial eingeordnet werden.",
+    "interesting_dilemmas": "Gute Rollen müssen Informationen teilen, damit das Team deduzieren kann, machen sich dadurch aber zu Zielen und geben dem bösen Team Material für Gegenbehauptungen. Böse Spieler müssen genug beitragen, um glaubwürdig zu wirken, dürfen dabei jedoch keine Geschichte bauen, die später an überprüfbaren Details zerbricht. Bei Abstimmungen konkurrieren Informationsgewinn, Ressourcenschonung und die unmittelbare Gefahr einer falschen Hinrichtung.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlecht getimte Offenlegungen, unnötig verbrauchte Stimmen oder widersprüchliche Aussagen können langfristig schaden. Fehler sind jedoch nicht immer eindeutig erkennbar und können durch neue Informationen, glaubwürdige Erklärungen oder die fortgesetzte Beteiligung nach dem Tod teilweise aufgefangen werden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "negotiation",
+      "asymmetric_information",
+      "variable_setup",
+      "unknown_objectives"
+    ],
+    "description": "Rollen und Teamzugehörigkeiten sind geheim, Informationen werden ungleich verteilt und können durch Trunkenheit, Vergiftung oder Täuschung falsch sein. Hinzu kommen private Gespräche, unbekannte Rollen im konkreten Setup und Storyteller-Entscheidungen bei bestimmten Fähigkeiten. Dadurch bleibt selten eine vollständig beweisbare Lösung; meist konkurrieren mehrere plausible Welten.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "narrative_generation",
+      "tactical_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "very_low"
+  },
+  "theme": {
+    "theme": "Ein von einem Dämon heimgesuchtes Dorf versucht durch nächtliche Fähigkeiten, öffentliche Anschuldigungen und Hinrichtungen das Böse zu entlarven.",
+    "integration_level": "supported",
+    "description": "Tagesdebatten, nächtliche Morde, Geisterstimmen und unterschiedliche Dorfbewohnerrollen tragen das Motiv einer okkulten Dorftragödie überzeugend. Die Mechanismen erzeugen passende Geschichten über Verdacht, Täuschung und Opfer, auch wenn viele Fähigkeiten funktional als Informationslogik verstanden werden können.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "very_high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "suspicious",
+      "conversational",
+      "dramatic",
+      "political",
+      "energetic",
+      "collaborative",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klassische Einzelzüge. Während der Tagesphase laufen öffentliche Diskussionen und private Gespräche, anschließend folgen Nominierungen, Verteidigungen und gemeinsame Abstimmungen. In der Nacht warten die meisten mit geschlossenen Augen, während einzelne Rollen nacheinander mit dem Storyteller interagieren; Tote verfolgen weiterhin alle Debatten und planen den Einsatz ihrer verbleibenden Stimme.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "cooperation",
+      "information_sharing",
+      "alliance_building",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "uncertainty",
+      "excitement",
+      "pressure",
+      "cleverness"
+    ],
+    "secondary": [
+      "betrayal",
+      "surprise",
+      "relief",
+      "triumph",
+      "frustration",
+      "laughter",
+      "regret",
+      "camaraderie",
+      "rivalry"
+    ],
+    "description": "Die Partie lebt vom Wechsel zwischen misstrauischer Analyse und emotionalen Abstimmungsmomenten. Ein bestätigter Verdacht kann große Befriedigung auslösen, ein gelungener Bluff Triumph und Schadenfreude, eine falsche Hinrichtung dagegen Reue oder Frustration. Weil viele Gewissheiten erst am Ende aufgelöst werden, sind Enthüllungen häufig besonders wirkungsvoll."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "social_misreads",
+      "unexpected_outcomes",
+      "schadenfreude",
+      "roleplay"
+    ],
+    "description": "Humor entsteht vor allem sozial: aus dreisten Behauptungen, absurden Verdachtsketten, theatralischen Verteidigungen und dem späteren Erkennen kollektiver Irrtümer. Das System liefert dafür viele Anlässe, erzwingt aber keinen komödiantischen Ton.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "voting",
+      "betrayal",
+      "alliance_conflict",
+      "negotiation_pressure"
+    ],
+    "description": "Der Konflikt ist überwiegend verbal und epistemisch: Spieler greifen die Glaubwürdigkeit anderer an, konkurrieren um die Deutung widersprüchlicher Informationen und entscheiden durch Abstimmungen über Hinrichtungen. Das böse Team arbeitet verdeckt gegen die Mehrheit, wodurch persönliche Vertrauensbeziehungen bewusst instrumentalisiert werden.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Tagesphasen wechseln zwischen lebhaften, teils parallelen Gesprächen und fokussierten Nominierungsrunden. Der Storyteller steuert Tempo, Übergänge und Nachtablauf; gute Moderation hält die Diskussion produktiv, während zu viel Zeit oder unklare Ansagen den Rhythmus zerfasern lassen können.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Während der Gespräche sind fast alle kontinuierlich beteiligt, auch wenn nicht jeder gleichzeitig spricht. Die Nacht erzeugt unvermeidbare Wartezeit für Rollen, die nicht geweckt werden, bleibt bei routinierter Moderation aber kompakt. Tote scheiden nicht aus der Diskussion aus und erleben daher deutlich weniger Leerlauf als in vielen verwandten Spielen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegende Tages-Nacht-Struktur ist schnell verständlich, doch die Meisterschaft liegt in Rolleninteraktionen, plausiblen Weltbildern, sozialem Timing und der Interpretation möglicherweise fehlerhafter Informationen. Komplexere Skripte erhöhen die kombinatorische und kommunikative Belastung erheblich.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden vorsichtig Kontakte geknüpft, Rollen angedeutet und erste Informationen ausgetauscht. Viele Aussagen bleiben absichtlich vage, weil frühe Offenheit sowohl dem guten als auch dem bösen Team helfen kann.",
+    "midgame": "Mit Todesfällen, neuen Nachtinformationen und widersprüchlichen Behauptungen bilden sich konkurrierende Theorien. Private Vertrauensnetze treffen in öffentlichen Nominierungen aufeinander, und frühere Aussagen werden zunehmend überprüfbar.",
+    "endgame": "Wenige verbleibende Hinrichtungen und Stimmen verdichten die Diskussion auf mehrere plausible Dämonenkandidaten. Späte Rollenenthüllungen, riskante Bluffs und die Stimmen der Toten können die Entscheidung dramatisch wenden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Unterschiedliche Skripte, Rollenverteilungen, Storyteller-Entscheidungen und soziale Konstellationen erzeugen stark abweichende Informationslandschaften. Dieselbe Rolle kann je nach Nachbarn, Blufflage und Gesprächsverlauf völlig anders gespielt werden. Wiederholte Partien profitieren zudem davon, dass erfahrene Gruppen neue Meta-Bluffs und Gegenstrategien entwickeln."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Gesprächskultur und Engagement",
+      "why_it_may_bother_some_players": "Schweigsame, destruktive oder persönlich konfrontative Gruppen können die vorgesehene Deduktionsdynamik stark schwächen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Einfluss besonders überzeugender oder lauter Personen",
+      "why_it_may_bother_some_players": "Charismatische Spieler können Diskussionen und Abstimmungen stärker prägen, als es die Qualität ihrer Informationen rechtfertigt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bluff_dependency",
+      "aspect": "Lügen und glaubwürdiges Auftreten sind zentrale Fähigkeiten",
+      "why_it_may_bother_some_players": "Wer ungern täuscht, unter Verdacht spricht oder soziale Signale interpretiert, kann sich insbesondere in bösen Rollen unwohl fühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Informationen können absichtlich oder systembedingt falsch sein",
+      "why_it_may_bother_some_players": "Spieler, die Deduktion als eindeutig lösbares Logikrätsel erwarten, können die vielen plausiblen Alternativerklärungen als beliebig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Hoher Einfluss des Storytellers",
+      "why_it_may_bother_some_players": "Tempo, Regelauslegung, Setup und regelgebundene Ermessensentscheidungen hängen von der Erfahrung und Urteilskraft der moderierenden Person ab.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Viele Rollenbehauptungen und zeitabhängige Informationen",
+      "why_it_may_bother_some_players": "Besonders komplexe Skripte verlangen, zahlreiche Aussagen, mögliche Rolleninteraktionen und frühere Abstimmungen im Blick zu behalten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliche Rechtfertigung und Anschuldigung",
+      "why_it_may_bother_some_players": "Nominierte Personen müssen sich häufig vor der Gruppe verteidigen, während andere ihre Glaubwürdigkeit offen infrage stellen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele gleichzeitig plausible Weltbilder",
+      "why_it_may_bother_some_players": "Diskussionen können kreisen, wenn die Gruppe jede mögliche Rollenverteilung vollständig durchrechnen oder Konsens erzwingen möchte.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "soziale Deduktion als ausführliches Gesprächs- und Informationsspiel mögen",
+      "gerne bluffen, überzeugen und die Glaubwürdigkeit anderer einschätzen",
+      "Freude daran haben, aus widersprüchlichen Hinweisen mehrere plausible Weltbilder zu bauen",
+      "auch nach einem frühen Tod aktiv diskutieren und Einfluss nehmen möchten",
+      "starke gruppenabhängige Dynamik und emergente Geschichten schätzen",
+      "mit Unsicherheit leben können, ohne für jede Schlussfolgerung einen eindeutigen Beweis zu erhalten",
+      "gerne zwischen privaten Bündnissen und öffentlichen Entscheidungen wechseln",
+      "wiederholte Partien nutzen möchten, um Rollenwissen, Meta-Bluffs und soziale Strategien zu vertiefen"
+    ],
+    "less_suitable_for_players_who": [
+      "Lügen, Anschuldigungen oder öffentliche Rechtfertigungen unangenehm finden",
+      "ein stilles, weitgehend individuelles Denkspiel bevorzugen",
+      "Deduktionsrätsel nur mögen, wenn alle Hinweise zuverlässig und logisch eindeutig sind",
+      "starken Einfluss einer moderierenden Person ablehnen",
+      "sich in großen, gleichzeitig geführten Gesprächen schnell übergangen fühlen",
+      "möglichst wenig gruppenabhängige oder persönlichkeitsabhängige Spiele möchten",
+      "komplexe Rolleninteraktionen und das Erinnern vieler Behauptungen vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "deduction_focused",
+      "bluff_heavy",
+      "table_talk_heavy",
+      "group_dependent",
+      "story_generating",
+      "political",
+      "highly_variable",
+      "reactive",
+      "thematic",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "social_deduction",
+      "moderated_hidden_roles",
+      "collaborative_deduction",
+      "information_warfare",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Social Deduction",
+    "secondary_experience_families": [
+      "Bluffing",
+      "Hidden Roles",
+      "Collaborative Deduction",
+      "Moderated Emergent Narrative"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Blood on the Clocktower ist ein moderiertes Social-Deduction-Spiel, in dem das gute Team durch Rolleninformationen, private Gespräche, öffentliche Debatten und Hinrichtungen einen verborgenen Dämon sucht. Das böse Team konstruiert falsche Identitäten und plausible Gegenerzählungen. Informationen können durch Vergiftung oder Trunkenheit unzuverlässig sein, weshalb Deduktion meist aus konkurrierenden Gesamtbildern statt eindeutigen Beweisen besteht. Die Interaktion und Kommunikation sind maximal; selbst Tote diskutieren weiter und behalten eine letzte Stimme. Planung ist bei Offenlegung und Bluff wichtig, wird aber ständig durch neue Aussagen und Todesfälle überholt. Zufall prägt vor allem Setup und Ausgangslage, während soziale Entscheidungen dominieren. Besonders passend ist es für Gruppen, die intensives Bluffen, politische Gesprächsdynamik, Unsicherheit und emergente Geschichten mögen und einen erfahrenen Storyteller akzeptieren.",
+    "preference_match_signals": [
+      "mag intensive soziale Deduktion",
+      "mag Bluffen und psychologisches Lesen",
+      "mag sehr hohe Spielerinteraktion",
+      "mag private und öffentliche Verhandlungen",
+      "mag unzuverlässige Informationen",
+      "mag emergente Geschichten",
+      "mag taktische Anpassung",
+      "mag gruppenabhängige Spielerlebnisse"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Lügen oder Anschuldigungen",
+      "möchte logisch eindeutige Deduktion",
+      "mag keine hohe soziale Aufmerksamkeit",
+      "möchte geringe Gruppenabhängigkeit",
+      "lehnt moderierte Ermessensentscheidungen ab",
+      "mag keine komplexen Rolleninteraktionen",
+      "bevorzugt ruhiges individuelles Planen"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_roles",
+      "bluffing",
+      "high_interaction",
+      "table_talk",
+      "private_conversations",
+      "unreliable_information",
+      "voting",
+      "storyteller_moderation",
+      "persistent_elimination",
+      "political",
+      "emergent_narrative",
+      "group_dependent",
+      "asymmetric_information"
+    ],
+    "embedding_text": "Blood on the Clocktower ist ein moderiertes Social-Deduction-Spiel über ein Dorf, das einen verborgenen Dämon durch Gespräche, Rollenfähigkeiten und Hinrichtungen finden muss. Tagsüber tauschen Spieler öffentlich oder in privaten Gruppen Informationen aus, behaupten Rollen, prüfen Widersprüche, nominieren Verdächtige und stimmen ab. Nachts verwaltet der Storyteller Fähigkeiten, Informationen und Todesfälle. Das gute Team rekonstruiert aus fragmentarischen Hinweisen eine plausible Rollenverteilung; das böse Team blufft, koordiniert falsche Erzählungen und lenkt Verdacht um. Informationen sind nicht immer zuverlässig, weil Trunkenheit, Vergiftung und bestimmte Rollen falsche Resultate erzeugen können. Dadurch ähnelt die Deduktion weniger einem eindeutig lösbaren Logikrätsel als einem Vergleich konkurrierender Weltbilder. Interaktion, Kommunikation und psychologisches Lesen dominieren vollständig. Planung betrifft vor allem Offenlegung, Vertrauensnetze und langfristige Bluffs, doch neue Todesfälle und Behauptungen verlangen starke taktische Anpassung. Zufall beeinflusst Rollenverteilung und Setup, während Entscheidungen, Überzeugungskraft und Storyteller-Führung den Verlauf stärker prägen. Tote bleiben in Gesprächen aktiv und besitzen eine letzte Stimme, wodurch frühes Ausscheiden kaum klassische Eliminations-Downtime erzeugt. Typische Emotionen sind Misstrauen, Druck, Triumph, Verrat, Erleichterung und überraschtes Lachen. Das Erlebnis ist extrem gruppenabhängig: Ein erfahrener Storyteller und eine respektvolle, engagierte Gesprächskultur sind wesentlich. Es passt zu Spielern, die Bluff, soziale Unsicherheit, politische Abstimmungen und emergente Geschichten mögen, aber weniger zu Menschen, die öffentliche Anschuldigungen, unzuverlässige Hinweise oder moderierte Ermessensentscheidungen ablehnen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humor, Konfrontationsgrad und wahrgenommene soziale Belastung variieren stark mit der konkreten Gruppe.",
+      "Komplexität, Kontrollgefühl und Analyseparalyse unterscheiden sich deutlich zwischen den enthaltenen Skripten und selbst erstellten Rollenlisten.",
+      "Der Einfluss des Storytellers hängt erheblich von Erfahrung, Moderationsstil und den verwendeten Rollen ab."
+    ]
+  }
+}

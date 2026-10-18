@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Monikers",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei Teams erraten dieselben Begriffe über drei Runden hinweg: zunächst durch freie Beschreibungen, dann mit nur einem Wort und schließlich ausschließlich durch Pantomime. Weil die Karten wiederkehren, verwandeln sich frühere Erklärungen, Fehler und Gesten nach und nach in gemeinsame Insiderwitze. Das Spiel fühlt sich lebhaft, laut und zunehmend albern an.",
+    "core_hook": "Dieselben Begriffe werden mit immer stärkeren Ausdrucksbeschränkungen erneut erraten, sodass gemeinsames Erinnern und improvisierte Insiderwitze wichtiger werden als bloßes Allgemeinwissen.",
+    "player_mindset": "Wie bringe ich mein Team unter Zeitdruck möglichst schnell auf den gesuchten Begriff, und welche Hinweise aus früheren Runden können wir jetzt als gemeinsame Kurzschrift nutzen?",
+    "one_paragraph_summary": "Monikers ist ein teambasiertes Kommunikations- und Ratespiel, dessen Reiz aus der dreifachen Wiederverwendung desselben Kartenstapels entsteht. In der ersten Runde werden Begriffe frei umschrieben, in der zweiten darf nur ein Wort genannt werden, und in der dritten bleibt nur Pantomime. Dadurch verschiebt sich die Herausforderung von Erklärung und Assoziation zu Erinnerung, Timing und körperlicher Darstellung. Die Partie lebt stark von Energie, Auftrittsbereitschaft und dem Humor der Gruppe; Wissenslücken werden durch die Wiederholung teilweise abgefedert, während Zeitdruck und missverständliche Hinweise für Spannung sorgen."
+  },
+  "core_experience": {
+    "what_you_do": "Man erklärt dem eigenen Team nacheinander Personen, Figuren, Werke oder ungewöhnliche Begriffe unter Zeitdruck. Nach jeder vollständigen Runde werden dieselben Karten erneut gemischt und mit strengeren Kommunikationsregeln gespielt, sodass man sich an frühere Hinweise, Fehlversuche und Gesten erinnern und sie immer effizienter einsetzen muss.",
+    "central_appeal": [
+      {
+        "type": "communication",
+        "label": "Hinweise unter wechselnden Beschränkungen",
+        "explanation": "Die Aufgabe bleibt gleich, doch freie Sprache, Ein-Wort-Hinweise und Pantomime verlangen jeweils eine andere Form der Vermittlung."
+      },
+      {
+        "type": "creativity",
+        "label": "Improvisierte Ausdruckswege",
+        "explanation": "Erklärende müssen spontan passende Assoziationen, prägnante Wörter oder erkennbare Bewegungen finden und auf die Denkweise ihres Teams abstimmen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Insiderwitze",
+        "explanation": "Missverständnisse und auffällige Hinweise aus frühen Runden werden später zur gruppeneigenen Kurzschrift und häufig zur wichtigsten Quelle des Humors."
+      },
+      {
+        "type": "information_management",
+        "label": "Kumulatives Erinnern",
+        "explanation": "Wer die bereits gesehenen Karten und ihre früheren Hinweise aufmerksam verfolgt, kann die zunehmend knappen Signale schneller entschlüsseln."
+      },
+      {
+        "type": "timing",
+        "label": "Tempo unter Zeitdruck",
+        "explanation": "Man muss schnell entscheiden, wie lange man an einem Begriff festhält und wann ein Überspringen mehr Punkte verspricht."
+      }
+    ],
+    "distinctive_traits": [
+      "Der identische Kartenpool wird dreimal gespielt, wodurch sich die Bedeutung eines Hinweises aus der gemeinsamen Partiegeschichte ergibt.",
+      "Die Einschränkungen werden von Runde zu Runde härter, während das angesammelte Wissen die Aufgabe zugleich leichter macht.",
+      "Allgemeinwissen hilft vor allem beim ersten Kontakt mit einer Karte; später können selbst unbekannte Begriffe über Erinnerung und gruppeneigene Hinweise erraten werden.",
+      "Fehlgeschlagene Erklärungen sind nicht nur verlorene Zeit, sondern können als einprägsame Referenzen in späteren Runden zurückkehren.",
+      "Verbale Schlagfertigkeit und körperliche Darstellung werden nacheinander gefordert, sodass unterschiedliche Ausdrucksstärken sichtbar werden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 9,
+    "emotional_intensity": 7,
+    "thematic_integration": 2,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede relevante Handlung besteht aus direkter Kommunikation innerhalb des Teams. Die gegnerische Mannschaft wird vor allem über das Wettrennen um Punkte und durch das Beobachten ihrer Hinweise einbezogen, nicht durch Angriffe oder Blockaden.",
+    "tension": "Der laufende Timer, stockende Erklärungen und knappe Punktestände erzeugen unmittelbaren Druck. Die Spannung ist kurzzyklisch und spielerisch statt strategisch bedrohlich.",
+    "confrontation": "Die Teams konkurrieren klar, greifen einander aber kaum direkt an. Rivalität entsteht durch Tempo, Punktvergleiche und besonders gelungene oder misslungene Auftritte.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Entscheidend sind spontane Assoziationen, die schnelle Einschätzung des eigenen Teams und das Wiederverwenden einprägsamer Hinweise aus vorherigen Runden.",
+    "uncertainty_and_luck": "Die Kartenauswahl bestimmt, welche Begriffe und Wissensgebiete vorkommen, doch Erfolg hängt überwiegend von Kommunikation, Erinnerung und Improvisation ab. Unsicherheit entsteht vor allem daraus, ob das Team einen Hinweis genauso deutet wie die erklärende Person.",
+    "communication": "Kommunikation ist der gesamte Spielkern und wechselt von freier Beschreibung über ein einziges Wort bis zur rein körperlichen Darstellung. Zuhören und Beobachten bleiben auch dann wichtig, wenn das andere Team aktiv ist.",
+    "downtime_and_parallel_play": "Nur ein Team beziehungsweise eine erklärende Person handelt formal zurzeit. Die kurzen Zeitfenster, der Unterhaltungswert der Auftritte und die Möglichkeit, Karten und Hinweise mitzumerken, halten die wahrgenommene Wartezeit meist niedrig; sinnvoll parallel handeln kann man jedoch kaum.",
+    "humor": "Komik entsteht aus absurden Begriffen, missverständlichen Erklärungen, überzeichneten Gesten und der späteren Wiederkehr früherer Fehlschläge. Wie stark dies trägt, hängt deutlich von der Spielfreude und Hemmungslosigkeit der Gruppe ab.",
+    "emotional_intensity": "Zeitdruck, plötzliches Verstehen, hektische Zurufe und öffentliche Pantomime erzeugen häufig starke, aber meist kurzlebige Reaktionen wie Lachen, Triumph, Verlegenheit und Frustration.",
+    "theme": "Es gibt keine ausgearbeitete fiktionale Rolle oder Welt. Die Karteninhalte liefern kulturelle und absurde Bezugspunkte, dienen aber primär als Material für das Kommunikationsspiel.",
+    "player_agency": "Punkte werden hauptsächlich durch die Qualität der Hinweise, das Erinnerungsvermögen und die Abstimmung im Team bestimmt. Ungünstige Wissensgebiete können einzelne Karten erschweren, werden durch Überspringen und spätere Wiederholung jedoch teilweise abgefedert.",
+    "mistakes_and_recovery": "Ein schlechter Hinweis kostet meist nur einige Sekunden oder eine einzelne Gelegenheit. Da Karten wiederkehren und Teammitglieder wechseln, können frühere Fehler später sogar zu hilfreichen Gedächtnisankern werden."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "racing",
+      "information_exchange",
+      "indirect_competition"
+    ],
+    "description": "Innerhalb der Teams ist die Interaktion unmittelbar und permanent: Eine Person sendet Hinweise, mehrere andere interpretieren sie in Echtzeit. Zwischen den Teams besteht ein punktbasiertes Wettrennen; zugleich können alle aus den Erklärungen und Fehlern der Gegenseite lernen, weil dieselben Karten später erneut auftauchen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "information_management",
+      "timing",
+      "tactical_adaptation",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Die Entscheidungen sind schnell und kommunikativ: Welcher Hinweis aktiviert beim eigenen Team die richtige Assoziation, wie lässt sich eine frühere Erklärung verkürzen, und wann sollte man eine stockende Karte überspringen? In späteren Runden wird das Erinnern an die gemeinsame Hinweisgeschichte wichtiger als neues Faktenwissen.",
+    "interesting_dilemmas": "Ein präziser Hinweis kann sofort treffen, ein zu spezieller Hinweis aber wertvolle Sekunden kosten. Man wägt außerdem ab, ob man an einer fast gelösten Karte festhält oder sie zugunsten leichterer Punkte weitergibt.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehler wirken lokal und kosten vor allem Zeit. Durch die Wiederholung der Karten kann selbst ein misslungener Hinweis später als markanter Erinnerungsanker dienen.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Unbekannt sind zunächst die gezogenen Begriffe und die Assoziationen, die ein Team mit ihnen verbindet. Mit jeder Runde sinkt die inhaltliche Unsicherheit, weil alle Karten bekannt werden; dafür steigt die Herausforderung, dieselbe Information mit immer weniger Ausdrucksmitteln zu übertragen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein Sammelsurium aus bekannten Personen, Figuren, Werken und ungewöhnlichen kulturellen Begriffen",
+    "integration_level": "decorative",
+    "description": "Die Karteninhalte prägen den Ton und liefern viele komische oder überraschende Referenzen, bilden aber keine zusammenhängende Welt. Mechanisch könnten andere Begriffssammlungen dieselbe Struktur tragen.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "energetic",
+      "playful",
+      "competitive",
+      "dramatic"
+    ],
+    "what_happens_between_turns": "Man beobachtet die aktive Person, lacht über Fehlversuche und merkt sich Karten sowie auffällige Hinweise für spätere Runden. Auch die Züge des gegnerischen Teams liefern verwertbare Information und Unterhaltung.",
+    "communication_style": [
+      "table_talk",
+      "information_sharing",
+      "creative_expression",
+      "physical_performance"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "very_high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "excitement",
+      "pressure",
+      "delight",
+      "camaraderie"
+    ],
+    "secondary": [
+      "frustration",
+      "triumph",
+      "surprise",
+      "cleverness",
+      "rivalry",
+      "relief"
+    ],
+    "description": "Typisch ist ein Wechsel aus hektischem Suchen, plötzlichem Wiedererkennen und lautem Lachen. Gelungene Ein-Wort-Hinweise oder sofort verstandene Gesten erzeugen gemeinschaftlichen Triumph; festgefahrene Karten und Wissenslücken sorgen für kurze Frustration, ohne meist langfristig nachzuwirken."
+  },
+  "humor": {
+    "importance": "central",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "creative_expression",
+      "unexpected_outcomes",
+      "social_misreads",
+      "physical_performance"
+    ],
+    "description": "Die Eskalation von sachlicher Erklärung zu kryptischem Einzelwort und Pantomime erzeugt wiederkehrende Pointen. Besonders komisch werden Hinweise, die nur aufgrund eines früheren Missverständnisses funktionieren; zurückhaltende Gruppen können diesen Effekt jedoch deutlich abschwächen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt beschränkt sich weitgehend auf den Wettlauf um mehr erratene Karten. Es gibt keine regulären Angriffe, Zerstörung oder gezielte Behinderung; die Konkurrenz bleibt meist leicht und performativ.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Kurze, zeitlich begrenzte Auftritte erzeugen einen schnellen Wechsel zwischen Erklären, Raten und Teamübergaben. Die erste Runde kann bei unbekannten Begriffen etwas stocken, während die späteren Runden durch Wiedererkennung meist schneller und ausgelassener werden.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formal warten viele Personen, während eine andere erklärt, doch die Intervalle sind kurz und das Zuschauen ist spielrelevant. Wahrgenommene Downtime steigt vor allem dann, wenn Teams sehr groß sind oder einzelne Personen lange nicht als Erklärende an die Reihe kommen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verstanden; besser wird man vor allem darin, die Assoziationen des Teams zu lesen, prägnante Hinweise zu wählen und frühere Informationen effizient wiederzuverwenden.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die erste Runde etabliert den Kartenpool und die gemeinsame Sprache. Sie ist am wissensabhängigsten und enthält die ausführlichsten Erklärungen sowie die meisten echten Überraschungen.",
+    "midgame": "Mit der Ein-Wort-Runde verdichten sich frühere Erklärungen zu Codes. Wiedererkennung, Gedächtnis und die Wahl eines einzigen auslösenden Begriffs bestimmen das Tempo.",
+    "endgame": "Die Pantomime-Runde ist meist der körperlichste und komischste Höhepunkt. Bekannte Karten werden durch Gesten rekonstruiert, wobei frühere Missverständnisse oft als wiederkehrende Pointen zurückkehren.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "very_high",
+    "description": "Neue Kartenkombinationen liefern andere Wissensgebiete und Assoziationen, während wechselnde Gruppen völlig neue Insidercodes und Darstellungsstile erzeugen. Die dreistufige Struktur selbst bleibt konstant, weshalb die Abwechslung stärker aus Begriffen und Menschen als aus strategischen Systemen kommt."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Energie und Auftrittsbereitschaft",
+      "why_it_may_bother_some_players": "Wenn die Gruppe nur zögerlich erklärt, kaum spontan ruft oder Pantomime unangenehm findet, verliert das Spiel einen großen Teil seines Tempos und Humors.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliches Improvisieren unter Zeitdruck",
+      "why_it_may_bother_some_players": "Das Erklären und besonders die Pantomime stellen einzelne Personen sichtbar in den Mittelpunkt, was für schüchterne oder performanzscheue Spieler belastend sein kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Vorteil durch Aufmerksamkeit und Erinnerung",
+      "why_it_may_bother_some_players": "Wer sich Karten und frühere Hinweise schlechter merkt, kann in den späteren Runden deutlich weniger von der zentralen Wiederholungsstruktur profitieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiede bei Kulturwissen und Ausdrucksstärke",
+      "why_it_may_bother_some_players": "Bestimmte Karten können Personen mit passendem Popkultur- oder Sprachwissen stark begünstigen; ungleich zusammengesetzte Teams können dadurch unausgewogen wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusste Wiederholung desselben Kartenpools",
+      "why_it_may_bother_some_players": "Wer Wiedererkennung nicht als Steigerung erlebt, kann die zweite und dritte Begegnung mit denselben Begriffen als repetitiv empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne spontan erklären, assoziieren und körperlich darstellen",
+      "kommunikative Teamspiele mit hohem Tempo mögen",
+      "Freude an Insiderwitzen haben, die während einer Partie entstehen",
+      "unter Zeitdruck schnell zwischen Hinweisen und Begriffen umschalten können",
+      "auch die Auftritte anderer aufmerksam und unterhaltsam finden",
+      "leichte Konkurrenz ohne direkte Angriffe bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern vor einer Gruppe improvisieren oder Pantomime spielen",
+      "ruhige, langfristig planbare Entscheidungen suchen",
+      "stark von ungleichem Kultur- oder Sprachwissen frustriert werden",
+      "Wiederholung desselben Inhalts grundsätzlich langweilig finden",
+      "ein Spiel mit geringer Abhängigkeit von Gruppenenergie bevorzugen",
+      "bei Zeitdruck und lautem Zurufen schnell unruhig werden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "funny",
+      "energetic",
+      "group_dependent",
+      "low_downtime",
+      "high_agency",
+      "reactive",
+      "team_based",
+      "performance_driven"
+    ],
+    "similar_experience_tags": [
+      "conversational_party_game",
+      "team_guessing_game",
+      "restricted_communication_game",
+      "memory_driven_word_game",
+      "performance_party_game"
+    ],
+    "primary_experience_family": "Kommunikatives Team- und Ratespiel",
+    "secondary_experience_families": [
+      "Partyspiel",
+      "Gedächtnisspiel",
+      "Improvisations- und Darstellungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Monikers ist ein teambasiertes Ratespiel, in dem derselbe Kartenpool dreimal unter zunehmend strengen Kommunikationsregeln erraten wird: erst durch freie Beschreibung, dann mit einem Wort und schließlich durch Pantomime. Der Kernreiz liegt darin, dass frühere Hinweise, Fehler und Gesten zu einer gemeinsamen Kurzschrift und zu Insiderwitzen werden. Die Interaktion innerhalb der Teams ist sehr hoch, direkte Konfrontation dagegen gering. Langfristige Planung spielt kaum eine Rolle; gefragt sind spontane Assoziationen, Erinnerung, Timing und Anpassung an die Denkweise des Teams. Zufall bestimmt vor allem die vorkommenden Begriffe, während der Erfolg überwiegend von Kommunikation abhängt. Besonders passend ist das Spiel für lebhafte Gruppen, die Improvisation, Zeitdruck und öffentliche Darstellung mögen; zurückhaltende oder stark wissensmäßig ungleich zusammengesetzte Gruppen können weniger Freude daran haben.",
+    "preference_match_signals": [
+      "mag kommunikative Teamspiele",
+      "mag kreatives Erklären und Assoziieren",
+      "mag Pantomime und öffentliche Improvisation",
+      "mag hohen Zeitdruck bei kurzen Zügen",
+      "mag gruppeninterne Insiderwitze",
+      "mag hohe Interaktion ohne direkte Angriffe",
+      "mag Spiele mit geringem strategischem Planungsbedarf"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine öffentliche Darstellung",
+      "mag keine stark gruppenabhängigen Spiele",
+      "möchte langfristig strategisch planen",
+      "mag keinen Zeitdruck",
+      "mag keine wissensabhängigen Begriffe",
+      "mag keine bewusste Wiederholung von Inhalten",
+      "bevorzugt ruhige und wenig kommunikative Spiele"
+    ],
+    "comparison_keywords": [
+      "team_guessing",
+      "restricted_communication",
+      "word_clues",
+      "pantomime",
+      "memory",
+      "high_interaction",
+      "party_game",
+      "time_pressure",
+      "group_dependent",
+      "insider_humor",
+      "creative_expression",
+      "low_confrontation"
+    ],
+    "embedding_text": "Monikers ist ein kommunikatives Team-Ratespiel, bei dem ein ausgewählter Kartenpool in drei aufeinanderfolgenden Runden wiederholt wird. Zunächst dürfen Begriffe frei beschrieben werden, danach ist nur ein einziges Wort erlaubt, und zuletzt müssen dieselben Begriffe pantomimisch dargestellt werden. Die zentrale Entscheidung besteht darin, unter Zeitdruck einen Hinweis zu finden, der zur Denkweise des eigenen Teams passt, und festzulegen, wann eine stockende Karte übersprungen werden sollte. Weil alle Karten wiederkehren, werden Aufmerksamkeit und Erinnerung zunehmend wichtiger: Frühere Erklärungen, Fehlversuche und Gesten entwickeln sich zu einer gruppeneigenen Kurzschrift. Die Interaktion innerhalb der Teams ist sehr hoch, während die Konkurrenz zwischen den Teams hauptsächlich als Punkterennen erscheint und keine direkten Angriffe umfasst. Zufall beeinflusst die Auswahl und persönliche Zugänglichkeit der Begriffe, bestimmt das Ergebnis aber weniger als Ausdrucksfähigkeit, Zuhören und gemeinsames Erinnern. Das Spiel ist schnell, laut, sozial und häufig sehr komisch; Humor entsteht aus Missverständnissen, absurden Assoziationen und öffentlicher Pantomime. Die Qualität hängt stark von Gruppenenergie, Sprach- und Kulturwissen sowie der Bereitschaft zur Darstellung ab. Schüchterne Personen, strategisch orientierte Spieler oder Gruppen mit stark ungleichen Wissensständen können die soziale Exponiertheit beziehungsweise einzelne Karten als unangenehm empfinden. Passend ist es für Spieler, die spontane Kommunikation, Zeitdruck, Teamgefühl und während der Partie entstehende Insiderwitze mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die konkrete Begriffsauswahl und kulturelle Zugänglichkeit können je nach Druckauflage oder Kartenzusammenstellung variieren."
+    ]
+  }
+}

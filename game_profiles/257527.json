@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Trapwords",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei Teams versuchen, geheime Begriffe zu erraten, während das gegnerische Team zuvor heimlich Wörter notiert, die der Hinweisgeber nicht verwenden darf. Da die verbotenen Wörter unbekannt sind, muss man naheliegende Hinweise umschiffen, ohne zu wissen, wo genau die sprachlichen Fallen liegen. Das erzeugt ein angespanntes, kreatives Wortspiel mit Schadenfreude, Fehlinterpretationen und kurzen Risikokalkulationen.",
+    "core_hook": "Das gegnerische Team bestimmt heimlich die verbotenen Hinweiswörter, sodass jeder Hinweis zugleich eine kreative Umschreibung und ein Blindflug durch vermutete Sprachfallen ist.",
+    "player_mindset": "Welche Hinweise sind für mein Team verständlich, aber für die Gegner zu naheliegend gewesen, um sie nicht als Fallen aufzuschreiben?",
+    "one_paragraph_summary": "Trapwords verbindet teambasiertes Begriffserklären mit verdeckt vorbereiteten Sprachfallen. Vor dem gegnerischen Zug überlegt man, welche Wörter dessen Hinweisgeber wahrscheinlich verwenden wird; im eigenen Zug versucht man, einen Begriff unter Zeitdruck zu vermitteln, ohne die unbekannten Fallen auszulösen. Dadurch sind beide Teams fast ständig beteiligt. Der Reiz liegt weniger in Wissensabfrage als in Wortassoziation, psychologischem Lesen und der Balance zwischen klaren und ungewöhnlichen Hinweisen. Zusätzliche Flüche und das Monsterfinale bringen wechselnde Einschränkungen und etwas spielerische Unberechenbarkeit hinein."
+  },
+  "core_experience": {
+    "what_you_do": "Man schreibt für den gegnerischen Hinweisgeber wahrscheinliche Schlüsselwörter als geheime Fallen auf. Anschließend erklärt ein Spieler seinem Team einen vorgegebenen Begriff, darf dabei aber weder eine dieser unbekannten Fallen noch regelwidrige Varianten verwenden. Das Team ruft Vermutungen unter Zeitdruck, während die Gegner aufmerksam auf Fallen achten; erfolgreiche Runden führen durch einen Dungeon bis zur abschließenden Begegnung mit einem Monster.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Kreatives Umschreiben unter unsichtbaren Einschränkungen",
+        "explanation": "Naheliegende Definitionen sind riskant, weshalb Hinweisgeber ungewöhnliche, aber noch verständliche Assoziationswege finden müssen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Gedankenlesen in beide Richtungen",
+        "explanation": "Beim Fallenstellen prognostiziert man den Wortschatz des Gegners; beim Erklären versucht man wiederum vorherzusehen, welche naheliegenden Wörter dieser blockiert hat."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Aktive Teamdynamik",
+        "explanation": "Zurufe, Missverständnisse und die gemeinsame Interpretation knapper Hinweise prägen das Erlebnis stärker als individuelle Optimierung."
+      },
+      {
+        "type": "risk_management",
+        "label": "Abwägen zwischen Klarheit und Sicherheit",
+        "explanation": "Ein direkter Hinweis ist leicht verständlich, trifft aber eher eine Falle; ein entfernter Hinweis ist sicherer, kann das eigene Team jedoch in die falsche Richtung schicken."
+      }
+    ],
+    "distinctive_traits": [
+      "Die verbotenen Wörter werden nicht vom Spiel vorgegeben, sondern vom gegnerischen Team antizipiert und bleiben dem Hinweisgeber unbekannt.",
+      "Beide Teams arbeiten an derselben sprachlichen Assoziationslandschaft: Das eine baut Fallen, das andere versucht sie intuitiv zu umgehen.",
+      "Die Gegner bleiben während des Erklärens als Schiedsrichter und Fallenbeobachter aufmerksam beteiligt.",
+      "Flüche verändern zeitweise die Bedingungen des Erklärens oder Ratens und zwingen zu zusätzlicher Improvisation.",
+      "Der Dungeonfortschritt und das Monsterfinale geben dem ansonsten rundenbasierten Wortspiel eine leichte dramaturgische Klammer."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 3,
+    "communication": 9,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Gegner gestalten mit ihren geheimen Fallen unmittelbar den Entscheidungsraum des Hinweisgebers. Teammitglieder müssen dessen Umschreibungen schnell deuten, während die Gegenseite jedes Wort auf einen möglichen Treffer prüft.",
+    "tension": "Spannung entsteht aus dem Zeitdruck, der begrenzten Zahl an Rateversuchen und der ständigen Möglichkeit, mit einem scheinbar harmlosen Wort sofort eine unbekannte Falle auszulösen.",
+    "confrontation": "Die Teams sabotieren einander gezielt, doch der Konflikt bleibt sprachlich und meist spielerisch. Es gibt keine langfristige Zerstörung eines persönlichen Aufbaus.",
+    "planning_vs_reacting": "Die Fallen werden kurz vorausgeplant, der eigentliche Hinweis verlangt jedoch spontane Formulierungen und schnelle Kurswechsel. Langfristige Strategie spielt gegenüber situativer Kreativität eine geringe Rolle.",
+    "uncertainty_and_luck": "Die größte Unsicherheit stammt von den verdeckten Fallen und davon, wie Mitspieler Assoziationen verstehen. Zufall bestimmt Begriffe, Flüche und Monsterbedingungen, entscheidet aber meist weniger als Wortwahl, Menschenkenntnis und Teamverständnis.",
+    "communication": "Verbale Kommunikation ist der Kern des Spiels: Ein Spieler formuliert Hinweise, das Team ruft Vermutungen, und die Gegner überwachen die Sprache. Die Qualität der Kommunikation bestimmt den Verlauf unmittelbar.",
+    "downtime_and_parallel_play": "Auch das nicht ratende Team hört aktiv zu, sucht nach Fallenverstößen und bereitet gedanklich künftige Assoziationen vor. Nur kurze Verwaltungs- und Schreibphasen unterbrechen die Beteiligung.",
+    "humor": "Komik entsteht häufig aus umständlichen Umschreibungen, völlig falschen Assoziationen, versehentlichen Fallentreffern und den zusätzlichen Einschränkungen der Flüche. Wie stark dies trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Knapp vermiedene Fallen, Treffer im letzten Moment und überraschend präzise Teamassoziationen erzeugen Aufregung, Erleichterung und Schadenfreude, ohne die Schwere eines langfristigen Konfliktspiels.",
+    "theme": "Dungeon, Räume, Flüche und Monster strukturieren die Partie anschaulich, doch die zentrale Tätigkeit bleibt ein weitgehend abstraktes Worterklärspiel. Das Thema unterstützt Atmosphäre und Dramaturgie stärker als die eigentliche Sprachlogik.",
+    "player_agency": "Hinweiswahl, Fallenprognose und Teamdeutung sind entscheidend. Vorgegebene Begriffe und wechselnde Sonderbedingungen begrenzen den Rahmen, lassen aber viel Raum für kreative Lösungen.",
+    "mistakes_and_recovery": "Ein unbedachtes Wort kann einen Zug sofort beenden, wirkt jedoch meist nur lokal. Der Renncharakter macht verlorene Runden relevant, doch wechselnde Erfolge und das Finale lassen Rückstände häufig noch aufholen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "blocking",
+      "indirect_competition",
+      "information_exchange",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion ist wechselseitig und kontinuierlich. Gegner legen gezielt sprachliche Sperren, die sie aus den wahrscheinlichsten Erklärwegen ableiten, und kontrollieren anschließend deren Einhaltung. Innerhalb des Teams müssen Hinweis und spontane Zurufe zusammenpassen. Der Wettlauf durch den Dungeon verstärkt die Konkurrenz, bleibt aber gegenüber dem sprachlichen Duell sekundär.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "risk_management",
+      "information_management",
+      "tactical_adaptation",
+      "prioritization"
+    ],
+    "description": "Beim Fallenstellen wählt man Wörter, die wahrscheinlich genug sind, um genannt zu werden, aber nicht so offensichtlich, dass der Hinweisgeber sie sicher meidet. Beim Erklären sucht man eine sprachliche Route, die für das eigene Team verständlich bleibt und zugleich vermutete Fallen umgeht. Ratende müssen entscheiden, welche Assoziation sie mit ihren begrenzten Versuchen verfolgen.",
+    "interesting_dilemmas": "Direkte Hinweise erhöhen die Chance, dass das Team schnell versteht, treffen aber eher eine Falle. Ungewöhnliche Umschreibungen umgehen erwartbare Wörter, können jedoch wertvolle Rateversuche in falsche Richtungen lenken. Auch beim Fallenstellen konkurrieren zentrale Begriffe mit subtileren Wörtern, die der Gegner möglicherweise unvorsichtig ausspricht.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein einzelnes Fallenwort oder eine vorschnelle falsche Vermutung kann die aktuelle Runde kosten. Da die Partie aus mehreren kurzen Herausforderungen besteht, ist ein Fehler selten dauerhaft vernichtend, kann in einem engen Rennen aber entscheidend sein.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "random_events",
+      "asymmetric_information"
+    ],
+    "description": "Der Hinweisgeber kennt weder die gegnerischen Fallen noch sicher die Assoziationen des eigenen Teams. Vorgegebene Begriffe, wechselnde Flüche und unterschiedliche Monsterbedingungen verändern den Rahmen. Die Unsicherheit ist vor allem sozial und sprachlich, nicht primär zufallsgetrieben.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Fantasy-Abenteurer bewegen sich durch einen Dungeon, umgehen Flüche und stellen sich am Ende einem Monster.",
+    "integration_level": "supported",
+    "description": "Räume bilden den Fortschritt ab, Flüche erschweren einzelne Herausforderungen und Monster verändern die Schlussbedingungen. Diese Elemente geben dem Wettlauf Struktur und Atmosphäre, doch das Erklären und Erraten von Alltagsbegriffen bildet die Abenteuerhandlung nur lose ab.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "humorous",
+      "competitive",
+      "energetic",
+      "playful",
+      "focused"
+    ],
+    "what_happens_between_turns": "Das gegnerische Team hört konzentriert auf jedes Wort, gleicht es mit seiner Fallenliste ab und reagiert auf Beinahetreffer. Teammitglieder verfolgen die Hinweise und Assoziationen der anderen, während kurze Schreibphasen gemeinsam zur Vorbereitung der nächsten Falle genutzt werden.",
+    "communication_style": [
+      "table_talk",
+      "information_sharing",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "laughter",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "schadenfreude",
+      "surprise",
+      "camaraderie",
+      "regret"
+    ],
+    "description": "Das Spiel wechselt schnell zwischen konzentriertem Formulieren, hektischem Raten und der Auflösung, ob eine Falle getroffen wurde. Gelungene Umwege vermitteln Cleverness und Teamverbundenheit; ein beiläufig ausgesprochenes Fallenwort erzeugt oft zugleich Frust beim aktiven und Schadenfreude beim gegnerischen Team."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht vor allem aus sprachlichen Verrenkungen, überraschend falschen Deutungen und dem Moment, in dem ein Hinweisgeber genau in eine sorgfältig vorbereitete Falle läuft. Flüche können zusätzliche komische Einschränkungen schaffen. Eine nüchterne oder sehr kompetitive Gruppe kann denselben Ablauf deutlich ernster erleben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "information_warfare",
+      "racing"
+    ],
+    "description": "Die Gegenseite versucht nicht nur besser zu raten, sondern baut aktiv Hindernisse in den sprachlichen Entscheidungsraum des anderen Teams. Diese Sabotage ist zentral, bleibt jedoch kurzlebig und richtet sich gegen den jeweiligen Hinweisversuch statt gegen langfristig aufgebaute Positionen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus kurzen Zyklen von Fallenwahl, Erklärung und unmittelbarer Auswertung. Zeitdruck hält die Erklärphasen kompakt, und die aktive Kontrollrolle des gegnerischen Teams verhindert weitgehend passive Wartezeit. Diskussionen über Grenzfälle können den Rhythmus gelegentlich bremsen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit ist gering, weil das gegnerische Team während eines Hinweises aufmerksam auf seine Fallen hören muss. Kurze Pausen entstehen beim geheimen Aufschreiben, beim Wechsel des Hinweisgebers und bei möglichen Regeldiskussionen über Wortformen oder unbeabsichtigte Verstöße.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Der Grundablauf ist schnell verständlich, doch gute Fallen und sichere, zugleich klare Umschreibungen verlangen Sprachgefühl, Kenntnis der Mitspieler und Erfahrung mit typischen Assoziationsketten.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Teams beginnen mit vergleichsweise günstigen Bedingungen und lernen früh, welche Assoziationen und Fallen die konkrete Gruppe bevorzugt.",
+    "midgame": "Mit dem Fortschritt stehen mehr Fallen zur Verfügung, und Flüche können die Kommunikation zusätzlich erschweren. Die Teams passen ihre Wortwahl zunehmend an die beobachteten Gewohnheiten der Gegner an.",
+    "endgame": "Das Monsterfinale verändert die Erfolgsbedingungen und bündelt den Wettlauf in einer letzten sprachlichen Herausforderung. Je nach Monster und bisherigem Vorsprung kann dies spannend oder etwas regeltechnisch wirken.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Viele Begriffe sowie wechselnde Flüche und Monster sorgen für neue Ausgangslagen. Noch stärker verändert die Gruppe das Erlebnis: gemeinsamer Wortschatz, Insiderwissen, Sprachgewandtheit und die Fähigkeit, gegnerische Denkweisen zu lesen, erzeugen sehr unterschiedliche Fallen und Hinweiswege. Der grundlegende Ablauf bleibt dabei konstant."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Sprachgefühl und Teamchemie",
+      "why_it_may_bother_some_players": "Unterschiede im Wortschatz, in der Sprachsicherheit oder im gemeinsamen Referenzrahmen können einzelne Teams deutlich begünstigen und die Qualität der Hinweise stark schwanken lassen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Grenzfälle bei Wortformen und Hinweisregeln",
+      "why_it_may_bother_some_players": "Diskussionen darüber, ob eine Ableitung, ein zusammengesetztes Wort oder eine beiläufige Formulierung als Falle zählt, können den schnellen Spielfluss unterbrechen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Hinweise unter Zeitdruck vor der gesamten Gruppe",
+      "why_it_may_bother_some_players": "Wer ungern spontan spricht oder unter Beobachtung formuliert, kann die Rolle des Hinweisgebers als stressig statt anregend erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche sprachliche Stärke der Teams",
+      "why_it_may_bother_some_players": "Sehr ungleich verteilte Wortgewandtheit oder eingespielte Kommunikationsmuster können den Wettbewerb stärker prägen als die wechselnden Spielbedingungen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "randomness",
+      "aspect": "Schwankende Schwierigkeit von Begriffen und Sonderbedingungen",
+      "why_it_may_bother_some_players": "Manche Begriffe lassen sich unter den vermuteten Fallen wesentlich leichter umschreiben als andere; Flüche und Monster können diese Unterschiede verstärken.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Kernablauf",
+      "why_it_may_bother_some_players": "Trotz wechselnder Wörter und Einschränkungen wiederholt sich der Zyklus aus Fallen notieren, erklären und raten. Wer starke mechanische Entwicklung erwartet, kann dies als gleichförmig empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Begriffe kreativ umschreiben und ungewöhnliche Assoziationen bilden",
+      "Freude daran haben, die Denk- und Sprachgewohnheiten anderer vorherzusagen",
+      "teambasierte Wortspiele mit Zeitdruck und aktiver Gegnersabotage mögen",
+      "auch während gegnerischer Züge aufmerksam beteiligt sein möchten",
+      "Missverständnisse, sprachliche Verrenkungen und Schadenfreude als Teil des Vergnügens akzeptieren",
+      "kurze taktische Herausforderungen langfristiger Planung vorziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern spontan vor einer Gruppe sprechen oder unter Zeitdruck formulieren",
+      "Wortspiele und freie Assoziation wenig reizvoll finden",
+      "Regeldiskussionen über sprachliche Grenzfälle stark stören",
+      "ein weitgehend sprachunabhängiges oder international leicht zugängliches Erlebnis suchen",
+      "langfristige Strategie und kontrollierbaren Aufbau erwarten",
+      "starke Unterschiede in Wortschatz und Teamchemie als unfair empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "tactical",
+      "reactive",
+      "funny",
+      "group_dependent",
+      "high_agency",
+      "low_downtime",
+      "table_talk_heavy",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "competitive_word_game",
+      "team_association_game",
+      "hidden_constraint_clue_giving",
+      "social_prediction_game",
+      "tactical_party_game"
+    ],
+    "primary_experience_family": "Teambasiertes Wort- und Assoziationsspiel",
+    "secondary_experience_families": [
+      "Soziales Partyspiel",
+      "Psychologisches Prognosespiel",
+      "Taktischer Teamwettlauf"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Trapwords ist ein kompetitives Teamwortspiel, in dem ein Hinweisgeber einen Begriff erklären muss, ohne geheime Wörter zu verwenden, die das gegnerische Team zuvor als Fallen notiert hat. Der Kernreiz liegt im doppelten Gedankenlesen: Gegner prognostizieren naheliegende Hinweise, während der Hinweisgeber diese Prognosen antizipiert und dennoch verständlich bleiben muss. Die Interaktion ist sehr hoch, da das andere Team den sprachlichen Entscheidungsraum aktiv gestaltet und jeden Hinweis überwacht. Zeitdruck, begrenzte Rateversuche, Flüche und ein Monsterfinale erzeugen Spannung und Improvisation; langfristige Planung ist kaum relevant. Zufall variiert Begriffe und Bedingungen, wichtiger sind Sprachgefühl, Kreativität und Teamchemie. Besonders passend ist es für Gruppen, die Wortassoziationen, spielerische Sabotage, kurze taktische Herausforderungen und humorvolle Missverständnisse mögen.",
+    "preference_match_signals": [
+      "mag kreative Wortspiele",
+      "mag direkte Teaminteraktion",
+      "mag psychologisches Lesen",
+      "mag taktische Improvisation",
+      "mag Zeitdruck",
+      "mag humorvolle Missverständnisse",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine sprachabhängigen Spiele",
+      "mag keinen sozialen Leistungsdruck",
+      "möchte langfristig strategisch planen",
+      "mag keine gruppenabhängigen Spiele",
+      "stört sich an sprachlichen Regeldiskussionen",
+      "möchte keine gegnerische Sabotage"
+    ],
+    "comparison_keywords": [
+      "word_game",
+      "team_based",
+      "hidden_constraints",
+      "clue_giving",
+      "psychological_reading",
+      "high_interaction",
+      "tactical",
+      "time_pressure",
+      "group_dependent",
+      "low_downtime",
+      "humorous",
+      "competitive"
+    ],
+    "embedding_text": "Trapwords ist ein kompetitives Teamwortspiel über kreative Umschreibungen und verdeckte sprachliche Fallen. Vor einem gegnerischen Hinweisversuch notiert ein Team Wörter, die bei der Erklärung des Zielbegriffs wahrscheinlich fallen könnten. Der Hinweisgeber kennt diese Verbote nicht und muss unter Zeitdruck einen verständlichen Weg zum Begriff finden, ohne naheliegende Formulierungen zu benutzen. Die zentrale Entscheidung ist ein Risikoausgleich: Direkte Hinweise sind klar, aber leicht vorhersehbar; entfernte Assoziationen umgehen Fallen, können das eigene Team jedoch fehlleiten. Interaktion prägt jeden Moment, weil die Gegner den Entscheidungsraum aktiv vorbereiten, aufmerksam auf Verstöße hören und zugleich in einem Dungeonrennen konkurrieren. Langfristige Planung ist gering, taktische Anpassung, Kreativität, Menschenkenntnis und Kenntnis des gemeinsamen Wortschatzes sind dagegen entscheidend. Unsicherheit entsteht vor allem aus geheimen Fallen, fremden Assoziationen und wechselnden Flüchen oder Monsterbedingungen; Zufall variiert den Rahmen, dominiert das Ergebnis aber nicht. Das Spiel wirkt angespannt, lebhaft und häufig komisch. Sprachliche Verrenkungen, falsche Deutungen und versehentliche Fallentreffer erzeugen Lachen, Schadenfreude und kurze Frustration. Das Fantasythema unterstützt Fortschritt und Dramaturgie, bleibt gegenüber dem abstrakten Wortspiel jedoch sekundär. Downtime ist gering, da auch das gegnerische Team jeden Hinweis überwacht. Reibung entsteht durch sprachliche Grenzfälle, ungleiche Wortgewandtheit und sozialen Druck auf Hinweisgeber. Besonders passend ist das Erlebnis für kommunikative Gruppen, die Wortassoziation, psychologisches Lesen, spielerische Sabotage und spontane Teamkoordination mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit und Ausgewogenheit einzelner Begriffe kann je nach verwendeter Sprache oder Lokalisierung variieren.",
+      "Humor, sozialer Druck und Teamvorteile hängen besonders stark von Gruppenzusammensetzung und gemeinsamer Sprachkompetenz ab."
+    ]
+  }
+}

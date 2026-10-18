@@ -1,0 +1,127 @@
+{
+  "id": 351605,
+  "name": "Bohnanza: 25 Jahre",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 2,
+  "maxPlayers": 7,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 45,
+  "maxPlaytime": 45,
+  "complexity": 1.62,
+  "rating": 7.59,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 9,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag intensive Verhandlungen",
+    "mag hohe Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag Handmanagement unter Zwängen",
+    "mag beiderseitig nützliche Geschäfte",
+    "mag lebhaftes Table Talk",
+    "mag geringe wahrgenommene Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Verhandlungen",
+    "möchte langfristig stabile Pläne verfolgen",
+    "mag keine gruppenabhängigen Spiele",
+    "möchte vollständige Information",
+    "mag keine Kartenziehvarianz",
+    "erwartet starke narrative Entwicklung"
+  ],
+  "comparison_keywords": [
+    "negotiation",
+    "trading",
+    "high_interaction",
+    "hand_management",
+    "fixed_hand_order",
+    "set_collection",
+    "harvest_timing",
+    "shared_incentives",
+    "tactical",
+    "opportunistic",
+    "table_talk",
+    "group_dependent",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "Man baut Bohnen auf wenigen Feldern an, erntet sie zum richtigen Zeitpunkt und versucht, unpassende Handkarten durch Handel loszuwerden. Weil die Kartenreihenfolge auf der Hand nicht verändert werden darf, entstehen ständig Zwänge, die nur durch geschickte Angebote und Tauschgeschäfte aufzulösen sind. Das Spiel fühlt sich lebhaft, gesprächig und opportunistisch an.",
+    "core_hook": "Die unveränderliche Reihenfolge der Handkarten verwandelt einfache Set-Sammlung in einen permanenten Handelszwang.",
+    "player_mindset": "Welche Bohne muss ich bald anbauen, wem kann ich sie vorher andrehen, und wie gestalte ich einen Handel so, dass er mir trotz eines Vorteils für die Gegenseite mehr nützt?"
+  },
+  "compact_summary": "Bohnanza ist ein soziales Handelsspiel, in dem man gleiche Bohnensorten auf wenigen Feldern sammelt und für Münzen erntet. Der entscheidende Kniff ist die unveränderliche Reihenfolge der Handkarten: Die vordersten Bohnen müssen später angebaut werden und können dadurch wertvolle Reihen gefährden. Deshalb verhandelt, tauscht und verschenkt man ständig, um störende Karten loszuwerden oder eigene Felder zu vergrössern. Die Interaktion ist sehr hoch, aber überwiegend positivsummig statt zerstörerisch. Kartenziehen und verdeckte Hände erzeugen Unsicherheit; geschicktes Timing und aktive Verhandlungen geben dennoch viel Einfluss. Das Spiel wirkt lebhaft, opportunistisch und oft humorvoll, hängt jedoch stark von einer gesprächsbereiten Gruppe ab. Es passt besonders zu Menschen, die taktische Improvisation, beiderseitig nützliche Geschäfte und geringe Wartezeit mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Verhandlungen als eigentliche Spielhandlung mögen",
+      "gerne aus einer unvollkommenen Kartenlage taktische Lösungen entwickeln",
+      "beiderseitig nützliche Geschäfte interessanter finden als direkte Angriffe",
+      "auch während fremder Züge aufmerksam zuhören und Angebote machen möchten",
+      "einfache Regeln mit stark gruppenabhängiger Dynamik schätzen",
+      "Timingentscheidungen zwischen sicherem Ertrag und weiterem Wachstum mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern handeln, feilschen oder andere aktiv von Angeboten überzeugen",
+      "eine frei sortierbare Hand und langfristig stabile Pläne bevorzugen",
+      "soziale Unterschiede im Verhandlungsgeschick als störend empfinden",
+      "möglichst vollständige Information und geringe Kartenziehvarianz wünschen",
+      "eine starke thematische Erzählung oder dramatische Eskalation erwarten",
+      "wiederkehrende, schlanke Zugabläufe schnell als repetitiv empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "negotiation_dependency",
+      "aspect": "Handel ist für Kontrolle und Tempo unverzichtbar",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer ungern Angebote macht oder Geschäfte bewertet, erlebt die zentrale Aktivität eher als sozialen Druck denn als reizvolle Entscheidung."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Lebendigkeit hängt stark von der Verhandlungskultur ab",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Sehr zurückhaltende Gruppen lassen wichtige Auswege aus der starren Handreihenfolge ungenutzt, während ausufernde Gruppen einzelne Handelsphasen unnötig verlängern können."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Fremde Hände und kommende Karten bleiben unbekannt",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Der genaue Wert eines Geschäfts lässt sich nicht vollständig berechnen, und spätere Kartenziehungen können eine vernünftige Entscheidung nachträglich ungünstig aussehen lassen."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Der Ablauf wiederholt denselben Pflanz-, Handels- und Erntezyklus",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer starke mechanische Eskalation oder ständig neue Effekte erwartet, kann die bewusst schlanke Struktur trotz wechselnder Verhandlungen als gleichförmig empfinden."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Erkennbare Führung kann Handelsbereitschaft senken",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Eine als führend wahrgenommene Person erhält mitunter schlechtere Angebote oder weniger Geschenke, auch wenn der Münzstand nicht vollständig transparent ist."
+    }
+  ]
+}

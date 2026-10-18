@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Bohnanza: 25 Jahre",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man baut Bohnen auf wenigen Feldern an, erntet sie zum richtigen Zeitpunkt und versucht, unpassende Handkarten durch Handel loszuwerden. Weil die Kartenreihenfolge auf der Hand nicht verändert werden darf, entstehen ständig Zwänge, die nur durch geschickte Angebote und Tauschgeschäfte aufzulösen sind. Das Spiel fühlt sich lebhaft, gesprächig und opportunistisch an.",
+    "core_hook": "Die unveränderliche Reihenfolge der Handkarten verwandelt einfache Set-Sammlung in einen permanenten Handelszwang.",
+    "player_mindset": "Welche Bohne muss ich bald anbauen, wem kann ich sie vorher andrehen, und wie gestalte ich einen Handel so, dass er mir trotz eines Vorteils für die Gegenseite mehr nützt?",
+    "one_paragraph_summary": "Bohnanza ist ein Verhandlungsspiel, dessen wirtschaftlicher Kern bewusst einfach bleibt: gleiche Bohnen sammeln und bei günstiger Schwelle ernten. Die entscheidende Reibung entsteht dadurch, dass man die Hand nicht sortieren darf und vorn liegende Karten später anbauen muss. Offene Karten und drohende Fehlpflanzungen treiben den Handel an; Geschenke, Paketgeschäfte und kurzfristige Zweckgemeinschaften sind oft sinnvoller als starres Horten. Zufall bestimmt das Kartenangebot, doch soziale Einschätzung, Timing und die Bereitschaft zu beiderseitig nützlichen Geschäften prägen den Erfolg stark. Die Jubiläumsausgabe bewahrt dieses Grundgefühl und ergänzt Varianten, ohne den Kern des Erlebnisses zu verändern."
+  },
+  "core_experience": {
+    "what_you_do": "Man pflanzt die vordersten Karten der eigenen, fest geordneten Hand, deckt weitere Bohnen zum Handeln auf, tauscht oder verschenkt Karten und erntet Felder gegen Münzen. Dabei versucht man, eigene Anbaureihen lange genug wachsen zu lassen und zugleich Karten abzugeben, die bald eine wertvolle Reihe zerstören würden.",
+    "central_appeal": [
+      {
+        "type": "negotiation",
+        "label": "Handel als Problemlösung",
+        "explanation": "Tauschen ist kein Zusatz, sondern das wichtigste Mittel, um die starre Handreihenfolge zu bewältigen und drohende Fehlpflanzungen zu vermeiden."
+      },
+      {
+        "type": "hand_management",
+        "label": "Unsortierbare Kartenhand",
+        "explanation": "Da Karten in ihrer Reihenfolge bleiben, plant man nicht nur mit ihrem Wert, sondern vor allem mit dem Zeitpunkt, zu dem sie zwangsläufig ausgespielt werden."
+      },
+      {
+        "type": "timing",
+        "label": "Ernten oder weiter wachsen lassen",
+        "explanation": "Jede Ernte wägt sichere Münzen gegen die Chance auf eine grössere Reihe und das Risiko einer erzwungenen Rodung ab."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Wechselseitige Abhängigkeit",
+        "explanation": "Gute Geschäfte helfen meist beiden Seiten, doch ihr relativer Nutzen hängt von Handdruck, Feldbelegung und Verhandlungsgeschick ab."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kartenhand darf nicht umsortiert werden; dadurch wird die zeitliche Reihenfolge selbst zur zentralen Ressource.",
+      "Auch verschenkte Karten können wertvoll sein, wenn sie eine unmittelbar drohende Fehlpflanzung verhindern.",
+      "Gehandelte Karten müssen sofort angebaut werden, wodurch Absprachen konkrete und sichtbare Folgen haben.",
+      "Der aktive Spieler kontrolliert die Handelsphase, während alle anderen dennoch als mögliche Partner beteiligt bleiben.",
+      "Die einfache Ertragsstruktur macht Angebote schnell verständlich, lässt ihren relativen Wert aber stark von der aktuellen Lage abhängen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 9,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Handelsphase betrifft mehrere Personen. Kartenbedarf, Angebote und die Bereitschaft zu Geschenken verändern unmittelbar, welche Reihen erhalten oder geopfert werden müssen.",
+    "tension": "Druck entsteht vor allem durch die vordersten Handkarten, die bald angebaut werden müssen, sowie durch die Frage, ob eine Reihe vor einer erzwungenen Ernte noch eine bessere Auszahlung erreicht.",
+    "confrontation": "Die Konkurrenz ist deutlich, aber selten zerstörerisch. Man verweigert Geschäfte, handelt hart oder stärkt bewusst nicht die führende Person; direkte Angriffe auf fremde Felder stehen jedoch nicht im Mittelpunkt.",
+    "planning_vs_reacting": "Die sichtbare Handreihenfolge erlaubt einige Züge Vorausplanung, doch gezogene Karten, offene Angebote und wechselnde Bedürfnisse verlangen häufige taktische Anpassung. Langfristige Pläne bleiben bewusst durchlässig.",
+    "uncertainty_and_luck": "Kartenziehen und die Verteilung der Bohnensorten erzeugen spürbare Varianz. Handel federt schlechte Kombinationen ab, sofern die Gruppe aktiv verhandelt und passende Karten im Umlauf sind.",
+    "communication": "Angebote, Gegenangebote, Geschenke und Überredung bilden den Hauptteil der Partie. Schweigsames Abwickeln lässt einen wesentlichen Teil des Systems ungenutzt.",
+    "downtime_and_parallel_play": "Obwohl jeweils eine Person die Handelsphase führt, können alle zuhören, Angebote machen und den eigenen Bedarf prüfen. Reine Wartezeit bleibt daher meist gering; vollständig paralleles Spielen findet jedoch kaum statt.",
+    "humor": "Komik entsteht aus übertriebenen Verkaufsargumenten, verzweifelten Geschenken und Geschäften, bei denen eine scheinbar wertlose Bohne plötzlich dringend gebraucht wird. Wie stark dies trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt eher lebhafte kleine Spitzen als grosses Drama: Erleichterung nach einem rettenden Handel, Schadenfreude über eine missliche Hand und Bedauern nach einer zu frühen Ernte.",
+    "theme": "Anbauen, Ernten und Handeln passen anschaulich zur Bohnenwirtschaft, und die Ertragskurven vermitteln unterschiedliche Knappheit. Die starre Handreihenfolge ist jedoch primär ein spielmechanischer Kunstgriff.",
+    "player_agency": "Trotz zufälliger Karten bestehen viele Handlungsmöglichkeiten durch Handel, Geschenke, Erntezeitpunkt und Sortenwahl. Die Kontrolle sinkt merklich, wenn niemand passende Karten besitzt oder die Gruppe kaum tauscht.",
+    "mistakes_and_recovery": "Ungünstige Ernten und schlecht eingeschätzte Geschäfte kosten Münzen, führen aber meist nicht sofort aus dem Rennen. Neue Karten und spätere Handelsgelegenheiten ermöglichen Erholung, während wiederholte ineffiziente Entscheidungen sich summieren."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "negotiation",
+      "trading",
+      "shared_incentives",
+      "information_exchange",
+      "indirect_competition"
+    ],
+    "description": "Die Interaktion beruht auf offenem Bedarf und asymmetrischem Nutzen. Der aktive Spieler möchte aufgedeckte oder störende Karten abgeben, während andere prüfen, ob diese zu ihren Feldern passen. Viele Geschäfte sind positivsummig, doch Preis, Paketbildung und die Entscheidung, wem man hilft, bleiben kompetitiv. Selbst ein Geschenk kann strategisch sein, weil das Behalten einer Karte teurer wäre.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "negotiation",
+      "timing",
+      "tactical_adaptation",
+      "resource_management",
+      "opportunism",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind einzeln leicht erfassbar, aber eng miteinander verknüpft: Welche Sorte bleibt auf dem Feld, wann wird geerntet, welche Karte muss aus der Hand verschwinden und welcher Handel ist relativ günstig? Sichtbare Felder und bekannte Kartenhäufigkeiten erlauben Einschätzungen, ohne vollständige Berechenbarkeit zu erzeugen.",
+    "interesting_dilemmas": "Eine kleine Reihe jetzt zu ernten kann Platz schaffen und eine drohende Fehlpflanzung verhindern, vernichtet aber mögliches Wachstum. Ein grosszügiger Handel löst das eigene Problem, kann jedoch einer anderen Person eine lukrative Ernte ermöglichen. Häufig muss man entscheiden, ob man auf einen besseren Tausch wartet oder eine störende Karte kostenlos abgibt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Zu frühes Ernten, das Festhalten an unpassenden Sorten oder ein schlecht bewerteter Tausch kostet Ertrag. Einzelne Fehler sind meist reparierbar, doch wiederholte Verluste bei Timing und Handelswert führen zu einem klaren Rückstand.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "negotiation",
+      "shared_supply"
+    ],
+    "description": "Die eigene Hand ist privat, fremde Felder und aufgedeckte Handelskarten sind sichtbar. Unklar bleiben kommende Karten, die genaue Handlage der anderen und ihre Bereitschaft zu einem Geschäft. Dadurch kann man Wahrscheinlichkeiten und Bedürfnisse abschätzen, aber selten einen längeren Ablauf sicher festlegen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Bohnen anbauen, handeln und gewinnbringend ernten",
+    "integration_level": "supported",
+    "description": "Felder, Ernten, unterschiedliche Sorten und der Handel bilden ein verständliches wirtschaftliches Modell. Besonders der Tausch überschüssiger oder dringend benötigter Bohnen wirkt thematisch plausibel. Die vorgeschriebene Handreihenfolge trägt das Spiel zwar hervorragend, lässt sich aber nur begrenzt aus dem Thema erklären.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "conversational",
+      "competitive",
+      "opportunistic",
+      "playful",
+      "energetic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Sorten andere anbauen, hört Angebote mit, signalisiert eigenen Bedarf und versucht, sich in laufende Geschäfte einzuschalten. Zudem prüft man, welche vorderen Handkarten bald problematisch werden und wer sie gebrauchen könnte.",
+    "communication_style": [
+      "table_talk",
+      "negotiation",
+      "persuasion",
+      "information_sharing"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "satisfaction",
+      "pressure",
+      "cleverness",
+      "relief"
+    ],
+    "secondary": [
+      "laughter",
+      "frustration",
+      "schadenfreude",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Typisch ist der Wechsel zwischen wachsendem Druck durch eine ungünstige Handfront und Erleichterung, wenn ein Handel das Problem löst. Gute Paketgeschäfte vermitteln Cleverness, während erzwungene Ernten und verweigerte Tausche kurze Frustration oder Schadenfreude auslösen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Der Humor liegt weniger in festen Gags als in der sozialen Situation: Eine Person preist eine objektiv lästige Bohne an, fleht um Abnahme oder verschenkt sie demonstrativ. Die verspielten Bohnensorten unterstützen diesen Ton, tragen ihn aber nicht allein.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "negotiation_pressure",
+      "economic_pressure",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch harte Verhandlungen, verweigerte Hilfe und das Rennen um den besten Münzertrag. Man kann eine führende Person von günstigen Geschäften ausschliessen, greift ihre Auslage aber normalerweise nicht direkt an.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen Pflanz-, Handels- und Erntefolgen. Der Handel kann sehr flott sein oder sich bei vielen Gegenangeboten ausdehnen, bleibt aber für die Beteiligten meist aktiv. Wiederkehrende Ernten sorgen für regelmässige kleine Höhepunkte statt langer Aufbauphasen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Fremde Züge sind relevant, weil man als Handelspartner angesprochen werden kann und die sichtbaren Felder beobachten sollte. Wartezeit entsteht vor allem, wenn eine Person jedes mögliche Angebot einzeln auslotet oder die Gruppe Geschäfte unnötig lange diskutiert.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Ablauf ist schnell verstanden; Erfahrung zeigt sich vor allem im Bewerten von Handdruck, Ernteschwellen, Kartenverteilung und relativem Handelsnutzen.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man sich mit den ersten Feldern auf Sorten fest und versucht, die noch wenig dringliche Hand für spätere Züge vorzubereiten. Frühe Geschäfte sind oft grosszügiger, weil noch viele Entwicklungsmöglichkeiten offenstehen.",
+    "midgame": "Wachsende Reihen, knapper Feldplatz und zunehmend problematische Handkarten verschärfen die Handelszwänge. Die Bedürfnisse der Beteiligten werden klarer, wodurch Angebote gezielter und politischer werden.",
+    "endgame": "Mit dem näher rückenden Ende gewinnen sichere Ernten und unmittelbarer Münzertrag an Bedeutung. Langfristige Versprechen verlieren Wert, und die letzte Abrechnung kann knapp wirken, ohne einen einzelnen spektakulären Schlusszug zu benötigen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die Grundstruktur bleibt konstant, doch Kartenreihenfolge, Sortenverteilung und wechselnde Handelsbeziehungen erzeugen unterschiedliche Zwänge. Besonders stark verändert sich das Erlebnis mit der Verhandlungskultur der Gruppe. Die Jubiläumsausgabe bietet zusätzliche Varianten und Inhalte, der langfristige Reiz beruht jedoch vor allem auf dem sozialen System."
+  },
+  "friction_points": [
+    {
+      "type": "negotiation_dependency",
+      "aspect": "Handel ist für Kontrolle und Tempo unverzichtbar",
+      "why_it_may_bother_some_players": "Wer ungern Angebote macht oder Geschäfte bewertet, erlebt die zentrale Aktivität eher als sozialen Druck denn als reizvolle Entscheidung.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Lebendigkeit hängt stark von der Verhandlungskultur ab",
+      "why_it_may_bother_some_players": "Sehr zurückhaltende Gruppen lassen wichtige Auswege aus der starren Handreihenfolge ungenutzt, während ausufernde Gruppen einzelne Handelsphasen unnötig verlängern können.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Fremde Hände und kommende Karten bleiben unbekannt",
+      "why_it_may_bother_some_players": "Der genaue Wert eines Geschäfts lässt sich nicht vollständig berechnen, und spätere Kartenziehungen können eine vernünftige Entscheidung nachträglich ungünstig aussehen lassen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Der Ablauf wiederholt denselben Pflanz-, Handels- und Erntezyklus",
+      "why_it_may_bother_some_players": "Wer starke mechanische Eskalation oder ständig neue Effekte erwartet, kann die bewusst schlanke Struktur trotz wechselnder Verhandlungen als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Erkennbare Führung kann Handelsbereitschaft senken",
+      "why_it_may_bother_some_players": "Eine als führend wahrgenommene Person erhält mitunter schlechtere Angebote oder weniger Geschenke, auch wenn der Münzstand nicht vollständig transparent ist.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Verhandlungen als eigentliche Spielhandlung mögen",
+      "gerne aus einer unvollkommenen Kartenlage taktische Lösungen entwickeln",
+      "beiderseitig nützliche Geschäfte interessanter finden als direkte Angriffe",
+      "auch während fremder Züge aufmerksam zuhören und Angebote machen möchten",
+      "einfache Regeln mit stark gruppenabhängiger Dynamik schätzen",
+      "Timingentscheidungen zwischen sicherem Ertrag und weiterem Wachstum mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern handeln, feilschen oder andere aktiv von Angeboten überzeugen",
+      "eine frei sortierbare Hand und langfristig stabile Pläne bevorzugen",
+      "soziale Unterschiede im Verhandlungsgeschick als störend empfinden",
+      "möglichst vollständige Information und geringe Kartenziehvarianz wünschen",
+      "eine starke thematische Erzählung oder dramatische Eskalation erwarten",
+      "wiederkehrende, schlanke Zugabläufe schnell als repetitiv empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "negotiation_heavy",
+      "social",
+      "table_talk_heavy",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "group_dependent",
+      "low_downtime",
+      "high_agency",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "negotiation_driven_set_collection",
+      "shared_incentive_game",
+      "tactical_trading_game",
+      "social_hand_management"
+    ],
+    "primary_experience_family": "Soziales Verhandlungs- und Handelsspiel",
+    "secondary_experience_families": [
+      "Taktisches Handmanagement",
+      "Set-Sammlung mit Erntetiming",
+      "Leichtes Wirtschaftsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Bohnanza ist ein soziales Handelsspiel, in dem man gleiche Bohnensorten auf wenigen Feldern sammelt und für Münzen erntet. Der entscheidende Kniff ist die unveränderliche Reihenfolge der Handkarten: Die vordersten Bohnen müssen später angebaut werden und können dadurch wertvolle Reihen gefährden. Deshalb verhandelt, tauscht und verschenkt man ständig, um störende Karten loszuwerden oder eigene Felder zu vergrössern. Die Interaktion ist sehr hoch, aber überwiegend positivsummig statt zerstörerisch. Kartenziehen und verdeckte Hände erzeugen Unsicherheit; geschicktes Timing und aktive Verhandlungen geben dennoch viel Einfluss. Das Spiel wirkt lebhaft, opportunistisch und oft humorvoll, hängt jedoch stark von einer gesprächsbereiten Gruppe ab. Es passt besonders zu Menschen, die taktische Improvisation, beiderseitig nützliche Geschäfte und geringe Wartezeit mögen.",
+    "preference_match_signals": [
+      "mag intensive Verhandlungen",
+      "mag hohe Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Handmanagement unter Zwängen",
+      "mag beiderseitig nützliche Geschäfte",
+      "mag lebhaftes Table Talk",
+      "mag geringe wahrgenommene Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Verhandlungen",
+      "möchte langfristig stabile Pläne verfolgen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte vollständige Information",
+      "mag keine Kartenziehvarianz",
+      "erwartet starke narrative Entwicklung"
+    ],
+    "comparison_keywords": [
+      "negotiation",
+      "trading",
+      "high_interaction",
+      "hand_management",
+      "fixed_hand_order",
+      "set_collection",
+      "harvest_timing",
+      "shared_incentives",
+      "tactical",
+      "opportunistic",
+      "table_talk",
+      "group_dependent",
+      "low_downtime"
+    ],
+    "embedding_text": "Bohnanza ist ein hochinteraktives Handels- und Handmanagementspiel über das Anbauen und Ernten verschiedener Bohnensorten. Man sammelt gleiche Karten auf wenigen Feldern, entscheidet über den richtigen Erntezeitpunkt und versucht, Reihen bis zu besseren Auszahlungsschwellen wachsen zu lassen. Die zentrale Einschränkung ist, dass die Kartenhand nicht umsortiert werden darf: Vorn liegende Bohnen müssen später angebaut werden und können dadurch eine wertvolle Reihe zur vorzeitigen Ernte zwingen. Dieser Zeitdruck macht Verhandlungen zum Kern des Spiels. Spieler tauschen offene und eigene Karten, schnüren Pakete oder verschenken störende Bohnen, weil ein scheinbar einseitiges Geschenk die eigene Lage retten kann. Die Interaktion ist sehr hoch, meist positivsummig und wirtschaftlich statt destruktiv. Während fremder Züge beobachtet man Felder, hört Angebote mit und sucht Handelspartner, weshalb wenig passive Wartezeit entsteht. Kartenziehen, verdeckte Hände und die wechselnde Kooperationsbereitschaft erzeugen mittlere Unsicherheit; Timing, Flexibilität und Verhandlungsgeschick vermitteln dennoch deutliche Kontrolle. Das Spielgefühl ist lebhaft, opportunistisch, gesprächig und häufig humorvoll. Spannung entsteht aus drohenden Fehlpflanzungen, knappen Ernteschwellen und der Frage, wem ein Geschäft relativ mehr hilft. Reibungspunkte sind die starke Gruppenabhängigkeit, sozialer Verhandlungsdruck und ein bewusst wiederholter Pflanz-Handel-Ernte-Zyklus. Besonders passend ist es für Spieler, die taktische Improvisation, Table Talk und beiderseitig nützliche Geschäfte mögen; weniger passend für Menschen, die schweigsame Optimierung, vollständige Planbarkeit oder eine ausgeprägte Erzählung suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Jubiläumsausgabe enthält zusätzliche Varianten und Sonderinhalte; deren Nutzung kann einzelne Werte zu Variabilität, Konflikt und Spielgefühl verändern. Das Profil gewichtet das reguläre Bohnanza-Kernspiel."
+    ]
+  }
+}

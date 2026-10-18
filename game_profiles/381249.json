@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Rebel Princess",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Rebel Princess ist ein Stichvermeidungsspiel, in dem man möglichst keine Prinzen und vor allem keinen Froschprinzen einsammeln will. Jede Runde verändert eine besondere Regel die gewohnten Zwänge des Stichspiels, während die asymmetrischen Prinzessinnenfähigkeiten gezielte Ausnahmen und überraschende Wendungen ermöglichen. Das Ergebnis ist taktisch, interaktiv und häufig schadenfroh, ohne die Kontrolle vollständig dem Zufall zu überlassen.",
+    "core_hook": "Wechselnde Rundenregeln und einmalig einsetzbare Prinzessinnenfähigkeiten brechen die vertraute Logik der Stichvermeidung immer wieder gezielt auf.",
+    "player_mindset": "Welche gefährlichen Karten sind vermutlich noch im Umlauf, wie werde ich meine eigenen Problemkarten los, und wann verschafft mir meine Fähigkeit den grössten taktischen Vorteil?",
+    "one_paragraph_summary": "Im Kern versucht man, belastende Karten in fremde Stiche zu entsorgen und selbst unter den gefährlichen Prinzen hindurchzutauchen. Dafür beobachtet man ausgespielte Farben, merkt sich hohe Karten und schätzt ein, wer bestimmte Gefahren noch halten könnte. Die wechselnde Rundenregel sorgt dafür, dass etablierte Routinen nie ganz verlässlich bleiben; die individuelle Prinzessinnenfähigkeit bietet zusätzlich einen begrenzten, oft wirkungsvollen Regelbruch. Die Partie lebt von taktischem Timing, Kartenlesen, überraschenden Stichverläufen und der Schadenfreude, wenn eine sorgfältig weitergereichte Gefahr bei jemand anderem landet."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Karten in Stiche, bedient grundsätzlich die angespielte Farbe und versucht, negative Karten möglichst anderen zuzuschieben. Dabei verfolgt man den bisherigen Kartenlauf, nutzt die jeweilige Sonderregel der Runde und setzt die eigene Prinzessinnenfähigkeit zu einem günstigen Zeitpunkt ein.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Gefährliche Hand kontrollieren",
+        "explanation": "Hohe Karten und Prinzen müssen so getaktet werden, dass sie möglichst nicht im eigenen Stich landen oder gezielt bei anderen entsorgt werden können."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "An wechselnde Regeln anpassen",
+        "explanation": "Jede Runde verändert ein besonderes Gesetz die Stichlogik, sodass vertraute Muster neu bewertet und Pläne kurzfristig angepasst werden müssen."
+      },
+      {
+        "type": "information_management",
+        "label": "Kartenlauf lesen",
+        "explanation": "Aus bereits gespielten Karten, Fehlfarben und dem Verhalten der anderen entstehen zunehmend belastbare Hinweise darauf, wo Gefahren liegen."
+      },
+      {
+        "type": "timing",
+        "label": "Einmalige Fähigkeit richtig einsetzen",
+        "explanation": "Die Prinzessinnenfähigkeit ist eine begrenzte taktische Ressource, deren Wirkung stark davon abhängt, ob sie im entscheidenden Moment genutzt wird."
+      },
+      {
+        "type": "interaction",
+        "label": "Gefahren weiterreichen",
+        "explanation": "Fast jeder Stich kann beeinflussen, wer negative Karten erhält; dadurch sind die Hände und Entscheidungen der anderen ständig relevant."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Rundenregeln verändern nicht nur die Wertung, sondern häufig die praktische Logik des Ausspielens und der Stichkontrolle.",
+      "Asymmetrische Prinzessinnenfähigkeiten geben jeder Person einen einmaligen Regelbruch, ohne das gemeinsame Stichspiel zu ersetzen.",
+      "Die Kombination aus Stichvermeidung und variablen Sonderregeln erzeugt mehr Improvisation als ein weitgehend statisches Hearts-artiges System.",
+      "Das märchenhafte Thema rahmt die Schadenfreude und Regelbrüche humorvoll, bleibt mechanisch aber überwiegend unterstützend."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 5,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede ausgespielte Karte verändert die Möglichkeiten der folgenden Personen, und negative Karten werden aktiv in fremde Stiche manövriert. Die Interaktion ist systemisch und unmittelbar, auch wenn direkte Angriffe meist aus dem Kartenlauf statt aus frei gewählten Zielaktionen entstehen.",
+    "tension": "Spannung entsteht durch gefährliche hohe Karten, unklare Kartenverteilung und die Frage, wann ein Prinz oder der besonders belastende Froschprinz auftaucht. Sonderregeln und Fähigkeiten können einen scheinbar sicheren Stich unerwartet verändern.",
+    "confrontation": "Man versucht bewusst, anderen Minuspunkte zuzuschieben, doch die Bedienpflicht begrenzt die freie Zielwahl. Das fühlt sich kompetitiv und gelegentlich gehässig an, aber weniger persönlich als ein direkter Angriff.",
+    "planning_vs_reacting": "Die eigene Hand erlaubt mittelfristige Pläne für Fehlfarben, hohe Karten und die Fähigkeit. Der konkrete Kartenlauf und die jeweilige Rundenregel verlangen jedoch häufiger taktische Anpassung als starres Vorausplanen.",
+    "uncertainty_and_luck": "Die ausgeteilte Hand beeinflusst die Ausgangslage deutlich, doch Kartenlesen, Timing und geschicktes Abwerfen bestimmen, wie gut man damit umgeht. Verdeckte Hände und gegnerische Entscheidungen erzeugen mehr Unsicherheit als reine Zufallsereignisse während der Runde.",
+    "communication": "Verbale Absprachen sind mechanisch nicht nötig; die wesentliche Kommunikation erfolgt über ausgespielte Karten. Kommentare, Sticheleien und Reaktionen können die Atmosphäre beleben, tragen aber nicht die Strategie.",
+    "downtime_and_parallel_play": "Die Züge bestehen meist aus dem Ausspielen einer Karte und verlaufen zügig. Man bleibt zwischen den eigenen Zügen beteiligt, weil jede Karte Informationen liefert und den aktuellen Stich verändert; vorausplanen lässt sich teilweise, aber nicht vollständig parallel.",
+    "humor": "Humor entsteht aus der umgedrehten Märchenprämisse, den eigenwilligen Sonderregeln und der Schadenfreude bei missglückten oder überraschend weitergereichten Prinzen. Wie stark dies am Tisch wirkt, hängt von der Gruppe ab.",
+    "emotional_intensity": "Gefährliche Stiche erzeugen Anspannung, Erleichterung und Schadenfreude. Einzelne Wendungen können deutlich einschlagen, die emotionale Intensität bleibt aber meist spielerisch statt dramatisch.",
+    "theme": "Die rebellischen Prinzessinnen, unerwünschten Prinzen und märchenhaften Gesetze passen gut zur Stichvermeidung und zu den Regelbrüchen. Das Thema erklärt die Wertung und verleiht Fähigkeiten Charakter, bildet aber keine tiefgehende Handlung oder Simulation.",
+    "player_agency": "Trotz zufälliger Handverteilung bestehen regelmässig bedeutsame Entscheidungen über Kartenreihenfolge, Stichkontrolle und Fähigkeitseinsatz. Manche Hände sind unangenehmer als andere, doch geschicktes Spiel kann Risiken häufig reduzieren.",
+    "mistakes_and_recovery": "Ein falsch eingeschätzter Stich oder ein verfrühter Fähigkeitseinsatz kann mehrere Minuspunkte kosten und lässt sich innerhalb derselben Runde nicht immer reparieren. Über mehrere Runden bleiben Rückschläge jedoch grundsätzlich aufholbar."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "take_that",
+      "information_exchange",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion entsteht aus der gemeinsamen Stichstruktur: Wer führt, welche Farbe gespielt wird und wann negative Karten auftauchen, bestimmt unmittelbar die Optionen aller anderen. Gefahren lassen sich gezielt weiterreichen, doch Bedienpflicht und Handverteilung verhindern meist eine völlig freie Auswahl des Opfers. Das Beobachten der anderen ist zentral, weil Fehlfarben und ungewöhnliche Kartenentscheidungen Informationen über ihre Hände liefern.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "hand_management",
+      "timing",
+      "information_management",
+      "probability_assessment",
+      "risk_management",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen sind lokal überschaubar, aber kontextabhängig: Welche Karte ist jetzt sicher, welche Farbe sollte man leeren, wer könnte den Stich übernehmen und welche gefährlichen Karten sind noch nicht erschienen? Die Sonderregel der Runde kann die übliche Rangfolge oder den Wert bestimmter Spielzüge erheblich verändern.",
+    "interesting_dilemmas": "Oft muss man zwischen kurzfristiger Sicherheit und späterer Handkontrolle wählen: Eine niedrige Karte schützt jetzt, könnte aber die einzige Gelegenheit verschwenden, eine Farbe loszuwerden. Ebenso ist abzuwägen, ob die Prinzessinnenfähigkeit früh zur Schadensbegrenzung oder später für einen potenziell stärkeren Wendepunkt eingesetzt wird.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer eine Farbe zum falschen Zeitpunkt öffnet, eine hohe Karte zurückhält oder die Fähigkeit ineffizient nutzt, kann in einen kaum vermeidbaren negativen Stich geraten. Der Schaden betrifft meist eine Runde, kann bei besonders wertvollen Strafkarten aber deutlich sein.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Die eigene Hand ist zufällig, die Hände der anderen bleiben verborgen und die wechselnden Rundenregeln verändern den strategischen Kontext. Mit fortschreitender Runde nimmt die Unsicherheit ab, weil ausgespielte Karten und Fehlfarben Rückschlüsse erlauben.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Märchenprinzessinnen widersetzen sich unerwünschten Heiratskandidaten und versuchen, Prinzen aus ihren Stichen fernzuhalten.",
+    "integration_level": "supported",
+    "description": "Die Stichvermeidung passt unmittelbar zur Idee, Prinzen abzuweisen, und die individuellen Prinzessinnenfähigkeiten vermitteln unterschiedliche Formen des Regelbruchs. Die wechselnden Gesetze wirken wie märchenhafte Sonderbedingungen. Dennoch bleibt das Geschehen primär ein abstraktes Kartenspiel und erzeugt nur selten eine zusammenhängende Geschichte.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "tense",
+      "competitive",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt den aktuellen Stich, merkt sich ausgespielte Gefahren, registriert Fehlfarben und überlegt, welche Karten die anderen noch halten könnten. Da jede Karte die eigene nächste Entscheidung beeinflussen kann, bleibt die Aufmerksamkeit meist beim Tisch.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "relief",
+      "schadenfreude"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "anticipation",
+      "rivalry",
+      "satisfaction"
+    ],
+    "description": "Das Spiel wechselt zwischen konzentriertem Kartenlesen und kurzen emotionalen Spitzen. Einen gefährlichen Stich knapp zu vermeiden fühlt sich erleichternd und clever an; einen Prinzen unerwartet übernehmen zu müssen erzeugt Frust, während dessen erfolgreiche Weitergabe häufig Schadenfreude auslöst."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "theme",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Die humorvolle Umkehr klassischer Märchenrollen gibt dem ansonsten präzisen Stichspiel einen spielerischen Ton. Am Tisch entsteht Komik vor allem durch überraschende Wendungen, misslungene Rettungsversuche und Kommentare darüber, wer welchen Prinzen abbekommt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "take_that",
+      "positional_pressure"
+    ],
+    "description": "Konflikt bedeutet vor allem, negative Karten so auszuspielen, dass andere sie nehmen müssen. Das kann gezielt wirken, ist aber durch Bedienpflicht, Sitzposition und Kartenbesitz eingeschränkt; dauerhafte Zerstörung oder Angriffe auf einen aufgebauten Spielbereich gibt es nicht.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen, klaren Kartenentscheidungen. Der Rhythmus wird durch kurze Denkpausen bei kritischen Stichen und durch Sonderregeln variiert, bleibt aber grundsätzlich flüssig.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist meist gering, weil ein Zug nur eine Karte umfasst und fremde Karten strategisch relevant sind. Längere Pausen entstehen vor allem, wenn jemand viele mögliche Folgen oder eine ungewöhnliche Fähigkeit gründlich durchrechnet.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur der Stichvermeidung ist schnell erfassbar; Können zeigt sich im Kartenmerken, im Erkennen von Wahrscheinlichkeiten, in der Anpassung an Sonderregeln und im präzisen Timing der Fähigkeit.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn einer Runde bewertet man die eigene Hand, die Sonderregel und mögliche Problemfarben. Frühe Stiche dienen oft dazu, Informationen zu sammeln oder die Handstruktur vorzubereiten.",
+    "midgame": "Fehlfarben werden sichtbar, gefährliche Karten tauchen auf und die Verteilung lässt sich zunehmend eingrenzen. Fähigkeiten und gezielte Abwürfe können nun den Kartenlauf deutlich verschieben.",
+    "endgame": "Mit wenigen verbleibenden Karten steigt die Berechenbarkeit, zugleich können zurückgehaltene hohe Karten oder Prinzen nahezu zwangsläufig werden. Die letzten Stiche fühlen sich häufig wie die Auflösung zuvor vorbereiteter Risiken an.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Prinzessinnenfähigkeiten, wechselnde Rundenregeln und neue Kartenverteilungen verändern sowohl die taktischen Möglichkeiten als auch die Bewertung vertrauter Karten. Der Kern bleibt klar als Stichvermeidung erkennbar, doch die Kombinationen verhindern, dass jede Runde nach demselben Muster gespielt wird."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleich angenehme Ausgangshände",
+      "why_it_may_bother_some_players": "Bestimmte Verteilungen hoher Karten und Prinzen können deutlich schwieriger zu kontrollieren sein, auch wenn gutes Spiel den Schaden oft begrenzt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Ständig wechselnde Sonderregeln",
+      "why_it_may_bother_some_players": "Wer ein reines, stabiles Stichsystem bevorzugt, kann die Gesetze und Fähigkeiten als unnötige Ausnahmen oder als Störung erlernter Kartenlogik empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Zuschieben negativer Karten",
+      "why_it_may_bother_some_players": "Obwohl die Zielwahl durch den Stichzwang begrenzt ist, können einzelne Spielzüge persönlich wirken, wenn eine Gefahr bewusst bei einer bestimmten Person landet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Einzelne Fehlentscheidungen können teure Stiche erzwingen",
+      "why_it_may_bother_some_players": "Eine falsch eingeschätzte Kartenverteilung oder ein verfrühter Fähigkeitseinsatz lässt sich innerhalb der laufenden Runde unter Umständen nicht mehr korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Stiche können den Gesamtausgang beeinflussen",
+      "why_it_may_bother_some_players": "Wenn die eigene Position kaum noch zu verbessern ist, kann die Wahl zwischen mehreren Karten mitentscheiden, welche andere Person die entscheidenden Minuspunkte erhält.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Stichspiele mögen, aber mehr Variabilität und Regelbrüche als in einem klassischen System suchen",
+      "gerne ausgespielte Karten verfolgen und aus Fehlfarben auf fremde Hände schliessen",
+      "taktische Anpassung und Timing stärker schätzen als langfristigen Engine-Aufbau",
+      "Freude daran haben, negative Karten geschickt bei anderen zu entsorgen",
+      "asymmetrische Einmalfähigkeiten und wechselnde Rundenbedingungen mögen",
+      "spielerische Schadenfreude vertragen und kurze direkte Wendungen unterhaltsam finden"
+    ],
+    "less_suitable_for_players_who": [
+      "mit Bedienpflicht und grundlegender Stichspiellogik wenig anfangen können",
+      "zufällige Handverteilung als grundsätzlich unfair empfinden",
+      "ein vollständig planbares oder deterministisches Kartenspiel suchen",
+      "gezieltes Zuschieben von Minuspunkten unangenehm finden",
+      "bei Stichspielen ein möglichst unverändertes, elegantes Regelsystem ohne Sonderausnahmen bevorzugen",
+      "vor allem tiefes Thema oder fortlaufende Geschichten erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "controlled",
+      "low_downtime",
+      "high_agency",
+      "highly_variable",
+      "playful",
+      "take_that"
+    ],
+    "similar_experience_tags": [
+      "variable_rule_trick_avoidance",
+      "tactical_trick_taking",
+      "interactive_hand_management",
+      "asymmetric_card_play",
+      "negative_point_avoidance"
+    ],
+    "primary_experience_family": "Taktisches Stichvermeidungsspiel",
+    "secondary_experience_families": [
+      "Variables Kartenspiel mit wechselnden Regeln",
+      "Asymmetrisches Handmanagement",
+      "Interaktives Risikomanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Rebel Princess ist ein interaktives Stichvermeidungsspiel, in dem negative Prinzenkarten möglichst in fremde Stiche gelenkt werden. Man verwaltet hohe und gefährliche Karten, verfolgt den Kartenlauf, erkennt Fehlfarben und entscheidet, wann die einmalige Prinzessinnenfähigkeit den grössten Nutzen bringt. Wechselnde Gesetze verändern jede Runde die vertraute Stichlogik und machen taktische Anpassung wichtiger als starre Langzeitplanung. Die zufällige Handverteilung schafft ungleiche Ausgangslagen, doch Timing, Kartenlesen und Risikomanagement vermitteln meist deutliche Kontrolle. Kommunikation ist nicht erforderlich; Aufmerksamkeit für fremde Züge dagegen schon. Das Spiel wirkt konzentriert, verspielt und gelegentlich schadenfroh, mit kurzen Spannungsspitzen bei gefährlichen Stichen. Es passt besonders zu Spielern, die klassische Stichspiele mögen, aber asymmetrische Fähigkeiten, variable Regeln und mehr überraschende Wendungen suchen.",
+    "preference_match_signals": [
+      "mag taktische Stichspiele",
+      "mag hohe indirekte Spielerinteraktion",
+      "mag Kartenlesen und Informationsverfolgung",
+      "mag wechselnde Rundenregeln",
+      "mag asymmetrische Einmalfähigkeiten",
+      "mag geringe Downtime",
+      "mag spielerische Schadenfreude"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine zufällige Handverteilung",
+      "mag kein gezieltes Zuschieben von Minuspunkten",
+      "bevorzugt unveränderte klassische Stichregeln",
+      "sucht langfristige strategische Planung",
+      "sucht starke thematische Immersion",
+      "mag keine Regelausnahmen"
+    ],
+    "comparison_keywords": [
+      "trick_avoidance",
+      "trick_taking",
+      "high_interaction",
+      "tactical",
+      "reactive",
+      "variable_rules",
+      "asymmetric_powers",
+      "hand_management",
+      "card_tracking",
+      "take_that",
+      "low_downtime",
+      "negative_points"
+    ],
+    "embedding_text": "Rebel Princess ist ein taktisches Stichvermeidungsspiel über rebellische Märchenprinzessinnen, die unerwünschte Prinzen aus ihren Stichen fernhalten. Die zentrale Aktivität besteht darin, Karten unter Bedienpflicht auszuspielen, gefährliche hohe Karten und Prinzen möglichst bei anderen zu entsorgen und selbst negative Stiche zu vermeiden. Entscheidungen drehen sich um Handmanagement, Kartenmerken, Wahrscheinlichkeiten, Fehlfarben, Stichkontrolle und das Timing einer einmalig nutzbaren Prinzessinnenfähigkeit. Jede Runde gilt ein wechselndes Gesetz, das die normale Stichlogik verändert und vertraute Bewertungen von Karten neu ordnet. Dadurch ist das Spiel stärker reaktiv und variabel als ein klassisches, statisches Stichvermeidungssystem. Die Interaktion ist hoch: Jede Karte beeinflusst die Optionen der folgenden Personen, und negative Karten werden bewusst weitergereicht. Kommunikation ist strategisch kaum nötig, doch fremde Züge müssen aufmerksam beobachtet werden. Zufällige Hände und verdeckte Informationen erzeugen Unsicherheit; geschicktes Spiel bietet dennoch spürbare Kontrolle. Das Spielgefühl ist konzentriert, zügig, verspielt und gelegentlich schadenfroh, mit Spannung, Erleichterung und überraschenden Wendungen. Das Märchenthema unterstützt Wertung, Fähigkeiten und Humor, bleibt aber leichter Rahmen statt tiefer Erzählung. Reibung entsteht durch ungleich schwierige Hände, Sonderregeln, teure Einzelfehler und begrenztes Take-that. Besonders passend ist es für Spieler, die Stichspiele, taktische Anpassung, Kartenlesen, asymmetrische Fähigkeiten und geringe Downtime mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Kingmaking und Bash-the-Leader hängt deutlich von Gruppengrösse, Sitzordnung und konkreter Rundenregel ab.",
+      "Humor und wahrgenommene Konfrontation variieren mit der Bereitschaft der Gruppe zu Sticheleien und Schadenfreude."
+    ]
+  }
+}

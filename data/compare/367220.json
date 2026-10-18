@@ -1,0 +1,119 @@
+{
+  "id": 367220,
+  "name": "Sea Salt & Paper",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 45,
+  "complexity": 1.49,
+  "rating": 7.51,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag Set Collection und Handmanagement",
+    "mag kalkuliertes Push-your-Luck",
+    "mag kurze Züge und geringe Downtime",
+    "mag indirekte Spielerinteraktion",
+    "mag das Lesen unvollständiger Informationen",
+    "mag selbstbestimmtes Endspiel-Timing"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen spürbaren Kartenzufall",
+    "möchte vollständige Planbarkeit",
+    "mag kein zufälliges Stehlen",
+    "sucht langfristigen Engine-Aufbau",
+    "sucht starke thematische Immersion",
+    "mag keine riskanten Schlussansagen"
+  ],
+  "comparison_keywords": [
+    "set_collection",
+    "hand_management",
+    "push_your_luck",
+    "hidden_information",
+    "tactical",
+    "shared_market",
+    "timing",
+    "indirect_interaction",
+    "race",
+    "low_downtime",
+    "card_draw",
+    "risk_assessment"
+  ],
+  "short_profile": {
+    "elevator_description": "Man sammelt Karten aus einem offenen und einem verdeckten Nachziehbereich, bildet punkteträchtige Sets und nutzt Paare für kleine Sonderaktionen. Der besondere Reiz liegt darin, den richtigen Moment für das Rundenende zu wählen: Wer mindestens sieben Punkte erreicht, kann sicher werten oder darauf wetten, allein vorne zu liegen. Das Spiel fühlt sich kompakt, taktisch und zunehmend angespannt an.",
+    "core_hook": "Beim Auslösen des Rundenendes entscheidet man zwischen sicherer Wertung und einer riskanten Ansage, deren Erfolg davon abhängt, ob die eigene verdeckte Auslage tatsächlich besser ist als alle anderen.",
+    "player_mindset": "Welche offen sichtbare Karte verbessert meine Hand, was sammeln die anderen vermutlich, und bin ich schon weit genug vorne, um die Runde sicher oder riskant zu beenden?"
+  },
+  "compact_summary": "Sea Salt & Paper ist ein kompaktes Set-Sammel- und Handmanagementspiel. Man wählt zwischen sicheren Karten aus offenen Ablagestapeln und einer verdeckten Auswahl, bildet Wertungskombinationen und spielt Paare für kleine Aktionen aus. Die Interaktion entsteht durch Konkurrenz um offene Karten, sichtbare Hinweise, gelegentliches Stehlen und vor allem das selbst ausgelöste Rundenende. Ab einer Punkteschwelle entscheidet man zwischen sicherer Wertung und einer riskanten Ansage, die nur bei alleiniger Führung voll belohnt wird. Dadurch steigt die Spannung gegen Rundenende deutlich. Kartenglück ist spürbar, wird aber durch Auswahlmöglichkeiten, flexible Sets und Timing-Entscheidungen begrenzt. Das Spiel passt besonders zu Spielern, die kurze taktische Züge, unvollständige Information und kalkuliertes Risiko mögen, ohne dauerhafte direkte Konfrontation zu suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit schnellen, aber nicht trivialen Entscheidungen mögen",
+      "gerne Sets sammeln und ihre Ziele an ein wechselndes Kartenangebot anpassen",
+      "Freude an Push-your-Luck-Entscheidungen mit unvollständiger Information haben",
+      "gegnerische Auslagen und Kartennahmen aufmerksam beobachten",
+      "indirekte Konkurrenz und kleine taktische Eingriffe direkter Zerstörung vorziehen",
+      "ein flüssiges Spiel mit kurzen Zügen und klarer Spannungskurve suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ohne Kartenglück und verdeckte Information spielen möchten",
+      "langfristige strategische Entwicklung oder umfangreichen Engine-Aufbau erwarten",
+      "das zufällige Stehlen einer wichtigen Handkarte stark frustrierend finden",
+      "ein stark erzählerisches oder tief in Rollen verankertes Thema suchen",
+      "bei Schlusswertungen keine riskanten Einschätzungen gegnerischer Hände treffen möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Spürbarer Einfluss der Kartenreihenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Verdecktes Ziehen kann genau passende Karten liefern oder nur unbrauchbare Optionen bieten, wodurch ähnlich gute Entscheidungen kurzfristig unterschiedlich belohnt werden."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Schlussansagen beruhen auf unvollständiger Information",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die zentrale Risikowertung verlangt eine Einschätzung verdeckter Hände; wer vollständige Berechenbarkeit bevorzugt, kann einen Fehlschlag als schwer kontrollierbar empfinden."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Zufälliges Stehlen einzelner Handkarten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Eine gestohlene Schlüsselkarte kann ein geplantes Set aufbrechen, obwohl der Angreifer die konkrete Karte nicht gezielt auswählen kann."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Kern aus Ziehen, Sammeln und Werten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer starke Entwicklung, viele neue Effekte oder langfristigen Engine-Aufbau erwartet, könnte die bewusst schlanke Rundenschleife nach vielen Partien als gleichförmig erleben."
+    }
+  ]
+}

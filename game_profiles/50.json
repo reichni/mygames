@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Lost Cities: Das Duell",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man spielt farbige Expeditionskarten in aufsteigender Reihenfolge aus und entscheidet dabei, welche Expeditionen man überhaupt beginnt. Jede begonnene Reihe muss zunächst ihre Grundkosten einspielen; Investitionskarten erhöhen sowohl mögliche Gewinne als auch Verluste. Das Duell fühlt sich ruhig und übersichtlich an, erzeugt aber durch Handmanagement, offene Ablagen und das nahende Ende beständigen Druck.",
+    "core_hook": "Jede begonnene Expedition startet im Minus, sodass frühe Investitionen und das Zurückhalten passender Karten zu einem präzisen Duell aus Hoffnung, Risiko und Timing werden.",
+    "player_mindset": "Welche Expedition lohnt den Einstieg, welche Karte darf ich jetzt spielen oder abwerfen, und welche Information oder Vorlage gebe ich meinem Gegenüber damit?",
+    "one_paragraph_summary": "Lost Cities ist ein fokussiertes Karten-Duell über selektives Engagement: Nicht jede Farbe sollte begonnen werden, denn jede Expedition muss eine feste Hürde überwinden, bevor sie Punkte bringt. Die aufsteigende Auslage zwingt zu unumkehrbaren Timing-Entscheidungen, während Investitionskarten Ergebnisse vervielfachen und damit den Einsatz erhöhen. Zufälliges Kartenziehen beeinflusst die Möglichkeiten deutlich, doch gutes Handmanagement, das Lesen der gegnerischen Reihen und vorsichtiger Umgang mit den offenen Ablagen schaffen viel Kontrolle. Die Spannung steigt, wenn der Nachziehstapel schrumpft und beide Seiten zwischen weiterem Hoffen, sicherem Ausspielen und dem Beschleunigen oder Verzögern des Endes abwägen."
+  },
+  "core_experience": {
+    "what_you_do": "In jedem Zug spielt man genau eine Karte in eine eigene farbige Expeditionsreihe oder wirft sie offen auf den entsprechenden Ablagestapel. Anschließend zieht man vom verdeckten Stapel oder von einer offenen Ablage nach. Zahlen müssen innerhalb jeder Expedition aufsteigend gespielt werden; Investitionskarten dürfen nur vor Zahlen liegen und vervielfachen das spätere Ergebnis. Dadurch wählt man fortlaufend zwischen dem Aufbau weniger tragfähiger Reihen, dem Zurückhalten flexibler Karten und dem riskanten Entsorgen von Karten, die der Gegenseite helfen könnten.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Unbequeme Handentscheidungen",
+        "explanation": "Die Hand füllt sich mit Karten, die man noch nicht spielen möchte, aber auch nicht gefahrlos abwerfen kann. Jede Entscheidung verändert die späteren Möglichkeiten dauerhaft."
+      },
+      {
+        "type": "risk_management",
+        "label": "Selektives Eingehen von Risiken",
+        "explanation": "Eine Expedition beginnt mit einem Punktemalus und Investitionen vervielfachen Gewinn wie Verlust. Der Kern liegt darin, nur dort Verpflichtungen einzugehen, wo die eigene Hand und die verbleibende Zeit genügend Aussicht bieten."
+      },
+      {
+        "type": "timing",
+        "label": "Timing unter Endspieldruck",
+        "explanation": "Niedrige Karten sind früh wertvoll, können aber den Handfluss blockieren; hohe Karten sichern Fortschritt, schließen jedoch Zwischenwerte aus. Zugleich lässt sich das Partieende durch die Wahl der Nachziehquelle beeinflussen."
+      },
+      {
+        "type": "information_management",
+        "label": "Lesen offener und verdeckter Signale",
+        "explanation": "Aus gegnerischen Auslagen, aufgenommenen Ablagekarten und vermiedenen Farben leitet man ab, welche Karten begehrt oder entbehrlich sind. Diese Informationen bestimmen, was man sicher abwerfen kann."
+      }
+    ],
+    "distinctive_traits": [
+      "Jede begonnene Farbreihe ist zunächst eine Belastung und wird erst oberhalb einer festen Wertschwelle profitabel.",
+      "Investitionskarten müssen vor den Zahlen gespielt werden und verstärken dadurch eine Verpflichtung, bevor ihr tatsächlicher Ertrag feststeht.",
+      "Die offenen farbigen Ablagestapel sind zugleich Entsorgungsort, Informationsquelle und potenzielles Geschenk an die Gegenseite.",
+      "Die strikt aufsteigende Reihenfolge macht jedes Ausspielen unumkehrbar und verleiht selbst kleinen Zahlenkarten strategischen Zeitwert.",
+      "Das Ende wird nicht durch eine feste Rundenzahl, sondern durch das Leeren des gemeinsamen Nachziehstapels ausgelöst, dessen Tempo beide Seiten mitsteuern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Man greift gegnerische Reihen nicht direkt an, beeinflusst sich aber über den gemeinsamen Nachziehstapel, die offenen Ablagen und den Informationswert jedes Zuges. Besonders wichtig ist, keine benötigte Karte als kostenlose Vorlage abzuwerfen.",
+    "tension": "Spannung entsteht aus begonnenen, noch unprofitablen Expeditionen, fehlenden Anschlusskarten und dem schrumpfenden Nachziehstapel. Investitionen erhöhen den Druck, weil sie sowohl Erfolg als auch Scheitern vervielfachen.",
+    "confrontation": "Die Gegnerschaft bleibt indirekt: Man verweigert Karten, liest Absichten und beeinflusst das Endtempo, zerstört aber keine gegnerischen Auslagen und stiehlt keine bereits gespielten Karten.",
+    "planning_vs_reacting": "Eine grobe Auswahl vielversprechender Farben und das frühe Platzieren von Investitionen verlangen Planung. Neue Karten, gegnerische Ablagen und das wechselnde Endtempo erzwingen jedoch häufig taktische Neubewertungen.",
+    "uncertainty_and_luck": "Der verdeckte Nachzug kann eine Expedition retten oder eine Hand mit unpassenden Karten belasten. Weil offene Ablagen wählbar sind und man selbst entscheidet, welche Reihen begonnen werden, lässt sich der Zufall verwalten, aber nicht neutralisieren.",
+    "communication": "Verbale Kommunikation ist spielerisch nahezu bedeutungslos. Die relevante Verständigung erfolgt über ausgespielte Karten, aufgenommene Ablagen und das bewusste Zurückhalten bestimmter Farben.",
+    "downtime_and_parallel_play": "Die Züge bestehen aus wenigen Schritten und folgen schnell aufeinander. Vorausplanung ist nur begrenzt parallel möglich, weil der gegnerische Zug die verfügbaren Ablagekarten und die Einschätzung des Endzeitpunkts verändern kann; die Wartezeit bleibt dennoch sehr gering.",
+    "humor": "Das System zielt auf Spannung und Abwägung, nicht auf Komik. Gelegentliche Schadenfreude über eine misslungene Investition ist gruppenabhängig und kein tragender Bestandteil.",
+    "emotional_intensity": "Die ruhige Präsentation verdeckt ein nervöses Risikogefühl: Fehlende Karten, riskante Multiplikatoren und knappe Enden erzeugen Hoffnung, Bedauern und Erleichterung, ohne dramatische direkte Angriffe.",
+    "theme": "Das Expeditionsmotiv stützt die Idee, zunächst Kosten zu tragen und durch Investitionen höhere Risiken einzugehen. Die konkrete Tätigkeit bleibt jedoch weitgehend abstraktes Ordnen und Bewerten von Zahlenkarten.",
+    "player_agency": "Die Wahl der begonnenen Expeditionen, der Ausspielreihenfolge, der Ablagen und der Nachziehquelle prägt das Ergebnis deutlich. Ungünstige Kartenverteilungen können den Handlungsspielraum trotzdem spürbar einschränken.",
+    "mistakes_and_recovery": "Zu früh ausgespielte hohe Werte, unprofitable Expeditionen oder hilfreiche Abwürfe sind nicht rückgängig zu machen. Eine einzelne schlechte Reihe kann durch starke andere Reihen oder gegnerisches Pech ausgeglichen werden, doch wiederholte Timingfehler wirken hart."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "information_exchange",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die eigenen Expeditionsreihen sind getrennt, doch beide Seiten konkurrieren um Karten aus einem gemeinsamen System. Offene Ablagen schaffen ein subtiles Geben und Nehmen: Eine entsorgte Karte kann dem Gegenüber sofort helfen, während das Aufnehmen einer Karte Interessen offenlegt. Hinzu kommt ein Rennen gegen den gemeinsamen Stapel, dessen Leeren eine Seite beschleunigen und die andere durch Nachziehen aus Ablagen verzögern kann.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "tempo_management",
+      "information_management",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind formal klein, aber eng miteinander verknüpft. Man bewertet, welche Farben genügend Potenzial besitzen, wann eine niedrige Karte lange genug zurückgehalten wurde, ob eine Investition noch vertretbar ist und welche Karte sich entsorgen lässt, ohne die Gegenseite zu stärken. Gleichzeitig muss man abschätzen, wie viele Züge noch bleiben.",
+    "interesting_dilemmas": "Eine niedrige Karte früh auszuspielen hält spätere Werte offen, bindet einen aber an eine womöglich schlechte Expedition. Eine hohe Karte schafft Platz und Punkte, macht jedoch alle übersprungenen Werte unspielbar. Das Abwerfen einer aktuell nutzlosen Karte verbessert die eigene Hand, kann aber genau die Lücke in der gegnerischen Reihe schließen. Auch der Nachzug ist ambivalent: Der verdeckte Stapel bietet neue Chancen und verkürzt die Partie, eine offene Ablage liefert Gewissheit, verrät aber Interesse und kann das Ende hinauszögern.",
+    "mistake_impact": "high",
+    "mistake_description": "Ausgespielte Karten können nicht zurückgenommen oder nachträglich unterboten werden. Besonders teuer sind unnötig begonnene Expeditionen, überzogene Investitionen und Abwürfe, die der Gegenseite unmittelbar hohe Erträge ermöglichen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Man kennt die eigene Hand, die gespielten Reihen und die obersten Karten der Ablagestapel, aber weder die gegnerische Hand noch die Reihenfolge des Nachziehstapels. Dadurch bleibt unklar, ob fehlende Zwischenwerte noch rechtzeitig erscheinen und welche Karten die Gegenseite bewusst zurückhält.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Finanzierung und Durchführung archäologischer Expeditionen zu entlegenen Orten",
+    "integration_level": "supported",
+    "description": "Der anfängliche Punktemalus vermittelt Expeditionskosten, während Investitionskarten das finanzielle Risiko und den möglichen Ertrag erhöhen. Das passt nachvollziehbar zum Thema. Das eigentliche Spielgeschehen besteht jedoch primär aus abstraktem Handmanagement und aufsteigenden Zahlenreihen; konkrete Entdeckungen oder Reiseereignisse werden nicht simuliert.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "contemplative",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man beobachtet, welche Expeditionen die Gegenseite beginnt, welche Ablage sie aufnimmt und ob sie den Nachziehstapel beschleunigt. Daraus aktualisiert man die Einschätzung, welche Karten sicher abgeworfen werden können und wie dringend die eigene Hand ausgespielt werden muss.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "regret",
+      "hope",
+      "satisfaction"
+    ],
+    "secondary": [
+      "relief",
+      "frustration",
+      "cleverness",
+      "uncertainty",
+      "rivalry",
+      "schadenfreude"
+    ],
+    "description": "Das Spiel erzeugt vor allem leise, anhaltende Spannung. Eine passende Karte im richtigen Moment bringt Erleichterung, während eine zu früh geschlossene Zahlenlücke oder eine gescheiterte Investition deutliches Bedauern auslösen kann. Befriedigung entsteht aus einer sauber aufgebauten Reihe und aus Abwürfen, die der Gegenseite keinen Nutzen bieten."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens beiläufig, etwa wenn eine ambitioniert multiplizierte Expedition tief im Minus endet oder eine lange erwartete Karte unmittelbar nach dem Partieende sichtbar würde. Das Spiel selbst ist eher nüchtern als komisch.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "positional_pressure",
+      "economic_pressure",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt ist indirekt und kontrolliert. Man hält nützliche Karten zurück, vermeidet hilfreiche Abwürfe, nutzt gegnerische Ablagen und manipuliert das Tempo bis zum Ende. Bereits aufgebaute Expeditionen bleiben unangreifbar.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Rhythmus ist klar und wiederholbar: eine Karte spielen oder abwerfen, dann eine Karte ziehen. Diese Einfachheit hält die Partie flüssig, während die Bedeutung der Entscheidungen mit voller werdenden Reihen und schrumpfendem Stapel zunimmt.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Die Züge sind kurz, und der gegnerische Zug liefert relevante Informationen. Längere Pausen entstehen hauptsächlich dann, wenn jemand Wahrscheinlichkeiten, Ablagerisiken und mehrere Handoptionen gründlich gegeneinander abwägt.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, doch gutes Spiel verlangt Erfahrung mit Kartenverteilung, Handtempo, sicheren Abwürfen und der Frage, wann eine Expedition trotz verlockender Karten nicht begonnen werden sollte.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sondiert man die Hand, hält niedrige Werte zurück und entscheidet vorsichtig, welche Farben eine Verpflichtung rechtfertigen. Investitionen sind besonders verlockend, obwohl die spätere Kartenlage noch unsicher ist.",
+    "midgame": "Die gewählten Expeditionen werden sichtbar, Handkarten stauen sich und die offenen Ablagen gewinnen an Bedeutung. Nun wechseln sich planvoller Reihenaufbau und taktische Reaktionen auf gegnerische Signale ab.",
+    "endgame": "Mit dem schrumpfenden Stapel wird jeder Zug zur Tempoentscheidung. Man versucht, verbliebene Werte rechtzeitig auszuspielen, unvollständige Reihen zu retten und das Ende dann herbeizuführen oder hinauszuzögern, wenn es der vermutete Punktestand verlangt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Das Material und die Regeln bleiben konstant, doch Kartenreihenfolge, Handverteilung und die Entscheidungen beider Seiten erzeugen wechselnde Risikoprofile. Die grundlegende Strategie ist stabil, während konkrete Expeditionen, Ablagekonflikte und Endtempo von Partie zu Partie variieren. Wiederholtes Spiel vertieft besonders das Lesen der Gegenseite und das Gefühl für Wahrscheinlichkeiten."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Spürbare Abhängigkeit vom Kartennachzug",
+      "why_it_may_bother_some_players": "Eine sorgfältig begonnene Expedition kann unprofitabel bleiben, wenn benötigte Werte nicht erscheinen, während die Gegenseite passende Folgen zieht. Über mehrere Partien relativiert sich dies eher als innerhalb einer einzelnen Runde.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Unumkehrbare Ausspiel- und Investitionsentscheidungen",
+      "why_it_may_bother_some_players": "Eine zu hohe Karte schließt niedrigere Werte dauerhaft aus, und eine unnötig begonnene oder vervielfachte Expedition kann bis zur Wertung belastend bleiben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstrakte Umsetzung des Expeditionsthemas",
+      "why_it_may_bother_some_players": "Wer erzählerische Entdeckungen oder ein starkes Rollenempfinden erwartet, findet hauptsächlich ein mathematisches Karten- und Timingduell.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Zwischenstand ist nicht immer intuitiv erfassbar",
+      "why_it_may_bother_some_players": "Grundkosten, Multiplikatoren und mögliche Boni machen es während der Partie aufwendiger, den exakten Vorsprung beider Seiten ohne Nachrechnen einzuschätzen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "knappe Duelle mit indirekter, aber ständig relevanter Interaktion mögen",
+      "gerne Hände verwalten und den richtigen Zeitpunkt zum Ausspielen suchen",
+      "Risiko lieber durch selektive Verpflichtungen und Wahrscheinlichkeiten steuern als durch Würfelwürfe",
+      "Freude an einfachen Regeln mit langfristig lernbaren Feinheiten haben",
+      "gegnerische Signale und offene Ablagen aufmerksam beobachten",
+      "kurze, flüssige Züge und eine stetig anziehende Endspielspannung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst vollständige Planbarkeit und nur geringen Einfluss des Kartennachzugs wünschen",
+      "direkte Angriffe, Verhandlungen oder starke soziale Interaktion als Kern eines Duells erwarten",
+      "unumkehrbare Timingfehler und negative Wertungen frustrierend finden",
+      "ein stark erzählerisches oder immersives Expeditionserlebnis suchen",
+      "vor allem komplexe Komboketten oder stark unterschiedliche strategische Rollen bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "strategic",
+      "controlled",
+      "reactive",
+      "methodical",
+      "race_like",
+      "high_agency",
+      "low_downtime",
+      "serious",
+      "abstract"
+    ],
+    "similar_experience_tags": [
+      "tactical_card_duel",
+      "risk_management_duel",
+      "hand_management_race",
+      "indirect_interaction_game",
+      "timing_focused_set_building"
+    ],
+    "primary_experience_family": "Taktisches Handmanagement-Duell mit Risikosteuerung",
+    "secondary_experience_families": [
+      "Indirektes Kartenspiel mit gemeinsamem Ablagemarkt",
+      "Tempo- und Wahrscheinlichkeitsduell",
+      "Aufsteigendes Reihenbildungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Lost Cities: Das Duell ist ein fokussiertes Karten-Duell, in dem farbige Expeditionen als aufsteigende Zahlenreihen aufgebaut werden. Jede begonnene Reihe startet wegen ihrer Grundkosten im Minus; vorgeschaltete Investitionskarten vervielfachen Gewinn und Verlust. Der Kernreiz liegt im Handmanagement: niedrige Karten lange genug halten, hohe Werte nicht zu früh spielen und unbrauchbare Karten abwerfen, ohne sie der Gegenseite zu schenken. Die Interaktion ist indirekt, aber relevant, weil offene Ablagen, gegnerische Signale und das Tempo des gemeinsamen Nachziehstapels ständig beobachtet werden. Zufälliger Nachzug beeinflusst einzelne Expeditionen deutlich, wird jedoch durch selektives Engagement und flexible Planung abgefedert. Das Spiel wirkt ruhig, analytisch und zunehmend angespannt. Es passt besonders zu Spielern, die einfache Regeln, irreversible Timingentscheidungen, kalkuliertes Risiko und kurze Züge mögen.",
+    "preference_match_signals": [
+      "mag taktisches Handmanagement",
+      "mag kalkuliertes Risiko",
+      "mag indirekte Spielerinteraktion",
+      "mag kurze und flüssige Züge",
+      "mag das Lesen gegnerischer Signale",
+      "mag einfache Regeln mit strategischer Tiefe",
+      "mag eskalierende Endspielspannung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Kartenziehzufall",
+      "mag keine unumkehrbaren Timingfehler",
+      "sucht direkte Konfrontation",
+      "sucht starke soziale Kommunikation",
+      "sucht immersive Geschichten",
+      "möchte den Zwischenstand jederzeit exakt überblicken"
+    ],
+    "comparison_keywords": [
+      "card_duel",
+      "hand_management",
+      "risk_management",
+      "ascending_sequences",
+      "indirect_interaction",
+      "shared_discard_piles",
+      "timing",
+      "tempo_control",
+      "push_or_delay_ending",
+      "investment_multipliers",
+      "low_downtime",
+      "tactical_adaptation"
+    ],
+    "embedding_text": "Lost Cities: Das Duell ist ein konzentriertes Handmanagement- und Risikospiel, in dem beide Seiten farbige Expeditionen als strikt aufsteigende Zahlenreihen auslegen. Jede begonnene Expedition trägt zunächst feste Kosten und muss genügend Kartenwerte sammeln, um profitabel zu werden. Investitionskarten werden vor den Zahlen gespielt und vervielfachen sowohl positive als auch negative Ergebnisse. Die zentralen Entscheidungen betreffen daher selektives Engagement, Ausspielreihenfolge und Timing: Niedrige Werte halten spätere Optionen offen, blockieren aber die Hand; hohe Werte schaffen Fortschritt, schließen jedoch übersprungene Karten dauerhaft aus. Die Interaktion ist indirekt und dennoch kontinuierlich. Karten werden auf offene farbige Ablagen geworfen, von denen die Gegenseite ziehen kann, sodass jeder Abwurf Information und möglicherweise eine wertvolle Vorlage liefert. Beide beeinflussen außerdem das Ende über den gemeinsamen Nachziehstapel. Verdeckter Kartennachzug erzeugt relevante Unsicherheit und kann einzelne Reihen stark begünstigen oder enttäuschen, doch die Wahl weniger Expeditionen, offene Nachziehoptionen und flexible Anpassung vermitteln beträchtliche Kontrolle. Das Spielgefühl ist ruhig, analytisch, kompetitiv und zunehmend angespannt; Kommunikation spielt kaum eine Rolle, Beobachtung dagegen viel. Das Expeditionsthema erklärt Kosten und Investitionen, bleibt aber gegenüber dem abstrakten Zahlenpuzzle zurückhaltend. Typische Reibungspunkte sind unumkehrbare Fehler, negative Wertungen und spürbares Kartenglück. Besonders passend ist das Spiel für Menschen, die kurze Züge, kalkuliertes Risiko, subtile Gegenspielerbeobachtung und einfache Regeln mit lernbarer Tiefe mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Project L",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man nimmt Puzzleplättchen, setzt unterschiedlich geformte Teile in deren Vertiefungen ein und erhält für abgeschlossene Aufgaben neue Teile sowie Siegpunkte. Der Reiz liegt darin, mit wenigen Aktionen eine wachsende Sammlung immer leistungsfähigerer Puzzleteile aufzubauen und mehrere Aufgaben durch eine effiziente Meisteraktion voranzutreiben. Das Spielgefühl ist ruhig, klar und befriedigend, aber überwiegend auf den eigenen Spielbereich konzentriert.",
+    "core_hook": "Jedes gelöste Puzzle erweitert den eigenen Vorrat an Polyomino-Teilen, sodass räumliches Puzzeln zugleich als kompakter Engine-Aufbau funktioniert.",
+    "player_mindset": "Welche Puzzlekombination lässt sich mit meinem aktuellen Teilevorrat am effizientesten lösen, und wie verteile ich meine Teile so, dass eine Meisteraktion möglichst viele Aufgaben gleichzeitig voranbringt?",
+    "one_paragraph_summary": "Project L verbindet leicht zugängliches Polyomino-Puzzeln mit einem schlanken Aufbaukreislauf: Aufgaben auswählen, passende Teile einsetzen, fertige Aufgaben werten und dadurch neue Teile gewinnen. Die wichtigsten Entscheidungen betreffen Aktionsökonomie, räumliche Passform und das Timing paralleler Puzzleprojekte. Konkurrenz entsteht vor allem über die gemeinsame Auslage und das Rennen um attraktive Aufgaben; direkte Eingriffe in fremde Spielbereiche fehlen. Dadurch wirkt eine Partie kontrolliert, zügig und haptisch befriedigend, kann für Spieler mit starkem Interaktionswunsch aber zu solitär erscheinen."
+  },
+  "core_experience": {
+    "what_you_do": "Man verwaltet einen persönlichen Vorrat geometrischer Teile und bearbeitet mehrere Puzzleplättchen gleichzeitig. In einem Zug werden Aktionen genutzt, um neue Aufgaben zu nehmen, ein Teil aufzuwerten, ein Teil in ein Puzzle einzusetzen oder über die Meisteraktion je ein Teil auf mehrere eigene Puzzles zu verteilen. Vollständig gefüllte Aufgaben liefern Punkte und meist ein zusätzliches Teil, wodurch spätere Aufgaben schneller oder flexibler lösbar werden.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Kompaktes räumliches Puzzeln",
+        "explanation": "Die Vertiefungen müssen mit dem vorhandenen Formenvorrat möglichst lückenlos und ohne unnötigen Aufwand gefüllt werden. Die Aufgaben bleiben überschaubar, erzeugen aber regelmäßig kleine Aha-Momente."
+      },
+      {
+        "type": "engine_building",
+        "label": "Wachsender Teilevorrat",
+        "explanation": "Gelöste Aufgaben liefern neue Formen, die den eigenen Handlungsspielraum erweitern. Der Fortschritt ist unmittelbar sichtbar und macht aus anfänglich einfachen Möglichkeiten eine flexible Puzzlemaschine."
+      },
+      {
+        "type": "optimization",
+        "label": "Effiziente Aktionsketten",
+        "explanation": "Besonders wertvoll ist es, mehrere Puzzleplättchen so vorzubereiten, dass eine Meisteraktion sie gleichzeitig voranbringt und anschließend mehrere Belohnungen freisetzt."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Formen passend einplanen",
+        "explanation": "Man wägt nicht nur ab, ob ein Teil geometrisch passt, sondern auch, ob sein Einsatz andere Formen für lukrativere Aufgaben freihält."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Einsetzen physischer Polyomino-Teile ist nicht nur eine Wertungsaufgabe, sondern treibt durch neue Teile unmittelbar den eigenen Aufbau voran.",
+      "Die Meisteraktion belohnt das gleichzeitige Bearbeiten mehrerer Puzzles und macht deren Vorbereitung zum zentralen Effizienzproblem.",
+      "Der eigene Teilevorrat wird nicht verbraucht, sondern ist nach Abschluss eines Puzzles wieder verfügbar; Wachstum bedeutet daher dauerhaft größere Flexibilität.",
+      "Die Interaktion bleibt auf Auswahlkonkurrenz und Endspieltempo beschränkt, wodurch das räumliche Optimieren kaum von direkten Störungen unterbrochen wird.",
+      "Der Fortschritt ist visuell und haptisch leicht erfassbar: Größere und vielfältigere Formen übersetzen den Engine-Aufbau unmittelbar in neue Lösungsmöglichkeiten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 7,
+    "tactical_adaptation": 5,
+    "uncertainty": 3,
+    "luck_influence": 2,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 3,
+    "parallel_play": 7,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere beeinflussen vor allem, welche offenen Puzzleplättchen verfügbar bleiben und wann das Ende näher rückt. Da niemand fremde Teile oder laufende Puzzles manipuliert, ist die Interaktion deutlich indirekter als das eigene Optimieren.",
+    "tension": "Druck entsteht durch knappe Aktionen, konkurrierende Auslagen und die Frage, ob vorbereitete Puzzles rechtzeitig abgeschlossen werden. Die Spannung bleibt meist sachlich und steigt vor allem gegen Ende, statt emotional stark auszuschlagen.",
+    "confrontation": "Es gibt weder Angriffe noch Zerstörung oder Diebstahl. Das Wegnehmen eines begehrten Puzzles kann Pläne leicht stören, fühlt sich aber eher wie normale Auswahlkonkurrenz als wie ein persönlicher Angriff an.",
+    "planning_vs_reacting": "Man plant mehrere Züge voraus, indem man passende Aufgaben kombiniert, Teile aufwertet und Meisteraktionen vorbereitet. Änderungen der Auslage verlangen gelegentliche Anpassung, doch der eigene Aufbau bleibt weitgehend stabil und kontrollierbar.",
+    "uncertainty_and_luck": "Unsicherheit kommt hauptsächlich durch die Entscheidungen anderer und das Nachfüllen der offenen Puzzleauslage zustande. Zufall bestimmt die verfügbaren Optionen, entscheidet aber selten unmittelbar über Erfolg oder Misserfolg, weil meist mehrere brauchbare Aufgaben offenliegen.",
+    "communication": "Verbaler Austausch ist für das System praktisch bedeutungslos. Gespräche können die ruhige Atmosphäre begleiten, verändern aber weder Informationen noch Entscheidungen wesentlich.",
+    "downtime_and_parallel_play": "Fremde Züge sind meist kurz, und der eigene nächstmögliche Zug lässt sich häufig parallel vorbereiten. Nur wenn ein relevantes Puzzle aus der Auslage genommen wird, muss man die Planung neu bewerten.",
+    "humor": "Das System erzeugt kaum Komik. Gelegentliches Lachen entsteht eher aus persönlichen Reaktionen auf eine übersehene Passform oder eine knapp weggeschnappte Aufgabe.",
+    "emotional_intensity": "Typisch sind ruhige Zufriedenheit über sauber passende Formen und gelungene Effizienzketten. Frustration und Triumph bleiben meist mild, weil direkte Angriffe und große Zufallsschwankungen fehlen.",
+    "theme": "Das Spiel präsentiert abstrakte Puzzleaufgaben ohne ausgeprägte erzählerische Rolle. Die Mechanismen sind visuell stimmig, aber das Thema dient im Wesentlichen als funktionale Rahmung.",
+    "player_agency": "Die meisten Ergebnisse lassen sich klar auf eigene Auswahl, Teileentwicklung und Aktionsplanung zurückführen. Die begrenzte Fremdeinwirkung verstärkt das Gefühl, die eigene Leistung selbst zu steuern.",
+    "mistakes_and_recovery": "Ineffiziente Aufwertungen, schlecht kombinierte Aufgaben oder schwache Meisteraktionen kosten Tempo, zerstören den Aufbau aber selten vollständig. Aufholen ist möglich, wird jedoch schwieriger, wenn ein effizienterer Gegner bereits regelmäßig mehrere Puzzles in kurzen Abständen abschließt."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Puzzleauslage ist der wichtigste Berührungspunkt. Man beobachtet, welche Aufgaben andere vermutlich nehmen und wie schnell sie den Vorrat abbauen, kann ihre persönliche Puzzleauslage jedoch nicht blockieren oder beschädigen. Die Konkurrenz ist relevant genug, um die Auswahl zu beeinflussen, bleibt aber gegenüber dem eigenen räumlichen und ökonomischen Puzzle deutlich nachgeordnet.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Man entscheidet, welche Aufgaben zum aktuellen Formenvorrat passen, wann ein neues Teil wichtiger ist als Punkte, welche Form aufgewertet werden sollte und wie mehrere laufende Puzzles für eine effiziente Meisteraktion vorbereitet werden. Räumliche Passform und Aktionsökonomie sind eng gekoppelt: Eine geometrisch mögliche Lösung ist nicht automatisch die wirtschaftlich beste.",
+    "interesting_dilemmas": "Lukrative Puzzles verlangen oft mehr Vorleistung, liefern aber wertvollere Punkte oder Teile. Gleichzeitig muss man abwägen, ob man ein begehrtes Plättchen früh nimmt, eine Form verbessert oder zunächst mehrere Aufgaben so vorbereitet, dass eine Meisteraktion maximalen Nutzen erzeugt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein unpassender Teilemix oder eine ineffiziente Puzzleauswahl kann mehrere zusätzliche Aktionen kosten. Da Teile dauerhaft verfügbar bleiben und neue Aufgaben gewählt werden können, sind solche Fehler meist reparierbar, verursachen aber einen spürbaren Tempoverlust.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die eigene Puzzleplanung enthält keine verdeckten Ergebnisse oder Würfelproben. Unklar ist vor allem, welche offenen Aufgaben bis zum nächsten Zug verfügbar bleiben und welche beim Nachfüllen erscheinen. Dadurch muss man Alternativen einplanen, ohne dass der Kern des eigenen Aufbaus stark schwankt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Abstraktes Entwickeln und Lösen geometrischer Puzzleprojekte",
+    "integration_level": "decorative",
+    "description": "Formen, Vertiefungen und der sichtbare Ausbau des Teilevorrats ergeben eine klare visuelle Identität, vermitteln aber keine ausgeprägte Welt oder Rolle. Das Erlebnis wird durch räumliche Logik und Effizienz getragen, nicht durch thematische Entscheidungen oder erzählerische Konsequenzen.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "strategic",
+      "contemplative",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man prüft die offenen Aufgaben, legt mögliche Formkombinationen gedanklich zurecht und beobachtet, ob andere ein relevantes Puzzle nehmen oder das Spielende beschleunigen. Da die eigenen Puzzles unberührt bleiben, kann viel Planung parallel erfolgen.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "regret",
+      "pride",
+      "relief"
+    ],
+    "description": "Das stärkste Gefühl ist die Befriedigung, wenn Formen exakt passen, eine Meisteraktion mehrere Projekte voranbringt oder eine Kette von Abschlüssen den eigenen Vorrat sichtbar verbessert. Kleine Momente des Bedauerns entstehen durch ineffiziente Platzierung oder eine zuvor genommene Aufgabe, bleiben aber selten dramatisch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens beiläufig, etwa wenn jemand eine offensichtliche Passform übersieht oder ein begehrtes Puzzle unmittelbar vor dem eigenen Zug verschwindet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt beschränkt sich auf das Nehmen gemeinsam verfügbarer Puzzleplättchen und das Tempo beim Leeren der Auslage. Es gibt keine direkten Angriffe auf den persönlichen Aufbau und kaum Möglichkeiten, gezielt gegen eine bestimmte Person vorzugehen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Züge bestehen aus wenigen klaren Aktionen und gehen meist zügig ineinander über. Der Spielfluss wird durch das wiederkehrende Muster aus Aufgabe wählen, Teile einsetzen, abschließen und den Vorrat verbessern getragen; längere Pausen entstehen hauptsächlich bei sorgfältiger räumlicher Optimierung.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da man die eigenen Puzzles während fremder Züge prüfen und den nächsten Zug vorbereiten kann, bleibt die wahrgenommene Wartezeit meist gering. Grübler können den Ablauf verlangsamen, besonders wenn mehrere Puzzleauslagen und Aufwertungswege gleichzeitig verglichen werden.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundaktionen sind schnell verständlich; die eigentliche Lernkurve liegt in effizienter Puzzleauswahl, vorausschauender Teileentwicklung und dem Timing produktiver Meisteraktionen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist der Teilevorrat klein, sodass einfache Aufgaben und gezielte Aufwertungen den Grundstein für spätere Flexibilität legen. Entscheidungen wirken übersichtlich, haben aber Einfluss darauf, welche Formen künftig leicht verfügbar sind.",
+    "midgame": "Mit mehr und besseren Teilen können mehrere Puzzles parallel bearbeitet und durch Meisteraktionen effizient verbunden werden. Der Aufbau beginnt spürbar zu greifen, und die Auswahl zwischen schnellem Wachstum und punkteträchtigen Aufgaben wird wichtiger.",
+    "endgame": "Sobald der Vorrat an Aufgaben zur Neige geht, wird das Tempo der Mitspieler relevanter. Man versucht, laufende Projekte rechtzeitig abzuschließen und die abschließende Aktionsphase möglichst punkteträchtig zu nutzen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "low",
+    "description": "Wechselnde Puzzleauslagen und unterschiedliche Reihenfolgen erzeugen neue räumliche Kombinationen und leicht veränderte Entwicklungswege. Der grundlegende Optimierungskreislauf bleibt jedoch sehr konstant, und die geringe soziale Interaktion sorgt dafür, dass verschiedene Gruppen das Erlebnis weniger stark verändern als bei konflikt- oder kommunikationsgetriebenen Spielen."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend unabhängige persönliche Puzzlebereiche",
+      "why_it_may_bother_some_players": "Wer erwartet, dass Mitspieler den eigenen Plan regelmäßig verändern oder direkt aufeinander reagieren, findet die Konkurrenz um die gemeinsame Auslage möglicherweise zu schwach.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Ablauf aus Nehmen, Einsetzen und Abschließen",
+      "why_it_may_bother_some_players": "Der elegante Kern verändert seinen Charakter im Verlauf kaum; wer starke Phasenwechsel oder ständig neue Mechanismen sucht, kann die Wiederholung deutlich wahrnehmen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Nahezu abstrakte Präsentation",
+      "why_it_may_bother_some_players": "Die Formen und Projekte liefern kaum Rollenidentifikation oder erzählerischen Zusammenhang, sodass thematisch motivierte Spieler wenig Anknüpfung finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Vergleich vieler räumlich möglicher Lösungen",
+      "why_it_may_bother_some_players": "Optimierungsfreudige Spieler können mehrere Puzzlekombinationen und Aktionsfolgen lange durchrechnen, obwohl die Zugstruktur grundsätzlich schlank ist.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge verstärken den weiteren Aufbau",
+      "why_it_may_bother_some_players": "Wer früh einen vielseitigeren Teilevorrat entwickelt, kann Aufgaben oft schneller abschließen; das System bietet nur begrenzte direkte Mittel, einen solchen Vorsprung einzuholen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "räumliche Aufgaben mit klaren, greifbaren Formen mögen",
+      "Freude an ruhiger Aktionsoptimierung und sichtbarem Engine-Aufbau haben",
+      "mehrere kleine Projekte gern für einen besonders effizienten Zug vorbereiten",
+      "hohe Kontrolle und geringe Zufallseinwirkung bevorzugen",
+      "während fremder Züge gern parallel am eigenen Plan arbeiten",
+      "indirekte Konkurrenz einer direkten Konfrontation vorziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Spielerinteraktion oder Angriffe erwarten",
+      "ein ausgeprägtes Thema und emergente Geschichten suchen",
+      "wiederkehrende Optimierungsabläufe schnell monoton finden",
+      "möchten, dass Kommunikation und Gruppendynamik den Verlauf wesentlich prägen",
+      "räumliches Vorstellungsvermögen und Polyomino-Puzzles nicht mögen",
+      "deutliche Aufholmechanismen gegen effizient aufgebaute Gegner wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "optimization_heavy",
+      "engine_builder",
+      "spatial",
+      "methodical",
+      "controlled",
+      "quiet",
+      "low_interaction",
+      "high_agency",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "spatial_engine_builder",
+      "efficiency_puzzle",
+      "low_interaction_euro",
+      "polyomino_optimization",
+      "tableau_race"
+    ],
+    "primary_experience_family": "Räumliches Optimierungs- und Engine-Building-Spiel",
+    "secondary_experience_families": [
+      "Polyomino-Puzzlespiel",
+      "Aktionsökonomisches Aufbauspiel",
+      "Indirektes Wettrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Project L ist ein kontrolliertes Polyomino-Puzzlespiel mit leichtem Engine Building. Man nimmt Aufgaben aus einer gemeinsamen Auslage, füllt ihre Vertiefungen mit eigenen geometrischen Teilen und erhält für Abschlüsse Punkte sowie zusätzliche Formen. Zentral sind die effiziente Entwicklung des Teilevorrats, die Auswahl passend kombinierbarer Aufgaben und das Vorbereiten einer Meisteraktion, die mehrere Puzzles zugleich voranbringt. Interaktion entsteht fast nur durch Konkurrenz um offene Aufgaben und das Endspieltempo; persönliche Spielbereiche bleiben unangreifbar. Zufall beeinflusst die Auslage, aber die eigenen Entscheidungen dominieren deutlich. Das Erlebnis ist ruhig, abstrakt, haptisch befriedigend und gut parallel planbar. Es passt besonders zu Spielern, die räumliche Optimierung, sichtbaren Fortschritt und geringe Konfrontation mögen, weniger zu Gruppen, die starke Kommunikation, Thema oder direkte Eingriffe suchen.",
+    "preference_match_signals": [
+      "mag räumliche Puzzles",
+      "mag effizienten Engine-Aufbau",
+      "mag hohe Kontrolle",
+      "mag geringe direkte Konfrontation",
+      "mag paralleles Planen",
+      "mag kurze Optimierungszüge",
+      "mag abstrakte Spiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag starke direkte Spielerinteraktion",
+      "sucht ein stark integriertes Thema",
+      "mag keine wiederkehrenden Optimierungsabläufe",
+      "möchte hohe soziale Gruppendynamik",
+      "mag keine räumlichen Aufgaben",
+      "erwartet starke Aufholmechanismen"
+    ],
+    "comparison_keywords": [
+      "polyomino",
+      "spatial_puzzle",
+      "engine_building",
+      "action_efficiency",
+      "low_interaction",
+      "shared_display",
+      "high_control",
+      "abstract",
+      "parallel_planning",
+      "master_action",
+      "tableau_race",
+      "low_luck"
+    ],
+    "embedding_text": "Project L verbindet räumliches Polyomino-Puzzeln mit einem kompakten Engine-Aufbau. Spieler wählen Puzzleplättchen aus einer gemeinsamen Auslage, setzen eigene geometrische Teile in deren Vertiefungen ein und erhalten für abgeschlossene Aufgaben Punkte sowie neue Teile. Der persönliche Vorrat wird dadurch dauerhaft vielseitiger, sodass spätere Puzzles effizienter lösbar sind. Die zentralen Entscheidungen betreffen die Auswahl zueinander passender Aufgaben, das Aufwerten von Formen, die Verteilung begrenzter Aktionen und das Timing der Meisteraktion, mit der mehrere eigene Puzzles gleichzeitig bestückt werden können. Das Spiel belohnt langfristige Vorbereitung, bietet aber durch wechselnde Auslagen auch moderate taktische Anpassung. Interaktion bleibt indirekt: Andere können begehrte Aufgaben nehmen und das Endspieltempo beeinflussen, greifen jedoch nicht in laufende Puzzles oder den Teilevorrat ein. Zufall beschränkt sich weitgehend auf die Reihenfolge verfügbarer Aufgaben; das Kontrollgefühl und die Spielerautonomie sind hoch. Fremde Züge lassen sich meist zum parallelen Planen nutzen, weshalb die Atmosphäre ruhig, fokussiert und methodisch ist. Typische Emotionen sind Befriedigung über exakt passende Formen, Stolz auf effiziente Aktionsketten und mildes Bedauern über verschwendetes Tempo. Thema und Erzählung spielen kaum eine Rolle. Als Reibungspunkte können die geringe Interaktion, der konstante Ablauf und begrenzte Aufholmöglichkeiten auftreten. Besonders passend ist das Spiel für Menschen, die abstrakte räumliche Optimierung, sichtbares Wachstum, geringe Konfrontation und einen klaren, kontrollierbaren Entscheidungsraum mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Wiederholung und das Risiko längerer Denkpausen hängen deutlich davon ab, wie stark die Gruppe einzelne Formkombinationen optimiert."
+    ]
+  }
+}

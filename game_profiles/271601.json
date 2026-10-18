@@ -1,0 +1,383 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Feed the Kraken",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Besatzung steuert gemeinsam ein Schiff, doch loyale Seeleute, Piraten und ein Kult verfolgen unterschiedliche Ziele. Kapitän, Leutnant und Navigator bestimmen über Kurskarten, während Diskussionen, Ämterwechsel, Meutereien und angebliche Sachzwänge die Fahrt prägen. Der Reiz liegt weniger in der Navigation selbst als darin, aus widersprüchlichen Aussagen Loyalitäten abzuleiten und zugleich die eigene Rolle glaubwürdig zu verschleiern.",
+    "core_hook": "Jede Kursentscheidung entsteht in einer kleinen Befehlskette, sodass Verantwortung verteilt, Schuld weitergereicht und selbst ein verdächtiger Kurs plausibel gerechtfertigt werden kann.",
+    "player_mindset": "Wer hat den letzten Kurs tatsächlich verursacht, wem kann ich ein Amt anvertrauen, und wie verteidige ich meine eigenen Entscheidungen, ohne meine Loyalität preiszugeben?",
+    "one_paragraph_summary": "Feed the Kraken ist ein rollenbasiertes Social-Deduction-Spiel, in dem drei Fraktionen um den Kurs eines Schiffes ringen. Die Loyalen wollen sicher ans Ziel, Piraten lenken in ihre Gewässer, und der Kult versucht, das Schiff dem Kraken zuzuführen und kann dabei neue Anhänger gewinnen. Verdeckte Kursinformationen, wechselnde Ämter und begrenzte Sonderaktionen erzeugen ein politisches Spiel aus Anschuldigungen, Rechtfertigungen und taktischen Bündnissen. Die Partie lebt stark von einer gesprächigen Gruppe: Mechanische Hinweise begrenzen den Verdachtsraum, liefern aber selten eindeutige Beweise."
+  },
+  "core_experience": {
+    "what_you_do": "Man diskutiert über Loyalitäten, besetzt die entscheidenden Schiffsämter, wählt und filtert verdeckte Kurskarten und bewegt das Schiff auf einem verzweigten Kursplan. Sonderaktionen wie Meuterei, Auspeitschen oder das Überbordwerfen verdächtiger Personen verändern Machtverhältnisse und können Informationen erzwingen oder Gegner zeitweise ausschalten. Dabei versucht jede Fraktion, den Kurs in Richtung ihres eigenen Zielgebiets zu beeinflussen, ohne ihre Mitglieder zu früh offenzulegen.",
+    "central_appeal": [
+      {
+        "type": "social_dynamics",
+        "label": "Politische Befehlskette",
+        "explanation": "Ämter verteilen Einfluss ungleich und nur vorübergehend. Wer wen zum Leutnant oder Navigator macht, wird ebenso intensiv interpretiert wie die eigentliche Kursentscheidung."
+      },
+      {
+        "type": "deduction",
+        "label": "Deduktion aus mehrdeutigen Kursen",
+        "explanation": "Kartenwahl und Schiffsbewegung liefern belastbare Indizien, aber selten Gewissheit. Man rekonstruiert, welche Person an welcher Stelle einen unerwünschten Kurs eingeschleust oder zugelassen haben könnte."
+      },
+      {
+        "type": "bluffing",
+        "label": "Glaubwürdige Rechtfertigungen",
+        "explanation": "Saboteure müssen schlechte Karten, begrenzte Auswahl oder das Verhalten anderer als Erklärung nutzen; Loyalisten wiederum können durch Pech genauso verdächtig wirken."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Ämter, Bündnisse und Meutereien",
+        "explanation": "Einfluss entsteht nicht nur durch Überzeugung, sondern durch die Kontrolle der Befehlskette und den richtigen Zeitpunkt für Machtwechsel oder drastische Maßnahmen."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Drei Fraktionen mit unterschiedlicher Dynamik",
+        "explanation": "Loyale, Piraten und Kultisten verfolgen verschiedene Zielrichtungen; insbesondere die Möglichkeit kultischer Bekehrung verändert Vertrauen und Allianzen während der Partie."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kurswahl verteilt Verantwortung auf Kapitän, Leutnant und Navigator, wodurch Schuldzuweisungen systematisch mehrdeutig bleiben.",
+      "Drei Fraktionen erzeugen instabilere Bündnisse als eine reine Gut-gegen-Böse-Struktur.",
+      "Der Kult kann seine Reihen während der Fahrt erweitern, sodass frühere Vertrauensurteile später ihre Gültigkeit verlieren können.",
+      "Die räumliche Position des Schiffes macht sichtbar, welche Fraktion aktuell profitiert, ohne eindeutig zu verraten, wer dafür verantwortlich ist.",
+      "Meutereien und harte Schiffsaktionen übersetzen Tischpolitik in konkrete Machtwechsel und dramatische Konsequenzen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 5,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 9,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede relevante Entscheidung betrifft Vertrauen, Ämtervergabe oder die Bewertung fremder Aussagen. Selbst Personen ohne aktuelles Amt beeinflussen durch Argumente, Abstimmungen und Drohungen den Kurs.",
+    "tension": "Jede Bewegung kann das Schiff einem Fraktionsziel näherbringen, während die Zahl glaubwürdiger Verbündeter unsicher bleibt. Besonders Meutereien, Bekehrungen und Entscheidungen über drastische Maßnahmen erzeugen Druck.",
+    "confrontation": "Anschuldigungen, politische Ausgrenzung und direkte Maßnahmen gegen Verdächtige sind zentral. Die Konfrontation ist überwiegend verbal und institutionell, kann sich aber persönlich anfühlen.",
+    "planning_vs_reacting": "Man kann Ämterfolgen, Vertrauensnetzwerke und den gewünschten Kurs vorausdenken, doch neue Karten, Enthüllungen, Bekehrungen und überraschende Abstimmungen erzwingen häufige Anpassung.",
+    "uncertainty_and_luck": "Verdeckte Rollen und unvollständige Informationen über Kurskarten sind die wichtigsten Unsicherheitsquellen. Der Kartenzufall kann ehrliche Personen verdächtig erscheinen lassen oder Sabotage erschweren, entscheidet aber nicht allein über den Ausgang.",
+    "communication": "Diskussion, Verteidigung, Anschuldigung, Überredung und gelegentliche Täuschung bilden den Hauptteil des Spiels. Schweigsame Runden verlieren einen wesentlichen Teil der vorgesehenen Deduktion.",
+    "downtime_and_parallel_play": "Formell handeln jeweils wenige Amtsträger, doch alle anderen verfolgen Aussagen, aktualisieren Verdachtsmomente und beeinflussen die nächste Personalentscheidung. Dadurch bleibt die wahrgenommene Wartezeit meist gering.",
+    "humor": "Komik entsteht aus überzogenen Rechtfertigungen, plötzlichen Loyalitätswechseln, falschen Anschuldigungen und theatralischer Seefahrerpolitik. Sie hängt deutlich vom Ton der Gruppe ab.",
+    "emotional_intensity": "Vertrauen, Verrat, öffentliche Verdächtigungen und knappe Kursentscheidungen erzeugen starke Reaktionen. Fehlurteile können triumphal, peinlich oder frustrierend wirken.",
+    "theme": "Die Befehlskette, Meutereien, Navigation und konkurrierenden Ziele vermitteln überzeugend eine von Verrat bedrohte Schiffsreise. Manche Sonderaktionen sind spielerisch zugespitzt, unterstützen aber die maritime Krisenerzählung.",
+    "player_agency": "Ämterwahl, Kartenentscheidungen, Abstimmungen und soziale Überzeugung geben den Spielern erheblichen Einfluss. Einzelne Personen können jedoch durch schlechte Kartenauswahl, Misstrauen oder Ausschluss zeitweise wenig Kontrolle erleben.",
+    "mistakes_and_recovery": "Ein falsch vergebenes Amt oder eine fehlgeleitete Anschuldigung kann mehrere Kursbewegungen und das Vertrauen der Gruppe kosten. Machtwechsel und konkurrierende Fraktionen erlauben Wendungen, doch späte Fehlentscheidungen sind oft endgültig."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "voting",
+      "betrayal",
+      "shared_incentives",
+      "information_exchange",
+      "alliances",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion ist der eigentliche Spielmotor. Spieler verhandeln informell über Ämter, interpretieren Kursentscheidungen, bilden vorläufige Vertrauensblöcke und versuchen, Mehrheiten für oder gegen Machtwechsel zu gewinnen. Da Fraktionen teilweise dieselbe Kursrichtung kurzfristig unterstützen können, bleiben Allianzen opportunistisch und mehrdeutig.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "political_positioning",
+      "information_management",
+      "threat_assessment",
+      "timing",
+      "tactical_adaptation",
+      "risk_management"
+    ],
+    "description": "Entscheidungen verbinden soziale Einschätzung mit begrenzter mechanischer Evidenz. Man muss bestimmen, wem Macht gegeben wird, welche Kursinformation glaubwürdig ist, wann man eine Rolle offen oder verdeckt unterstützt und ob eine drastische Maßnahme mehr nützt als sie politisch kostet.",
+    "interesting_dilemmas": "Ein verdächtiger Spieler kann dennoch die beste Person für ein Amt sein, weil seine vermutete Fraktion momentan dasselbe Zwischenziel verfolgt. Umgekehrt kann eine mechanisch vernünftige Kurswahl die eigene Glaubwürdigkeit beschädigen. Saboteure müssen abwägen, ob sie sofort Fortschritt erzielen oder durch scheinbar loyales Verhalten langfristig mehr Einfluss gewinnen.",
+    "mistake_impact": "high",
+    "mistake_description": "Falsches Vertrauen kann einer gegnerischen Fraktion mehrere einflussreiche Entscheidungen ermöglichen. Eine zu frühe Enthüllung oder schlecht begründete Anschuldigung kann die eigene politische Handlungsfähigkeit dauerhaft schwächen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "unknown_objectives",
+      "asymmetric_information",
+      "player_order"
+    ],
+    "description": "Die Rollen sind verborgen, Kurskarten werden nur teilweise gesehen und Aussagen darüber können wahr oder manipuliert sein. Zusätzlich kann sich die Fraktionszugehörigkeit durch kultische Bekehrung verändern. Der sichtbare Schiffsweg liefert Orientierung, lässt aber mehrere plausible Erklärungen für dieselbe Bewegung zu.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "narrative_generation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine von Loyalisten, Piraten und einem Krakenkult infiltrierte Schiffsbesatzung ringt um Kurs und Kommando.",
+    "integration_level": "integrated",
+    "description": "Navigation, wechselnde Offiziere, Meutereien und harte Disziplinarmaßnahmen bilden nicht nur Kulisse, sondern strukturieren die sozialen Entscheidungen. Die Fahrt über den Plan macht den Fraktionskampf räumlich sichtbar, während die Befehlskette glaubwürdige Ausreden und institutionellen Verrat erzeugt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "suspicious",
+      "political",
+      "conversational",
+      "dramatic",
+      "competitive",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man hört Rechtfertigungen zu, vergleicht sie mit früheren Kursen, beobachtet Bündnisse und versucht, die nächste Ämtervergabe oder Abstimmung zu beeinflussen. Auch ohne formale Aktion bleibt man durch die laufende Vertrauensdebatte beteiligt.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "uncertainty",
+      "rivalry",
+      "betrayal",
+      "excitement"
+    ],
+    "secondary": [
+      "cleverness",
+      "frustration",
+      "triumph",
+      "surprise",
+      "laughter",
+      "regret",
+      "relief"
+    ],
+    "description": "Die emotionale Kurve wird von wachsendem Misstrauen und dem Risiko öffentlicher Fehlurteile getragen. Erfolgreiche Täuschung erzeugt Triumph, entlarvte Sabotage Schadenfreude oder Erleichterung, während ungerechtfertigte Ausgrenzung und verlorene Abstimmungen deutlich frustrieren können."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "social_misreads",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Das System schafft Vorlagen für absurde Verteidigungsreden, übertriebene Kapitänsautorität und spektakulär falsche Verdächtigungen. Ob daraus lockere Komik oder ernste Konfrontation entsteht, bestimmt vor allem die Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "voting",
+      "betrayal",
+      "alliance_conflict",
+      "positional_pressure",
+      "negotiation_pressure"
+    ],
+    "description": "Der Konflikt dreht sich um Kontrolle der Ämter, Deutungshoheit und den Kurs des Schiffes. Spieler greifen einander weniger über Ressourcen als über Misstrauen, politische Isolation, Meutereien und gezielte Schiffsaktionen an.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie wechselt rhythmisch zwischen konzentrierten Kursentscheidungen und lebhaften Debatten über deren Bedeutung. Mit zunehmender Evidenz werden Diskussionen zielgerichteter, können aber bei streitlustigen Gruppen ausufern.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Nur die aktuellen Amtsträger bearbeiten die Kurskarten direkt, doch die übrigen Spieler bleiben durch Beobachtung, Diskussion und politische Vorbereitung eingebunden. Wartezeit entsteht vor allem, wenn einzelne Personen jede Anschuldigung ausführlich verhandeln.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die grundlegende Befehlskette ist leichter zu verstehen als ihre sozialen Folgen. Meisterschaft zeigt sich im Lesen mehrdeutiger Informationen, im glaubwürdigen Umgang mit schlechten Karten und im Timing von Ämterwechseln und Sonderaktionen.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Kursentscheidungen liefern erste, noch schwache Verdachtsmomente. Spieler testen einander, bauen Glaubwürdigkeit auf und beobachten, wer wem Macht überträgt.",
+    "midgame": "Fraktionsmuster werden deutlicher, zugleich können Bekehrung und wechselnde Ämter bestehende Vertrauensnetze destabilisieren. Meutereien und harte Maßnahmen gewinnen an Bedeutung.",
+    "endgame": "Mit der Nähe zu den Zielgebieten wird jede Kurskarte kritisch. Rollen werden offener gespielt, Bündnisse verhärten sich und eine einzelne Personal- oder Navigationsentscheidung kann die Partie entscheiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Die stärkste Abwechslung entsteht aus wechselnden Rollenverteilungen, Kurskarten, Bekehrungen und vor allem unterschiedlichen sozialen Dynamiken. Dieselbe mechanische Situation kann je nach Vertrauen, Spielstil und Vorgeschichte völlig anders bewertet werden."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von aktiver Tischkommunikation",
+      "why_it_may_bother_some_players": "Zurückhaltende oder rein mechanisch orientierte Gruppen können die vorgesehene politische Dynamik und Deduktion kaum entfalten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliche Anschuldigungen und Rechtfertigungsdruck",
+      "why_it_may_bother_some_players": "Wer ungern lügt, andere direkt verdächtigt oder sich vor der Gruppe verteidigt, kann die zentralen Situationen als unangenehm empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleicher Einfluss durch Lautstärke und Überzeugungskraft",
+      "why_it_may_bother_some_players": "Sehr durchsetzungsstarke Personen können Diskussionen und Ämtervergaben stärker prägen, als es ihre tatsächlichen Informationen rechtfertigen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrdeutige statt beweisbare Deduktion",
+      "why_it_may_bother_some_players": "Kursinformationen erlauben oft nur Wahrscheinlichkeitsurteile; wer logisch eindeutige Lösungen erwartet, kann die Abhängigkeit von Menschenkenntnis frustrierend finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Kurskarten können Loyalität falsch erscheinen lassen",
+      "why_it_may_bother_some_players": "Eine ungünstige Auswahl kann ehrliche Amtsträger belasten oder einer Fraktion unerwartet helfen, obwohl die soziale Entscheidung vernünftig war.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Drei Fraktionen und späte Machtentscheidungen",
+      "why_it_may_bother_some_players": "Eine zurückliegende oder politisch isolierte Person kann durch Ämterwahl, Abstimmung oder Kursentscheidung erheblich beeinflussen, welche andere Fraktion gewinnt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Social Deduction mit mechanischen Indizien statt reinem Bauchgefühl mögen",
+      "gerne argumentieren, bluffen und widersprüchliche Aussagen bewerten",
+      "wechselnde Bündnisse und politische Ämter als Kern eines Spiels schätzen",
+      "auch außerhalb der eigenen formalen Aktion aufmerksam beteiligt sein möchten",
+      "emergente Geschichten über Verrat, Fehlurteile und dramatische Machtwechsel mögen",
+      "mit Unsicherheit leben können und taktisch auf neue Loyalitätslagen reagieren möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern lügen, beschuldigen oder sich öffentlich rechtfertigen",
+      "eine logisch eindeutige Deduktion mit beweisbaren Lösungen erwarten",
+      "möglichst unabhängig von Lautstärke und Gruppendynamik spielen möchten",
+      "verdeckte Rollen und mögliche Loyalitätswechsel als unfair empfinden",
+      "einen langfristigen Plan ohne starke Eingriffe anderer verfolgen möchten",
+      "persönlich wirkende Konfrontation am Spieltisch vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "table_talk_heavy",
+      "bluff_heavy",
+      "political",
+      "group_dependent",
+      "thematic",
+      "story_generating",
+      "reactive",
+      "confrontational",
+      "high_agency",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "social_deduction",
+      "political_hidden_roles",
+      "team_based_bluffing",
+      "negotiation_driven_conflict",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Social Deduction mit verdeckten Fraktionen",
+    "secondary_experience_families": [
+      "Politisches Bluffspiel",
+      "Teamorientiertes Navigations- und Verratsspiel",
+      "Emergentes Erzählspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Feed the Kraken ist ein stark kommunikatives Social-Deduction-Spiel über eine infiltrierte Schiffsbesatzung. Loyale, Piraten und Kultisten versuchen, das Schiff zu unterschiedlichen Zielgebieten zu lenken. Kapitän, Leutnant und Navigator wählen beziehungsweise filtern verdeckte Kurskarten; dadurch verteilt sich die Verantwortung für jede Bewegung und eindeutige Beweise bleiben selten. Der Kernreiz liegt im Interpretieren von Ämtervergaben, Kursen und Rechtfertigungen sowie im glaubwürdigen Bluffen. Meutereien, drastische Schiffsaktionen und mögliche Bekehrungen machen Bündnisse instabil und erzeugen eine eskalierende, oft dramatische Fahrt. Zufällige Karten beeinflussen die Indizien, doch soziale Überzeugung und taktisches Timing bleiben entscheidend. Das Spiel passt besonders zu Gruppen, die Anschuldigungen, politische Machtwechsel, mehrdeutige Deduktion und intensive Tischgespräche mögen.",
+    "preference_match_signals": [
+      "mag Social Deduction",
+      "mag starkes Tischgespräch",
+      "mag Bluffen und psychologisches Lesen",
+      "mag politische Ämter und wechselnde Bündnisse",
+      "mag hohe Spielerinteraktion",
+      "mag emergente Geschichten",
+      "mag taktische Anpassung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine öffentlichen Anschuldigungen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte logisch eindeutige Deduktion",
+      "mag keine verdeckten Rollen",
+      "mag keine direkte soziale Konfrontation",
+      "möchte langfristig ungestört planen"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_roles",
+      "three_factions",
+      "bluffing",
+      "political",
+      "high_interaction",
+      "table_talk",
+      "betrayal",
+      "team_conflict",
+      "variable_loyalty",
+      "shared_navigation",
+      "low_downtime",
+      "group_dependent"
+    ],
+    "embedding_text": "Feed the Kraken ist ein Social-Deduction- und Bluffspiel, in dem eine Schiffsbesatzung aus Loyalen, Piraten und Kultisten um den Kurs ringt. Die Spieler vergeben Ämter, diskutieren Loyalitäten und beeinflussen über Kapitän, Leutnant und Navigator die Auswahl verdeckter Kurskarten. Weil mehrere Personen an jeder Navigation beteiligt sind, bleibt unklar, wer einen schädlichen Kurs verursacht hat; schlechte Karten können ehrliche Spieler verdächtig machen, während Saboteure Verantwortung glaubwürdig weiterreichen. Die sichtbare Schiffsposition liefert mechanische Indizien, aber selten eindeutige Beweise. Meutereien, Abstimmungen, Disziplinarmaßnahmen und kultische Bekehrung verändern Macht und Vertrauen, sodass langfristige Bündnisse unsicher bleiben. Das Spielgefühl ist kommunikativ, politisch, konfrontativ und zunehmend angespannt. Planung betrifft vor allem Ämterfolgen, Glaubwürdigkeit und Fraktionsinteressen, während neue Informationen und Loyalitätswechsel starke taktische Anpassung verlangen. Zufall erzeugt mehrdeutige Situationen und Geschichten, dominiert aber nicht die sozialen Entscheidungen. Auch außerhalb eines Amtes bleibt man durch Beobachtung, Überredung und Verdachtsbildung beteiligt. Typische Emotionen sind Misstrauen, Triumph, Verrat, Frustration, Erleichterung und gruppenabhängiger Humor. Reibung entsteht durch öffentlichen Rechtfertigungsdruck, dominante Stimmen, nicht beweisbare Deduktion und mögliche Kingmaking-Situationen. Besonders passend ist es für Gruppen, die intensives Tischgespräch, psychologisches Lesen, wechselnde Allianzen und dramatische versteckte Rollen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke von Humor, Konfrontation und dominantem Spielerverhalten variiert erheblich mit der Gruppe.",
+      "Kingmaking- und Comeback-Potenzial hängen stark von Rollenverteilung, Kursverlauf und Zeitpunkt möglicher Bekehrungen ab."
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": 332772,
+  "name": "Revive",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 90,
+  "maxPlaytime": 120,
+  "complexity": 3.46,
+  "rating": 8.04,
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 6,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag strategisches Engine Building",
+    "mag verzahnte Aktionskombinationen",
+    "mag hohe Entscheidungsfreiheit",
+    "mag asymmetrische Fraktionen",
+    "mag räumliche Expansion",
+    "mag indirekte Konkurrenz",
+    "mag variable Aufbauten",
+    "mag langfristige Planung mit taktischer Anpassung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine komplexe Optimierung",
+    "möchte sehr wenig Downtime",
+    "mag keine langfristigen Folgen früher Fehler",
+    "sucht direkte Konfrontation",
+    "sucht starke Verhandlung oder soziale Interaktion",
+    "möchte hohe Aufholchancen",
+    "sucht stark narratives Rollenerleben"
+  ],
+  "comparison_keywords": [
+    "engine_building",
+    "combo_building",
+    "asymmetry",
+    "spatial_expansion",
+    "indirect_interaction",
+    "optimization",
+    "hand_management",
+    "variable_map",
+    "progress_tracks",
+    "high_agency",
+    "long_term_planning",
+    "action_chaining",
+    "civilization_euro"
+  ],
+  "short_profile": {
+    "elevator_description": "In einer wieder erwachenden Welt erkundet man verdeckte Gebiete, besiedelt Orte und entwickelt die eigene asymmetrische Zivilisation. Karten werden auf einem persönlichen Tableau ausgespielt, wobei ihre Position unterschiedliche Effekte aktiviert und Maschinen zusätzliche Kombinationen ermöglichen. Der Reiz liegt in verzahnten Aktionsketten und langfristigem Aufbau, während Konkurrenz um Raum, Mehrheiten und gemeinsame Fortschrittsleisten für indirekten Druck sorgt.",
+    "core_hook": "Das doppelseitige Ausspielen multifunktionaler Karten verbindet Tableau-Ausbau, Erkundung und asymmetrische Fähigkeiten zu immer stärkeren Aktionsketten.",
+    "player_mindset": "Wie verknüpfe ich Karten, Maschinen, Leistenfortschritte und räumliche Expansion so, dass eine Aktion mehrere Ziele zugleich voranbringt, ohne mir wichtige Optionen für den nächsten Zyklus zu verbauen?"
+  },
+  "compact_summary": "Revive ist ein strategisches Engine-Building-Eurogame über die Wiederbesiedlung einer auftauenden Welt. Man spielt multifunktionale Karten in verschiedene Tableauplätze, aktiviert angrenzende Maschinen, steigt auf Fortschrittsleisten auf und erkundet sowie besiedelt eine variable Landschaft. Der Kernreiz liegt in langfristig aufgebauten Aktionsketten, asymmetrischen Fraktionsfähigkeiten und der Verbindung persönlicher Optimierung mit räumlichem Timing. Interaktion ist mittelstark und überwiegend indirekt: Bauplätze, Mehrheiten, gemeinsame Leisten und das Spieltempo sind umkämpft, persönliche Engines bleiben geschützt. Zufall verändert Angebote und Landschaft, während die Entscheidungsgewalt hoch bleibt. Das Spiel fühlt sich methodisch, belohnend und zunehmend mächtig an, kann aber durch komplexe Kombinationszüge Analyseparalyse und Wartezeit erzeugen. Es passt besonders zu Spielern, die verzahnte Systeme, variable Strategien und Konkurrenz ohne direkte Zerstörung mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne persönliche Engines mit mehreren ineinandergreifenden Systemen aufbauen",
+      "Freude daran haben, aus Karten, Maschinen und Bonusketten möglichst effiziente Züge zu konstruieren",
+      "langfristige Entwicklungspläne mögen, aber auf variable Auslagen und räumliche Konkurrenz reagieren können",
+      "indirekte Interaktion über Blockieren, Mehrheiten und Rennen direkter Zerstörung vorziehen",
+      "asymmetrische Fraktionen und wechselnde strategische Ausgangslagen schätzen",
+      "eine deutliche Steigerung von knappen Anfangszügen zu mächtigen Kombinationen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "häufige direkte Angriffe, Verhandlungen oder starke soziale Dynamik erwarten",
+      "bei umfangreichen Optimierungsentscheidungen schnell in Grübeln geraten",
+      "während längerer gegnerischer Kombinationszüge möglichst wenig warten möchten",
+      "frühe Entscheidungen ohne längerfristige Konsequenzen bevorzugen",
+      "ein stark erzählerisches oder vollständig thematisch simuliertes Zivilisationsspiel suchen",
+      "Aufholmechanismen erwarten, die einen deutlichen Engine-Rückstand zuverlässig ausgleichen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele verschachtelte Optimierungsmöglichkeiten",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Karten, Maschinen, Leistenboni und räumliche Optionen erzeugen zahlreiche Abhängigkeiten; gründliche Spieler können einzelne Züge lange durchrechnen."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Kombinationszüge im späteren Verlauf",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wenn eine Engine mehrere Folgeeffekte auslöst, haben die anderen oft wenig zu tun und können den eigenen Zug wegen möglicher Veränderungen nicht immer vollständig vorab festlegen."
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Geschützte persönliche Engines",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein grosser Teil der Denkarbeit findet auf dem eigenen Tableau statt; wer fortlaufende direkte Eingriffe oder Verhandlungen erwartet, kann die gemeinsame Karte als zu schwache Verbindung empfinden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Entwicklungsentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine unpassende Maschinenstruktur oder ineffiziente frühe Investition kann über mehrere Zyklen nachwirken und ist später nur begrenzt zu korrigieren."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulative Vorteile einer gut laufenden Engine",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer früh effizient freischaltet, erhält mehr Möglichkeiten für spätere Kombinationen; ein Rückstand lässt sich zwar über alternative Ziele mildern, aber selten vollständig umkehren."
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Abwicklung zahlreicher Boni und Freischaltungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Spätere Züge können aus vielen kleinen Ressourcenbewegungen, Leistenfortschritten und Folgeeffekten bestehen, deren korrekte Reihenfolge Aufmerksamkeit verlangt."
+    }
+  ]
+}

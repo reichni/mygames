@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "SETI: Auf der Suche nach ausserirdischem Leben",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man leitet eine wissenschaftliche Institution, startet Sonden, erkundet Himmelskörper, beobachtet ferne Sterne und wertet Daten aus, um Spuren ausserirdischen Lebens zu finden. Karten dienen zugleich als Aktionen, Technologien und Ressourcen, sodass fast jeder Einsatz einen Verzicht an anderer Stelle bedeutet. Das Spiel fühlt sich wie ein anspruchsvolles, überwiegend indirekt interaktives Eurogame an, dessen wechselnde Alien-Spezies im Verlauf neue Regeln und überraschende Forschungsziele eröffnen.",
+    "core_hook": "Zwei zunächst unbekannte Alien-Spezies werden erst während der Partie entdeckt und verändern mit eigenen Regelmodulen die strategische Landschaft.",
+    "player_mindset": "Wie verknüpfe ich Karten, Ressourcen, Sondenbewegungen und Forschungsfortschritte möglichst effizient, ohne bei den umkämpften Wertungen und Entdeckungen das richtige Zeitfenster zu verpassen?",
+    "one_paragraph_summary": "SETI verbindet Karten- und Ressourcenmanagement mit mehreren eng verzahnten Aktionsräumen: Sonden werden durch ein rotierendes Sonnensystem bewegt, Planeten und Monde erkundet, Sterne nach Signalen abgesucht und Daten zu Forschungsergebnissen verarbeitet. Der Kern ist eine anspruchsvolle Effizienzaufgabe, bei der Karten flexibel einsetzbar sind und viele Aktionen Folgeeffekte auslösen. Andere Institutionen greifen selten direkt an, konkurrieren aber um begrenzte Ziele, Mehrheiten, Technologien, günstige Zeitfenster und den Zeitpunkt wichtiger Entdeckungen. Die schrittweise Enthüllung zweier Alien-Spezies sorgt für thematische Höhepunkte, zwingt zur Anpassung und macht Partien systemisch variabel."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt multifunktionale Karten, verwaltet Energie und weitere knappe Mittel, bewegt Sonden im rotierenden Sonnensystem, landet auf Himmelskörpern oder bringt Sonden in Umlaufbahnen, scannt Sternsektoren und verarbeitet gesammelte Daten. Dabei steigt man auf Forschungsleisten auf, schaltet Technologien frei, erfüllt Wertungsbedingungen und reagiert auf die besonderen Regeln der entdeckten Alien-Spezies.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verzahnte Aktionsketten",
+        "explanation": "Gute Züge verbinden Karten, Technologien, Forschungsfortschritte und Bonusaktionen zu effizienten Ketten; der Reiz liegt weniger in einer einzelnen spektakulären Aktion als im präzisen Zusammenspiel vieler Teilsysteme."
+      },
+      {
+        "type": "hand_management",
+        "label": "Mehrfach nutzbare Karten",
+        "explanation": "Karten können für ihre individuelle Aktion oder als standardisierte Ressource eingesetzt werden. Dadurch ist jede starke Nutzung zugleich eine Opportunitätskostenentscheidung."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Forschung unter wechselnden Bedingungen",
+        "explanation": "Die Kartenhand, das rotierende Sonnensystem, gegnerische Fortschritte und neu enthüllte Alien-Regeln verändern laufend, welche Route gerade effizient oder dringend ist."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Mehrgleisige Forschungsstrategie",
+        "explanation": "Langfristige Ziele verlangen Spezialisierung, doch die eng gekoppelten Systeme belohnen es, Sondenmissionen, Scans, Datenanalyse und Technologien aufeinander abzustimmen."
+      },
+      {
+        "type": "storytelling",
+        "label": "Mechanisch inszenierte Entdeckungen",
+        "explanation": "Das Aufdecken einer Alien-Spezies ist nicht nur ein erzählerischer Moment, sondern führt ein eigenes Regelmodul ein und verändert die weitere Partie."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Sonnensystem rotiert zwischen den Runden, wodurch sich Flugkosten und günstige Missionsfenster räumlich verschieben.",
+      "Zwei verdeckt ausgewählte Alien-Spezies werden erst durch gemeinsame Forschungsfortschritte enthüllt und bringen jeweils eigene Regeln, Karten oder Wertungsmöglichkeiten ins Spiel.",
+      "Die Kartenökonomie verbindet individuelle Karteneffekte mit standardisierten Aktionssymbolen und erzeugt dadurch beständige Opportunitätskosten.",
+      "Mehrere Forschungsbereiche sind mechanisch miteinander gekoppelt, sodass Fortschritt in einem Bereich häufig Aktionen oder Ressourcen für einen anderen vorbereitet.",
+      "Das Thema wissenschaftlicher Suche wird vor allem durch schrittweise Evidenz, Datenverarbeitung und Entdeckung vermittelt, nicht durch eine vorgegebene Handlung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 8,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist überwiegend indirekt, aber relevant: Man konkurriert um Mehrheiten, Wertungsziele, Technologien, Forschungsfortschritte und günstige Zeitfenster. Fremde Züge können Prioritäten verschieben, ohne den eigenen Aufbau gewöhnlich direkt zu zerstören.",
+    "tension": "Knappe Ressourcen, begrenzte Runden, Rennen um Wertungen und die Frage, wann Alien-Spezies enthüllt werden, erzeugen stetigen Zeitdruck. Besonders angespannt sind Züge, in denen mehrere Bonusaktionen in der richtigen Reihenfolge ausgelöst werden sollen.",
+    "confrontation": "Es gibt Konkurrenz und gelegentliche Verdrängungseffekte, aber kaum direkte Angriffe. Der Konflikt äußert sich vor allem als Rennen, Mehrheitenkampf und Zugriff auf begrenzte Vorteile.",
+    "planning_vs_reacting": "Langfristige Planung ist wichtig, weil Technologien, Kartenkombinationen und Wertungsziele vorbereitet werden müssen. Gleichzeitig verlangen Kartenangebot, Sonnensystemrotation, gegnerisches Tempo und Alien-Enthüllungen häufig taktische Kurskorrekturen.",
+    "uncertainty_and_luck": "Unsicherheit entsteht durch Kartenziehen, wechselnde Angebote, die zunächst unbekannten Alien-Spezies und gegnerische Entscheidungen. Zufall bestimmt Optionen, doch flexible Kartennutzung und mehrere Aktionswege geben meist ausreichend Möglichkeiten zur Schadensbegrenzung.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche drehen sich eher um Beobachtungen, Entdeckungsmomente und das Nachvollziehen komplexer Aktionsketten als um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man planen und relevante Rennen beobachten, doch lange Aktionsketten verändern Ressourcenstände und Optionen. Dadurch ist parallele Planung nur teilweise verlässlich und Wartezeit kann bei gründlichen Spielern spürbar werden.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik. Gelegentliche heitere Momente entstehen eher aus Tischgesprächen oder unerwartet passenden Alien-Effekten.",
+    "emotional_intensity": "Die Intensität kommt aus knappen Effizienzentscheidungen, gelungenen Ketten und den inszenierten Alien-Entdeckungen. Sie bleibt meist konzentriert und intellektuell statt laut oder konfrontativ.",
+    "theme": "Sondenflug, planetare Erkundung, Sternbeobachtung, Datenanalyse und schrittweise Entdeckung greifen mechanisch nachvollziehbar ineinander. Abstrakte Ressourcen- und Punktelogik bleibt sichtbar, doch die zentralen Systeme tragen das Forschungsthema deutlich.",
+    "player_agency": "Die eigene Strategie und die Reihenfolge der Aktionen prägen das Ergebnis stark. Zufällige Karten und unbekannte Module begrenzen perfekte Vorausplanung, nehmen den Spielern aber selten die Möglichkeit zu sinnvollen Entscheidungen.",
+    "mistakes_and_recovery": "Ineffiziente Kartennutzung, schlecht getimte Missionen oder verpasste Bonusketten kosten häufig mehrere Folgeaktionen. Eine taktische Neuorientierung ist möglich, doch große frühe Effizienzverluste lassen sich wegen des begrenzten Zeithorizonts nur schwer vollständig aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Die persönlichen Aktionsketten stehen im Vordergrund, werden aber durch gemeinsame Forschungsleisten, Mehrheiten, Wertungsbedingungen, Technologien und das Tempo der Alien-Entdeckungen beeinflusst. Man muss beobachten, welche Ziele andere verfolgen und ob ein Rennen sofortiges Handeln verlangt. Direkte Zerstörung oder aggressive Eingriffe in fremde Auslagen fehlen weitgehend.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "resource_management",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Entscheidungen betreffen sowohl die strategische Ausrichtung auf Technologien und Wertungen als auch die genaue Reihenfolge einzelner Aktionen. Besonders wichtig ist, ob eine Karte für ihren Effekt, als Aktionssymbol oder als Teil einer späteren Kombination wertvoller ist. Räumliche Flugkosten, Forschungsfortschritte und Bonusauslöser müssen gemeinsam betrachtet werden.",
+    "interesting_dilemmas": "Man wägt unmittelbare Effizienz gegen langfristige Vorbereitung ab: eine wertvolle Karte jetzt als Ressource opfern oder für ihren Effekt halten, eine Sonde früh zu einem günstigen Ziel schicken oder auf eine bessere Konstellation warten, ein persönliches Vorhaben verfolgen oder ein umkämpftes Ziel sichern. Häufig ist nicht die verfügbare Aktion das Problem, sondern die Reihenfolge, in der mehrere gute Möglichkeiten genutzt werden.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler wirken oft kumulativ: Eine verschwendete Ressource verhindert einen Bonus, dieser fehlt für den nächsten Forschungsfortschritt, und dadurch geht ein Wertungsfenster verloren. Einzelne schlechte Kartenziehungen sind meist weniger schädlich als unpräzises Timing und ineffiziente Sequenzierung.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die eigene Kartenhand und das offene Angebot begrenzen, welche Kombinationen unmittelbar verfügbar sind. Hinzu kommen wechselnde Alien-Spezies, variable Ziele und das schwer exakt vorhersehbare Tempo der Mitspieler. Die Unsicherheit fordert Anpassung, ohne das Spiel in starke Zufallsschwankungen zu verwandeln.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Wissenschaftliche Suche nach ausserirdischem Leben durch Raumsonden, astronomische Beobachtung und Auswertung von Forschungsdaten.",
+    "integration_level": "integrated",
+    "description": "Die zentralen Aktionsbereiche bilden unterschiedliche Methoden der SETI-Forschung ab: Sonden erkunden das Sonnensystem, Teleskope suchen in Sternsektoren nach Signalen, und Daten werden zu belastbaren Erkenntnissen verarbeitet. Die rotierenden Planeten erzeugen wechselnde Fluggelegenheiten, während Alien-Spezies erst nach ausreichender Evidenz sichtbar werden und anschließend neue Forschungsfragen eröffnen. Trotz klarer Eurogame-Abstraktion entsteht ein kohärenter Forschungsprozess.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "immersive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt gegnerische Fortschritte auf gemeinsamen Leisten und Wertungen, prüft die veränderte Lage im Sonnensystem und plant mögliche Kartenfolgen. Da fremde Aktionsketten lang sein und relevante Schwellen überschreiten können, muss der eigene Plan nach einem Zug gelegentlich neu berechnet werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "excitement",
+      "curiosity",
+      "surprise",
+      "regret",
+      "frustration"
+    ],
+    "description": "Gelungene Aktionsketten und präzise Ressourcennutzung erzeugen starke Befriedigung. Alien-Enthüllungen bringen Neugier und Überraschung, während knappe Zeitfenster und verpasste Synergien Druck oder Reue auslösen. Die Emotionen bleiben meist kontrolliert und problemlösungsorientiert."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil des Designs. Er entsteht allenfalls durch Kommentare der Gruppe oder eine unerwartete Wendung bei einer Entdeckung.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht durch konkurrierende Forschungsprioritäten, Mehrheiten und begrenzte Vorteile. Man kann anderen wichtige Gelegenheiten vorwegnehmen, greift ihre Auslage jedoch kaum direkt an. Das Ergebnis ist spürbare Konkurrenz ohne ausgeprägtes Take-that.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in einzelnen, grundsätzlich klaren Aktionen, die durch Boni und Karteneffekte zu längeren Sequenzen anwachsen können. Mit wachsender Engine werden Züge produktiver, aber auch rechenintensiver. Der Spielfluss ist daher zwischen zügigen Standardaktionen und längeren Kombinationszügen gemischt.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Wartezeit bleibt bei entschlossenen Spielern moderat, weil gegnerische Fortschritte relevant sind und man vorausplanen kann. Bei Optimierern können verschachtelte Bonusketten und die Prüfung vieler Kartenoptionen jedoch längere Pausen erzeugen; zudem kann ein fremder Zug die eigene Planung teilweise entwerten.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundaktionen lassen sich systematisch erfassen, doch Meisterschaft entsteht aus Kartenkenntnis, Timing, dem Erkennen von Aktionsketten und der Bewertung wechselnder Alien-Module. Die Herausforderung liegt stärker in der Verzahnung als in einzelnen Regeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Ressourcenbasis, erste Technologien und strategische Richtungen aufgebaut. Frühe Sonden- oder Scanentscheidungen legen Schwerpunkte fest, ohne die Partie vollständig festzuschreiben.",
+    "midgame": "Die Systeme greifen zunehmend ineinander, erste Alien-Spezies werden entdeckt und neue Regeln oder Ziele verändern Prioritäten. Rennen um Forschungsfortschritte und Wertungen werden deutlicher.",
+    "endgame": "Ressourcen werden in dichte Aktionsketten und abschließende Wertungen umgewandelt. Das Ende erzeugt starken Effizienzdruck, kann aber durch lange Schlusszüge und umfangreiche Punktabrechnung eher rechnerisch als dramatisch wirken.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Kombinationen von Alien-Spezies verändern Regeln, Prioritäten und Wertungsmöglichkeiten deutlich. Variable Karten, Ziele und Technologien ergänzen diese Unterschiede. Die grundlegende Effizienzstruktur bleibt erkennbar, doch die jeweils wirksamen Synergien und Forschungsrouten variieren stark."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Großer, stark verzahnter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Multifunktionale Karten, Bonusketten und mehrere Wertungswege können dazu führen, dass einzelne Züge lange durchgerechnet werden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Kombinationszüge im späteren Verlauf",
+      "why_it_may_bother_some_players": "Wenn eine Person mehrere Boni nacheinander auslöst, können die anderen nur begrenzt parallel planen und müssen auf den Abschluss der Sequenz warten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kumulative Folgen ineffizienter Sequenzierung",
+      "why_it_may_bother_some_players": "Ein schlecht getimter Ressourceneinsatz kann mehrere Folgeaktionen und Wertungsfenster kosten, ohne dass ein einzelner Fehler sofort offensichtlich wirkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Überwiegend indirekte Interaktion",
+      "why_it_may_bother_some_players": "Wer Verhandlungen, direkte Angriffe oder starke Eingriffe in fremde Pläne erwartet, kann die Konkurrenz um Leisten und Wertungen als zu distanziert empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Verteilte und teilweise spät wirksame Wertungsquellen",
+      "why_it_may_bother_some_players": "Die relative Position ist während der Partie nicht immer leicht einzuschätzen, weil Punkte aus mehreren Systemen und Schlusswertungen zusammenkommen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung nach deutlichem Effizienzrückstand",
+      "why_it_may_bother_some_players": "Wer früh mehrere Aktionen verliert oder zentrale Synergien verpasst, kann den Rückstand trotz taktischer Ausweichmöglichkeiten nur schwer vollständig schließen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne multifunktionale Karten und knappe Ressourcen zu langen, effizienten Aktionsketten verbinden",
+      "langfristige Planung mit regelmäßiger taktischer Anpassung kombinieren möchten",
+      "indirekte Konkurrenz um Mehrheiten, Ziele und Zeitfenster spannender finden als direkte Angriffe",
+      "Freude an stark verzahnten Eurogame-Systemen und anspruchsvoller Optimierung haben",
+      "thematische Mechanismen mögen, die wissenschaftliche Entdeckung ohne vorgegebene Handlung vermitteln",
+      "variable Module schätzen, die nicht nur den Aufbau, sondern auch Regeln und Prioritäten verändern"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitiv überschaubare Züge ohne umfangreiche Kombinationsprüfung bevorzugen",
+      "direkte Konfrontation, Verhandlung oder lebhafte soziale Interaktion als Kern erwarten",
+      "während fremder Züge möglichst wenig warten möchten",
+      "verdeckte Wertungspotenziale und schwer einschätzbare Zwischenstände nicht mögen",
+      "Fehler schnell und großzügig korrigieren können möchten",
+      "ein vollständig planbares Spiel ohne Karten- oder Modulunsicherheit bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "engine_builder",
+      "combo_driven",
+      "reactive",
+      "methodical",
+      "thematic",
+      "high_agency",
+      "highly_variable",
+      "story_generating"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "high_interaction_euro",
+      "multi_use_card_optimization",
+      "modular_discovery_game",
+      "tactical_resource_management"
+    ],
+    "primary_experience_family": "Verzahntes strategisches Eurogame mit Karten- und Ressourcenoptimierung",
+    "secondary_experience_families": [
+      "Thematisches Weltraumforschungsspiel",
+      "Modulares Entdeckungs- und Engine-Building-Spiel",
+      "Indirektes Mehrheiten- und Wettrennspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "SETI ist ein anspruchsvolles Eurogame über wissenschaftliche Suche nach ausserirdischem Leben. Man nutzt multifunktionale Karten und knappe Ressourcen, startet und bewegt Sonden im rotierenden Sonnensystem, scannt Sternsektoren, verarbeitet Daten und steigt auf Forschungsleisten auf. Der Kernreiz liegt in der präzisen Reihenfolge verzahnter Aktionen und in der Abwägung, ob Karten für individuelle Effekte oder als Ressourcen dienen. Zwei zunächst unbekannte Alien-Spezies werden im Verlauf enthüllt und führen eigene Regeln und Wertungsmöglichkeiten ein. Die Interaktion ist überwiegend indirekt, aber durch Mehrheiten, Rennen, gemeinsame Leisten und begrenzte Vorteile relevant. Planung wird stark belohnt, muss jedoch an Karten, Gegner und Entdeckungen angepasst werden. Passend ist das Spiel für Menschen, die komplexe Optimierung, thematisch begründete Systeme und variable Partien mögen; lange Denk- und Kombinationszüge können Wartezeit erzeugen.",
+    "preference_match_signals": [
+      "mag komplexe Ressourcenoptimierung",
+      "mag multifunktionale Karten",
+      "mag langfristige Planung und taktische Anpassung",
+      "mag indirekte Spielerinteraktion",
+      "mag Aktionsketten und Engine Building",
+      "mag thematisch integrierte Eurogames",
+      "mag variable Regelmodule"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr kurze und intuitive Züge",
+      "mag keine Analyseparalyse",
+      "möchte kaum Downtime",
+      "bevorzugt direkte Konfrontation oder Verhandlung",
+      "mag keine schwer einschätzbaren Zwischenstände",
+      "möchte hohe Fehlertoleranz"
+    ],
+    "comparison_keywords": [
+      "space_research",
+      "optimization",
+      "multi_use_cards",
+      "engine_building",
+      "combo_chains",
+      "indirect_interaction",
+      "majority_competition",
+      "rotating_board",
+      "alien_discovery",
+      "modular_rules",
+      "high_agency",
+      "tactical_adaptation",
+      "analysis_paralysis"
+    ],
+    "embedding_text": "SETI ist ein strategisches, stark verzahntes Eurogame über die wissenschaftliche Suche nach ausserirdischem Leben. Spieler verwalten multifunktionale Karten und knappe Ressourcen, starten Sonden, bewegen sie durch ein rotierendes Sonnensystem, landen auf Himmelskörpern, scannen ferne Sternsektoren und verarbeiten Daten zu Forschungsergebnissen. Zentrale Entscheidungen betreffen Opportunitätskosten und Reihenfolge: Eine Karte kann wegen ihres individuellen Effekts wertvoll sein, aber ebenso als Ressource eine wichtige Standardaktion ermöglichen. Gute Züge verbinden Technologien, Forschungsleisten und Boni zu längeren Aktionsketten. Langfristige Spezialisierung wird belohnt, doch Kartenangebot, Sonnensystemrotation, gegnerisches Tempo und neu entdeckte Alien-Spezies verlangen taktische Anpassung. Zwei zunächst unbekannte Spezies werden im Verlauf enthüllt und führen eigene Regeln, Karten oder Wertungsmöglichkeiten ein, wodurch Partien systemisch variieren und thematische Entdeckungsmomente entstehen. Die Interaktion bleibt überwiegend indirekt: Konkurrenz um Mehrheiten, gemeinsame Leisten, begrenzte Technologien, Wertungsziele und günstige Zeitfenster beeinflusst Prioritäten, während direkte Angriffe fehlen. Zufall erzeugt Optionen und Anpassungsdruck, dominiert das Ergebnis aber nicht; das Kontrollgefühl ist hoch. Die Atmosphäre ist konzentriert, analytisch und zunehmend angespannt. Gelungene Kombinationen erzeugen Befriedigung, verpasste Sequenzen deutliche Reue. Reibung entsteht durch hohe Analyseparalysegefahr, lange spätere Kombinationszüge, schwer lesbare Zwischenstände und begrenzte Aufholmöglichkeiten. Das Spiel passt zu Menschen, die komplexe Optimierung, hohe Entscheidungsfreiheit, variable Module und thematisch begründete Eurogame-Systeme mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen stark von Kartenkenntnis, Grübelneigung und Vertrautheit der Gruppe mit den Aktionsketten ab.",
+      "Die Stärke einzelner Strategien und das Aufholpotenzial können je nach Kombination der Alien-Spezies und Wertungsziele variieren."
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Next Station: London",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man zeichnet nacheinander vier U-Bahn-Linien in ein gemeinsames Londoner Streckennetz, wobei aufgedeckte Stationssymbole jeweils vorgeben, wohin die aktuelle Linie weitergeführt werden darf. Der Reiz liegt darin, kurzfristig brauchbare Verbindungen zu finden und zugleich ein Netz vorzubereiten, das Stadtbezirke erschließt, die Themse überquert und Umsteigepunkte schafft. Das Spiel fühlt sich ruhig, räumlich-knifflig und überwiegend solitär an, mit kleinen Risiken durch die unbekannte Kartenfolge.",
+    "core_hook": "Jede neue Linie wird mit einer anderen Farbe auf denselben Stadtplan gezeichnet, sodass früh gesetzte Strecken zugleich Grundlage und Hindernis für alle späteren Linien sind.",
+    "player_mindset": "Wie nutze ich das nächste Stationssymbol, ohne mir wichtige Verbindungen für spätere Linien zu verbauen, und welche Wertungsziele kann mein entstehendes Netz noch effizient verbinden?",
+    "one_paragraph_summary": "Next Station: London ist ein Flip-and-Write über den schrittweisen Entwurf eines U-Bahn-Netzes. Eine gemeinsame Kartenfolge begrenzt, zu welchen Stationsformen die aktive Linie verlängert werden darf; innerhalb dieser Vorgabe entscheidet man selbst über Richtung, Verzweigungen und den Zeitpunkt, an dem man eine Möglichkeit ungenutzt lässt. Bezirke, Themsequerungen, Sehenswürdigkeiten und Umsteigebahnhöfe ziehen die Planung in unterschiedliche Richtungen. Da alle auf eigenen Plänen arbeiten, entsteht kaum direkte Interaktion, aber viel paralleles räumliches Optimieren. Die Kartenreihenfolge sorgt für taktische Anpassung und gelegentlich unerfüllte Pläne, ohne die eigene Kontrolle grundsätzlich aufzuheben."
+  },
+  "core_experience": {
+    "what_you_do": "Über vier Runden zeichnet man jeweils eine farbige U-Bahn-Linie. Eine aufgedeckte Karte zeigt die Form der nächsten erreichbaren Station; von einem offenen Ende der aktuellen Linie darf eine passende Station geradlinig angebunden werden, sofern die Streckenregeln eingehalten werden. Dabei versucht man, Bezirke breit zu erschließen, die Themse sinnvoll zu queren, Sehenswürdigkeiten einzubinden und Linien an Stationen zu kreuzen, um wertvolle Umsteigepunkte zu erzeugen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumlicher Netzbau",
+        "explanation": "Jede Strecke verändert die Geometrie des gesamten Plans. Gute Linien verbinden nicht nur aktuelle Ziele, sondern lassen brauchbare Endpunkte und Kreuzungsmöglichkeiten für spätere Farben offen."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrere Wertungsziele verbinden",
+        "explanation": "Bezirksabdeckung, Stationszahl, Flussquerungen, Sehenswürdigkeiten und Umstiege konkurrieren um dieselben wenigen Strecken. Besonders befriedigend sind Segmente, die mehrere Ziele zugleich fördern."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit der Kartenfolge",
+        "explanation": "Die Stationssymbole erscheinen in unbekannter Reihenfolge. Man muss aus jedem neuen Symbol eine brauchbare Fortsetzung ableiten und erkennen, wann ein ursprünglicher Plan nicht mehr realistisch ist."
+      },
+      {
+        "type": "risk_management",
+        "label": "Offene Enden und Symbole absichern",
+        "explanation": "Wer eine Linie zu stark auf bestimmte Symbole ausrichtet, kann durch deren spätes oder fehlendes Erscheinen ausgebremst werden. Flexible Endpunkte reduzieren dieses Risiko."
+      }
+    ],
+    "distinctive_traits": [
+      "Vier nacheinander gezeichnete Linien teilen sich denselben Plan, wodurch jede Runde auf den räumlichen Folgen der vorherigen aufbaut.",
+      "Die wechselnde Startfarbe verändert, in welcher Reihenfolge die Linien entstehen, und damit auch, welche Strecken früh Freiraum beanspruchen oder später von Umstiegen profitieren.",
+      "Alle erhalten dieselben Kartenvorgaben, entwickeln daraus aber deutlich unterschiedliche Netze; Zufall erzeugt damit eher ein gemeinsames Puzzle als individuelle Glücksvorteile.",
+      "Die Wertung belohnt nicht bloß lange Linien, sondern vor allem räumliche Reichweite, Bezirksabdeckung und das Zusammenspiel der vier Farben.",
+      "Die einfachen Zeichenregeln erzeugen zunehmend enge geometrische Zwänge, weil Strecken nicht beliebig geführt oder über bestehende Segmente gelegt werden dürfen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 1,
+    "tension": 5,
+    "confrontation": 0,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 1,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Mitspielenden verändern weder den eigenen Plan noch die verfügbaren Optionen. Konkurrenz besteht fast ausschließlich im nachträglichen Punktevergleich; die gemeinsame Kartenfolge schafft gleiche Bedingungen, aber keine echte Wechselwirkung.",
+    "tension": "Spannung entsteht aus der Frage, ob benötigte Stationssymbole rechtzeitig erscheinen und ob die zunehmend verbaute Karte noch effiziente Anschlüsse zulässt. Sie bleibt eher puzzleartig als emotional konfrontativ.",
+    "confrontation": "Es gibt keine Angriffe, Blockaden oder gemeinsam umkämpften Ressourcen. Auch ein besonders gutes Netz eines Mitspielers wirkt sich nicht auf die eigenen Entscheidungen aus.",
+    "planning_vs_reacting": "Eine grobe langfristige Netzidee ist hilfreich, besonders für Bezirke, Flussquerungen und spätere Umstiege. Die konkrete Streckenführung bleibt jedoch taktisch, weil jedes aufgedeckte Symbol die unmittelbar möglichen Ziele begrenzt.",
+    "uncertainty_and_luck": "Die Reihenfolge der Stationskarten und die Lage der Sonderkarte sind unbekannt. Da alle dieselbe Folge verarbeiten und meist mehrere legale Anschlüsse besitzen, beeinflusst Zufall die Effizienz einzelner Pläne, dominiert das Ergebnis aber nicht.",
+    "communication": "Verbale Abstimmung ist spielmechanisch unnötig. Gespräche bestehen typischerweise aus beiläufigen Reaktionen auf schwierige Karten oder dem Vergleich der Netze nach der Wertung.",
+    "downtime_and_parallel_play": "Alle reagieren gleichzeitig auf dieselbe Karte und zeichnen auf dem eigenen Plan. Wartezeit entsteht höchstens, wenn einzelne Personen ihre räumlichen Optionen länger prüfen.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentlich sorgen ungeschickte Linienführungen oder ein besonders unpassendes Symbol für selbstironische Kommentare.",
+    "emotional_intensity": "Das Grundgefühl ist konzentriert und ruhig. Kleine Höhepunkte entstehen durch perfekte Mehrfachwertungen, gelungene Umsteigeknoten oder die Frustration über eine früh verbaute Verbindung.",
+    "theme": "Das Zeichnen farbiger Linien, Verbinden von Stationen, Überqueren der Themse und Schaffen von Umstiegen vermittelt plausibel den Entwurf eines Verkehrsnetzes. Die Wertung bleibt jedoch deutlich abstrakt und bildet keinen realistischen Verkehrsbetrieb ab.",
+    "player_agency": "Trotz Kartenvorgaben bestehen meist mehrere sinnvolle Anschlüsse, und die langfristige Qualität des Netzes hängt stark von der eigenen räumlichen Planung ab. Ungünstige Kartenfolgen können konkrete Vorhaben verhindern, nehmen aber selten jede brauchbare Wahl.",
+    "mistakes_and_recovery": "Gezeichnete Strecken sind dauerhaft und können spätere Linien räumlich einschränken. Ein einzelner schwacher Abschnitt ist meist verkraftbar, doch schlecht platzierte frühe Linien oder versäumte Umstiegschancen wirken über mehrere Runden nach."
+  },
+  "interaction": {
+    "overall_level": "very_low",
+    "forms": [
+      "indirect_competition"
+    ],
+    "description": "Alle lösen gleichzeitig dieselbe Kartenfolge auf getrennten Plänen. Andere Netze können als interessanter Vergleich dienen, beeinflussen aber weder die eigenen legalen Züge noch die Wertung unmittelbar.",
+    "multiplayer_solitaire_tendency": "very_high",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "optimization",
+      "risk_management",
+      "long_term_planning",
+      "prioritization"
+    ],
+    "description": "Die zentrale Entscheidung ist, von welchem offenen Linienende man welche passende Station verbindet. Dabei wägt man unmittelbare Bezirks- und Stationspunkte gegen spätere Kreuzungen, Flussquerungen, Sehenswürdigkeiten und die räumliche Bewegungsfreiheit der übrigen Linien ab.",
+    "interesting_dilemmas": "Eine kurze Verbindung kann sofort einen Bezirk oder eine Sehenswürdigkeit sichern, zugleich aber einen wertvollen Korridor für spätere Linien blockieren. Verzweigungen erhöhen die Reichweite, können jedoch die Linie zerstreuen; direkte Wege sind effizient, schaffen aber nicht immer die besten Umstiegsknoten. Häufig muss man entscheiden, ob man ein seltenes Symbol sofort nutzt oder auf eine geometrisch stärkere Gelegenheit hofft.",
+    "mistake_impact": "high",
+    "mistake_description": "Da Linien nicht radiert und Strecken nur unter klaren geometrischen Einschränkungen ergänzt werden können, bleiben ungünstige Segmente bestehen. Frühe Fehler reduzieren oft die Qualität späterer Linien, führen aber normalerweise nicht zu vollständiger Handlungsunfähigkeit.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup"
+    ],
+    "description": "Die nächste Stationsform und die genaue Kartenreihenfolge sind unbekannt; zudem verändern wechselnde Stift- beziehungsweise Linienreihenfolgen die Ausgangslage. Die Unsicherheit betrifft vor allem, wann bestimmte Anschlüsse möglich werden, nicht die Aktionen anderer Personen.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "uncertainty_creation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Planung eines farbcodierten U-Bahn-Netzes in London",
+    "integration_level": "supported",
+    "description": "Linien werden von Station zu Station geführt, kreuzen die Themse und treffen sich an Umsteigebahnhöfen; dadurch ist die räumliche Aufgabe thematisch leicht verständlich. Bezirksmultiplikatoren und andere Wertungsdetails dienen jedoch primär dem abstrakten Optimierungspuzzle und simulieren weder Fahrgäste noch Betrieb oder Kosten.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge gibt es kaum: Nach jeder aufgedeckten Karte prüfen alle gleichzeitig ihre möglichen Anschlüsse, zeichnen eine Strecke oder passen und warten kurz auf die nächste Karte.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "very_low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "relief"
+    ],
+    "description": "Die stärksten positiven Momente entstehen, wenn ein Segment gleichzeitig einen neuen Bezirk erschließt, die Themse quert und einen Umstieg vorbereitet. Frust und Reue bleiben meist leise und selbstgerichtet: Man erkennt, dass eine frühere Linie einen idealen Anschluss dauerhaft verhindert oder ein erhofftes Symbol nicht mehr erscheint."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht allenfalls aus missglückten Netzformen oder gemeinsamen Reaktionen auf eine besonders unpraktische Kartenfolge.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keine direkte Konfliktmechanik. Der Wettbewerb beschränkt sich auf den Vergleich unabhängig erzielter Punktzahlen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist gleichmäßig: Karte aufdecken, räumliche Optionen prüfen, Strecke einzeichnen und fortfahren. Mit wachsendem Netz werden die Entscheidungen enger und gelegentlich langsamer, ohne den grundsätzlich flüssigen Rhythmus stark zu unterbrechen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Durch simultanes Zeichnen ist die formale Wartezeit minimal. Nur deutliche Unterschiede im Entscheidungstempo können kurze Pausen verursachen, während langsamere Personen ihre legalen und punkteträchtigen Verbindungen vergleichen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundaktion ist schnell verstanden, doch gute Ergebnisse verlangen Erfahrung mit Liniengeometrie, Bezirkswertung, Umstiegen und dem Offenhalten späterer Optionen. Meisterschaft zeigt sich weniger in Regelkenntnis als im Lesen des gesamten Plans.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die erste Linie trifft auf einen weitgehend offenen Plan. Entscheidungen wirken großzügig, sind aber wichtig, weil sie Korridore und spätere Kreuzungspunkte vorstrukturieren.",
+    "midgame": "Mit der zweiten und dritten Farbe wird das Netz dichter. Umstiege werden konkret planbar, während bestehende Strecken zunehmend bestimmen, welche Richtungen noch effizient oder überhaupt legal sind.",
+    "endgame": "Die letzte Linie arbeitet in einem bereits stark geprägten Netz. Sie kann vorbereitete Umstiege und Bezirksziele vollenden, muss aber häufiger mit engen räumlichen Restoptionen und der verbleibenden Kartenfolge improvisieren.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_low",
+    "description": "Der Stadtplan und die grundlegenden Ziele bleiben vertraut, doch Kartenreihenfolge, Sonderkarte, Linienreihenfolge und optionale gemeinsame Ziele verändern Prioritäten und Streckenführung. Da die Mitspielenden kaum eingreifen, entsteht die Abwechslung fast vollständig aus System und eigenen strategischen Experimenten, nicht aus Gruppendynamik."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Nahezu vollständig getrennte Spielpläne",
+      "why_it_may_bother_some_players": "Wer Entscheidungen an den Plänen anderer ausrichten oder Mitspielende aktiv beeinflussen möchte, findet außer dem Punktevergleich kaum Interaktion.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Unbekannte Reihenfolge der Stationssymbole",
+      "why_it_may_bother_some_players": "Ein sorgfältig vorbereiteter Anschluss kann ausbleiben, wenn das benötigte Symbol spät oder nicht mehr erscheint. Das belohnt flexible Planung, kann aber als unverdiente Vereitelung empfunden werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Folgen früher Linien",
+      "why_it_may_bother_some_players": "Eine ungeschickte Strecke lässt sich nicht korrigieren und kann mehrere spätere Optionen einschränken, obwohl ihre Tragweite beim Einzeichnen noch nicht vollständig sichtbar war.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Abstraktes Optimieren dominiert das Thema",
+      "why_it_may_bother_some_players": "Trotz des anschaulichen U-Bahn-Motivs geht es vor allem um Geometrie und Wertungsmultiplikatoren; eine lebendige Verkehrssimulation oder Geschichte entsteht kaum.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rhythmus aus Karte prüfen und Linie zeichnen",
+      "why_it_may_bother_some_players": "Wer starke Aktionswechsel oder dramatische Systembrüche erwartet, kann den bewusst gleichförmigen Ablauf trotz wechselnder räumlicher Probleme als repetitiv empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Optimierungspuzzles mit einfachen Grundaktionen lösen",
+      "gleichzeitiges Spielen und sehr geringe Wartezeit schätzen",
+      "aus gemeinsamen Zufallsvorgaben möglichst effiziente individuelle Lösungen entwickeln möchten",
+      "langfristige Netzplanung mit regelmäßiger taktischer Anpassung verbinden mögen",
+      "Freude daran haben, mehrere Wertungsziele mit einem einzigen Zug zu bedienen",
+      "ruhige, konzentrierte Spiele ohne direkte Konfrontation bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Konkurrenz um gemeinsame Ressourcen erwarten",
+      "den eigenen Plan vollständig ohne zufällige Einschränkungen verfolgen möchten",
+      "dauerhafte Zeichenfehler und nicht korrigierbare frühe Entscheidungen frustrierend finden",
+      "ein stark erzählerisches oder simulatives U-Bahn-Erlebnis suchen",
+      "bei Wertungspuzzles mehr Abwechslung als wiederholtes Prüfen und Einzeichnen einzelner Verbindungen benötigen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "low_interaction",
+      "puzzle_like",
+      "spatial",
+      "tactical",
+      "strategic",
+      "optimization_heavy",
+      "simultaneous",
+      "low_downtime",
+      "high_agency",
+      "methodical",
+      "reactive"
+    ],
+    "similar_experience_tags": [
+      "spatial_flip_and_write",
+      "network_optimization_puzzle",
+      "simultaneous_route_building",
+      "low_interaction_efficiency_game",
+      "tactical_mapping_puzzle"
+    ],
+    "primary_experience_family": "Simultanes räumliches Flip-and-Write",
+    "secondary_experience_families": [
+      "Netzwerk-Optimierung",
+      "Taktisches Kartenvorgaben-Puzzle",
+      "Individuelles Effizienzspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Next Station: London ist ein simultanes Flip-and-Write, in dem alle aus derselben Kartenfolge ein eigenes U-Bahn-Netz zeichnen. Stationssymbole begrenzen, wohin die aktive farbige Linie verlängert werden darf; die eigentliche Entscheidung liegt in Richtung, Verzweigung und räumlicher Vorbereitung späterer Linien. Punkte entstehen vor allem durch breite Bezirksabdeckung, Themsequerungen, Sehenswürdigkeiten und Umsteigeknoten. Das Erlebnis ist ruhig, konzentriert und nahezu interaktionsfrei, mit minimaler Wartezeit. Langfristige Netzideen sind wichtig, müssen aber an die unbekannte Symbolreihenfolge angepasst werden. Zufall kann konkrete Vorhaben vereiteln, während die vielen räumlichen Wahlmöglichkeiten ein hohes Kontrollgefühl erhalten. Besonders passend ist es für Menschen, die kompakte Geometrie- und Optimierungspuzzles, paralleles Spielen und das Verbinden mehrerer Wertungsziele mögen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag taktische Anpassung",
+      "mag paralleles Spielen",
+      "mag geringe Downtime",
+      "mag ruhige Puzzle-Spiele",
+      "mag hohe Eigenkontrolle",
+      "mag Netzwerk- und Routenplanung"
+    ],
+    "preference_mismatch_signals": [
+      "möchte starke direkte Spielerinteraktion",
+      "mag keine zufälligen Aktionsvorgaben",
+      "möchte Fehler nachträglich korrigieren können",
+      "sucht emergente Geschichten",
+      "sucht ein stark simulatives Thema",
+      "mag keine punktbasierten Optimierungspuzzles"
+    ],
+    "comparison_keywords": [
+      "flip_and_write",
+      "route_building",
+      "network_optimization",
+      "spatial_puzzle",
+      "simultaneous",
+      "low_interaction",
+      "low_downtime",
+      "tactical_adaptation",
+      "shared_card_sequence",
+      "high_agency",
+      "multiplayer_solitaire",
+      "transport_theme"
+    ],
+    "embedding_text": "Next Station: London ist ein simultanes Flip-and-Write über den Entwurf eines farbcodierten U-Bahn-Netzes. Eine gemeinsame Kartenfolge zeigt Stationssymbole, zu denen die jeweils aktive Linie verlängert werden darf. Man entscheidet, von welchem offenen Ende aus eine Verbindung gezogen wird, ob eine Linie verzweigt und wie aktuelle Punkte mit späteren Kreuzungen vorbereitet werden. Bezirksabdeckung, Stationszahl, Themsequerungen, Sehenswürdigkeiten und Umsteigeknoten konkurrieren um denselben begrenzten Raum. Der Kern ist ein räumliches Optimierungspuzzle: Früh gezeichnete Strecken schaffen Grundlagen für spätere Linien, können aber auch wertvolle Korridore dauerhaft blockieren. Langfristige Planung und taktische Reaktion sind ungefähr gleich wichtig. Die unbekannte Kartenreihenfolge erzeugt Unsicherheit und kann gewünschte Anschlüsse verhindern, doch meist bestehen mehrere sinnvolle Optionen; das Kontrollgefühl bleibt hoch. Alle arbeiten auf getrennten Plänen und beeinflussen einander praktisch nicht. Dadurch ist das Spiel sehr ruhig, konzentriert und multiplayer-solitaire-artig, bietet aber durch gleichzeitiges Zeichnen fast keine Wartezeit. Das U-Bahn-Thema unterstützt die Netzlogik anschaulich, während Wertungsmultiplikatoren und Geometrie klar abstrakt bleiben. Typische Emotionen sind Befriedigung über elegante Mehrfachwertungen, Vorfreude auf passende Symbole und Reue über verbaute Wege. Reibung entsteht für Menschen, die direkte Interaktion, vollständige Planbarkeit, korrigierbare Fehler oder starke Erzählung erwarten. Besonders passend ist es für Fans kompakter räumlicher Puzzles, parallelen Spielens, taktischer Anpassung und effizienter Routenplanung."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

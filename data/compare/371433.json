@@ -1,0 +1,133 @@
+{
+  "id": 371433,
+  "name": "Terrorscape",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "2, 4",
+  "minPlaytime": 30,
+  "maxPlaytime": 45,
+  "complexity": 2.27,
+  "rating": 8.06,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag sehr hohe Spielerinteraktion",
+    "mag versteckte Bewegung und Deduktion",
+    "mag asymmetrische Rollen",
+    "mag kooperative Teamabsprachen",
+    "mag taktische Anpassung",
+    "mag thematische Spannung",
+    "mag emergente Geschichten"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine unvollständigen Informationen",
+    "mag keine direkte Bedrohung",
+    "möchte keine gruppenabhängigen Spiele",
+    "mag keine gemeinsame Entscheidungsfindung",
+    "möchte vollständig planbare Optimierung",
+    "mag keine allein verantwortliche Gegenspielerrolle"
+  ],
+  "comparison_keywords": [
+    "asymmetric",
+    "hidden_movement",
+    "one_vs_many",
+    "deduction",
+    "cooperation",
+    "horror",
+    "high_interaction",
+    "cat_and_mouse",
+    "information_management",
+    "tactical",
+    "team_discussion",
+    "escape",
+    "pursuit"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem asymmetrischen Versteckspiel versuchen Überlebende, aus einem Anwesen zu entkommen, während ein einzelner Killer sie anhand von Geräuschen und anderen Hinweisen aufspürt. Die Überlebenden koordinieren verdeckt ihre Bewegungen und riskieren bei wichtigen Aktionen Aufmerksamkeit; der Killer muss aus unvollständigen Informationen ein Suchgebiet ableiten. Das Spiel fühlt sich wie eine angespannte Katz-und-Maus-Jagd mit Teamabsprachen, Deduktion und plötzlichen Konfrontationen an.",
+    "core_hook": "Eine Sichtbarriere trennt beide Seiten, sodass der Killer die Überlebenden über Geräusche und Schlussfolgerungen jagt, während diese gemeinsam entscheiden, wann Heimlichkeit dem Fluchtfortschritt weichen muss.",
+    "player_mindset": "Wo vermutet die Gegenseite uns, welche Aktion verrät zu viel, und können wir dieses Informationsbild gezielt ausnutzen oder verfälschen?"
+  },
+  "compact_summary": "Terrorscape ist ein asymmetrisches Katz-und-Maus-Spiel, in dem ein Killer eine Gruppe verdeckt agierender Überlebender durch ein Anwesen jagt. Die Überlebenden koordinieren Suche, Bewegung und Fluchtvorbereitung, müssen für Fortschritt aber häufig Geräusche oder andere verwertbare Hinweise erzeugen. Der Killer kombiniert diese Informationen mit räumlicher Deduktion, kontrolliert wahrscheinliche Wege und versucht, Verdacht in direkte Begegnungen umzusetzen. Die Interaktion ist sehr hoch, obwohl beide Seiten durch eine Sichtbarriere getrennt sind: Jede Aktion verändert das Informationsbild der Gegenseite. Das Spiel ist angespannt, thematisch eng verzahnt und stärker von psychologischem Lesen und taktischer Anpassung als von langfristig sicherer Planung geprägt. Zufall variiert Optionen, während Entscheidungen und gegnerisches Verhalten den Verlauf überwiegend bestimmen. Es passt besonders zu Gruppen, die Teamberatung, versteckte Bewegung und asymmetrische Rollen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "asymmetrische Rollen mit deutlich unterschiedlichen Denkaufgaben mögen",
+      "Freude an versteckter Bewegung, räumlicher Deduktion und psychologischem Lesen haben",
+      "als Team über Risiken, Wege und Prioritäten beraten möchten",
+      "Spannung aus unvollständigen Informationen statt aus reinem Würfelglück mögen",
+      "thematisch eingebettete Katz-und-Maus-Jagden und emergente Horrorgeschichten schätzen",
+      "bereit sind, Pläne nach neuen Hinweisen kurzfristig anzupassen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständige Information und weitgehend berechenbare Optimierung bevorzugen",
+      "ungern im Mittelpunkt einer allein verantwortlichen Gegenspielerrolle stehen",
+      "kooperative Diskussionen schnell als Alpha-Spieler-Problem erleben",
+      "starke direkte Bedrohung oder das Gejagtwerden unangenehm finden",
+      "lange Deduktionspausen und das Prüfen mehrerer möglicher Routen vermeiden möchten",
+      "von beiden Seiten symmetrische Handlungsmöglichkeiten erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von engagierter Deduktion und Teamkoordination",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wenn der Killer ungern Schlussfolgerungen zieht oder das Überlebendenteam kaum gemeinsam plant, verliert die Jagd einen wesentlichen Teil ihrer Spannung."
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Gemeinsame Entscheidungen der Überlebenden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine durchsetzungsstarke Person kann die Beratung dominieren und anderen Überlebenden das Gefühl eigener Entscheidungen nehmen."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele plausible Aufenthaltsorte und Teamoptionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Das Abwägen möglicher Routen kann auf beiden Seiten zu langen Diskussionen oder Deduktionspausen führen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Informationsfehler können die Jagd stark kippen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein verräterisches Geräusch oder eine falsche räumliche Annahme kann mehrere nachfolgende Züge prägen und lässt sich nicht immer schnell korrigieren."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrung und Rollenverständnis beeinflussen die wahrgenommene Ausgewogenheit",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Unterschiedliche Erfahrung mit Killer- und Überlebendenrollen kann eine Seite deutlich effizienter wirken lassen; einzelne Charakterkombinationen können zudem unterschiedlich anspruchsvoll zu kontern sein."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Zentrale Entscheidungen beruhen auf unvollständigen Informationen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer eindeutige Berechenbarkeit bevorzugt, kann korrekte Entscheidungen, die durch eine unerwartete gegnerische Route scheitern, als unbefriedigend empfinden."
+    }
+  ]
+}

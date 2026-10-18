@@ -1,0 +1,347 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "No Thanks!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Reihum entscheidet man, ob man eine offen ausliegende Zahlenkarte nimmt oder einen knappen Chip bezahlt, um sie weiterzureichen. Karten bringen grundsätzlich Minuspunkte, doch bei zusammenhängenden Zahlenfolgen zählt nur die niedrigste Karte; dadurch können zunächst unerwünschte Karten später wertvoll werden. Das Spiel fühlt sich wie eine schnelle, zugängliche Mischung aus Risikokalkulation, Timing und gegenseitigem Unter-Druck-Setzen an.",
+    "core_hook": "Jede abgelehnte Karte wird durch zusätzliche Chips attraktiver, während niemand genau weiß, wer sie am Ende wirklich nehmen muss.",
+    "player_mindset": "Wie lange kann ich diese Karte weiterreichen, bevor meine Chips ausgehen, und für wen am Tisch ist sie gefährlich oder überraschend nützlich?",
+    "one_paragraph_summary": "No Thanks! verdichtet Auktion, Push-your-Luck und Handmanagement auf eine wiederkehrende Entscheidung: Karte nehmen oder für ihre Ablehnung bezahlen. Die sichtbaren Kartenreihen der anderen machen Interessen teilweise lesbar, während geheime Chipvorräte und aus dem Stapel entfernte Karten entscheidende Unsicherheit erzeugen. Spannung entsteht, wenn eine schlechte Karte mit jedem abgelegten Chip lukrativer wird oder eine scheinbar sichere Zahlenfolge wegen einer fehlenden Verbindung nicht aufgeht. Die Regeln sind knapp, doch gutes Spiel verlangt Beobachtung, Chipdisziplin, Wahrscheinlichkeitsgefühl und ein Gespür dafür, wann man den Druck nicht länger weitergeben sollte."
+  },
+  "core_experience": {
+    "what_you_do": "Man bewertet eine offene Zahlenkarte im Verhältnis zu den eigenen Kartenreihen, den sichtbaren Auslagen der anderen und dem wachsenden Chipstapel. Wer sie nicht nehmen will, legt einen Chip darauf; wer sie nimmt, erhält auch alle darauf liegenden Chips und deckt die nächste Karte auf. Ziel ist es, hohe Minuspunkte durch zusammenhängende Zahlenfolgen zu reduzieren und genügend Chips als Handlungsspielraum zu behalten.",
+    "central_appeal": [
+      {
+        "type": "risk_management",
+        "label": "Knappes Ablehnungsbudget verwalten",
+        "explanation": "Chips verhindern kurzfristig schlechte Karten, sind aber begrenzt und am Ende selbst wertvoll. Man muss laufend abwägen, ob eine weitere Ablehnung den Preis wert ist."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Annahmezeitpunkt finden",
+        "explanation": "Eine Karte kann zunächst unattraktiv sein, durch angesammelte Chips oder als Anschluss an eine eigene Reihe aber zunehmend lohnend werden. Zu frühes Zugreifen verschenkt Ertrag, zu langes Warten kann die Gelegenheit kosten."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Interessen und Reserven der anderen lesen",
+        "explanation": "Die Kartenauslagen zeigen, wem eine Zahl helfen könnte, doch die Chipvorräte bleiben verborgen. Gute Entscheidungen beruhen daher auch auf Einschätzungen darüber, wer noch ablehnen kann oder bewusst auf eine Karte wartet."
+      },
+      {
+        "type": "probability_management",
+        "label": "Mit fehlenden Zahlen kalkulieren",
+        "explanation": "Da ein Teil der Karten ungesehen aus dem Spiel entfernt wird, bleibt unsicher, ob eine erhoffte Verbindungskarte überhaupt auftauchen kann."
+      }
+    ],
+    "distinctive_traits": [
+      "Eine einzige binäre Zugentscheidung erzeugt überraschend viele taktische und psychologische Abwägungen.",
+      "Der Preis einer Karte steigt sichtbar mit jeder Ablehnung, während ihre persönliche Nützlichkeit für jeden Spieler unterschiedlich ist.",
+      "Zusammenhängende Zahlenfolgen verwandeln hohe Einzelwerte in potenziell günstige Anschlüsse und machen die Auslagen aller Spieler strategisch lesbar.",
+      "Verdeckte Chipvorräte schaffen Bluff- und Einschätzungsmomente, ohne dass formale Verhandlungen nötig sind.",
+      "Ungesehen entfernte Karten verhindern vollständige Berechenbarkeit und machen das Hoffen auf Lückenschlüsse riskant."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 5,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Ablehnung verändert den Wert der offenen Karte und zwingt den nächsten Spieler zur gleichen Entscheidung. Sichtbare Kartenreihen zeigen unterschiedliche Interessen, sodass man Karten gezielt weiterreichen, verteuern oder einem anderen Spieler vorenthalten kann.",
+    "tension": "Spannung entsteht vor allem durch schwindende Chips, wachsende Chipstapel auf unangenehmen Karten und die Frage, ob eine benötigte Anschlusszahl noch auftaucht. Besonders zugespitzt sind Umläufe, in denen mehrere Spieler kaum noch ablehnen können.",
+    "confrontation": "Man greift keine Auslage direkt an, kann anderen aber bewusst schlechte Karten zuschieben oder für sie nützliche Karten früh nehmen. Die Gegnerschaft ist klar spürbar, bleibt jedoch meist leicht und indirekt.",
+    "planning_vs_reacting": "Eine grobe Planung besteht darin, Kartenfolgen aufzubauen und Chips zu schonen. Da immer nur die aktuelle Karte entschieden wird und unbekannt bleibt, welche Zahlen noch kommen, dominiert taktische Anpassung gegenüber langfristiger Strategie.",
+    "uncertainty_and_luck": "Die Reihenfolge der Karten und die ungesehen entfernten Zahlen beeinflussen, ob Reihen geschlossen werden können. Zufall schafft relevante Risiken, wird aber durch sichtbare Informationen, Chipmanagement und flexible Annahmeentscheidungen deutlich moderiert.",
+    "communication": "Verbale Kommunikation ist nicht erforderlich; Blicke, Kommentare und spielerisches Drängen entstehen häufig von selbst. Die eigentliche Interaktion läuft über Entscheidungen und das Lesen der Auslagen sowie vermuteter Chipreserven.",
+    "downtime_and_parallel_play": "Züge bestehen meist aus einer sehr kurzen Entscheidung, und jede Ablehnung betrifft unmittelbar den nächsten Spieler. Parallel ausgeführt wird wenig, doch die Wartezeit ist minimal und die offene Karte bleibt für alle relevant.",
+    "humor": "Komik entsteht vor allem durch wiederholt weitergereichte Problemkarten, plötzlich leere Chipvorräte und sichtbare Fehlkalkulationen. Sie ist ein Nebenprodukt der Gruppendynamik, nicht der abstrakten Gestaltung selbst.",
+    "emotional_intensity": "Die kurzen Entscheidungen erzeugen kleine Spitzen aus Hoffnung, Schadenfreude, Erleichterung und Reue. Einzelne Karten können stark schmerzen, die insgesamt leichte Struktur begrenzt jedoch die emotionale Schwere.",
+    "theme": "Das Spiel ist nahezu vollständig abstrakt. Das höfliche Ablehnen im Titel beschreibt zwar die zentrale Handlung, erzeugt aber weder eine ausgeprägte Rolle noch eine thematische Welt.",
+    "player_agency": "Spieler kontrollieren, wann sie Chips ausgeben und welche Karten sie akzeptieren. Die Kartenfolge und fehlende Zahlen können Pläne vereiteln, doch effizientes Chipmanagement und gutes Lesen der Mitspieler haben erheblichen Einfluss.",
+    "mistakes_and_recovery": "Unnötig ausgegebene Chips oder eine teure isolierte Karte können lange nachwirken, weil Ressourcen knapp sind. Spätere Anschlusskarten oder ein lukrativer Chipstapel ermöglichen Erholung, sind aber nicht verlässlich."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Alle reagieren auf dieselbe offene Karte, deren Attraktivität sich durch die Entscheidungen der Gruppe verändert. Man beobachtet, welche Zahlen an fremde Reihen anschließen, wer vermutlich wenige Chips besitzt und wer eine Karte besonders dringend vermeiden möchte. Das erlaubt gezieltes Weiterreichen und gelegentliches Wegnehmen, ohne direkte Angriffsaktionen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "hand_management",
+      "tempo_management",
+      "threat_assessment"
+    ],
+    "description": "Die formale Auswahl ist klein, aber die Bewertung hängt von mehreren Faktoren ab: unmittelbare Minuspunkte, mögliche Reihenanschlüsse, Chipgewinn, eigene Reserven, fremde Auslagen und die Chance, dass benötigte Zahlen überhaupt noch im Stapel liegen. Entscheidungen sind meist schnell, aber selten rein mechanisch.",
+    "interesting_dilemmas": "Soll man eine schlechte Karte mit vielen Chips als wirtschaftlich sinnvollen Verlust nehmen, eine für den Gegner nützliche Karte blockieren oder noch einmal bezahlen und riskieren, später ohne Ablehnungsmöglichkeit dazustehen? Ebenso heikel ist die Frage, ob man auf eine zukünftige Anschlusszahl vertraut, obwohl sie ungesehen entfernt worden sein könnte.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer Chips zu freigiebig ausgibt, verliert später Wahlfreiheit und kann zu einer sehr teuren Karte gezwungen werden. Auch das Überschätzen einer möglichen Zahlenfolge kann hohe isolierte Minuspunkte hinterlassen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die nächste Zahl ist unbekannt, ein Teil des Kartensatzes fehlt ungesehen, und die Chipvorräte der Mitspieler sind verdeckt. Dadurch kann man weder sichere Reihenanschlüsse noch die Zahlungsfähigkeit der anderen vollständig berechnen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstraktes Ablehnen unerwünschter Zahlenkarten",
+    "integration_level": "decorative",
+    "description": "Der Titel rahmt das Bezahlen eines Chips als höfliches Nein, doch Zahlen, Chips und Reihenbildung bleiben abstrakte Wertungsmechanismen. Das Thema erleichtert das Verständnis der Kernaktion, trägt aber kaum zur Bedeutung einzelner Entscheidungen bei.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "humorous",
+      "focused",
+      "tactical",
+      "competitive",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede Ablehnung, zählt gedanklich mögliche Chipreserven, prüft Anschlüsse an alle sichtbaren Kartenreihen und hofft, dass die offene Karte noch einmal herumkommt oder vorher von jemand anderem genommen wird.",
+    "communication_style": [
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "regret"
+    ],
+    "secondary": [
+      "satisfaction",
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "laughter",
+      "surprise",
+      "greed",
+      "hope",
+      "rivalry"
+    ],
+    "description": "Das Spiel lebt von kleinen, häufigen emotionalen Ausschlägen: Erleichterung über einen günstigen Anschluss, Gier angesichts eines großen Chipstapels, Druck bei knappen Reserven und Reue nach einer zu langen Ablehnungsserie. Schadenfreude und Lachen entstehen, wenn jemand eine offensichtlich unangenehme Karte nicht mehr abweisen kann."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System liefert komische Situationen, wenn eine gefürchtete Karte mehrfach die Runde macht oder jemand nach demonstrativer Ablehnung doch zugreifen muss. Wie stark diese Momente ausgespielt werden, hängt deutlich von der Gesprächigkeit der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht indirekt durch das Verteuern und Weiterreichen von Karten sowie durch das Wegnehmen günstiger Anschlüsse. Niemand zerstört fremde Karten, doch man kann die sichtbaren Bedürfnisse anderer gezielt gegen sie verwenden.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie bewegt sich in einem schnellen Rhythmus aus Ablehnen, Chip ablegen und gelegentlichem Zugreifen. Einzelne Karten erzeugen längere Spannungsbögen über mehrere Umläufe, ohne den Ablauf wesentlich zu verlangsamen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Die eigene Entscheidung folgt meist nach wenigen Sekunden. Da jede Aktion den Chipwert der aktuellen Karte verändert und die Reserven der anderen offenbart oder verschleiert, bleibt man auch außerhalb des eigenen Zuges aufmerksam.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Kernregel ist unmittelbar verständlich; Können zeigt sich erst in Chipökonomie, Wahrscheinlichkeitsabschätzung, dem Lesen fremder Interessen und der Bewertung, wann ein nominell hoher Kartenwert dennoch günstig ist.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind die Chipreserven noch komfortabel, und erste Karten legen fest, welche Zahlenbereiche später als Anschlüsse interessant werden. Ablehnungen wirken zunächst relativ billig.",
+    "midgame": "Sichtbare Reihen schaffen klare Interessen, während Chipvorräte auseinanderlaufen. Karten mit vielen Chips werden zu umkämpften Gelegenheiten, und das Weiterreichen wird zunehmend gezielt.",
+    "endgame": "Knappere Reserven erhöhen den Zwang, auch unangenehme Karten zu nehmen. Späte Anschlusskarten können Wertungen stark verbessern, während isolierte hohe Zahlen besonders schmerzhaft bleiben.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Das Material und die Grundentscheidung bleiben konstant, doch Kartenreihenfolge, ungesehen entfernte Zahlen, wechselnde Chipverteilungen und unterschiedliche Risikobereitschaft erzeugen stark variierende Situationen. Die strategische Bandbreite ist nicht riesig, aber taktische Verläufe und soziale Lesbarkeit ändern sich deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Entscheidende Anschlusszahlen können fehlen",
+      "why_it_may_bother_some_players": "Eine vernünftig aufgebaute Kartenfolge kann teuer bleiben, weil die benötigte Zahl ungesehen aus dem Spiel entfernt wurde oder zu spät erscheint.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Chipvorräte erschweren exakte Kalkulation",
+      "why_it_may_bother_some_players": "Wer vollständige Berechenbarkeit bevorzugt, kann es als störend empfinden, dass die Zahlungsfähigkeit der anderen nur geschätzt oder erinnert werden kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Schlechtes Chipmanagement kann die Wahlfreiheit abrupt beenden",
+      "why_it_may_bother_some_players": "Einige unnötige Ablehnungen können dazu führen, dass man später eine sehr ungünstige Karte zwingend nehmen muss.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Ständig wiederkehrende binäre Entscheidung",
+      "why_it_may_bother_some_players": "Spieler, die vielfältige Aktionsarten oder langfristige Aufbaupfade suchen, können den engen Entscheidungsrahmen trotz seiner taktischen Tiefe als repetitiv empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "knappe, wiederkehrende Entscheidungen mit mehreren taktischen Ebenen mögen",
+      "gerne sichtbare Interessen und vermutete Ressourcen der Mitspieler beobachten",
+      "Freude an Risikomanagement und dem richtigen Zeitpunkt zum Nachgeben haben",
+      "leichte indirekte Konfrontation und Schadenfreude am Tisch mögen",
+      "mit unvollständiger Information und unsicheren Wahrscheinlichkeiten kalkulieren möchten",
+      "schnelle Abläufe mit sehr wenig Wartezeit bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien mit vielen unterschiedlichen Aktionsmöglichkeiten suchen",
+      "zufällig fehlende Schlüsselzahlen als unfair empfinden",
+      "keine Freude daran haben, anderen unangenehme Entscheidungen zuzuschieben",
+      "vollständig berechenbare Ressourcenstände bevorzugen",
+      "abstrakte Zahlenspiele ohne ausgeprägtes Thema wenig ansprechend finden",
+      "wiederkehrende binäre Entscheidungen schnell als monoton erleben"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "push_your_luck",
+      "controlled",
+      "social",
+      "low_downtime",
+      "high_agency",
+      "reactive",
+      "race_like",
+      "abstract"
+    ],
+    "similar_experience_tags": [
+      "interactive_risk_management",
+      "tactical_push_your_luck",
+      "shared_offer_game",
+      "resource_pressure_game",
+      "minimalist_card_game"
+    ],
+    "primary_experience_family": "Interaktives taktisches Risikomanagement",
+    "secondary_experience_families": [
+      "Push-your-Luck",
+      "Minimalistisches Kartenspiel",
+      "Indirekter Ressourcenkonflikt"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "No Thanks! kreist um eine einzige Entscheidung: eine offene Zahlenkarte nehmen oder einen knappen Chip bezahlen, um sie weiterzureichen. Karten sind Minuspunkte, doch in zusammenhängenden Reihen zählt nur die niedrigste Zahl; außerdem erhält der Nehmende alle auf der Karte gesammelten Chips. Dadurch werden Timing, Chipökonomie und das Lesen fremder Auslagen wichtiger als die schlichte Kartenhöhe. Die Interaktion ist hoch, aber überwiegend indirekt: Man verteuert Problemkarten, nimmt anderen günstige Anschlüsse weg und schätzt verdeckte Chipreserven. Zufällige Kartenreihenfolge und ungesehen entfernte Zahlen verhindern sichere Planung, während die kurzen Züge kaum Wartezeit erzeugen. Das Spiel passt besonders zu Spielern, die taktische Risikokalkulation, leichte Schadenfreude und elegante Entscheidungen unter unvollständiger Information mögen.",
+    "preference_match_signals": [
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Risikomanagement",
+      "mag kurze Entscheidungen mit wenig Downtime",
+      "mag unvollständige Information",
+      "mag das Lesen gegnerischer Interessen",
+      "mag abstrakte Kartenspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Kartenzufall",
+      "möchte langfristige Aufbauplanung",
+      "mag keine konfrontative Schadenfreude",
+      "möchte vielfältige Aktionsmöglichkeiten",
+      "bevorzugt stark integrierte Themen",
+      "mag keine verdeckten Ressourcenstände"
+    ],
+    "comparison_keywords": [
+      "high_interaction",
+      "tactical",
+      "risk_management",
+      "push_your_luck",
+      "timing",
+      "hidden_resources",
+      "set_sequences",
+      "shared_offer",
+      "low_downtime",
+      "abstract",
+      "opponent_reading",
+      "resource_pressure"
+    ],
+    "embedding_text": "No Thanks! ist ein minimalistisches, hoch interaktives Kartenspiel über das Vermeiden und gezielte Akzeptieren von Minuspunkten. Eine offene Zahlenkarte wandert durch die Runde: Man nimmt sie samt angesammelten Chips oder bezahlt einen eigenen Chip, um sie weiterzugeben. Da bei zusammenhängenden Zahlenfolgen nur die niedrigste Karte zählt, kann eine hohe Zahl als Anschluss wertvoll sein, während eine isolierte Karte teuer bleibt. Die zentralen Entscheidungen betreffen Chipökonomie, Timing, Risikobereitschaft und die Frage, ob eine erhoffte Verbindungskarte überhaupt noch im Stapel liegt. Sichtbare Auslagen machen die Interessen der Mitspieler lesbar; verdeckte Chipvorräte und ungesehen entfernte Karten erhalten Unsicherheit. Interaktion entsteht durch das Verteuern unangenehmer Karten, das Wegnehmen fremder Anschlüsse und den Druck auf Spieler mit vermutlich knappen Reserven. Die Züge sind sehr kurz, dennoch bleibt man ständig beteiligt, weil jede Ablehnung den Wert der aktuellen Karte verändert. Das Spiel wirkt taktisch, angespannt, opportunistisch und oft spielerisch schadenfroh, ohne starke direkte Angriffe oder notwendige Verhandlungen. Zufall beeinflusst Anschlussmöglichkeiten, wird aber durch flexible Entscheidungen und gutes Ressourcenmanagement begrenzt. Reibung entsteht für Spieler, die vollständige Berechenbarkeit, langfristige Aufbaupfade, vielfältige Aktionen oder ein starkes Thema erwarten. Besonders passend ist es für Gruppen, die elegante Risikokalkulation, psychologisches Lesen und schnelle Partien mit kaum Wartezeit mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

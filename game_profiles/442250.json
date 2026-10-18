@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sea Salt & Paper: Extra Pepper",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Sea Salt & Paper um neue Karten und Effekte, die in das bekannte Sammel-, Aktions- und Rundenendspiel eingemischt werden. Man zieht Karten, bildet punkteträchtige Kombinationen und entscheidet, wann man die Runde beendet oder mit einer riskanten Ansage auf zusätzliche Punkte spielt. Extra Pepper erhöht vor allem die taktische Vielfalt und die Zahl ungewöhnlicher Wechselwirkungen, ohne den schnellen, leicht konfrontativen Kern grundlegend zu verändern.",
+    "core_hook": "Neue Karteneffekte würzen das vertraute Rennen um Sets und den richtigen Rundenabschluss mit zusätzlichen taktischen Optionen und überraschenderen Kombinationen.",
+    "player_mindset": "Welche Kombination bringt mir jetzt den grössten Nutzen, was verraten die offenen Ablagen über die Hände der anderen, und sollte ich die Runde bereits beenden oder noch auf einen stärkeren Abschluss setzen?",
+    "one_paragraph_summary": "Extra Pepper ist keine eigenständige Erfahrung, sondern ein Variabilitätsmodul für Sea Salt & Paper. Der Kern bleibt ein kompaktes Kartenspiel aus Handmanagement, Set Collection, offenen Ablagen und einem Push-your-Luck-artigen Rundenende: Kartenkombinationen liefern Punkte oder Aktionen, während man den Fortschritt der Konkurrenz aus sichtbaren Informationen abschätzt. Die zusätzlichen Karten erweitern den taktischen Werkzeugkasten und machen Partien weniger routiniert, erhöhen aber zugleich den Erklärungsbedarf und die Zahl situativer Effekte. Das Spielgefühl bleibt flott, opportunistisch und leicht gemein, mit moderatem Ziehglück, guter Entscheidungsfreiheit und kurzen Spannungsspitzen rund um Ansagen und Rundenende."
+  },
+  "core_experience": {
+    "what_you_do": "Die Erweiterung wird in das Grundspiel integriert. Man zieht weiterhin entweder verdeckt oder aus offenen Ablagen, sammelt Kartenfamilien und Paare, nutzt ausgespielte Kombinationen für Aktionen und beobachtet, welche Karten die Konkurrenz nimmt. Neue Karten verändern dabei Wertungen, Aktionsmöglichkeiten oder die Nutzung bestehender Kombinationen und erweitern so die taktischen Wege zum Rundenende.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Mehr situative Optionen",
+        "explanation": "Die neuen Effekte schaffen zusätzliche Gründe, Pläne an offene Karten, gezogene Hände und gegnerische Sammlungen anzupassen."
+      },
+      {
+        "type": "combo_building",
+        "label": "Erweiterte Kartenkombinationen",
+        "explanation": "Bekannte Sets und Paare erhalten neue Ergänzungen und Wechselwirkungen, wodurch sich mehr ungewöhnliche oder spezialisierte Hände ergeben."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Gewürztes Rundenendspiel",
+        "explanation": "Die zentrale Frage, ob man sicher beendet oder für einen besseren Ertrag weiterspielt beziehungsweise eine riskante Ansage wagt, bleibt der wichtigste Spannungsmotor."
+      },
+      {
+        "type": "information_management",
+        "label": "Lesen der offenen Auslage",
+        "explanation": "Offene Ablagen und genommene Karten liefern Hinweise auf gegnerische Pläne; die zusätzlichen Kartentypen machen diese Hinweise vielfältiger, aber auch schwerer eindeutig zu deuten."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert nicht den Grundrhythmus, sondern verbreitert den Kartenraum mit neuen Effekten und Kombinationen.",
+      "Neue Karten können modular verwendet werden, sodass die Gruppe den Umfang der zusätzlichen Komplexität steuern kann.",
+      "Die Mischung aus verdecktem Ziehen und offenen Ablagen bleibt zugleich Glücksquelle und Informationsspiel.",
+      "Der Wert der Erweiterung liegt stärker in Abwechslung und Entdeckung als in einem völlig neuen strategischen System.",
+      "Zusätzliche Symbole und Sonderwirkungen erhöhen die taktische Dichte eines ansonsten sehr kompakten Kartenspiels."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Interaktion entsteht durch Konkurrenz um offene Karten, das Beobachten gegnerischer Sammlungen, Aktionskombinationen und die Möglichkeit, eine Runde zu einem für andere ungünstigen Zeitpunkt zu beenden. Extra Pepper erweitert die Zahl der Effekte, über die Hände und Auslagen indirekt aufeinander einwirken.",
+    "tension": "Spannung baut sich vor allem auf, wenn jemand dem Schwellenwert für das Rundenende nahekommt. Jede weitere Karte kann eine Kombination vollenden, aber auch der Konkurrenz Zeit geben, selbst abzuschliessen oder eine Ansage zu bestrafen.",
+    "confrontation": "Die Konkurrenz ist klar spürbar, bleibt aber meist kompakt und kartengesteuert. Man nimmt begehrte Karten weg, beeinflusst Hände über Effekte und setzt andere durch das Rundenende unter Druck, ohne dass langfristige Zerstörung im Mittelpunkt steht.",
+    "planning_vs_reacting": "Eine grobe Sammelrichtung ist sinnvoll, doch Kartenfluss, offene Ablagen und neue Effekte verlangen häufige Kurswechsel. Extra Pepper stärkt die taktische Improvisation stärker als langfristige Planung.",
+    "uncertainty_and_luck": "Verdecktes Ziehen und unbekannte Hände erzeugen merkliche Unsicherheit. Offene Ablagen, flexible Sammelwege und die Wahl zwischen offenem und verdecktem Nachziehen geben jedoch Kontrolle; Zufall prägt Chancen, entscheidet aber nicht jede Runde allein.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Kommentare, Bluff über die eigene Handstärke und Reaktionen auf riskante Ansagen können die Atmosphäre beleben, bleiben aber optional.",
+    "downtime_and_parallel_play": "Züge sind gewöhnlich kurz, und währenddessen kann man offene Karten, gegnerische Auslagen und den eigenen nächsten Zug beobachten. Die zusätzlichen Effekte können bei unerfahrenen Gruppen kurze Nachschlagepausen verursachen, erzeugen aber keine grundsätzlich lange Wartezeit.",
+    "humor": "Humor entsteht eher aus überraschenden Wendungen, Schadenfreude und fehlgeschlagenen Ansagen als aus einem ausdrücklich komischen System. Er hängt deutlich von der Tischkultur ab.",
+    "emotional_intensity": "Kurze Runden erzeugen konzentrierte Spitzen aus Hoffnung, Gier, Erleichterung und Frust. Besonders eine riskante Ansage oder ein unerwartetes Rundenende kann emotional wirken, ohne dass die Partie dauerhaft hochdramatisch wird.",
+    "theme": "Die maritime Origami-Ästhetik gibt Kartenfamilien und Symbolen Identität, doch die neuen Effekte funktionieren überwiegend als abstrakte Kartenlogik. Das Thema unterstützt Lesbarkeit und Stimmung stärker als es Entscheidungen erklärt.",
+    "player_agency": "Die Wahl der Zugquelle, das Timing von Kombinationen und die Entscheidung über das Rundenende bieten regelmässig bedeutsame Kontrolle. Schlechte Ziehfolgen können Optionen einschränken, lassen aber meist noch taktische Alternativen.",
+    "mistakes_and_recovery": "Übersehene Kombinationen, schlecht getimte Aktionen oder eine verfrühte Ansage können eine Runde kosten. Da in mehreren kurzen Runden gewertet wird und Rückstände nicht zwingend dauerhaft eskalieren, bleiben Aufholchancen vorhanden."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "take_that",
+      "information_exchange"
+    ],
+    "description": "Die offene Ablage ist ein gemeinsamer Informations- und Konkurrenzraum: Eine genommene Karte kann den eigenen Plan vollenden und zugleich eine gegnerische Kombination verhindern. Ausgespielte Paare und neue Erweiterungseffekte greifen situativ in Hände oder Kartenflüsse ein. Hinzu kommt das Rennen um den richtigen Rundenabschluss, durch den selbst ein scheinbar solitärer Sammelzug unmittelbaren Zeitdruck auf alle anderen ausübt.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "hand_management",
+      "probability_assessment",
+      "opportunism",
+      "information_management",
+      "prioritization"
+    ],
+    "description": "Entscheidungen drehen sich um die Wahl zwischen sicherer offener Karte und ungewissem verdecktem Zug, die Priorisierung konkurrierender Sets, den Einsatz von Aktionspaaren und das Timing des Rundenendes. Die neuen Karten erhöhen die Zahl situativer Linien, ohne daraus ein langfristig berechenbares Strategiespiel zu machen.",
+    "interesting_dilemmas": "Eine offen passende Karte ist verlässlich, kann aber eine wertvollere verdeckte Chance ausschliessen; eine Aktionskombination bringt sofortigen Nutzen, legt jedoch Informationen offen. Besonders wichtig bleibt die Abwägung, ob die eigene Hand bereits stark genug zum Beenden ist oder ob ein weiterer Zug den Vorsprung vergrössert und zugleich das Risiko eines gegnerischen Abschlusses erhöht.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein falsch eingeschätzter Gegner, eine verschenkte Synergie oder eine riskante Ansage kann die aktuelle Runde deutlich drehen. Die Folgen bleiben meist auf überschaubare Wertungsabschnitte begrenzt und sind daher selten dauerhaft vernichtend.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge des Stapels und verdeckte Hände verhindern vollständige Berechnung. Gleichzeitig liefern offene Ablagen, ausgespielte Karten und das Zugverhalten der anderen verwertbare Hinweise. Extra Pepper vergrössert den möglichen Effekt- und Kombinationsraum, wodurch die Absichten anderer etwas schwerer zu lesen sind.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Maritime Motive und Meereswesen in einer Welt aus Papier-Origami",
+    "integration_level": "decorative",
+    "description": "Die Karten zeigen gefaltete Meeresmotive und schaffen eine klare, eigenständige Atmosphäre. Sets und Aktionen sind jedoch primär über Symbole und Kartenfunktionen verständlich; auch die zusätzlichen Extra-Pepper-Effekte erzählen kaum konkrete maritime Vorgänge.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "tense",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche offenen Karten genommen oder abgelegt werden, merkt sich sichtbare Kombinationen und schätzt ab, wer bald die Runde beenden könnte. Da sich die Auslage schnell verändert, ist Vorausplanung sinnvoll, aber selten vollständig stabil.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "regret",
+      "cleverness"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "relief",
+      "greed",
+      "schadenfreude",
+      "rivalry"
+    ],
+    "description": "Das Spiel erzeugt kleine, häufige Belohnungen durch passende Karten und gelungene Kombinationen. Dem stehen das Bedauern über eine knapp verpasste Karte, die Unsicherheit vor dem nächsten Zug und die Schadenfreude über eine gescheiterte Ansage gegenüber. Extra Pepper erhöht vor allem die Überraschung und Entdeckerfreude durch neue Wechselwirkungen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Komische Momente entstehen meist, wenn eine selbstbewusste Ansage scheitert, eine begehrte Karte unmittelbar weggeschnappt wird oder ein Effekt unerwartet den Plan verändert. Das Kartensystem selbst zielt nicht primär auf Humor.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "stealing",
+      "racing",
+      "take_that"
+    ],
+    "description": "Konflikt zeigt sich vor allem im Wegnehmen offener Karten, in einzelnen handverändernden Aktionen und im Wettlauf um das Rundenende. Die Angriffe sind spürbar, aber kurzlebig; sie zerstören gewöhnlich keine über lange Zeit aufgebaute Position.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Der vertraute Rhythmus aus Ziehen, gegebenenfalls Ausspielen und Ablegen bleibt schnell und leicht nachvollziehbar. Extra Pepper fügt mehr Kartentext beziehungsweise Symbolwirkungen hinzu, sodass die ersten Partien mit den neuen Modulen etwas weniger glatt laufen können. Nach der Eingewöhnung dominieren weiterhin kurze Züge und rasche Veränderungen der offenen Auslage.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist gering. Fremde Züge bleiben relevant, weil jede genommene oder abgelegte Karte die eigenen Optionen verändert und ein Rundenende jederzeit näher rücken kann.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur bleibt einfach; Meisterschaft liegt im Lesen der Ablagen, im flexiblen Bewerten von Karten und im Timing. Die Erweiterung erhöht weniger die strukturelle Regelhürde als die Zahl der Effekte, die man kennen und gegeneinander abwägen muss.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Sammelrichtungen sichtbar, bleiben aber noch flexibel. Neue Kartentypen laden dazu ein, ungewohnte Kombinationen auszuprobieren.",
+    "midgame": "Offene Ablagen und ausgespielte Karten liefern zunehmend Informationen. Konkurrenz um passende Karten und die Frage, wer dem Rundenende nahekommt, werden wichtiger.",
+    "endgame": "Sobald eine Hand den nötigen Wert erreicht, verdichtet sich die Partie zu einer Timing- und Risikofrage: sofort sicher beenden, eine riskante Ansage wagen oder noch auf eine bessere Kombination hoffen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Der Hauptbeitrag von Extra Pepper ist zusätzliche Abwechslung. Neue Karten und modular einsetzbare Effekte verändern verfügbare Kombinationen, Prioritäten und taktische Chancen. Der grundlegende Ablauf bleibt gleich, doch die grössere Kartenvielfalt reduziert Routine und eröffnet mehr spezialisierte Hände; wer eine radikal neue Spielstruktur erwartet, erhält dagegen vor allem Variation innerhalb des bestehenden Systems."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Merklicher Einfluss des Kartenziehens",
+      "why_it_may_bother_some_players": "Passende Karten können zufällig erscheinen, und verdeckte Züge belohnen mitunter eine weniger fundierte Entscheidung stärker als sorgfältiges Lesen der offenen Ablagen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Mehr unterschiedliche Karteneffekte",
+      "why_it_may_bother_some_players": "Die Erweiterung schwächt die unmittelbare Eleganz des Grundspiels etwas, weil zusätzliche Symbole und Sonderwirkungen gelernt und korrekt kombiniert werden müssen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Situative Eingriffe in gegnerische Hände und Pläne",
+      "why_it_may_bother_some_players": "Wer das Grundspiel vor allem als entspanntes Sammelspiel schätzt, kann handverändernde oder wegnehmende Effekte als unnötig störend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Schwer exakt einschätzbare Handstärke",
+      "why_it_may_bother_some_players": "Trotz sichtbarer Hinweise bleibt unklar, wie nahe andere tatsächlich am Rundenende sind; zusätzliche Karten vergrössern den möglichen Kombinationsraum.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erweiterung statt eigenständigem Spiel",
+      "why_it_may_bother_some_players": "Extra Pepper setzt Sea Salt & Paper voraus und bietet vor allem mehr Kartenvielfalt, nicht einen grundsätzlich neuen Ablauf oder ein separates Spielerlebnis.",
+      "severity": "major",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Sea Salt & Paper mögen, aber mehr Kartenvielfalt und neue Kombinationen wünschen",
+      "gerne aus wechselnden Kartenlagen taktisch improvisieren",
+      "offene Ablagen und gegnerische Sammlungen aufmerksam beobachten",
+      "Push-your-Luck-Entscheidungen beim Rundenende mögen",
+      "kurze, interaktive Kartenspiele mit moderatem Zufall schätzen",
+      "zusätzliche Effekte lieber modular als als vollständigen Systemumbau integrieren"
+    ],
+    "less_suitable_for_players_who": [
+      "eine eigenständig spielbare Erweiterung oder einen grundlegend neuen Spielmodus erwarten",
+      "die besondere Schlichtheit des Grundspiels möglichst unverändert bewahren möchten",
+      "Kartenziehglück als starken Störfaktor empfinden",
+      "Eingriffe in die eigene Hand oder das Wegnehmen benötigter Karten frustrierend finden",
+      "vollständig langfristig planbare Kartenspiele bevorzugen",
+      "zusätzliche Symbole und situative Sonderwirkungen vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "highly_interactive",
+      "push_your_luck",
+      "high_agency",
+      "low_downtime",
+      "highly_variable",
+      "race_like",
+      "combo_driven"
+    ],
+    "similar_experience_tags": [
+      "tactical_set_collection",
+      "interactive_hand_management",
+      "push_your_luck_race",
+      "open_discard_information_game",
+      "modular_card_expansion"
+    ],
+    "primary_experience_family": "Taktisches Set-Collection-Kartenspiel mit Push-your-Luck-Rundenende",
+    "secondary_experience_families": [
+      "Interaktives Handmanagement",
+      "Kombinationsorientiertes Kartenspiel",
+      "Modulare Variabilitätserweiterung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Extra Pepper ist eine modulare Erweiterung für Sea Salt & Paper und nicht eigenständig spielbar. Sie ergänzt neue Karten und Effekte, während der Kern aus Kartenziehen, Set Collection, Aktionspaaren und dem riskanten Timing des Rundenendes erhalten bleibt. Die offenen Ablagen erzeugen Konkurrenz und Informationen: Man nimmt passende Karten, verweigert sie anderen und beobachtet, wer bald abschliessen könnte. Verdecktes Ziehen und unbekannte Hände sorgen für moderaten Zufall, doch flexible Sammelwege und Timingentscheidungen vermitteln weiterhin gute Kontrolle. Die Erweiterung macht das Spiel variabler, kombinatorischer und etwas erklärungsintensiver, ohne seinen flotten, opportunistischen Charakter zu ersetzen. Sie passt besonders zu Gruppen, die das Grundspiel bereits mögen und mehr taktische Überraschungen wünschen; Puristen könnten die zusätzliche Effektvielfalt als Verlust an Eleganz empfinden.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag interaktive Set Collection",
+      "mag Push-your-Luck beim Rundenende",
+      "mag offene Ablagen als Informationsquelle",
+      "mag kurze Züge und geringe Downtime",
+      "mag neue Kartenkombinationen",
+      "mag modulare Erweiterungen"
+    ],
+    "preference_mismatch_signals": [
+      "möchte ein eigenständig spielbares Spiel",
+      "mag keinen merklichen Kartenziehzufall",
+      "möchte die Schlichtheit des Grundspiels unverändert bewahren",
+      "mag keine Eingriffe in die eigene Hand",
+      "bevorzugt langfristig stabile Planung",
+      "mag keine zusätzlichen Sonderwirkungen"
+    ],
+    "comparison_keywords": [
+      "expansion",
+      "set_collection",
+      "hand_management",
+      "push_your_luck",
+      "tactical",
+      "open_discard_piles",
+      "card_combos",
+      "interactive",
+      "race_to_end_round",
+      "moderate_luck",
+      "low_downtime",
+      "modular_content",
+      "take_that",
+      "high_variability"
+    ],
+    "embedding_text": "Sea Salt & Paper: Extra Pepper ist eine nicht eigenständig spielbare, modular nutzbare Erweiterung, die neue Karten und Effekte in das taktische Set-Collection-System des Grundspiels einfügt. Man zieht verdeckt oder aus offenen Ablagen, sammelt Kartenfamilien, bildet Aktionspaare und entscheidet, wann die eigene Hand stark genug ist, um die Runde zu beenden oder eine riskantere Ansage zu wagen. Der zentrale Reiz bleibt das Zusammenspiel aus Handmanagement, Wahrscheinlichkeitsabwägung und Timing. Offene Karten liefern Informationen über gegnerische Pläne und sind zugleich umkämpfte Ressourcen; eine passende Karte zu nehmen kann die eigene Kombination vollenden und sie einem Mitspieler verweigern. Neue Effekte erweitern den Kombinationsraum, fördern taktische Kurswechsel und erhöhen die Variabilität, machen das elegante Grundsystem aber etwas erklärungsintensiver. Verdecktes Ziehen und unbekannte Hände erzeugen moderaten Zufall und Unsicherheit, während flexible Sammelwege, die Wahl der Zugquelle und das Rundenend-Timing ein deutliches Gefühl von Kontrolle bewahren. Die Atmosphäre ist flott, konzentriert, opportunistisch und leicht konfrontativ. Spannung entsteht vor allem, wenn mehrere Hände dem Abschluss nahekommen und jeder weitere Zug zwischen Gier und Sicherheitsdenken abwägt. Kommunikation ist optional; Beobachtung ist wichtiger als Verhandlung. Typische Emotionen sind Vorfreude auf passende Karten, Befriedigung durch Kombinationen, Bedauern über verpasste Chancen und Schadenfreude bei gescheiterten Ansagen. Geeignet ist die Erweiterung für Fans des Grundspiels, die mehr Abwechslung und Wechselwirkungen wünschen; weniger passend für Puristen, die maximale Schlichtheit oder geringe Zufallsabhängigkeit bevorzugen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Zusammensetzung und Funktionsweise einzelner Extra-Pepper-Module ist weniger sicher als die Einordnung ihres Gesamteinflusses auf das Grundspiel.",
+      "Die Intensität direkter handverändernder Effekte hängt davon ab, welche Erweiterungskarten beziehungsweise Module gemeinsam verwendet werden.",
+      "Da es sich um eine Erweiterung handelt, beziehen sich mehrere Erlebniswerte zwangsläufig auf das resultierende Gesamtspiel mit Sea Salt & Paper."
+    ]
+  }
+}

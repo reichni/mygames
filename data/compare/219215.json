@@ -1,0 +1,132 @@
+{
+  "id": 219215,
+  "name": "Werwörter",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2017,
+  "minPlayers": 4,
+  "maxPlayers": 10,
+  "recommendedPlayersRaw": "4-10",
+  "bestPlayersRaw": "6-7",
+  "minPlaytime": 10,
+  "maxPlaytime": 10,
+  "complexity": 1.15,
+  "rating": 7.09,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 3,
+    "tactical_adaptation": 9,
+    "uncertainty": 9,
+    "luck_influence": 4,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 1,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag soziale Deduktion",
+    "mag Wortassoziation und Ja-Nein-Fragen",
+    "mag Bluff und verborgenes Wissen",
+    "mag hohe Spielerinteraktion",
+    "mag taktische Anpassung unter Zeitdruck",
+    "mag lebhaftes Tischgespräch",
+    "mag geringe Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Beschuldigungen oder sozialen Verdacht",
+    "mag keine gruppenabhängigen Spiele",
+    "möchte langfristig strategisch planen",
+    "mag keine sprachabhängigen Herausforderungen",
+    "möchte keine dominanten Gesprächsteilnehmer",
+    "mag keine wechselnde Schwierigkeit durch Wortauswahl"
+  ],
+  "comparison_keywords": [
+    "social_deduction",
+    "word_game",
+    "hidden_roles",
+    "bluffing",
+    "asymmetric_information",
+    "yes_no_questions",
+    "timed_discussion",
+    "high_interaction",
+    "group_dependent",
+    "low_downtime",
+    "psychological_reading",
+    "cooperative_search"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Gruppe versucht durch Ja-Nein-Fragen ein geheimes Wort zu erraten, während verborgene Rollen den Gesprächsverlauf unterstützen oder sabotieren. Nach der Wortrunde folgt eine kurze soziale Deduktion: Je nach Erfolg suchen die Dorfbewohner den Werwolf oder die Werwölfe versuchen, die Seherin zu entlarven. Der Reiz liegt weniger im reinen Wortwissen als darin, hilfreiche, irreführende und verdächtig präzise Fragen sozial zu deuten.",
+    "core_hook": "Eine kooperative Ja-Nein-Wortsuche wird zur verdeckten Rollenprüfung, weil jede hilfreiche oder hinderliche Frage zugleich ein Hinweis auf die Identität ihres Urhebers sein kann.",
+    "player_mindset": "Welche Frage grenzt das Wort effizient ein, ohne meine geheime Rolle zu verraten, und wer lenkt die Gruppe auffällig geschickt oder unauffällig in die falsche Richtung?"
+  },
+  "compact_summary": "Werwörter verbindet eine gemeinsame Ja-Nein-Wortsuche mit verdeckten Rollen. Die Gruppe befragt den Bürgermeister, um ein geheimes Wort zu finden; Werwölfe kennen es und sabotieren subtil, während die Seherin ebenfalls informiert ist und helfen muss, ohne sich zu verraten. Jede Frage erfüllt daher zwei Funktionen: Sie grenzt das Wort ein und liefert Hinweise auf die Absicht der fragenden Person. Das Spiel ist extrem interaktiv, kommunikativ und reaktiv, mit kaum formaler Wartezeit. Zeitdruck begrenzt Analyse und erzeugt eine lebhafte, verdächtige Atmosphäre. Zufall wirkt vor allem über Rollen- und Wortauswahl, während Erfolg stark von Fragen, Tarnung und sozialer Beobachtung abhängt. Besonders passend ist es für Gruppen, die Wortassoziation, Bluff, schnelle Diskussionen und kurze Deduktionsbögen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Wortassoziationen mit sozialer Deduktion verbinden",
+      "Freude daran haben, Absichten aus Formulierung, Timing und Zurückhaltung zu lesen",
+      "unter Zeitdruck spontan Kategorien und trennscharfe Fragen bilden",
+      "Bluff und verborgenes Wissen lieber in kurzen, fokussierten Runden erleben",
+      "lebhaftes Tischgespräch, Verdächtigungen und Rechtfertigungen mögen",
+      "Spiele schätzen, in denen alle nahezu gleichzeitig beteiligt sind"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern bluffen, beschuldigen oder selbst unter Verdacht stehen",
+      "ruhige, streng geregelte Einzelzüge bevorzugen",
+      "sich in schnellen Gruppengesprächen nur schwer Gehör verschaffen",
+      "eine weitgehend sprachunabhängige Herausforderung suchen",
+      "stark unterschiedliche Rundenschwierigkeit durch die Wortauswahl störend finden",
+      "langfristige strategische Planung statt spontaner sozialer Anpassung möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächskultur und Wortassoziationen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Zurückhaltende, sehr ungleich aktive oder sprachlich unterschiedlich sichere Gruppen können weniger ausgewogene und weniger aussagekräftige Runden erleben."
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Schnelle Personen können die Wortsuche an sich ziehen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Fragen besonders schnell formuliert, kann anderen wenig Raum lassen und zugleich einen grossen Teil der sozialen Hinweise produzieren."
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Beiträge werden auf versteckte Absichten geprüft",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Spieler können sich unwohl fühlen, wenn Versprecher, Schweigen oder harmlose Denkfehler öffentlich als Verdachtsmomente diskutiert werden."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Die Schwierigkeit hängt stark vom gewählten Wort ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Manche Begriffe lassen sich mit wenigen Kategorien eingrenzen, andere führen zu Sackgassen; dadurch können einzelne Runden deutlich leichter für eine Seite ausfallen."
+    },
+    {
+      "type": "bluff_dependency",
+      "aspect": "Informierte Rollen müssen glaubwürdig dosiert helfen oder sabotieren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ungern täuscht oder sein Vorwissen nur schwer verbergen kann, erlebt diese Rollen möglicherweise als stressig oder schnell durchschaubar."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Abfolge aus Wortsuche und Beschuldigung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Trotz wechselnder Wörter und Rollen bleibt der dramaturgische Ablauf ähnlich, was bei vielen unmittelbar aufeinanderfolgenden Runden repetitiv wirken kann."
+    }
+  ]
+}

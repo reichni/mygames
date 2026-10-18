@@ -1,0 +1,132 @@
+{
+  "id": 223040,
+  "name": "Fantastische Reiche",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2017,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "2-3",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.82,
+  "rating": 7.5,
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag Combo-Building",
+    "mag Handoptimierung",
+    "mag taktische Anpassung",
+    "mag indirekte Konkurrenz",
+    "mag variable Kartenpuzzles",
+    "mag Risikoabwägung beim Kartenziehen",
+    "mag kurze Züge und paralleles Planen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen relevanten Kartenziehzufall",
+    "möchte starke direkte Interaktion",
+    "mag keine verschachtelten Karteneffekte",
+    "möchte keine rechnerische Schlusswertung",
+    "erwartet starke thematische Immersion",
+    "möchte langfristige Pläne ohne häufige Anpassung verfolgen"
+  ],
+  "comparison_keywords": [
+    "combo_building",
+    "hand_management",
+    "hand_optimization",
+    "shared_discard_market",
+    "indirect_interaction",
+    "tactical_adaptation",
+    "card_draw",
+    "set_synergies",
+    "low_downtime",
+    "variable_scoring",
+    "push_or_secure",
+    "fantasy_theme"
+  ],
+  "short_profile": {
+    "elevator_description": "Man stellt aus einer kleinen Kartenhand ein möglichst punkteträchtiges Reich zusammen, indem man Karten zieht und jeweils eine andere offen abwirft. Der Reiz liegt in den zahlreichen Synergien, Bedingungen und Strafen: Eine scheinbar starke Karte kann die ganze Hand aufwerten oder zentrale Karten neutralisieren. Das Spiel fühlt sich wie ein kompaktes, wechselhaftes Kombinationspuzzle mit offenem Wettrennen um begehrte Karten an.",
+    "core_hook": "Nur die endgültige Kartenhand zählt, doch nahezu jede Karte verändert durch Boni, Strafen oder Neutralisierung den Wert mehrerer anderer Karten.",
+    "player_mindset": "Welche Karte verbessert mein gesamtes Synergienetz am stärksten, welche kann ich gefahrlos abgeben, und sollte ich auf eine perfekte Kombination hoffen oder eine robuste Hand absichern?"
+  },
+  "compact_summary": "Fantastische Reiche ist ein kompaktes Handoptimierungsspiel, in dem man durch fortlaufenden Kartentausch ein möglichst wertvolles Netz aus Boni, Strafen und Neutralisierungen bildet. Pro Zug wählt man zwischen einer unbekannten Karte vom Stapel und einer bekannten Karte aus der gemeinsamen Ablage und gibt anschließend selbst eine Karte frei. Der Kernreiz liegt im Combo-Building: Kartenwerte hängen stark von Klassen, Namen und Eigenschaften der übrigen Hand ab. Die Interaktion ist mittelstark und indirekt, weil Spieler um sichtbare Karten konkurrieren und mit jedem Abwurf fremde Optionen verändern. Planung ist möglich, doch Kartenzug und Auslage verlangen häufig taktische Kurswechsel. Das Spiel passt besonders zu Spielern, die dichte Synergiepuzzles, flexible Handplanung und kurze Züge mögen, aber keine starke direkte Konfrontation benötigen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus wenigen Karten dichte Synergien und Kombinationsketten konstruieren",
+      "Freude daran haben, Kartenwerte ständig im Kontext der gesamten Hand neu zu bewerten",
+      "taktische Anpassung und opportunistische Kurswechsel mögen",
+      "eine Mischung aus offenem Angebot und riskantem verdecktem Ziehen reizvoll finden",
+      "indirekte Konkurrenz bevorzugen, ohne den eigenen Spielbereich direkten Angriffen auszusetzen",
+      "kurze Zugstrukturen mit einem anspruchsvollen Optimierungspuzzle verbinden möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "Zufall beim Zugang zu entscheidenden Kombinationskarten stark ablehnen",
+      "eine immersive Fantasygeschichte oder ausgeprägtes Rollengefühl erwarten",
+      "direkte Konfrontation, Verhandlung oder intensive soziale Interaktion als Hauptreiz suchen",
+      "verschachtelte Kartentexte und rechnerische Schlusswertungen mühsam finden",
+      "eine langfristige Strategie ohne häufige Anpassung verfolgen möchten",
+      "frustriert sind, wenn ein übersehener Nebeneffekt eine ansonsten starke Hand deutlich entwertet"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Passende Karten können zufällig im richtigen oder falschen Moment erscheinen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein verdeckter Zug kann eine außergewöhnlich starke Kombination vollenden, während ein anderer Spieler trotz sinnvoller Entscheidungen keinen passenden Baustein findet."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Kartenwerte",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jede mögliche Wechselwirkung und jeden potenziellen Abwurf exakt durchrechnen möchte, kann den ansonsten schnellen Spielfluss deutlich bremsen."
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Aufwendige Schlusswertung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Boni, Strafen, Neutralisierungen und Sonderbedingungen müssen in der richtigen Reihenfolge geprüft werden; ohne Hilfsmittel sind Rechen- oder Regelfehler möglich."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Begrenzte Einschätzbarkeit gegnerischer Hände",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ob ein eigener Abwurf einem Gegner stark hilft, lässt sich oft nur vermuten. Wer vollständige strategische Transparenz erwartet, kann diese Unsicherheit als unbefriedigend empfinden."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Fantasythema dient überwiegend der Strukturierung des Kombinationspuzzles",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Trotz plausibler Kartenbeziehungen entsteht kaum das Gefühl, ein Reich zu führen oder eine fortlaufende Geschichte zu erleben."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Übersehene Kartentexte können große Punktverluste verursachen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine nicht bemerkte Strafe oder eine vorschnell abgelegte Schlüsselkarte kann mehrere Synergien gleichzeitig zerstören und ist häufig nicht mehr zu reparieren."
+    }
+  ]
+}

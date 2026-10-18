@@ -1,0 +1,413 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Pax Pamir: Second Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man baut ein persönliches Tableau aus politischen, militärischen und wirtschaftlichen Karten auf, setzt Spione und Stämme ein und beeinflusst die Vorherrschaft dreier fremder Koalitionen in Afghanistan. Der Kernreiz liegt darin, dass Loyalitäten nur Mittel zum persönlichen Sieg sind: Verbündete können dieselbe Koalition unterstützen und dennoch erbittert um Einfluss konkurrieren. Die Partie wirkt angespannt, opportunistisch und politisch, weil Kartenmarkt, Mehrheiten und Loyalitätswechsel die Lage fortlaufend verschieben.",
+    "core_hook": "Man unterstützt wechselnde Großmächte, ohne selbst eine davon zu verkörpern, und muss genau im richtigen Moment aus gemeinsamer Koalitionsstärke persönlichen Einfluss machen.",
+    "player_mindset": "Welche Koalition kann die nächste Dominanzprüfung gewinnen, wer profitiert davon stärker als ich, und wie kann ich die politische Lage mit möglichst wenig Vorwarnung zu meinen Gunsten drehen?",
+    "one_paragraph_summary": "Pax Pamir: Second Edition ist ein politisches Tableau- und Mehrheiten-Spiel, in dem jede Karte zugleich Fähigkeit, geografische Präsenz und Teil eines umkämpften Netzwerks sein kann. Man kauft Karten aus einem offenen Markt, spielt sie in den eigenen Hof, bewegt Armeen und Straßen, platziert Stämme und Spione und wechselt bei Bedarf die Loyalität. Entscheidend ist nicht dauerhafte territoriale Expansion, sondern das Timing der Dominanzprüfungen: Entweder setzt sich eine Koalition durch und nur deren loyale Spieler werten Einfluss, oder alle konkurrieren über ihre persönliche Präsenz. Dadurch entstehen fragile Zweckgemeinschaften, abrupte Seitenwechsel und eine hohe Bedeutung von Zugreihenfolge, Marktbeobachtung und Bedrohungsanalyse."
+  },
+  "core_experience": {
+    "what_you_do": "Man erwirbt Karten aus einem dynamischen Markt und nutzt sie, um einen Hof mit Aktionsmöglichkeiten aufzubauen. Darüber platziert und bewegt man Koalitionsarmeen, Straßen, eigene Stämme und Spione, besteuert Karten, verschenkt Einflussmarker, bekämpft Figuren und manipuliert die politische Lage. Dabei versucht man, bei den unregelmäßig auftauchenden Dominanzprüfungen entweder innerhalb der siegreichen Koalition den größten Einfluss zu besitzen oder bei ausbleibender Dominanz die stärkste persönliche Präsenz vorzuweisen.",
+    "central_appeal": [
+      {
+        "type": "political_positioning",
+        "label": "Opportunistische Loyalitätspolitik",
+        "explanation": "Loyalität ist keine feste Identität, sondern eine strategische Position. Man stärkt eine Koalition, solange sie nützt, und muss erkennen, wann ein Wechsel mehr bringt als weitere gemeinsame Aufbauarbeit."
+      },
+      {
+        "type": "interaction",
+        "label": "Dicht verflochtene Konkurrenz",
+        "explanation": "Marktkäufe, Kartensteuern, Spione, territoriale Kontrolle und Koalitionsmehrheiten greifen ineinander. Fast jede relevante Aktion verändert die Optionen oder Wertungsaussichten anderer."
+      },
+      {
+        "type": "timing",
+        "label": "Timing der Dominanzprüfungen",
+        "explanation": "Die Wertungen erscheinen im Kartenmarkt und wandern schrittweise näher. Dadurch muss man abschätzen, ob man die aktuelle Lage stabilisiert, eine Prüfung beschleunigt oder die Dominanz noch rechtzeitig verhindert."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an politische Umbrüche",
+        "explanation": "Der offene Markt liefert Informationen, aber Mitspieler können Karten entfernen, Loyalitäten wechseln oder Mehrheiten überraschend kippen. Gute Pläne brauchen deshalb mehrere Auswege."
+      },
+      {
+        "type": "information_management",
+        "label": "Lesen eines komplexen offenen Zustands",
+        "explanation": "Die meisten Informationen sind sichtbar, doch ihre Wechselwirkungen sind schwer zu überblicken. Entscheidend ist, Fähigkeiten, geografische Hebel, Einfluss und mögliche Aktionsketten der Gegner richtig zu gewichten."
+      }
+    ],
+    "distinctive_traits": [
+      "Koalitionen sind gemeinsam aufgebaute, aber nicht gemeinsam gewonnene Machtblöcke; selbst loyale Partner konkurrieren um den größten persönlichen Einfluss.",
+      "Eine Dominanzprüfung wertet je nach politischer Lage zwei unterschiedliche Ebenen: Koalitionseinfluss bei klarer Vorherrschaft oder persönliche Präsenz, wenn keine Koalition dominiert.",
+      "Der Kartenmarkt ist zugleich Aktionsangebot, Geldkreislauf und sichtbarer Countdown für kommende Wertungen.",
+      "Spione greifen nicht nur Karten an, sondern können deren Aktionen blockieren und machen das persönliche Tableau zu einem interaktiven politischen Raum.",
+      "Loyalitätswechsel können zuvor aufgebaute Einflusspositionen entwerten und erzeugen glaubwürdige, mechanisch relevante Seitenwechsel.",
+      "Die wechselnde politische Vorherrschaft verändert Regeln und Kosten, sodass dieselbe Kartenlage unter verschiedenen Regimen anders bewertet werden muss."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 5,
+    "group_dependency": 7,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler konkurrieren um denselben Markt, dieselben Regionen, Koalitionsmehrheiten und Einflusspositionen. Spione können gegnerische Karten bedrohen oder blockieren, Armeen und Stämme können entfernt werden, und selbst scheinbare Verbündete beeinflussen direkt, wer von einer Dominanzprüfung profitiert.",
+    "tension": "Spannung entsteht vor allem durch sichtbare Dominanzkarten im Markt, knappe Mehrheiten und die Möglichkeit abrupter Loyalitätswechsel. Häufig ist klar, dass eine Wertung näher rückt, aber nicht, ob die aktuelle Ordnung bis dahin bestehen bleibt.",
+    "confrontation": "Konflikt reicht von Marktverweigerung und Besteuerung bis zur gezielten Entfernung von Armeen, Stämmen und Spionen. Er ist deutlich, aber meist politisch und positionsbezogen statt als dauerhafter Vernichtungskrieg angelegt.",
+    "planning_vs_reacting": "Ein tragfähiger Hof, geografische Präsenz und Einfluss erfordern vorausschauenden Aufbau. Marktbewegungen, Regimewechsel und gegnerische Aktionsketten erzwingen jedoch häufig kurzfristige Kurskorrekturen; starre Langzeitpläne sind riskant.",
+    "uncertainty_and_luck": "Der Kartennachzug und die Reihenfolge der Dominanzprüfungen erzeugen Varianz, doch der Markt macht kommende Optionen früh sichtbar. Größer als der reine Zufall ist oft die Unsicherheit darüber, welche sichtbaren Möglichkeiten die Mitspieler nutzen und ob sie ihre Loyalität wechseln.",
+    "communication": "Absprachen, Warnungen und Argumente über gemeinsame Bedrohungen entstehen natürlich, sind aber nicht regeltechnisch erforderlich. Die politische Wirkung von Tischgesprächen hängt stark davon ab, wie verhandlungsfreudig und glaubwürdig die Gruppe spielt.",
+    "downtime_and_parallel_play": "Züge können durch Aktionsketten und die Prüfung vieler Wechselwirkungen dauern; parallel planen lässt sich nur begrenzt, weil jeder Zug Markt und Mehrheiten verändern kann. Dennoch bleibt Beobachtung wichtig, da gegnerische Aktionen unmittelbar die eigene Lage betreffen.",
+    "humor": "Das System zielt kaum auf Komik. Gelegentliche Schadenfreude über einen misslungenen Coup oder einen überraschenden Seitenwechsel ist gruppenabhängig und gegenüber der ernsten, angespannten Atmosphäre nebensächlich.",
+    "emotional_intensity": "Knapp gewonnene Dominanzprüfungen, Verrat an einer Zweckgemeinschaft und die Zerstörung einer sorgfältig vorbereiteten Position können starke Genugtuung, Frustration oder Rivalität auslösen.",
+    "theme": "Loyalitätswechsel, fremde Großmachtinteressen, regionale Macht, Patronage und persönliche Einflussnahme sind nicht bloß benannt, sondern bestimmen die Wertungslogik und die politischen Dilemmata. Das Spiel abstrahiert Geschichte stark, erzeugt aber thematisch schlüssige Machtverschiebungen.",
+    "player_agency": "Die meisten entscheidenden Veränderungen gehen auf bewusste Kartenwahl, Timing und Positionierung zurück. Kartennachzug und Zugreihenfolge können Chancen ungleich verteilen, doch erfahrene Spieler besitzen meist mehrere politische und taktische Hebel.",
+    "mistakes_and_recovery": "Ein schlecht vorbereiteter Loyalitätswechsel, eine übersehene Aktionskette oder eine verlorene Dominanzprüfung kann dauerhaft Punkte und Position kosten. Spätere Wertungen erlauben Gegenwehr, doch große Rückstände sind wegen der begrenzten Wertungsgelegenheiten schwer aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "majority_competition",
+      "negotiation",
+      "shared_incentives",
+      "racing",
+      "indirect_competition",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Interaktion findet auf mehreren miteinander verbundenen Ebenen statt. Spieler teilen zeitweise das Interesse, eine Koalition zur Dominanz zu führen, konkurrieren innerhalb dieser Koalition aber um Einfluss. Gleichzeitig werden Karten aus einem gemeinsamen Markt gekauft, Geldflüsse beeinflusst, Regionen kontrolliert und gegnerische Karten durch Spione bedroht. Zweckgemeinschaften sind real, bleiben jedoch instabil, weil nur individuelle Punkte zählen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "political_positioning",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden Hofaufbau, Geldmanagement, geografische Positionierung und politische Ausrichtung. Eine Karte wird nicht nur nach ihrer Aktion bewertet, sondern auch nach Region, Farbe, Loyalität, Einfluss, Hebelwirkung im Markt und Verwundbarkeit durch Spione. Häufig muss man zwischen dem Ausbau der eigenen Position und dem sofortigen Verhindern einer gegnerischen Wertung wählen.",
+    "interesting_dilemmas": "Soll man eine gemeinsam unterstützte Koalition weiter stärken, obwohl ein Verbündeter darin mehr Einfluss besitzt? Ist es besser, eine Dominanzprüfung zu beschleunigen, sie durch Zerstörung von Koalitionsblöcken zu verhindern oder rechtzeitig die Seite zu wechseln? Kauft man eine starke Karte für den eigenen Hof oder entfernt man sie primär, damit ein Gegner sie nicht erhält? Solche Entscheidungen verbinden Eigeninteresse, gemeinsame Anreize und Tempo.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler können eine Dominanzprüfung unmittelbar entscheiden oder wichtige Karten, Einflussmarker und Präsenz kosten. Besonders hart sind übersehene gegnerische Aktionsketten und Investitionen in eine Koalition, deren Wertung man nicht kontrollieren kann.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Der offene Markt zeigt viele bevorstehende Möglichkeiten, doch neue Karten und Dominanzprüfungen erscheinen in variabler Reihenfolge. Noch wichtiger ist die strategische Unsicherheit durch Mitspieler: Sie können sichtbare Karten kaufen, Marktpositionen verändern, Figuren entfernen oder ihre Loyalität wechseln. Die Lage ist daher lesbar, aber selten stabil.",
+    "luck_function": [
+      "tactical_variability",
+      "strategic_disruption",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Afghanistan im 19. Jahrhundert als Schauplatz lokaler Machtpolitik während der Rivalität zwischen dem britischen und russischen Imperium sowie regionalen Kräften",
+    "integration_level": "integrated",
+    "description": "Die Spieler verkörpern afghanische Machtakteure, die ihren persönlichen Einfluss durch wechselnde Unterstützung britischer, russischer oder afghanischer Koalitionen ausbauen. Patronage, regionale Herrschaft, Spionage, militärische Präsenz und opportunistische Loyalität sind direkt in Aktionen und Wertung übersetzt. Das Modell ist bewusst abstrakt und keine historische Simulation im Detail, doch seine politischen Anreize erzeugen glaubwürdige Situationen von Fremdeinfluss und lokaler Eigeninteressenpolitik.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten gekauft werden, wie Geld durch den Markt wandert, ob eine Dominanzprüfung näher rückt und welche gegnerischen Aktionsketten entstehen. Häufig werden Bedrohungen benannt, gemeinsame Interessen ausgelotet oder mögliche Loyalitätswechsel diskutiert. Vorausplanung bleibt vorläufig, weil fast jeder Zug die politische Rechnung verändern kann.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "alliance_building"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "regret",
+      "uncertainty"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Spannung: Man sieht eine mögliche Wertung kommen und versucht, die entscheidende Mehrheit oder den richtigen Seitenwechsel vorzubereiten. Gelungene politische Manöver fühlen sich klug und befriedigend an; übersehene Kombinationen oder ein plötzlicher Koalitionsbruch können entsprechend schmerzhaft wirken."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens aus Tischgesprächen, dreisten Seitenwechseln oder der Schadenfreude über eine überraschend gekippte Wertung. Das System selbst und sein historischer Gegenstand fördern eher eine ernste, politische Atmosphäre.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "economic_pressure"
+    ],
+    "description": "Konflikt ist sowohl materiell als auch politisch. Figuren können entfernt, Karten durch Spione eingeschränkt und wichtige Marktangebote weggekauft werden. Besonders prägend ist der Konflikt innerhalb zeitweiliger Allianzen: Zwei Spieler können dieselbe Koalition stärken, während jeder versucht, den anderen bei Einfluss und Wertungstiming auszumanövrieren.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Grundstruktur aus Kartenkauf und Kartenaktionen ist klar, doch jeder Zug kann zahlreiche Folgen für Markt, Regionen, Höfe und Koalitionsmehrheiten haben. Dadurch wechselt der Ablauf zwischen zügigen Aufbauzügen und längeren, hochrelevanten taktischen Sequenzen. Dominanzprüfungen bündeln die Aufmerksamkeit und unterbrechen den normalen Rhythmus als politische Wendepunkte.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da Aktionen nacheinander ausgeführt werden und die Lage sich stark verändert, ist echtes paralleles Planen begrenzt. Grüblerische Spieler können Wartezeit erzeugen. Die fremden Züge bleiben jedoch meist relevant, weil man Bedrohungen, Marktveränderungen und mögliche Wertungen beobachten muss.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die zentralen Abläufe sind kompakter als die strategische Tiefe vermuten lässt. Meisterschaft verlangt vor allem, die Wechselwirkungen von Kartenfähigkeiten, politischen Regimen, Koalitionsblöcken, Einfluss und Dominanzprüfungen zu lesen; diese Zusammenhänge sind deutlich anspruchsvoller als die reine Zugstruktur.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Geldkreislauf, erste regionale Stützpunkte und ein handlungsfähiger Hof aufgebaut. Frühe Loyalitäten geben eine Richtung vor, sind aber noch nicht zwingend dauerhaft.",
+    "midgame": "Koalitionsblöcke und persönliche Einflusspositionen werden sichtbar. Dominanzkarten im Markt erhöhen den Zeitdruck, während Spione, Kämpfe und Loyalitätswechsel die scheinbar stabile Ordnung aufbrechen.",
+    "endgame": "Späte Dominanzprüfungen sind besonders wertvoll und können die Partie abrupt entscheiden. Jeder Kauf, jede Entfernung eines Blocks und jeder Loyalitätswechsel wird auf unmittelbare Punktfolgen geprüft; kleine Tempo- oder Reihenfolgefehler können ausschlaggebend sein.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Variable Kartenreihenfolge, Marktentwicklung, politische Regime und Koalitionskonstellationen erzeugen stark unterschiedliche Partien. Noch wichtiger ist die systemische Offenheit: Dieselbe Karte kann je nach Region, Loyalität, Wertungsnähe und gegnerischem Hof eine völlig andere Bedeutung haben. Gruppen unterscheiden sich zudem darin, wie offen sie kooperieren, Bedrohungen kommunizieren und Seitenwechsel bestrafen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Hohe Dichte sichtbarer Wechselwirkungen",
+      "why_it_may_bother_some_players": "Markt, Höfe, Regionen, Koalitionsblöcke und mögliche Aktionsketten müssen gleichzeitig bewertet werden. Wer jede Konsequenz vollständig berechnen möchte, kann den Spielfluss deutlich verlangsamen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler rund um Dominanzprüfungen sind schwerwiegend",
+      "why_it_may_bother_some_players": "Eine übersehene Mehrheit oder ein falsch getimter Loyalitätswechsel kann eine der wenigen Wertungen kosten und lässt sich nicht immer später ausgleichen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Spieler können entscheidende Wertungen zugunsten Dritter kippen",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt mit Angriffen, Käufen oder Loyalitätswechseln oft weiterhin erheblichen Einfluss darauf, welcher andere Spieler punktet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Führende Positionen ziehen koordinierte Gegenwehr an",
+      "why_it_may_bother_some_players": "Da Punkte und Einfluss weitgehend offenliegen, können mehrere Spieler gemeinsam eine dominante Koalition oder den aussichtsreichsten Spieler schwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Persönliche Tableaus und langfristige Positionen sind angreifbar",
+      "why_it_may_bother_some_players": "Spione können zentrale Karten blockieren oder entfernen, während Kämpfe mühsam aufgebaute Präsenz zerstören. Der eigene Aufbau ist daher nie vollständig geschützt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Politische Dynamik hängt von Bedrohungswahrnehmung und Tischkultur ab",
+      "why_it_may_bother_some_players": "Unterschiedliche Erfahrung, Verhandlungsbereitschaft oder persönliche Zurückhaltung können beeinflussen, wie wirksam Allianzen, Warnungen und gemeinsame Gegenmaßnahmen sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Reihenfolge von Karten und Dominanzprüfungen kann Chancen verschieben",
+      "why_it_may_bother_some_players": "Ob passende Karten oder eine Wertung rechtzeitig im Markt erscheinen, kann politische Pläne begünstigen oder entwerten, obwohl der offene Markt meist Reaktionszeit bietet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Kartenfähigkeiten und politische Regime erzeugen situative Sonderfälle",
+      "why_it_may_bother_some_players": "Die Grundaktionen sind überschaubar, doch Kartenbegriffe, Regimeeffekte und ungewöhnliche Interaktionen verlangen genaue Regelkenntnis und können anfangs schwer lesbar sein.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne ständig beobachten, welche Wertungen und Aktionsketten andere vorbereiten",
+      "fragile Allianzen und gemeinsame Interessen ohne bindende Teams mögen",
+      "taktische Anpassung mit mittelfristigem Aufbau verbinden möchten",
+      "direkte Eingriffe in Tableaus, Mehrheiten und territoriale Positionen spannend finden",
+      "offene Informationen analysieren und politische Wendepunkte timen möchten",
+      "Spiele mögen, in denen Mechanismen glaubwürdige Geschichten über Loyalität und Macht erzeugen",
+      "mit harten Konsequenzen und begrenzten Wertungsgelegenheiten umgehen können"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine persönliche Engine aufbauen möchten",
+      "direkte Angriffe auf Karten oder aufgebaute Präsenz frustrierend finden",
+      "Kingmaking und koordinierte Gegenwehr gegen Führende grundsätzlich ablehnen",
+      "eine vollständig berechenbare Entwicklung ohne variablen Kartenmarkt bevorzugen",
+      "bei hoher Informationsdichte zu langen Grübelphasen neigen oder solche Wartezeiten vermeiden möchten",
+      "feste Fraktionen und dauerhaft verlässliche Bündnisse erwarten",
+      "politische Tischgespräche und opportunistische Seitenwechsel unangenehm finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "opportunistic",
+      "confrontational",
+      "political",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "reactive",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "political_tableau_builder",
+      "high_interaction_euro",
+      "shared_incentive_game",
+      "tactical_area_control",
+      "opportunistic_alliance_game"
+    ],
+    "primary_experience_family": "Politisches Mehrheiten- und Tableau-Spiel mit wechselnden Loyalitäten",
+    "secondary_experience_families": [
+      "Hochinteraktives Kartenmarktspiel",
+      "Taktisches Area-Control-Spiel",
+      "Spiel mit fragilen Allianzen und gemeinsamen Anreizen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Pax Pamir: Second Edition ist ein hochinteraktives politisches Tableau- und Mehrheiten-Spiel. Spieler kaufen Karten aus einem offenen Markt, bauen einen Hof auf, platzieren Stämme und Spione und beeinflussen Armeen sowie Straßen dreier Koalitionen. Der Kern liegt in den Dominanzprüfungen: Bei klarer Vorherrschaft punktet Einfluss innerhalb der siegreichen Koalition, andernfalls zählt persönliche Präsenz. Dadurch sind Loyalitäten opportunistisch und Allianzen fragil. Planung ist wichtig, muss aber ständig an Marktbewegungen, gegnerische Aktionsketten und mögliche Seitenwechsel angepasst werden. Zufall bestimmt das Kartenangebot, während Entscheidungen und Mitspieler den Verlauf stärker prägen. Das Spiel passt zu Menschen, die politische Positionierung, direkte Eingriffe, offene Informationsanalyse und harte Timing-Entscheidungen mögen; weniger zu Gruppen, die geschützten Aufbau, geringe Konfrontation oder konfliktfreie Wertungen bevorzugen.",
+    "preference_match_signals": [
+      "mag sehr hohe Spielerinteraktion",
+      "mag politische Positionierung und fragile Allianzen",
+      "mag taktische Anpassung bei offenem Informationsstand",
+      "mag direkte Konflikte um Mehrheiten und Positionen",
+      "mag bedeutungsvolle Timing-Entscheidungen",
+      "mag thematisch integrierte emergente Geschichten",
+      "mag variable Kartenmärkte",
+      "akzeptiert harte Konsequenzen von Fehlern"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "möchte einen geschützten persönlichen Aufbau",
+      "mag kein Kingmaking oder Bash-the-Leader",
+      "möchte geringe Analyseparalyse",
+      "mag keine opportunistischen Loyalitätswechsel",
+      "bevorzugt hohe langfristige Planbarkeit",
+      "mag keine gruppenabhängige politische Dynamik"
+    ],
+    "comparison_keywords": [
+      "political",
+      "high_interaction",
+      "tableau_building",
+      "area_control",
+      "shared_incentives",
+      "shifting_loyalties",
+      "open_market",
+      "timing",
+      "dominance_checks",
+      "tactical",
+      "opportunistic",
+      "direct_conflict",
+      "emergent_narrative",
+      "high_agency",
+      "kingmaking"
+    ],
+    "embedding_text": "Pax Pamir: Second Edition verbindet einen offenen Kartenmarkt, persönlichen Tableauaufbau und umkämpfte Mehrheiten mit opportunistischer Koalitionspolitik. Spieler erwerben Karten, nutzen deren Aktionen, platzieren eigene Stämme und Spione und bewegen oder bekämpfen die Armeen und Straßen britischer, russischer und afghanischer Koalitionen. Entscheidend sind Dominanzprüfungen: Herrscht eine Koalition klar vor, konkurrieren nur ihre Unterstützer über persönlichen Einfluss; fehlt die Dominanz, wird individuelle Präsenz gewertet. Dadurch helfen Spieler einander zeitweise beim Aufbau gemeinsamer Macht, bleiben aber direkte Rivalen und können ihre Loyalität wechseln. Das Erlebnis ist hochinteraktiv, angespannt, analytisch und konfrontativ. Marktverweigerung, Besteuerung, Spionage, Zerstörung und politische Absprachen beeinflussen fast jeden Plan. Mittelfristiger Hofaufbau ist wichtig, doch Marktbewegungen, Regimewechsel und gegnerische Aktionsketten verlangen starke taktische Anpassung. Kartennachzug erzeugt Varianz, ist durch den offenen Markt jedoch teilweise vorhersehbar; größere Unsicherheit entsteht aus den Entscheidungen der Mitspieler. Das historische Thema ist eng mit Wertung und Anreizen verbunden und erzeugt Geschichten über Patronage, Fremdeinfluss, Verrat und fragile Bündnisse. Typische Emotionen sind Druck, Antizipation, Genugtuung und Frustration. Reibung entsteht durch hohe Informationsdichte, Analyseparalyse, harte Fehlerfolgen, angreifbare Tableaus sowie Kingmaking- und Bash-the-Leader-Potenzial. Besonders passend ist das Spiel für Menschen, die politische Positionierung, offene Bedrohungsanalyse, direkte Interaktion und dramatische Timing-Entscheidungen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Intensität von Verhandlungen und Tischgesprächen variiert deutlich zwischen Gruppen; das Regelwerk verlangt keine formalen Absprachen.",
+      "Downtime und Analyseparalyse hängen stark von Erfahrung, Kartenkenntnis und Grübelneigung der Beteiligten ab.",
+      "Kingmaking- und Bash-the-Leader-Potenzial verändern sich mit Gruppengröße, Punktestand und politischer Tischkultur."
+    ]
+  }
+}

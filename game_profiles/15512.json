@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Diamant",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle dringen gemeinsam immer tiefer in eine Höhle vor, während Karte für Karte Schätze oder Gefahren aufgedeckt werden. Vor jeder neuen Karte entscheidet jeder gleichzeitig, ob er weitergeht oder mit seiner bisherigen Beute umkehrt. Der Reiz liegt im gemeinsamen Hochspielen des Risikos, im Lesen der anderen und in den plötzlichen Momenten, in denen Gier belohnt oder hart bestraft wird.",
+    "core_hook": "Jede Runde verdichtet sich auf dieselbe nervöse Frage: Gehe ich jetzt mit sicherer Beute, oder riskiere ich alles für eine weitere Karte?",
+    "player_mindset": "Wie wahrscheinlich ist die nächste Katastrophe, wie viel kann ich noch gewinnen, und wer wird vermutlich gleichzeitig mit mir umkehren?",
+    "one_paragraph_summary": "Diamant ist ein konzentriertes Push-your-Luck-Spiel mit simultanen Entscheidungen und offen wachsendem Risiko. Die Gruppe teilt neu entdeckte Schätze unter den noch Forschenden auf; wer rechtzeitig umkehrt, sichert seine Beute und kann unterwegs liegen gebliebene Edelsteine einsammeln. Erscheint eine Gefahrenart zum zweiten Mal, verlieren alle Verbliebenen ihre ungesicherte Ausbeute dieser Runde. Dadurch entstehen kurze, laute Spannungsbögen, Schadenfreude und kollektives Bedauern. Die Entscheidungen sind leicht verständlich, aber stark von Wahrscheinlichkeiten, aktueller Beute und der vermuteten Risikobereitschaft der anderen geprägt."
+  },
+  "core_experience": {
+    "what_you_do": "Man entscheidet wiederholt und gleichzeitig, ob man eine Expedition fortsetzt oder aussteigt. Beim Weitergehen hofft man auf weitere Schätze und riskiert die ungesicherte Beute; beim Umkehren sichert man den bisherigen Anteil und sammelt gegebenenfalls zurückgelassene Edelsteine ein. Weil Schätze unter den Verbliebenen geteilt werden, verändert jeder Ausstieg den Wert des Weitergehens.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Gier gegen Sicherheit",
+        "explanation": "Jede weitere aufgedeckte Karte kann die Ausbeute erhöhen oder den gesamten ungesicherten Rundengewinn vernichten."
+      },
+      {
+        "type": "risk_management",
+        "label": "Offen wachsendes Risiko",
+        "explanation": "Bereits erschienene Gefahren zeigen, welche Duplikate die Expedition sofort beenden würden, sodass Bauchgefühl auf eine einfache Wahrscheinlichkeitsabwägung trifft."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Die Gruppe lesen",
+        "explanation": "Wer allein umkehrt, profitiert stärker von zurückgelassenen Schätzen; wer allein weitergeht, erhält künftige Funde ungeteilt. Deshalb zählt nicht nur die nächste Karte, sondern auch die erwartete Entscheidung der anderen."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Ausstieg finden",
+        "explanation": "Der entscheidende Moment ist selten eindeutig: Frühes Sichern schützt den Gewinn, während ein einziger mutiger Schritt einen grossen Vorsprung bringen kann."
+      }
+    ],
+    "distinctive_traits": [
+      "Alle treffen die zentrale Entscheidung gleichzeitig, wodurch kaum formale Wartezeit entsteht und niemand seine Wahl an bereits sichtbare Ausstiege anpassen kann.",
+      "Das Risiko ist teilweise offen: Jede unterschiedliche Gefahr bleibt als Warnung liegen, und erst ihr zweites Auftreten beendet die Expedition.",
+      "Schätze werden unter den noch aktiven Personen geteilt, sodass das Ausscheiden anderer den erwarteten Ertrag des Bleibens unmittelbar erhöht.",
+      "Gleichzeitiges Umkehren kann den erhofften Vorteil verwässern, weil mehrere Aussteigende die unterwegs verbliebenen Edelsteine teilen müssen.",
+      "Mehrere kurze Expeditionen erzeugen wiederholt vollständige Spannungsbögen aus vorsichtigem Beginn, wachsender Gier und plötzlichem Scheitern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 9,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 4,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 6,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Es gibt keine Angriffe, doch die Zahl der Verbliebenen bestimmt die Schatzanteile, und die Entscheidungen der anderen beeinflussen, ob Aussteigen oder Bleiben besonders attraktiv ist. Die Interaktion ist indirekt, psychologisch und durch gemeinsame Anreize geprägt.",
+    "tension": "Mit jeder aufgedeckten Gefahr wächst die Zahl möglicher Katastrophenkarten, während eine steigende ungesicherte Beute den Ausstieg immer schmerzhafter macht. Das Umdrehen jeder Karte ist ein klarer gemeinsamer Spannungspunkt.",
+    "confrontation": "Man kann anderen nichts direkt zerstören oder wegnehmen. Konkurrenz entsteht vor allem durch geteilte Schätze, gleichzeitige Ausstiege und die Hoffnung, dass andere vor einem aufgeben oder zu lange bleiben.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle; entscheidend sind die aktuelle Gefahrenlage, die eigene ungesicherte Beute und die vermuteten Entscheidungen der Gruppe. Nach jeder Karte wird die Risikobewertung neu vorgenommen.",
+    "uncertainty_and_luck": "Die Reihenfolge der Karten bestimmt stark, ob Mut belohnt oder bestraft wird. Sichtbare Gefahren erlauben eine grobe Risikoeinschätzung, beseitigen aber weder die hohe Varianz noch die Möglichkeit eines unmittelbar folgenden Scheiterns.",
+    "communication": "Regelrelevante Absprachen sind nicht nötig, doch Kommentare, gegenseitiges Anstacheln und gespielte Zuversicht prägen häufig den Tisch. Die eigentliche Entscheidung bleibt simultan und kann unabhängig vom Gerede getroffen werden.",
+    "downtime_and_parallel_play": "Alle entscheiden gleichzeitig und verfolgen dieselbe Kartenfolge. Zwischen den Entscheidungen gibt es praktisch keine inaktiven Phasen; lediglich das Verteilen von Schätzen und Auflösen einer Karte unterbricht kurz.",
+    "humor": "Komik entsteht vor allem durch überzogene Gier, kollektive Fehlentscheidungen, einsame Glückstreffer und das sofortige Scheitern nach grossspurigen Ansagen. Wie stark dies ausgespielt wird, hängt von der Gruppe ab.",
+    "emotional_intensity": "Die einfachen Entscheidungen tragen überraschend starke Emotionen: Nervosität vor dem Aufdecken, Erleichterung nach rechtzeitigem Ausstieg, Triumph beim Alleingang und Schadenfreude oder Bedauern bei einer Katastrophe.",
+    "theme": "Das Vordringen, Umkehren und Verlieren ungesicherter Schätze bildet eine Expedition nachvollziehbar ab. Die Mechanik trägt das Abenteuergefühl, bleibt aber abstrakt genug, dass keine ausgeprägte Rollen- oder Erzählillusion entsteht.",
+    "player_agency": "Man kontrolliert den Zeitpunkt des Ausstiegs und kann sichtbare Risiken sowie Mitspielerentscheidungen einschätzen. Ob eine Entscheidung im Nachhinein erfolgreich ist, hängt jedoch stark von der zufälligen nächsten Karte ab.",
+    "mistakes_and_recovery": "Zu langes Bleiben kann den gesamten Rundengewinn kosten, ist aber nicht immer klar von vernünftigem Risiko zu trennen. Da mehrere Expeditionen gespielt werden und grosse Einzelfunde möglich sind, bleiben Aufholchancen meist erhalten."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "shared_incentives",
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Alle teilen denselben Gefahrenpfad, verfolgen aber individuelle Gewinne. Ausstiege verändern die Verteilung künftiger Schätze und können zurückgelassene Edelsteine sichern; dadurch beobachtet man ständig, wer vermutlich bleibt oder geht. Die Mitspieler beeinflussen den Wert einer Entscheidung deutlich, ohne dass direkte Angriffe stattfinden.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "psychological_reading",
+      "timing",
+      "opportunism"
+    ],
+    "description": "Die einzelne Wahl ist binär, erhält aber Kontext durch sichtbare Gefahren, Höhe der ungesicherten Beute, verbleibende Konkurrenz und mögliche Edelsteine auf dem Rückweg. Man wägt mathematisches Risiko gegen Gruppengefühl und den potenziellen Wert eines Alleingangs ab.",
+    "interesting_dilemmas": "Ein früher Ausstieg sichert einen kleinen Gewinn, kann aber besonders unattraktiv sein, wenn mehrere dieselbe Idee haben. Weiterzugehen wird lukrativer, sobald andere umkehren, obwohl das objektive Kartenrisiko gleichzeitig gestiegen sein kann.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein schlecht gewählter Ausstiegszeitpunkt kann eine ganze Expedition wertlos machen oder einen grossen Fund verpassen lassen. Wegen der hohen Zufallsabhängigkeit ist jedoch nicht jeder Fehlschlag eine klare Fehlentscheidung, und spätere Expeditionen erlauben Erholung.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "simultaneous_choices"
+    ],
+    "description": "Die nächste Höhlenkarte ist unbekannt, und zugleich weiss man vor der Enthüllung der Entscheidungen nicht, wer aussteigt. Sichtbare Gefahren und bekannte Kartenverteilung machen das Risiko abschätzbar, aber nicht zuverlässig kontrollierbar.",
+    "luck_function": [
+      "calculated_risk",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Waghalsige Expeditionen in gefährliche Höhlen auf der Suche nach Edelsteinen und Relikten",
+    "integration_level": "supported",
+    "description": "Das gemeinsame Vordringen, die zunehmenden Gefahren und die Entscheidung zur rechtzeitigen Rückkehr passen unmittelbar zum Expeditionsthema. Das Sichern oder Verlieren von Beute erzeugt kleine Abenteuermomente, doch Figuren, Orte und Gefahren bleiben mechanisch stark vereinfacht.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "humorous",
+      "dramatic",
+      "competitive",
+      "energetic",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es kaum. Alle betrachten dieselbe neue Karte, kommentieren das wachsende Risiko, versuchen die Entschlossenheit der anderen einzuschätzen und wählen gleichzeitig zwischen Weitergehen und Umkehren.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "bluffing",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "greed",
+      "excitement",
+      "regret"
+    ],
+    "secondary": [
+      "relief",
+      "triumph",
+      "schadenfreude",
+      "laughter",
+      "surprise",
+      "hope"
+    ],
+    "description": "Diamant lebt vom Wechsel zwischen wachsender Gier und der Angst, alles Ungesicherte zu verlieren. Das gemeinsame Aufdecken bündelt die Reaktionen der Gruppe: Ein Schatz bringt Erleichterung oder neuen Übermut, eine doppelte Gefahr löst abrupt Bedauern, Jubel und Schadenfreude aus."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System liefert komische Fallhöhen, etwa wenn eine ganze Gruppe trotz offensichtlicher Gefahr weitergeht oder jemand direkt nach dem Ausstieg der anderen einen grossen Schatz findet. Lebhaftes Kommentieren und gegenseitiges Anstacheln verstärken diesen Humor erheblich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Der Wettbewerb dreht sich um den richtigen Ausstiegszeitpunkt und die Aufteilung gemeinsamer Funde. Man profitiert indirekt von den Fehlentscheidungen anderer, greift deren gesicherte Beute aber nicht an.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen Wiederholungen aus Karte aufdecken, Risiko neu bewerten und gleichzeitig entscheiden. Diese klare Schleife hält das Tempo hoch; nur das Verteilen ungerader Schatzanteile und das Sichern von Beute erzeugen kurze Verwaltungsphasen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Da alle gleichzeitig wählen und jede aufgedeckte Karte für alle relevant ist, entsteht nahezu keine wahrgenommene Wartezeit. Auch bereits ausgestiegene Personen warten innerhalb einer Expedition kurz, bleiben aber meist am Ausgang der nächsten Karte und den Reaktionen der Verbliebenen interessiert.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Regeln sind unmittelbar zugänglich. Erfahrung verbessert vor allem das Gefühl für Wahrscheinlichkeiten, Ausstiegswerte und Gruppentendenzen, ohne die hohe Varianz aufzulösen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn einer Expedition ist wenig Beute im Spiel und das Risiko noch überschaubar, sodass die meisten zunächst gemeinsam vordringen.",
+    "midgame": "Mit mehreren sichtbaren Gefahren und wachsender Beute trennen sich vorsichtige und risikofreudige Entscheidungen. Jeder Ausstieg erhöht potenziell den Anteil der Verbliebenen.",
+    "endgame": "Späte Expeditionen werden vom bisherigen Stand beeinflusst: Zurückliegende können grössere Risiken eingehen, während Führende eher sichern. Eine Expedition endet entweder durch freiwillige Rückzüge oder abrupt mit einer doppelten Gefahr.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Der Karteninhalt und die Entscheidungsstruktur bleiben bewusst schlank, doch wechselnde Kartenfolgen erzeugen sehr unterschiedliche Risikokurven. Noch stärker variiert das Erlebnis mit der Gruppe: Vorsichtige, waghalsige oder demonstrativ bluffende Personen verändern Ausstiegszeitpunkte, Schatzaufteilung und Tischstimmung."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss der nächsten Karte",
+      "why_it_may_bother_some_players": "Eine vernünftig eingeschätzte Gefahr kann sofort eintreten, während sehr riskantes Bleiben mehrfach belohnt wird. Wer Ergebnisse eng an strategische Leistung koppeln möchte, kann dies als willkürlich empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst schmale Entscheidungsschleife",
+      "why_it_may_bother_some_players": "Fast jede Entscheidung lautet Weitergehen oder Umkehren. Wer vielfältige Aktionsmöglichkeiten oder langfristigen Aufbau sucht, kann die Wiederholung trotz wechselnder Risikolage als dünn erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Tischstimmung verstärkt einen grossen Teil des Reizes",
+      "why_it_may_bother_some_players": "In sehr stillen Gruppen bleibt ein funktionales Risikospiel, doch Anstacheln, gemeinsames Mitfiebern und Schadenfreude fallen schwächer aus.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Kontrolle nach der Ausstiegsentscheidung",
+      "why_it_may_bother_some_players": "Nach der Wahl kann man das Ergebnis nicht mehr beeinflussen; die nächste Karte entscheidet häufig unmittelbar über Gewinn oder Verlust.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck-Entscheidungen mit klaren, emotionalen Konsequenzen mögen",
+      "gerne gemeinsam auf eine Enthüllung hinfiebern und spontane Reaktionen am Tisch erleben",
+      "kurze taktische Abwägungen langfristiger Planung vorziehen",
+      "Freude daran haben, Risikobereitschaft und Ausstiegszeitpunkte anderer einzuschätzen",
+      "hohen Zufall akzeptieren, wenn er Spannung, Schadenfreude und erinnerungswürdige Wendungen erzeugt",
+      "simultane Entscheidungen und sehr geringe Wartezeiten schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Ergebnisse möglichst stark durch langfristige Strategie und geringe Varianz bestimmen möchten",
+      "eine breite Auswahl komplexer Aktionen oder den Aufbau einer Engine erwarten",
+      "wiederholte binäre Entscheidungen schnell monoton finden",
+      "plötzlichen Verlust ungesicherter Fortschritte als besonders frustrierend empfinden",
+      "soziale Kommentare, gegenseitiges Anstacheln und Schadenfreude wenig reizvoll finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "tactical",
+      "social",
+      "tense",
+      "simultaneous",
+      "low_downtime",
+      "swingy",
+      "reactive",
+      "funny",
+      "group_dependent",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "social_push_your_luck",
+      "simultaneous_risk_game",
+      "shared_danger_competition",
+      "probability_driven_party_game",
+      "tactical_exit_timing"
+    ],
+    "primary_experience_family": "Soziales Push-your-Luck-Spiel",
+    "secondary_experience_families": [
+      "Simultanes Risikomanagement",
+      "Psychologisches Timing-Spiel",
+      "Leichtes Wahrscheinlichkeits- und Gruppenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Diamant ist ein simultanes Push-your-Luck-Spiel, in dem alle gemeinsam eine Höhle erkunden und vor jeder neuen Karte zwischen Weitergehen und Umkehren wählen. Schätze werden unter den Verbliebenen geteilt; wer aussteigt, sichert seine Beute und kann zurückgelassene Edelsteine aufnehmen. Erscheint eine Gefahrenart zum zweiten Mal, verlieren alle noch Aktiven ihren ungesicherten Rundengewinn. Der Kernreiz liegt im offen wachsenden Risiko, im Lesen der Risikobereitschaft anderer und im dramatischen Aufdecken der nächsten Karte. Langfristige Planung ist gering, taktische Neubewertung dagegen ständig nötig. Zufall beeinflusst die Ergebnisse stark, während sichtbare Gefahren eine einfache Wahrscheinlichkeitsabwägung erlauben. Das Spiel passt besonders zu Gruppen, die Spannung, Schadenfreude, schnelle Entscheidungen und geringe Wartezeit mögen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag simultane Entscheidungen",
+      "mag taktische Risikobewertung",
+      "mag soziale Tischdynamik",
+      "mag dramatische Zufallswendungen",
+      "mag geringe Downtime",
+      "mag kurze, klare Entscheidungen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte langfristig planen",
+      "mag keine wiederholten binären Entscheidungen",
+      "möchte hohe Ergebniskontrolle",
+      "mag keine Schadenfreude",
+      "sucht komplexen Aufbau"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "simultaneous",
+      "risk_management",
+      "exit_timing",
+      "shared_danger",
+      "card_draw",
+      "social_reading",
+      "high_tension",
+      "swingy",
+      "low_downtime",
+      "group_dependent",
+      "probability_assessment"
+    ],
+    "embedding_text": "Diamant ist ein soziales Push-your-Luck-Spiel über eine gemeinsame Höhlenexpedition. Nach jeder aufgedeckten Schatz- oder Gefahrenkarte entscheiden alle gleichzeitig, ob sie weiter vordringen oder umkehren. Wer geht, sichert die bisherige Beute und kann unterwegs verbliebene Edelsteine aufnehmen; wer bleibt, erhält bei künftigen Funden grössere Anteile, sobald die Konkurrenz kleiner wird. Erscheint dieselbe Gefahrenart ein zweites Mal, verlieren alle noch in der Höhle ihre ungesicherten Schätze dieser Expedition. Die zentrale Entscheidung verbindet sichtbare Wahrscheinlichkeiten, Gier, Ausstiegstiming und psychologisches Lesen der Gruppe. Interaktion entsteht nicht durch Angriffe, sondern durch Schatzteilung, gemeinsame Gefahr und die Frage, wer gleichzeitig aussteigt. Das Spielgefühl ist schnell, angespannt, laut und häufig humorvoll. Jede neue Karte kann Erleichterung, Triumph, Bedauern oder Schadenfreude auslösen. Langfristige Planung ist kaum vorhanden; stattdessen wird das Risiko nach jeder Enthüllung taktisch neu bewertet. Der Zufall hat starken Einfluss, obwohl die bereits sichtbaren Gefahren kalkulierte Entscheidungen ermöglichen. Simultane Wahl und gemeinsames Aufdecken sorgen für sehr geringe Downtime. Das Expeditionsthema unterstützt das Vordringen, Sichern und Scheitern nachvollziehbar, ohne eine tiefe Erzählung zu erzeugen. Reibungspunkte sind hohe Ergebnisschwankungen, begrenzte Kontrolle und die wiederholte binäre Entscheidung. Besonders passend ist Diamant für Gruppen, die gemeinsames Mitfiebern, schnelle Risikowetten, soziale Kommentare und dramatische Wendungen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Stärke von Humor, Bluff und Tischgesprächen hängt deutlich von der konkreten Gruppe ab.",
+      "Einzelne Ausgaben der Diamant-/Incan-Gold-Familie unterscheiden sich in Präsentation und kleineren Detailregeln; das Profil bezieht sich auf das grundlegende Spielerlebnis von Diamant mit BGG-ID 15512."
+    ]
+  }
+}

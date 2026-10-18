@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Spicy",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Spicy ist ein Bluff-Kartenspiel, in dem Karten verdeckt ausgespielt und mit Gewürz und Zahlenwert angesagt werden. Da man nur einen Teil dieser Ansage wahrheitsgemäß erfüllen muss, versucht man glaubwürdig zu lügen, gegnerische Lügen zu erkennen und im richtigen Moment anzuzweifeln. Das Spielgefühl ist schnell, aufmerksam und von kurzen Spannungsmomenten sowie Schadenfreude geprägt.",
+    "core_hook": "Jede Ansage besteht aus zwei überprüfbaren Merkmalen, von denen schon eines wahr sein kann, sodass selbst entlarvte Halbwahrheiten überraschend glaubwürdig wirken.",
+    "player_mindset": "Welche Hälfte der Ansage könnte gelogen sein, wie glaubwürdig ist die gespielte Karte, und lohnt sich das Risiko, genau jetzt anzuzweifeln?",
+    "one_paragraph_summary": "Im Zentrum steht ein wachsender verdeckter Kartenstapel, auf den reihum Karten mit passenden Ansagen gelegt werden. Die Ansagen folgen einer aufsteigenden Zahlenfolge innerhalb eines Gewürzes, doch die tatsächlich gespielte Karte darf beim Gewürz, beim Wert oder bei beidem abweichen. Wer anzweifelt, muss gezielt benennen, welches Merkmal falsch ist; anschließend entscheidet die aufgedeckte Karte über Erfolg oder Misserfolg. Dadurch verbindet Spicy einfache Handverwaltung mit psychologischem Lesen, Wahrscheinlichkeitsgefühl und kalkuliertem Risiko. Die Partie lebt weniger von langfristiger Strategie als von Tempo, glaubwürdigen Lügen und der Bereitschaft, andere unter Druck zu setzen."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt verdeckt eine Handkarte, sagt ein Gewürz und einen regelkonformen Zahlenwert an und entscheidet dabei, ob und wie man lügt. Die anderen beobachten Ansagemuster, Handgrößen und Verhalten und können entweder weiterspielen oder gezielt das behauptete Gewürz beziehungsweise den Wert anzweifeln. Erfolgreiche Herausforderungen bringen den Stapel als Belohnung, falsche Anschuldigungen bestrafen den Herausforderer; zugleich versucht jeder, die eigene Hand vollständig loszuwerden.",
+    "central_appeal": [
+      {
+        "type": "bluffing",
+        "label": "Flexible Halbwahrheiten",
+        "explanation": "Weil Gewürz und Zahlenwert getrennt angezweifelt werden, kann eine Karte genau den Teil bestätigen, den ein Gegner für gelogen hält. Das macht Bluffs differenzierter als ein schlichtes Wahr-oder-falsch-System."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Gezieltes Lesen der Mitspieler",
+        "explanation": "Man bewertet nicht nur die Wahrscheinlichkeit einer passenden Karte, sondern auch Sprechweise, Zögern, bisherige Lügen und die Risikobereitschaft der anderen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kalkuliertes Anzweifeln",
+        "explanation": "Eine Herausforderung kann einen wertvollen Stapel sichern oder den eigenen Fortschritt zurückwerfen. Entscheidend ist, wann ein Verdacht stark genug ist, um das Risiko einzugehen."
+      },
+      {
+        "type": "hand_management",
+        "label": "Unbequeme Karten glaubwürdig entsorgen",
+        "explanation": "Die eigene Hand bestimmt, welche Ansagen ehrlich möglich sind und welche Karten nur durch geschickte Lügen loszuwerden sind."
+      }
+    ],
+    "distinctive_traits": [
+      "Herausforderer müssen ausdrücklich den Zahlenwert oder das Gewürz anzweifeln, statt nur allgemein eine Lüge zu vermuten.",
+      "Eine Karte kann eine Ansage teilweise bestätigen und dadurch genau den falschen Verdacht bestrafen.",
+      "Spezielle Karten erweitern den Bluffraum, weil sie je nach Prüfung unterschiedliche Merkmale glaubwürdig abdecken können.",
+      "Die vorgeschriebene Zahlenfolge erzeugt zunehmend verdächtige Situationen und setzt den aktiven Spieler unter unmittelbaren Rechtfertigungsdruck.",
+      "Der verdeckte Stapel steigert den Einsatz einer Herausforderung, weil mit jeder weiteren Karte mehr zu gewinnen oder zu verlieren ist."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 6,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede ausgespielte Karte ist eine Behauptung an den gesamten Tisch. Die Mitspieler entscheiden fortlaufend, ob sie diese akzeptieren oder gezielt angreifen, sodass nahezu jeder Zug von gegnerischer Einschätzung geprägt ist.",
+    "tension": "Spannung entsteht durch die kurze Pause nach einer verdächtigen Ansage, den wachsenden Wert des verdeckten Stapels und die Frage, ob jemand eine Herausforderung wagt. Besonders beim Leeren der Hand steigt die Aufmerksamkeit deutlich.",
+    "confrontation": "Anschuldigungen sind direkt und können den Fortschritt eines Mitspielers sichtbar zurückwerfen. Die Konfrontation bleibt jedoch kurz, regelgebunden und meist spielerisch statt strategisch zerstörerisch.",
+    "planning_vs_reacting": "Die Hand erlaubt etwas Vorausplanung, etwa welche Karten ehrlich spielbar sind und welche man als Bluff tarnen möchte. Wichtiger ist jedoch die kurzfristige Reaktion auf die aktuelle Ansagefolge, die Handgrößen und das Verhalten der anderen.",
+    "uncertainty_and_luck": "Verdeckte Karten und unbekannte Hände erzeugen starke Unsicherheit. Kartenziehen beeinflusst, wie leicht man ehrlich spielen kann, doch Bluff, Beobachtung und die Wahl des richtigen Anzweiflungsmerkmals geben den Spielern erheblichen Einfluss.",
+    "communication": "Die vorgeschriebenen Ansagen sind knapp, aber Tonfall, Timing, Nachfragen und spontane Reaktionen tragen viel zum Erlebnis bei. Ausführliche Verhandlungen sind nicht nötig; soziale Signale sind dennoch zentral.",
+    "downtime_and_parallel_play": "Die Züge sind sehr kurz, und fremde Ansagen verlangen sofortige Aufmerksamkeit, weil eine Herausforderung nur im aktuellen Moment sinnvoll ist. Parallel ausgeführt wird wenig, doch die ständige Beobachtung hält die wahrgenommene Wartezeit niedrig.",
+    "humor": "Komik entsteht vor allem durch dreiste Lügen, selbstsichere Fehlanschuldigungen und Karten, die ausgerechnet das angezweifelte Merkmal bestätigen. Wie stark gelacht wird, hängt deutlich von der Ausdrucksfreude der Gruppe ab.",
+    "emotional_intensity": "Aufdecken erzeugt kleine Spitzen aus Nervosität, Triumph, Erleichterung und Schadenfreude. Die Einsätze sind spürbar, bleiben aber meist leicht genug, dass Rückschläge eher neckisch als niederschmetternd wirken.",
+    "theme": "Gewürze und Schärfe geben dem Spiel eine klare visuelle Identität und passen lose zum gegenseitigen Überbieten. Die eigentlichen Entscheidungen könnten jedoch mit vielen anderen Kategorien und Zahlenfolgen nahezu unverändert funktionieren.",
+    "player_agency": "Spieler bestimmen selbst, wann sie ehrlich spielen, wie sie lügen und welchen Teil einer Ansage sie angreifen. Schlechte Karten erhöhen den Bluffzwang, nehmen aber nicht die Möglichkeit, durch glaubwürdiges Auftreten und gutes Timing Einfluss zu nehmen.",
+    "mistakes_and_recovery": "Ein ungeschickter Bluff oder eine falsche Herausforderung kostet Kartenfortschritt und kann einen wertvollen Stapel abgeben. Einzelne Fehler sind merklich, entscheiden die Partie aber selten allein; spätere erfolgreiche Herausforderungen ermöglichen eine Erholung."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "information_exchange",
+      "indirect_competition",
+      "racing",
+      "take_that"
+    ],
+    "description": "Die Interaktion ist nahezu vollständig psychologisch und informationsbezogen. Man stellt Behauptungen auf, prüft die Glaubwürdigkeit anderer und greift einzelne Ansagen direkt an. Die Konkurrenz um das Leeren der Hand und um wertvolle Stapel verstärkt den Druck, ohne dass Positionen oder Ressourcen langfristig zerstört werden.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "psychological_reading",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "tactical_adaptation",
+      "information_management"
+    ],
+    "description": "Die Entscheidungen sind kompakt, aber sozial vieldeutig: Welche Karte lässt sich unter der aktuellen Ansage glaubwürdig spielen, welcher Teil sollte wahr bleiben, und verrät das Verhalten eines Gegners mehr als die reine Kartenwahrscheinlichkeit? Hinzu kommt die Wahl, einen Verdacht sofort zu verfolgen oder das Risiko an den nächsten Spieler weiterzugeben.",
+    "interesting_dilemmas": "Eine ehrliche Karte kann für später wertvoller sein, während eine schlechte Karte jetzt nur durch einen riskanten Bluff verschwindet. Beim Anzweifeln muss man nicht nur entscheiden, ob gelogen wurde, sondern welches Merkmal falsch ist; ein richtiger allgemeiner Verdacht kann daher trotzdem in einer Niederlage enden.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Zu offensichtliche Lügen und vorschnelle Herausforderungen führen zu zusätzlichen Karten oder geben einen großen Stapel ab. Da die Partie mehrere solcher Konfrontationen bietet, bleiben Fehler meist aufholbar, können kurz vor dem Handende aber besonders teuer sein.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "shared_supply"
+    ],
+    "description": "Die tatsächliche Karte unter jeder Ansage bleibt verborgen, ebenso die Zusammensetzung gegnerischer Hände. Bekannte Karten, Handgrößen und bisherige Spielmuster erlauben Wahrscheinlichkeitsurteile, aber nie vollständige Sicherheit. Zusätzlich ist ungewiss, ob andere eine Lüge durchgehen lassen oder angreifen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Anthropomorphe Großkatzen liefern sich einen scharfen Wettstreit um Gewürze.",
+    "integration_level": "decorative",
+    "description": "Die Gewürzsorten strukturieren die Karten und die Idee von zunehmender Schärfe unterstützt den frechen Ton. Bluffen, Zahlenfolgen und gezieltes Anzweifeln bilden jedoch keine besonders konkrete thematische Handlung ab; das Thema ist vor allem ein einprägsamer Rahmen.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "humorous",
+      "competitive",
+      "playful",
+      "suspicious",
+      "energetic"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede Ansage, prüft, ob die behauptete Zahlenfolge plausibel ist, beobachtet Reaktionen und entscheidet innerhalb weniger Augenblicke, ob man anzweifelt. Auch ohne eigenen Zug ist man deshalb fast ständig beteiligt.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "accusation",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "suspicion",
+      "anticipation",
+      "cleverness",
+      "schadenfreude"
+    ],
+    "secondary": [
+      "laughter",
+      "surprise",
+      "relief",
+      "triumph",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Das emotionale Muster besteht aus kurzen Zyklen: eine Ansage weckt Verdacht, die Gruppe wartet auf eine Herausforderung, und das Aufdecken löst Erleichterung, Triumph oder Schadenfreude aus. Besonders befriedigend sind Bluffs, bei denen ein Gegner genau das falsche Merkmal anzweifelt; besonders ärgerlich sind korrekte Verdachtsmomente mit falscher Begründung."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Der Humor entsteht weniger aus geschriebenen Witzen als aus dem Verhalten am Tisch: übertriebene Sicherheit, durchschaubare Lügen, gegenseitige Provokationen und spektakulär falsche Einschätzungen. Ruhige Gruppen können das Spiel sachlicher erleben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "take_that",
+      "racing"
+    ],
+    "description": "Konflikt zeigt sich in direkten Anschuldigungen und im Versuch, gegnerische Ansagen zu entlarven. Die Folgen sind klar gegen eine Person gerichtet, aber kurzlebig; es gibt keine dauerhafte Zerstörung eines aufgebauten Spielbereichs.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen, wiederkehrenden Rhythmen aus Karte spielen, Ansage machen und möglicher Herausforderung. Aufdeckungen unterbrechen den Fluss kurz, bilden aber gerade die Höhepunkte. Neue Zahlenfolgen und wechselnde Handgrößen halten das Tempo beweglich.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formale Wartezeit ist gering, weil einzelne Züge nur eine Karte und eine Ansage umfassen. Zudem muss man sofort zuhören und reagieren; wer abschaltet, verpasst die beste Gelegenheit zum Anzweifeln.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verstanden, doch überzeugendes Bluffen, das Lesen gruppenspezifischer Muster und die Einschätzung, welches Merkmal wahrscheinlich falsch ist, entwickeln sich erst über wiederholte Partien.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Ansagemuster und Risikobereitschaft der Gruppe ausgelotet. Der Einsatz einzelner Herausforderungen ist noch überschaubar, sodass erste Bluffs oft als soziale Tests dienen.",
+    "midgame": "Wachsende Stapel und mehr Informationen über bereits gesehene Karten machen Herausforderungen attraktiver. Spieler entwickeln Erwartungen darüber, wer häufig lügt und welche Art von Bluff bevorzugt wird.",
+    "endgame": "Kleine Hände erhöhen den Druck, weil ein Spieler kurz vor dem Ausspielen aller Karten steht und seine letzte Ansage besonders kritisch geprüft wird. Erfolgreiche Abschlüsse und gewonnene Trophäen treiben die Partie auf ihr Ende zu.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die Kartenstruktur und der grundlegende Ablauf bleiben konstant, doch Verteilung, Ansagefolgen und erfolgreiche Bluffs verändern jede Partie. Den größten Unterschied machen die Mitspieler: vorsichtige, aggressive, ausdrucksstarke oder schwer lesbare Gruppen erzeugen deutlich andere Risikomuster. Optionale Regelvarianten können zusätzliche Abwechslung schaffen, ohne den Kern grundlegend zu verändern."
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen ist der zentrale Motor",
+      "why_it_may_bother_some_players": "Wer ungern lügt oder soziale Signale interpretiert, findet in der reinen Kartenverwaltung nur wenig Ersatz für den eigentlichen Reiz.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von der Risikobereitschaft der Runde",
+      "why_it_may_bother_some_players": "Sehr passive Gruppen lassen viele Ansagen ungeprüft und schwächen damit Spannung und Interaktion; sehr aggressive Gruppen können das Spiel deutlich chaotischer wirken lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Kartenziehen beeinflusst den Bluffzwang",
+      "why_it_may_bother_some_players": "Eine passende Hand erlaubt glaubwürdige Wahrheiten, während ungünstige Karten häufige Lügen erzwingen. Gute soziale Entscheidungen gleichen dies nur teilweise aus.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Direkte Anschuldigungen und persönliche Rückschläge",
+      "why_it_may_bother_some_players": "Das gezielte Anzweifeln kann sich für konfliktaverse Spieler persönlicher anfühlen als abstrakte Konkurrenz, besonders wenn dieselbe Person mehrfach geprüft wird.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Bereits gespielte Karten verbessern Wahrscheinlichkeitsurteile",
+      "why_it_may_bother_some_players": "Wer Kartenverteilungen gut erinnert, kann fundierter anzweifeln; Spieler, die dies nicht verfolgen möchten, müssen stärker nach Gefühl entscheiden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne glaubwürdig lügen und die Körpersprache anderer lesen",
+      "kurze, direkte Konfrontationen mit sofortiger Auflösung mögen",
+      "Freude an kalkuliertem Risiko und Wahrscheinlichkeitsgefühl haben",
+      "auch während fremder Züge aufmerksam beteiligt sein möchten",
+      "Schadenfreude und spielerische Anschuldigungen am Tisch genießen",
+      "taktische Improvisation einer langfristigen Aufbauplanung vorziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Bluffen oder bewusstes Lügen unangenehm finden",
+      "möglichst konfliktfrei und ohne persönliche Anschuldigungen spielen möchten",
+      "langfristige strategische Entwicklung und komplexe Kombinationen suchen",
+      "starken Einfluss verdeckter Karten als unfair empfinden",
+      "ein weitgehend gruppenunabhängiges Spielerlebnis bevorzugen",
+      "sich ungern durch Mimik, Tonfall oder soziale Erwartungen beobachtet fühlen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "bluff_heavy",
+      "social",
+      "tactical",
+      "reactive",
+      "tense",
+      "funny",
+      "low_downtime",
+      "group_dependent",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "targeted_challenge_game",
+      "psychological_card_game",
+      "tactical_hand_shedding",
+      "high_interaction_filler"
+    ],
+    "primary_experience_family": "Soziales Bluff- und Anzweifelspiel",
+    "secondary_experience_families": [
+      "Taktisches Handkarten-Ablegespiel",
+      "Psychologisches Risikospiel",
+      "Direktes soziales Kartenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Spicy ist ein schnelles Bluff-Kartenspiel, in dem Karten verdeckt ausgespielt und mit Gewürz sowie Zahlenwert angesagt werden. Die Ansage darf teilweise oder vollständig gelogen sein; wer sie anzweifelt, muss gezielt das Gewürz oder den Wert angreifen. Dadurch kann ein grundsätzlich richtiger Verdacht trotzdem scheitern. Der Kernreiz liegt im Lesen der Mitspieler, in glaubwürdigen Halbwahrheiten und im Timing riskanter Herausforderungen. Die Interaktion ist sehr hoch, die Züge sind kurz und fremde Aktionen verlangen ständige Aufmerksamkeit. Kartenziehen und verdeckte Information erzeugen deutliche Unsicherheit, während Handverwaltung, Wahrscheinlichkeitsgefühl und psychologisches Geschick Einfluss sichern. Das Spiel passt besonders zu Gruppen, die direkte Anschuldigungen, Schadenfreude und taktische Improvisation mögen; bluffscheue oder konfliktaverse Spieler finden wenig Ausweichmöglichkeiten.",
+    "preference_match_signals": [
+      "mag soziales Bluffen",
+      "mag direkte Spielerinteraktion",
+      "mag psychologisches Lesen",
+      "mag kalkuliertes Risiko",
+      "mag taktische Anpassung",
+      "mag kurze Züge und wenig Downtime",
+      "mag spielerische Schadenfreude"
+    ],
+    "preference_mismatch_signals": [
+      "mag kein Bluffen oder Lügen",
+      "mag keine direkten Anschuldigungen",
+      "möchte langfristig strategisch planen",
+      "mag keinen deutlichen Einfluss verdeckter Karten",
+      "bevorzugt gruppenunabhängige Spiele",
+      "mag keine soziale Beobachtung"
+    ],
+    "comparison_keywords": [
+      "social_bluffing",
+      "targeted_challenge",
+      "hidden_cards",
+      "psychological_reading",
+      "high_interaction",
+      "hand_shedding",
+      "calculated_risk",
+      "tactical",
+      "low_downtime",
+      "group_dependent",
+      "schadenfreude",
+      "partial_truth"
+    ],
+    "embedding_text": "Spicy ist ein hochinteraktives Bluff-Kartenspiel über verdeckte Kartenansagen. Reihum wird eine Karte gespielt und mit einem Gewürz sowie einem regelkonformen Zahlenwert angekündigt. Die Karte muss diese Behauptung nicht vollständig erfüllen. Andere können die Ansage akzeptieren oder gezielt entweder das Gewürz oder den Wert anzweifeln. Diese Trennung ist der zentrale Kniff: Ein Spieler kann eine Lüge korrekt vermuten und dennoch verlieren, weil ausgerechnet das angegriffene Merkmal wahr ist. Die Entscheidungen drehen sich um Handverwaltung, glaubwürdige Halbwahrheiten, Wahrscheinlichkeiten, Timing und psychologisches Lesen. Langfristige Planung ist begrenzt; taktische Anpassung an Ansagefolge, Handgrößen und Verhalten der Gruppe dominiert. Verdeckte Information und Kartenziehen erzeugen hohe Unsicherheit und einen merklichen Glückseinfluss, doch die Wahl des Bluffs und der Herausforderung vermittelt weiterhin Handlungskontrolle. Die Züge sind kurz, und zwischen ihnen beobachtet man Tonfall, Zögern und mögliche Anzweifelmomente, weshalb kaum gefühlte Downtime entsteht. Spannung baut sich in kleinen Spitzen vor jeder Aufdeckung auf. Typische Emotionen sind Verdacht, Nervosität, Erleichterung, Triumph, Reue und Schadenfreude; Humor entsteht aus dreisten Lügen und falschen Anschuldigungen. Das Gewürzthema ist vorwiegend dekorativ. Das Erlebnis hängt stark von einer Gruppe ab, die aktiv blufft und Herausforderungen wagt. Es passt zu Spielern, die direkte soziale Interaktion, kalkuliertes Risiko und schnelle Improvisation mögen, weniger zu bluffscheuen, konfliktaversen oder langfristig planenden Spielern."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Humor, Konfrontation und sozialem Druck variiert deutlich mit der Spielgruppe.",
+      "Optionale Varianten können Wiederholbarkeit und taktische Gewichtung leicht verändern."
+    ]
+  }
+}

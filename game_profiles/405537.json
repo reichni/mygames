@@ -1,0 +1,325 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Holter diepolter",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle halten mehrere kleine Gegenstände in einer Hand und versuchen, nur die aufgedeckten Zielobjekte herausfallen zu lassen, ohne die übrigen zu verlieren. Der Reiz liegt weniger in Planung als in feinmotorischer Kontrolle unter Zeit- und Beobachtungsdruck. Die kurzen Versuche fühlen sich hektisch, albern und unmittelbar kompetitiv an.",
+    "core_hook": "Man muss bestimmte Gegenstände aus einer geschlossenen Hand herausfallen lassen, während alles, was darin bleiben soll, dieselbe Bewegung erschwert.",
+    "player_mindset": "Wie bewege und öffne ich meine Hand gerade weit genug, damit die richtigen Teile fallen, ohne versehentlich andere mitzureissen?",
+    "one_paragraph_summary": "Holter diepolter ist ein simultanes Geschicklichkeitsspiel, in dem eine einfache Sortieraufgabe allein mit einer Hand bewältigt wird. Eine Vorgabe bestimmt, welche Gegenstände abgelegt werden müssen; dann schütteln, drehen und lockern alle ihre Hand, bis jemand das Ziel erreicht oder einen Fehler macht. Weil alle gleichzeitig arbeiten, beobachtet man die Konkurrenz nur am Rand, spürt aber ihren Tempodruck deutlich. Unterschiedliche Formen und das schwer kontrollierbare Verhalten der Teile erzeugen Überraschungen, Schadenfreude und schnelle Revanchen."
+  },
+  "core_experience": {
+    "what_you_do": "Man nimmt einen festgelegten Satz unterschiedlich geformter Gegenstände in eine Hand. Nach einer Zielvorgabe versucht man simultan mit den anderen, genau die verlangten Teile aus der Hand fallen zu lassen und die übrigen festzuhalten. Dabei darf man die zweite Hand nicht zum Sortieren benutzen; Erfolg entsteht durch vorsichtiges Schütteln, Drehen, Tasten und dosiertes Öffnen.",
+    "central_appeal": [
+      {
+        "type": "timing",
+        "label": "Kontrolliertes Fallenlassen unter Zeitdruck",
+        "explanation": "Man muss zwischen vorsichtiger Kontrolle und schnellem Abschluss abwägen, während andere jederzeit zuerst fertig sein können."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Taktile Feinmotorik",
+        "explanation": "Form, Lage und Beweglichkeit der Gegenstände müssen weitgehend über das Handgefühl eingeschätzt und durch kleine Bewegungen beeinflusst werden."
+      },
+      {
+        "type": "racing",
+        "label": "Simultanes Geschicklichkeitsrennen",
+        "explanation": "Alle lösen dieselbe körperliche Aufgabe gleichzeitig, sodass selbst ohne direkte Eingriffe ein ständiger Konkurrenzdruck entsteht."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Komik aus Kontrollverlust",
+        "explanation": "Unbeabsichtigt herauspurzelnde Teile und überhastete Bewegungen erzeugen spontane, gut sichtbare Missgeschicke."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Sortieraufgabe findet vollständig in einer geschlossenen Hand statt und verbindet Tastsinn mit fein dosierter Bewegung.",
+      "Die Gegenstände, die in der Hand bleiben müssen, sind zugleich das physische Hindernis beim Aussortieren der Zielteile.",
+      "Alle handeln gleichzeitig, wodurch kaum formale Wartezeit entsteht und jeder Versuch als kurzes Rennen erlebt wird.",
+      "Fehler sind unmittelbar sichtbar: Ein falsches Teil fällt auf den Tisch, statt erst durch eine spätere Auswertung aufzufallen.",
+      "Die Herausforderung entsteht aus körperlicher Ausführung und nicht aus dem Finden einer komplexen strategischen Lösung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 2,
+    "planning": 1,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 7,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 0,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler manipulieren einander nicht direkt, doch das simultane Rennen beeinflusst Tempo und Risikobereitschaft. Sicht- und hörbare Fortschritte der anderen können dazu verleiten, die eigene Hand zu hastig zu öffnen.",
+    "tension": "Spannung entsteht aus der fragilen Kontrolle: Jeder kleine Ruck kann das richtige Teil lösen oder einen sofort sichtbaren Fehler verursachen, während jemand anderes jederzeit fertig werden kann.",
+    "confrontation": "Es gibt Konkurrenz um den schnellsten korrekten Abschluss, aber keine Angriffe, Blockaden oder Eingriffe in die Hand eines anderen.",
+    "planning_vs_reacting": "Langfristige Planung spielt praktisch keine Rolle. Man reagiert fortlaufend auf das Tastgefühl und darauf, wie sich die Teile nach jeder Bewegung neu in der Hand verteilen.",
+    "uncertainty_and_luck": "Die genaue Lage und Bewegung der Gegenstände ist nur begrenzt wahrnehmbar. Zufällige physische Effekte beeinflussen einzelne Versuche, doch Übung, Feinmotorik und kontrolliertes Vorgehen bleiben entscheidend.",
+    "communication": "Verbale Kommunikation ist für die Aufgabe nicht nötig. Kommentare, Anfeuern und Reaktionen auf Missgeschicke verstärken jedoch die gesellige Wirkung.",
+    "downtime_and_parallel_play": "Da alle gleichzeitig handeln, gibt es fast keine Wartezeit. Zwischen den kurzen Versuchen bleibt lediglich die gemeinsame Vorbereitung und Auswertung.",
+    "humor": "Komik entsteht vor allem durch hektisches Schütteln, unerwartet herausfallende Gegenstände und die sichtbare Diskrepanz zwischen beabsichtigter Präzision und tatsächlichem Ergebnis.",
+    "emotional_intensity": "Die kurzen Rennen erzeugen konzentrierten Druck, plötzlichen Triumph und unmittelbare Frustration. Die Folgen eines Fehlers bleiben jedoch meist auf den aktuellen Versuch begrenzt.",
+    "theme": "Das polternde Aussortieren passt zum verspielten Titel und zur Präsentation, bildet aber keine ausgeprägte Rolle oder erzählerische Situation ab.",
+    "player_agency": "Die eigene Handhabung bestimmt den Erfolg deutlich. Physische Unberechenbarkeit verhindert vollständige Kontrolle, ohne das Ergebnis überwiegend dem Zufall zu überlassen.",
+    "mistakes_and_recovery": "Ein falsches herausgefallenes Teil kann den aktuellen Versuch kosten, verursacht aber keinen langwierigen strategischen Rückstand. Durch die kurze, wiederholte Struktur ergeben sich rasch neue Chancen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition"
+    ],
+    "description": "Die Interaktion besteht hauptsächlich im simultanen Wettrennen. Man kann die Aufgabe der anderen weder blockieren noch ihre Gegenstände beeinflussen, aber ihr sichtbarer Fortschritt erzeugt Zeitdruck und verändert die eigene Bereitschaft, riskante Bewegungen zu machen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "tempo_management"
+    ],
+    "description": "Der Entscheidungsraum ist klein und körperlich geprägt: vorsichtig weiterfühlen, die Hand anders neigen, stärker schütteln oder durch eine grössere Öffnung einen schnellen, aber riskanten Abschluss versuchen. Die Qualität der Ausführung ist wichtiger als abstrakte Optimierung.",
+    "interesting_dilemmas": "Wer langsam und kontrolliert arbeitet, vermeidet eher falsche Teile, kann aber das Rennen verlieren. Wer auf den wahrgenommenen Fortschritt der anderen mit kräftigeren Bewegungen reagiert, gewinnt Tempo auf Kosten der Präzision.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein unpassender Gegenstand kann einen laufenden Versuch unmittelbar scheitern lassen. Der Fehler wirkt jedoch kaum über die kurze Runde hinaus und lässt sich in späteren Versuchen ausgleichen.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "simultaneous_choices"
+    ],
+    "description": "Man kennt die Zielvorgabe, aber nicht vollständig, wie die Gegenstände gerade in der eigenen Hand liegen oder wann die Konkurrenz fertig wird. Kleine physische Veränderungen können den nächsten Moment überraschend machen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Verspieltes Poltern und gezieltes Aussortieren kleiner Gegenstände aus der Hand",
+    "integration_level": "supported",
+    "description": "Titel, Gegenstände und körperliche Aktion ergeben ein stimmiges Bild des kontrollierten Herauspolterns. Das Thema erklärt die Tätigkeit anschaulich, trägt aber keine weitergehende Simulation oder Geschichte.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "energetic",
+      "focused",
+      "competitive",
+      "humorous",
+      "playful",
+      "tense"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es kaum, weil alle gleichzeitig schütteln, tasten und beobachten. Nach einem Versuch werden Ergebnisse geprüft, Missgeschicke kommentiert und die nächste Aufgabe vorbereitet.",
+    "communication_style": [
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "laughter",
+      "pressure"
+    ],
+    "secondary": [
+      "satisfaction",
+      "frustration",
+      "surprise",
+      "schadenfreude",
+      "triumph",
+      "anticipation"
+    ],
+    "description": "Die Konzentration auf winzige Handbewegungen steht im Kontrast zur hektischen Rennsituation. Ein sauber gelöstes Ziel fühlt sich unmittelbar befriedigend an; ein falsches Teil erzeugt kurze Frustration und häufig gemeinsames Lachen."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Spiel erzeugt visuelle und körperliche Komik, wenn konzentrierte Spieler ihre Hände schütteln und plötzlich das falsche Teil herausfällt. Wie stark daraus Gelächter und Schadenfreude entstehen, hängt zusätzlich von der Reaktionsfreude der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt beschränkt sich auf das Rennen um den schnellsten korrekten Abschluss. Niemand kann gegnerische Fortschritte zerstören oder gezielt behindern.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in sehr kurzen, simultanen Geschicklichkeitsphasen mit unmittelbarer Prüfung. Erklärungs- und Denkpausen sind gering; der Rhythmus lebt von schneller Wiederholung und Revanche.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Während der eigentlichen Aufgabe sind alle aktiv. Nur das Einsammeln, Feststellen des Ergebnisses und Vorbereiten der nächsten Vorgabe unterbrechen den Fluss kurz.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundaufgabe ist schnell verständlich, während bessere Kontrolle vor allem durch Übung, Handgefühl und das Kennenlernen der unterschiedlichen Formen entsteht.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Zielvorgabe wird erfasst und die Gegenstände werden in der Hand positioniert; die Anspannung setzt unmittelbar vor dem gemeinsamen Start ein.",
+    "midgame": "Alle passen ihre Bewegungen laufend an. Erste fallende Teile und der wahrgenommene Fortschritt der Konkurrenz erhöhen das Tempo und damit das Fehlerrisiko.",
+    "endgame": "Ein korrekter Abschluss oder ein sichtbarer Fehler beendet den kurzen Spannungsbogen abrupt und führt direkt zur Auswertung.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Wechselnde Zielvorgaben und die nie völlig identische Lage der Gegenstände sorgen für unterschiedliche konkrete Versuche. Die Kernhandlung bleibt bewusst gleichförmig; langfristige Abwechslung entsteht eher durch das Verbessern der eigenen Geschicklichkeit und durch wechselnde Konkurrenz als durch neue Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "other",
+      "aspect": "Abhängigkeit von Feinmotorik und Handbeweglichkeit",
+      "why_it_may_bother_some_players": "Körperliche Voraussetzungen und Übung können die Erfolgschancen stärker beeinflussen als Entscheidungen; eingeschränkte Handbeweglichkeit kann die Aufgabe zudem unzugänglich machen.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernhandlung",
+      "why_it_may_bother_some_players": "Trotz wechselnder Vorgaben besteht fast jeder Versuch aus demselben Schütteln, Tasten und dosierten Öffnen der Hand.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Unberechenbare physische Bewegungen",
+      "why_it_may_bother_some_players": "Ein Teil kann trotz vorsichtiger Bewegung unerwartet mit herausfallen, was sich für Spieler mit starkem Kontrollbedürfnis willkürlich anfühlen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Vorteil durch unterschiedliche Geschicklichkeit",
+      "why_it_may_bother_some_players": "Deutliche Unterschiede in Feinmotorik und Erfahrung können wiederholt zu ähnlichen Ergebnissen führen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze simultane Geschicklichkeitsrennen mögen",
+      "Freude an feinmotorischen und taktilen Herausforderungen haben",
+      "über sichtbare Missgeschicke und unerwartete Ergebnisse lachen können",
+      "wenig Regelverwaltung und nahezu keine Wartezeit bevorzugen",
+      "gerne zwischen vorsichtiger Kontrolle und riskantem Tempo abwägen",
+      "wiederholte Versuche als Gelegenheit zur körperlichen Verbesserung mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "vor allem strategische Planung und komplexe Entscheidungsräume suchen",
+      "Geschicklichkeitsunterschiede als unfair empfinden",
+      "aufgrund eingeschränkter Handbeweglichkeit nicht komfortabel einhändig manipulieren können",
+      "wiederholte körperliche Kernhandlungen schnell monoton finden",
+      "physische Unberechenbarkeit und kleine Kontrollverluste vermeiden möchten",
+      "ein starkes Thema oder erzählerische Entwicklung erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "simultaneous",
+      "low_downtime",
+      "tactical",
+      "reactive",
+      "race_like",
+      "funny",
+      "energetic",
+      "high_agency",
+      "dexterity_focused"
+    ],
+    "similar_experience_tags": [
+      "simultaneous_dexterity_race",
+      "tactile_sorting_challenge",
+      "physical_risk_management",
+      "comedic_skill_game"
+    ],
+    "primary_experience_family": "Simultanes Geschicklichkeitsrennen",
+    "secondary_experience_families": [
+      "Taktile Feinmotorik",
+      "Physisches Risikomanagement",
+      "Geselliges Reaktionsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Holter diepolter ist ein simultanes Geschicklichkeitsrennen, bei dem alle mehrere unterschiedlich geformte Gegenstände in einer Hand halten und nur die vorgegebenen Teile herausfallen lassen wollen. Man tastet, neigt und schüttelt die Hand, ohne die zweite Hand zum Sortieren zu verwenden. Der Kernreiz ist die fragile Balance zwischen vorsichtiger Feinmotorik und dem Zeitdruck durch die Konkurrenz. Direkte Angriffe gibt es nicht, doch sichtbare Fortschritte anderer provozieren riskantere Bewegungen. Zufällige physische Effekte sorgen für Überraschungen, während Übung und Handkontrolle den Erfolg deutlich bestimmen. Die kurzen Versuche bieten kaum Downtime, wenig Planung und häufig komische Fehlschläge. Das Spiel passt besonders zu Gruppen, die körperliche Herausforderungen, schnelle Revanchen und Schadenfreude mögen, weniger zu Spielern, die strategische Tiefe oder vollständig kontrollierbare Ergebnisse suchen.",
+    "preference_match_signals": [
+      "mag simultanes Spielen",
+      "mag Geschicklichkeitsaufgaben",
+      "mag taktile Herausforderungen",
+      "mag kurze kompetitive Rennen",
+      "mag wenig Downtime",
+      "mag komische Missgeschicke",
+      "mag physisches Risikomanagement"
+    ],
+    "preference_mismatch_signals": [
+      "sucht langfristige strategische Planung",
+      "mag keine feinmotorischen Wettbewerbe",
+      "möchte vollständig kontrollierbare Ergebnisse",
+      "findet wiederholte Kernhandlungen schnell monoton",
+      "erwartet starke thematische Immersion",
+      "benötigt barrierearme Handhabung"
+    ],
+    "comparison_keywords": [
+      "dexterity",
+      "simultaneous",
+      "tactile",
+      "racing",
+      "low_downtime",
+      "fine_motor_control",
+      "physical_uncertainty",
+      "risk_management",
+      "humorous",
+      "reactive",
+      "one_handed"
+    ],
+    "embedding_text": "Holter diepolter ist ein simultanes Geschicklichkeitsspiel, in dem mehrere unterschiedlich geformte Gegenstände in einer Hand liegen und nur die jeweils vorgegebenen Teile herausfallen sollen. Die zweite Hand darf nicht beim Sortieren helfen. Spieler tasten, neigen, schütteln und öffnen ihre Hand vorsichtig, um die richtigen Gegenstände zu lösen und alle anderen festzuhalten. Die zentrale Entscheidung ist körperlich: langsam und kontrolliert arbeiten oder wegen des sichtbaren Fortschritts der Konkurrenz schneller und riskanter werden. Direkte Angriffe, Blockaden und Verhandlungen fehlen; Interaktion entsteht als Rennen und psychologischer Tempodruck. Alle sind gleichzeitig aktiv, weshalb kaum Downtime auftritt und die kurzen Versuche einen flüssigen Revanche-Rhythmus entwickeln. Langfristige Planung spielt keine Rolle, während fortlaufende Anpassung an Lage und Bewegung der Teile entscheidend ist. Physische Unberechenbarkeit erzeugt Überraschungen, doch Feinmotorik, Übung und dosierte Bewegungen geben deutlichen Einfluss auf das Ergebnis. Falsche Teile, die plötzlich herauspurzeln, sorgen für Frustration, Schadenfreude und häufig systembedingte Komik. Das Thema unterstützt die polternde Tätigkeit, erzeugt aber weder starke Rollenidentifikation noch Geschichten. Reibung entsteht durch repetitive Kernhandlungen, Geschicklichkeitsunterschiede und eingeschränkte Zugänglichkeit bei Problemen mit Handbeweglichkeit. Das Erlebnis passt zu Spielern, die taktile Herausforderungen, simultane Rennen, wenig Wartezeit und sichtbare Missgeschicke mögen, nicht zu Gruppen, die strategische Tiefe, starke Planbarkeit oder thematische Immersion suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Einzelheiten der Wertung und der genaue Umgang mit fehlerhaft herausgefallenen Gegenständen wurden bewusst nicht spezifiziert.",
+      "Die langfristige Abwechslung kann je nach Umfang und Verteilung der Zielvorgaben etwas anders ausfallen.",
+      "Die wahrgenommene Zufallsstärke hängt deutlich von Handgrösse, Feinmotorik und Übung ab."
+    ]
+  }
+}

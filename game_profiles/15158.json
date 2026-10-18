@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne: Drache & Fee",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um einen Drachen, der über die Landschaft zieht und Gefolgsleute vom Spielfeld entfernt, sowie eine Fee, die einzelne Figuren schützt und belohnt. Neue Plättchen lösen Bewegungen, Schutzentscheidungen und zusätzliche Wertungsmöglichkeiten aus. Das vertraute Legespiel wird dadurch konfrontativer, unberechenbarer und stärker von kurzfristiger Schadensbegrenzung geprägt.",
+    "core_hook": "Ein gemeinsam bewegter Drache kann bereits investierte Gefolgsleute verschlingen, während die Fee Schutz bietet und dadurch neue taktische Ziele schafft.",
+    "player_mindset": "Wo kann der Drache als Nächstes auftauchen, welche Figuren sind gefährdet, und wie lenke ich ihn so, dass meine eigenen Investitionen überleben und die Konkurrenz möglichst viel verliert?",
+    "one_paragraph_summary": "Drache & Fee verändert Carcassonne nicht durch ein neues langfristiges Aufbausystem, sondern durch mobile Gefahr und gezielten Schutz. Vulkan- und Drachenplättchen bringen den Drachen ins Spiel beziehungsweise setzen ihn in Bewegung; die Beteiligten bestimmen reihum seine Schritte und können ihn politisch gegen exponierte Gefolgsleute lenken. Die Fee schützt eine Figur vor dem Drachen und kann Punkte für Nähe oder abgeschlossene Gebiete liefern. Prinzessinnen, Zaubergänge und zusätzliche Wertungselemente erhöhen die taktische Beweglichkeit und den direkten Eingriff in fremde Positionen. Das Ergebnis ist ein lebhafteres, gemeineres und zufallsabhängigeres Carcassonne, dessen Reiz stark davon abhängt, ob die Gruppe destruktive Wendungen als Spannung oder als frustrierenden Kontrollverlust empfindet."
+  },
+  "core_experience": {
+    "what_you_do": "Man legt weiterhin Landschaftsplättchen an und setzt Gefolgsleute auf Gebiete, muss nun aber zusätzlich Drachenbewegungen vorbereiten, gefährdete Figuren schützen und Gelegenheiten nutzen, fremde Figuren zu entfernen. Wird ein Drachenplättchen gezogen, bewegen die Beteiligten den Drachen abwechselnd und versuchen, seine Route zum eigenen Vorteil zu gestalten. Die Fee wird zu einer eigenen Figur gestellt, um Schutz und mögliche Zusatzpunkte zu erhalten; Prinzessinnen und Zaubergänge erweitern die Möglichkeiten, Figuren zu entfernen oder ungewöhnlich einzusetzen.",
+    "central_appeal": [
+      {
+        "type": "direct_conflict",
+        "label": "Gefolgsleute gezielt bedrohen",
+        "explanation": "Der Drache und die Prinzessin können langfristig platzierte Figuren entfernen, wodurch der Landschaftsbau deutlich aggressiver und persönlicher wird."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf plötzliche Gefahren reagieren",
+        "explanation": "Gezogene Sonderplättchen können die Sicherheitslage abrupt verändern und verlangen häufig eine Neubewertung bereits besetzter Gebiete."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Die Drachenroute gemeinsam aushandeln",
+        "explanation": "Da mehrere Personen nacheinander über die Bewegung entscheiden, entstehen kurzfristige Allianzen, Vergeltung und Versuche, den Schaden auf andere umzulenken."
+      },
+      {
+        "type": "risk_management",
+        "label": "Schutz gegen Ertrag abwägen",
+        "explanation": "Die Fee kann wertvolle Figuren sichern und Zusatzpunkte bringen, steht aber immer nur an einem Ort und macht die Wahl des Schutzobjekts bedeutsam."
+      }
+    ],
+    "distinctive_traits": [
+      "Eine mobile Bedrohung durchquert die gemeinsam gebaute Landschaft und macht räumliche Nähe plötzlich zu einem erheblichen Risiko.",
+      "Die Drachenbewegung wird von mehreren Spielern gesteuert, sodass ein Zufallsereignis in eine kurze politische Konfliktphase übergeht.",
+      "Die Fee verbindet defensiven Schutz mit Punktanreizen und erzeugt Konkurrenz um Sicherheit statt nur um Gebiete.",
+      "Prinzessinnen können Gefolgsleute aus Städten entfernen und verschärfen den Kampf um besonders wertvolle Bauwerke.",
+      "Zaubergänge erlauben ungewöhnlich flexible Einsätze und schaffen taktische Überraschungen jenseits des gerade gelegten Plättchens."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 5,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 7,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Erweiterung greift unmittelbar in besetzte Gebiete ein. Drachenbewegungen, Prinzessinnen und die Konkurrenz um die Fee können fremde Pläne zerstören oder absichern; die Positionen der anderen müssen daher ständig beobachtet werden.",
+    "tension": "Exponierte Gefolgsleute bleiben gefährdet, solange der Drache in Reichweite gelangen kann. Das Ziehen eines Drachenplättchens erzeugt einen klaren Spannungshöhepunkt, weil erst die gemeinsam bestimmte Route zeigt, wer tatsächlich betroffen ist.",
+    "confrontation": "Das Entfernen fremder Figuren ist kein bloßer Nebeneffekt, sondern ein wesentlicher Teil der Erweiterung. Angriffe können gezielt, persönlich und vergeltungsorientiert wirken.",
+    "planning_vs_reacting": "Langfristiger Landschaftsbau bleibt relevant, wird aber durch Sonderplättchen und die wechselnde Drachenposition stärker unterbrochen. Gute Entscheidungen verbinden vorsichtige Positionierung mit schneller Anpassung an neu gezogene Plättchen.",
+    "uncertainty_and_luck": "Welche Sonderplättchen wann erscheinen, hängt vom Plättchenzug ab. Der Zufall bestimmt den Anlass und teilweise die Ausgangslage, während die Beteiligten durch Platzierung, Fee und Drachenroute erheblichen Einfluss auf die Folgen behalten.",
+    "communication": "Formale Verhandlungen sind nicht erforderlich, doch Drachenphasen laden zu Absprachen, Drohungen, Rechtfertigungen und kurzfristigen Bündnissen ein. Schweigsame Gruppen können sie rein taktisch abwickeln; gesprächige Gruppen machen daraus ein politisches Ereignis.",
+    "downtime_and_parallel_play": "Die Züge bleiben grundsätzlich kompakt, und fremde Platzierungen sind wegen möglicher Gefahren relevant. Während der Drachenbewegung sind mehrere Personen direkt beteiligt, sodass die Erweiterung trotz zusätzlicher Entscheidungen meist wenig passive Wartezeit erzeugt.",
+    "humor": "Komik entsteht vor allem durch unerwartete Drachenrouten, misslungene Schutzpläne und Schadenfreude. Ob diese Momente als lustig oder ärgerlich erlebt werden, hängt stark von der Konflikttoleranz der Gruppe ab.",
+    "emotional_intensity": "Das Verschlingen einer lange eingesetzten Figur kann Triumph, Erleichterung, Frust oder Vergeltungswünsche auslösen. Die Erweiterung erzeugt deutlich stärkere Ausschläge als das zurückhaltendere Grundspiel.",
+    "theme": "Drache, Fee, Prinzessin und Zaubergänge haben mechanisch erkennbare Funktionen: Bedrohung bewegt sich räumlich, Schutz bindet sich an eine Figur und Magie ermöglicht ungewöhnliche Einsätze. Das Fantasy-Thema trägt die Eingriffe plausibel, bleibt aber innerhalb eines abstrakten Plättchenlegespiels.",
+    "player_agency": "Obwohl das Auftauchen der Sonderplättchen zufällig ist, entscheiden die Beteiligten über Platzierung, Schutz und einzelne Drachenschritte. Kontrolle ist spürbar, aber verteilt: Niemand beherrscht die gesamte Route allein.",
+    "mistakes_and_recovery": "Unvorsichtig exponierte oder schlecht geschützte Gefolgsleute können dauerhaft verloren gehen und wertvolle Mehrheiten kosten. Gleichzeitig kann der Drache auch führende Positionen treffen und dadurch Rückstände verkleinern, ohne einen Ausgleich zu garantieren."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "majority_competition",
+      "take_that",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Erweiterung macht die gemeinsam gebaute Landschaft zu einem Gefahrenraum. Man beeinflusst nicht nur, wo Gebiete entstehen, sondern auch, welche Gefolgsleute durch Prinzessinnen oder den Drachen entfernt werden. Bei der Drachenbewegung kontrolliert jede beteiligte Person nur einen Teil der Route; deshalb entstehen taktische Koalitionen, gegenseitige Abhängigkeit und Gelegenheiten zur Vergeltung. Die Fee fügt eine defensive Konkurrenzebene hinzu, weil Schutz und Zusatzpunkte an ihre Position gebunden sind.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "timing",
+      "political_positioning",
+      "threat_assessment",
+      "opportunism"
+    ],
+    "description": "Entscheidungen drehen sich um räumliche Gefahrenzonen, den Wert exponierter Gefolgsleute und die Frage, wann Schutz wichtiger ist als unmittelbare Gebietsentwicklung. Bei Drachenbewegungen muss man nicht nur den nächsten Schritt, sondern auch die verbleibenden Zugmöglichkeiten der anderen bedenken. Sonderplättchen belohnen opportunistische Nutzung stärker als starre Langfristpläne.",
+    "interesting_dilemmas": "Soll die Fee eine besonders wertvolle Figur schützen oder für laufende beziehungsweise abschließende Punkte an einen anderen Ort wechseln? Ist ein aggressiver Drachenschritt sinnvoll, wenn er einem späteren Spieler eine Route zu den eigenen Figuren eröffnet? Lohnt sich eine wertvolle Stadtbesetzung, obwohl Prinzessin und Drache sie angreifbar machen?",
+    "mistake_impact": "high",
+    "mistake_description": "Eine schlecht eingeschätzte Drachenreichweite oder ein ungeschützter Gefolgsmann kann eine langfristige Investition vollständig beseitigen. Fehler sind besonders hart, wenn dadurch zugleich eine Mehrheit oder eine knappe Figurenreserve verloren geht.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Der verdeckte Landschaftsplättchenzug bestimmt, wann Vulkan, Drache, Prinzessin, Zaubergang und weitere Sonderfunktionen verfügbar werden. Die genaue Wirkung bleibt zusätzlich unsicher, weil andere Personen die Drachenroute mitbestimmen und ihre Interessen kurzfristig wechseln können. Die wachsende Landschaft verändert Reichweiten und Fluchtwege von Partie zu Partie.",
+    "luck_function": [
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine mittelalterliche Landschaft wird von fantastischen Figuren und Gefahren heimgesucht: Ein Drache verschlingt Gefolgsleute, eine Fee schützt sie, Prinzessinnen vertreiben Ritter und Zaubergänge ermöglichen magische Einsätze.",
+    "integration_level": "supported",
+    "description": "Die Sonderregeln übersetzen ihre Motive klar in räumliche und taktische Funktionen. Der Drache bewegt sich als konkrete Gefahr über das Spielfeld, die Fee gewährt Schutz, und Zaubergänge brechen normale Einsatzgrenzen. Diese Funktionen erzeugen thematisch lesbare Situationen, bleiben jedoch auf das abstrakte Legen und Werten des Grundspiels aufgesetzt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "tactical",
+      "dramatic",
+      "competitive",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Gefolgsleute in Reichweite des Drachen geraten, welche Route andere vorbereiten und ob die Fee versetzt werden könnte. Bei einer Drachenbewegung sind die Beteiligten nacheinander aktiv und kommentieren häufig mögliche Opfer, Bündnisse oder Vergeltung. Auch normale Züge können die Gefahrenlage so verändern, dass Vorausplanung nur begrenzt stabil bleibt.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "alliance_building"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "triumph",
+      "frustration",
+      "rivalry"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "surprise",
+      "relief",
+      "regret",
+      "hope"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn der Drache aktiviert wird und seine Route noch offen ist. Das Retten einer wertvollen Figur kann große Erleichterung auslösen, während ihr Verlust nach langer Aufbauarbeit entsprechend frustrierend wirkt. Erfolgreiche Angriffe erzeugen Triumph und Schadenfreude; wiederholte Ziele können Rivalitäten oder Vergeltungsspiralen fördern."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Unerwartete Opfer, umgelenkte Drachenrouten und gescheiterte Absprachen können für lebhafte Schadenfreude sorgen. Der Humor ist nicht text- oder gaggetrieben und funktioniert nur, wenn die Gruppe destruktive Wendungen spielerisch nimmt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "destruction",
+      "majority_fighting",
+      "positional_pressure",
+      "take_that",
+      "alliance_conflict"
+    ],
+    "description": "Der Drache entfernt Gefolgsleute auf betretenen Plättchen, und Prinzessinnen können Ritter aus Städten vertreiben. Dadurch werden gegnerische Investitionen direkt zerstört, nicht nur überboten. Weil die Drachenroute gemeinsam entsteht, kann sich der Konflikt politisch verteilen oder gezielt gegen eine führende beziehungsweise unbeliebte Person richten.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Das normale Legen bleibt zügig, wird aber durch punktuelle Sonderphasen unterbrochen. Drachenbewegungen sind kurze, dramatische Sequenzen mit mehreren Einzelentscheidungen; sie bremsen den Rhythmus etwas, erhöhen dafür die Beteiligung. Die Erweiterung verlangt zusätzliche räumliche Prüfung, ohne jeden Zug grundsätzlich zu verlängern.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Zwischen den eigenen Zügen bleibt Beobachtung wichtig, weil neue Plättchen Drachenwege öffnen oder Schutzprioritäten verändern. Bei Drachenaktivierungen handeln mehrere Personen direkt. Längere Pausen entstehen vor allem, wenn jemand sämtliche möglichen Routen und politischen Folgen ausrechnet.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundfunktionen sind anschaulich, doch gutes Spiel verlangt Erfahrung mit Drachenreichweite, Reihenfolge der Bewegung, Schutz durch die Fee und den taktischen Möglichkeiten der Sonderplättchen. Die politische Bewertung einer Route ist anspruchsvoller als ihre reine Regelabwicklung.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Gefolgsleute eingesetzt und mögliche Gefahrenzonen aufgebaut. Ein früher Vulkan kann die räumliche Planung sofort prägen, während die Fee zunächst einen besonders wichtigen Schutzpunkt schafft.",
+    "midgame": "Mit wachsender Landschaft und mehr eingesetzten Figuren steigen Zahl und Wert möglicher Drachenopfer. Drachenplättchen erzeugen wiederkehrende Höhepunkte, und Prinzessinnen oder Zaubergänge können Mehrheiten überraschend verändern.",
+    "endgame": "Späte Verluste wiegen schwer, weil weniger Zeit bleibt, Gefolgsleute erneut einzusetzen oder verlorene Punkte zu kompensieren. Ein letzter Drachenzug kann entscheidende Mehrheiten kippen und das Ende dramatisch, aber auch willkürlich wirken lassen.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die zusätzlichen Plättchenfunktionen sind überschaubar, doch ihr Zeitpunkt, ihre räumliche Einbindung und die wechselnden Drachenrouten erzeugen stark unterschiedliche Situationen. Besonders variabel ist die politische Ebene: Manche Gruppen verteilen Schaden pragmatisch, andere bilden Bündnisse, verfolgen Vergeltung oder greifen konsequent die Führung an."
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Bereits eingesetzte Gefolgsleute können gezielt entfernt werden",
+      "why_it_may_bother_some_players": "Der Verlust einer lange vorbereiteten Figur kann sich persönlicher und härter anfühlen als die indirekte Konkurrenz des Grundspiels.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Sonderplättchen erscheinen in zufälliger Reihenfolge",
+      "why_it_may_bother_some_players": "Ein günstig oder ungünstig gezogener Drache, Vulkan oder Zaubergang kann die taktische Lage stark verändern und langfristige Planung entwerten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Drachenbewegungen können gezielt entscheidende Figuren treffen",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt unter Umständen erheblichen Einfluss darauf, welche führende Person wichtige Mehrheiten verliert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Die Gruppe kann den Drachen gegen die Führung lenken",
+      "why_it_may_bother_some_players": "Eine erkennbare Führung kann wiederholt zum bevorzugten Ziel werden, auch wenn nicht jede einzelne Bewegung für alle Beteiligten optimal ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Konfliktniveau und politische Dynamik hängen von der Tischkultur ab",
+      "why_it_may_bother_some_players": "Vergeltung, Absprachen und Schadenfreude können die Partie beleben, in empfindlichen Gruppen aber als unfair oder persönlich wahrgenommen werden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler bei Reichweite und Schutz können ganze Investitionen vernichten",
+      "why_it_may_bother_some_players": "Ein einzelner übersehener Drachenweg kann eine wertvolle Figur und damit eine langfristig aufgebaute Mehrheit kosten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Carcassonne deutlich konfrontativer und ereignisreicher erleben möchten",
+      "gerne ständig beobachten, welche gegnerischen Figuren räumlich verwundbar sind",
+      "taktische Improvisation und dramatische Wendungen stärker mögen als vollständige Planbarkeit",
+      "direkte Eingriffe in fremde Positionen und spielerische Schadenfreude vertragen",
+      "kurzfristige Bündnisse, Vergeltung und politische Tischgespräche reizvoll finden",
+      "aus abstraktem Landschaftsbau gern kleine Fantasy-Geschichten entstehen sehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Carcassonne vor allem wegen seiner ruhigen und indirekten Konkurrenz mögen",
+      "den Verlust langfristig eingesetzter Figuren als besonders frustrierend empfinden",
+      "möglichst ungestört einen stabilen Plan verfolgen möchten",
+      "starke Auswirkungen zufällig gezogener Sonderplättchen ablehnen",
+      "Bash-the-Leader, Kingmaking oder persönliche Vergeltung vermeiden möchten",
+      "Fantasy-Elemente im ansonsten bodenständigen Landschaftsthema unpassend finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "reactive",
+      "opportunistic",
+      "swingy",
+      "story_generating",
+      "group_dependent",
+      "spatial",
+      "take_that"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying_conflict",
+      "shared_threat_manipulation",
+      "political_take_that",
+      "spatial_risk_management",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Konfrontatives taktisches Plättchenlegen",
+    "secondary_experience_families": [
+      "Räumliches Risikomanagement",
+      "Politisch gesteuerter Take-that-Konflikt",
+      "Fantasy-Erweiterung mit emergenten Geschichten"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Drache & Fee macht Carcassonne wesentlich konfrontativer und unberechenbarer. Neben dem üblichen Landschaftsbau schützt man wichtige Gefolgsleute mit der Fee, nutzt Zaubergänge für flexible Einsätze und entfernt Figuren durch Prinzessinnen oder den gemeinsam bewegten Drachen. Der zentrale Reiz liegt in der räumlichen Gefahreneinschätzung: Ein Drachenplättchen löst eine kurze politische Sequenz aus, in der mehrere Personen seine Route bestimmen und dabei Bündnisse, Vergeltung oder Angriffe auf die Führung verfolgen können. Der Plättchenzug erzeugt deutliche Unsicherheit, doch Platzierung, Schutz und Bewegungsentscheidungen lassen relevante Kontrolle. Das Spielgefühl ist taktisch, dramatisch, schadenfroh und stark gruppenabhängig. Es passt zu Spielern, die direkte Eingriffe und überraschende Wendungen mögen, weniger zu Gruppen, die ruhigen Aufbau, stabile Langfristplanung oder konfliktarme Konkurrenz bevorzugen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag räumliches Risikomanagement",
+      "mag dramatische Wendungen",
+      "mag spielerische Schadenfreude",
+      "mag kurzfristige Allianzen",
+      "mag emergente Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Zerstörung eigener Positionen",
+      "mag keinen starken Einfluss zufällig gezogener Elemente",
+      "möchte langfristige Pläne stabil verfolgen",
+      "mag kein Bash-the-Leader",
+      "mag keine gruppenabhängige Konfliktdynamik",
+      "bevorzugt ruhiges Carcassonne"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "dragon_movement",
+      "direct_conflict",
+      "take_that",
+      "spatial_threat",
+      "fairy_protection",
+      "tactical",
+      "reactive",
+      "political",
+      "swingy",
+      "group_dependent",
+      "fantasy",
+      "high_interaction"
+    ],
+    "embedding_text": "Carcassonne: Drache & Fee erweitert das vertraute Landschaftslegen um eine mobile, gemeinsam gesteuerte Bedrohung. Vulkanplättchen bringen den Drachen auf das Spielfeld, Drachenplättchen lösen seine Bewegung aus, und die Beteiligten bestimmen reihum einzelne Schritte. Dadurch wird räumliche Planung politisch: Man versucht, fremde Gefolgsleute zu erreichen, eigene Figuren aus der Route zu halten und anderen keine günstige Fortsetzung zu eröffnen. Die Fee schützt eine Figur vor dem Drachen und belohnt ihre Nähe, sodass Sicherheit, Zusatzpunkte und der richtige Zeitpunkt eines Wechsels gegeneinander abgewogen werden. Prinzessinnen entfernen Ritter aus Städten; Zaubergänge ermöglichen flexible Einsätze außerhalb des gerade gelegten Plättchens. Die Erweiterung ist hochinteraktiv, konfrontativ und stärker taktisch als langfristig planbar. Unsicherheit entsteht durch den verdeckten Plättchenzug und durch die Entscheidungen der Mitspieler. Zufall kann wertvolle Positionen plötzlich gefährden, doch Schutz, Platzierung und Drachensteuerung erhalten relevante Handlungsmacht. Typische Emotionen sind Spannung, Triumph, Erleichterung, Frust und Schadenfreude. Drachenphasen fördern Tischgespräche, kurzfristige Bündnisse, Vergeltung und Angriffe auf die Führung. Das erzeugt erinnerungswürdige Fantasy-Situationen, erhöht aber Kingmaking- und Bash-the-Leader-Potenzial. Passend ist die Erweiterung für Gruppen, die direkte Eingriffe, räumliches Risikomanagement und dramatische Wendungen mögen. Weniger passend ist sie für Spieler, die ruhigen Aufbau, stabile Langfristplanung oder den sicheren Bestand eingesetzter Figuren bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte, der Umfang von Absprachen und das Bash-the-Leader-Verhalten variieren stark mit der Tischkultur.",
+      "Einzelne Regeldetails und die relative Bedeutung der Sonderplättchen können zwischen Carcassonne-Ausgaben beziehungsweise späteren Regelüberarbeitungen leicht abweichen."
+    ]
+  }
+}

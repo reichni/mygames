@@ -1,0 +1,382 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Slay the Spire: The Board Game",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Gruppe führt individuelle Helden durch eine verzweigte Abfolge von Kämpfen, Ereignissen und Aufwertungen, baut dabei schlanke Kartendecks auf und versucht, immer gefährlichere Gegner zu besiegen. Im Kampf werden Karten, Energie, Block und Statusmarker gemeinsam koordiniert, während offen angekündigte Gegneraktionen eine präzise Planung ermöglichen. Das Erlebnis verbindet kooperatives Kombinieren mit Roguelike-Druck: Jeder Lauf erzeugt neue Builds, kann aber durch wenige schlechte Entscheidungen enden.",
+    "core_hook": "Ein kooperativer Deckbuilder, in dem offen sichtbare Gegnerabsichten aus jedem Kampf ein gemeinsames Optimierungsrätsel machen, während sich die Heldendecks erst im Verlauf des aktuellen Laufs spezialisieren.",
+    "player_mindset": "Welche Bedrohung müssen wir jetzt neutralisieren, welche Ressourcen dürfen wir für später bewahren und welche neue Karte macht mein Deck stärker, ohne es unnötig zu verwässern?",
+    "one_paragraph_summary": "Slay the Spire: The Board Game überträgt die Struktur eines Roguelike-Deckbuilders in eine kooperative Kampagne aus verzweigten Wegen und zunehmend anspruchsvollen Kämpfen. Jeder Held entwickelt durch Kartenbelohnungen, Aufwertungen und Relikte einen eigenen Build, doch Erfolg hängt ebenso von der Abstimmung der Gruppe ab: Gegnerabsichten sind meist bekannt, Angriffe und Verteidigung müssen priorisiert und Synergien zwischen den Helden genutzt werden. Kartenziehen und wechselnde Belohnungen erzwingen Anpassung, während die transparenten Kampfinformationen viel Kontrolle und Vorausberechnung erlauben. Das Spiel fühlt sich fokussiert, kombinatorisch und angespannt an; Verwaltung, wiederholte Kampfabläufe und ausführliche Gruppendiskussionen können jedoch den Fluss bremsen."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt einen Weg durch den Spire, bekämpft Gegner mit einem persönlichen Kartendeck, liest deren angekündigte Aktionen, verteilt Schaden und Block, verwaltet Energie und Statuszustände und verbessert nach Begegnungen den eigenen Build durch neue Karten, Aufwertungen, Relikte und Tränke. Zwischen den Kämpfen entscheidet die Gruppe, welche Risiken und Belohnungen der weitere Weg bieten soll.",
+    "central_appeal": [
+      {
+        "type": "combo_building",
+        "label": "Helden-Builds mit wachsender Synergie",
+        "explanation": "Neue Karten und Relikte können aus einem zunächst einfachen Deck eine spezialisierte Kombination aus Angriffen, Block, Statuswerten und wiederkehrenden Effekten formen."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsame Kampfkoordination",
+        "explanation": "Die Helden lösen Bedrohungen nicht isoliert: Zielwahl, Verteidigung, Unterstützungsfähigkeiten und Reihenfolge der Aktionen werden aufeinander abgestimmt."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Transparente taktische Kampfrätsel",
+        "explanation": "Da gegnerische Absichten meist offenliegen, besteht der Reiz weniger im Erraten als im effizienten Lösen einer konkreten Schadens-, Block- und Ressourcenlage."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation innerhalb eines entstehenden Builds",
+        "explanation": "Kartenziehen, Belohnungsauswahl und wechselnde Gegner verlangen, aus unvollkommenen Angeboten eine tragfähige Strategie zu entwickeln."
+      },
+      {
+        "type": "risk_management",
+        "label": "Roguelike-Risikomanagement",
+        "explanation": "Lebenspunkte und Verbrauchsressourcen müssen über mehrere Begegnungen hinweg reichen, während riskantere Wege stärkere Belohnungen versprechen können."
+      }
+    ],
+    "distinctive_traits": [
+      "Gegner kündigen ihre nächsten Aktionen an, wodurch Kämpfe zu berechenbaren, aber durch die eigene Kartenhand begrenzten Kooperationsrätseln werden.",
+      "Jeder Lauf beginnt mit einfachen Decks und erzeugt erst unterwegs eigenständige Builds; langfristige Spezialisierung entsteht aus zufälligen, begrenzten Angeboten.",
+      "Die Helden spielen asymmetrisch und können ihre individuellen Mechanismen zu gruppenweiten Angriffs-, Verteidigungs- und Statuseffekt-Kombinationen verbinden.",
+      "Die verzweigte Roguelike-Struktur koppelt taktische Kämpfe an Entscheidungen über Route, Erholung, Eliten und Belohnungen.",
+      "Ein Lauf kann als einzelner Abschnitt oder als fortgesetzte Mehrakt-Kampagne erlebt werden, ohne auf eine dauerhaft geskriptete Geschichte angewiesen zu sein."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 1,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kooperation ist mechanisch relevant: Helden können Bedrohungen gemeinsam bearbeiten, einander schützen oder unterstützen und ihre Effekte kombinieren. Die Gruppe muss dennoch darauf achten, dass gemeinsames Rechnen nicht zur vollständigen Fremdsteuerung einzelner Züge wird.",
+    "tension": "Begrenzte Lebenspunkte, eskalierende Gegner, Elite- und Bosskämpfe sowie die Gefahr, einen langen Lauf zu verlieren, erzeugen anhaltenden Druck. Besonders spannend sind Runden, in denen nicht alle angekündigten Angriffe vollständig abgefangen werden können.",
+    "confrontation": "Die Spieler treten gemeinsam gegen das System an; direkte Gegnerschaft untereinander ist nicht vorgesehen.",
+    "planning_vs_reacting": "Deckausrichtung, Routenwahl und Ressourcenhaltung belohnen längerfristige Planung. Gleichzeitig bestimmen aktuelle Hand, Gegnerabsichten und angebotene Belohnungen, welche taktische Lösung und welcher Build tatsächlich möglich sind.",
+    "uncertainty_and_luck": "Kartenziehen, Belohnungen, Ereignisse und Begegnungsfolgen schaffen deutliche Varianz. Weil Gegnerabsichten sichtbar und viele Risiken kalkulierbar sind, wirkt der Zufall meist als Anpassungsdruck statt als reine Ergebnislotterie.",
+    "communication": "Die Gruppe bespricht Zielprioritäten, Schadensverteilung, Block, Unterstützungsoptionen und den Einsatz knapper Ressourcen. Bei optimierungsfreudigen Gruppen kann nahezu jede Karte Teil einer gemeinsamen Kalkulation werden.",
+    "downtime_and_parallel_play": "Alle sind in dieselbe Kampfrunde eingebunden und können ihre Hände grundsätzlich gleichzeitig prüfen. Ausführliche Kombinationssuche oder die Abwicklung komplexer Effekte kann dennoch Wartephasen erzeugen, besonders wenn Entscheidungen streng nacheinander diskutiert werden.",
+    "humor": "Humor ist kein tragender Bestandteil. Gelegentliche Komik entsteht eher aus überraschenden Kartenkombinationen, missglückten Plänen oder der Gruppendynamik.",
+    "emotional_intensity": "Knapp überstandene Kämpfe, starke Build-Durchbrüche und Bossfinale erzeugen Erleichterung, Triumph und Anspannung. Ein Scheitern nach erheblichem Fortschritt kann entsprechend frustrierend sein.",
+    "theme": "Die Mechanismen vermitteln den Aufstieg durch einen feindlichen Spire, die Eigenheiten der Helden und das schrittweise Entstehen mächtiger Kampfstile überzeugend. Die Erzählung bleibt jedoch überwiegend systemisch und kampforientiert statt charakter- oder dialoggetrieben.",
+    "player_agency": "Routenwahl, Kartenaufnahme, Deckpflege, Aufwertungen und taktische Ausführung geben der Gruppe viel Kontrolle. Zufällige Angebote begrenzen, welche Strategie verfügbar ist, nehmen den Spielern aber selten jede sinnvolle Alternative.",
+    "mistakes_and_recovery": "Unnötiger Schaden, ein verwässertes Deck oder schlecht eingesetzte Verbrauchsressourcen wirken über spätere Begegnungen fort. Einzelne starke Belohnungen oder gute Synergien können Rückschläge mildern, doch ein deutlich geschwächter Lauf lässt sich nicht zuverlässig reparieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler verfolgen ein vollständig gemeinsames Ziel, besitzen aber eigene Hände, Decks und Heldenfähigkeiten. Interaktion entsteht durch gemeinsame Zielwahl, gegenseitige Unterstützung, die Verteilung von Verteidigung und Schaden sowie durch Synergien zwischen Status- und Karteneffekten. Weil fast alle relevanten Informationen offen besprochen werden können, ist die Kooperation konkret und kalkulatorisch statt von Informationslücken geprägt.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "optimization",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "prioritization",
+      "cooperation",
+      "threat_assessment"
+    ],
+    "description": "Im Kampf entscheidet man, welche Karten mit begrenzter Energie gespielt werden, welche Gegner zuerst fallen müssen, wie viel Schaden akzeptabel ist und ob Ressourcen für spätere Runden oder Begegnungen aufgespart werden. Außerhalb der Kämpfe prägen Routenwahl, Kartenbelohnungen, Deckverschlankung und Aufwertungen die langfristige Leistungsfähigkeit.",
+    "interesting_dilemmas": "Häufig steht die Gruppe vor der Wahl, sofort Schaden zu verhindern oder schneller zu gewinnen, eine situativ starke Karte aufzunehmen oder das Deck schlank zu halten, einen riskanten Elitepfad für bessere Belohnungen zu wählen oder Lebenspunkte zu schonen und eine mächtige Ressource jetzt einzusetzen oder für den Boss zu bewahren.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler kosten oft dauerhaft Lebenspunkte oder verschlechtern die Deckkonsistenz. Da ein Lauf aus aufeinanderfolgenden Begegnungen besteht, kann eine kleine Ineffizienz später den Spielraum gegen Eliten oder Bosse entscheidend reduzieren.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "random_events",
+      "variable_setup",
+      "unknown_objectives",
+      "shared_supply"
+    ],
+    "description": "Die aktuelle Kartenhand, unbekannte Begegnungen, Ereignisse und zufällig verfügbare Belohnungen verhindern eine vollständig vorgeplante Entwicklung. Innerhalb einer Kampfrunde sind die gegnerischen Absichten dagegen weitgehend transparent, sodass die Unsicherheit vor allem darin liegt, welche Werkzeuge der eigene Build rechtzeitig bereitstellt und was der weitere Lauf anbietet.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Asymmetrische Helden erklimmen einen sich wandelnden, von Monstern, Eliten und Bossen bevölkerten Spire und entwickeln dabei immer mächtigere Kampfstile.",
+    "integration_level": "integrated",
+    "description": "Der wiederholte Aufstieg, die verzweigte Route, das Risiko dauerhafter Erschöpfung und die während eines Laufs entstehenden Decks bilden die Roguelike-Vorlage mechanisch ab. Die individuellen Kartenmechanismen vermitteln unterschiedliche Heldenidentitäten. Das Thema trägt vor allem über Kampf und Progression; eine ausgearbeitete Handlung oder tiefes Rollenspiel stehen nicht im Mittelpunkt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "collaborative",
+      "competitive",
+      "puzzle_like",
+      "immersive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Die Spieler prüfen ihre Hände, verfolgen die angekündigten Gegneraktionen, rechnen gemeinsame Schadens- und Blockwerte durch und passen ihre geplante Reihenfolge an die Beiträge der anderen an. Da die Kampfrunde als gemeinsames Problem behandelt wird, bleibt man meist beteiligt, auch wenn gerade ein anderer Held seine Effekte abwickelt.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "excitement",
+      "relief",
+      "frustration",
+      "surprise",
+      "regret",
+      "hope",
+      "camaraderie",
+      "triumph"
+    ],
+    "description": "Das Spiel lebt vom befriedigenden Moment, in dem ein Build zusammenfindet oder die Gruppe eine scheinbar tödliche Gegnersequenz exakt löst. Dem stehen Druck durch schwindende Lebenspunkte, Reue über schlechte Kartenwahl und Frust über einen gescheiterten Lauf gegenüber. Bosskämpfe bündeln diese Gefühle häufig in deutliche Erleichterung oder Enttäuschung."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System zielt primär auf taktische Spannung. Lachen entsteht eher beiläufig durch übertriebene Kombos, unglückliche Ziehfolgen oder Kommentare der Gruppe als durch fest eingebauten Humor.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern gibt es keinen vorgesehenen Konflikt; alle gewinnen oder verlieren gemeinsam gegen die Gegner und den Verlauf des Spire.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf wechselt zwischen konzentrierten Kampfrunden, kurzer Belohnungs- und Deckentwicklung sowie Routenentscheidungen. Sobald Kartentexte und Statusabläufe vertraut sind, entsteht ein klarer Rhythmus aus Gegnerabsicht lesen, Hand kombinieren, Effekte abwickeln und den nächsten Zug vorbereiten. Komplexe Builds und gemeinsames Durchrechnen können diesen Rhythmus deutlich verlangsamen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Wartezeit bleibt meist begrenzt, weil alle am selben Kampfproblem arbeiten und parallel planen können. Sie steigt, wenn ein Spieler viele verkettete Effekte abwickelt oder die Gruppe jede mögliche Reihenfolge vollständig ausdiskutiert.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundlogik aus Energie, Karten, Angriff und Block ist zugänglich; Meisterschaft entsteht durch Kenntnis der Heldenkarten, Gegnerabläufe, Deckwahrscheinlichkeiten, Statusinteraktionen und langfristigen Kosten jeder Belohnungsentscheidung.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Ein Lauf beginnt mit begrenzten, wenig spezialisierten Decks. Frühe Kämpfe dienen dazu, die verfügbaren Belohnungen zu lesen und eine tragfähige Build-Richtung zu erkennen, ohne sich zu früh auf eine nicht unterstützte Kombination festzulegen.",
+    "midgame": "Synergien werden deutlicher, Gegner bestrafen ineffiziente Decks stärker und Routenentscheidungen zwischen Sicherheit und wertvollen Elitebelohnungen gewinnen an Gewicht. Die Gruppe muss zunehmend über mehrere Begegnungen hinweg wirtschaften.",
+    "endgame": "Bosskämpfe prüfen, ob Deckkonsistenz, Schadensskalierung, Verteidigung und Gruppenkoordination ausreichen. Das Finale ist meist ein klarer Leistungstest des entstandenen Builds und kann sehr knapp ausfallen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Helden, Kartenangebote, Relikte, Ereignisse, Routen, Gegner und Schwierigkeitsanpassungen erzeugen stark wechselnde Builds und Herausforderungen. Die grundlegende Schleife bleibt kampf- und deckbauzentriert, doch die Frage, welche Synergien verfügbar werden und wie die Gruppe sie kombiniert, verändert den Verlauf erheblich."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele offen berechenbare Aktionsreihenfolgen",
+      "why_it_may_bother_some_players": "Weil Hände und Gegnerabsichten weitgehend offen sind, können optimierungsorientierte Gruppen lange nach der mathematisch besten Reihenfolge suchen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene kooperative Information",
+      "why_it_may_bother_some_players": "Eine durchsetzungsstarke oder besonders erfahrene Person kann die Züge anderer faktisch vorgeben, wenn die Gruppe individuelle Entscheidungsräume nicht bewusst schützt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Verwaltung von Gegnern, Statuswerten und Karteneffekten",
+      "why_it_may_bother_some_players": "Mehrere Gegner und komplexere Builds verlangen wiederholtes Aktualisieren von Schaden, Block, Statusmarkern und ausgelösten Effekten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrende kampfzentrierte Grundschleife",
+      "why_it_may_bother_some_players": "Trotz hoher Build- und Gegnerabwechslung besteht der Großteil des Spiels aus wiederholtem Kartenausspielen, Schadensberechnen und Abwickeln von Gegneraktionen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kumulative Folgen ineffizienter Entscheidungen",
+      "why_it_may_bother_some_players": "Schaden und schwache Deckentscheidungen wirken über mehrere Begegnungen fort; ein späteres Scheitern kann auf Fehler zurückgehen, die lange zuvor gemacht wurden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Abhängigkeit von Kartenhand und Belohnungsangeboten",
+      "why_it_may_bother_some_players": "Ein Build kann durch passende Angebote stark beschleunigt oder durch ungünstige Ziehfolgen in kritischen Runden ausgebremst werden, obwohl viele Risiken spielerisch kontrollierbar bleiben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Schwache Läufe bleiben häufig unter Druck",
+      "why_it_may_bother_some_players": "Wer mit wenig Leben und einem inkonsistenten Deck in spätere Begegnungen gelangt, erhält nicht automatisch einen Ausgleich und kann einem absehbaren Scheitern entgegengehen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mögen, in denen konkrete Karten- und Ressourcenentscheidungen gemeinsam optimiert werden",
+      "Freude daran haben, aus zufälligen Angeboten einen spezialisierten Deck-Build zu entwickeln",
+      "offene Gegnerinformationen lieber als Grundlage für taktische Planung nutzen, statt auf Überraschungsangriffe zu reagieren",
+      "gerne Synergien zwischen asymmetrischen Helden entdecken und koordinieren",
+      "Roguelike-Strukturen mit Risiko, Scheitern und immer neuen Läufen reizvoll finden",
+      "bereit sind, Lebenspunkte und Verbrauchsressourcen über mehrere Begegnungen hinweg zu verwalten",
+      "komplexere Kombinationsketten und präzise Reihenfolgen als befriedigendes Rätsel erleben"
+    ],
+    "less_suitable_for_players_who": [
+      "kooperative Spiele mit offenem Informationsaustausch wegen möglicher Fremdsteuerung meiden",
+      "lange Optimierungsdiskussionen oder das gemeinsame Durchrechnen von Zügen anstrengend finden",
+      "eine stark erzählte Kampagne mit ausgearbeiteten Figuren und Handlung erwarten",
+      "wiederholte, kartengesteuerte Kämpfe trotz wechselnder Builds als monoton empfinden",
+      "nach einem längeren Lauf nur schwer mit einem vollständigen Scheitern umgehen können",
+      "Verwaltung von Statusmarkern, Gegnerwerten und ausgelösten Effekten möglichst vermeiden möchten",
+      "Zufall bei Kartenhänden und Build-Angeben grundsätzlich als unfair empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "combo_driven",
+      "tactical",
+      "strategic",
+      "puzzle_like",
+      "thematic",
+      "high_agency",
+      "highly_variable",
+      "reactive",
+      "group_dependent",
+      "story_generating",
+      "optimization_heavy"
+    ],
+    "similar_experience_tags": [
+      "cooperative_deck_builder",
+      "roguelike_campaign",
+      "tactical_combat_puzzle",
+      "asymmetric_cooperation",
+      "build_crafting_game"
+    ],
+    "primary_experience_family": "Kooperativer Roguelike-Deckbuilder",
+    "secondary_experience_families": [
+      "Taktisches Kampfrätsel",
+      "Asymmetrisches Kooperationsspiel",
+      "Kartenbasiertes Build-Crafting",
+      "Verzweigte Kampagnenprogression"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Slay the Spire: The Board Game ist ein kooperativer Roguelike-Deckbuilder, in dem asymmetrische Helden einen verzweigten Spire erklimmen, Gegner bekämpfen und ihre Decks während des Laufs durch Karten, Aufwertungen und Relikte spezialisieren. Gegnerabsichten liegen meist offen, sodass Kämpfe als gemeinsame Optimierungsrätsel aus Energie, Schaden, Block, Statuswerten und Aktionsreihenfolge funktionieren. Die Interaktion ist hoch und konkret: Spieler koordinieren Zielwahl, Verteidigung und Synergien, können bei vollständig offener Diskussion aber auch in ein Alpha-Spieler-Problem geraten. Zufällige Hände, Belohnungen und Ereignisse sorgen für Anpassungsdruck, während Routen- und Deckentscheidungen viel Kontrolle bieten. Das Erlebnis ist angespannt, kombinatorisch und stark variabel. Es passt besonders zu Gruppen, die kooperative Taktik, Build-Crafting und kalkulierbares Risiko mögen und Verwaltung sowie mögliches Scheitern akzeptieren.",
+    "preference_match_signals": [
+      "mag kooperatives Deckbuilding",
+      "mag taktische Optimierungsrätsel",
+      "mag asymmetrische Heldenfähigkeiten",
+      "mag Combo- und Build-Entwicklung",
+      "mag hohe Wiederspielvariabilität",
+      "mag offene Gegnerinformationen",
+      "mag gemeinsames Ressourcenmanagement",
+      "mag Roguelike-Risikostrukturen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine offenen Kooperationsspiele mit Alpha-Spieler-Risiko",
+      "mag keine längeren Optimierungsdiskussionen",
+      "mag keine wiederholten kartengesteuerten Kämpfe",
+      "mag keine Verwaltung von Statuswerten und Effekten",
+      "mag kein Scheitern nach längerem Fortschritt",
+      "erwartet eine stark geskriptete Geschichte",
+      "mag keinen Zufall bei Kartenhand und Belohnungen"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "deck_building",
+      "roguelike",
+      "tactical_combat",
+      "open_information",
+      "combo_building",
+      "asymmetric_heroes",
+      "shared_puzzle",
+      "resource_management",
+      "high_variability",
+      "risk_management",
+      "campaign_progression",
+      "alpha_player_risk"
+    ],
+    "embedding_text": "Slay the Spire: The Board Game ist ein kooperativer Roguelike-Deckbuilder mit asymmetrischen Helden und verzweigter Progression. Die Spieler führen persönliche Kartendecks durch aufeinanderfolgende Kämpfe, Ereignisse und Aufwertungen. Sie verwalten Energie, Schaden, Block, Lebenspunkte, Statuswerte und Verbrauchsressourcen, wählen Routen und entscheiden, welche Belohnung einen entstehenden Build stärkt, ohne das Deck zu verwässern. Gegner kündigen ihre Aktionen meist offen an. Dadurch werden Kämpfe zu transparenten, aber anspruchsvollen Gruppenrätseln: Zielpriorität, Aktionsreihenfolge, Verteidigung und Synergien zwischen den Helden müssen gemeinsam optimiert werden. Kartenziehen, wechselnde Belohnungen und unbekannte Begegnungen erzeugen Unsicherheit und zwingen zur Anpassung, während Deckpflege und Routenwahl hohe spielerische Kontrolle bieten. Das Spiel fühlt sich fokussiert, angespannt, kombinatorisch und zunehmend mächtig an; knappe Siege und funktionierende Combos erzeugen Befriedigung und Erleichterung. Die Roguelike-Struktur erzählt vor allem systemische Geschichten über riskante Wege, überraschende Builds und knapp überstandene Bosskämpfe, nicht über Dialoge oder ausgearbeitete Figuren. Offene Informationen fördern intensive Kommunikation, bergen aber Alpha-Spieler- und Analyseparalyse-Risiken. Statusmarker, Gegnerverwaltung und verkettete Effekte können den Fluss bremsen. Fehler und unnötiger Schaden wirken über mehrere Begegnungen fort, und ein geschwächter Lauf besitzt nur begrenzte Erholungschancen. Besonders passend ist das Erlebnis für Gruppen, die kooperatives Deckbuilding, taktische Optimierung, Build-Crafting, kalkulierbares Risiko und hohe Variabilität mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und das Alpha-Spieler-Risiko hängen stark davon ab, wie ausführlich die Gruppe offene Informationen gemeinsam optimiert.",
+      "Die Intensität von Verwaltung und Analyseparalyse variiert deutlich mit Heldenkombination, Fortschritt des Builds und Regelsicherheit der Gruppe."
+    ]
+  }
+}

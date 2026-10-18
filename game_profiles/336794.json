@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Galaxy Trucker – Zweite Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Unter Zeitdruck baut jeder aus offen ausliegenden Plättchen ein Raumschiff, ohne zu wissen, ob die improvisierte Konstruktion den kommenden Flug übersteht. Anschließend werden die Schiffe durch Gefahren, Kämpfe und Handelsgelegenheiten geschickt, wobei Konstruktionsfehler oft spektakulär sichtbar werden. Das Erlebnis verbindet hektisches räumliches Puzzeln mit einer chaotischen, schadenfrohen Auswertung der eigenen Fehlplanung.",
+    "core_hook": "Man konstruiert hektisch ein vermeintlich robustes Raumschiff und sieht danach zu, wie die Reise genau jene Schwachstellen aufdeckt, die man unter Zeitdruck übersehen hat.",
+    "player_mindset": "Welche Bauteile brauche ich noch, wo passen sie regelkonform hin, und welches Risiko gehe ich ein, wenn ich jetzt weiterbaue statt mein Schiff fertigzustellen?",
+    "one_paragraph_summary": "Galaxy Trucker besteht aus zwei deutlich unterschiedlichen Erlebnissen: einem simultanen Echtzeitbau, in dem Plättchensuche, räumliche Planung und Zeitdruck dominieren, und einem anschließenden Flug, der die Konstruktionen mit zufällig aufgedeckten Ereignissen prüft. Während des Baus konkurriert man indirekt um passende Teile und die günstigere Startposition; im Flug entstehen Rennen, Beschuss und begrenzte Belohnungen. Gute Planung verbessert die Chancen erheblich, garantiert aber kein unbeschädigtes Ankommen. Der Reiz liegt weniger in vollständiger Kontrolle als in der Mischung aus handwerklichem Stolz, kalkuliertem Risiko und komischem Scheitern."
+  },
+  "core_experience": {
+    "what_you_do": "Alle bauen gleichzeitig aus einem gemeinsamen, verdeckt durchsuchten Plättchenvorrat ein Raumschiff. Dabei müssen Anschlüsse passen und Funktionen wie Antrieb, Bewaffnung, Energie, Besatzung, Frachtraum und Schutz sinnvoll verteilt werden. Wer fertig ist, sichert sich eine frühe Flugposition. Danach werden Abenteuerkarten abgehandelt: Man entscheidet über Umwege und Belohnungen, setzt Ressourcen ein und prüft, welche Teile des Schiffs Gefahren standhalten.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Raumschiffbau unter Zeitdruck",
+        "explanation": "Jedes gefundene Bauteil muss räumlich passen und zugleich eine funktionale Lücke schließen. Weil die Zeit knapp ist, bleibt keine Gelegenheit, den gesamten Bau vollständig durchzurechnen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Robustheit gegen unbekannte Gefahren",
+        "explanation": "Man kennt typische Bedrohungen, aber nicht ihre genaue Reihenfolge und Stärke. Dadurch wägt man zwischen Spezialisierung, Redundanz und dem riskanten Offenlassen einzelner Schwachstellen ab."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit verfügbaren Teilen",
+        "explanation": "Der gemeinsame Vorrat liefert selten genau das gewünschte Bauteil. Erfolgreiches Bauen verlangt, brauchbare Alternativen schnell zu erkennen und den Plan laufend umzubauen."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Verlockende Umwege im Flug",
+        "explanation": "Belohnungen kosten häufig Flugtage, Besatzung oder andere Ressourcen. Wer zugreift, kann profitieren, verliert aber Position und setzt sich späteren Gefahren stärker aus."
+      }
+    ],
+    "distinctive_traits": [
+      "Die eigentliche Konstruktion ist ein simultanes Echtzeitpuzzle, dessen Qualität erst in einer separaten Prüfphase sichtbar wird.",
+      "Fehler sind physisch und unmittelbar nachvollziehbar: Ein ungünstiger Treffer kann schlecht verbundene Schiffsteile samt daran hängender Module abreißen lassen.",
+      "Der gemeinsame Plättchenvorrat erzeugt Konkurrenz, ohne dass man die gegnerischen Schiffe direkt umbaut oder zerstört.",
+      "Die Flugphase verwandelt abstrakte Bauentscheidungen in eine Folge konkreter Pannen, Verluste und überraschender Erfolgsmomente.",
+      "Scheitern ist nicht nur möglich, sondern als komischer und erzählerischer Bestandteil des Systems angelegt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 8,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Konkurrenz um Bauteile, Baugeschwindigkeit, Flugposition und begrenzte Belohnungen beeinflusst Entscheidungen deutlich. Direkte Eingriffe in fremde Schiffe sind jedoch selten; ein großer Teil der Interaktion entsteht indirekt über Tempo, Reihenfolge und gemeinsame Angebote.",
+    "tension": "Der Bau erzeugt durch die laufende Zeit und die Suche nach dringend benötigten Teilen konstanten Druck. Im Flug verlagert sich die Spannung auf die Frage, ob die improvisierte Konstruktion den nächsten Karten und Würfen standhält.",
+    "confrontation": "Konkurrenz und gelegentliche Kampfereignisse sind spürbar, aber das Spiel ist kein dauernder direkter Schlagabtausch. Häufiger leiden alle an denselben äußeren Gefahren und vergleichen, wessen Schiff besser vorbereitet ist.",
+    "planning_vs_reacting": "Eine grobe Architektur und ausgewogene Ausstattung sind wichtig, doch der zufällige Plättchenzugang zwingt ständig zur Improvisation. Im Flug sind viele Entscheidungen taktisch und hängen vom aktuellen Zustand, der Position und den aufgedeckten Ereignissen ab.",
+    "uncertainty_and_luck": "Verdeckte Bauteile, die Reihenfolge der Abenteuerkarten und Würfel bei bestimmten Gefahren schaffen erhebliche Unsicherheit. Konstruktion, Redundanz und Ressourcenmanagement beeinflussen die Folgen stark, können ungünstige Ereignisketten aber nicht vollständig neutralisieren.",
+    "communication": "Verbale Kommunikation ist für die Mechanik kaum nötig. Kommentare, Warnrufe und gemeinsames Lachen über zerfallende Schiffe prägen den Tisch dennoch häufig.",
+    "downtime_and_parallel_play": "Die zentrale Bauphase läuft vollständig simultan. Während des Flugs werden Ereignisse gemeinsam abgehandelt, sodass man auch bei Entscheidungen anderer meist den eigenen Schiffszustand und die Auswirkungen derselben Gefahr verfolgt.",
+    "humor": "Komik entsteht systemisch aus grotesken Schiffskonstruktionen, übersehenen Anschlussfehlern und Kettenreaktionen, bei denen ganze Sektionen verloren gehen. Sie funktioniert am besten, wenn die Gruppe Missgeschicke als Teil des Erlebnisses akzeptiert.",
+    "emotional_intensity": "Zeitdruck, Stolz auf das fertige Schiff, Angst vor Treffern und spektakuläre Schäden erzeugen starke Wechsel zwischen Anspannung, Erleichterung, Triumph und Frustration.",
+    "theme": "Das Zusammenstückeln eines billigen Transportschiffs und dessen riskanter Flug werden durch die Mechanismen direkt erfahrbar. Bauteilfunktionen, offene Anschlüsse, Besatzungsverluste und abgerissene Sektionen ergeben thematisch nachvollziehbare Situationen.",
+    "player_agency": "Bauqualität und Flugentscheidungen haben großen Einfluss auf das Ergebnis. Der Zufall kann einzelne Konstruktionen dennoch unverhältnismäßig hart treffen, weshalb sich Kontrolle eher als Risikovorsorge denn als sichere Planerfüllung zeigt.",
+    "mistakes_and_recovery": "Schlechte Verbindungen, fehlende Redundanz oder eine einseitige Ausstattung können im Flug dauerhaft bestraft werden. Kleinere Schäden lassen sich überstehen, doch strukturelle Fehler können Kaskaden auslösen; ein Rückstand bleibt durch wechselnde Ereignisse und riskante Belohnungen teilweise aufholbar."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Beim Bau greifen alle auf denselben Plättchenvorrat zu und konkurrieren um passende Module sowie eine frühe Fertigstellung. Im Flug bestimmt die Reihenfolge, wer Belohnungen zuerst erhält, Gefahren zuerst begegnet oder von bestimmten Ereignissen betroffen ist. Die anderen müssen deshalb beobachtet werden, obwohl die meiste Arbeit am eigenen Schiff stattfindet.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "risk_management",
+      "resource_management",
+      "timing",
+      "prioritization",
+      "probability_assessment",
+      "tempo_management"
+    ],
+    "description": "Entscheidungen verbinden räumliche Legalität mit funktionaler Planung: Ein Teil muss passen, richtig ausgerichtet sein und einen aktuellen Bedarf decken. Gleichzeitig entscheidet man, ob man weiter nach einem besseren Modul sucht, ein mittelmäßiges Teil verbaut oder früh fertig wird. Im Flug geht es um den Einsatz knapper Energie, Besatzung und Fracht sowie um die Frage, welche Belohnung das zusätzliche Risiko wert ist.",
+    "interesting_dilemmas": "Ein schneller Abschluss verbessert die Flugposition, kann aber ein unvollständiges Schiff hinterlassen. Starke Spezialmodule benötigen oft Energie oder günstige Ausrichtung, während robuste Standardteile weniger spektakulär, aber verlässlicher sind. Im Flug stehen kurzfristige Gewinne regelmäßig gegen Zeitverlust, Ressourcenverbrauch und spätere Verwundbarkeit.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein einzelner falsch ausgerichteter Anschluss kann beim Bau regelwidrig sein oder später eine strukturelle Schwachstelle schaffen. Fehlende Waffen, Motoren oder Schutzsysteme wirken sich über mehrere Ereignisse aus; besonders schlecht verbundene Sektionen können nach einem Treffer vollständig verloren gehen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "variable_setup",
+      "shared_supply",
+      "opponent_actions",
+      "player_order"
+    ],
+    "description": "Die verfügbaren Bauteile werden verdeckt gezogen und die kommenden Abenteuer sind nur begrenzt bekannt. Würfel bestimmen bei bestimmten Gefahren Richtung oder Position von Treffern. Dazu kommen die Baugeschwindigkeit der Konkurrenz und die daraus entstehende Flugreihenfolge.",
+    "luck_function": [
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Improvisierter Bau und gefährlicher Einsatz eines aus Schrottteilen zusammengesetzten Weltraumfrachters",
+    "integration_level": "integrated",
+    "description": "Das Schiff ist kein bloßes Tableau, sondern eine funktionale Konstruktion, deren Form und Verkabelung konkrete Folgen haben. Motoren treiben an, Kanonen bekämpfen Gefahren, Batterien versorgen Spezialmodule, Frachträume sichern Beute und offene oder schwache Verbindungen machen Treffer gefährlich. Die Reise prüft genau diese Entscheidungen und erzeugt dadurch ein glaubwürdiges Gefühl von improvisierter Raumfahrt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "energetic",
+      "tense",
+      "chaotic",
+      "playful",
+      "competitive",
+      "dramatic",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Während des Baus gibt es praktisch keine fremden Züge, weil alle gleichzeitig suchen und konstruieren. Im Flug verfolgen alle dieselbe Abenteuerkarte, prüfen die Auswirkungen auf das eigene Schiff und beobachten, welche Konkurrenten Ressourcen verlieren, zurückfallen oder auseinanderbrechen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "surprise",
+      "pressure",
+      "laughter"
+    ],
+    "secondary": [
+      "satisfaction",
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "pride",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Der Bau wechselt zwischen konzentrierter Hektik und dem Stolz auf eine scheinbar elegante Lösung. Der Flug erzeugt Erwartung und Schadenfreude, wenn Schwachstellen sichtbar werden. Ein knapp abgewehrter Treffer kann große Erleichterung auslösen, während eine zerstörerische Kettenreaktion zugleich frustrierend und komisch sein kann."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "unexpected_outcomes",
+      "schadenfreude",
+      "theme",
+      "player_interaction"
+    ],
+    "description": "Der Humor entsteht vor allem aus der Diskrepanz zwischen dem selbstbewusst präsentierten Schiff und seinem tatsächlichen Verhalten unter Belastung. Unförmige Konstruktionen, falsch platzierte Module und spektakulär abreißende Sektionen liefern regelmäßig komische Situationen, ohne dass Spieler selbst Witze produzieren müssen.",
+    "group_dependent": false
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt ist überwiegend indirekt. Schnelles Suchen entzieht anderen potenziell passende Bauteile, und die Flugposition entscheidet über Zugriff auf Belohnungen und die Reihenfolge mancher Auswirkungen. Direkte Angriffe sind nicht der dauerhafte Kern; die gemeinsame feindliche Umgebung verursacht meist mehr Schaden als die Mitspieler.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Bauphase ist schnell, simultan und von kurzen, unmittelbaren Entscheidungen geprägt. Der Flug verläuft geordneter und episodisch: Eine Karte wird aufgedeckt, ihre Folgen werden abgehandelt und der Zustand der Schiffe verändert sich sichtbar. Dieser Wechsel zwischen Hektik und gemeinsamer Auswertung gibt dem Spiel einen markanten Rhythmus.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil alle gleichzeitig bauen und die Flugereignisse meist alle betreffen. Kurze Pausen können entstehen, wenn Schäden, Ressourcen oder komplexere Kartenfolgen einzeln geprüft werden, doch die sichtbaren Konsequenzen bei anderen bleiben häufig unterhaltsam.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundidee ist unmittelbar verständlich, doch gutes Bauen verlangt Erfahrung mit Bauteilwerten, Anschlussmustern, Redundanz und typischen Gefahren. Der Echtzeitdruck begrenzt langes Grübeln, ersetzt es aber durch die Fähigkeit, Muster schnell zu erkennen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Partie beginnt mit konzentrierter Hektik: Alle suchen gleichzeitig nach Bauteilen, legen eine Grundstruktur an und versuchen, frühe Engpässe zu vermeiden.",
+    "midgame": "Mit fortschreitendem Bau steigt der Druck, weil freie Anschlüsse schwerer zu bedienen sind und wichtige Funktionen noch fehlen können. Im anschließenden Flug wechseln Belohnungen und Gefahren, während erste Schäden die ursprünglichen Pläne verändern.",
+    "endgame": "Gegen Ende des Flugs werden verbleibende Ressourcen und strukturelle Schäden immer bedeutsamer. Das Ankommen und die abschließende Auswertung können triumphal, erleichternd oder komisch ernüchternd wirken, je nachdem, was vom Schiff übrig ist.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Andere Plättchenfolgen, Schiffslayouts, Abenteuerreihenfolgen und Treffer erzeugen deutlich unterschiedliche Reisen. Die grundlegende Dramaturgie bleibt konstant, doch jedes Schiff entwickelt eigene Stärken, Schwächen und Schadensgeschichten. Mit Erfahrung verändern sich Prioritäten und Risikobereitschaft, ohne dass sich der Zufall vollständig beherrschen lässt."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starke Schwankungen durch Abenteuer und Treffer",
+      "why_it_may_bother_some_players": "Ein gut gebautes Schiff kann von einer ungünstigen Ereignisfolge oder besonders schädlichen Treffern härter betroffen sein als eine objektiv schwächere Konstruktion.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Echtzeitdruck beim Bauen",
+      "why_it_may_bother_some_players": "Wer räumliche Entscheidungen lieber sorgfältig prüft oder unter Zeitdruck blockiert, kann die zentrale Bauphase als Stress statt als reizvolle Hektik erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Konstruktionsfehler können kaskadieren",
+      "why_it_may_bother_some_players": "Eine schwache Verbindung oder fehlende Absicherung kann dazu führen, dass mehrere Bauteile auf einmal verloren gehen und der Rest des Flugs deutlich schwieriger wird.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Spektakuläre Schäden sind nicht gleichmäßig verteilt",
+      "why_it_may_bother_some_players": "Die komischen Höhepunkte des Spiels beruhen oft auf plötzlichen Verlusten; wer solche Ausschläge persönlich oder als unfair empfindet, erlebt die Flugphase eher frustrierend.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrung verbessert Baugeschwindigkeit und Gefahreneinschätzung",
+      "why_it_may_bother_some_players": "Geübte Spieler erkennen wertvolle Teile und robuste Strukturen schneller, wodurch Neulinge trotz des Zufalls deutlich ins Hintertreffen geraten können.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "räumliche Puzzles gern schnell und intuitiv statt vollständig durchgerechnet lösen",
+      "Freude an taktischer Improvisation mit zufällig verfügbaren Bauteilen haben",
+      "Zufall als Prüfung eines Plans und als Quelle komischer Geschichten akzeptieren",
+      "über spektakuläres eigenes Scheitern ebenso lachen können wie über fremde Pannen",
+      "simultanes Spielen und geringe Wartezeiten schätzen",
+      "gern zwischen effizientem Bauen, Risikovorsorge und verlockenden Belohnungen abwägen"
+    ],
+    "less_suitable_for_players_who": [
+      "unter Echtzeitdruck ungern räumliche oder regeltechnische Entscheidungen treffen",
+      "ein gutes Ergebnis möglichst vollständig aus langfristiger Planung ableiten möchten",
+      "starke Zufallsausschläge oder ungleich verteilte Schäden als unfair empfinden",
+      "den Verlust bereits gebauter Strukturen besonders frustrierend finden",
+      "vor allem direkte strategische Konfrontation oder intensive Verhandlungen suchen",
+      "Missgeschicke nicht als Teil des Unterhaltungswerts akzeptieren möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "simultaneous",
+      "tactical",
+      "reactive",
+      "spatial",
+      "chaotic",
+      "funny",
+      "thematic",
+      "story_generating",
+      "swingy",
+      "low_downtime",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "real_time_spatial_puzzle",
+      "chaotic_risk_management",
+      "system_driven_comedy",
+      "construction_stress_test",
+      "emergent_disaster_story"
+    ],
+    "primary_experience_family": "Simultanes Echtzeit-Konstruktionsspiel mit anschließender Belastungsprobe",
+    "secondary_experience_families": [
+      "Räumliches Puzzlespiel",
+      "Taktisches Risikomanagement",
+      "Systemisch komisches Abenteuerspiel",
+      "Indirektes Rennspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Galaxy Trucker verbindet einen simultanen Echtzeitbau mit einer zufallsgeprägten Flugphase. Alle suchen im gemeinsamen Vorrat nach Bauteilen und konstruieren unter Zeitdruck ein regelkonformes Schiff mit Antrieb, Waffen, Energie, Besatzung, Fracht und Schutz. Danach prüfen Abenteuerkarten und Würfel, ob die improvisierte Konstruktion funktioniert; schlechte Verbindungen können spektakuläre Kettenverluste verursachen. Die Interaktion ist mittelstark und überwiegend indirekt: Konkurrenz entsteht um Teile, Fertigstellungsreihenfolge, Flugposition und begrenzte Belohnungen. Planung ist wichtig, wird aber ständig durch verfügbares Material und unbekannte Gefahren relativiert. Das Spiel fühlt sich hektisch, spannend, chaotisch und häufig komisch an. Es passt besonders zu Spielern, die räumliche Improvisation, geringe Downtime, kalkuliertes Risiko und emergente Katastrophengeschichten mögen und Zufall nicht mit mangelnder Fairness gleichsetzen.",
+    "preference_match_signals": [
+      "mag simultanes Spielen",
+      "mag räumliche Puzzles",
+      "mag taktische Improvisation",
+      "mag Echtzeitdruck",
+      "mag systemisch erzeugten Humor",
+      "mag emergente Geschichten",
+      "mag Risikomanagement unter Unsicherheit",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "mag keine Echtzeitphasen",
+      "möchte langfristige Pläne zuverlässig umsetzen",
+      "findet den Verlust aufgebauter Strukturen frustrierend",
+      "möchte intensive Verhandlungen",
+      "möchte direkte strategische Konfrontation"
+    ],
+    "comparison_keywords": [
+      "real_time",
+      "tile_laying",
+      "spatial_puzzle",
+      "simultaneous",
+      "risk_management",
+      "random_events",
+      "indirect_competition",
+      "low_downtime",
+      "system_generated_humor",
+      "swingy",
+      "thematic",
+      "emergent_story",
+      "construction",
+      "tactical_adaptation"
+    ],
+    "embedding_text": "Galaxy Trucker ist ein simultanes Echtzeit-Konstruktionsspiel, in dem alle aus einem gemeinsamen Vorrat verdeckt gezogener Plättchen improvisierte Raumschiffe bauen. Jede Entscheidung verbindet räumliche Anschlussregeln mit funktionalen Anforderungen: Motoren, Kanonen, Energie, Besatzung, Frachtraum und Schutz müssen schnell in eine robuste Struktur gebracht werden. Wer länger nach idealen Teilen sucht, riskiert eine schlechtere Flugposition; wer früh abschließt, startet womöglich mit gefährlichen Lücken. Anschließend wird das Schiff durch eine Folge von Abenteuerkarten geprüft. Belohnungen, Gegner, Meteoriten und andere Gefahren verlangen Ressourcenentscheidungen und können durch Würfel ungleich verteilte Schäden verursachen. Die Interaktion ist überwiegend indirekt und entsteht durch Konkurrenz um Bauteile, Tempo, Reihenfolge und begrenzte Chancen. Planung und Baukompetenz sind bedeutsam, doch zufällige Verfügbarkeit und unbekannte Ereignisse erzwingen starke taktische Anpassung. Das Spielgefühl ist hektisch, angespannt, verspielt und häufig schadenfroh. Besonders prägend sind physisch nachvollziehbare Kettenreaktionen, bei denen schlecht verbundene Schiffsteile abbrechen und aus Baufehlern kleine Katastrophengeschichten entstehen. Kommunikation ist optional, während paralleles Spielen die Downtime niedrig hält. Reibung entsteht durch Echtzeitstress, harte Fehlerfolgen und starke Zufallsausschläge. Das Spiel passt zu Menschen, die räumliche Improvisation, Risikomanagement, systemischen Humor und spektakuläres Scheitern mögen; weniger zu Spielern, die vollständige Kontrolle, ruhige Optimierung oder verlässliche Belohnung guter Planung erwarten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

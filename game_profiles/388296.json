@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Chat GPT: Schlag die KI",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein wissens- und einschätzungsbasiertes Partyspiel, in dem die Gruppe Antworten auf Fragen sammelt und versucht, mehr gültige Begriffe zu finden als ChatGPT vorgibt. Der Reiz liegt weniger in exaktem Faktenwissen als in schnellem Assoziieren, gemeinsamer Diskussion und der Einschätzung, welche Antworten die KI vermutlich geliefert hat. Die Partie wirkt locker, kommunikativ und stark von der Spielfreude der Gruppe abhängig.",
+    "core_hook": "Die Gruppe misst ihre eigene Ideenbreite an einer vorgegebenen ChatGPT-Antwort und versucht, die KI mit zusätzlichen gültigen Treffern zu überbieten.",
+    "player_mindset": "Welche naheliegenden und ungewöhnlichen Antworten passen zur Frage, und welche davon dürfte ChatGPT bereits genannt haben?",
+    "one_paragraph_summary": "Das Spiel nutzt ChatGPT als thematischen und spielerischen Vergleichsgegner: Zu offenen Fragen werden passende Antworten gesucht, diskutiert und mit einer vorgegebenen KI-Lösung verglichen. Dadurch entsteht ein zugängliches Wort- und Wissensspiel, bei dem Assoziationsvermögen, breites Alltagswissen und die Bereitschaft zur gemeinsamen Auslegung wichtiger sind als langfristige Planung. Spannung entsteht vor allem beim Aufdecken und Prüfen der Antworten. Das Erlebnis hängt deutlich davon ab, ob die Gruppe lebhaft diskutiert, Grenzfälle gelassen behandelt und Freude am aktuellen KI-Thema hat."
+  },
+  "core_experience": {
+    "what_you_do": "Die Beteiligten bearbeiten offene Wissens- oder Listenfragen, sammeln passende Begriffe und vergleichen ihre Ausbeute anschließend mit den von ChatGPT vorgegebenen Antworten. Dabei müssen sie nicht nur gültige Lösungen finden, sondern auch abschätzen, welche naheliegenden Begriffe die KI bereits abgedeckt hat. Diskussionen über Gültigkeit und Überschneidungen gehören zum Erlebnis.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsam gegen die KI",
+        "explanation": "Die Gruppe bündelt Wissen und Einfälle, um einen externen Vergleichsgegner zu übertreffen; das erzeugt eher gemeinschaftlichen Ehrgeiz als persönlichen Konkurrenzdruck."
+      },
+      {
+        "type": "creative_thinking",
+        "label": "Breites Assoziieren",
+        "explanation": "Offene Fragen belohnen sowohl naheliegende Antworten als auch ungewöhnliche, aber noch vertretbare Einfälle."
+      },
+      {
+        "type": "information_management",
+        "label": "Antwortprofil der KI einschätzen",
+        "explanation": "Ein Teil des Reizes besteht darin, typische ChatGPT-Antworten vorauszuahnen und gezielt nach Begriffen außerhalb dieses erwartbaren Kerns zu suchen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Diskussion und gemeinsames Prüfen",
+        "explanation": "Die Gruppe verhandelt, welche Antworten gelten und wie großzügig Grenzfälle ausgelegt werden."
+      }
+    ],
+    "distinctive_traits": [
+      "ChatGPT dient nicht als live arbeitendes System, sondern als thematischer Maßstab in einem klassischen Frage-und-Antwort-Partyspiel.",
+      "Offene Listenfragen belohnen Ideenbreite stärker als das Abrufen einer einzigen korrekten Lösung.",
+      "Die KI-Antworten erzeugen einen zeittypischen Überraschungs- und Vergleichseffekt, ohne dass technisches Verständnis erforderlich ist.",
+      "Die Qualität der Runde hängt merklich davon ab, wie konstruktiv die Gruppe über alternative und grenzwertige Antworten entscheidet."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 1,
+    "tactical_adaptation": 4,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 6,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Beteiligten denken gemeinsam nach, ergänzen Einfälle und diskutieren die Gültigkeit von Antworten. Interaktion entsteht vor allem durch Kooperation und Gespräch, nicht durch Eingriffe in persönliche Spielbereiche.",
+    "tension": "Leichter Zeit- und Erfolgsdruck sowie das spätere Aufdecken der KI-Antworten erzeugen Erwartung, bleiben aber deutlich unter der Intensität eines Konflikt- oder Risikospiels.",
+    "confrontation": "Der zentrale Gegner ist die vorgegebene KI-Leistung. Zwischen den Menschen gibt es höchstens Meinungsverschiedenheiten über Grenzfälle.",
+    "planning_vs_reacting": "Langfristige Planung spielt praktisch keine Rolle. Gefragt sind spontane Einfälle und die kurzfristige Anpassung an die jeweilige Frage sowie an bereits genannte Begriffe.",
+    "uncertainty_and_luck": "Unsicherheit entsteht durch unbekannte KI-Antworten, die Offenheit mancher Kategorien und unterschiedlich passende Fragen. Zufall beeinflusst vor allem, welche Wissensgebiete aufgerufen werden, entscheidet aber nicht allein über den Erfolg.",
+    "communication": "Verbaler Austausch ist ein Kernbestandteil: Ideen werden zugerufen, präzisiert, verworfen und gemeinsam bewertet.",
+    "downtime_and_parallel_play": "Da alle gleichzeitig über dieselbe Aufgabe nachdenken und die Diskussion verfolgen können, gibt es wenig echte Wartezeit.",
+    "humor": "Komik entsteht aus überraschenden Einfällen, eigenartigen KI-Antworten und der Diskussion über kreative Grenzfälle. Wie häufig gelacht wird, hängt stark von der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem leichte Freude, Überraschung und gemeinschaftlichen Triumph; Frust bleibt meist auf verpasste offensichtliche Antworten oder strittige Wertungen begrenzt.",
+    "theme": "Der Vergleich menschlicher Einfälle mit ChatGPT ist direkt in die Aufgabenstruktur eingebaut. Zugleich bleibt das Grundgerüst ein konventionelles Wissens- und Assoziationsspiel, sodass das KI-Thema nicht jede Entscheidung tiefgreifend prägt.",
+    "player_agency": "Die Gruppe bestimmt ihre Leistung durch Wissen, Ideenbreite und Zusammenarbeit. Themenverteilung und vorgegebene KI-Listen setzen jedoch Grenzen, die nicht vollständig kontrollierbar sind.",
+    "mistakes_and_recovery": "Ein übersehener Begriff oder eine unbrauchbare Antwort wirkt nur auf die aktuelle Aufgabe. Neue Fragen schaffen regelmäßig einen weitgehend frischen Ausgangspunkt."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Menschen arbeiten überwiegend miteinander gegen den vorgegebenen KI-Maßstab. Sie teilen Wissen, bauen auf fremden Assoziationen auf und müssen sich bei der Bewertung offener Antworten einigen. Die Interaktion ist daher hoch, aber kaum konfrontativ.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "information_management",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Der Entscheidungsraum besteht hauptsächlich darin, schnell passende Antworten zu erzeugen, offensichtliche von ungewöhnlichen Treffern abzuwägen und die begrenzte Aufmerksamkeit auf möglichst ergiebige Ideenpfade zu lenken. Strategische Tiefe oder mehrstufige Planung stehen nicht im Mittelpunkt.",
+    "interesting_dilemmas": "Soll die Gruppe sichere, naheliegende Antworten sammeln, die vermutlich auch ChatGPT nennt, oder Zeit in ungewöhnlichere Begriffe investieren, mit denen sich die KI eher übertreffen lässt? Zudem muss sie entscheiden, wie streng sie Grenzfälle bewertet.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehler kosten meist nur einen möglichen Treffer in der aktuellen Aufgabe. Sie erzeugen kaum langfristige Nachteile und lassen sich in späteren Runden ohne Altlasten ausgleichen.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "variable_setup"
+    ],
+    "description": "Vor dem Vergleich ist unbekannt, welche Antworten ChatGPT geliefert hat. Zusätzlich schwanken die Erfolgsaussichten mit dem Wissensgebiet und damit, wie eindeutig oder offen eine Frage formuliert ist.",
+    "luck_function": [
+      "uncertainty_creation",
+      "tactical_variability",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Menschen treten in offenen Wissens- und Assoziationsaufgaben gegen die Antworten von ChatGPT an.",
+    "integration_level": "supported",
+    "description": "Das KI-Thema trägt den zentralen Vergleich und beeinflusst, welche Antworten die Gruppe für wahrscheinlich hält. Mechanisch bleibt das Spiel jedoch ein analoges Listen-, Wissens- und Kommunikationsspiel; ChatGPT wird nicht als dynamisch reagierendes System simuliert.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "conversational",
+      "playful",
+      "collaborative",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Die Aufgaben werden gemeinsam bearbeitet, sodass klassische fremde Züge kaum entstehen. Alle können gleichzeitig überlegen, Vorschläge machen und die Diskussion über bereits genannte Antworten verfolgen.",
+    "communication_style": [
+      "table_talk",
+      "cooperation",
+      "information_sharing",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "surprise",
+      "satisfaction",
+      "camaraderie"
+    ],
+    "secondary": [
+      "laughter",
+      "cleverness",
+      "triumph",
+      "regret"
+    ],
+    "description": "Typisch sind Neugier auf die KI-Lösung, Freude über unerwartete eigene Treffer und gemeinschaftliche Genugtuung, wenn die menschliche Liste überlegen ist. Offensichtliche, aber übersehene Antworten erzeugen eher kurzes Bedauern als nachhaltigen Frust."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction",
+      "table_talk",
+      "social_misreads",
+      "theme"
+    ],
+    "description": "Humor entsteht vor allem aus schrägen Assoziationen, überraschenden Lücken oder Eigenheiten der KI-Antworten und der gemeinsamen Verteidigung fragwürdiger Begriffe. Das System liefert Anlässe, doch die Gruppe muss sie kommunikativ ausspielen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "none"
+    ],
+    "description": "Der Wettbewerb richtet sich primär gegen den abstrakten KI-Vergleichswert. Zwischen den Beteiligten entsteht kein systematischer Angriff oder Ressourcenentzug; Konflikte beschränken sich auf die Auslegung von Antworten.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Kurze Aufgaben, simultanes Nachdenken und unmittelbare Vergleiche sorgen für einen unkomplizierten Wechsel aus Ideenproduktion, Diskussion und Auflösung. Der Rhythmus kann stocken, wenn die Gruppe lange über die Zulässigkeit einzelner Antworten debattiert.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Echte Wartezeit ist gering, weil alle dieselbe Frage bearbeiten. Ruhigere Personen können sich dennoch passiv fühlen, wenn schnellere oder lautere Mitspielende die Diskussion dominieren.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht zugänglich; bessere Ergebnisse entstehen weniger durch Regelbeherrschung als durch breites Wissen, schnelle Assoziationen und eingespielte Zusammenarbeit.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Gruppe findet rasch in das Prinzip hinein und kalibriert, wie naheliegend die vorgegebenen ChatGPT-Antworten typischerweise sind.",
+    "midgame": "Mit wachsender Erfahrung versucht die Gruppe gezielter, über offensichtliche Begriffe hinauszugehen und typische Antwortmuster der KI auszunutzen.",
+    "endgame": "Das Ende ergibt sich eher aus der vorgesehenen Aufgabenfolge und dem Ergebnisvergleich als aus einem dramatischen spielmechanischen Höhepunkt.",
+    "tension_curve": "variable",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "low",
+    "strategic_variety": "low",
+    "group_variability": "high",
+    "description": "Abwechslung entsteht hauptsächlich durch unterschiedliche Fragen und die Einfälle der jeweiligen Gruppe, nicht durch ein wandelbares Regelsystem. Sobald konkrete Aufgaben und KI-Antworten bekannt sind, verlieren diese bei Wiederholung einen Teil ihres Überraschungseffekts."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächsbereitschaft und Ideenfluss",
+      "why_it_may_bother_some_players": "Eine zurückhaltende oder wenig assoziative Runde kann den vorgesehenen Austausch und einen großen Teil des Humors verlieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Lautere Personen können die gemeinsame Antwortfindung prägen",
+      "why_it_may_bother_some_players": "Wer schnell viele Vorschläge macht oder Bewertungen bestimmt, kann ruhigeren Beteiligten wenig Raum für eigene Beiträge lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Auslegung offener Antworten",
+      "why_it_may_bother_some_players": "Bei nicht eindeutig abgedeckten Synonymen und Grenzfällen muss die Gruppe selbst urteilen; regelorientierte Personen können diese Verhandlung als beliebig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Gleichförmiger Aufgabenrhythmus",
+      "why_it_may_bother_some_players": "Wer mechanische Entwicklung oder strategische Eskalation erwartet, kann den wiederkehrenden Ablauf aus Frage, Antwortsammlung und Vergleich als monoton erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "scripted_feeling",
+      "aspect": "Statischer KI-Vergleich",
+      "why_it_may_bother_some_players": "Da ChatGPT nicht live reagiert, kann das KI-Thema für Personen, die einen echten Dialog oder dynamischen Wettstreit erwarten, oberflächlicher wirken als der Titel vermuten lässt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam offene Wissens- und Listenfragen lösen",
+      "Freude an schnellem Assoziieren und ungewöhnlichen Begriffen haben",
+      "kommunikative kooperative Partyspiele ohne starken persönlichen Konkurrenzdruck mögen",
+      "neugierig darauf sind, menschliche Antworten mit typischen KI-Antworten zu vergleichen",
+      "Grenzfälle gelassen diskutieren und gemeinsam bewerten können"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategie oder mechanische Entwicklung erwarten",
+      "offene Antworten nur mit vollständig objektiver Wertung akzeptieren",
+      "in Gruppendiskussionen ungern spontan sprechen",
+      "ein technisch realistisches oder live reagierendes KI-System erwarten",
+      "bereits bekannte Fragen häufig mit derselben Gruppe wiederholen möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "social",
+      "cooperative",
+      "table_talk_heavy",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "playful",
+      "reactive",
+      "funny"
+    ],
+    "similar_experience_tags": [
+      "cooperative_knowledge_game",
+      "conversational_party_game",
+      "open_answer_word_game",
+      "human_vs_system_challenge"
+    ],
+    "primary_experience_family": "Kooperatives Wissens- und Assoziationsspiel",
+    "secondary_experience_families": [
+      "Kommunikatives Partyspiel",
+      "Offenes Listen- und Wortspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Gruppe beantwortet offene Wissens- und Listenfragen und versucht, mehr gültige Begriffe zu finden als eine vorgegebene ChatGPT-Antwort. Der Kernreiz liegt im gemeinsamen Assoziieren, im Erraten typischer KI-Antwortmuster und im anschließenden Vergleich. Das Spiel ist kommunikativ und kooperativ, aber kaum konfrontativ; alle können weitgehend gleichzeitig nachdenken, weshalb wenig Downtime entsteht. Langfristige Planung fehlt, stattdessen zählen spontane Ideen, breites Alltagswissen und eine flexible Bewertung von Grenzfällen. Zufall wirkt vor allem über die Auswahl unterschiedlich passender Themen. Humor und Qualität hängen stark von der Gesprächsbereitschaft der Gruppe ab. Es passt besonders zu Menschen, die lockere Wissensspiele, gemeinsames Brainstorming und das aktuelle KI-Thema mögen, weniger zu Gruppen mit Bedarf an strategischer Tiefe oder vollständig objektiver Antwortprüfung.",
+    "preference_match_signals": [
+      "mag kooperative Wissensspiele",
+      "mag gemeinsames Brainstorming",
+      "mag offene Assoziationsaufgaben",
+      "mag viel Tischgespräch",
+      "mag simultanes Spielen mit wenig Downtime",
+      "mag lockere KI-Themen"
+    ],
+    "preference_mismatch_signals": [
+      "möchte langfristige strategische Planung",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte eindeutig objektive Antwortwertungen",
+      "spricht ungern spontan in Gruppendiskussionen",
+      "erwartet eine live reagierende KI",
+      "mag keine wiederkehrende Quizstruktur"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "knowledge",
+      "association",
+      "open_answers",
+      "chatgpt",
+      "human_vs_ai",
+      "table_talk",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "party_game"
+    ],
+    "embedding_text": "Chat GPT: Schlag die KI ist ein kooperatives Wissens- und Assoziationsspiel, in dem die Gruppe offene Fragen beantwortet und ihre Liste anschließend mit vorgegebenen Antworten von ChatGPT vergleicht. Ziel ist es, als Menschen mehr gültige Begriffe zu finden oder Lücken im erwartbaren Antwortprofil der KI auszunutzen. Die zentralen Entscheidungen sind kurzfristig: Welche naheliegenden Antworten müssen gesichert werden, welche ungewöhnlichen Begriffe könnten zusätzlich gelten, und welche Vorschläge sind vermutlich bereits in der KI-Liste enthalten? Alle denken weitgehend gleichzeitig nach, rufen Ideen in die Runde und diskutieren Synonyme oder Grenzfälle. Dadurch ist die Interaktion hoch, die Konfrontation zwischen den Menschen aber gering und die Downtime niedrig. Spannung entsteht beim Aufdecken der KI-Antworten und aus der Frage, ob kreative Einfälle anerkannt werden. Zufall und Unsicherheit liegen vor allem in der Themenauswahl und den unbekannten Vergleichsantworten; langfristige Planung oder strategische Entwicklung gibt es kaum. Das KI-Thema unterstützt den zentralen Vergleich, bildet aber kein live reagierendes technisches System. Typische Emotionen sind Neugier, Überraschung, gemeinschaftliche Zufriedenheit und gelegentliches Bedauern über übersehene Begriffe. Humor entsteht aus schrägen Assoziationen, unerwarteten KI-Lücken und Tischgesprächen. Reibung kann durch uneindeutige Wertungen, dominante Vielredner, wiederholte Aufgabenstruktur und den nachlassenden Überraschungseffekt bekannter Karten entstehen. Das Spiel passt zu kommunikativen Gruppen, die gemeinsames Brainstorming und lockere Wissensaufgaben mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Aufgaben-, Wertungs- und Rundenstruktur konnte nicht anhand eines verifizierten vollständigen Regeltexts abgesichert werden.",
+      "Der Umfang und die konkrete Wiederverwendbarkeit des Fragenmaterials sind nicht zuverlässig belegt.",
+      "Einzelne Ausprägungen von Wettbewerb und Kooperation können je nach konkreter Regelvariante abweichen."
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "6 nimmt! 30 Jahre Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle wählen gleichzeitig eine Zahlenkarte und decken sie gemeinsam auf. Die Karten werden auf aufsteigende Reihen verteilt; wer die sechste Karte an eine Reihe legen müsste, nimmt deren Minuspunkte. Der Reiz liegt darin, die Entscheidungen der anderen abzuschätzen, gefährliche Reihen zu meiden und mit begrenzter Information den richtigen Zeitpunkt für jede Handkarte zu finden.",
+    "core_hook": "Eine scheinbar sichere Zahl kann durch die gleichzeitig aufgedeckten Karten der anderen plötzlich zur sechsten Karte einer Reihe und damit zur teuren Falle werden.",
+    "player_mindset": "Welche Karten könnten die anderen jetzt spielen, wie verändern sie vor meiner Zahl die Reihen, und welches Risiko gehe ich ein, wenn ich eine knappe Lücke nutze?",
+    "one_paragraph_summary": "6 nimmt! ist ein simultanes Kartenablegespiel, in dem Zahlen nicht frei platziert, sondern nach festen Regeln auf vier aufsteigende Reihen verteilt werden. Dadurch entsteht Interaktion vor allem indirekt: Niemand greift gezielt an, doch jede ausgespielte Karte kann die Lage für nachfolgende Zahlen verschärfen. Planung über die eigene Hand ist möglich, bleibt aber durch unbekannte Karten und simultane Entscheidungen unsicher. Das Ergebnis ist ein schnelles, reaktives und häufig schadenfrohes Spielgefühl mit kurzen Spannungsmomenten bei jeder gemeinsamen Aufdeckung."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt aus der eigenen Zahlenhand gleichzeitig mit allen anderen eine Karte. Nach dem Aufdecken werden die Karten in aufsteigender Reihenfolge an die jeweils passende Reihe gelegt; wer dabei die sechste Karte anlegen müsste oder unter allen Reihenenden liegt, muss eine Reihe mit ihren Hornochsen-Minuspunkten nehmen. Über mehrere Durchgänge versucht man, riskante Zahlenlücken zu erkennen, die eigene Hand sinnvoll zu takten und die wahrscheinlichen Karten der anderen einzukalkulieren.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Mitspieler über Zahlenbereiche lesen",
+        "explanation": "Da alle verdeckt wählen, schätzt man fortlaufend ab, welche Zahlen andere wahrscheinlich zurückhalten oder in der aktuellen Lage loswerden wollen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Gefährliche Lücken bewerten",
+        "explanation": "Eine Karte kann sicher wirken, bis mehrere kleinere Karten vor ihr dieselbe Reihe füllen. Jede Wahl ist daher eine Abwägung zwischen sichtbarer Reihenlage und unbekannten Entscheidungen."
+      },
+      {
+        "type": "timing",
+        "label": "Handkarten im richtigen Moment einsetzen",
+        "explanation": "Hohe, niedrige und eng benachbarte Zahlen haben je nach Reihenstand sehr unterschiedliche Risiken; entscheidend ist weniger ihr Einzelwert als der Zeitpunkt ihres Einsatzes."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Nach jeder Aufdeckung neu kalkulieren",
+        "explanation": "Die Reihen können sich in einem einzigen Zug stark verändern, sodass langfristige Absichten regelmäßig an die neue Lage angepasst werden müssen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Karten werden nicht nach Spielerwunsch, sondern durch eine eindeutige Zahlenlogik angelegt; die eigentliche Entscheidung liegt vollständig in der verdeckten Kartenwahl.",
+      "Alle wählen gleichzeitig, wodurch kaum formale Wartezeit entsteht und jede Aufdeckung zu einem gemeinsamen Spannungsmoment wird.",
+      "Interaktion entsteht ohne direkte Angriffe: Karten der Mitspieler verändern Reihen, Reihenfolge und Risiko automatisch.",
+      "Die Edition ergänzt das bekannte Grundsystem um zusätzliche Varianten und Karten, die das vertraute Zahlenpuzzle je nach gewähltem Modul verändern können.",
+      "Einfache Ablageregeln erzeugen überraschend viel Unsicherheit, weil mehrere gleichzeitig gespielte Karten Kettenreaktionen in den Reihen auslösen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Mitspieler bestimmen durch ihre gleichzeitig gewählten Zahlen, welche Reihen vor der eigenen Karte wachsen und ob eine vermeintlich sichere Ablage kippt. Diese Interaktion ist stark, aber überwiegend indirekt und nicht frei adressierbar.",
+    "tension": "Spannung konzentriert sich auf die verdeckte Wahl und das gemeinsame Aufdecken. Besonders knappe Reihen und kleine Zahlenabstände erzeugen die Erwartung, ob jemand die eigene Karte noch in eine ungünstige Position drängt.",
+    "confrontation": "Man kann Risiken für andere mitverursachen und gelegentlich bewusst eine Reihe füllen, doch die feste Ablagelogik begrenzt gezielte Angriffe. Schadenfreude ist typischer als offene Konfrontation.",
+    "planning_vs_reacting": "Die Zusammensetzung der eigenen Hand erlaubt Überlegungen über mehrere Züge, etwa zu Zahlenclustern und problematischen Restkarten. Da jede Runde die Reihen unerwartet verschieben kann, dominiert dennoch taktische Anpassung.",
+    "uncertainty_and_luck": "Unsicherheit entsteht aus der anfänglichen Kartenverteilung, den unbekannten Händen und den simultanen Entscheidungen. Glück beeinflusst Chancen und einzelne Strafkarten deutlich, wird aber durch Wahrscheinlichkeitsgefühl, Handmanagement und Beobachtung gemildert.",
+    "communication": "Verbale Kommunikation ist für die Mechanik kaum nötig. Typisch sind Kommentare, Stöhnen, Jubel und gegenseitiges Aufziehen nach überraschenden Aufdeckungen, nicht Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Alle entscheiden gleichzeitig und verfolgen anschließend dieselbe Auswertung. Dadurch gibt es fast keine unbeteiligten Wartephasen; nur zögerliche Entscheidungen oder das Sortieren komplexerer Aufdeckungen können den Rhythmus kurz bremsen.",
+    "humor": "Komik entsteht vor allem aus unerwarteten Kettenreaktionen, spektakulär misslungenen Sicherheitsannahmen und Schadenfreude. Wie stark dies hervortritt, hängt deutlich von der Tischkultur ab.",
+    "emotional_intensity": "Jede Runde liefert einen kleinen Spannungsbogen aus Hoffnung, Aufdeckung, Erleichterung oder Frust. Die Folgen sind spürbar, bleiben aber meist kurz und werden rasch von der nächsten Entscheidung abgelöst.",
+    "theme": "Die Hornochsen geben den Minuspunkten ein einprägsames Gesicht, doch das Spiel bleibt im Kern ein abstraktes Zahlen- und Wahrscheinlichkeitsproblem. Thema und Rollenempfinden tragen kaum zur Entscheidungslogik bei.",
+    "player_agency": "Die Kartenwahl ist bedeutsam und erfahrene Spieler können Risiken besser einschätzen, aber weder fremde Entscheidungen noch die eigene Handverteilung sind vollständig kontrollierbar. Gute Entscheidungen garantieren deshalb nicht immer ein gutes Einzelergebnis.",
+    "mistakes_and_recovery": "Eine schlecht getimte Karte kann viele Minuspunkte auf einmal bringen, doch einzelne Rückschläge entscheiden nicht zwingend die gesamte Partie. Da auch Führende in Fallen geraten können, bleiben Aufholbewegungen realistisch."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "racing"
+    ],
+    "description": "Alle greifen auf dieselben vier Reihen zu, und jede aufgedeckte Karte verändert die Ablagebedingungen für andere. Die feste Reihenfolge der Zahlen erzeugt Ketteneffekte: Kleinere Karten können eine Reihe füllen, bevor eine größere Karte dort ankommt. Man beobachtet daher nicht nur die sichtbaren Reihen, sondern auch vermutete Zahlenbereiche in fremden Händen. Direkte Zielwahl, Verhandlung und klassische Take-that-Effekte fehlen weitgehend.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "psychological_reading",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidung besteht jeweils darin, eine Handkarte gegen die aktuellen Reihenenden, freien Plätze, Hornochsenwerte und wahrscheinlichen Karten der anderen abzuwägen. Niedrige Karten können eine Reihe erzwingen, hohe Karten geraten leicht ans Ende einer fast vollen Reihe, und eng beieinanderliegende Zahlen konkurrieren um dieselben Ablagewege.",
+    "interesting_dilemmas": "Spielt man eine aktuell sichere Karte, bevor die passende Reihe gefährlich wird, oder bewahrt man sie für später auf? Nutzt man eine sehr niedrige Karte kontrolliert zum Nehmen einer günstigen Reihe, oder hofft man, sie später noch schadlos unterzubringen? Besonders reizvoll ist die Frage, ob eine sichtbare Lücke wirklich frei bleibt oder durch mehrere kleinere Karten vor der eigenen Zahl geschlossen wird.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehleinschätzungen können sofort eine punkteträchtige Reihe kosten. Ihre Folgen sind jedoch meist lokal und werden nicht zu einem dauerhaften wirtschaftlichen Nachteil oder einer schwächeren Aktionsposition.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_setup"
+    ],
+    "description": "Man kennt die eigene Hand und die offenen Reihen, aber nicht die verteilten Karten oder die aktuelle Wahl der anderen. Weil alle Karten eines Zuges nach Zahlenwert abgearbeitet werden, können unbekannte kleinere Karten die Lage vor der eigenen Ablage mehrfach verändern. Die Zusatzinhalte der Jubiläumsausgabe können je nach verwendeter Variante weitere Variabilität hinzufügen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abstraktes Zahlenablegen mit Hornochsen als Symbol für Minuspunkte",
+    "integration_level": "decorative",
+    "description": "Die Hornochsen illustrieren den Strafwert der Karten und verleihen dem Spiel visuelle Identität. Das Anlegen aufsteigender Zahlenreihen und das Nehmen der sechsten Karte bilden jedoch keine ausgeprägte thematische Handlung ab.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "tactical",
+      "competitive",
+      "playful",
+      "opportunistic",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge gibt es kaum: Alle prüfen gleichzeitig ihre Hand und die offenen Reihen. Beim Aufdecken verfolgen alle gemeinsam, in welcher Reihenfolge die Karten angelegt werden, wer knapp entkommt und wer eine Reihe nehmen muss.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "relief",
+      "frustration",
+      "surprise"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "laughter",
+      "regret",
+      "cleverness",
+      "triumph"
+    ],
+    "description": "Die verdeckte Wahl erzeugt Erwartung, die gemeinsame Auflösung häufig Erleichterung oder abrupten Frust. Besonders emotionale Momente entstehen, wenn eine Karte nur durch eine unerwartete Zwischenablage zur sechsten wird oder jemand eine gefährliche Reihe knapp an einen anderen weiterreicht."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System produziert regelmäßig ironische Fehlschläge: Eine vorsichtig gewählte Karte wird durch mehrere fremde Karten genau in die schlechteste Position geschoben. Ob daraus lautes Gelächter oder nur nüchterne Kenntnisnahme wird, hängt von der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt besteht im gemeinsamen Zugriff auf sichere Ablageplätze und darin, dass jede Karte die Reihen für nachfolgende Zahlen gefährlicher machen kann. Gezielte Angriffe sind nur eingeschränkt möglich, weil die Ablageregeln das Ziel bestimmen und die gewählten Karten gleichzeitig verborgen sind.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, wiederkehrenden Pulsen: Reihen prüfen, verdeckt wählen, gemeinsam aufdecken und die Karten nacheinander einordnen. Dieser Rhythmus ist leicht erfassbar und hält alle gleichzeitig beschäftigt; die Spannung sitzt weniger in langen Zügen als in der kompakten Auflösung.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Die simultane Auswahl reduziert Wartezeit auf ein Minimum. Während der Auswertung sind alle betroffen und verfolgen dieselben Ketteneffekte; nur stark grübelnde Mitspieler können die Auswahlphase verlängern.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundlogik ist schnell verstanden, doch gutes Spiel verlangt Erfahrung mit Zahlenabständen, Kartenwahrscheinlichkeiten, Handstruktur und dem Verhalten der Gruppe. Meisterschaft zeigt sich eher in besserer Risikoeinschätzung als in komplizierten Kombinationen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind viele Ablagewege offen, die Informationslage ist gering und die eigene Handstruktur bestimmt erste Prioritäten. Risiken sind vorhanden, wirken aber oft noch breit verteilt.",
+    "midgame": "Mit gespielten Karten wächst das Wissen über verbleibende Zahlen, während problematische Handkarten und gefährlich gefüllte Reihen deutlicher werden. Die taktische Einschätzung gewinnt an Schärfe.",
+    "endgame": "Die Auswahl schrumpft, zurückgehaltene Problemkarten müssen gespielt werden und bekannte Kartenbereiche machen manche Risiken kalkulierbarer. Einzelne Aufdeckungen können weiterhin deutliche Punkteschwünge erzeugen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Schon das Grundsystem erzeugt durch wechselnde Hände, Startreihen und simultane Entscheidungen sehr unterschiedliche Kartenverläufe. Die Jubiläumsausgabe erweitert dies durch zusätzliche Varianten und Karten. Die grundlegende Entscheidungsschleife bleibt jedoch konstant, und ein erheblicher Teil der Abwechslung entsteht aus dem Risikoverhalten der jeweiligen Gruppe."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleiche Ausgangshände und schwer kontrollierbare Aufdeckungen",
+      "why_it_may_bother_some_players": "Bestimmte Zahlenverteilungen können deutlich unangenehmer sein, und selbst eine vernünftige Wahl kann durch mehrere unbekannte Karten bestraft werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen auf unvollständigem Wissen",
+      "why_it_may_bother_some_players": "Wer vollständig berechenbare Optimierung bevorzugt, kann die simultane Wahl als Raten statt als kontrollierbare Planung empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Auswahl-und-Aufdeckungs-Schleife",
+      "why_it_may_bother_some_players": "Trotz wechselnder Situationen bleibt die grundlegende Aktion stets dieselbe, was Spielern mit Wunsch nach wachsender mechanischer Entwicklung monoton erscheinen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Punkteträchtige Reihen können unerwartet bei einer Person landen",
+      "why_it_may_bother_some_players": "Eine einzelne Kettenreaktion kann einen deutlichen Rückschlag verursachen, obwohl die gewählte Karte vor dem Aufdecken plausibel wirkte.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Zahlenspiel",
+      "why_it_may_bother_some_players": "Wer Entscheidungen aus einer Rolle oder Geschichte heraus erleben möchte, findet kaum thematische Einbettung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "simultane Entscheidungen und sehr geringe Wartezeit mögen",
+      "gerne Wahrscheinlichkeiten und vermutete Kartenbereiche der anderen einschätzen",
+      "taktische Anpassung wichtiger finden als einen langfristig ungestörten Aufbauplan",
+      "indirekte Interaktion ohne gezielte Angriffe schätzen",
+      "mit überraschenden Rückschlägen und begrenzter Kontrolle entspannt umgehen können",
+      "Freude an gemeinsamen Aufdeckungsmomenten und leichter Schadenfreude haben",
+      "einfache Regeln mit wachsender Erfahrungstiefe mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig berechenbare Entscheidungen ohne verdeckte Informationen bevorzugen",
+      "starken Einfluss der anfänglichen Kartenhand als unfair empfinden",
+      "eine ausgeprägte thematische Rolle oder fortlaufende Geschichte erwarten",
+      "langfristige Engine- oder Aufbauplanung suchen",
+      "nur direkte, gezielt steuerbare Interaktion als befriedigend empfinden",
+      "wiederkehrende Auswahl-und-Aufdeckungs-Abläufe schnell monoton finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "opportunistic",
+      "controlled",
+      "swingy",
+      "playful",
+      "abstract",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "simultaneous_card_selection",
+      "tactical_risk_management",
+      "indirect_shared_tableau_conflict",
+      "probability_driven_hand_management",
+      "fast_reveal_game"
+    ],
+    "primary_experience_family": "Simultanes taktisches Kartenablegespiel",
+    "secondary_experience_families": [
+      "Risikomanagement",
+      "Handmanagement",
+      "Indirektes Interaktionsspiel",
+      "Wahrscheinlichkeits- und Timing-Spiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "6 nimmt! lässt alle gleichzeitig eine Zahlenkarte wählen und anschließend nach festen Regeln an vier aufsteigende Reihen anlegen. Wer eine Reihe mit der sechsten Karte überfüllt, nimmt ihre Minuspunkte. Der Kernreiz liegt darin, sichtbare Lücken, Reihenfüllstände und vermutete Karten der anderen gegeneinander abzuwägen. Interaktion ist hoch, aber indirekt: Fremde Karten verändern die Lage, ohne dass gezielte Angriffe üblich sind. Die Partie fühlt sich schnell, reaktiv, angespannt und oft schadenfroh an; Wartezeit ist durch die simultane Auswahl sehr gering. Planung über die eigene Hand hilft, doch verdeckte Informationen, Kartenverteilung und gleichzeitige Entscheidungen begrenzen die Kontrolle. Die Jubiläumsausgabe bietet zusätzliche Varianten für mehr Abwechslung. Passend ist das Spiel für Gruppen, die kurze taktische Entscheidungen, gemeinsame Aufdeckungsmomente und kalkulierbares Risiko mit spürbarer Unsicherheit mögen.",
+    "preference_match_signals": [
+      "mag simultane Entscheidungen",
+      "mag taktische Anpassung",
+      "mag indirekte Spielerinteraktion",
+      "mag Wahrscheinlichkeitsabschätzung",
+      "mag sehr geringe Downtime",
+      "mag überraschende Aufdeckungsmomente",
+      "mag einfache Regeln mit Erfahrungstiefe"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Zufallseinfluss",
+      "möchte vollständige Planbarkeit",
+      "sucht langfristigen Engine-Aufbau",
+      "möchte ein stark integriertes Thema",
+      "mag keine verdeckten Informationen",
+      "mag keine punkteträchtigen Glücksschwünge"
+    ],
+    "comparison_keywords": [
+      "simultaneous_selection",
+      "number_cards",
+      "shared_rows",
+      "indirect_interaction",
+      "risk_management",
+      "hand_management",
+      "hidden_information",
+      "tactical",
+      "reactive",
+      "low_downtime",
+      "reveal_tension",
+      "schadenfreude",
+      "abstract",
+      "variable_variants"
+    ],
+    "embedding_text": "6 nimmt! 30 Jahre Edition ist ein simultanes Zahlenkartenspiel, in dem alle eine Handkarte verdeckt wählen und die aufgedeckten Karten anschließend in aufsteigender Reihenfolge an vier gemeinsame Reihen angelegt werden. Wer die sechste Karte an eine Reihe legen müsste, nimmt deren Hornochsen-Minuspunkte. Die zentrale Entscheidung ist, welche Zahl angesichts der sichtbaren Reihenenden, freien Plätze, Strafwerte und vermuteten Karten der anderen das geringste Risiko trägt. Interaktion entsteht indirekt, aber deutlich: Kleinere fremde Karten können vor der eigenen Zahl dieselbe Reihe füllen und eine scheinbar sichere Wahl in eine Falle verwandeln. Dadurch fühlt sich das Spiel taktisch, reaktiv, angespannt und häufig schadenfroh an. Langfristiges Handmanagement ist möglich, doch unbekannte Hände, anfängliche Kartenverteilung und simultane Entscheidungen erzwingen laufende Anpassung. Zufall beeinflusst Chancen und einzelne Punkteschwünge merklich, während Erfahrung bei Wahrscheinlichkeitsabschätzung, Timing und dem kontrollierten Nehmen günstiger Reihen hilft. Kommunikation ist mechanisch unwichtig; typische Tischgespräche bestehen aus Reaktionen, Sticheleien und gemeinsamem Staunen über Ketteneffekte. Die simultane Auswahl sorgt für sehr geringe Downtime. Das Hornochsen-Thema ist dekorativ, nicht immersiv. Reibung entsteht für Spieler, die vollständige Kontrolle, langfristigen Aufbau oder starke thematische Einbettung suchen. Gut passt das Spiel zu Gruppen, die schnelle gemeinsame Aufdeckungen, indirekte Konkurrenz, begrenzte Planbarkeit und wiederholte kleine Risikodilemmata mögen. Die Jubiläumsausgabe ergänzt Varianten und zusätzliche Karten, ohne den grundlegenden Auswahl-und-Aufdeckungs-Rhythmus zu verändern."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Wirkung einzelner Zusatzkarten und Varianten der 30-Jahre-Edition wird nicht separat bewertet, da das Profil das gemeinsame Kernerlebnis der Edition priorisiert.",
+      "Humor und wahrgenommene Konfrontation variieren deutlich mit der Tischkultur."
+    ]
+  }
+}

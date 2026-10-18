@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Flip 7: With A Vengeance",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man lässt sich nacheinander Karten geben und entscheidet immer wieder, ob man die bisher gesammelten Punkte sichert oder für eine weitere Karte alles riskiert. Eine doppelte Zahlenkarte beendet die eigene Runde ohne Ertrag, während Aktionskarten Schutz bieten oder gezielt andere Spieler treffen können. Das Ergebnis ist ein schnelles, lautes Push-your-Luck-Spiel voller Schadenfreude, plötzlicher Wendungen und gemeinsamer Spannung.",
+    "core_hook": "Jede weitere Karte kann den eigenen Punktestapel vergrössern, einen wertvollen Sieben-Karten-Bonus auslösen oder durch eine doppelte Zahl den gesamten Rundenertrag vernichten.",
+    "player_mindset": "Wie wahrscheinlich ist eine doppelte Zahl, lohnt sich das Risiko für den nächsten Bonus, und wann sollte ich eine Aktionskarte gegen einen gefährlichen Gegner einsetzen?",
+    "one_paragraph_summary": "Flip 7: With A Vengeance verbindet leicht zugängliches Push-your-Luck mit direkter Einmischung durch Aktionskarten. Die Wahrscheinlichkeiten verändern sich sichtbar, weil höhere Zahlen häufiger im Stapel vorkommen und bereits ausliegende Werte das Risiko weiterer Karten bestimmen. Trotzdem bleibt die Kontrolle begrenzt: Kartenziehen, Reihenfolge und Angriffe können sichere Pläne abrupt zerstören. Der Reiz liegt weniger in langfristiger Strategie als im öffentlichen Abwägen, Anfeuern, Provozieren und Miterleben spektakulärer Fehlschläge."
+  },
+  "core_experience": {
+    "what_you_do": "Man sammelt offen ausgeteilte Zahlen- und Modifikatorkarten, entscheidet nach jeder überstandenen Karte zwischen Aufhören und Weitermachen und versucht, möglichst viele verschiedene Zahlen zu erreichen. Doppelte Zahlen lassen den aktuellen Rundenertrag verfallen, sofern kein Schutz greift. Aktionskarten können Spieler zum Ziehen zwingen, ihre Runde beenden oder ihnen eine zweite Chance geben, wodurch das persönliche Risikospiel immer wieder soziale und konfrontative Nebenwirkungen erhält.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Immer noch eine Karte",
+        "explanation": "Der Kern jeder Runde ist die wiederholte Entscheidung, sichere Punkte mitzunehmen oder für mehr Ertrag einen vollständigen Verlust zu riskieren."
+      },
+      {
+        "type": "probability_management",
+        "label": "Sichtbar wachsendes Risiko",
+        "explanation": "Die eigene Auslage und bekannte Karten liefern Anhaltspunkte dafür, welche Zahlen gefährlich sind; Wahrscheinlichkeiten lassen sich grob einschätzen, aber nie vollständig kontrollieren."
+      },
+      {
+        "type": "interaction",
+        "label": "Gemeinsam erlebte Wendungen",
+        "explanation": "Alle verfolgen dieselben Kartenenthüllungen, reagieren auf Beinahe-Unfälle und Fehlschläge und beeinflussen einander punktuell mit Aktionskarten."
+      },
+      {
+        "type": "risk_management",
+        "label": "Punkte sichern oder Bonus jagen",
+        "explanation": "Neben dem unmittelbaren Kartenwert locken Modifikatoren und der Bonus für sieben unterschiedliche Zahlen dazu, länger im Risiko zu bleiben."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Zahlenverteilung ist ungleich: Eine Zahl kommt so oft vor, wie ihr Wert angibt, wodurch wertvolle hohe Karten zugleich häufiger zu gefährlichen Duplikaten führen.",
+      "Der Bonus für sieben unterschiedliche Zahlen schafft ein klares, seltenes Ziel, das vorsichtige Spieler zu riskanten Zusatzkarten verleitet.",
+      "Aktionskarten machen aus dem persönlichen Push-your-Luck punktuell ein Take-that-Spiel, ohne die einfache Grundentscheidung zu verdrängen.",
+      "Karten werden öffentlich aufgedeckt, sodass selbst ausgeschiedene oder ausgestiegene Spieler die Risiken und Wendungen unmittelbar mitverfolgen können."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 9,
+    "luck_influence": 9,
+    "communication": 5,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 1,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die zentrale Risikoentscheidung ist persönlich, wird aber öffentlich ausgetragen. Aktionskarten können andere zum Ziehen zwingen oder ihre Runde beenden; zusätzlich erzeugen Punktestand, Zurufe und das gemeinsame Beobachten indirekten Druck.",
+    "tension": "Mit jeder neuen Karte wächst die Zahl der Werte, die einen Bust auslösen können. Besonders kurz vor sieben unterschiedlichen Zahlen oder bei hohem angesammeltem Rundenertrag wird jede Enthüllung zum kleinen Höhepunkt.",
+    "confrontation": "Direkte Eingriffe sind vorhanden und können gezielt schaden, bestimmen aber nicht jede Entscheidung. Der überwiegende Teil des Spiels bleibt ein Wettlauf gegen das eigene Kartenrisiko.",
+    "planning_vs_reacting": "Langfristige Pläne sind kaum möglich. Man reagiert auf die eigene Auslage, bekannte Karten, den Punktestand und Aktionskarten; die wichtigste Kompetenz ist situatives Risikomanagement.",
+    "uncertainty_and_luck": "Kartenziehen entscheidet stark über Erfolg und Misserfolg. Die Verteilung ist nicht völlig undurchsichtig und erlaubt grobe Wahrscheinlichkeitsurteile, doch Reihenfolge und Aktionskarten erzeugen erhebliche Schwankungen.",
+    "communication": "Regelnotwendige Kommunikation ist begrenzt, aber das Spiel lädt zu Anfeuern, Warnungen, Provozieren und Schadenfreude ein. Eine lebhafte Gruppe verstärkt das Erlebnis deutlich.",
+    "downtime_and_parallel_play": "Die einzelnen Entscheidungen und Kartenenthüllungen sind kurz. Obwohl nicht viel gleichzeitig abgewickelt wird, bleibt man durch die öffentlichen Risiken und möglichen Aktionskarten meist aufmerksam.",
+    "humor": "Komik entsteht vor allem aus selbstverschuldetem Übermut, erzwungenen Zusatzkarten und dem abrupten Scheitern kurz vor einem grossen Bonus. Wie laut dies ausfällt, hängt stark von der Gruppe ab.",
+    "emotional_intensity": "Die Einsätze pro Entscheidung sind leicht verständlich und unmittelbar sichtbar. Hoffnung, Nervosität, Erleichterung und Schadenfreude wechseln schnell, ohne dass das Spiel dauerhaft ernst oder belastend wirkt.",
+    "theme": "Das Spiel ist nahezu abstrakt; Zahlen, Risiko und Aktionswirkungen tragen das Erlebnis, nicht eine erzählte Welt oder Rolle.",
+    "player_agency": "Man entscheidet häufig selbst, wann man aussteigt, und kann Risiken anhand der Auslage beurteilen. Der starke Kartenzufall und erzwungene Aktionen begrenzen jedoch die Kontrolle über einzelne Runden und das Gesamtergebnis.",
+    "mistakes_and_recovery": "Zu gieriges Weiterspielen kann einen grossen Rundenertrag vernichten, doch kurze Runden und hohe Schwankungen ermöglichen spätere Aufholjagden. Nicht jeder Bust ist eine Fehlentscheidung; oft realisiert sich schlicht ein bewusst eingegangenes Risiko."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "take_that",
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um den Zielpunktestand und verfolgen gegenseitig, wer sich ein weiteres Risiko leisten kann. Aktionskarten erlauben direkte Eingriffe, insbesondere das Erzwingen oder Beenden von Zügen. Der grösste Teil der Interaktion entsteht jedoch aus öffentlicher Spannung, Punktedruck und den Reaktionen der Gruppe auf jede aufgedeckte Karte.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "timing",
+      "threat_assessment"
+    ],
+    "description": "Die meisten Entscheidungen sind binär und schnell: aussteigen oder eine weitere Karte nehmen. Interessant werden sie durch die bereits sichtbaren Zahlen, die ungleiche Kartenverteilung, mögliche Schutzkarten, den Bonus für sieben unterschiedliche Werte und den aktuellen Punktestand. Aktionskarten ergänzen die Frage, welcher Gegner gerade das lohnendste Ziel ist.",
+    "interesting_dilemmas": "Ein hoher Rundenertrag spricht fürs Sichern, während eine fast vollständige Reihe verschiedener Zahlen zum Weiterziehen verführt. Wer zurückliegt, kann grössere Risiken rechtfertigen; wer führt, muss abwägen, ob konservatives Spiel genügt oder ein Gegner durch einen grossen Lauf vorbeiziehen könnte.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Unnötige Gier kann eine wertvolle Runde kosten, doch die Zufallsstreuung erschwert eine klare Trennung zwischen schlechtem Urteil und Pech. Einzelne Fehlentscheidungen sind meist nicht dauerhaft spielentscheidend.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die nächste Karte ist unbekannt, und die Zusammensetzung des gemeinsamen Stapels verändert sich fortlaufend. Sichtbare Karten erlauben eine grobe Einschätzung, doch ohne vollständiges Kartenzählen bleibt das konkrete Risiko unsicher. Aktionskarten und die Entscheidungen anderer können zusätzlich erzwingen, dass man ein Risiko eingeht oder eine Runde früher beendet.",
+    "luck_function": [
+      "calculated_risk",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "comeback_support"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abstraktes Kartenspiel um Zahlen, Risiko und das Sichern von Punkten",
+    "integration_level": "decorative",
+    "description": "Es gibt kaum eine fiktionale Ebene. Die Gestaltung rahmt ein mathematisches Push-your-Luck-System, dessen Spannung aus Kartenwerten, Duplikaten und Aktionswirkungen entsteht.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "humorous",
+      "competitive",
+      "energetic",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Zahlen andere bereits haben, hofft auf oder fürchtet deren nächste Karte, kommentiert riskante Entscheidungen und wartet auf Gelegenheiten für Aktionskarten. Da Enthüllungen schnell erfolgen und emotional leicht lesbar sind, bleibt das Zuschauen meist unterhaltsam.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "excitement",
+      "surprise",
+      "relief"
+    ],
+    "secondary": [
+      "laughter",
+      "schadenfreude",
+      "regret",
+      "greed",
+      "hope",
+      "frustration"
+    ],
+    "description": "Das Spiel erzeugt kurze, wiederkehrende Spannungsbögen: Hoffnung vor dem Aufdecken, Erleichterung bei einer sicheren Zahl und abrupten Frust beim Duplikat. Besonders erinnerlich sind gierige Entscheidungen, die spektakulär gelingen oder unmittelbar scheitern."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht aus der Diskrepanz zwischen selbstbewusstem Weiterziehen und sofortigem Bust sowie aus gezielt erzwungenen Karten. Das System liefert die Pointe, doch Zurufe und Reaktionen der Gruppe machen sie meist erst richtig wirksam.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "take_that",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Der Konflikt besteht vor allem im Wettrennen um Punkte und in Aktionskarten, die einzelne Gegner gezielt unter Druck setzen. Angriffe sind unmittelbar und können eine lukrative Runde zerstören, bleiben aber eingebettet in ein stark zufallsgetriebenes Risikospiel.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Das Spiel verläuft in schnellen Kartenenthüllungen und kurzen Entscheidungen. Jede Runde baut einen kleinen Spannungsbogen auf, bis Spieler freiwillig aussteigen oder durch ein Duplikat scheitern. Aktionskarten unterbrechen den Rhythmus punktuell, ohne ihn grundsätzlich zu verlangsamen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formale Wartezeit ist gering, weil Entscheidungen meist sofort getroffen werden. Wer bereits ausgestiegen oder ausgeschieden ist, kann bis zum Rundenende nicht mehr entscheiden, bleibt aber durch die sichtbaren Risiken und Reaktionen der anderen als Zuschauer eingebunden.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidung ist sofort verständlich; bessere Einschätzungen entstehen durch Kenntnis der Kartenverteilung, Aufmerksamkeit für bereits sichtbare Werte und ein Gefühl dafür, wann der Punktestand aggressiveres Risiko verlangt.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Runden dienen dem Aufbau erster Punkte und vermitteln schnell, wie verführerisch zusätzliche Karten sind. Einzelne grosse Läufe können bereits einen deutlichen Vorsprung schaffen.",
+    "midgame": "Der Punktestand beeinflusst zunehmend die Risikobereitschaft. Führende Spieler werden eher zum Ziel von Aktionskarten, während Zurückliegende häufiger auf hohe Rundenerträge oder den Sieben-Karten-Bonus setzen.",
+    "endgame": "Nahe am Zielwert wird jede Entscheidung politischer und taktischer: sichere kleine Erträge können genügen, während Gegner riskante Aufholversuche starten. Ein glücklicher Lauf kann die Rangfolge noch deutlich verändern.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "low",
+    "group_variability": "high",
+    "description": "Die Regeln und grundlegenden Entscheidungen bleiben von Partie zu Partie ähnlich, doch Kartenreihenfolge, Aktionskarten, Busts und unterschiedliche Risikobereitschaft erzeugen wechselnde Verläufe. Die langfristige strategische Vielfalt ist begrenzt; der Wiederspielreiz kommt vor allem aus kurzen Spannungsbögen, sozialen Reaktionen und überraschenden Ergebnissen."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss der Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Gute Risikoeinschätzung kann durch frühe Duplikate bestraft werden, während sehr riskantes Spiel mit hohen Erträgen belohnt werden kann.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Aktionskarten gegen einzelne Spieler",
+      "why_it_may_bother_some_players": "Erzwungene Karten oder ein fremdbestimmtes Rundenende können sich unfair anfühlen, besonders wenn dadurch ein grosser Ertrag verloren geht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst schmale Kernentscheidung",
+      "why_it_may_bother_some_players": "Wer vielfältige strategische Optionen oder langfristigen Aufbau erwartet, kann das wiederholte Entscheiden zwischen Aufhören und Weiterziehen als zu gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Unterhaltung durch gemeinsame Reaktionen",
+      "why_it_may_bother_some_players": "In einer stillen, rein ergebnisorientierten Gruppe verliert das Spiel einen Teil seiner Schadenfreude, Spannung und sozialen Energie.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezielte Eingriffe nahe dem Spielende",
+      "why_it_may_bother_some_players": "Wer nicht mehr realistisch gewinnen kann, kann mit einer Aktionskarte dennoch beeinflussen, welcher führende Spieler seine Runde erfolgreich beendet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck mit häufigen, klaren Risikoentscheidungen mögen",
+      "starken Kartenzufall als Quelle von Spannung und Geschichten akzeptieren",
+      "gerne die riskanten Entscheidungen anderer kommentieren und mitfiebern",
+      "Schadenfreude und punktuelles Take-that unterhaltsam finden",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "Aufholjagden und stark schwankende Runden mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "den Ausgang überwiegend durch langfristige Strategie kontrollieren möchten",
+      "starke Glücksschwankungen als unfair empfinden",
+      "gezielte negative Aktionskarten gegen den eigenen Spielbereich nicht mögen",
+      "ein tiefes Kombinations- oder Aufbauspiel erwarten",
+      "wiederholte binäre Entscheidungen schnell eintönig finden",
+      "eine ruhige, rein analytische Tischatmosphäre bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "highly_variable",
+      "swingy",
+      "reactive",
+      "social",
+      "funny",
+      "low_downtime",
+      "opportunistic",
+      "take_that",
+      "comeback_friendly",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "social_push_your_luck",
+      "take_that_card_game",
+      "probability_driven_risk_game",
+      "spectator_friendly_filler",
+      "swingy_tactical_race"
+    ],
+    "primary_experience_family": "Soziales Push-your-Luck-Kartenspiel",
+    "secondary_experience_families": [
+      "Taktisches Take-that-Spiel",
+      "Wahrscheinlichkeitsbasiertes Risikospiel",
+      "Punkterennen mit Aufholpotenzial"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Flip 7: With A Vengeance ist ein öffentliches Push-your-Luck-Kartenspiel, in dem man nach jeder Karte entscheidet, ob man Punkte sichert oder weiterzieht. Eine doppelte Zahl vernichtet normalerweise den Rundenertrag; sieben unterschiedliche Zahlen versprechen einen starken Bonus. Die ungleiche Häufigkeit der Zahlen macht das Risiko grob berechenbar, doch Kartenziehen bleibt ergebnisprägend. Aktionskarten können Gegner zum Ziehen zwingen, ihre Runde beenden oder Schutz gewähren und sorgen für mittlere direkte Konfrontation. Das Spiel fühlt sich schnell, gespannt, schadenfroh und stark schwankend an, mit wenig Downtime und kaum langfristiger Planung. Es passt besonders zu Gruppen, die gemeinsam mitfiebern, Glück als Dramaturgie akzeptieren und einfache Entscheidungen mit emotionalen Wendungen mögen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag starke Spannung bei einfachen Entscheidungen",
+      "mag taktische Risikoabwägung",
+      "mag soziale Tischreaktionen",
+      "mag punktuelles Take-that",
+      "mag wenig Downtime",
+      "mag Aufholjagden"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Kartenzufall",
+      "möchte langfristig planen",
+      "mag keine gezielten negativen Effekte",
+      "sucht hohe strategische Vielfalt",
+      "mag keine stark schwankenden Ergebnisse",
+      "bevorzugt ruhige, solitäre Optimierung"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "card_draw",
+      "duplicate_bust",
+      "probability_management",
+      "take_that",
+      "social",
+      "swingy",
+      "low_downtime",
+      "comeback_friendly",
+      "spectator_friendly",
+      "tactical",
+      "group_dependent"
+    ],
+    "embedding_text": "Flip 7: With A Vengeance ist ein schnelles, öffentliches Push-your-Luck-Kartenspiel. Spieler sammeln nacheinander Zahlenkarten und entscheiden nach jeder sicheren Enthüllung, ob sie ihren Rundenertrag sichern oder eine weitere Karte riskieren. Eine bereits vorhandene Zahl führt normalerweise zum Bust und vernichtet die Punkte der Runde; sieben unterschiedliche Zahlen bringen einen besonderen Bonus. Da eine Zahl so oft im Stapel vorkommt, wie ihr Wert angibt, sind hohe Karten zugleich wertvoll und vergleichsweise duplikatgefährdet. Die Entscheidungen beruhen auf grober Wahrscheinlichkeitsabschätzung, Punktestand und Risikobereitschaft, nicht auf langfristigem Aufbau. Aktionskarten können Schutz geben, Gegner zum Ziehen zwingen oder ihre Runde beenden. Dadurch entsteht neben dem persönlichen Risikospiel direkte, aber nicht dauerhaft dominante Konfrontation. Das Spielgefühl ist gespannt, lebhaft, schadenfroh und stark schwankend. Kartenglück prägt Ergebnisse deutlich, während freiwilliges Aussteigen ein mittleres Mass an Kontrolle erhält. Fremde Züge bleiben interessant, weil alle Karten offen aufgedeckt werden und Busts, Beinahe-Erfolge sowie erzwungene Risiken leicht mitzuverfolgen sind. Kommunikation ist nicht regelnotwendig, doch Zurufe, Provozieren und gemeinsames Mitfiebern verstärken den Reiz. Das Thema ist nahezu abstrakt. Typische Reibungspunkte sind Glücksschwankungen, gezieltes Take-that und die bewusst schmale Kernentscheidung. Passend ist es für Gruppen, die einfache Regeln, kurze Risikoabwägungen, Aufholjagden und emotionale Wendungen mögen; weniger passend für Spieler, die strategische Kontrolle und planbaren Kompetenzvergleich suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Der Titel ist vergleichsweise neu; die langfristige Einordnung von Gruppendynamik und Wiederspielreiz ist daher weniger gefestigt.",
+      "Die genaue Häufigkeit und Wirkung direkter Aktionskarten kann die wahrgenommene Konfrontation je nach Kartenverlauf deutlich verändern.",
+      "Die Abgrenzung gegenüber anderen Veröffentlichungen der Flip-7-Reihe beziehungsweise möglichen versionsspezifischen Regeländerungen konnte nicht abschliessend verifiziert werden."
+    ]
+  }
+}

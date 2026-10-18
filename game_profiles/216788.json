@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Ein Fest für Odin – Die Norweger",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung überarbeitet und verbreitert das wirtschaftliche Puzzle von Ein Fest für Odin: Man setzt Arbeiter auf einen neu strukturierten Aktionsplan, beschafft und veredelt Waren und puzzelt sie möglichst verlustarm auf Heimat-, Insel- und Gebäudeflächen. Neue Aktionsmöglichkeiten, Inseln, Waren und variable Handwerkspläne öffnen mehr tragfähige Wege und machen die Konkurrenz um bestimmte Felder spürbarer. Das Erlebnis bleibt ruhig und planungsintensiv, wird aber flexibler, variabler und stärker von der jeweiligen Arbeiterzahl geprägt.",
+    "core_hook": "Der nach Arbeiterzahl gegliederte neue Aktionsplan verändert die Kosten und Attraktivität vieler Wege und macht aus dem bekannten Optimierungspuzzle ein flexibleres, variableres Wirtschaftssystem.",
+    "player_mindset": "Welche Aktionsfolge verschafft mir genau die Warenformen, Einkommen und langfristigen Erträge, mit denen ich meine Flächen effizient fülle, ohne dass mir ein wichtiges Feld zuvor genommen wird?",
+    "one_paragraph_summary": "Die Norweger ist keine eigenständige Erfahrung, sondern eine umfassende Systemerweiterung für Ein Fest für Odin. Sie ersetzt den Aktionsplan, ergänzt variable Handwerkspläne, neue Inseln, Gebäude, Waren und weitere wirtschaftliche Optionen und verschiebt dadurch die Balance zwischen Berufen und Strategien. Im Zentrum stehen weiterhin Aktionsökonomie, Ressourcenketten und das räumliche Einpassen unterschiedlich geformter Waren. Die Erweiterung erhöht die strategische Vielfalt und verbessert die Skalierung des Aktionsangebots, ohne den grundsätzlich solitären Charakter des persönlichen Puzzles aufzugeben. Interaktion entsteht vor allem durch das Besetzen begehrter Aktionen und den Wettlauf um begrenzte Ziele; Zufall liefert Ausgangslagen und taktische Impulse, entscheidet aber selten allein."
+  },
+  "core_experience": {
+    "what_you_do": "Man verteilt Arbeiter auf unterschiedlich teure Aktionsfelder, um Waren zu erwerben, aufzuwerten, zu handeln oder durch Jagd, Viehzucht, Handwerk, Auswanderung und Erkundung zu erschließen. Anschließend legt man die verschieden geformten Plättchen regelgerecht auf persönliche Flächen, deckt Minuspunkte ab, umschließt Einkommensfelder und baut eine langfristig tragfähige Versorgung auf. Die Erweiterung ersetzt dabei zentrale Aktionsmöglichkeiten und fügt variable Spezialisierungen hinzu, sodass die konkrete Partie stärker bestimmt, welche Kombinationen besonders attraktiv sind.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verzahntes Effizienzpuzzle",
+        "explanation": "Jede Aktion muss zugleich zur Ressourcenökonomie, zur Form der erhaltenen Waren und zur räumlichen Entwicklung der eigenen Flächen passen. Kleine Effizienzgewinne können sich über Einkommen und Folgeaktionen mehrfach auszahlen."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Polyomino-Puzzle mit wirtschaftlichen Folgen",
+        "explanation": "Waren sind nicht nur Werte, sondern geometrische Werkzeuge. Ihre Form und Farbe entscheiden darüber, ob Einkommen freigeschaltet, Minuspunkte verdeckt und schwer zugängliche Felder erreicht werden."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Breite strategische Entwicklung",
+        "explanation": "Inseln, Auswanderung, Viehzucht, Handwerk und andere Wege verlangen unterschiedliche Investitionen und Zeitpunkte. Die Erweiterung macht mehr dieser Richtungen konkurrenzfähig und erlaubt häufiger hybride Pläne."
+      },
+      {
+        "type": "action_efficiency",
+        "label": "Arbeiterzahl als Kostenentscheidung",
+        "explanation": "Der neue Aktionsplan ordnet Möglichkeiten nach der Zahl eingesetzter Arbeiter. Dadurch wägt man ständig zwischen einer starken, teuren Aktion und mehreren kleineren Schritten ab."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an variable Spezialisierungen",
+        "explanation": "Variable Handwerkspläne, Karten, Würfelergebnisse und besetzte Felder verändern, welche Umwandlungen und Aktionsketten in einer Partie besonders effizient sind."
+      }
+    ],
+    "distinctive_traits": [
+      "Der vollständig überarbeitete Aktionsplan ist nach Arbeiterkosten strukturiert und verändert nicht nur einzelne Optionen, sondern den Rhythmus der gesamten Aktionsökonomie.",
+      "Variable Handwerkspläne geben den Partien unterschiedliche Umwandlungsmöglichkeiten und fördern wechselnde Spezialisierungen statt einer stets identischen Standardroute.",
+      "Neue Inseln und weitere persönliche Flächen verbinden langfristige Investitionen mit anspruchsvolleren Legepuzzles und zusätzlichen Einkommensquellen.",
+      "Die Erweiterung stärkt zuvor weniger attraktive wirtschaftliche Wege und erhöht damit die Zahl plausibler strategischer Kombinationen.",
+      "Trotz des größeren Möglichkeitsraums bleibt die Interaktion überwiegend indirekt: Andere beeinflussen vor allem den Zeitpunkt und die Verfügbarkeit von Aktionen, nicht das bereits aufgebaute Tableau."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 6,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die wichtigste Interaktion ist das Blockieren exklusiver Aktionsfelder. Man beobachtet deshalb, welche Ressourcen und Strategien andere verfolgen und ob eine benötigte Aktion vorgezogen werden muss. Die persönlichen Legeflächen bleiben jedoch unangreifbar, weshalb große Teile der Optimierung nebeneinander stattfinden.",
+    "tension": "Druck entsteht aus knappen Arbeitern, der Reihenfolge begehrter Aktionen, drohenden Minuspunkten und der Frage, ob eine geplante Warenkette geometrisch aufgeht. Die Spannung ist eher rechnerisch und vorausschauend als dramatisch.",
+    "confrontation": "Das Wegnehmen eines Aktionsfeldes kann Pläne stören, ist aber meist ein Nebeneffekt eigener Optimierung. Direkte Angriffe, Zerstörung oder Take-that fehlen.",
+    "planning_vs_reacting": "Langfristige Planung dominiert: Inseln, Einkommen, Auswanderung und große Flächen verlangen mehrere Runden Vorbereitung. Gleichzeitig erzwingen besetzte Felder, variable Handwerkspläne, Karten und Würfelergebnisse regelmäßig taktische Umwege.",
+    "uncertainty_and_luck": "Zufall kommt vor allem über Karten, Würfelproben und variable Partieelemente ins Spiel. Er beeinflusst die Effizienz einzelner Aktionen, wird aber durch Wahlmöglichkeiten, Modifikatoren und die große Zahl alternativer Wege abgefedert. Die Entscheidungen der Mitspieler sind häufig die wichtigere kurzfristige Unsicherheit.",
+    "communication": "Verbale Kommunikation ist für das System kaum nötig. Gespräche drehen sich typischerweise um Pläne, ungewöhnliche Kombinationen oder das versehentliche Blockieren einer Aktion, nicht um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Das persönliche Legepuzzle und viele Folgeüberlegungen lassen sich während fremder Züge vorbereiten. Dennoch können lange Aktionsketten und die Notwendigkeit, nach einer Blockade neu zu rechnen, merkliche Wartezeiten erzeugen.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Lacher entstehen eher aus unpassenden Warenformen, misslungenen Würfelproben oder Tischgesprächen und sind stark gruppenabhängig.",
+    "emotional_intensity": "Die häufigsten Reaktionen sind konzentrierte Anspannung, Bedauern über ineffiziente Züge und Befriedigung durch ein sauber geschlossenes Legepuzzle. Große emotionale Ausschläge sind selten, können aber bei riskanten Proben oder entscheidenden Blockaden auftreten.",
+    "theme": "Berufe, Handel, Jagd, Viehzucht, Erkundung und Auswanderung sind wirtschaftlich nachvollziehbar miteinander verbunden. Das räumliche Abdecken von Flächen bleibt jedoch deutlich abstrakt, sodass das Thema die Logik stützt, aber keine durchgehend erzählerische Simulation erzeugt.",
+    "player_agency": "Die enorme Aktionsbreite und viele Umwandlungswege geben ein starkes Gefühl eigener Verantwortung. Selbst nach einer Blockade existieren meist Alternativen, auch wenn diese weniger effizient sein können.",
+    "mistakes_and_recovery": "Frühe Fehlinvestitionen, schlecht gewählte Inseln oder ungünstig platzierte Waren können Einkommen über mehrere Runden kosten. Eine vollständige Aufholjagd ist schwierig, weil effiziente Entwicklungen kumulieren; die größere Flexibilität der Erweiterung bietet aber mehr Ausweichwege als ein engeres System."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Der gemeinsame Aktionsplan ist der zentrale Berührungspunkt. Ein besetztes Feld kann eine vorbereitete Kette unterbrechen, weshalb Zugreihenfolge, gegnerische Vorräte und erkennbare Strategien relevant bleiben. Konkurrenz besteht außerdem um begrenzte Inseln und andere gemeinsame Angebote. Da niemand Waren aus fremden Tableaus entfernt oder deren Flächen verändert, ist die Interaktion spürbar, aber selten konfrontativ.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "spatial_reasoning",
+      "resource_management",
+      "action_efficiency",
+      "timing",
+      "prioritization",
+      "tactical_adaptation",
+      "risk_management",
+      "tempo_management"
+    ],
+    "description": "Entscheidungen verbinden drei Ebenen: die Auswahl eines Aktionsfeldes und seiner Arbeiterkosten, die wirtschaftliche Umwandlung von Ressourcen und das geometrische Platzieren der resultierenden Waren. Gute Züge lösen möglichst mehrere Probleme zugleich, etwa Einkommen freizuschalten, Minuspunkte abzudecken und Material für eine spätere Investition bereitzuhalten.",
+    "interesting_dilemmas": "Man muss entscheiden, ob man eine begehrte Aktion früh sichert oder zunächst eine effizientere Vorbereitung ausführt; ob Arbeiter in eine große Aktion oder mehrere kleine Schritte fließen; ob Waren als Einkommensträger, Punkte, Bau- oder Handelsmaterial dienen; und ob eine neue Insel langfristig genug Ertrag liefert, um ihre anfängliche Belastung zu rechtfertigen.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlecht platzierte Plättchen können spätere Flächen dauerhaft erschweren, während versäumtes Einkommen und ineffiziente Arbeiterverwendung über mehrere Runden nachwirken. Die Vielzahl alternativer Aktionen verhindert meist einen völligen Stillstand, ersetzt aber verlorenes Tempo nicht vollständig.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die langfristige Wirtschaftsplanung ist relativ kontrollierbar, doch Karten, Würfelproben, variable Handwerkspläne und die Entscheidungen der Mitspieler verhindern vollständige Berechenbarkeit. Besonders kurzfristig kann ein blockiertes Feld eine neue Aktionsfolge verlangen. Zufall eröffnet oder erschwert Optionen, während die Qualität der Anpassung meist wichtiger bleibt als ein einzelnes Ergebnis.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Wirtschaft, Handwerk, Handel, Erkundung und Lebensführung im wikingerzeitlichen Norwegen",
+    "integration_level": "supported",
+    "description": "Die Aktionsketten vermitteln nachvollziehbar, wie Nahrung, Rohstoffe, Handwerk, Vieh, Schiffe, Handel und Auswanderung ineinandergreifen. Die Norweger vertieft besonders die regionalen Berufe und wirtschaftlichen Möglichkeiten. Das zentrale Polyomino-Legen übersetzt Besitz und Wohlstand allerdings in ein abstraktes Flächenpuzzle, weshalb die thematische Logik stark unterstützt, aber nicht vollständig simulativ integriert ist.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "methodical",
+      "puzzle_like",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man prüft, welche Aktionsfelder andere besetzen könnten, plant alternative Wege und arbeitet gedanklich am eigenen Legepuzzle. Da fremde Züge die Verfügbarkeit von Aktionen verändern, lohnt Beobachtung; viele räumliche und wirtschaftliche Überlegungen können dennoch parallel erfolgen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "regret",
+      "frustration",
+      "relief",
+      "pride"
+    ],
+    "description": "Das Spiel erzeugt vor allem stille Befriedigung, wenn eine Aktionskette mehrere Ziele erfüllt oder ein schwieriger Bereich exakt geschlossen wird. Spannung und Frust entstehen durch blockierte Felder, knappe Arbeiter und Formen, die nicht wie erhofft passen. Das emotionale Profil ist konzentriert und leistungsorientiert statt laut oder sozial aufgeladen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht gelegentlich aus misslungenen Risikoaktionen, improvisierten Lösungen oder Kommentaren über die abstrakte Verwendung bestimmter Waren.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "blocking",
+      "resource_denial",
+      "racing",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Konflikt äußert sich hauptsächlich darin, dass nur eine Person ein bestimmtes Aktionsfeld nutzen kann und begrenzte gemeinsame Ziele zuerst beansprucht werden. Diese Konkurrenz kann taktisch schmerzhaft sein, greift aber nicht direkt in bereits aufgebaute persönliche Bereiche ein.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen kurzen Arbeiterplatzierungen, teils umfangreichen Aktionsabwicklungen und konzentrierten Legeentscheidungen. Wer seine nächsten Schritte vorbereitet, erlebt einen methodischen Aufbau; bei vielen offenen Optionen oder unerwarteten Blockaden kann der Rhythmus deutlich stocken.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Vieles lässt sich parallel planen, insbesondere die Belegung persönlicher Flächen. Trotzdem können komplexe Aktionsketten, Würfelproben und erneutes Durchrechnen nach einem gegnerischen Zug längere Pausen verursachen. Die Erweiterung vergrößert den Entscheidungsraum und kann dadurch trotz besserer Aktionsstruktur Analysezeiten erhöhen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundabläufe sind systematisch, doch Meisterschaft verlangt ein Verständnis der Aktionsökonomie, der Warenformen, des Einkommensrhythmus und der langfristigen Opportunitätskosten. Die Erweiterung ist vor allem für bereits mit dem Grundspiel vertraute Personen sinnvoll und verändert etablierte Bewertungen vieler Aktionen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man eine wirtschaftliche Richtung fest, nutzt variable Spezialisierungen und bereitet Einkommen, Schiffe, Vieh oder eine frühe Expansion vor. Kleine Effizienzunterschiede können die späteren Möglichkeiten deutlich prägen.",
+    "midgame": "Die Wirtschaft verzweigt sich, neue Flächen und Einkommensfelder werden relevant, und die Konkurrenz um passende Aktionsketten nimmt zu. Jetzt zeigt sich, ob die gewählte Strategie genügend Flexibilität besitzt.",
+    "endgame": "Die letzten Runden werden zu einem dichten Abschluss- und Verwertungspuzzle: offene Minuspunkte müssen geschlossen, verbliebene Arbeiter maximal genutzt und Ressourcen in Punkte umgewandelt werden. Langfristige Engines treten zugunsten unmittelbarer Effizienz zurück.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "medium",
+    "description": "Variable Handwerkspläne, Karten, Inseln und unterschiedliche Aktionskonkurrenz verändern die effizienten Wege von Partie zu Partie. Noch wichtiger ist die systemische Offenheit: Wirtschaftszweige lassen sich in vielen Kombinationen verfolgen, und die geometrischen Anforderungen erzeugen immer neue Detailprobleme. Die Gruppe beeinflusst vor allem, welche Felder früh umkämpft sind; der größte Wiederspielreiz liegt im Erkunden und Verfeinern des Systems."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr großer, miteinander verzahnter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Viele Aktionsfelder, Umwandlungen und räumliche Folgen müssen gleichzeitig verglichen werden. Gründliche Spieler können dadurch einzelne Züge stark verlängern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Große Teile des Aufbaus finden im persönlichen Bereich statt",
+      "why_it_may_bother_some_players": "Wer direkte Verhandlungen, Angriffe oder häufige Reaktionen auf fremde Tableaus erwartet, erlebt die Konkurrenz um Aktionsfelder möglicherweise als zu indirekt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Ineffizienz wirkt langfristig nach",
+      "why_it_may_bother_some_players": "Verpasstes Einkommen, ungünstige Plättchenlagen oder schlecht getaktete Investitionen lassen sich später nur begrenzt ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Optimierungs- und Abwicklungsphasen",
+      "why_it_may_bother_some_players": "Obwohl parallel geplant werden kann, führen komplexe Aktionsketten und Neuplanung nach Blockaden gelegentlich zu merklichen Wartezeiten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Das räumliche Effizienzpuzzle dominiert das Thema",
+      "why_it_may_bother_some_players": "Wer vor allem eine erzählerische Wikingererfahrung sucht, kann das Abdecken von Feldern und Berechnen von Einkommen als zu abstrakt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erweiterung ersetzt zentrale Strukturen des Grundspiels",
+      "why_it_may_bother_some_players": "Die Norweger ist kein beiläufiges Zusatzmodul, sondern verändert Aktionsplan, Prioritäten und strategische Bewertungen deutlich. Wer das vertraute Grundspiel unverändert halten möchte, erhält eine umfassendere Umstellung als erwartet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne komplexe Aktionsökonomie mit einem räumlichen Polyomino-Puzzle verbinden",
+      "langfristige Einkommens- und Ressourcenpläne aufbauen, aber bei blockierten Aktionen flexibel umdenken",
+      "Freude daran haben, aus vielen grundsätzlich brauchbaren Wegen den effizientesten zu finden",
+      "indirekte Konkurrenz um Aktionsfelder mögen, ohne direkte Angriffe auf den eigenen Aufbau zu benötigen",
+      "variable Spezialisierungen und eine große strategische Bandbreite als Wiederspielreiz schätzen",
+      "bereits das Grundspiel mögen und dessen wirtschaftliche Wege breiter und ausgewogener erleben möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "eine eigenständig spielbare Erweiterung erwarten",
+      "bei sehr vielen vergleichbaren Optionen schnell Entscheidungsstress empfinden",
+      "direkte Konfrontation, Verhandlung oder intensive soziale Dynamik als Kern eines Spiels suchen",
+      "Fehler ohne langfristige Folgen korrigieren können möchten",
+      "abstrakte Legepuzzles trotz thematischer Einbettung wenig ansprechend finden",
+      "während fremder Züge möglichst nie auf längere Optimierungsphasen warten möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "puzzle_like",
+      "methodical",
+      "spatial",
+      "high_agency",
+      "highly_variable",
+      "multiplayer_solitaire",
+      "reactive",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "worker_placement_optimization",
+      "spatial_economic_puzzle",
+      "high_agency_euro",
+      "indirect_competition_euro",
+      "variable_strategy_sandbox"
+    ],
+    "primary_experience_family": "Komplexes Worker-Placement- und Polyomino-Optimierungsspiel",
+    "secondary_experience_families": [
+      "Wirtschaftliches Ressourcenmanagement",
+      "Räumliches Tableau-Puzzle",
+      "Strategischer Sandbox-Euro"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Norweger ist eine umfassende Erweiterung für Ein Fest für Odin, die den Aktionsplan ersetzt und das wirtschaftliche sowie räumliche Optimierungspuzzle verbreitert. Man setzt Arbeiter auf nach Kosten gegliederte Felder, erzeugt und veredelt Waren und legt deren Formen auf persönliche Flächen, um Minuspunkte zu vermeiden und Einkommen freizuschalten. Variable Handwerkspläne, neue Inseln, Gebäude und Waren erhöhen strategische Vielfalt und fördern wechselnde Spezialisierungen. Interaktion bleibt überwiegend indirekt: Begehrte Aktionen und begrenzte Ziele können blockiert werden, während persönliche Tableaus unangreifbar sind. Langfristige Planung ist zentral, doch gegnerische Züge, Karten und Würfel verlangen taktische Anpassung. Zufall beeinflusst einzelne Wege, ohne die hohe Entscheidungskontrolle zu verdrängen. Besonders passend ist die Erweiterung für Spieler, die anspruchsvolle Effizienzketten, räumliches Puzzeln und viele tragfähige Strategien mögen.",
+    "preference_match_signals": [
+      "mag langfristige strategische Planung",
+      "mag komplexe Optimierung",
+      "mag räumliche Polyomino-Puzzles",
+      "mag hohe Spielerautonomie",
+      "mag indirekte Konkurrenz durch Blockieren",
+      "mag variable strategische Wege",
+      "mag taktische Anpassung innerhalb langfristiger Pläne"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine hohe Analysebelastung",
+      "möchte starke direkte Interaktion",
+      "möchte Fehler leicht korrigieren können",
+      "mag keine überwiegend persönlichen Tableaus",
+      "möchte möglichst wenig Downtime",
+      "sucht eine stark erzählerische Themenumsetzung"
+    ],
+    "comparison_keywords": [
+      "worker_placement",
+      "polyomino_puzzle",
+      "optimization",
+      "resource_conversion",
+      "long_term_planning",
+      "action_blocking",
+      "high_agency",
+      "variable_setup",
+      "economic_sandbox",
+      "indirect_interaction",
+      "analysis_paralysis",
+      "income_engine"
+    ],
+    "embedding_text": "Ein Fest für Odin – Die Norweger erweitert das Grundspiel nicht nur um Inhalte, sondern ersetzt mit einem neu strukturierten Aktionsplan einen zentralen Teil seines Systems. Spieler setzen Arbeiter auf nach Kosten gegliederte Felder, beschaffen und veredeln Waren, handeln, jagen, züchten Vieh, erkunden Inseln und investieren in langfristige wirtschaftliche Wege. Die erhaltenen Waren sind zugleich Polyominoformen, mit denen persönliche Flächen belegt, Minuspunkte verdeckt und Einkommensfelder umschlossen werden. Der Kernreiz liegt in der Verbindung von Aktionsökonomie, Ressourcenketten und räumlicher Optimierung: Ein starker Zug löst möglichst mehrere Probleme gleichzeitig. Variable Handwerkspläne, neue Inseln, Gebäude und Waren erhöhen die strategische Vielfalt und machen unterschiedliche Spezialisierungen attraktiv. Interaktion entsteht hauptsächlich durch exklusive Aktionsfelder, begrenzte Angebote und Rennen um effiziente Zeitfenster; direkte Angriffe fehlen, sodass das Spiel eine deutliche Multiplayer-Solitaire-Tendenz behält. Langfristige Planung dominiert, doch blockierte Aktionen, Karten und Würfelproben verlangen flexible Anpassung. Zufall erzeugt taktische Abweichungen, während Entscheidungen und Vorbereitung den Verlauf überwiegend kontrollieren. Das Spielgefühl ist analytisch, methodisch und konzentriert, mit Befriedigung durch elegante Ketten und exakt geschlossene Flächen. Reibung entsteht durch hohe Analysebelastung, mögliche Wartezeiten und langfristig wirksame Fehler. Die Erweiterung passt besonders zu Spielern, die komplexe Euro-Optimierung, hohe Autonomie, räumliche Puzzles und viele tragfähige Strategien schätzen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktion und Downtime variieren deutlich mit Gruppengröße, Erfahrung und Neigung zur Analyse.",
+      "Einzelne Module und Inhalte der Erweiterung können je nach verwendeter Ausgabe oder Kombination mit weiteren Zusatzinhalten leicht abweichen."
+    ]
+  }
+}

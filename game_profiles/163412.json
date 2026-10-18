@@ -1,0 +1,342 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Patchwork",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man kauft unregelmäßig geformte Stoffteile aus einer gemeinsamen Auslage und legt sie möglichst lückenlos auf das eigene Raster. Bezahlt wird sowohl mit Knöpfen als auch mit Zeit, wobei stets die weiter hinten liegende Person am Zug ist. Der Reiz liegt in der Verbindung aus räumlichem Puzzeln, wirtschaftlicher Effizienz und einem subtilen Wettrennen um begehrte Teile.",
+    "core_hook": "Jedes Stoffteil kostet zugleich Geld und Zeit, sodass ein räumlich perfektes Teil wirtschaftlich oder im Zugtempo trotzdem die falsche Wahl sein kann.",
+    "player_mindset": "Welches der drei erreichbaren Teile verbessert mein Raster, meine Knopfeinnahmen und meine Position auf der Zeitleiste, ohne der Gegenseite eine zu gute Vorlage zu geben?",
+    "one_paragraph_summary": "Patchwork ist ein konzentriertes Duell aus Polyomino-Puzzle, Ressourcenverwaltung und variablem Zugtempo. Beide Seiten bauen getrennte Decken, greifen aber auf dieselbe kreisförmige Auslage zu und beeinflussen dadurch fortlaufend, welche Teile als Nächstes verfügbar werden. Die Zeitkosten bestimmen nicht nur das Spielende, sondern auch die Zugfolge: Effizientes Timing kann mehrere aufeinanderfolgende Aktionen ermöglichen. Zufall spielt nach dem Aufbau kaum eine Rolle; entscheidend sind räumliche Voraussicht, Knopfökonomie, Opportunismus und das Lesen der gegnerischen Bedürfnisse."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt jeweils eines der drei Stoffteile vor der neutralen Spielfigur, bezahlt dessen Knopf- und Zeitkosten und platziert es dauerhaft auf dem eigenen Raster. Alternativ rückt man auf der Zeitleiste bis vor die Gegenseite vor und erhält dafür Knöpfe. Dabei versucht man, Löcher zu vermeiden, regelmäßige Einnahmen aufzubauen, Bonusfelder rechtzeitig zu erreichen und die gemeinsame Teilefolge taktisch zu manipulieren.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliches Einpassen",
+        "explanation": "Unregelmäßige Teile müssen so kombiniert werden, dass möglichst wenig schwer füllbare Restfläche entsteht; jede Platzierung verändert die Qualität späterer Optionen dauerhaft."
+      },
+      {
+        "type": "resource_management",
+        "label": "Doppelte Ökonomie aus Knöpfen und Zeit",
+        "explanation": "Ein Teil kann räumlich attraktiv sein, aber zu viele Knöpfe kosten, zu wenig Einkommen liefern oder die eigene Figur zu weit auf der Zeitleiste vorziehen."
+      },
+      {
+        "type": "timing",
+        "label": "Variable Zugfolge",
+        "explanation": "Da immer die zurückliegende Person handelt, können günstige Zeitkosten Zugketten ermöglichen, während ein großer Zeitsprung der Gegenseite mehrere Antworten überlässt."
+      },
+      {
+        "type": "interaction",
+        "label": "Gemeinsame Teileauslage",
+        "explanation": "Jeder Kauf verändert die nächsten drei verfügbaren Teile und kann dadurch gegnerische Pläne fördern, stören oder zu einer unvorteilhaften Wahl zwingen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Zugreihenfolge folgt der Position auf einer gemeinsamen Zeitleiste statt einem festen Wechsel.",
+      "Jedes Teil verbindet Form, Kaufpreis, Zeitkosten und mögliches Einkommen zu einer mehrdimensionalen Effizienzentscheidung.",
+      "Die eigenen Raster bleiben getrennt, doch die gemeinsame kreisförmige Auslage erzeugt ein präzises taktisches Duell.",
+      "Leere Felder sind am Ende direkte Minuspunkte, wodurch räumliche Nachlässigkeit wirtschaftlich spürbar wird.",
+      "Kleine Lederflicken auf der Zeitleiste schaffen punktuelle Rennen und können entscheidende Lücken schließen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 4,
+    "luck_influence": 1,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 1,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Decken werden getrennt gebaut, aber beide Seiten konkurrieren um dieselbe geordnete Teileauslage. Die Wahl eines Teils bestimmt zugleich, welche Optionen der Gegenseite offenstehen; gezieltes Wegnehmen und das Vorausberechnen der Teilefolge sind wichtig, ohne dass fremde Auslagen direkt beschädigt werden.",
+    "tension": "Spannung entsteht durch knappe Knöpfe, dauerhaft entstehende Lücken, Rennen um Lederflicken und den 7-mal-7-Bonus sowie durch die Frage, wer dank der Zeitleiste mehrere Züge nacheinander erhält.",
+    "confrontation": "Der Konflikt ist indirekt und sachlich: Man nimmt begehrte Teile weg oder hinterlässt ungünstige Optionen. Angriffe, Zerstörung und Take-that fehlen.",
+    "planning_vs_reacting": "Eine langfristige Vorstellung für Rasterform und Knopfeinkommen ist wertvoll, doch die erreichbaren Teile und gegnerischen Käufe verlangen laufende Anpassung. Gute Entscheidungen verbinden mehrere Züge Vorausblick mit pragmatischem Umgang mit Restflächen.",
+    "uncertainty_and_luck": "Nach der zufälligen oder variablen Anfangsanordnung der Teile ist die Information weitgehend offen. Unsicherheit entsteht vor allem aus gegnerischen Entscheidungen und der schwer vollständig berechenbaren Zugfolge, nicht aus laufenden Zufallsereignissen.",
+    "communication": "Verbale Kommunikation ist spielmechanisch bedeutungslos. Das Duell funktioniert über Beobachtung, räumliche Einschätzung und stille Konkurrenz.",
+    "downtime_and_parallel_play": "Fremde Züge sind relevant, weil sie Auslage und Zugfolge verändern. Man kann die eigene Rasterplanung teilweise parallel betreiben, muss konkrete Optionen nach jedem Kauf aber neu bewerten; bei gründlichen Grüblern können einzelne Züge länger dauern.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über ein weggenommenes Teil oder eine unhandliche Lücke ist gruppenabhängig und nebensächlich.",
+    "emotional_intensity": "Das Spiel erzeugt eher konzentrierte Anspannung, Zufriedenheit über passgenaue Platzierungen und Bedauern über dauerhafte Löcher als große dramatische Ausschläge.",
+    "theme": "Das Zusammennähen einer Decke wird durch das Anordnen verschieden geformter Flicken und Knöpfe als Währung und Einkommen nachvollziehbar unterstützt. Die ökonomische Zeitleiste bleibt jedoch deutlich abstrakt und erzeugt kaum Rollen- oder Erzählgefühl.",
+    "player_agency": "Fast alle relevanten Ergebnisse folgen aus offenen, dauerhaften Entscheidungen. Die geringe Zufallswirkung vermittelt viel Kontrolle, auch wenn die Gegenseite begehrte Teile entziehen kann.",
+    "mistakes_and_recovery": "Schlecht platzierte Teile lassen sich nicht versetzen und können schwer füllbare Löcher erzeugen; eine schwache Einkommensbasis wirkt über mehrere Wertungen nach. Kleinere Lederflicken und taktisches Passen erlauben begrenzte Korrekturen, große frühe Effizienzverluste sind jedoch schwer aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf die gemeinsame Teilefolge und die Zeitleiste. Man prüft nicht nur, welches Teil selbst nützt, sondern auch, welches die Gegenseite dringend braucht und welche drei Optionen nach dem eigenen Kauf erreichbar werden. Dadurch kann man blockieren oder Tempo erzwingen, obwohl beide ihre eigentlichen Puzzles getrennt lösen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "resource_management",
+      "timing",
+      "optimization",
+      "tactical_adaptation",
+      "long_term_planning",
+      "tempo_management",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Jeder Zug verlangt eine Abwägung zwischen geometrischer Passform, Knopfpreis, künftigem Einkommen, Zeitverbrauch und den dadurch freigegebenen Teilen. Zusätzlich muss man entscheiden, ob ein Kauf besser ist als das Vorrücken für sofortige Knöpfe.",
+    "interesting_dilemmas": "Ein großes Teil kann viele Felder effizient bedecken, aber die eigene Zeitfigur so weit vorsetzen, dass die Gegenseite mehrere Züge erhält. Ein einkommensstarkes Teil kann räumlich unhandlich oder teuer sein. Mitunter lohnt sich ein suboptimales Teil allein deshalb, weil es der Gegenseite hervorragend passen würde oder eine günstige Folge in der Auslage verhindert.",
+    "mistake_impact": "high",
+    "mistake_description": "Platzierungen sind dauerhaft, und ungünstige Restformen können mehrere spätere Teile unbrauchbar machen. Zu wenig Einkommen oder ein unbedachter Zeitsprung kann ebenfalls langfristig schaden, ohne die Partie sofort zu entscheiden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die Teile und ihre Eigenschaften sind offen sichtbar, doch die Gegenseite entscheidet, wie weit die neutrale Figur wandert und welche Optionen übrig bleiben. Die variable Reihenfolge der Teile verändert die taktischen Ketten von Partie zu Partie.",
+    "luck_function": [
+      "replay_variability",
+      "tactical_variability",
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Aus Stoffflicken eine möglichst vollständige und wertvolle Patchworkdecke zusammennähen",
+    "integration_level": "supported",
+    "description": "Die Polyomino-Teile wirken unmittelbar wie Flicken, die zu einer Decke zusammengesetzt werden, und Knöpfe dienen passend als Währung und Ertrag. Das räumliche Ergebnis trägt das Thema gut, während Zeitkosten, Einkommensschwellen und Wertung als elegante, aber abstrakte Spielökonomie erkennbar bleiben.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "contemplative",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man beobachtet, welches Teil genommen wird, aktualisiert die erreichbaren Optionen und prüft, ob die Gegenseite einen weiteren Zug erhält. Gleichzeitig kann man mögliche Formen auf dem eigenen Raster gedanklich testen, sollte sich aber nicht auf einen Plan festlegen, bevor die Auslage tatsächlich verändert wurde.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "tension",
+      "regret"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "accomplishment",
+      "rivalry",
+      "relief"
+    ],
+    "description": "Passgenaue Kombinationen und effiziente Zugketten erzeugen ruhige Befriedigung. Ein knapp weggeschnapptes Teil, eine nicht mehr schließbare Einzelfläche oder ein zu großer Zeitsprung führen eher zu konzentriertem Ärger und Bedauern als zu lautem Drama."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Humor entsteht höchstens beiläufig, etwa wenn ein dringend benötigter Flicken weggenommen wird oder eine Decke eine besonders unbeholfene Restlücke entwickelt. Er ist kein tragender Teil des Designs.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht durch das Wegnehmen begrenzt erreichbarer Teile, das Manipulieren der Auslage und Rennen um Bonusflicken oder die Sonderwertung. Der eigene Spielbereich bleibt unangreifbar, weshalb sich das Duell kompetitiv, aber selten aggressiv anfühlt.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Folge kompakter Auswahl- und Platzierungsentscheidungen. Die variable Zugfolge erzeugt einen eigenständigen Rhythmus: Manchmal wechseln die Züge regelmäßig, manchmal handelt eine Seite mehrfach, bis sie die andere auf der Zeitleiste überholt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Meist bleibt die Wartezeit überschaubar und relevant, weil jeder gegnerische Kauf die eigenen Optionen verändert. Längere Pausen entstehen vor allem, wenn jemand mehrere Formen gedanklich auf dem Raster prüft oder weitreichende Teilefolgen berechnet.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell erfassbar, doch gutes Spiel verlangt Erfahrung mit Restflächen, Teilewerten, Einkommensrhythmus und der taktischen Kontrolle der Zugfolge.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn konkurrieren räumlicher Aufbau und Investitionen in Knopfeinkommen. Frühe Teile prägen die Geometrie der gesamten Decke, obwohl noch viel Platz flexibel wirkt.",
+    "midgame": "Einkommensschwellen, Lederflicken und enger werdende Raster erhöhen den Wert präzisen Timings. Die Teileauslage wird stärker danach bewertet, was überhaupt noch passt und welche Zugketten sie auslöst.",
+    "endgame": "Mit wenig freier Fläche werden passende Formen selten und jeder leere Bereich droht Minuspunkte zu verursachen. Die letzten Käufe und das Vorrücken auf der Zeitleiste fühlen sich oft wie eine nüchterne Schlussoptimierung an, können bei engem Stand aber sehr angespannt sein.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Die gleichen Grundelemente erzeugen durch die wechselnde Reihenfolge der Teile, unterschiedliche räumliche Entwicklungen und die Entscheidungen der Gegenseite neue taktische Probleme. Der Reiz beruht weniger auf neuem Inhalt als auf dem kombinatorischen Zusammenspiel von Auslage, Zeitleiste und Raster."
+  },
+  "friction_points": [
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starker Fokus auf räumliche Optimierung",
+      "why_it_may_bother_some_players": "Wer Polyomino-Puzzles oder das gedankliche Drehen und Spiegeln von Formen nicht mag, findet einen großen Teil der Entscheidungen eher mühsam als befriedigend.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Platzierungsfehler",
+      "why_it_may_bother_some_players": "Ein früh erzeugtes Loch oder eine ungünstige Restform kann bis zum Ende bestehen bleiben, da gelegte Teile nicht mehr umgebaut werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche und wirtschaftliche Folgen pro Auswahl",
+      "why_it_may_bother_some_players": "Gründliches Prüfen aller drei Teile, ihrer Platzierungen und der folgenden Auslage kann den ansonsten kompakten Rhythmus deutlich bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulative Effizienzvorteile",
+      "why_it_may_bother_some_players": "Eine bessere Knopfökonomie und sauberere Rasterstruktur verstärken sich über die Partie; es gibt nur wenige Mechanismen, die einen deutlichen Rückstand gezielt ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Duell trotz anschaulichem Handarbeitsthema",
+      "why_it_may_bother_some_players": "Das Legen der Flicken ist thematisch nachvollziehbar, erzeugt aber weder Rollenidentifikation noch eine Geschichte; wer starke Immersion sucht, erlebt vor allem ein Optimierungspuzzle.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne unregelmäßige Formen effizient in begrenzte Flächen einpassen",
+      "offene, weitgehend zufallsfreie Duelle mit hoher Eigenverantwortung mögen",
+      "räumliche Planung mit Ressourcen- und Tempomanagement verbinden möchten",
+      "subtile Interaktion durch Wegnehmen, Timing und Beobachtung bevorzugen",
+      "Freude daran haben, kurzfristige Chancen gegen langfristige Einkommenspläne abzuwägen",
+      "kompakte Regeln mit beträchtlicher spielerischer Tiefe schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Polyomino-Puzzles und räumliches Vorstellungsvermögen anstrengend finden",
+      "starke thematische Immersion oder emergente Geschichten erwarten",
+      "direkte Angriffe, Verhandlungen oder lebhafte Tischkommunikation suchen",
+      "dauerhafte Fehler und geringe Aufholmöglichkeiten frustrierend finden",
+      "bei offenen Optimierungsentscheidungen zu langem Grübeln neigen",
+      "hohe Zufallsvarianz und überraschende Wendungen als wichtigen Reiz benötigen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "spatial",
+      "puzzle_like",
+      "methodical",
+      "controlled",
+      "high_agency",
+      "optimization_heavy",
+      "low_downtime",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "open_information_optimization",
+      "tactical_tile_drafting",
+      "tempo_management_puzzle",
+      "indirect_resource_competition"
+    ],
+    "primary_experience_family": "Räumliches Optimierungsduell",
+    "secondary_experience_families": [
+      "Offenes Informationsspiel",
+      "Ressourcen- und Tempomanagement",
+      "Taktisches Auswahlspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Patchwork ist ein offenes räumliches Optimierungsduell. Man kauft eines von drei erreichbaren Stoffteilen, bezahlt mit Knöpfen und Zeit und legt es dauerhaft auf das eigene Raster. Der Kernreiz entsteht aus der gleichzeitigen Bewertung von Passform, Einkommen, Preis und Zugtempo: Wer auf der Zeitleiste zurückliegt, ist erneut am Zug und kann Aktionsketten bilden. Die Decken werden getrennt gebaut, doch die gemeinsame Teileauslage sorgt für mittlere, ständig relevante Interaktion durch Wegnehmen, Blockieren und Vorausberechnen. Laufender Zufall ist nahezu bedeutungslos; gegnerische Entscheidungen und die variable Teilefolge verlangen dennoch taktische Anpassung. Das Spiel wirkt ruhig, konzentriert und kompetitiv und passt besonders zu Menschen, die Polyomino-Puzzles, hohe Kontrolle und subtile Duellinteraktion mögen.",
+    "preference_match_signals": [
+      "mag räumliche Puzzles",
+      "mag hohe Planbarkeit und Kontrolle",
+      "mag offene Information",
+      "mag taktische Anpassung",
+      "mag Ressourcen- und Tempomanagement",
+      "mag subtile direkte Konkurrenz",
+      "mag kompakte Optimierungsspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine dauerhaften Platzierungsfehler",
+      "möchte starke thematische Immersion",
+      "sucht intensive Kommunikation oder Verhandlung",
+      "mag keine geringe Aufholmöglichkeit",
+      "mag keine räumliche Optimierung",
+      "bevorzugt starke Zufallswendungen"
+    ],
+    "comparison_keywords": [
+      "spatial_duel",
+      "polyomino",
+      "open_information",
+      "optimization",
+      "tempo_management",
+      "resource_management",
+      "shared_display",
+      "indirect_interaction",
+      "high_agency",
+      "low_luck",
+      "variable_turn_order",
+      "tactical_drafting"
+    ],
+    "embedding_text": "Patchwork ist ein konzentriertes, weitgehend zufallsfreies Duell aus Polyomino-Puzzle, Ressourcenverwaltung und Tempokontrolle. Man wählt eines der drei aktuell erreichbaren Stoffteile aus einer gemeinsamen kreisförmigen Auslage, bezahlt dessen Knopf- und Zeitkosten und legt es dauerhaft auf das eigene Raster. Zentrale Entscheidungen verbinden räumliche Passform, Vermeidung schwer füllbarer Lücken, Aufbau regelmäßiger Knopfeinnahmen und Kontrolle der Zeitleiste. Da stets die weiter hinten liegende Person handelt, können zeitgünstige Teile mehrere aufeinanderfolgende Züge ermöglichen, während große Sprünge der Gegenseite Handlungsspielraum geben. Die Interaktion ist indirekt, aber kontinuierlich: Beide bauen getrennte Decken, konkurrieren jedoch um dieselben Teile, Bonusflicken und eine Sonderwertung. Jeder Kauf verändert die nächsten verfügbaren Optionen, weshalb gegnerische Bedürfnisse und Teilefolgen beobachtet werden müssen. Das Spielgefühl ist ruhig, analytisch, methodisch und kompetitiv. Unsicherheit entsteht hauptsächlich durch gegnerische Entscheidungen und die variable Anfangsreihenfolge; laufender Zufall beeinflusst das Ergebnis kaum, sodass die eigene Verantwortung hoch ist. Typische Emotionen sind Befriedigung über passgenaue Kombinationen, Spannung bei knappen Rennen und Bedauern über dauerhafte Löcher. Das Handarbeitsthema unterstützt das Legen der Flicken anschaulich, bleibt aber ohne Rollen- oder Erzählgefühl. Reibung entsteht für Menschen, die räumliche Puzzles nicht mögen, irreversible Fehler als hart empfinden oder bei offenen Optimierungsfragen lange grübeln. Besonders passend ist Patchwork für Vorlieben an hoher Kontrolle, subtiler Interaktion, taktischer Anpassung und effizientem Flächenmanagement."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

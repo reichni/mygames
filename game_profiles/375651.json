@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "That's Not a Hat",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man reicht verdeckte Geschenkkarten nach vorgegebenen Richtungen weiter und muss beim Übergeben behaupten, welcher Gegenstand darauf abgebildet ist. Weil die Karten nur kurz offen zu sehen sind, wird aus einer einfachen Gedächtnisaufgabe schnell ein Spiel aus Erinnerungslücken, überzeugtem Auftreten und Zweifeln an den Aussagen anderer. Das Erlebnis ist lebhaft, sozial und häufig komisch, weil selbst vermeintlich sichere Informationen überraschend schnell verloren gehen.",
+    "core_hook": "Eine winzige Gedächtnisaufgabe kippt durch verdecktes Weiterreichen in absurdes Bluffen, sobald niemand mehr sicher weiss, welches Geschenk gerade unterwegs ist.",
+    "player_mindset": "Welche Gegenstände liegen unter den verdeckten Karten, wem kann ich glauben, und kann ich meine eigene Erinnerungslücke überzeugend überspielen?",
+    "one_paragraph_summary": "That's Not a Hat verbindet ein überschaubares Gedächtnissystem mit Bluff und sozialem Lesen. Karten werden zunächst offen gezeigt, danach verdeckt in festgelegte Richtungen weitergereicht und jeweils als bestimmter Gegenstand angekündigt. Wer eine Übergabe erhält, muss entscheiden, ob die Behauptung stimmt oder angezweifelt werden sollte. Der Reiz liegt weniger in langfristiger Strategie als in der rasch wachsenden Verwirrung: Man verfolgt Kartenwege, beobachtet Sicherheit und Zögern der anderen und blufft notfalls über die eigene Erinnerung hinweg. Fehler und falsche Anschuldigungen erzeugen kurze, pointierte Wendungen statt langfristiger Nachteile."
+  },
+  "core_experience": {
+    "what_you_do": "Man prägt sich offen ausliegende Gegenstände ein, reicht die anschließend verdeckten Karten entsprechend ihrer Pfeilrichtung weiter und benennt dabei das vermeintliche Geschenk. Als Empfänger akzeptiert man die Aussage oder zweifelt sie an; bei einer Anfechtung wird die Karte aufgedeckt und entweder der Übergebende oder der Zweifelnde erhält eine Strafkarte.",
+    "central_appeal": [
+      {
+        "type": "information_management",
+        "label": "Flüchtige Kartenwege verfolgen",
+        "explanation": "Die eigentliche Herausforderung besteht darin, wenige einfache Informationen korrekt zuzuordnen, obwohl Karten verdeckt wandern und neue Übergaben die mentale Übersicht stören."
+      },
+      {
+        "type": "bluffing",
+        "label": "Erinnerungslücken überspielen",
+        "explanation": "Wer nicht mehr weiss, was er weitergibt, kann dennoch selbstbewusst einen Gegenstand nennen und darauf hoffen, dass niemand widerspricht."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Sicherheit und Zweifel deuten",
+        "explanation": "Tonfall, Zögern und bisherige Fehler beeinflussen, ob eine Behauptung glaubwürdig wirkt, auch wenn diese Signale leicht irreführen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Verwirrung",
+        "explanation": "Der Unterhaltungswert entsteht stark daraus, dass die Gruppe kollektiv an scheinbar trivialen Informationen scheitert und sich gegenseitig verunsichert."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Karten zeigen bewusst leicht benennbare Alltagsgegenstände; die Schwierigkeit entsteht fast vollständig durch verdeckte Bewegung und menschliche Erinnerung.",
+      "Bluffen ist häufig keine langfristig vorbereitete Täuschung, sondern eine spontane Notlösung, wenn die eigene Gedächtnisspur abreisst.",
+      "Auch ehrliche Aussagen können verdächtig wirken, weil selbst der Übergebende seiner Erinnerung oft nicht mehr traut.",
+      "Die feste Weitergaberichtung jeder Karte schafft eine kleine räumliche Gedächtnisaufgabe, ohne das Spiel in ein reines Merkspiel zu verwandeln.",
+      "Aufdeckungen liefern sofortige, für alle verständliche Pointen und setzen die Informationslage zugleich teilweise zurück."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 6,
+    "confrontation": 4,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 3,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 8,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 4,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 8
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Übergabe richtet eine Behauptung an einen anderen Spieler, der sie akzeptieren oder öffentlich anzweifeln muss. Die Glaubwürdigkeit der Gruppe und die beobachteten Kartenwege bestimmen die eigenen Entscheidungen fortlaufend.",
+    "tension": "Spannung entsteht vor allem im kurzen Moment zwischen einer fragwürdigen Behauptung und der Entscheidung, sie anzufechten. Sie bleibt leicht und pointiert, statt sich über lange strategische Bögen aufzubauen.",
+    "confrontation": "Anzweifeln ist eine direkte Herausforderung, verursacht aber nur eine einzelne Strafkarte und wirkt meist spielerisch statt aggressiv. Persönliche Empfindlichkeit kann den Ton dennoch beeinflussen.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Entscheidend sind laufendes Aktualisieren der eigenen Erinnerung, das Reagieren auf neue Übergaben und spontane Entscheidungen darüber, ob man ehrlich benennt, blufft oder widerspricht.",
+    "uncertainty_and_luck": "Die Unsicherheit stammt hauptsächlich aus begrenzter Erinnerung, verdeckten Karten und den Behauptungen anderer, nicht aus starken Zufallseffekten. Die anfängliche Verteilung und Kartenrichtungen beeinflussen Situationen, entscheiden sie aber selten allein.",
+    "communication": "Die vorgeschriebenen Geschenkbehauptungen sind zentral, und Tonfall sowie spontane Reaktionen liefern soziale Hinweise. Umfangreiche Verhandlungen oder freie Diskussionen sind dagegen nicht nötig.",
+    "downtime_and_parallel_play": "Züge sind kurz, und fremde Übergaben müssen beobachtet werden, weil sie die Kartenwege und Glaubwürdigkeit verändern. Gleichzeitig kann jeder seine mentale Zuordnung aktualisieren, sodass kaum passive Wartezeit entsteht.",
+    "humor": "Komik entsteht systematisch aus selbstbewusst falschen Aussagen, unbegründetem Misstrauen und dem überraschenden Scheitern an wenigen einfachen Bildern. Eine expressive Gruppe verstärkt diesen Effekt deutlich.",
+    "emotional_intensity": "Aufdeckungen erzeugen Überraschung, Erleichterung, Schadenfreude und gelegentliche Frustration. Die kurzen Runden und geringen Konsequenzen halten die Intensität meist im spielerischen Bereich.",
+    "theme": "Das Weiterreichen und Zurückweisen von Geschenken gibt den Aktionen eine verständliche Rahmung. Die konkreten Gegenstände sind jedoch vor allem Gedächtnisanker; das Thema trägt keine ausgeprägte Geschichte.",
+    "player_agency": "Spieler kontrollieren ihre Behauptungen und Anfechtungen, können aber nicht verhindern, etwas zu vergessen oder durch überzeugendes Auftreten getäuscht zu werden. Gute Aufmerksamkeit und soziale Einschätzung verbessern die Kontrolle spürbar.",
+    "mistakes_and_recovery": "Ein Fehler kostet gewöhnlich nur eine Strafkarte und beendet keine langfristige Strategie. Da die Partie über mehrere einzelne Fehleinschätzungen entschieden wird, bleiben Rückstände meist aufholbar."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "information_exchange",
+      "indirect_competition"
+    ],
+    "description": "Die Interaktion ist unmittelbar und nahezu ständig: Spieler geben einander verdeckte Karten, machen überprüfbare Behauptungen und entscheiden über deren Glaubwürdigkeit. Man beeinflusst andere weniger durch Ressourcenentzug als durch Informationsunsicherheit, Auftreten und die Möglichkeit einer Anfechtung.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "information_management",
+      "psychological_reading",
+      "tactical_adaptation",
+      "risk_management",
+      "memory_management",
+      "probability_assessment"
+    ],
+    "description": "Der Entscheidungsraum ist schmal, aber sozial aufgeladen. Beim Weitergeben muss man einen Gegenstand nennen, selbst wenn die Erinnerung unsicher ist; beim Empfangen wägt man die eigene Gedächtnisspur gegen Auftreten, Fehlerhistorie und das Risiko einer falschen Anfechtung ab.",
+    "interesting_dilemmas": "Soll man einer plausiblen Aussage vertrauen, obwohl der Kartenweg nicht zur eigenen Erinnerung passt? Ist das Zögern des Gegenübers ein Bluff, echte Unsicherheit oder nur Nervosität? Wer selbst nichts mehr weiss, muss entscheiden, welche Behauptung am glaubwürdigsten klingt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein einzelner Irrtum führt direkt zu einer Strafkarte, zerstört aber keine aufgebaute Position. Wiederholte Unaufmerksamkeit oder leicht lesbare Bluffs summieren sich dennoch schnell.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "variable_setup"
+    ],
+    "description": "Nach der kurzen offenen Einprägungsphase sind die Gegenstände verdeckt. Unterschiedliche Erinnerungssicherheit und mögliche Falschbehauptungen führen dazu, dass niemand zuverlässig weiss, welche Information bei anderen noch vorhanden ist.",
+    "luck_function": [
+      "uncertainty_creation",
+      "tactical_variability",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Spieler reichen einander Geschenke weiter und behaupten, welcher Alltagsgegenstand sich unter der verdeckten Karte befindet.",
+    "integration_level": "supported",
+    "description": "Das Schenken erklärt das Weiterreichen und die sprachliche Behauptung anschaulich, während die Ablehnung eines vermeintlich falschen Geschenks die Anfechtung rahmt. Mechanisch könnten die Bilder jedoch durch viele andere Kategorien ersetzt werden, ohne das Kernerlebnis wesentlich zu verändern.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "suspicious",
+      "playful",
+      "energetic",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche verdeckte Karte wohin wandert, aktualisiert die eigene Zuordnung und beobachtet, wie sicher andere ihre Geschenke benennen. Aufdeckungen und offensichtliche Erinnerungsaussetzer ziehen die Aufmerksamkeit der gesamten Runde auf sich.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "uncertainty",
+      "suspicion",
+      "surprise"
+    ],
+    "secondary": [
+      "tension",
+      "relief",
+      "schadenfreude",
+      "regret",
+      "cleverness"
+    ],
+    "description": "Typisch ist der Wechsel zwischen angestrengter Sicherheit und plötzlicher Verwirrung. Eine korrekte Anfechtung fühlt sich clever an, eine selbstbewusst falsche Behauptung erzeugt häufig Gelächter, und eine unbegründete Anschuldigung bringt kurze Reue oder Schadenfreude."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "unexpected_outcomes",
+      "social_misreads",
+      "schadenfreude",
+      "table_talk"
+    ],
+    "description": "Das System erzeugt zuverlässig Situationen, in denen jemand einen einfachen Gegenstand mit grosser Überzeugung falsch benennt oder eine wahre Aussage empört zurückweist. Der Humor lebt von sichtbarer Selbstüberschätzung und gemeinsamem Erinnerungsversagen, wird aber durch ausdrucksstarkes Auftreten verstärkt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "bluffing",
+      "information_warfare"
+    ],
+    "description": "Konflikt besteht im direkten Anzweifeln einer Behauptung und im Versuch, andere über die eigene Unsicherheit zu täuschen. Es gibt keine Zerstörung oder langfristige Schädigung fremder Positionen; die Konfrontation bleibt kurz und klar begrenzt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie läuft in schnellen Übergaben und unmittelbaren Annahme-oder-Anfechtungsentscheidungen. Der Rhythmus wird nur kurz durch Aufdeckungen und die Vergabe von Strafkarten unterbrochen, die zugleich die stärksten Pointen liefern.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Die einzelnen Züge sind sehr kurz. Da jede Kartenbewegung für die eigene Erinnerung relevant sein kann und Anfechtungen jederzeit Aufmerksamkeit verlangen, bleibt man auch ausserhalb des eigenen Zuges beteiligt.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich; besseres Spiel entsteht weniger durch Regeldetails als durch konzentriertes Verfolgen, glaubwürdiges Auftreten und ein Gefühl dafür, wann die Erinnerung anderer brüchig wird.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn wirken die wenigen offen gezeigten Gegenstände leicht merkbar, und die ersten Übergaben werden oft mit hoher Sicherheit ausgeführt.",
+    "midgame": "Mit jeder verdeckten Bewegung überlagern sich Kartenwege und Behauptungen. Erste Fehler und Bluffs beschädigen das Vertrauen in die eigene Erinnerung und in die Aussagen der anderen.",
+    "endgame": "Sobald sich die Strafkarten dem Spielende nähern, werden Anfechtungen etwas gewichtiger, ohne dass sich die grundlegende Dynamik ändert. Das Ende folgt meist direkt aus einer letzten aufgedeckten Fehleinschätzung.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "natural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "very_high",
+    "description": "Die Regeln und Entscheidungstypen bleiben von Partie zu Partie ähnlich, doch Kartenverteilung, Erinnerungspannen, Bluffs und persönliche Lesbarkeit erzeugen wechselnde Situationen. Der langfristige Reiz hängt stärker von unterschiedlichen Gruppenreaktionen und spontanen Fehlern als von strategischer Vielfalt ab."
+  },
+  "friction_points": [
+    {
+      "type": "memory_burden",
+      "aspect": "Gedächtnisleistung als zentraler Engpass",
+      "why_it_may_bother_some_players": "Wer Merkspiele grundsätzlich unangenehm findet oder deutliche Unterschiede in der Erinnerungsleistung als unfair erlebt, kann den Kernreiz eher als Prüfung denn als Unterhaltung wahrnehmen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Humor und Bluff leben von der Gruppe",
+      "why_it_may_bother_some_players": "Sehr stille oder rein sachlich spielende Gruppen können die soziale Komik und das Lesen von Auftreten deutlich abschwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst schmale Aktionsstruktur",
+      "why_it_may_bother_some_players": "Das wiederholte Weitergeben, Benennen und Anzweifeln bietet wenig strategische Entwicklung und kann Spielern mit Wunsch nach wachsender Komplexität schnell gleichförmig erscheinen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliches Bluffen und Anzweifeln",
+      "why_it_may_bother_some_players": "Das überzeugte Behaupten trotz Unsicherheit und das direkte Beschuldigen anderer kann für zurückhaltende Spieler unangenehm sein, auch wenn die Konsequenzen gering bleiben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Unsicherheit durch unzuverlässige Erinnerung",
+      "why_it_may_bother_some_players": "Spieler, die Entscheidungen auf vollständig überprüfbare Informationen stützen möchten, können das Raten zwischen Erinnerung und sozialem Eindruck als beliebig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Freude daran haben, einfache Informationen unter wachsender Verwirrung im Kopf zu behalten",
+      "spontanes Bluffen und das Lesen von Tonfall oder Zögern mögen",
+      "über selbstbewusst falsche Aussagen und gemeinsame Erinnerungspannen lachen können",
+      "kurze, direkte Entscheidungen mit ständiger Beteiligung bevorzugen",
+      "soziale Spiele mögen, deren Regeln wenig Aufmerksamkeit von der Gruppe selbst abziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Merkaufgaben grundsätzlich als anstrengend oder unfair empfinden",
+      "langfristige Planung und strategische Entwicklung erwarten",
+      "ungern bluffen oder andere Spieler direkt anzweifeln",
+      "ein weitgehend gruppenunabhängiges Spielerlebnis bevorzugen",
+      "wiederholte, bewusst einfache Abläufe schnell eintönig finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "funny",
+      "bluff_heavy",
+      "reactive",
+      "low_downtime",
+      "group_dependent",
+      "highly_variable",
+      "memory_focused",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "memory_driven_party_game",
+      "conversational_party_game",
+      "light_information_game"
+    ],
+    "primary_experience_family": "Soziales Gedächtnis- und Bluffspiel",
+    "secondary_experience_families": [
+      "Partyspiel",
+      "Informationsspiel",
+      "Psychologisches Lesespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "That's Not a Hat ist ein soziales Gedächtnis- und Bluffspiel, in dem offen gezeigte Gegenstände anschließend verdeckt nach vorgegebenen Richtungen weitergereicht werden. Bei jeder Übergabe nennt man das vermeintliche Geschenk; der Empfänger akzeptiert die Aussage oder zweifelt sie an. Der Kernreiz entsteht, wenn die zunächst triviale Zuordnung zerfällt und Spieler Erinnerungslücken mit selbstbewusstem Auftreten kaschieren. Die Interaktion ist hoch, die Züge sind kurz und fremde Übergaben bleiben relevant. Langfristige Planung spielt kaum eine Rolle; wichtiger sind Aufmerksamkeit, taktische Anpassung und das Lesen von Zögern oder Sicherheit. Zufall beeinflusst die Ausgangslage, doch die grössere Unsicherheit entsteht durch verdeckte Informationen und menschliche Fehler. Besonders passend ist es für Gruppen, die über gemeinsame Verwirrung lachen und leichtes Bluffen mögen.",
+    "preference_match_signals": [
+      "mag soziale Bluffspiele",
+      "mag Gedächtnisaufgaben",
+      "mag hohe direkte Beteiligung",
+      "mag kurze taktische Entscheidungen",
+      "mag gruppenerzeugten Humor",
+      "mag psychologisches Lesen",
+      "mag wenig Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Merkspiele",
+      "mag kein Bluffen",
+      "möchte langfristig planen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte keine direkten Anschuldigungen",
+      "sucht hohe strategische Vielfalt"
+    ],
+    "comparison_keywords": [
+      "social_bluffing",
+      "memory",
+      "hidden_information",
+      "high_interaction",
+      "humor",
+      "psychological_reading",
+      "low_downtime",
+      "tactical",
+      "group_dependent",
+      "party_game"
+    ],
+    "embedding_text": "That's Not a Hat ist ein leichtes, stark interaktives Gedächtnis- und Bluffspiel. Spieler sehen zunächst einfache Gegenstände, reichen die Karten danach verdeckt entsprechend ihrer aufgedruckten Richtung weiter und behaupten bei jeder Übergabe, welches Geschenk sie überreichen. Der Empfänger muss die Aussage akzeptieren oder anzweifeln; beim Aufdecken erhält entweder der Übergebende oder der Zweifelnde eine Strafkarte. Die zentrale Denkarbeit besteht darin, Kartenwege mental zu verfolgen, die eigene Erinnerung laufend zu aktualisieren und Unsicherheit anderer an Tonfall, Zögern oder übertriebener Sicherheit abzulesen. Langfristige Planung und Aufbau fehlen nahezu vollständig. Stattdessen dominieren taktische Reaktion, Informationsmanagement und spontane Risikoeinschätzung. Zufall prägt vor allem die Ausgangsverteilung, während die eigentliche Unvorhersehbarkeit aus verdeckten Karten, Erinnerungslücken und möglichen Falschbehauptungen entsteht. Züge sind kurz; während fremder Züge bleibt man beteiligt, weil jede Übergabe die eigene mentale Zuordnung verändern kann. Das Geschenk-Thema unterstützt den Ablauf verständlich, bleibt aber eine leichte Rahmung. Typische Emotionen sind Misstrauen, Überraschung, Erleichterung, Schadenfreude und vor allem Gelächter über selbstbewusst falsche Aussagen. Das Erlebnis hängt deutlich von einer Gruppe ab, die Bluff, sichtbare Fehler und direkte Anfechtungen spielerisch nimmt. Weniger passend ist es für Menschen, die Merkaufgaben ablehnen, strategische Entwicklung suchen oder öffentliches Bluffen unangenehm finden. Die schmale, wiederholte Aktionsstruktur kann trotz wechselnder sozialer Situationen auf Dauer repetitiv wirken."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit der Gedächtnisaufgabe und der Humor variieren stark mit individueller Merkfähigkeit und Gruppenausdruck.",
+      "Die genaue Intensität sozialer Diskussionen hängt davon ab, wie viel freie Tischkommunikation die Gruppe neben den vorgeschriebenen Behauptungen zulässt."
+    ]
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Root ringen stark asymmetrische Waldfraktionen um Kontrolle, Einfluss und Siegpunkte auf einer gemeinsamen Karte. Jede Fraktion folgt einem eigenen Aktionssystem: Eine baut eine Produktions- und Logistikstruktur auf, eine programmiert ihre Züge, eine führt einen Aufstand, und eine einzelne Figur handelt, erkundet und knüpft Beziehungen. Der Reiz liegt darin, diese unterschiedlichen Systeme zu beherrschen und zugleich politisch einzuschätzen, wen die Gruppe bremsen muss.",
+    "core_hook": "Mehrere Fraktionen spielen auf derselben Karte nach grundverschiedenen Regeln und müssen die jeweils fremden Siegmaschinen gemeinsam lesen, bedrohen und rechtzeitig bremsen.",
+    "player_mindset": "Wie entwickle ich meine eigene Fraktionsmaschine effizient weiter, ohne bedrohlich zu wirken, und welcher Gegner muss jetzt gestört werden, bevor sein Vorsprung kaum noch einzuholen ist?",
+    "one_paragraph_summary": "Root verbindet asymmetrischen Engine-Aufbau mit direktem Gebietskonflikt und einer informellen politischen Balance. Die eigene Fraktion stellt ein eigenständiges strategisches Rätsel dar, doch isolierte Optimierung reicht selten: Positionen, Produktionsketten, Karten, Beziehungen und das Siegpunkttempo aller Beteiligten müssen beobachtet werden. Würfel und Kartenziehen erzeugen taktische Unsicherheit, während die entscheidenden Wendungen meist aus Spielerangriffen, Bündnissen auf Zeit und Fehleinschätzungen der Bedrohungslage entstehen. Das Ergebnis ist konfrontativ, reaktiv und geschichtenträchtig, aber auch stark von Fraktionskenntnis und der Bereitschaft der Gruppe abhängig, Verantwortung für die Spielbalance zu übernehmen."
+  },
+  "core_experience": {
+    "what_you_do": "Man steuert eine Fraktion mit eigenem Regel- und Aktionssystem, bewegt Figuren über Lichtungen, kämpft um Herrschaft, baut oder entfernt Gebäude und Marker, verwaltet Karten und verfolgt eine fraktionsspezifische Punkteökonomie. Gleichzeitig bewertet man fortlaufend die Positionen und Siegchancen der anderen, schliesst vorübergehende Zweckbündnisse und entscheidet, wann Aufbau wichtiger ist als ein Angriff zur Eindämmung eines Gegners.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Radikal unterschiedliche Fraktionen",
+        "explanation": "Die Fraktionen unterscheiden sich nicht nur durch Sonderfähigkeiten, sondern durch Aktionsstruktur, Ökonomie, Präsenz auf der Karte und Art der Punktegewinnung. Dadurch verlangt jede eine andere Denkweise und verändert zugleich die Aufgaben aller Gegner."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Gemeinsam erzeugte Machtbalance",
+        "explanation": "Die Gruppe muss erkennen, welche Fraktion gerade ungestört beschleunigt, und ihre begrenzten Angriffe entsprechend verteilen. Wer zu früh dominant erscheint, wird zum Ziel; wer seine Stärke verschleiert, kann entscheidende Züge vorbereiten."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Konflikt als notwendige Kontrolle",
+        "explanation": "Kämpfe dienen nicht nur dem Gebietserwerb, sondern unterbrechen Produktionsketten, entfernen punkteträchtige Marker und begrenzen gegnerische Aktionsmöglichkeiten. Das Angreifen ist häufig eine strategische Pflicht, auch wenn es den eigenen Punkteplan kurzfristig verlangsamt."
+      },
+      {
+        "type": "engine_building",
+        "label": "Fraktionsspezifische Siegmaschinen",
+        "explanation": "Jede Fraktion entwickelt auf andere Weise ein wachsendes Aktions- oder Punktepotenzial. Der Aufbau ist befriedigend, bleibt aber verwundbar und muss gegen unmittelbare Bedrohungen abgewogen werden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf ein instabiles Brett",
+        "explanation": "Angriffe, Karten, Aufstände und wechselnde Herrschaft verändern Wege und Prioritäten. Langfristige Absichten sind wichtig, müssen aber regelmässig an die neue politische und räumliche Lage angepasst werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Jede Fraktion besitzt einen eigenen Spielrhythmus und eine eigene Punkteökonomie, sodass das Erlernen eines Gegners fast so wichtig ist wie das Beherrschen der eigenen Rolle.",
+      "Die gemeinsame Karte verbindet die getrennten Fraktionssysteme unmittelbar: Aufbau einer Seite verändert Bewegungswege, Herrschaft und Angriffsmöglichkeiten aller anderen.",
+      "Die Spielbalance wird nicht allein durch Regeln hergestellt, sondern wesentlich durch die Bereitschaft der Spieler, führende oder bald explodierende Fraktionen aktiv einzudämmen.",
+      "Niedliche Waldtiere und klare Illustrationen kontrastieren mit einem harten Konflikt um Infrastruktur, Aufstände, Herrschaft und opportunistische Bündnisse.",
+      "Karten sind zugleich Handlungsoptionen, Handwerksressourcen, Fraktionsfutter und politische Güter, wodurch ihr Wert stark von Rolle und Brettlage abhängt.",
+      "Viele Partien erzeugen eine nachvollziehbare politische Geschichte aus Aufstieg, Überdehnung, Vergeltung und kurzfristiger Zusammenarbeit."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 7,
+    "group_dependency": 9,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede relevante Entwicklung verändert die gemeinsame Karte oder das Siegrennen. Angriffe, blockierte Wege, zerstörte Infrastruktur, Aufstände, Kartenübergaben und die kollektive Reaktion auf einen Führenden greifen direkt in fremde Pläne ein.",
+    "tension": "Spannung entsteht aus beschleunigenden Fraktionsmaschinen, verwundbaren Positionen und der Frage, ob die Gruppe eine drohende Punkteexplosion rechtzeitig erkennt. Besonders gegen Ende kann jeder Zug einen Sieg ermöglichen oder verhindern.",
+    "confrontation": "Direkte Kämpfe und das Entfernen gegnerischer Gebäude oder Marker sind zentral. Selbst sachlich notwendige Eindämmung kann persönlich wirken, weil sie mühsam aufgebautes Potenzial zerstört und einzelne Spieler gezielt trifft.",
+    "planning_vs_reacting": "Fraktionen belohnen langfristige Aufbaupläne, doch das gemeinsame Brett bleibt instabil. Gute Spieler planen mehrere Züge voraus, halten aber Karten, Positionen oder Aktionen für Angriffe, Reparaturen und politische Kurswechsel offen.",
+    "uncertainty_and_luck": "Kartenziehen, Würfelkämpfe und gegnerische Entscheidungen verhindern vollständige Berechenbarkeit. Der Zufall kann einzelne Gefechte oder Handlungsoptionen deutlich beeinflussen, wird aber meist durch Positionierung, Angriffsauswahl, Kartenmanagement und Risikostreuung eingerahmt.",
+    "communication": "Absprachen, Warnungen und Argumente darüber, wer tatsächlich führt, sind häufig wichtig, obwohl Vereinbarungen nicht bindend sind. Die Intensität des Tischgesprächs hängt von der Gruppe ab; das Spiel bleibt regeltechnisch auch ohne ausgedehnte Verhandlungen funktionsfähig, verliert dann aber politische Tiefe.",
+    "downtime_and_parallel_play": "Fremde Züge können wegen fraktionsspezifischer Abläufe und komplexer Kampf- oder Kartenentscheidungen dauern. Vorausplanung ist nur begrenzt möglich, weil sich die Karte stark verändert; zugleich lohnt genaue Beobachtung, sodass Wartezeit oft in Lageanalyse übergeht.",
+    "humor": "Humor entsteht vor allem aus dem Kontrast zwischen niedlichen Figuren und rücksichtsloser Waldpolitik sowie aus überzogenen Drohungen, Zweckbündnissen und unerwarteten Würfelergebnissen. Er ist vorhanden, aber nicht der strukturelle Kern.",
+    "emotional_intensity": "Zerstörte Engines, überraschende Aufstände, riskante Angriffe und knapp verhinderte Siege erzeugen Triumph, Frust, Erleichterung und Rivalität. Die direkte Verantwortlichkeit anderer Spieler verstärkt diese Reaktionen.",
+    "theme": "Die Fraktionsmechanismen vermitteln unterschiedliche politische und wirtschaftliche Rollen: Besatzungsmacht, dynastische Militärführung, dezentraler Aufstand und opportunistischer Einzelakteur. Einige Details bleiben abstrahiert, doch die entstehenden Konflikte passen eng zur dargestellten Machtpolitik.",
+    "player_agency": "Strategische Ausrichtung, Zielwahl und politische Darstellung haben grossen Einfluss. Einzelne Karten oder Kampfwürfe können Pläne stören, aber Ergebnisse werden überwiegend durch Aufbau, Timing, Bedrohungsbewertung und die Reaktionen der Gruppe geprägt.",
+    "mistakes_and_recovery": "Fehler bei Positionierung, Aktionsreihenfolge oder Bedrohungsbewertung können Infrastruktur und Tempo dauerhaft kosten. Politische Gegenreaktionen gegen einen Führenden ermöglichen gelegentlich eine Rückkehr, doch ein früh geschwächter Spieler kann lange relevant bleiben, ohne selbst noch realistische Siegchancen zu besitzen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "negotiation",
+      "shared_incentives",
+      "racing",
+      "indirect_competition",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Root verbindet unmittelbare Kämpfe mit räumlichem Druck und politischer Koordination. Spieler konkurrieren um Lichtungen, Wege und Kartenfarben, zerstören gegnerische Punktequellen und müssen oft gemeinsam verhindern, dass eine Fraktion ungebremst gewinnt. Bündnisse sind situativ und nicht bindend; dieselbe Person, die gerade Hilfe erhält, kann im nächsten Zug das attraktivste Ziel sein. Die asymmetrischen Systeme machen Interaktion zudem wissensabhängig: Wer eine fremde Fraktion nicht versteht, erkennt ihre gefährlichen Vorbereitungen häufig zu spät.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "opportunism",
+      "political_positioning",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen verbinden das interne Rätsel der eigenen Fraktion mit einer gemeinsamen militärisch-politischen Lage. Man optimiert Aktionsfolgen und Karten, plant Ausbau und Bewegung, bewertet Kampfrisiken und entscheidet, ob ein eigener Punkteschub oder die Eindämmung eines Gegners dringlicher ist. Weil jede Fraktion andere Schwachstellen und Tempospitzen besitzt, ist Wissen über das gesamte System entscheidend.",
+    "interesting_dilemmas": "Besonders prägend ist der Konflikt zwischen Eigennutz und notwendiger Polizeiarbeit: Ein Angriff auf den Führenden hilft oft allen, kostet aber nur dem Angreifer Aktionen und Material. Ebenso muss man entscheiden, ob man sichtbar schnell punktet und Gegenwehr provoziert oder Stärke zurückhält, ob man verwundbare Infrastruktur schützt oder das Tempo erhöht und ob eine kurzfristige Vereinbarung den späteren Rivalen zu stark macht.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlechte Positionierung, ein falsch eingeschätzter Aufstand, ein unhaltbarer Erlass oder das Versäumnis, eine Punkte-Engine zu bremsen, kann mehrere Runden nachwirken. Die Folgen unterscheiden sich stark nach Fraktion; manche verlieren vor allem Tempo, andere geraten in einen strukturellen Zusammenbruch.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "negotiation",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die grösste Unsicherheit entsteht aus den Absichten und Kenntnissen der Mitspieler: Wer greift wen an, welche Karten oder Hinterhalte hält jemand, und wird eine informelle Absprache eingehalten? Kartenhände und Würfelkämpfe ergänzen diese soziale Unsicherheit. Der Verlauf ist daher schwer vorherzusagen, obwohl viele lokale Konsequenzen regeltechnisch klar berechenbar sind.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Politischer und militärischer Machtkampf anthropomorpher Waldfraktionen zwischen Besatzung, Dynastie, Aufstand und opportunistischem Abenteurertum.",
+    "integration_level": "integrated",
+    "description": "Die Marquise industrialisiert und sichert ein logistisches Netz, die Horst-Dynastien binden sich an einen immer anspruchsvolleren Erlass, die Waldland-Allianz verbreitet Sympathie und entfacht Aufstände, und der Vagabund bewegt sich als Einzelakteur zwischen Handel, Hilfe und Feindschaft. Diese Systeme erzeugen glaubwürdige Rollen und politische Spannungen, auch wenn Kampf und Siegpunkte bewusst abstrakt bleiben.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "social",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt Bewegungen, Kämpfe und Punktefortschritte, aktualisiert die eigene Bedrohungsanalyse und prüft, ob Wege oder geplante Aktionen noch verfügbar sind. Häufig wird diskutiert, wer wirklich gefährlich ist, wer einen Angriff übernehmen sollte und ob eine Vereinbarung glaubwürdig bleibt. Bei langsamen Zügen kann die Beteiligung dennoch absinken, besonders wenn die fremde Fraktion noch nicht verstanden wird.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "information_sharing",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "triumph",
+      "frustration",
+      "anticipation",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "relief",
+      "schadenfreude",
+      "surprise",
+      "regret",
+      "hope",
+      "cleverness",
+      "accomplishment"
+    ],
+    "description": "Root erzeugt starke Reaktionen, weil Erfolge sichtbar auf der Karte wachsen und von konkreten Gegnern wieder zerstört werden können. Ein gelungener Aufstand, ein stabilisierter Erlass oder ein überraschender Punkteschub fühlt sich clever und triumphal an; gezielte Eindämmung oder ein schlechter Kampf kann dagegen deutlich frustrieren. Politische Fehleinschätzungen werden oft ebenso erinnert wie taktische Glanzzüge."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Komik entsteht meist am Tisch: Niedliche Tiere betreiben harte Machtpolitik, Spieler rechtfertigen eigennützige Angriffe als Dienst an der Allgemeinheit, und Würfel oder Bündniswechsel produzieren ironische Wendungen. Eine ernst oder still spielende Gruppe kann Root nahezu ohne Humor erleben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "economic_pressure"
+    ],
+    "description": "Konflikt ist das zentrale Korrektiv der asymmetrischen Engines. Angriffe entfernen Krieger, Gebäude und Marker, verändern Herrschaft und können gegnerische Aktions- oder Punkteketten brechen. Daneben wirkt politischer Druck: Spieler versuchen, andere zur Eindämmung eines Führenden zu bewegen oder die eigene Bedrohlichkeit herunterzuspielen. Die Härte ist hoch, aber meist strategisch begründet statt zufälliges Take-that.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "very_high",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Jede Fraktion durchläuft ihren eigenen strukturierten Zug, wodurch sich wiedererkennbare Rhythmen entwickeln. Der Gesamtfluss bleibt jedoch wechselhaft: Kämpfe, Kartenfähigkeiten, komplexe Aktionsketten und politische Diskussionen können das Tempo bremsen. Mit Fraktionskenntnis werden Züge deutlich flüssiger, während Lernpartien häufig von Regelfragen und schwer lesbaren Folgen geprägt sind.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da Züge nacheinander stattfinden und fremde Aktionen die Lage stark verändern, lässt sich nur teilweise parallel planen. Lange Kombinationszüge oder Unsicherheit über eine Fraktion können spürbare Wartezeit erzeugen. Beobachtung bleibt strategisch wertvoll, ersetzt aber nicht für alle Spieler das Gefühl eigener Aktivität.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur von Bewegung, Kampf, Herrschaft und Karten ist überschaubar, doch jede Fraktion verändert Prioritäten und teilweise Regelanwendungen. Regelkenntnis der eigenen Rolle genügt zum Mitspielen, aber kompetente Bedrohungsbewertung verlangt Erfahrung mit allen Fraktionen und ihren möglichen Punkteschüben.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Fraktionen beginnen mit sehr unterschiedlichen Ausgangslagen und verfolgen zunächst ihren charakteristischen Aufbau. Schon früh werden Wege, Kartenfarben und verwundbare Positionen relevant, doch unerfahrene Gruppen unterschätzen häufig, welche Vorbereitungen später gefährlich werden.",
+    "midgame": "Engines beschleunigen, Fronten verschieben sich und erste gezielte Eindämmungsaktionen werden notwendig. Zweckbündnisse und Diskussionen über die tatsächliche Führung nehmen zu, während einzelne Fraktionen durch Rückschläge oder Überdehnung Tempo verlieren können.",
+    "endgame": "Mehrere Fraktionen können in Reichweite eines plötzlichen Sieges kommen, wodurch jeder Zug auf mögliche Punkteschübe geprüft wird. Das Ende kann als dramatisches Rennen mit knappem Eingriff wirken, aber auch abrupt eintreten, wenn die Gruppe eine fraktionsspezifische Siegsequenz übersieht.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Bereits die Grundfraktionen erzeugen durch ihre Kombination, Sitzreihenfolge, Kartenverteilung und gegenseitige Reaktion sehr unterschiedliche Machtlagen. Der grösste Wiederspielreiz liegt im Rollenwechsel und im wachsenden Verständnis dafür, wie die Systeme ineinandergreifen. Wiederholte Partien mit derselben Fraktion können erkennbare Eröffnungs- und Aufbaupfade zeigen, bleiben durch Gegner und Politik aber selten identisch."
+  },
+  "friction_points": [
+    {
+      "type": "balance_dependency",
+      "aspect": "Spielergetragene Machtbalance",
+      "why_it_may_bother_some_players": "Die Gruppe muss gefährliche Fraktionen selbst erkennen und bremsen. Wenn Wissen oder Bereitschaft dazu ungleich verteilt sind, kann eine Fraktion ungestört gewinnen oder ein einzelner Spieler unverhältnismässig viel Eindämmungsarbeit leisten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe und fraktionsspezifische Fehler wirken lange nach",
+      "why_it_may_bother_some_players": "Ein schlecht platzierter Aufbau, ein kollabierender Erlass oder ein übersehener Aufstand kann mehrere Runden kosten und ist nicht immer vollständig reparierbar.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezielte Zerstörung aufgebauter Positionen",
+      "why_it_may_bother_some_players": "Erfolgreiches Spiel verlangt häufig, Gebäude, Marker oder Einheiten bestimmter Gegner bewusst zu entfernen. Wer Angriffe auf die eigene Engine persönlich oder besonders frustrierend erlebt, kann die notwendige Interaktion als hart empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Ein zurückliegender Spieler kann den Sieger mitbestimmen",
+      "why_it_may_bother_some_players": "Durch Zielwahl, Nichtangriff oder Kartenhilfe können Spieler ohne realistische eigene Siegchance entscheidend beeinflussen, welche führende Fraktion gewinnt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Führende oder als gefährlich wahrgenommene Fraktionen werden kollektiv angegriffen",
+      "why_it_may_bother_some_players": "Sichtbarer Erfolg zieht oft mehrere Gegenmassnahmen an. Das ist ein Kern der Balance, kann sich für den Betroffenen aber wie Bestrafung für gutes Spiel anfühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche, politische und fraktionsspezifische Folgen",
+      "why_it_may_bother_some_players": "Die Kombination aus Aktionsoptimierung, Kampfoptionen und Bedrohungsbewertung kann lange Züge fördern, besonders wenn Spieler alle gegnerischen Siegpfade prüfen möchten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Serielle und teils komplexe Fraktionszüge",
+      "why_it_may_bother_some_players": "Fremde Züge können länger dauern, während sich die Brettlage so stark verändert, dass vollständige Vorausplanung schwierig bleibt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Erlebnis hängt stark von Erfahrung und Tischkultur ab",
+      "why_it_may_bother_some_players": "Unterschiedliche Fraktionskenntnis, zurückhaltende Kommunikation oder eine Gruppe, die notwendige Angriffe vermeidet, können die politische und strategische Balance deutlich verzerren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Asymmetrie erhöht den Lern- und Erklärungsaufwand",
+      "why_it_may_bother_some_players": "Man muss nicht nur die eigene Fraktion verstehen, sondern auch wissen, wie Gegner punkten und welche Regeln sie verändern. Dadurch können Lernpartien unübersichtlich und ungleich wirken.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Kampfwürfel und Karten können kritische Situationen kippen",
+      "why_it_may_bother_some_players": "Obwohl Risiken steuerbar sind, können einzelne Würfelergebnisse oder passende Karten einen wichtigen Angriff, eine Verteidigung oder einen Punkteschub deutlich verändern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "stark asymmetrische Rollen mit jeweils eigener Denkweise erkunden möchten",
+      "direkte Angriffe und die Zerstörung gegnerischer Infrastruktur als legitimen strategischen Kern mögen",
+      "gerne alle Mitspieler beobachten und fraktionsspezifische Siegschübe früh erkennen",
+      "langfristigen Engine-Aufbau mit häufigen taktischen Kurswechseln verbinden möchten",
+      "Freude an informellen Bündnissen, Überzeugungsarbeit und politischer Bedrohungsdarstellung haben",
+      "Spiele mögen, in denen aus Mechanismen Geschichten über Aufstieg, Vergeltung und Zweckbündnisse entstehen",
+      "bereit sind, durch wiederholte Partien auch die Systeme der gegnerischen Fraktionen zu lernen",
+      "mit Würfelrisiken leben können, solange strategische Entscheidungen den grösseren Einfluss behalten"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine persönliche Engine optimieren möchten",
+      "gezielte Angriffe auf den eigenen Aufbau oder kollektives Eindämmen als unfair empfinden",
+      "von der ersten Partie an vollständig transparente Siegchancen und ausgeglichene Fraktionskenntnis erwarten",
+      "keine Verantwortung dafür übernehmen möchten, einen führenden Gegner aktiv zu bremsen",
+      "Kingmaking und informelle Tischpolitik grundsätzlich vermeiden möchten",
+      "während fremder Züge möglichst wenig warten oder komplexe gegnerische Abläufe nicht verfolgen möchten",
+      "starke Asymmetrie und fraktionsspezifische Regelausnahmen anstrengend finden",
+      "ein konfliktarmes oder weitgehend berechenbares Strategiespiel suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "political",
+      "thematic",
+      "story_generating",
+      "group_dependent",
+      "high_agency",
+      "highly_variable",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "political_area_control",
+      "high_interaction_engine_builder",
+      "negotiation_driven_conflict",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Asymmetrischer politischer Gebietskonflikt",
+    "secondary_experience_families": [
+      "Interaktiver Engine-Aufbau",
+      "Taktisches Kriegsspiel",
+      "Politisches Verhandlungsspiel",
+      "Emergentes Erzählspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Root ist ein stark asymmetrisches Konfliktspiel, in dem jede Waldfraktion nach einem eigenen Aktions- und Punktesystem funktioniert. Spieler bauen Infrastruktur oder Einfluss auf, bewegen Einheiten, kämpfen um Lichtungen, verwalten Karten und versuchen, ihre fraktionsspezifische Siegmaschine zu beschleunigen. Der Kernreiz liegt im Zusammenspiel dieser Systeme: Man muss nicht nur die eigene Rolle optimieren, sondern alle gegnerischen Punkteschübe verstehen und politisch aushandeln, wer eine drohende Führung bremst. Die Interaktion ist sehr hoch und häufig destruktiv; Zweckbündnisse, Bedrohungsdarstellung und Bash-the-Leader gehören zur Balance. Karten und Kampfwürfel schaffen Unsicherheit, doch Planung, Timing und Gegnerkenntnis dominieren. Root passt zu Spielern, die asymmetrisches Lernen, direkte Konfrontation, taktische Anpassung und emergente Geschichten mögen, verlangt aber eine Gruppe, die harte Angriffe und gemeinsame Verantwortung für die Machtbalance akzeptiert.",
+    "preference_match_signals": [
+      "mag starke Asymmetrie",
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag politischen Gebietskonflikt",
+      "mag fraktionsspezifischen Engine-Aufbau",
+      "mag informelle Bündnisse und Tischgespräche",
+      "mag emergente Geschichten",
+      "mag hohe Wiederspielvariabilität"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keine Zerstörung des eigenen Aufbaus",
+      "mag kein Bash-the-Leader",
+      "mag kein Kingmaking",
+      "möchte geringe Gruppenabhängigkeit",
+      "möchte wenig Downtime",
+      "mag keine fraktionsspezifischen Regeln",
+      "möchte hohe Vorhersehbarkeit"
+    ],
+    "comparison_keywords": [
+      "asymmetry",
+      "area_control",
+      "direct_conflict",
+      "political",
+      "high_interaction",
+      "engine_building",
+      "tactical",
+      "reactive",
+      "negotiation",
+      "bash_the_leader",
+      "kingmaking",
+      "emergent_narrative",
+      "group_dependent",
+      "dice_combat",
+      "hand_management"
+    ],
+    "embedding_text": "Root ist ein stark asymmetrisches, politisches Konfliktspiel auf einer gemeinsamen Waldkarte. Jede Fraktion besitzt ein eigenes Aktionssystem, eine eigene Ökonomie und einen eigenen Weg, Siegpunkte zu erzeugen: Aufbau und Logistik, programmierte Militäraktionen, dezentraler Aufstand oder opportunistisches Handeln als Einzelakteur verlangen jeweils andere Prioritäten. Spieler bewegen Einheiten, kämpfen um Herrschaft, errichten oder zerstören Infrastruktur, verwalten multifunktionale Karten und entscheiden fortlaufend zwischen eigenem Wachstum und der notwendigen Eindämmung eines Gegners. Die Interaktion ist sehr hoch, direkt und oft destruktiv. Informelle Bündnisse, Überzeugungsarbeit und Diskussionen darüber, wer tatsächlich führt, tragen wesentlich zur Balance bei. Langfristiger Engine-Aufbau trifft auf starke taktische Anpassung, weil Angriffe, Aufstände und wechselnde Wege Pläne verändern. Kartenziehen, verdeckte Hände und Kampfwürfel erzeugen Unsicherheit und dramatische Wendungen, ohne Entscheidungen zu verdrängen. Das Thema ist eng mit den Fraktionsmechanismen verbunden und erzeugt Geschichten über Besatzung, Rebellion, Überdehnung, Vergeltung und Zweckbündnisse. Typische Emotionen sind Spannung, Triumph, Frust, Rivalität und Erleichterung. Reibung entsteht durch harte Fehlerfolgen, Bash-the-Leader, Kingmaking, Wissensunterschiede, serielle komplexe Züge und die gruppengetragene Machtbalance. Root passt zu Spielern, die asymmetrische Systeme lernen, Gegner genau beobachten, direkte Angriffe akzeptieren und politische, reaktive Strategiespiele mögen; für konfliktaverse oder solitär optimierende Gruppen ist es weniger geeignet."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Kommunikationsintensität, Humor und wahrgenommene Downtime variieren stark mit Tischkultur und Fraktionskenntnis.",
+      "Comeback- und Kingmaking-Potenzial unterscheiden sich je nach Fraktionskombination, Spielstand und Erfahrung der Gruppe.",
+      "Die wahrgenommene Balance kann in Lernpartien deutlich stärker schwanken als in erfahrenen Gruppen."
+    ]
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Spirit Island",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Als mächtige Naturgeister verteidigt man eine Insel gemeinsam gegen expandierende Kolonialmächte. Man wählt gleichzeitig Kräfte, plant deren Reichweite und Geschwindigkeit und versucht, Erkundung, Bau und Verwüstung durch Verschieben, Zerstören oder Einschüchtern der Eindringlinge zu unterbrechen. Der Reiz liegt in der verzahnten Kooperation, den stark unterschiedlichen Geistern und dem befriedigenden Wandel von anfänglicher Überforderung zu kontrollierter Gegenoffensive.",
+    "core_hook": "Die Gegner handeln nach einem vorhersehbaren Eskalationszyklus, doch jeder Geist greift mit radikal anderen Fähigkeiten in dieses System ein und muss seine Kräfte präzise mit denen der anderen verzahnen.",
+    "player_mindset": "Welche drohenden Probleme müssen wir jetzt verhindern, welche können wir hinnehmen, und wie kombiniere ich Reichweite, Elemente, Geschwindigkeit und die Fähigkeiten der anderen zu einer wirksamen Antwort?",
+    "one_paragraph_summary": "Spirit Island ist ein anspruchsvolles kooperatives Krisenmanagementspiel mit asymmetrischen Rollen, Handmanagement und räumlicher Planung. Die Eindringlinge folgen weitgehend transparenten Abläufen, erzeugen aber mehrere gleichzeitig eskalierende Brandherde. Dadurch geht es weniger um überraschende Gegnerzüge als um Priorisierung, effiziente Kraftkombinationen und die Frage, ob man unmittelbare Schäden begrenzt oder langfristig Präsenz, Energie und stärkere Fähigkeiten aufbaut. Kommunikation ist wichtig, doch die individuellen Entscheidungsräume bleiben so komplex, dass vollständige zentrale Steuerung erschwert wird. Zufall verändert die konkrete Lage, während gute Planung und Kooperation meist den Ausschlag geben."
+  },
+  "core_experience": {
+    "what_you_do": "Jede Runde entwickelt man den eigenen Geist weiter, gewinnt Energie oder neue Kraftkarten und wählt gleichzeitig Karten für die Runde aus. Anschließend werden schnelle Kräfte ausgeführt, die Eindringlinge erkunden, bauen und verwüsten nach ihrem automatisierten Ablauf, und langsame Kräfte lösen aus. Dabei verschiebt oder zerstört man Einheiten, schützt Landstriche, unterstützt die einheimischen Dahan, erzeugt Furcht und versucht, Kaskaden von Verseuchung zu vermeiden. Der gemeinsame Erfolg hängt davon ab, lokale Probleme aufzuteilen und Kräfte über mehrere Gebiete und Zeitfenster hinweg zu kombinieren.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Verzahnte Zusammenarbeit",
+        "explanation": "Geister ergänzen sich durch Reichweite, Kontrolle, Schaden, Verteidigung und Unterstützung. Viele Probleme lassen sich erst effizient lösen, wenn mehrere Spieler ihre Beiträge und Zeitfenster abstimmen."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Dynamisches Krisenpuzzle",
+        "explanation": "Die nächsten Aktionen der Eindringlinge sind größtenteils sichtbar. Die Herausforderung besteht darin, aus vielen drohenden Schäden diejenigen zu identifizieren, die sich mit den verfügbaren Mitteln am wirkungsvollsten verhindern oder umlenken lassen."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Stark unterschiedliche Geister",
+        "explanation": "Jeder Geist besitzt eigene Wachstumsrhythmen, Kraftprofile und Problemlösungsweisen. Dadurch verändert die Wahl und Kombination der Geister nicht nur Fähigkeiten, sondern auch Denkweise und Aufgabenverteilung."
+      },
+      {
+        "type": "combo_building",
+        "label": "Element- und Kraftkombinationen",
+        "explanation": "Ausgespielte Karten liefern Elemente für angeborene Fähigkeiten. Befriedigende Züge entstehen, wenn Kartenwirkungen, Elemente, Reichweiten und Beiträge mehrerer Geister ineinandergreifen."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Aufbau unter Zeitdruck",
+        "explanation": "Man muss den Geist langfristig stärker machen, obwohl die Insel bereits akut bedroht ist. Wachstum, Kartenökonomie und kurzfristige Gefahren konkurrieren ständig um Aufmerksamkeit."
+      }
+    ],
+    "distinctive_traits": [
+      "Die automatisierten Gegner sind berechenbar genug für gezielte Planung, erzeugen durch wechselnde Landtypen und eskalierende Ausbreitung aber ein ständig neues räumliches Problem.",
+      "Langsame Kräfte werden gewählt, bevor ihre exakten Ziele nach den Gegneraktionen feststehen; dadurch plant man Wirkungsabsichten statt vollständig determinierter Züge.",
+      "Der Sieg wird zunehmend über erzeugte Furcht erleichtert: Mit steigendem Terrorniveau müssen weniger Arten von Eindringlingen vollständig beseitigt werden.",
+      "Die Geister unterscheiden sich nicht nur in Stärke oder Spezialeffekten, sondern in Tempo, Reichweite, Komplexität und grundsätzlicher Beziehung zum Spielbrett.",
+      "Das kolonialismuskritische Thema wird mechanisch durch Ausbreitung, Landzerstörung, Widerstand und die Zusammenarbeit mit den Dahan getragen.",
+      "Die Partie kippt häufig von defensiver Schadensbegrenzung zu einer mächtigen Gegenoffensive, sobald die Geister ihre Präsenz und Kartenmöglichkeiten ausgebaut haben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 6,
+    "downtime": 3,
+    "parallel_play": 8,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 9,
+    "narrative_emergence": 7,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler greifen nicht gegeneinander an, beeinflussen sich aber stark durch gemeinsame Gefahren, Unterstützungsfähigkeiten, räumliche Zuständigkeiten und Kraftkombinationen. Solitäres Optimieren ist möglich, bleibt jedoch meist deutlich schwächer als abgestimmtes Handeln.",
+    "tension": "Mehrere Gebiete drohen gleichzeitig zu eskalieren, während Energie, Karten und Reichweite begrenzt sind. Besonders Verwüstungen, Verseuchungskaskaden und die knappe Zeit bis zur nächsten Ausbreitung erzeugen konstanten Druck.",
+    "confrontation": "Der Konflikt richtet sich vollständig gegen das Spielsystem. Zwischen den Spielern gibt es keine regelbasierte Gegnerschaft, höchstens Diskussionen über Prioritäten und Ressourcenzuteilung.",
+    "planning_vs_reacting": "Die sichtbare Reihenfolge von Verwüstung, Bau und Erkundung ermöglicht mehrstufige Planung. Neue Erkundungskarten, Kraftkarten und Ereignisse beziehungsweise Furchteffekte verlangen dennoch regelmäßige Anpassung; langsame Kräfte belohnen bewusstes Vorausdenken unter verbleibender Unsicherheit.",
+    "uncertainty_and_luck": "Zufällige Kraftangebote, Erkundungskarten und Furchtkarten verändern Optionen und Bedrohungen. Im Grundspiel bleibt der Kernablauf jedoch transparent, sodass Zufall eher Anpassung erzwingt als Entscheidungen ersetzt.",
+    "communication": "Spieler besprechen Gefahren, Zuständigkeiten, Unterstützungsreichweiten und mögliche Kombinationen. Da jeder Geist einen umfangreichen eigenen Entscheidungsraum besitzt, ist Kommunikation zentral, ohne dass jede Einzelentscheidung gemeinsam getroffen werden muss.",
+    "downtime_and_parallel_play": "Wachstum und Kartenauswahl erfolgen weitgehend gleichzeitig, und die gemeinsame Planungsphase hält alle beteiligt. Wartezeit entsteht vor allem, wenn einzelne Spieler komplexe Kombinationen lange durchrechnen oder jede lokale Entscheidung gruppenweit abstimmen.",
+    "humor": "Das Spiel ist überwiegend ernst und konzentriert. Gelegentliche komische Momente entstehen aus übermächtigen Kombinationen oder ungewöhnlichen Furchteffekten, sind aber kein tragender Bestandteil.",
+    "emotional_intensity": "Drohende Kaskaden, knappe Rettungen und plötzlich wirksame Kombos erzeugen Druck, Erleichterung und Triumph. Die Intensität ist eher analytisch-dramatisch als sozial laut.",
+    "theme": "Ausbreitung, Bebauung und Verwüstung der Eindringlinge, die Reaktion der Dahan sowie die sehr unterschiedlichen Naturkräfte der Geister sind eng mit den Regeln verbunden. Die Mechanismen vermitteln glaubhaft, wie zunächst langsame Naturmächte erwachen und die Besetzung zurückdrängen.",
+    "player_agency": "Trotz zufälliger Angebote und Gegnerkarten bestimmen Priorisierung, Kartenwahl, Positionierung und Kooperation den Verlauf stark. Niederlagen lassen sich häufig auf konkrete Planungs- oder Abstimmungsfehler zurückführen.",
+    "mistakes_and_recovery": "Übersehene Reichweiten, schlecht getimte Karten oder unnötige Verseuchung können mehrere Runden nachwirken. Einzelne Schäden sind oft verkraftbar, doch Kaskaden und verlorene Präsenz können die Handlungsmöglichkeiten dauerhaft einschränken; eine entwickelte Geistergruppe kann manche Rückstände später kompensieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion entsteht durch ein vollständig gemeinsames Ziel und ein geteiltes räumliches Krisensystem. Spieler teilen Gebiete informell auf, verschieben Eindringlinge in Reichweite anderer Geister, verteilen Energie oder Elemente und kombinieren Verteidigung, Kontrolle und Schaden. Weil viele Kräfte lokal gebunden sind, muss ständig geklärt werden, wer welches Problem übernehmen kann. Die Komplexität der individuellen Geister verhindert jedoch nicht automatisch paralleles Nebeneinanderspielen; erfahrene Gruppen koordinieren meist gezielt an den entscheidenden Schnittstellen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "prioritization",
+      "cooperation",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden langfristige Geisterentwicklung mit akuter Gefahrenabwehr. Man wählt Wachstumsoptionen, verwaltet Energie und Kartenrückgewinnung, stellt Elementkombinationen her und prüft Reichweite, Geschwindigkeit sowie räumliche Folgewirkungen. Da nicht jedes bedrohte Gebiet gerettet werden kann, ist Priorisierung wichtiger als vollständige Schadensvermeidung.",
+    "interesting_dilemmas": "Soll man eine drohende Verwüstung teuer verhindern oder den Schaden akzeptieren, um Wachstum und eine stärkere Folgerunde zu ermöglichen? Ist es effizienter, vorhandene Gebäude zu zerstören, neue Erkundung zu verhindern, Einheiten in ein anderes Gebiet zu verschieben oder Furcht für ein leichteres Siegziel zu erzeugen? Häufig konkurriert eine lokal perfekte Aktion mit einer weniger spektakulären Unterstützung, die dem Team insgesamt mehr bringt.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler können durch Bauketten, Verseuchungskaskaden oder ungünstige Kartenzyklen über mehrere Runden fortwirken. Viele Fehlentscheidungen sind reparierbar, kosten aber Tempo; besonders frühe Wachstums- und Präsenzentscheidungen können die späteren Möglichkeiten eines Geistes deutlich prägen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "random_events"
+    ],
+    "description": "Die Reihenfolge der erkundeten Landtypen, gezogene Kraftkarten und verdeckte Furchteffekte sorgen dafür, dass die genaue Entwicklung nicht vollständig berechenbar ist. Im Basisspiel kommen Verseuchungskarten als weitere variable Folge hinzu; Ereigniskarten gehören erst zu Erweiterungsmodulen. Die unmittelbar bevorstehenden Gegneraktionen sind dagegen offen sichtbar.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Naturgeister und die einheimischen Dahan verteidigen eine lebendige Insel gegen koloniale Ausbreitung und ökologische Zerstörung.",
+    "integration_level": "integrated",
+    "description": "Die Eindringlinge erkunden, errichten Siedlungen und Städte und verwüsten anschließend Land und Bevölkerung. Geister wachsen von lokaler Präsenz zu weitreichenden Naturmächten, wobei ihre individuellen Regeln konkrete Identitäten ausdrücken: Ein Fluss verschiebt und überflutet, ein Blitz beschleunigt Kräfte, ein Ozean zieht Eindringlinge zur Küste. Furcht ist nicht nur Atmosphäre, sondern verändert schrittweise die Siegbedingungen. Einzelne Abstraktionen bleiben, doch das Thema erklärt einen großen Teil der Entscheidungen und des Spannungsbogens.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "collaborative",
+      "puzzle_like",
+      "immersive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge treten in den Hintergrund. Während der gemeinsamen Geisterphase planen alle gleichzeitig, vergleichen Reichweiten und Elemente und melden, welche Gebiete sie abdecken können. Bei der Abwicklung beobachten die Spieler, wie kombinierte Effekte die Insel verändern, und passen Ziele langsamer Kräfte an die neue Lage an.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "satisfaction",
+      "cleverness",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "relief",
+      "triumph",
+      "frustration",
+      "hope",
+      "surprise"
+    ],
+    "description": "Die Partie erzeugt zunächst häufig das Gefühl, zu viele Brände mit zu wenigen Mitteln löschen zu müssen. Gelungene Kombinationen und das allmähliche Erstarken der Geister bringen starke Befriedigung, während übersehene Kaskaden oder knapp fehlende Reichweite frustrieren können. Der emotionale Höhepunkt liegt oft im Moment, in dem die Insel von defensiver Stabilisierung zu einer entschlossenen Gegenoffensive kippt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht allenfalls beiläufig, etwa wenn ein Furchteffekt die Eindringlinge auf unerwartet absurde Weise vertreibt oder eine überdimensionierte Naturgewalt ein kleines Problem beseitigt. Die Grundstimmung bleibt ernst.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern besteht kein regelmechanischer Konflikt. Der intensive Kampf gegen die Eindringlinge ist kooperativ und kann Zerstörung sowie räumliche Kontrolle enthalten, zählt hier aber nicht als zwischenmenschliche Konfrontation.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen offener, oft längerer gemeinsamer Planung und einer strukturierten Abwicklung der Kräfte und Eindringlingsaktionen. Sobald Entscheidungen getroffen sind, laufen viele Effekte zügig und befriedigend ineinander; bei komplexen Geistern oder schwierigen Lagen kann die Planung jedoch ins kleinteilige Durchrechnen geraten.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Durch simultane Kartenauswahl und gemeinsame Diskussion bleibt die formale Wartezeit gering. Wahrgenommene Downtime entsteht, wenn ein Spieler seinen komplexen Geist isoliert optimiert oder die Gruppe jede Möglichkeit vollständig ausrechnet. Langsame Kräfte halten die Beteiligung nach den Gegneraktionen aufrecht.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Der grundlegende Rundenablauf ist klar strukturiert, doch Meisterschaft verlangt ein tiefes Verständnis von Timing, Reichweite, Elementschwellen, Gegnerprioritäten und den Wachstumsrhythmen verschiedener Geister. Die Schwierigkeit liegt stärker in der Entscheidungstiefe als in ständig neuen Regelarten.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Geister beginnen räumlich und energetisch eingeschränkt, während die Eindringlinge bereits expandieren. Frühe Runden verlangen sorgfältige Schadensbegrenzung und Entscheidungen darüber, wie viel unmittelbare Sicherheit zugunsten von Wachstum geopfert werden kann.",
+    "midgame": "Neue Präsenz, stärkere Karten und angeborene Fähigkeiten erweitern den Handlungsspielraum, zugleich verdichten sich Gebäude und Bedrohungen. Die Gruppe beginnt, nicht nur Verwüstungen zu verhindern, sondern Bau- und Erkundungsketten vorausschauend zu brechen.",
+    "endgame": "Mit wachsendem Terrorniveau werden die Siegbedingungen leichter, und entwickelte Geister können spektakuläre Kombinationen auslösen. Das Ende kann als klare Gegenoffensive kulminieren, aber auch überraschend durch einen Furchteffekt oder eine einzelne gezielte Beseitigung eintreten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Geister und ihre Kombinationen verändern Aufgabenverteilung, Tempo und Lösungswege erheblich. Variable Inselaufbauten, Kraftkarten, Furchteffekte, Szenarien und Nationen als Gegner erzeugen zusätzliche Abwechslung und skalierbare Herausforderungen. Selbst bei gleichem Aufbau führen wechselnde Erkundungsfolgen und Kartenangebote zu anderen Prioritäten. Die strategische Vielfalt entsteht vor allem aus der asymmetrischen Systemverzahnung, nicht nur aus wechselndem Inhalt."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr großer kombinatorischer Entscheidungsraum",
+      "why_it_may_bother_some_players": "Reichweite, Geschwindigkeit, Elemente, Gegnerfolgen und Beiträge mehrerer Geister können zu langen Planungsphasen führen, besonders wenn die Gruppe perfekte Züge sucht.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Mögliche zentrale Steuerung durch erfahrene Spieler",
+      "why_it_may_bother_some_players": "Ein sehr erfahrener Spieler kann Prioritäten oder konkrete Züge vorgeben. Die hohe individuelle Komplexität begrenzt dies zwar, verhindert es aber nicht in Gruppen mit starkem Kompetenzgefälle.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler können räumlich eskalieren",
+      "why_it_may_bother_some_players": "Eine übersehene Baufolge oder Verseuchung kann weitere Gebiete gefährden und spätere Handlungsmöglichkeiten einschränken, sodass kleine Planungsfehler unverhältnismäßig folgenreich wirken können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Mehrstufige Gegner- und Effektabwicklung",
+      "why_it_may_bother_some_players": "Schaden, Verteidigung, Dahan-Gegenangriffe, Furcht, Kaskaden und mehrere Kraftwirkungen müssen in korrekter Reihenfolge abgewickelt werden. Das kann den Spielfluss bei ungeübten Gruppen bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Anfangs eingeschränkte Geister",
+      "why_it_may_bother_some_players": "Die ersten Runden bieten oft weniger spektakuläre Möglichkeiten und fühlen sich stärker nach Schadensbegrenzung als nach mächtiger Naturgewalt an.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Sieg kann nach einer Terrorstufenänderung plötzlich eintreten",
+      "why_it_may_bother_some_players": "Eine Furchtkarte oder das Entfernen eines letzten relevanten Gebäudes kann die Partie beenden, bevor ein geplanter großer Zug vollständig zur Geltung kommt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "komplexe kooperative Probleme gerne gemeinsam analysieren",
+      "asymmetrische Rollen mit deutlich unterschiedlichen Denkweisen mögen",
+      "langfristigen Aufbau mit akuter taktischer Krisenbewältigung verbinden möchten",
+      "Freude an räumlicher Planung, Kartenkombinationen und präzisem Timing haben",
+      "hohe Kontrolle schätzen, aber auf wechselnde Kartenlagen reagieren möchten",
+      "thematisch eng verzahnte Systeme und emergente Geschichten mögen",
+      "gerne gleichzeitig planen und nur an wichtigen Schnittstellen ausführlich koordinieren"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Entscheidungen ohne umfangreiches Durchrechnen bevorzugen",
+      "kooperative Spiele mit offenen Informationen wegen möglicher zentraler Steuerung meiden",
+      "eine lockere, humorvolle oder stark soziale Gesprächsatmosphäre suchen",
+      "Fehler ohne längerfristige Folgen korrigieren können möchten",
+      "komplexe Effektabfolgen und Zustandsverwaltung als störend empfinden",
+      "direkten Wettbewerb zwischen Spielern als wesentlichen Spannungsfaktor benötigen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "strategic",
+      "tactical",
+      "puzzle_like",
+      "thematic",
+      "high_agency",
+      "highly_variable",
+      "reactive",
+      "methodical",
+      "story_generating",
+      "low_downtime",
+      "combo_driven"
+    ],
+    "similar_experience_tags": [
+      "cooperative_crisis_puzzle",
+      "asymmetric_cooperation",
+      "thematic_systemic_defense",
+      "spatial_hand_management",
+      "combo_driven_cooperative"
+    ],
+    "primary_experience_family": "Komplexes kooperatives Krisenmanagement",
+    "secondary_experience_families": [
+      "Asymmetrisches Handmanagement",
+      "Räumliches Verteidigungspuzzle",
+      "Thematisches Engine- und Combo-Building"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Spirit Island ist ein komplexes kooperatives Verteidigungs- und Krisenmanagementspiel. Als stark asymmetrische Naturgeister entwickelt man Präsenz, Energie und Kartenhand, während automatisierte Eindringlinge erkunden, bauen und Land verwüsten. Die nächsten Gefahren sind größtenteils sichtbar; der Kernreiz liegt daher in Priorisierung, räumlicher Planung, Elementkombinationen und der Abstimmung schneller und langsamer Kräfte. Interaktion entsteht durch gemeinsame Bedrohungen, Unterstützung und ineinandergreifende Fähigkeiten, nicht durch Konkurrenz. Zufällige Kartenangebote und Erkundungsfolgen erzwingen Anpassung, doch Entscheidungen bestimmen den Verlauf deutlich stärker als Glück. Die Atmosphäre ist konzentriert, angespannt und thematisch dicht, mit einem befriedigenden Übergang von anfänglicher Überforderung zu mächtiger Gegenoffensive. Besonders passend ist es für Spieler, die anspruchsvolle kooperative Puzzles, asymmetrische Rollen und langfristigen Aufbau unter taktischem Druck mögen; Perfektionismus kann die Planung stark verlängern.",
+    "preference_match_signals": [
+      "mag komplexe Kooperation",
+      "mag asymmetrische Rollen",
+      "mag hohe Spielerautonomie",
+      "mag räumliche Planung",
+      "mag Karten- und Elementkombinationen",
+      "mag taktische Anpassung bei langfristigem Aufbau",
+      "mag stark integrierte Themen",
+      "mag dynamische Krisenpuzzles"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine langen Planungsphasen",
+      "mag keine komplexen Effektketten",
+      "möchte direkten Wettbewerb",
+      "mag keine offenen kooperativen Diskussionen",
+      "möchte Fehler leicht korrigieren können",
+      "sucht ein lockeres oder humorzentriertes Spiel"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "asymmetric",
+      "crisis_management",
+      "spatial_planning",
+      "hand_management",
+      "combo_building",
+      "high_agency",
+      "thematic",
+      "low_luck",
+      "high_complexity",
+      "simultaneous_planning",
+      "variable_powers",
+      "escalating_pressure"
+    ],
+    "embedding_text": "Spirit Island ist ein anspruchsvolles kooperatives Krisenmanagementspiel, in dem asymmetrische Naturgeister eine Insel gegen expandierende Kolonialmächte verteidigen. Die Spieler entwickeln ihre Präsenz, gewinnen Energie und Kraftkarten und wählen gleichzeitig Fähigkeiten aus. Dabei müssen sie Reichweite, Geschwindigkeit und Elemente kombinieren, um angeborene Kräfte auszulösen. Die Eindringlinge folgen einem weitgehend transparenten Zyklus aus Erkunden, Bauen und Verwüsten. Spannung entsteht durch mehrere gleichzeitig eskalierende Gebiete, begrenzte Ressourcen und die Gefahr von Verseuchungskaskaden. Gute Entscheidungen priorisieren nicht nur unmittelbare Schadensvermeidung, sondern unterbrechen zukünftige Bauketten, erzeugen Furcht und schaffen Raum für langfristiges Wachstum. Kooperation ist stark verzahnt: Geister verschieben Gegner in die Reichweite anderer, verteilen Unterstützung und kombinieren Verteidigung, Kontrolle und Schaden. Trotzdem besitzt jeder Geist einen komplexen eigenen Entscheidungsraum, sodass parallele Planung möglich bleibt. Zufällige Erkundungsfolgen, Kraftangebote und Furchteffekte erzwingen Anpassung, während die hohe Transparenz ein starkes Kontrollgefühl erhält. Das Thema ist eng integriert; Ausbreitung, Landzerstörung, Widerstand der Dahan und das Erwachen mächtiger Naturkräfte werden mechanisch spürbar. Typische Emotionen sind Druck, cleveres Problemlösen, Erleichterung und Triumph beim Übergang von defensiver Stabilisierung zur Gegenoffensive. Reibung entsteht durch Analyseparalyse, Effektverwaltung, folgenreiche Fehler und mögliche dominante Führung. Es passt besonders zu Spielern, die komplexe Kooperation, asymmetrische Rollen, räumliche Planung und Kartenkombinationen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und das Risiko dominanter Führung variieren stark mit Gruppengröße, Erfahrung und Kommunikationsstil.",
+      "Die Bewertung bezieht sich auf das Grundspiel; Ereigniskarten und weitere Systeme aus Erweiterungen sind nicht als regulärer Bestandteil eingerechnet."
+    ]
+  }
+}

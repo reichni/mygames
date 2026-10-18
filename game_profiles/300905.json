@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Top Ten",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Top Ten ist ein kooperatives Kommunikationsspiel, in dem alle auf eine gemeinsame Frage oder Aufgabe mit Antworten reagieren, deren Intensität durch geheime Zahlen vorgegeben wird. Eine Person muss die Beiträge anschließend von niedrig nach hoch ordnen, ohne die Zahlen zu kennen. Der Reiz liegt weniger im Erraten exakter Werte als in kreativen Abstufungen, gegenseitigem Einschätzen und den Missverständnissen, die dabei entstehen.",
+    "core_hook": "Geheime Intensitätswerte verwandeln eine einfache Frage in die gemeinsame Herausforderung, kreative Antworten so abzustufen, dass eine Person ihre Reihenfolge rekonstruieren kann.",
+    "player_mindset": "Wie formuliere oder spiele ich meinen geheimen Intensitätsgrad deutlich genug aus, ohne ihn direkt zu verraten, und wie ordne ich die sehr unterschiedlichen Maßstäbe der anderen ein?",
+    "one_paragraph_summary": "Top Ten verbindet kreative Improvisation mit leichter kooperativer Deduktion. Auf eine vorgegebene Skala reagieren alle mit verbalen, mimischen oder gespielten Beiträgen, die zu ihren geheimen Zahlen passen sollen; anschließend versucht der Kapitän, diese Beiträge korrekt zu sortieren. Die Aufgabe ist bewusst unscharf, weil Menschen Begriffe wie peinlich, gefährlich oder begeistert unterschiedlich kalibrieren. Dadurch entstehen Gesprächsstoff, absurde Einfälle und freundliche Fehlinterpretationen. Strategische Tiefe ist kaum das Ziel: Entscheidend sind Spontaneität, Ausdrucksfähigkeit, soziale Einschätzung und eine Gruppe, die sich auf kreative Aufgaben einlässt."
+  },
+  "core_experience": {
+    "what_you_do": "Alle erhalten geheime Zahlenwerte und beantworten dieselbe Frage oder spielen dieselbe Situation entsprechend der jeweiligen Intensität aus. Der Kapitän hört oder betrachtet sämtliche Beiträge, fragt bei Bedarf nach und bringt die Beteiligten in eine vermutete Reihenfolge von der niedrigsten bis zur höchsten Zahl. Fehler belasten den gemeinsamen Vorrat, sodass die Gruppe zusammen versucht, mehrere Aufgaben zu bewältigen.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Kreative Abstufungen erfinden",
+        "explanation": "Man sucht eine originelle Antwort, die nicht nur zur Aufgabe, sondern möglichst genau zu einem geheimen Platz auf einer Intensitätsskala passt."
+      },
+      {
+        "type": "deduction",
+        "label": "Subjektive Maßstäbe sortieren",
+        "explanation": "Der Kapitän muss aus Wortwahl, Darstellung und Gruppengefühl ableiten, welche Beiträge relativ stärker oder schwächer gemeint waren."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Missverständnisse erleben",
+        "explanation": "Unterschiedliche Vorstellungen davon, was etwa eine Drei oder eine Neun bedeutet, erzeugen Diskussionen, Überraschungen und einen großen Teil der Komik."
+      },
+      {
+        "type": "cooperation",
+        "label": "Als Gruppe eine Skala lesbar machen",
+        "explanation": "Alle verfolgen dasselbe Ziel, müssen aber individuell genug differenzieren, damit die gesamte Reihenfolge erkennbar wird."
+      }
+    ],
+    "distinctive_traits": [
+      "Die geheimen Zahlen geben kreative Leitplanken, ohne konkrete Antworten vorzuschreiben.",
+      "Die zentrale Deduktion betrifft keine objektiven Fakten, sondern die subjektive Intensität sehr verschiedener Beiträge.",
+      "Fast alle sind in jeder Aufgabe aktiv, weil sämtliche Antworten Teil desselben Sortierproblems sind.",
+      "Fehler sind zugleich spielerischer Rückschlag und häufig die Pointe der Runde.",
+      "Die Aufgaben wechseln zwischen verbalen Antworten, Geräuschen, Mimik und kleinen Darstellungen, wodurch unterschiedliche Ausdrucksformen gefragt sind."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 1,
+    "planning": 1,
+    "tactical_adaptation": 5,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 9,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Antwort erhält ihre Bedeutung erst im Vergleich mit den Beiträgen der anderen. Der Kapitän muss die Gruppe lesen, während alle übrigen Personen gemeinsam eine möglichst unterscheidbare Skala erzeugen.",
+    "tension": "Leichter Druck entsteht beim Aufdecken der Reihenfolge und besonders bei eng beieinanderliegenden Antworten. Die Spannung bleibt meist spielerisch und wird häufig sofort durch Gelächter aufgelöst.",
+    "confrontation": "Das Spiel ist kooperativ und enthält keine Angriffe. Allenfalls entstehen scherzhafte Debatten darüber, wessen Antwort irreführend war oder welcher Maßstab ungewöhnlich ausfiel.",
+    "planning_vs_reacting": "Langfristige Planung spielt praktisch keine Rolle. Man reagiert spontan auf Aufgabe und Zahl; der Kapitän passt seine Einschätzung an alle gehörten Beiträge und mögliche Erläuterungen an.",
+    "uncertainty_and_luck": "Die zufällige Verteilung der Zahlen und die gezogenen Aufgaben schaffen wechselnde Ausgangslagen, doch die größere Unsicherheit stammt aus subjektiver Interpretation. Erfolg hängt stärker von Ausdruck und sozialer Kalibrierung als von Zufall ab.",
+    "communication": "Verbale oder performative Kommunikation ist das gesamte Spielmaterial der eigentlichen Aufgabe. Tonfall, Wortwahl, Mimik und das Wissen um die Mitspielenden sind oft ebenso wichtig wie der Inhalt.",
+    "downtime_and_parallel_play": "Alle denken gleichzeitig über ihre Antwort nach und hören anschließend aufmerksam zu, weil jeder Beitrag für die Sortierung relevant ist. Nur die Entscheidungsphase des Kapitäns kann kurzzeitig einseitiger wirken.",
+    "humor": "Komik entsteht regelmäßig aus absurden Aufgaben, überzogenen Darstellungen, unerwarteten Antworten und falsch eingeschätzten Intensitäten. Wie stark sie trägt, hängt deutlich von Offenheit und Einfallsreichtum der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt Vorfreude, Verlegenheit, Überraschung und gemeinsames Lachen, bleibt aber meist leicht. Persönliche oder performative Aufgaben können für zurückhaltende Personen deutlich intensiver wirken.",
+    "theme": "Es gibt kein ausgearbeitetes Thema oder Rollenbild; die wechselnden Situationen dienen als kreative Impulse. Die Skalenmechanik ist klar mit der Kommunikationsaufgabe verbunden, aber nicht mit einer fiktionalen Welt.",
+    "player_agency": "Die Gruppe kontrolliert durch die Deutlichkeit ihrer Beiträge und die Sortierung einen großen Teil des Erfolgs. Subjektive Maßstäbe verhindern jedoch vollständige Kontrolle, selbst wenn alle ernsthaft kooperieren.",
+    "mistakes_and_recovery": "Einzelne Fehlordnungen kosten gemeinsame Ressourcen, sind aber selten persönlich oder strategisch verheerend. Der nächste Durchgang beginnt mit einer neuen Aufgabe, sodass Fehler kaum langfristige Folgewirkungen haben."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "deduction",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist unmittelbar und sprachlich: Alle produzieren Hinweise in Form kreativer Antworten, vergleichen implizit ihre Intensitäten und überlassen dem Kapitän die abschließende soziale Deduktion. Beiträge können nicht isoliert bewertet werden; ihre Position ergibt sich erst relativ zur gesamten Gruppe.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "deduction",
+      "psychological_reading",
+      "information_management",
+      "cooperation",
+      "prioritization"
+    ],
+    "description": "Als Antwortende entscheidet man, welches Beispiel oder welche Darstellung den geheimen Wert verständlich vermittelt, ohne die Zahl offen zu nennen. Als Kapitän wägt man Inhalt, Tonfall, Übertreibung und bekannte Eigenheiten der Gruppe gegeneinander ab, um eine relative Reihenfolge zu bilden.",
+    "interesting_dilemmas": "Eine zu subtile Antwort ist schwer einzuordnen, eine zu eindeutige kann unkreativ wirken oder benachbarte Werte verdrängen. Besonders mittlere Zahlen verlangen eine erkennbare, aber nicht extreme Abstufung. Der Kapitän muss entscheiden, ob er der wörtlichen Bedeutung oder dem vermuteten persönlichen Maßstab stärker vertraut.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehleinschätzungen verursachen einen begrenzten gemeinsamen Verlust, zerstören aber keinen langfristigen Aufbau. Häufig sind gerade sie der unterhaltsamste Teil der Auflösung.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die Zahlen der anderen bleiben verborgen, und die Aufgaben geben offene, subjektive Skalen vor. Selbst klare Antworten können unterschiedlich interpretiert werden, weil die Gruppe keinen vollständig gemeinsamen Maßstab besitzt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Wechselnde Alltagssituationen, hypothetische Szenarien und performative Aufgaben ohne übergreifende fiktionale Welt",
+    "integration_level": "decorative",
+    "description": "Die einzelnen Karten liefern Situationen und Tonlagen für kreative Antworten, bilden aber keine zusammenhängende Welt oder Rolle. Identitätsstiftend ist die abstrakte Intensitätsskala, nicht ein Thema.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "playful",
+      "conversational",
+      "collaborative",
+      "energetic"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klassische Einzelzüge. Alle überlegen zunächst gleichzeitig, hören dann den Beiträgen zu, reagieren sichtbar auf Einfälle und verfolgen die Sortierung durch den Kapitän. Nach der Auflösung wird häufig kurz darüber gesprochen, warum eine Antwort ganz anders eingeschätzt wurde.",
+    "communication_style": [
+      "table_talk",
+      "information_sharing",
+      "creative_expression",
+      "roleplay",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "surprise",
+      "anticipation",
+      "camaraderie"
+    ],
+    "secondary": [
+      "cleverness",
+      "tension",
+      "delight",
+      "frustration",
+      "relief"
+    ],
+    "description": "Die typische Runde lebt von gespannter Erwartung vor der Sortierung und dem gemeinsamen Lachen über kreative Beiträge oder Fehlinterpretationen. Eine treffend kalibrierte Antwort vermittelt Cleverness und Gruppengefühl; schwer lesbare Beiträge können kurz frustrieren, werden aber meist eher zur Pointe als zum ernsten Konflikt."
+  },
+  "humor": {
+    "importance": "central",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "creative_expression",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Die Aufgaben provozieren absurde Beispiele und kleine Darstellungen, während die geheime Skala Übertreibungen und Kontraste erzeugt. Besonders komisch sind Fälle, in denen eine vermeintlich extreme Antwort nur einen mittleren Wert repräsentiert oder der Kapitän die persönlichen Maßstäbe völlig anders liest.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen regelgetragenen Konflikt zwischen den Beteiligten. Neckereien und Diskussionen nach einer Fehlordnung sind soziale Begleiterscheinungen innerhalb eines gemeinsamen Ziels.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden folgen einem schnellen Rhythmus aus Aufgabe, gleichzeitigem Erfinden, nacheinander präsentierten Antworten und gemeinsamer Auflösung. Da jede Aufgabe in sich abgeschlossen ist, entsteht ein leicht zugänglicher, episodischer Spielfluss.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Während andere antworten, bleibt Zuhören wichtig und meist unterhaltsam; außerdem kann man die vermutete Reihenfolge selbst mitdenken. Etwas Wartezeit entsteht nur, wenn jemand lange nach einer Idee sucht oder der Kapitän ausgiebig abwägt.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich. Meisterschaft besteht weniger in Regelkenntnis als darin, Intensitäten kreativ und gruppengerecht zu kalibrieren sowie die Ausdrucksweisen der Mitspielenden zu lesen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die erste Aufgabe etabliert rasch den Humor und zeigt, wie unterschiedlich die Gruppe Intensitäten interpretiert. Anfangs werden Antworten häufig noch vorsichtig kalibriert.",
+    "midgame": "Mit wachsendem Verständnis für die Maßstäbe der anderen werden Beiträge oft mutiger und pointierter. Wiederkehrende Missverständnisse können zu gruppeninternen Running Gags werden.",
+    "endgame": "Der verbleibende gemeinsame Fehlerspielraum macht die letzten Sortierungen etwas angespannter, ohne die grundsätzlich lockere Atmosphäre zu verändern.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "very_high",
+    "description": "Neue Aufgaben und Zahlenkombinationen erzeugen viele unterschiedliche Antworten, doch die grundlegende Tätigkeit bleibt konstant. Den größten Unterschied machen die beteiligten Personen: Humor, gemeinsame Referenzen, Ausdrucksstile und persönliche Intensitätsskalen verändern das Erlebnis erheblich. Wiederholte Karten können mit derselben Gruppe an Frische verlieren, erlauben aber weiterhin andere Antworten."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Kreativität und Offenheit der Gruppe",
+      "why_it_may_bother_some_players": "Wenn Beteiligte nur sehr knappe Antworten geben, sich ungern darstellen oder den Humor der Aufgaben nicht teilen, verliert die Sortieraufgabe deutlich an Energie.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Spontane Antworten und gelegentliche Darstellung vor der Gruppe",
+      "why_it_may_bother_some_players": "Zurückhaltende Personen können sich unter Druck gesetzt fühlen, schnell originell, lustig oder performativ sein zu müssen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Subjektive und nicht vollständig kalibrierbare Skalen",
+      "why_it_may_bother_some_players": "Auch eine nachvollziehbare Antwort kann falsch eingeordnet werden, weil Menschen Intensitäten unterschiedlich bewerten; wer objektiv lösbare Hinweise erwartet, kann dies willkürlich finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Grundstruktur der Aufgaben",
+      "why_it_may_bother_some_players": "Trotz wechselnder Inhalte besteht jede Runde aus demselben Erfinden und Sortieren, was bei häufigem Spiel formelhaft wirken kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleich verteilte Aufmerksamkeit am Tisch",
+      "why_it_may_bother_some_players": "Sehr extrovertierte Personen können mit langen oder besonders theatralischen Beiträgen den Ton setzen und leisere Antworten überschatten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne spontan kreative oder absurde Antworten erfinden",
+      "soziale Missverständnisse und subjektive Einschätzungen unterhaltsam finden",
+      "kooperative Partyspiele ohne Wissensabfrage oder direkten Wettbewerb mögen",
+      "Freude an Mimik, Tonfall, kleinen Darstellungen und gemeinsamem Lachen haben",
+      "gerne die Ausdrucksweisen und Maßstäbe ihrer Mitspielenden lesen",
+      "kurze, in sich abgeschlossene Kommunikationsaufgaben bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern im Mittelpunkt stehen oder spontan vor einer Gruppe auftreten",
+      "objektiv ableitbare Lösungen statt subjektiver Interpretation erwarten",
+      "strategische Planung und langfristigen Aufbau als Hauptreiz suchen",
+      "Humor und Kreativität nicht von der konkreten Gruppe abhängig machen möchten",
+      "wiederkehrende Rundenstrukturen schnell als repetitiv empfinden",
+      "mit offenen oder potenziell peinlichen Gesprächsimpulsen wenig anfangen können"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "social",
+      "funny",
+      "cooperative",
+      "group_dependent",
+      "highly_interactive",
+      "low_downtime",
+      "simultaneous",
+      "reactive",
+      "table_talk_heavy",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "conversational_party_game",
+      "creative_communication_game",
+      "cooperative_social_deduction",
+      "subjective_scale_game",
+      "group_reading_game"
+    ],
+    "primary_experience_family": "Kooperatives kreatives Kommunikationsspiel",
+    "secondary_experience_families": [
+      "Partyspiel",
+      "Soziale Deduktion",
+      "Improvisationsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Top Ten ist ein kooperatives Party- und Kommunikationsspiel über subjektive Intensitätsskalen. Alle beantworten dieselbe Frage oder spielen eine Situation aus, wobei eine geheime Zahl bestimmt, wie schwach oder extrem der Beitrag sein soll. Der Kapitän versucht anschließend, sämtliche Antworten in die richtige Reihenfolge zu bringen. Der Kernreiz liegt in kreativen Abstufungen, sozialer Einschätzung und den komischen Missverständnissen zwischen unterschiedlichen persönlichen Maßstäben. Interaktion und Kommunikation sind sehr hoch, direkte Konfrontation und langfristige Planung fehlen nahezu vollständig. Zufall verteilt Aufgaben und Zahlen, während die eigentliche Unsicherheit aus offenen Formulierungen und menschlicher Interpretation entsteht. Das Spiel passt besonders zu offenen Gruppen, die spontan antworten, kleine Darstellungen mögen und Fehler als Pointe akzeptieren; zurückhaltende oder nach objektiv lösbaren Aufgaben suchende Personen können sich weniger wohlfühlen.",
+    "preference_match_signals": [
+      "mag kreative Kommunikationsspiele",
+      "mag kooperative Partyspiele",
+      "mag soziale Einschätzung",
+      "mag humorvolle Missverständnisse",
+      "mag spontane Improvisation",
+      "mag hohe Beteiligung zwischen den Zügen",
+      "mag subjektive Aufgaben"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen sozialen Auftrittsdruck",
+      "sucht langfristige Strategie",
+      "bevorzugt objektiv lösbare Aufgaben",
+      "mag keine stark gruppenabhängigen Spiele",
+      "mag keine repetitive Rundenstruktur",
+      "möchte wenig persönliche oder performative Kommunikation"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "creative_communication",
+      "subjective_scale",
+      "social_deduction",
+      "improvisation",
+      "high_interaction",
+      "humor",
+      "group_dependent",
+      "low_downtime",
+      "party_game",
+      "hidden_numbers",
+      "social_reading"
+    ],
+    "embedding_text": "Top Ten ist ein kooperatives kreatives Kommunikationsspiel, in dem geheime Zahlen die Intensität individueller Antworten bestimmen. Alle reagieren auf dieselbe Frage oder Situation, etwa mit einem Beispiel, Geräusch oder einer kleinen Darstellung. Eine Person hört sämtliche Beiträge und muss sie anschließend von der niedrigsten bis zur höchsten geheimen Zahl sortieren. Die zentrale Entscheidung besteht darin, einen Wert deutlich, aber nicht plump auszudrücken; mittlere Zahlen sind oft schwieriger als Extreme. Der Kapitän kombiniert Inhalt, Tonfall, Übertreibung und Wissen über persönliche Maßstäbe. Interaktion und Kommunikation prägen jede Runde, während direkte Konfrontation, langfristige Planung und strategischer Aufbau praktisch fehlen. Unsicherheit entsteht weniger durch Zufall als durch subjektive Interpretation: Was für eine Person extrem klingt, kann für eine andere nur mittelstark sein. Das erzeugt leichte Spannung vor der Auflösung, vor allem aber Überraschung, Gelächter und freundliche Diskussionen. Fehler haben geringe langfristige Folgen und werden häufig selbst zur Pointe. Das Spiel besitzt kein tragendes Thema; wechselnde Alltagsszenarien dienen als Impulse für Improvisation. Downtime bleibt gering, weil alle gleichzeitig überlegen und die Antworten der anderen aufmerksam verfolgen. Das Erlebnis hängt stark von Offenheit, Kreativität, gemeinsamen Referenzen und Humor der Gruppe ab. Es passt zu Personen, die kooperative Partyspiele, soziale Einschätzung und spontane Darstellung mögen. Weniger passend ist es für Menschen, die Auftrittsdruck vermeiden, objektiv deduzierbare Lösungen erwarten oder strategische Tiefe suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene soziale Intensität und der Humor variieren stark mit Gruppe, Kartenauswahl und persönlichen Grenzen.",
+      "Einzelne Lokalisierungen können Aufgaben sprachlich oder kulturell anders formulieren und dadurch Ton sowie Zugänglichkeit leicht verändern."
+    ]
+  }
+}

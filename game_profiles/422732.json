@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Agent Avenue",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem Duellspiel bietet man dem Gegenüber zwei Agentenkarten an: eine offen, eine verdeckt. Der Gegner wählt eine davon, während man die andere selbst erhält; anschließend bewegen beide ihre Figuren entsprechend den gesammelten Agentensymbolen auf einer gemeinsamen Rundstrecke. Der Reiz liegt im Bluffen, im Lesen des Gegenübers und in Angeboten, bei denen beide Optionen auf unterschiedliche Weise gefährlich wirken.",
+    "core_hook": "Jedes Angebot teilt zwei Karten zwischen beiden Seiten auf, sodass man den Gegner durch die sichtbare Karte zur vermeintlich falschen Wahl verleiten muss.",
+    "player_mindset": "Welche Karte glaubt mein Gegenüber unter der verdeckten Karte zu erkennen, welche sichtbare Drohung lenkt seine Wahl, und wie verändern beide möglichen Verteilungen das Rennen?",
+    "one_paragraph_summary": "Agent Avenue verdichtet Kartenwahl, Bluff und ein gegenseitiges Wettrennen zu einem direkten psychologischen Duell. Wiederholte Agenten können stärkere oder veränderte Bewegungseffekte auslösen, weshalb der Wert einer Karte vom bisherigen Tableau beider Seiten abhängt. Man plant kurze Kombinationen, muss aber vor allem die Absichten des Gegenübers lesen und die eigenen Angebote so konstruieren, dass die gewünschte Karte attraktiv oder verdächtig erscheint. Zufällige Kartenhände und variable Marktkarten schaffen wechselnde Situationen, doch die entscheidende Unsicherheit entsteht aus menschlichen Entscheidungen."
+  },
+  "core_experience": {
+    "what_you_do": "Man sammelt verschiedene Agententypen, deren Effekte sich mit weiteren Exemplaren verändern oder verstärken, und bewegt damit zwei Figuren auf einer gemeinsamen Rundstrecke. Im Kern legt man jeweils eine Karte offen und eine verdeckt als Angebot aus. Der Gegner nimmt eine Karte, die andere bleibt beim Anbieter; dadurch versucht man, Informationen, Erwartungen und Risiken gezielt zu manipulieren. Gewonnen wird durch das Einholen der gegnerischen Figur oder durch bestimmte Sammelziele.",
+    "central_appeal": [
+      {
+        "type": "bluffing",
+        "label": "Zwei-Karten-Bluff",
+        "explanation": "Die Kombination aus einer sichtbaren und einer verdeckten Karte erzeugt bei jedem Angebot eine kleine Täuschungssituation: Die offene Karte setzt einen Anker, während die verdeckte Karte Raum für Vermutungen lässt."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Den Gegner lesen",
+        "explanation": "Erfolgreiche Entscheidungen hängen davon ab, Gewohnheiten, Risikobereitschaft und frühere Bluffs des Gegenübers einzuschätzen, statt nur Kartenwerte zu vergleichen."
+      },
+      {
+        "type": "racing",
+        "label": "Direktes Verfolgungsrennen",
+        "explanation": "Jede Kartenverteilung verändert den Abstand auf derselben Strecke und macht abstrakte Bluffentscheidungen unmittelbar als Annäherung oder Entkommen sichtbar."
+      },
+      {
+        "type": "hand_management",
+        "label": "Angebote aus begrenzter Hand formen",
+        "explanation": "Man muss zwei Karten gemeinsam bewerten und entscheiden, welche offen als Köder oder Warnung dient und welche verdeckt die eigentliche Absicht verschleiert."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Anbieter kontrolliert die Präsentation, aber der Gegner kontrolliert die endgültige Aufteilung der beiden Karten.",
+      "Der Wert eines Agententyps verändert sich mit der Anzahl bereits gesammelter Exemplare, wodurch dieselbe Karte je nach Tableau harmlos, wertvoll oder gefährlich sein kann.",
+      "Die beiden Figuren laufen auf derselben Rundstrecke, sodass Vorsprung und Rückstand relativ sind und ein Einholen die Partie unmittelbar beendet.",
+      "Offene Informationen über gesammelte Karten treffen auf eine einzige, gezielt platzierte verdeckte Information.",
+      "Variable Schwarzmarkt-Karten ergänzen das klare Grundduell um wechselnde Sondermöglichkeiten und taktische Abweichungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 3,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung richtet sich unmittelbar an den einzigen Gegner: Man bietet ihm Karten an, reagiert auf seine Sammlung und beeinflusst gemeinsam genutzte Positionen. Es gibt kaum einen Spielzug, dessen Wert unabhängig von der Gegenseite bestimmt werden kann.",
+    "tension": "Die verdeckte Hälfte jedes Angebots erzeugt wiederkehrende Momente des Zweifels. Zusätzlich macht die gemeinsame Strecke sichtbar, wann ein falscher Griff zum Einholen führen könnte oder ein Sammelziel näher rückt.",
+    "confrontation": "Das Spiel ist klar gegnerisch und auf das Einholen der anderen Figur ausgerichtet, verzichtet aber weitgehend auf zerstörerische Angriffe. Die Konfrontation ist psychologisch und positionell statt aggressiv.",
+    "planning_vs_reacting": "Man kann auf bestimmte Agentenkombinationen und Sammelziele hinarbeiten, doch Kartenhand, gegnerische Angebote und wechselnde Abstände verlangen häufig kurzfristige Anpassung. Mehrzügige Pläne bleiben möglich, sind aber selten sicher.",
+    "uncertainty_and_luck": "Kartenziehen und variable Schwarzmarkt-Auslagen bestimmen die verfügbaren Werkzeuge. Wichtiger ist jedoch die Unsicherheit darüber, welche Karte der Gegner anbietet oder auswählt. Zufall begrenzt die Optionen, während Bluff und Einschätzung meist entscheiden, wie diese Optionen verteilt werden.",
+    "communication": "Verbale Überredung ist nicht erforderlich; das Angebot selbst ist die zentrale Botschaft. Tischgespräch, Pokerface und Kommentare können die psychologische Ebene verstärken, bleiben aber optional.",
+    "downtime_and_parallel_play": "Die Züge sind kurz, und die gegnerische Entscheidung betrifft stets das eigene Tableau und die gemeinsame Rennposition. Parallel wird wenig abgewickelt, doch man bleibt nahezu ständig beteiligt.",
+    "humor": "Komik entsteht vor allem aus durchschaubaren Bluffs, übertriebener Unschuld und dem Moment, in dem jemand genau in die vorbereitete Falle greift. Das System unterstützt solche Situationen, ihre Wirkung hängt aber von der Gruppe ab.",
+    "emotional_intensity": "Gelungene Täuschungen erzeugen Triumph und Schadenfreude, Fehlentscheidungen unmittelbares Bedauern. Knappe Abstände und potenziell spielentscheidende Angebote halten den emotionalen Einsatz hoch, ohne ein langes Konfliktdrama zu erzeugen.",
+    "theme": "Agentennamen, verdeckte Angebote und das gegenseitige Enttarnen stützen das Spionagegefühl. Die Mechanismen vermitteln Täuschung und Verfolgung, bleiben jedoch deutlich abstrakter als eine ausgearbeitete Agentengeschichte.",
+    "player_agency": "Die Kartenhand ist zufällig, aber man entscheidet über Paarung, offene und verdeckte Präsentation sowie die Auswahl aus gegnerischen Angeboten. Gute Einschätzung und geschickte Angebotsgestaltung haben spürbaren Einfluss.",
+    "mistakes_and_recovery": "Ein schlecht konstruierter Bluff kann dem Gegner genau die benötigte Karte oder einen großen Positionsgewinn geben. Rückstände sind durch stärkere Agenteneffekte und Fehlentscheidungen des Gegners aufholbar, doch ein unmittelbar drohendes Einholen lässt wenig Raum zur Reparatur."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "racing",
+      "indirect_competition",
+      "information_exchange",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist in den Kernzug eingebaut: Eine Seite gestaltet ein Angebot, die andere teilt es durch ihre Wahl auf. Beide Tableaus sind offen und beeinflussen, welche Karte glaubwürdig, begehrt oder gefährlich erscheint. Auf der gemeinsamen Strecke erzeugt jede Bewegung Positionsdruck, während alternative Siegbedingungen die Aufmerksamkeit zusätzlich auf gegnerische Sammlungen lenken.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "psychological_reading",
+      "hand_management",
+      "timing",
+      "risk_management",
+      "information_management",
+      "threat_assessment",
+      "probability_assessment"
+    ],
+    "description": "Entscheidungen drehen sich darum, welche zwei Handkarten gemeinsam angeboten werden, welche davon offen liegt und welche Wahl der Gegner unter Berücksichtigung beider Tableaus wahrscheinlich trifft. Als Empfänger wägt man den sicheren Wert der offenen Karte gegen Vermutungen über die verdeckte Karte ab. Streckenposition, Agentenstufen und Sammelziele verändern diese Bewertung fortlaufend.",
+    "interesting_dilemmas": "Eine starke offene Karte kann so attraktiv sein, dass der Gegner sie sicher nimmt, oder so offensichtlich wirken, dass er eine Falle vermutet. Gleichzeitig muss die verdeckte Karte gut genug sein, falls sie bei einem selbst landet, ohne dem Gegner bei einer unerwarteten Wahl einen entscheidenden Vorteil zu geben.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehleinschätzungen verteilen nicht nur eine Karte ungünstig, sondern können zugleich dem Gegner einen starken Effekt geben und den eigenen Plan schwächen. In knappen Rennsituationen kann eine einzige Wahl die Partie beenden.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup"
+    ],
+    "description": "Die eigene Hand begrenzt, welche Angebote möglich sind, und die verdeckte Karte des Gegners muss aus Kontext und Verhalten erschlossen werden. Offene Tableaus liefern viele Anhaltspunkte, beseitigen aber nicht die psychologische Unsicherheit. Variable Schwarzmarkt-Karten verändern zusätzliche Optionen und Prioritäten.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Rivalisierende Spione versuchen, einander in einer Vorstadt voller Agenten aufzuspüren und einzuholen.",
+    "integration_level": "supported",
+    "description": "Das offene und verdeckte Anbieten von Agenten passt gut zu Täuschung, Informationskontrolle und Doppelspiel. Die Verfolgung auf der Rundstrecke vermittelt ein klares Katz-und-Maus-Gefühl. Einzelne Karteneffekte bleiben jedoch funktional und abstrakt; das Spiel erzählt keine detaillierte Spionagehandlung.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "suspicious",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man prüft das gegnerische Tableau, beobachtet die Auswahl aus dem eigenen Angebot und versucht, Reaktionen auf offene oder verdeckte Karten zu deuten. Da jede gegnerische Wahl zugleich bestimmt, welche Karte man selbst erhält, gibt es kaum passive Wartezeit.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "bluffing",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "suspicion",
+      "cleverness",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "regret",
+      "schadenfreude",
+      "surprise",
+      "relief"
+    ],
+    "description": "Die wiederkehrende Frage, ob die verdeckte Karte Köder oder Belohnung ist, erzeugt konzentrierte Spannung. Besonders befriedigend sind Angebote, bei denen der Gegner freiwillig die gewünschte Verteilung herbeiführt. Umgekehrt fühlt sich ein durchschauter Bluff unmittelbar und persönlich an, bleibt wegen des schnellen Wechselspiels meist spielerisch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "social_misreads",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Spiel ist nicht primär komisch, produziert aber regelmäßig amüsante Momente durch schlechte Pokerfaces, doppelte Täuschungen und selbstverschuldete Fehlgriffe. Ohne lebhaftes Tischgespräch wirkt es eher angespannt als humorvoll.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "racing",
+      "positional_pressure",
+      "bluffing",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt besteht aus einem direkten Verfolgungsrennen und dem Versuch, die Kartenwahl des Gegners zu manipulieren. Man zerstört kaum gegnerischen Aufbau, kann aber durch jedes Angebot dessen Bewegung und Sammlung beeinflussen. Die Gegnerschaft ist konstant, ohne typisches Take-that.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als rasche Folge kleiner Angebots- und Auswahlentscheidungen. Der Ablauf ist leicht zu verfolgen, während die Bewertung der Karten mit wachsenden Tableaus anspruchsvoller wird. Kurze Denkpausen entstehen vor allem dann, wenn mehrere Agentenstufen, Siegbedrohungen und mögliche Bluffs gleichzeitig berücksichtigt werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist sehr gering, weil der gegnerische Zug eine Entscheidung über ein Angebot beinhaltet, das beide Seiten betrifft. Selbst beim Nachdenken des Gegenübers bleibt dessen Reaktion relevant und beobachtbar.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Grundablauf ist unmittelbar verständlich; Meisterschaft entsteht aus Kartenkenntnis, Timing, dem Aufbau mehrdeutiger Angebote und der Anpassung an das Verhalten des jeweiligen Gegners.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Agententypen aufgebaut und Verhaltensmuster getestet. Angebote sind noch weniger durch starke Sammeleffekte oder akute Siegbedrohungen eingeschränkt.",
+    "midgame": "Mit wachsenden Tableaus werden bestimmte Agenten deutlich wertvoller oder riskanter. Die Strecke verdichtet sich, und frühere Entscheidungen liefern Hinweise darauf, wie der Gegner blufft und auswählt.",
+    "endgame": "Nahe am Einholen oder an einem Sammelziel kann jedes Angebot unmittelbar entscheidend sein. Die Auswahl wird stärker durch konkrete Drohungen geprägt, wodurch Bluffs zugleich riskanter und leichter kontextuell lesbar werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Variable Schwarzmarkt-Karten und wechselnde Kartenhände verändern die taktischen Möglichkeiten. Die größere Varianz entsteht jedoch aus dem Gegner: Bluffmuster, Risikobereitschaft und Anpassung entwickeln sich über wiederholte Partien. Die grundlegende Angebotsstruktur bleibt konstant, kann aber durch das gegenseitige Lernen an Tiefe gewinnen."
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Psychologisches Lesen ist ein wesentlicher Teil der Entscheidungen",
+      "why_it_may_bother_some_players": "Wer Karten ausschließlich rechnerisch bewerten möchte oder Bluff als willkürlich empfindet, kann die zentrale Unsicherheit als unbefriedigend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Tiefe hängt vom Verhalten des direkten Gegenübers ab",
+      "why_it_may_bother_some_players": "Sehr vorhersehbare oder deutlich unterschiedlich erfahrene Gegner können die Täuschungsebene abschwächen und das Duell einseitiger wirken lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen regelmäßig auf einer unbekannten Karte",
+      "why_it_may_bother_some_players": "Auch bei guter Analyse bleibt offen, ob eine Wahl durchschaut wurde oder lediglich wegen der konkreten verdeckten Karte falsch ausfiel.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Die gezogene Kartenhand begrenzt die Qualität möglicher Angebote",
+      "why_it_may_bother_some_players": "Ungünstige Kartenkombinationen können zeitweise weniger überzeugende Bluffs oder schwächere Absicherungen erzwingen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ein einzelner Fehlgriff kann das Rennen abrupt entscheiden",
+      "why_it_may_bother_some_players": "Wer schrittweise Optimierung und viele Möglichkeiten zur Korrektur bevorzugt, kann die unmittelbare Wirkung einer falsch gelesenen Karte als hart empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, direkte Duelle mit ständigem gegenseitigem Einfluss mögen",
+      "gerne aus Verhalten und früheren Entscheidungen auf gegnerische Absichten schließen",
+      "Bluffs bevorzugen, die durch offene Spielinformationen und Kartenwerte gestützt werden",
+      "taktische Anpassung und Handmanagement mit einem sichtbaren Wettrennen verbinden möchten",
+      "Freude an wiederholten Partien gegen denselben Gegner und am gegenseitigen Lernen haben",
+      "geringe Wartezeit und Entscheidungen mit unmittelbaren Folgen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "verdeckte Informationen und psychologische Einschätzungen möglichst vermeiden möchten",
+      "einen langfristigen Plan unabhängig vom Gegner ausführen wollen",
+      "Zufall beim Kartenziehen auch in moderater Form störend finden",
+      "lieber kooperativ oder ohne direkte Rivalität spielen",
+      "bei spielentscheidenden Fehlentscheidungen viele Möglichkeiten zur nachträglichen Korrektur erwarten",
+      "vor allem umfangreiche thematische Geschichten statt eines abstrakten Bluffduells suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "bluff_heavy",
+      "reactive",
+      "race_like",
+      "high_agency",
+      "low_downtime",
+      "controlled",
+      "confrontational",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "psychological_card_duel",
+      "bluff_driven_race",
+      "hidden_information_duel",
+      "tactical_offer_selection",
+      "shared_track_pursuit"
+    ],
+    "primary_experience_family": "Psychologisches Bluff- und Auswahl-Duell",
+    "secondary_experience_families": [
+      "Taktisches Kartenmanagement",
+      "Direktes Verfolgungsrennen",
+      "Set-basierte Effektentwicklung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Agent Avenue ist ein direktes Kartenduell, in dem man dem Gegner jeweils eine offene und eine verdeckte Agentenkarte anbietet. Er wählt eine, die andere erhält der Anbieter; beide Karten verändern Sammlungen und die Position zweier Figuren auf einer gemeinsamen Rundstrecke. Der Kernreiz liegt darin, Angebote so zu gestalten, dass der Gegner freiwillig die gewünschte Verteilung herbeiführt. Offene Tableaus liefern rationale Hinweise, während die verdeckte Karte und das Verhalten des Gegenübers psychologische Unsicherheit erzeugen. Das Spiel ist sehr interaktiv, taktisch, angespannt und nahezu ohne passive Wartezeit. Kartenziehen beeinflusst die verfügbaren Angebote, doch Handmanagement, Timing und Menschenkenntnis vermitteln hohe Kontrolle. Es passt besonders zu Spielern, die Bluff, direkte Rivalität, kurze Anpassungshorizonte und wiederholte Duelle gegen denselben Gegner mögen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag psychologisches Lesen und Bluffen",
+      "mag taktische Anpassung",
+      "mag kurze Kartenkombinationen und Handmanagement",
+      "mag sichtbare Wettrennen",
+      "möchte wenig Downtime",
+      "mag Duelle mit hoher Entscheidungswirkung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine verdeckten Informationen",
+      "mag keine direkte Rivalität",
+      "möchte langfristig ungestört planen",
+      "mag keine gruppenabhängigen Bluffspiele",
+      "möchte Zufall beim Kartenziehen vermeiden",
+      "mag keine potenziell spielentscheidenden Einzelentscheidungen"
+    ],
+    "comparison_keywords": [
+      "bluffing",
+      "psychological_reading",
+      "high_interaction",
+      "card_duel",
+      "offer_selection",
+      "hidden_information",
+      "tactical",
+      "racing",
+      "shared_track",
+      "hand_management",
+      "low_downtime",
+      "high_agency"
+    ],
+    "embedding_text": "Agent Avenue ist ein hochinteraktives Kartenduell um Täuschung, Auswahl und ein sichtbares Verfolgungsrennen. In jedem Kernzug bietet man zwei Agentenkarten an, eine offen und eine verdeckt. Der Gegner nimmt eine Karte, während die andere beim Anbieter bleibt. Dadurch muss jedes Angebot für beide möglichen Verteilungen bewertet werden: Welche sichtbare Karte wirkt begehrenswert oder verdächtig, was vermutet der Gegner unter der verdeckten Karte, und welche Agentenstufe oder Bewegung entsteht in beiden Tableaus? Gesammelte Agententypen lösen je nach Anzahl unterschiedliche Effekte aus und bewegen Figuren auf einer gemeinsamen Rundstrecke; Einholen und bestimmte Sammlungen erzeugen unmittelbare Siegbedrohungen. Das Spielgefühl ist fokussiert, taktisch, misstrauisch und spielerisch konfrontativ. Langfristige Pläne existieren, bleiben aber gegenüber Kartenhand, gegnerischen Angeboten und wechselnden Abständen zweitrangig. Zufälliges Kartenziehen und variable Schwarzmarkt-Karten schaffen taktische Varianz, während die wichtigste Unsicherheit aus verdeckter Information und menschlichem Verhalten entsteht. Verbale Kommunikation ist optional; Pokerface, Reaktionen und frühere Entscheidungen tragen dennoch viel zur psychologischen Ebene bei. Die Spionagethematik unterstützt Bluff und Verfolgung, bleibt aber eher funktional als erzählerisch. Gelungene Täuschungen erzeugen Cleverness, Triumph und Schadenfreude, Fehlgriffe Bedauern und Spannung. Reibung entsteht für Spieler, die Bluff, verdeckte Karten, direkte Rivalität oder harte Einzelentscheidungen nicht mögen. Besonders passend ist es für Freunde schneller, wiederholbarer Duelle mit hoher Interaktion und sehr geringer Downtime."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Schwarzmarkt-Module und damit ihr Einfluss auf Varianz und Comebacks kann je nach verwendeter Kartenauswahl schwanken.",
+      "Humor und psychologische Tiefe hängen deutlich vom Kommunikationsstil und der Vertrautheit der beiden Gegner ab."
+    ]
+  }
+}

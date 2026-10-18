@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Codenames Duett",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Beteiligten geben sich abwechselnd Einwort-Hinweise, um mehrere ausliegende Begriffe miteinander zu verbinden und die richtigen Wörter zu identifizieren. Da beide Seiten unterschiedliche Zielinformationen besitzen, müssen sie zugleich präzise Hinweise formulieren und die Denkweise des Gegenübers entschlüsseln. Das Ergebnis ist ein kooperatives Wortassoziationsspiel mit knappen Fehlertoleranzen, produktiven Missverständnissen und stetigem Zeitdruck.",
+    "core_hook": "Beide Seiten kennen jeweils nur einen Teil der gesuchten Wörter und müssen durch abwechselnde Einwort-Hinweise gemeinsam ein asymmetrisches Begriffsnetz entschlüsseln.",
+    "player_mindset": "Welche gesuchten Wörter lassen sich mit genau einem Begriff verbinden, ohne dass mein Gegenüber auf neutrale Wörter oder einen tödlichen Attentäter gelenkt wird, und wie hat es seinen eigenen Hinweis vermutlich gemeint?",
+    "one_paragraph_summary": "Codenames Duett verwandelt das kompetitive Grundprinzip von Codenames in ein gemeinsames Deduktions- und Assoziationsproblem. Man sucht mehrdeutige Oberbegriffe, deutet die Hinweise des Gegenübers und versucht, innerhalb eines begrenzten Zugbudgets alle Zielwörter zu finden. Die asymmetrischen Schlüsselinformationen verhindern, dass eine Person das gesamte Rätsel allein lösen kann. Spannung entsteht aus riskanten Mehrfachhinweisen, sprachlichen Fehlinterpretationen und der Gefahr, einen Attentäter zu wählen; zugleich sorgen überraschende Gedankensprünge häufig für Lachen und ein starkes Gefühl geistiger Abstimmung."
+  },
+  "core_experience": {
+    "what_you_do": "Ein Raster aus Begriffskarten liegt offen aus. Eine Seite sieht auf einer Schlüsselkarte, welche Wörter sie dem Gegenüber als Ziele vermitteln soll, und nennt dafür einen einzelnen Hinweis samt Zahl. Die ratende Seite diskutiert oder denkt über mögliche Verbindungen nach und tippt Begriffe an; danach wechseln die Rollen. Gemeinsam müssen alle erforderlichen Zielwörter gefunden werden, bevor die verfügbaren Zeitmarker aufgebraucht sind, ohne einen Attentäter zu wählen.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Mehrdeutige Begriffe kreativ bündeln",
+        "explanation": "Der zentrale Reiz liegt darin, einen einzigen zulässigen Hinweis zu finden, der mehrere Zielwörter verbindet und zugleich gefährliche Fehlassoziationen vermeidet."
+      },
+      {
+        "type": "deduction",
+        "label": "Die Assoziationslogik des Gegenübers entschlüsseln",
+        "explanation": "Beim Raten zählt nicht nur die sprachliche Bedeutung, sondern auch die Frage, welche Verbindung die hinweisgebende Person wahrscheinlich gesehen hat."
+      },
+      {
+        "type": "cooperation",
+        "label": "Geteiltes Wissen zusammenführen",
+        "explanation": "Beide Seiten besitzen unterschiedliche Zielinformationen und müssen abwechselnd beitragen; niemand verfügt allein über die vollständige Lösung."
+      },
+      {
+        "type": "risk_management",
+        "label": "Hinweisreichweite gegen Fehlerrisiko abwägen",
+        "explanation": "Hinweise für viele Wörter sparen knappe Züge, erhöhen aber die Gefahr neutraler Treffer oder einer sofortigen Niederlage."
+      }
+    ],
+    "distinctive_traits": [
+      "Die doppelseitige Schlüsselkarte verteilt Ziel- und Gefahrenwissen asymmetrisch, sodass beide Seiten sowohl Hinweise geben als auch raten.",
+      "Ein Begriff kann aus der einen Perspektive harmlos und aus der anderen gefährlich sein, was die Hinweiswahl subtil einschränkt.",
+      "Das begrenzte Zugbudget macht effiziente Mehrfachhinweise notwendig, statt ausschliesslich sichere Einzelhinweise zu belohnen.",
+      "Missverständnisse sind nicht bloss Fehler, sondern offenbaren unterschiedliche Assoziationsmuster und prägen die gemeinsame Lernkurve.",
+      "Die Kampagnenkarte variiert über mehrere Partien das verfügbare Zeit- und Fehlerbudget, ohne das Kernprinzip grundlegend zu verändern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 0,
+    "planning": 5,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jeder Hinweis ist auf die vermutete Denkweise des Gegenübers zugeschnitten, und jede Deutung beeinflusst das gemeinsame Ergebnis unmittelbar. Das Spiel besteht fast vollständig aus geistiger Zusammenarbeit statt aus parallelen Einzelaufgaben.",
+    "tension": "Das schrumpfende Zugbudget erzwingt ambitionierte Hinweise, während mehrere verdeckte Attentäter jede unsichere Wahl gefährlich machen. Besonders die letzten noch fehlenden Wörter erzeugen Druck.",
+    "confrontation": "Es gibt keine gegnerischen Rollen oder Angriffe; alle Entscheidungen verfolgen dasselbe Ziel.",
+    "planning_vs_reacting": "Hinweisgebende prüfen das gesamte Raster und können mögliche spätere Verbindungen vorbereiten. Dennoch verändern bereits aufgedeckte Wörter, frühere Hinweise und unerwartete Deutungen fortlaufend, welche Wortgruppen noch sinnvoll sind.",
+    "uncertainty_and_luck": "Die zufällige Begriffsauslage und Schlüsselkarte bestimmen die Ausgangslage, entscheiden aber selten unmittelbar über Erfolg oder Misserfolg. Die grössere Unsicherheit entsteht daraus, wie das Gegenüber einen Hinweis versteht und welche Assoziation es priorisiert.",
+    "communication": "Kommunikation ist der Kern, wird während des Hinweisgebens jedoch bewusst auf ein Wort und eine Zahl beschränkt. In Gruppen kann die ratende Seite diskutieren; im reinen Duett zeigt sich Austausch vor allem durch Hinweise, Vermutungen und Reaktionen nach einer Runde.",
+    "downtime_and_parallel_play": "Während die andere Seite einen Hinweis sucht, kann man das Raster prüfen und frühere Hinweise weiterdenken, kennt aber deren geheime Perspektive nicht. Lange Grübelphasen können den Fluss bremsen, grundsätzlich bleibt man jedoch aufmerksam beteiligt.",
+    "humor": "Komik entsteht häufig aus unerwarteten Wortverbindungen, selbstbewusst falschen Deutungen und der nachträglichen Erklärung, was mit einem Hinweis eigentlich gemeint war. Wie stark dies trägt, hängt deutlich von den Beteiligten ab.",
+    "emotional_intensity": "Treffsichere Mehrfachhinweise erzeugen Erleichterung und gemeinsame Genugtuung; ein knapp verfehlter Begriff oder Attentäter kann abrupt Frust auslösen. Die Intensität bleibt überwiegend geistig und sozial statt dramatisch-narrativ.",
+    "theme": "Das Agentenmotiv erklärt Zielwörter, Unbeteiligte und Attentäter, doch die eigentliche Tätigkeit ist abstrakte Wortassoziation. Thema und Mechanik passen funktional zusammen, erzeugen aber kaum ein ausgeprägtes Rollengefühl.",
+    "player_agency": "Erfolg beruht stark auf Hinweisqualität, Risikowahl und Interpretation. Die zufällige Auslage setzt das Rätsel, lässt aber meist mehrere kreative Lösungswege offen.",
+    "mistakes_and_recovery": "Neutrale Fehlversuche verbrauchen knappe Ressourcen und können spätere Hinweise erschweren; ein Attentäter beendet die Partie sofort. Frühe Ineffizienz lässt sich gelegentlich durch starke Mehrfachhinweise ausgleichen, doch das System bietet nur begrenzte Aufholhilfe."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "deduction",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist vollständig kooperativ und informationsbasiert. Beide Seiten wechseln zwischen dem Codieren eigener Zielinformationen und dem Deuten fremder Hinweise. Weil die Schlüsselansichten nicht identisch sind, kann niemand alle Risiken offen erklären oder die Aufgabe allein kontrollieren; Fortschritt setzt Vertrauen in die Assoziationen des Gegenübers voraus.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "deduction",
+      "risk_management",
+      "information_management",
+      "prioritization",
+      "cooperation",
+      "probability_assessment"
+    ],
+    "description": "Beim Hinweisgeben werden mögliche Wortgruppen, verbotene Assoziationen und die individuelle Denkweise des Gegenübers gegeneinander abgewogen. Beim Raten muss man sprachliche Nähe, die genannte Zahl, frühere Hinweise und das Risiko weiterer Versuche zusammenführen.",
+    "interesting_dilemmas": "Ein sicherer Hinweis für nur ein Wort schont das Fehlerrisiko, verbraucht aber wertvolle Zeit. Ein breiter Hinweis kann mehrere Ziele erschliessen, liegt jedoch oft auch nahe an neutralen oder tödlichen Begriffen. Beim Raten stellt sich zusätzlich die Frage, ob man nach einem sicheren Treffer weitergeht oder den Zug beendet, bevor eine schwächere Assoziation Schaden anrichtet.",
+    "mistake_impact": "high",
+    "mistake_description": "Falsche Vermutungen kosten Zeitmarker; bestimmte Fehler verschärfen damit den verbleibenden Effizienzdruck. Die Wahl eines Attentäters führt unmittelbar zur Niederlage, während ein missverständlicher Hinweis oft mehrere spätere Entscheidungen belastet.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "variable_setup",
+      "asymmetric_information",
+      "hidden_information",
+      "opponent_actions"
+    ],
+    "description": "Die Kombination aus zufälligen Begriffen und Schlüsselpositionen erzeugt jedes Mal ein neues semantisches Rätsel. Entscheidender als der Aufbau ist die menschliche Unsicherheit: Ein formal plausibler Hinweis kann beim Gegenüber völlig andere Assoziationen auslösen. Die verdeckte zweite Perspektive verhindert zudem vollständige Risikokontrolle.",
+    "luck_function": [
+      "replay_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "tactical_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Geheimagenten identifizieren über Codenamen verbündete Kontaktpersonen und vermeiden Attentäter.",
+    "integration_level": "supported",
+    "description": "Die Spionagebegriffe geben der asymmetrischen Informationsweitergabe und den tödlichen Fehlentscheidungen einen verständlichen Rahmen. Mechanisch bleibt das Erlebnis jedoch ein weitgehend abstraktes Sprachrätsel; konkrete Agentenhandlungen oder eine fortlaufende Geschichte entstehen kaum.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "focused",
+      "puzzle_like",
+      "tense",
+      "conversational",
+      "playful"
+    ],
+    "what_happens_between_turns": "Die nicht hinweisgebende Seite scannt das Begriffsnetz, erinnert sich an frühere Hinweise und versucht, mögliche Kategorien vorauszuahnen. Nach einem Hinweis folgt konzentriertes Abwägen; in Gruppen diskutieren die Ratenden offen, während im reinen Duett die eingeschränkte Kommunikation und sichtbare Reaktionen einen grossen Teil der Dynamik tragen.",
+    "communication_style": [
+      "restricted_communication",
+      "information_sharing",
+      "cooperation",
+      "strategic_discussion",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "cleverness",
+      "tension",
+      "satisfaction",
+      "uncertainty",
+      "relief"
+    ],
+    "secondary": [
+      "laughter",
+      "frustration",
+      "surprise",
+      "camaraderie",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Gelungene Hinweise vermitteln das Gefühl, gedanklich auf derselben Wellenlänge zu liegen. Unsichere Vermutungen erzeugen Spannung, während überraschende Fehlassoziationen zwischen Frust und Komik schwanken. Der gemeinsame Erfolg fühlt sich eher wie das Lösen eines kommunikativen Rätsels als wie ein erzählerischer Triumph an."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "social_misreads",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Humor entsteht vor allem dann, wenn ein vermeintlich eindeutiger Hinweis eine völlig andere Gedankenkette auslöst oder nachträglich erklärt wird. Das System liefert die Anlässe, doch die konkrete Komik hängt von Sprachgefühl und Umgang der Gruppe mit Fehlern ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Das Spiel kennt keinen internen Gegner. Druck entsteht durch das gemeinsame Rätsel, das Zuglimit und die Attentäter, nicht durch Angriffe oder konkurrierende Interessen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Rollen wechseln regelmässig zwischen konzentrierter Hinweissuche und schnellerer Deutung. Gute Partien entwickeln einen lebhaften Rhythmus aus Hinweis, Vermutung und unmittelbarer Rückmeldung; schwierige Auslagen oder perfektionistische Hinweisgeber können diesen Rhythmus durch lange stille Denkpausen unterbrechen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Wartezeit ist gering, weil die andere Seite das Raster weiter analysieren kann und jeder Hinweis unmittelbar relevant ist. Dennoch kann man während einer langen Hinweissuche nur begrenzt aktiv beitragen, da die geheime Schlüsselansicht nicht geteilt werden darf.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, doch gute Hinweise verlangen Erfahrung mit Mehrdeutigkeit, Risikozonen und den persönlichen Assoziationsmustern des Gegenübers. Meisterschaft zeigt sich weniger in Regelkenntnis als in präziser semantischer Einschätzung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn wird das gesamte Begriffsnetz gesichtet. Häufig sind mehrere attraktive Wortgruppen sichtbar, zugleich ist noch unklar, welche Assoziationssprache zwischen den Beteiligten in dieser Partie funktioniert.",
+    "midgame": "Aufgedeckte Karten reduzieren das Raster, frühere Hinweise bleiben als mögliche Anker bestehen und das verbleibende Zugbudget macht die Effizienz zunehmend wichtig. Missverständnisse können nun durch vorsichtigere oder gezielt korrigierende Hinweise aufgefangen werden.",
+    "endgame": "Die letzten Ziele sind oft schwer miteinander zu verbinden, während nur wenige Zeitmarker verbleiben. Dadurch werden Hinweise entweder sehr präzise oder bewusst riskant; ein Attentäter oder eine letzte Fehlvermutung kann das Ende abrupt herbeiführen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Neue Kombinationen aus Begriffsraster und Schlüsselkarte erzeugen zahlreiche unterschiedliche Assoziationsprobleme. Das Regelsystem selbst bleibt stabil, doch Wortgruppen, Gefahrenlagen und sinnvolle Risikostufen wechseln stark. Besonders prägend ist, mit wem man spielt: gemeinsames Vorwissen, Sprachgebrauch und zunehmende Vertrautheit verändern die Hinweisqualität deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamer Sprache und Assoziationsstil",
+      "why_it_may_bother_some_players": "Unterschiedliches Vokabular, kulturelles Wissen oder sehr verschiedene Denkweisen können Hinweise willkürlich wirken lassen und den Erfolg stärker von der konkreten Paarung abhängig machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene Hinweissuche ohne feste Denkzeit",
+      "why_it_may_bother_some_players": "Wer jeden gefährlichen Bezug ausschliessen möchte, kann lange über einem einzigen Hinweis grübeln und damit den ansonsten direkten Spielfluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Attentäter beenden die Partie sofort",
+      "why_it_may_bother_some_players": "Eine einzelne plausible Fehlinterpretation kann den gesamten gemeinsamen Fortschritt abrupt zunichtemachen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Frühere Hinweise bleiben für spätere Vermutungen relevant",
+      "why_it_may_bother_some_players": "Wer sich ältere Hinweise und ihre mögliche Reichweite schlecht merkt, kann sinnvolle Restverbindungen übersehen oder bereits verworfene Gedankengänge wiederholen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Sprachliche und kulturelle Abhängigkeit",
+      "why_it_may_bother_some_players": "Mehrdeutigkeit, Wortformen und gemeinsames Hintergrundwissen sind zentral; bei ungleichen Sprachkenntnissen verliert das Rätsel an Präzision und Fairnessgefühl.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kreative Oberbegriffe für mehrere Wörter suchen",
+      "Freude daran haben, die Denkweise eines vertrauten Gegenübers zu entschlüsseln",
+      "kooperative Rätsel mit asymmetrisch verteilten Informationen mögen",
+      "Risiko und Effizienz unter einem knappen Zugbudget abwägen möchten",
+      "Missverständnisse als unterhaltsamen Teil sozialer Wortspiele akzeptieren",
+      "einfache Regeln mit langfristig wachsender zwischenmenschlicher Meisterschaft schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Wortassoziationen und sprachliche Mehrdeutigkeit wenig reizvoll finden",
+      "kooperative Spiele mit sofortiger Niederlage durch einen einzelnen Fehler vermeiden möchten",
+      "lange stille Denkpausen beim Hinweisgeben als störend empfinden",
+      "ein stark thematisches oder erzählerisches Agentenerlebnis erwarten",
+      "bei unterschiedlichen Sprachkenntnissen möglichst gleiche Voraussetzungen benötigen",
+      "Rätsel bevorzugen, deren Lösung unabhängig von der Denkweise anderer Personen eindeutig herleitbar ist"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "social",
+      "puzzle_like",
+      "highly_interactive",
+      "group_dependent",
+      "high_agency",
+      "reactive",
+      "low_downtime",
+      "controlled",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "collaborative_deduction",
+      "cooperative_word_association",
+      "asymmetric_information_puzzle",
+      "restricted_communication_game",
+      "risk_managed_cooperation"
+    ],
+    "primary_experience_family": "Kooperatives Wortassoziations- und Deduktionsspiel",
+    "secondary_experience_families": [
+      "Asymmetrisches Informationsrätsel",
+      "Eingeschränktes Kommunikationsspiel",
+      "Kooperatives Risikomanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Codenames Duett ist ein kooperatives Wortassoziationsspiel, in dem beide Seiten abwechselnd Einwort-Hinweise geben und Begriffe erraten. Unterschiedliche Ansichten derselben Schlüsselkarte verteilen Ziel- und Gefahrenwissen asymmetrisch, sodass niemand das Rätsel allein kontrollieren kann. Der Kernreiz liegt darin, mehrere Zielwörter effizient zu bündeln, ohne neutrale Begriffe oder einen sofort tödlichen Attentäter nahezulegen. Die Interaktion ist sehr hoch, aber nicht konfrontativ; Erfolg hängt von Sprachgefühl, Risikobereitschaft und dem Verständnis für die Denkweise des Gegenübers ab. Zufall erzeugt vor allem wechselnde Ausgangsrätsel, während Entscheidungen das Ergebnis stark bestimmen. Das Spiel wirkt fokussiert, angespannt und oft humorvoll, kann jedoch durch lange Hinweissuche stocken. Es passt besonders zu Menschen, die kreative Sprachrätsel, geteiltes Wissen und produktive Missverständnisse mögen.",
+    "preference_match_signals": [
+      "mag kooperative Wortspiele",
+      "mag kreative Assoziationen",
+      "mag asymmetrisch verteilte Informationen",
+      "mag soziale Deduktion ohne Verräter",
+      "mag Risikomanagement unter Zeitdruck",
+      "mag hohe Interaktion bei einfachen Grundregeln",
+      "mag gruppenabhängige Rätsel"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine sprachabhängigen Spiele",
+      "mag keine abrupten Niederlagen durch Einzelfehler",
+      "möchte ein stark erzählerisches Thema",
+      "mag keine offenen Denkpausen",
+      "bevorzugt objektiv herleitbare Rätsellösungen",
+      "mag keine stark partnerabhängigen Spiele"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "word_association",
+      "deduction",
+      "asymmetric_information",
+      "restricted_communication",
+      "high_interaction",
+      "risk_management",
+      "group_dependent",
+      "low_downtime",
+      "creative_clue_giving",
+      "shared_puzzle"
+    ],
+    "embedding_text": "Codenames Duett ist ein kooperatives Wortassoziations- und Deduktionsspiel. Ein Raster aus Begriffen wird über eine doppelseitige Schlüsselkarte bewertet; beide Seiten sehen unterschiedliche Zielwörter und Gefahren. Abwechselnd gibt man genau einen Wort-Hinweis samt Zahl und versucht danach, die Hinweise des Gegenübers zu deuten. Die zentrale Entscheidung besteht darin, mehrere Ziele effizient unter einem Oberbegriff zu bündeln, ohne neutrale Wörter oder einen Attentäter nahezulegen. Sichere Einzelhinweise schonen das Fehlerrisiko, reichen wegen des begrenzten Zugbudgets aber oft nicht aus. Die Interaktion ist sehr hoch und vollständig kooperativ: Erfolg hängt davon ab, wie gut man Sprachgebrauch, Vorwissen und Assoziationsmuster des Gegenübers einschätzt. Zufällige Begriffs- und Schlüsselkombinationen schaffen variable Rätsel, während der Ausgang überwiegend durch Hinweisqualität, Interpretation und Risikowahl bestimmt wird. Das Spiel fühlt sich fokussiert, angespannt und häufig spielerisch-komisch an. Gelungene Mehrfachhinweise erzeugen Cleverness, Erleichterung und Verbundenheit; Fehlassoziationen führen zu Lachen, Frust oder einer abrupten Niederlage. Das Agententhema stützt die Begriffe Zielperson und Attentäter, bleibt aber hinter dem abstrakten Sprachrätsel zurück. Während fremder Denkzeit bleibt man durch Rasteranalyse beteiligt, doch perfektionistische Hinweisgeber können längere Pausen verursachen. Besonders passend ist es für Menschen, die kreative Sprachrätsel, asymmetrisches Wissen, enge Zusammenarbeit und gruppenabhängige Kommunikation mögen; weniger passend für Personen, die eindeutige Logikrätsel, starke Narration oder geringe Abhängigkeit von gemeinsamen Sprachkenntnissen bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humor, Denkpausen und wahrgenommene Schwierigkeit hängen stark von Sprachkenntnissen, Vertrautheit und Assoziationsstil der Beteiligten ab.",
+      "Die Bedeutung der Kampagnenkarte variiert danach, ob einzelne Partien oder die fortlaufende Missionsstruktur genutzt werden."
+    ]
+  }
+}

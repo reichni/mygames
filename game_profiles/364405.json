@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne Big Box 7",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Reihum zieht und legt man Landschaftsplättchen, erweitert damit gemeinsam eine mittelalterliche Landkarte und setzt Gefolgsleute auf Städte, Straßen, Klöster oder Felder. Der Reiz liegt in der Verbindung aus leicht zugänglichem Legespiel, räumlichem Taktieren und der Entscheidung, ob man eigene Projekte sicher ausbaut oder sich in fremde Wertungen drängt. Die Big Box bündelt das Grundspiel mit mehreren Erweiterungen, die das Erlebnis je nach Auswahl von klar und elegant bis deutlich unruhiger und konfrontativer verändern.",
+    "core_hook": "Jedes gelegte Plättchen baut zugleich die gemeinsame Landschaft aus und verändert, welche Gebiete abgeschlossen, geteilt, übernommen oder absichtlich offengehalten werden können.",
+    "player_mindset": "Wo passt mein gezogenes Plättchen am gewinnbringendsten, welche Figur kann ich binden oder zurückgewinnen, und kann ich mich an ein lukratives Gebiet anschließen, ohne den anderen eine noch bessere Gelegenheit zu geben?",
+    "one_paragraph_summary": "Carcassonne ist ein taktisches Landschaftslegespiel, in dem aus einfachen Platzierungsregeln ein zunehmend umkämpftes gemeinsames Raumgefüge entsteht. Der Plättchenzug begrenzt die unmittelbaren Möglichkeiten, doch die Wahl des Einbauorts, das Haushalten mit Gefolgsleuten und das Timing von Abschlüssen bieten spürbare Kontrolle. Interaktion entsteht vor allem durch Anschluss, Mehrheiten, Blockaden und Konkurrenz um wertvolle Flächen, nicht durch klassische Angriffe. Die Big Box ist modular: Das Grundspiel bleibt übersichtlich, während große und kleine Erweiterungen zusätzliche Wertungen, Figuren, Zufallseffekte und Konfliktmöglichkeiten einführen. Dadurch schwanken Komplexität, Tempo und Konfrontation merklich mit der gewählten Zusammenstellung."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht ein Landschaftsplättchen, legt es passend an die bestehende Auslage und entscheidet anschließend, ob und wo eine begrenzte eigene Figur eingesetzt wird. Während Städte, Straßen und Klöster wachsen, versucht man Wertungen auszulösen, Figuren rechtzeitig zurückzubekommen, Mehrheiten zu sichern und gegnerische Projekte räumlich zu beeinflussen. Die enthaltenen Erweiterungen ergänzen unter anderem zusätzliche Figuren, Wertungsanreize und Ereignisse, bleiben aber modular.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Gemeinsame Landschaft taktisch formen",
+        "explanation": "Jedes Plättchen muss geometrisch passen und kann mehrere Gebiete zugleich erweitern, abschließen oder voneinander abschneiden. Gute Züge verbinden unmittelbare Punkte mit der langfristigen Form der Auslage."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Aus einem zufälligen Plättchen das Beste machen",
+        "explanation": "Da das nächste Plättchen nicht sicher planbar ist, arbeitet man mit der aktuellen Auslage und improvisiert zwischen eigenem Ausbau, Anschluss an fremde Projekte und defensiver Platzierung."
+      },
+      {
+        "type": "resource_management",
+        "label": "Gefolgsleute binden und zurückholen",
+        "explanation": "Figuren sind knapp und bleiben häufig bis zum Abschluss eines Gebiets gebunden. Man wägt laufend zwischen lukrativen Langzeitprojekten und schnell abschließbaren Wertungen ab."
+      },
+      {
+        "type": "interaction",
+        "label": "Mehrheiten und Anschlüsse beeinflussen",
+        "explanation": "Spieler können sich über getrennte Gebietsabschnitte in fremde Projekte einklinken, Mehrheiten teilen oder übernehmen und durch die Landschaftsform Abschlüsse erleichtern oder erschweren."
+      },
+      {
+        "type": "timing",
+        "label": "Wertungen im richtigen Moment auslösen",
+        "explanation": "Ein Abschluss bringt Punkte und Figuren zurück, kann aber zugleich Mitspieler belohnen. Deshalb ist nicht nur der Wert eines Gebiets wichtig, sondern auch der Zeitpunkt seiner Fertigstellung."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Karte entsteht als gemeinsames räumliches System, sodass selbst ein Zug für den eigenen Vorteil fast immer neue Möglichkeiten oder Hindernisse für andere schafft.",
+      "Der zufällige Plättchenzug erzeugt taktische Aufgaben, während die Platzierungsfreiheit meist mehrere sinnvolle Antworten offenlässt.",
+      "Gebiete können indirekt umkämpft werden, indem zunächst getrennte Abschnitte später verbunden und ihre Mehrheiten neu bestimmt werden.",
+      "Die Knappheit der Gefolgsleute macht das Fertigstellen von Gebieten zugleich zu einer Punkte- und Ressourcenentscheidung.",
+      "Die Big Box erlaubt eine stark modulare Erfahrung: Erweiterungen können Handel, zusätzliche Mehrheiten, Sonderfiguren, Ereignisse und weitere Wertungsziele hinzufügen.",
+      "Die fertige Landschaft dokumentiert den Verlauf der Partie sichtbar und erzeugt ein gemeinsames Baugefühl trotz klarer Konkurrenz."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle bauen an derselben Landschaft. Anschlüsse, Mehrheiten, blockierte Bauformen und gemeinsam gewertete Gebiete sorgen dafür, dass fremde Züge die eigenen Optionen regelmäßig verändern; mit bestimmten Erweiterungen wird dies noch deutlicher.",
+    "tension": "Spannung entsteht durch offene Großprojekte, knappe Gefolgsleute, drohende Mehrheitswechsel und die Frage, ob passende Abschlussplättchen rechtzeitig erscheinen. Gegen Ende gewinnen unfertige Gebiete und Feldwertungen zusätzliches Gewicht.",
+    "confrontation": "Konflikt ist meist räumlich und indirekt: Man drängt sich in Gebiete, erschwert Abschlüsse oder konkurriert um Mehrheiten. Das kann scharf gespielt werden, fühlt sich aber weniger wie ein direkter Angriff als wie opportunistische Gebietskonkurrenz an.",
+    "planning_vs_reacting": "Man kann Landschaftsformen, Figurenökonomie und langfristige Feldpositionen planen, kennt aber das nächste eigene Plättchen nicht sicher. Deshalb dominiert taktische Anpassung innerhalb eines groben Plans.",
+    "uncertainty_and_luck": "Der Plättchenzug bestimmt, welche Formen im jeweiligen Zug verfügbar sind, und kann besonders bei dringend benötigten Abschlüssen entscheidend wirken. Die große Zahl möglicher Einbauorte und das Wissen um den Plättchenbestand erlauben jedoch Risikomanagement; einige Erweiterungsmodule erhöhen die Varianz.",
+    "communication": "Verbale Kommunikation ist regeltechnisch kaum nötig. Tischgespräche, Hinweise auf Bedrohungen oder informelle Absprachen können vorkommen, sind aber nicht der Kern des Systems.",
+    "downtime_and_parallel_play": "Die einzelnen Züge sind grundsätzlich kurz, und man beobachtet die wachsende Karte sinnvoll. Vorausplanung ist nur begrenzt möglich, weil fremde Platzierungen die Lage verändern; mit vielen Erweiterungen und grübelnden Spielern können Züge deutlich länger werden.",
+    "humor": "Humor entsteht höchstens beiläufig durch ungewöhnliche Landschaftsformen, missglückte Plättchenzüge oder Schadenfreude bei blockierten Projekten. Das Spiel selbst ist nicht auf Komik ausgerichtet.",
+    "emotional_intensity": "Mehrheitsübernahmen, das Auftauchen eines dringend benötigten Plättchens und riskante Großprojekte erzeugen Freude, Ärger und Erleichterung. Die Intensität bleibt meist kontrolliert, kann in konfrontativen Gruppen aber deutlich steigen.",
+    "theme": "Straßen, Städte, Klöster und Landschaften werden nachvollziehbar aufgebaut und abgeschlossen, wodurch das Thema die räumliche Logik unterstützt. Viele Wertungen und Sonderregeln bleiben dennoch abstrahiert; die Erweiterungen variieren in ihrer thematischen Plausibilität.",
+    "player_agency": "Obwohl das gezogene Plättchen zufällig ist, entscheidet man frei über seinen legalen Einbauort und den Figureneinsatz. Geschick zeigt sich darin, flexible Projekte anzulegen, Wahrscheinlichkeiten zu berücksichtigen und gegnerische Chancen mitzudenken.",
+    "mistakes_and_recovery": "Zu viele gebundene Figuren, schlecht abgesicherte Mehrheiten oder leicht blockierbare Großprojekte können lange nachwirken. Neue Plättchen und opportunistische Anschlüsse eröffnen Erholungschancen, doch verlorene Figurenökonomie oder große gegnerische Wertungen lassen sich nicht immer kompensieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "majority_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "resource_competition"
+    ],
+    "description": "Die Interaktion liegt in der gemeinsam veränderten Geografie. Spieler können fremde Gebiete vervollständigen, sich über spätere Verbindungen an ihnen beteiligen, Mehrheiten angreifen oder durch ungünstige Kanten und Lücken die Fertigstellung erschweren. Manche Züge helfen mehreren Beteiligten zugleich, andere dienen fast ausschließlich der Verweigerung. Die Big-Box-Module können zusätzliche direkte Eingriffe und konkurrierende Anreize einführen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "resource_management",
+      "timing",
+      "risk_management",
+      "opportunism",
+      "probability_assessment",
+      "threat_assessment",
+      "prioritization"
+    ],
+    "description": "Jeder Zug beginnt mit einem vorgegebenen Plättchen, doch dessen Platzierung kann Punkte, Figurenverfügbarkeit, Mehrheiten und die zukünftige Geometrie gleichzeitig beeinflussen. Man entscheidet zwischen schnellem Abschluss, langfristigem Ausbau, defensiver Störung und opportunistischem Anschluss. Mit wachsender Auslage und zusätzlichen Modulen nimmt die Zahl relevanter Folgen zu.",
+    "interesting_dilemmas": "Soll ein Gebiet jetzt abgeschlossen werden, obwohl ein Mitspieler mitwertet, oder bleibt es offen und bindet weiter Figuren? Ist ein großer, riskanter Bau besser als eine kleine sichere Wertung? Nutzt man ein seltenes passendes Plättchen für das eigene Projekt, zum Blockieren oder zum Eindringen in eine fremde Mehrheit? Besonders Felder verlangen die Abwägung zwischen früher Bindung und späterem Ertrag.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein unbedachter Figureneinsatz kann eine knappe Ressource für lange Zeit festsetzen. Räumliche Fehler sind häufig dauerhaft, weil gelegte Plättchen nicht korrigiert werden und ein schlecht geformtes Gebiet unter Umständen kaum noch abschließbar ist.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply",
+      "random_events"
+    ],
+    "description": "Die zentrale Unsicherheit ist der verdeckte Plättchenzug aus einem gemeinsamen Vorrat. Man kennt die möglichen Landschaftsformen grundsätzlich, aber weder ihre Reihenfolge noch, wer ein bestimmtes Plättchen erhält. Gegnerische Platzierungen verändern zusätzlich die offenen Anschlüsse. Variable Erweiterungsauswahl und einzelne zufallsbetonte Module erhöhen die Schwankung gegenüber dem Grundspiel.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Gemeinsamer Aufbau einer mittelalterlich geprägten Landschaft mit Städten, Straßen, Klöstern, Feldern und den durch Erweiterungen ergänzten Handels- und Sonderelementen.",
+    "integration_level": "supported",
+    "description": "Das Anlegen passender Landschaftsteile und das Abschließen zusammenhängender Gebiete vermitteln den Aufbau einer Region unmittelbar. Gefolgsleute stehen nachvollziehbar für unterschiedliche Nutzungen der Landschaft, doch Mehrheitsregeln und Punktwerte sind primär spielerische Abstraktionen. Die Erweiterungen ergänzen thematische Motive, ohne das Spiel zu einer ausgeprägten Simulation oder Erzählung zu machen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "analytical",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche offenen Kanten entstehen, ob eigene Gebiete bedroht oder abgeschlossen werden und wo sich neue Anschlussmöglichkeiten ergeben. Häufig bewertet man das gezogene Plättchen des aktiven Spielers mit, kann den eigenen nächsten Zug aber erst nach dem eigenen Ziehen konkret planen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "tension",
+      "anticipation",
+      "cleverness",
+      "rivalry"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "surprise",
+      "schadenfreude",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Das Schließen einer großen Stadt oder das geschickte Übernehmen einer Mehrheit erzeugt deutliche Befriedigung. Offene Projekte schaffen Erwartung und Druck, während unpassende Plättchen oder gezielte Blockaden frustrieren können. Die gemeinsam entstandene Landschaft vermittelt am Ende zusätzlich ein sichtbares Gefühl von Aufbau und Abschluss."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "schadenfreude",
+      "player_interaction"
+    ],
+    "description": "Komische Momente entstehen eher aus der Gruppe, etwa wenn ein vermeintlich sicheres Projekt überraschend übernommen wird oder ein dringend benötigtes Plättchen bei jemand anderem landet. Systematischer Humor ist kein tragendes Element.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "resource_denial"
+    ],
+    "description": "Konflikt wird über die Landschaft ausgetragen. Man kann sich in wertvolle Gebiete verbinden, Mehrheiten verstärken, Bauformen absichtlich erschweren oder ein Plättchen so nutzen, dass es einem Gegner nicht zugutekommt. Die Grundregeln erlauben sowohl friedliches Nebeneinander als auch scharfes Spiel; einige enthaltene Erweiterungen erhöhen die direkte Reibung.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus Ziehen, Anlegen, optionalem Einsetzen und möglicher Wertung ist klar und wiederholt sich flüssig. Die wachsende Karte erhöht jedoch die Zahl legaler und strategisch relevanter Positionen. Werden viele Module kombiniert, können zusätzliche Prüfungen und Sonderfälle den eleganten Kern überlagern.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Bei zügigen Entscheidungen bleibt die Wartezeit gering, zumal fremde Züge die gemeinsame Karte relevant verändern. Längere Pausen entstehen, wenn Spieler jedes mögliche Einbaufeld prüfen oder zahlreiche Erweiterungsregeln und Wertungsfolgen berücksichtigen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der grundlegende Zugablauf ist leicht erfassbar, doch gutes Spiel verlangt räumliche Voraussicht, Kenntnis der noch verfügbaren Plättchen, effizienten Figureneinsatz und ein Gespür für Mehrheitsangriffe. Die Big Box erhöht die Regelbreite modular; nicht alle Erweiterungen sollten für ein klares Erlebnis gleichzeitig verwendet werden.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Landschaft ist klein und offen, Figuren werden in erste Projekte investiert und langfristige Feldpositionen vorbereitet. Frühe Entscheidungen schaffen räumliche Strukturen, ohne den weiteren Verlauf vollständig festzulegen.",
+    "midgame": "Mehrere Gebiete wachsen gleichzeitig, Figuren werden knapp und erste Mehrheitskämpfe oder Blockaden werden sichtbar. Die Karte bietet mehr Anschlussstellen, wodurch taktische Alternativen und Wechselwirkungen zunehmen.",
+    "endgame": "Der schrumpfende Plättchenvorrat macht offene Projekte riskanter. Spieler versuchen letzte Abschlüsse, sichern Endwertungen und bewerten besonders Felder sowie unvollendete Gebiete; das Schlussplättchen kann noch wichtige Verschiebungen auslösen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Die zufällige Reihenfolge der Landschaftsplättchen erzeugt jedes Mal eine andere Karte und andere räumliche Probleme. Die Big Box steigert die Variabilität durch eine umfangreiche modulare Auswahl aus großen und kleinen Erweiterungen. Unterschiedliche Kombinationen verschieben den Schwerpunkt zwischen klarer Flächenplanung, Mehrheitskampf, Zusatzwertungen und zufälligeren Ereignissen. Auch der Spielstil der Gruppe prägt stark, ob Gebiete eher kooperativ geteilt oder aggressiv umkämpft werden."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit vom gezogenen Landschaftsplättchen",
+      "why_it_may_bother_some_players": "Ein dringend benötigter Abschluss kann ausbleiben oder bei einem Mitspieler erscheinen, obwohl die eigene Planung räumlich sinnvoll war.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Entscheidungen und gebundene Figuren",
+      "why_it_may_bother_some_players": "Ein schlecht platzierter Gefolgsmann oder ein kaum abschließbares Gebiet kann die eigene Handlungsfähigkeit über einen langen Abschnitt einschränken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele mögliche Einbauorte auf einer großen Landschaft",
+      "why_it_may_bother_some_players": "Wer jede legale Position und alle Mehrheitsfolgen prüfen möchte, kann den ansonsten einfachen Zugablauf deutlich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Modulare Erweiterungen mit zusätzlichen Sonderregeln",
+      "why_it_may_bother_some_players": "Zu viele gleichzeitig verwendete Module können die Klarheit des Grundsystems verwässern und zusätzliche Wertungsprüfungen erzeugen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Opportunistische Übernahmen und Blockaden",
+      "why_it_may_bother_some_players": "Obwohl der Konflikt indirekt ist, können gezieltes Eindringen in große Gebiete und das Erschweren von Abschlüssen persönlich oder destruktiv wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Platzierungen können fremde Wertungen unterschiedlich stark beeinflussen",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, hat gelegentlich die Möglichkeit, durch Abschluss, Anschluss oder Blockade den Ausgang zwischen anderen mitzuentscheiden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einfachen Legeregeln räumlich anspruchsvolle Entscheidungen entwickeln",
+      "taktische Anpassung an zufällig verfügbare Optionen mögen",
+      "indirekte Interaktion über Mehrheiten, Anschlüsse und Blockaden schätzen",
+      "knappe Figurenressourcen und das Timing von Wertungen interessant finden",
+      "ein Grundsystem durch modular wählbare Erweiterungen variieren möchten",
+      "Freude an einer gemeinsam entstehenden, am Ende sichtbaren Landschaft haben"
+    ],
+    "less_suitable_for_players_who": [
+      "jeden Zug langfristig und ohne zufällige Einschränkung vorausplanen möchten",
+      "das Eindringen in eigene Projekte oder gezielte Blockaden frustrierend finden",
+      "bei räumlichen Spielen ungern viele mögliche Platzierungen prüfen",
+      "ein stark erzählerisches oder immersives Rollengefühl erwarten",
+      "alle enthaltenen Module gleichzeitig nutzen möchten, ohne zusätzliche Sonderregeln und Verwaltungsaufwand",
+      "Zufall beim Zugang zu entscheidenden Abschlussplättchen als unfair empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "spatial",
+      "reactive",
+      "opportunistic",
+      "highly_interactive",
+      "controlled",
+      "high_agency",
+      "highly_variable",
+      "methodical",
+      "competitive"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying",
+      "spatial_majority_competition",
+      "shared_map_building",
+      "opportunistic_area_connection",
+      "modular_family_strategy"
+    ],
+    "primary_experience_family": "Taktisches Landschaftslegespiel mit gemeinsamer Auslage",
+    "secondary_experience_families": [
+      "Räumlicher Mehrheitswettstreit",
+      "Modulares Familienspiel",
+      "Opportunistisches Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Carcassonne Big Box 7 verbindet das zugängliche Ziehen und Anlegen von Landschaftsplättchen mit räumlicher Taktik, knapper Figurenökonomie und indirektem Mehrheitskampf. Man baut Städte, Straßen, Klöster und Felder, entscheidet über Figureneinsätze und versucht, Projekte im richtigen Moment abzuschließen oder sich an fremde Wertungen anzuschließen. Die gemeinsame Karte erzeugt hohe Interaktion durch Blockaden, Verbindungen und Positionsdruck, obwohl kaum gesprochen werden muss. Der zufällige Plättchenzug verlangt Improvisation und kann einzelne Vorhaben begünstigen oder vereiteln; die freie Platzierung erhält dennoch ein hohes Maß an Kontrolle. Die Big Box bietet zahlreiche modular kombinierbare Erweiterungen, wodurch Varianz, Regelbreite und Konfliktgrad schwanken. Sie passt besonders zu Spielern, die räumliche Entscheidungen, taktische Anpassung und opportunistische Interaktion mögen.",
+    "preference_match_signals": [
+      "mag räumliche Taktik",
+      "mag indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Mehrheitskonkurrenz",
+      "mag knappe Figurenressourcen",
+      "mag modulare Erweiterungen",
+      "mag gemeinsam entstehende Karten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen zufälligen Plättchenzug",
+      "mag keine Blockaden oder Mehrheitsübernahmen",
+      "möchte vollständig langfristig planen",
+      "mag keine räumliche Analyse",
+      "möchte ein stark erzählerisches Thema",
+      "mag keine zusätzlichen Sonderregeln durch Erweiterungen"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "spatial",
+      "shared_map",
+      "majority_competition",
+      "blocking",
+      "tactical",
+      "reactive",
+      "meeple_management",
+      "indirect_conflict",
+      "modular_expansions",
+      "variable_setup",
+      "high_agency"
+    ],
+    "embedding_text": "Carcassonne Big Box 7 ist ein taktisches Landschaftslegespiel mit gemeinsamer, ständig wachsender Karte. In jedem Zug wird ein zufällig gezogenes Plättchen passend angelegt; anschließend kann eine knappe Figur auf eine Stadt, Straße, ein Kloster oder ein Feld gesetzt werden. Zentrale Entscheidungen betreffen den besten Einbauort, das Binden und Zurückgewinnen von Figuren, den Zeitpunkt von Abschlüssen sowie die Frage, ob man eigene Projekte ausbaut, fremde Mehrheiten angreift oder gegnerische Gebiete räumlich blockiert. Die Interaktion ist hoch, aber überwiegend indirekt: Anschlüsse, Mehrheiten und offene Kanten verändern fortlaufend die Pläne aller Beteiligten. Kommunikation ist kaum erforderlich. Der Plättchenzug erzeugt deutliche Unsicherheit und zwingt zur taktischen Anpassung, während die Vielzahl möglicher Platzierungen und vorausschauendes Risikomanagement ein hohes Kontrollgefühl erhalten. Das mittelalterliche Landschaftsthema unterstützt die räumliche Logik, bleibt jedoch stärker abstrahiert als erzählerisch. Typische Emotionen sind Befriedigung beim Abschluss großer Gebiete, Spannung um knappe Plättchen, Rivalität bei Mehrheitskämpfen und Frustration über blockierte Projekte. Die Big Box erweitert das Grundsystem modular und kann dadurch mehr Varianz, Sonderwertungen, Konflikt und Regelaufwand erzeugen. Reibungspunkte sind glücksabhängige Abschlussmöglichkeiten, dauerhaft gebundene Figuren, mögliche Grübelzüge und ein überladenes Spiel bei zu vielen Modulen. Besonders passend ist das Erlebnis für Spieler, die räumliche Taktik, opportunistische Interaktion und flexible Planung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die konkrete Intensität einzelner Eigenschaften hängt stark davon ab, welche der enthaltenen Erweiterungsmodule gemeinsam verwendet werden.",
+      "Die Bezeichnung Big Box 7 wird regional nicht immer einheitlich verwendet; das Profil gewichtet deshalb den stabilen Carcassonne-Kern und die modulare Wirkung der Sammlung stärker als einzelne Kleinstmodule."
+    ]
+  }
+}

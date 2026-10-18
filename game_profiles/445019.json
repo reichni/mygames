@@ -1,0 +1,334 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "EXIT: Das Spiel – Die letzte Vorstellung",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In einem rätselhaften Zirkusszenario untersucht man gemeinsam Hinweise, kombiniert Karten und Materialien und entschlüsselt Codes, um das Geschehen hinter der letzten Vorstellung aufzuklären. Der Reiz liegt im Wechsel zwischen konzentrierter Deduktion, kreativer Manipulation des Spielmaterials und plötzlichen Aha-Momenten. Das Erlebnis ist kooperativ, fokussiert und stark von der Qualität der gemeinsamen Ideen abhängig.",
+    "core_hook": "Die Rätsel verlangen nicht nur logisches Kombinieren, sondern auch, das vorhandene Material als veränderbaren Teil der Lösung zu begreifen.",
+    "player_mindset": "Welche Details gehören zusammen, welche Annahme blockiert uns gerade, und lässt sich das Material auf eine Weise lesen oder verändern, die wir noch nicht erwogen haben?",
+    "one_paragraph_summary": "Die letzte Vorstellung ist ein kooperatives Escape-Rätselspiel, in dem eine Gruppe ein Zirkusmysterium schrittweise über Karten, Codes, Bilder und physische Eingriffe in das Material erschliesst. Die Entscheidungen betreffen weniger langfristige Strategie als Beobachtung, Aufgabenverteilung, Hypothesenbildung und den richtigen Einsatz von Hinweisen. Spannung entsteht aus festgefahrenen Denkphasen, dem Wunsch nach einer möglichst eigenständigen Lösung und den befriedigenden Durchbrüchen, wenn zuvor unverbundene Details zusammenpassen. Zufall spielt kaum eine Rolle; Unsicherheit beruht vor allem auf verborgenen Zusammenhängen und noch nicht zugänglichen Informationen. Wie ausgewogen alle beteiligt sind, hängt deutlich von Kommunikation, Rätselerfahrung und der Bereitschaft dominanter Denker ab, andere zu Wort kommen zu lassen."
+  },
+  "core_experience": {
+    "what_you_do": "Man untersucht gemeinsam freigeschaltete Karten und Materialien, sucht Muster und versteckte Informationen, formuliert Lösungsansätze und übersetzt gefundene Ergebnisse über das EXIT-Codiersystem in neue Hinweise. Dabei werden Materialien typischerweise gefaltet, beschrieben, zerschnitten oder anderweitig verändert, wenn ein Rätsel dies nahelegt.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Mehrstufige Rätselketten",
+        "explanation": "Einzelne Beobachtungen werden zu Codes und diese wiederum zu neuen Informationen; der Fortschritt besteht aus klaren Aha-Momenten statt strategischem Ausbau."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Entschlüsseln",
+        "explanation": "Unterschiedliche Personen entdecken verschiedene Details oder verfolgen parallele Ansätze, sodass das Zusammenführen von Beobachtungen ein wesentlicher Teil der Lösung ist."
+      },
+      {
+        "type": "creative_thinking",
+        "label": "Unkonventioneller Materialeinsatz",
+        "explanation": "Die Gruppe muss wiederholt über reine Text- und Zahlenlogik hinausdenken und das physische Spielmaterial als Werkzeug oder Informationsträger behandeln."
+      },
+      {
+        "type": "deduction",
+        "label": "Hinweise richtig verknüpfen",
+        "explanation": "Die Herausforderung liegt darin, relevante Symbole, Bilder und Regeln zu erkennen und aus ihnen eine überprüfbare Lösung abzuleiten."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Zirkusmotiv liefert eine visuell abwechslungsreiche Rätselkulisse und unterstützt die geheimnisvolle Atmosphäre, ohne ein freies Rollenspiel zu erzeugen.",
+      "Das Material darf und muss teilweise dauerhaft verändert werden, wodurch Lösungen körperlicher und überraschender wirken als bei rein kartenbasierten Logikrätseln.",
+      "Ein gestuftes Hinweissystem erlaubt Hilfe, ohne die vollständige Lösung sofort offenzulegen.",
+      "Der Ablauf ist eine weitgehend lineare Folge kuratierter Rätsel; Freiheit entsteht bei den Lösungswegen, nicht bei der Entwicklung der Handlung.",
+      "Das Erlebnis ist auf einmaliges Entdecken ausgelegt, da bekannte Lösungen und verändertes Material eine Wiederholung weitgehend entwerten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 0,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 1,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist vollständig kooperativ: Beobachtungen werden geteilt, Hypothesen gemeinsam geprüft und Teillösungen zusammengeführt. Es gibt jedoch keine mechanische Gegnerschaft oder Verhandlung.",
+    "tension": "Druck entsteht vor allem durch hartnäckige Rätsel, den Wunsch, ohne Hinweise auszukommen, und die Erwartung des nächsten Durchbruchs. Wer ohne Zeit- oder Leistungsdruck spielt, erlebt die Spannung eher als konzentrierte Neugier.",
+    "confrontation": "Das System erzeugt keinen Konflikt zwischen den Beteiligten. Reibung kann höchstens sozial entstehen, wenn Lösungsansätze übergangen oder Materialien vorschnell verändert werden.",
+    "planning_vs_reacting": "Langfristige Planung ist kaum relevant. Man reagiert auf neu freigeschaltete Informationen, sortiert offene Rätsel und wechselt den Ansatz, sobald eine Hypothese nicht trägt.",
+    "uncertainty_and_luck": "Die Lösung ist deterministisch und Zufall beeinflusst den Ausgang praktisch nicht. Unsicherheit entsteht aus verborgenen Zusammenhängen, mehrdeutigen Details und der Frage, welche Denkoperation ein Rätsel verlangt.",
+    "communication": "Verbaler Austausch ist zentral, weil Details vorgelesen, Symbole beschrieben und Ideen abgeglichen werden. Schweigsames Parallelrätseln ist möglich, doch die entscheidenden Fortschritte verlangen meist das Zusammenführen der Ergebnisse.",
+    "downtime_and_parallel_play": "Mehrere Personen können Materialien gleichzeitig untersuchen oder verschiedene Hypothesen verfolgen. Wartezeit entsteht vor allem dann, wenn nur ein einzelnes Objekt relevant ist oder eine Person die Diskussion und Handhabung dominiert.",
+    "humor": "Humor ist kein tragendes Element. Gelegentliche komische Fehlinterpretationen oder gruppeninterne Kommentare können für Lachen sorgen, stammen aber überwiegend von den Beteiligten.",
+    "emotional_intensity": "Aha-Momente erzeugen deutliche Erleichterung und gemeinsame Freude; längere Sackgassen können ebenso spürbare Frustration auslösen. Die Intensität bleibt auf Rätselerfolg konzentriert und ist nicht konfliktgetrieben.",
+    "theme": "Zirkusbilder, Requisiten und das Mysterium rahmen die Rätsel nachvollziehbar und geben ihnen Atmosphäre. Wie bei vielen Escape-Rätselspielen bleibt ein Teil der Aufgaben jedoch als konstruierte Code- und Logikprüfung erkennbar.",
+    "player_agency": "Die Gruppe entscheidet selbst, welche Hinweise sie untersucht, wann sie Hilfe nutzt und welche Hypothese sie verfolgt. Der vorgesehene Lösungsweg und die lineare Freischaltung begrenzen diese Freiheit jedoch deutlich.",
+    "mistakes_and_recovery": "Falsche Codes oder Denkwege kosten hauptsächlich Zeit und gegebenenfalls Wertung. Problematischer sind vorschnelle irreversible Eingriffe in das Material, die sich meist improvisatorisch auffangen lassen, aber den Ablauf stören können."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Alle arbeiten auf dieselbe Lösung hin. Die wichtigste Interaktion besteht darin, Beobachtungen verständlich zu kommunizieren, Ideen anderer weiterzuführen und gemeinsam zu entscheiden, ob eine Hypothese belastbar genug für einen Codeversuch oder eine irreversible Materialveränderung ist.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "creative_thinking",
+      "cooperation",
+      "prioritization",
+      "tactical_adaptation"
+    ],
+    "description": "Der Entscheidungsraum besteht aus der Auswahl relevanter Hinweise, dem Erkennen von Mustern, dem Verteilen offener Denkaufgaben und dem Prüfen konkurrierender Interpretationen. Es gibt keine ökonomische Optimierung oder langfristige Strategie; entscheidend ist, die richtige Frage an das Material zu stellen.",
+    "interesting_dilemmas": "Die Gruppe wägt ab, ob sie einen unsicheren Ansatz weiterverfolgt, einen Code riskiert, Material dauerhaft verändert oder eine Hinweiskarte nutzt. Hinzu kommt die soziale Entscheidung, wann man eine eigene Idee durchsetzt und wann man Raum für andere Perspektiven lässt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehlinterpretationen führen meist nur zu Umwegen oder zusätzlicher Hilfe. Unbedachte Schnitte, Faltungen oder Beschriftungen können stärker stören, weil das Material nicht ohne Weiteres in den Ausgangszustand zurückkehrt.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "asymmetric_information"
+    ],
+    "description": "Zu Beginn ist unklar, welche Details relevant sind und welche Informationen erst durch gelöste Codes zugänglich werden. Asymmetrische Information entsteht informell, wenn verschiedene Personen unterschiedliche Karten oder Materialteile untersuchen; sie wird durch Kommunikation aufgehoben.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein geheimnisvoller Zirkus und die Aufklärung der Ereignisse rund um eine letzte Vorstellung.",
+    "integration_level": "supported",
+    "description": "Die Zirkuskulisse prägt Bilder, Hinweise und die geheimnisvolle Rahmung der Rätsel. Sie macht viele Aufgaben anschaulich, doch die eigentliche Tätigkeit bleibt überwiegend das Entschlüsseln bewusst konstruierter Codes und Logikaufgaben statt eine umfassende Simulation von Ermittlungsarbeit.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Es gibt keine festen individuellen Züge. Alle können gleichzeitig Karten lesen, Details suchen, Notizen machen, Material untersuchen oder auf die Ideen anderer reagieren; bei einem zentralen Objekt bündelt sich die Aufmerksamkeit zeitweise auf eine Person.",
+    "communication_style": [
+      "cooperation",
+      "information_sharing",
+      "strategic_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "frustration"
+    ],
+    "secondary": [
+      "anticipation",
+      "surprise",
+      "relief",
+      "accomplishment",
+      "camaraderie"
+    ],
+    "description": "Das emotionale Muster wechselt zwischen neugieriger Untersuchung, wachsender Frustration in Sackgassen und gemeinsamer Erleichterung beim Durchbruch. Besonders starke Momente entstehen, wenn eine ungewöhnliche Nutzung des Materials plötzlich plausibel wird."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "social_misreads",
+      "unexpected_outcomes"
+    ],
+    "description": "Komik entsteht eher aus falschen Theorien, übersehenen Offensichtlichkeiten und Kommentaren der Gruppe als aus einem systematisch humoristischen Design.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Das Spiel enthält keine vorgesehene Konkurrenz, Angriffe oder Verratsmechanismen. Unterschiedliche Meinungen über Lösungswege werden kooperativ ausgehandelt.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Folge von Untersuchung, Hypothesenbildung, Codeprüfung und Freischaltung neuer Informationen. Gelungene Rätsel erzeugen einen flüssigen Sog; bei einem übersehenen Detail kann der Fortschritt abrupt stocken, bis ein Perspektivwechsel oder Hinweis hilft.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Da es keine feste Zugreihenfolge gibt, können sich alle laufend beteiligen. Wahrgenommene Wartezeit entsteht hauptsächlich, wenn nur eine Person ein wichtiges Materialteil lesen oder bearbeiten kann oder wenn ein besonders schneller Rätsler die nächsten Schritte allein vorwegnimmt.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur des Codierens und Prüfens ist schnell verständlich; die eigentliche Herausforderung liegt in der Rätselsprache, im genauen Beobachten und im Erkennen, wann konventionelle Logik nicht ausreicht.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Gruppe orientiert sich im Szenario, sichtet zugängliche Informationen und versucht zu erkennen, welche Rätselstränge bereits bearbeitbar sind.",
+    "midgame": "Gelöste Codes öffnen weitere Materialien und erzeugen einen Rhythmus aus Fortschritt und neuen Fragezeichen. Hier wechseln parallele Untersuchungen und gemeinsame Konzentration auf hartnäckige Aufgaben.",
+    "endgame": "Die letzten Erkenntnisse führen die Rätselkette und das Zirkusmysterium zusammen. Die Wirkung hängt davon ab, ob die Schlussaufgaben eigenständig gelöst werden oder erst nach längerer Blockade und intensiver Hinweishilfe fallen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "very_low",
+    "strategic_variety": "very_low",
+    "group_variability": "low",
+    "description": "Die Rätsel und Lösungen sind fest vorgegeben, und das Material wird im Verlauf typischerweise dauerhaft verändert. Nach Kenntnis der Lösungen bleibt kaum eigener Entdeckungswert; allenfalls das Begleiten einer neuen Gruppe bietet noch ein anderes soziales Erlebnis."
+  },
+  "friction_points": [
+    {
+      "type": "repetitive_play",
+      "aspect": "Praktisch einmaliges Erlebnis",
+      "why_it_may_bother_some_players": "Bekannte Lösungen beseitigen den zentralen Entdeckungsreiz, und verändertes Material erschwert eine erneute Nutzung.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Ungleich verteilte Beteiligung",
+      "why_it_may_bother_some_players": "Schnelle oder sehr durchsetzungsstarke Rätsler können Zusammenhänge aussprechen und Material bearbeiten, bevor andere eigene Entdeckungen machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Rätsel stehen klar über Handlung und Rollenverkörperung",
+      "why_it_may_bother_some_players": "Wer vor allem eine verzweigte Geschichte oder echte Ermittlungsfreiheit erwartet, kann die lineare Folge konstruierter Aufgaben als künstlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Irreversible Veränderung des Materials",
+      "why_it_may_bother_some_players": "Schneiden, Falten oder Beschriften kann Personen hemmen, die Spielmaterial ungern beschädigen oder einen Fehlgriff fürchten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Mögliche Sackgassen",
+      "why_it_may_bother_some_players": "Wenn die Gruppe die beabsichtigte Denkoperation nicht erkennt, kann der Spielfluss trotz gestuftem Hinweissystem längere Zeit vollständig zum Stillstand kommen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam Codes, Bilder und versteckte Zusammenhänge entschlüsseln",
+      "Freude an klaren Aha-Momenten und kreativer Materialmanipulation haben",
+      "kooperative Spiele ohne Zugreihenfolge und ohne Konkurrenz bevorzugen",
+      "bereit sind, Beobachtungen laut zu teilen und fremde Ideen weiterzuentwickeln",
+      "ein einmaliges, kuratiertes Rätselerlebnis einer langfristig wiederholbaren Strategie vorziehen",
+      "bei einer Denkblockade ein gestuftes Hinweissystem akzeptieren"
+    ],
+    "less_suitable_for_players_who": [
+      "hohe Wiederspielbarkeit oder variable Lösungswege erwarten",
+      "Spielmaterial grundsätzlich nicht beschriften, falten oder zerschneiden möchten",
+      "langfristige Strategie, Ressourcenaufbau oder kompetitiven Druck suchen",
+      "lineare Rätselketten und bewusst konstruierte Codes als künstlich empfinden",
+      "in kooperativen Denkspielen leicht von dominanten Mitspielern übergangen werden",
+      "bei längeren Sackgassen schnell die Geduld verlieren"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "puzzle_like",
+      "deduction_focused",
+      "focused",
+      "thematic",
+      "high_agency",
+      "low_downtime",
+      "group_dependent",
+      "creative_material_use",
+      "one_shot_experience"
+    ],
+    "similar_experience_tags": [
+      "cooperative_escape_puzzle",
+      "collaborative_deduction",
+      "linear_puzzle_adventure",
+      "creative_material_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives Escape-Rätselspiel",
+    "secondary_experience_families": [
+      "Deduktionsspiel",
+      "Kreatives Materialrätsel",
+      "Lineares Rätselabenteuer"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die letzte Vorstellung ist ein kooperatives Escape-Rätselspiel in einer geheimnisvollen Zirkuskulisse. Die Gruppe untersucht Karten, Bilder und weitere Materialien, verbindet versteckte Hinweise zu Codes und schaltet damit schrittweise neue Informationen frei. Der Kernreiz liegt in gemeinsamen Aha-Momenten sowie in Aufgaben, die neben Logik auch ungewöhnliche physische Eingriffe in das Material verlangen. Es gibt keine Konkurrenz und kaum Zufall; Unsicherheit entsteht aus verborgenen Zusammenhängen und der Frage, welche Denkoperation gerade erforderlich ist. Kommunikation und Aufgabenverteilung halten alle beteiligt, doch schnelle oder dominante Rätsler können das Erlebnis an sich ziehen. Der Ablauf ist kuratiert und weitgehend linear, mit möglichen Sackgassen und einem gestuften Hilfesystem. Passend ist es für Gruppen, die konzentriertes gemeinsames Knobeln und ein einmaliges Entdeckungserlebnis mögen.",
+    "preference_match_signals": [
+      "mag kooperatives Rätsellösen",
+      "mag Deduktion und Codes",
+      "mag kreative Materialmanipulation",
+      "mag gemeinsame Aha-Momente",
+      "mag geringe Zufallsabhängigkeit",
+      "mag Spiele ohne feste Zugreihenfolge",
+      "mag atmosphärische Escape-Szenarien"
+    ],
+    "preference_mismatch_signals": [
+      "möchte hohe Wiederspielbarkeit",
+      "möchte Spielmaterial nicht verändern",
+      "mag keine linearen Rätselketten",
+      "sucht langfristige strategische Planung",
+      "mag keine möglichen Denkblockaden",
+      "möchte kompetitive Interaktion",
+      "mag keine gruppenabhängigen Kooperationsspiele"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "escape_puzzle",
+      "circus_mystery",
+      "deduction",
+      "code_solving",
+      "creative_material_use",
+      "low_luck",
+      "communication",
+      "aha_moments",
+      "linear_progression",
+      "hint_system",
+      "one_shot",
+      "low_downtime"
+    ],
+    "embedding_text": "EXIT: Das Spiel – Die letzte Vorstellung ist ein kooperatives Escape-Rätselspiel mit geheimnisvoller Zirkuskulisse. Die Gruppe untersucht Karten, Bilder, Symbole und physische Materialien, erkennt Muster, bildet Hypothesen und übersetzt Lösungen über ein Codiersystem in neue Informationen. Zentrale Entscheidungen betreffen die Relevanz einzelner Details, die Verteilung offener Aufgaben, das Prüfen konkurrierender Interpretationen und den Zeitpunkt, zu dem ein Hinweis genutzt oder das Material dauerhaft verändert wird. Die Interaktion ist hoch, aber vollständig kooperativ: Beobachtungen müssen ausgesprochen, Teilergebnisse zusammengeführt und ungewöhnliche Ideen gemeinsam getestet werden. Feste Züge gibt es nicht, weshalb paralleles Untersuchen möglich und die Wartezeit meist gering ist. Spannung entsteht aus Sackgassen, dem Wunsch nach einer eigenständigen Lösung und den deutlichen Aha-Momenten beim Durchbruch. Zufall spielt praktisch keine Rolle; Unsicherheit beruht auf verborgenen Zusammenhängen und noch gesperrten Informationen. Das Zirkusthema unterstützt Atmosphäre und Rätselbilder, während die Handlung gegenüber den konstruierten Aufgaben im Hintergrund bleibt. Typische Emotionen sind Neugier, Frustration, Überraschung, Erleichterung und gemeinsames Erfolgserleben. Reibung entsteht durch lineare Lösungen, mögliche Denkblockaden, irreversible Materialveränderungen und dominante Rätsler, die anderen Entdeckungen vorwegnehmen. Das Spiel passt zu Gruppen, die konzentrierte Kommunikation, kreative Materialrätsel und ein einmaliges, weitgehend deterministisches Escape-Erlebnis mögen; für strategische Konkurrenz oder hohe Wiederspielbarkeit ist es wenig geeignet."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Ausprägung einzelner Rätsel und ihre konkrete Einbindung in das Zirkusthema wurden bewusst spoilerfrei und auf Basis der etablierten EXIT-Systemstruktur eingeordnet.",
+      "Die Einschätzung von Spannungsbogen, Schlusswirkung und Rätselhärte kann je nach Vorerfahrung der Gruppe deutlich variieren.",
+      "Zur spezifischen Rezeption dieser Veröffentlichung liegen weniger gefestigte Langzeiteindrücke vor als bei älteren Titeln der Reihe."
+    ]
+  }
+}

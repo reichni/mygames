@@ -1,0 +1,377 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Zombicide: 2nd Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Gruppe steuert Überlebende durch szenariobasierte Stadtpläne, durchsucht Gebäude nach Ausrüstung, erfüllt Missionsziele und bekämpft stetig nachrückende Zombiehorden. Der Reiz liegt in der gemeinsamen taktischen Koordination, dem Ausbau der Figuren und spektakulären Momenten, in denen ein guter Plan durch neue Gegner oder einen riskanten Angriff ins Wanken gerät. Das Spiel fühlt sich actionreich, zugänglich und bewusst überzeichnet an.",
+    "core_hook": "Je stärker die Überlebenden werden, desto gefährlichere Zombies erscheinen, sodass persönlicher Fortschritt zugleich den Druck auf die gesamte Gruppe erhöht.",
+    "player_mindset": "Wie koordinieren wir Bewegung, Ausrüstung und Angriffe so, dass wir das Missionsziel erreichen, ohne durch Lärm, Eskalation oder ungünstige Zombieaktivierungen überrannt zu werden?",
+    "one_paragraph_summary": "Zombicide: 2nd Edition ist ein kooperatives, missionsbasiertes Actionspiel, in dem die Gruppe Räume erkundet, Ausrüstung sammelt, Zombies beseitigt und Flucht-, Rettungs- oder Beschaffungsziele verfolgt. Die taktische Lage ist gut lesbar, verändert sich aber durch zufällige Suchergebnisse und Spawnkarten regelmäßig. Das erzeugt einen Wechsel aus planbarer Teamkoordination, Würfelrisiko und plötzlichen Krisen. Charakterfortschritt liefert starke Erfolgsmomente, erhöht jedoch zugleich die Bedrohungsstufe. Das Erlebnis lebt stärker von gemeinsamer Problemlösung, Würfeldramatik und emergenten Überlebensgeschichten als von langfristig tief verzahnter Strategie."
+  },
+  "core_experience": {
+    "what_you_do": "Die Spieler koordinieren mehrere Überlebende auf modularen Stadtplänen, öffnen Gebäude, suchen Waffen und Hilfsmittel, tauschen Ausrüstung, bekämpfen Zombies und arbeiten auf missionsspezifische Ziele hin. Nach den Überlebendenzügen bewegen und attackieren die Zombies, anschließend entstehen an festgelegten Punkten neue Gegner. Lärm, Sichtlinien, Positionierung und die steigende Gefahrenstufe bestimmen, wohin sich die Horde bewegt und wie schnell die Lage eskaliert.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsame Krisenbewältigung",
+        "explanation": "Die Gruppe muss Aktionen, Rollen und Ausrüstung abstimmen, weil einzelne Figuren schnell eingeschlossen werden können und das Überleben meist von gegenseitiger Unterstützung abhängt."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf wachsende Horden",
+        "explanation": "Neue Spawnkarten und Zombiebewegungen verändern die lokale Bedrohung fortlaufend, sodass sichere Pläne häufig angepasst oder durch improvisierte Rettungsaktionen ersetzt werden."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kontrolliertes Eskalieren",
+        "explanation": "Erfahrung schaltet mächtigere Fähigkeiten frei, erhöht aber zugleich die Spawngefahr für alle; die Gruppe muss Fortschritt, Tempo und Sicherheit gegeneinander abwägen."
+      },
+      {
+        "type": "probability_management",
+        "label": "Würfelbasierter Kampf",
+        "explanation": "Waffen unterscheiden sich in Reichweite, Würfelzahl, Trefferwert und Schaden, wodurch die Gruppe Wahrscheinlichkeiten einschätzt und Reserven für Fehlschläge einplant."
+      },
+      {
+        "type": "storytelling",
+        "label": "Emergente Actiongeschichten",
+        "explanation": "Knapp gescheiterte Angriffe, plötzlich gefüllte Straßen und riskante Rettungen erzeugen leicht erinnerbare Geschichten, ohne dass eine ausgearbeitete Kampagnenerzählung nötig ist."
+      }
+    ],
+    "distinctive_traits": [
+      "Der höchste Erfahrungsstand eines Überlebenden bestimmt die Gefahrenstufe der gesamten Gruppe und macht ungleichmäßiges Aufsteigen zu einem gemeinsamen Risiko.",
+      "Große Mengen einfacher Gegner erzeugen das Gefühl einer Horde, während Spezialtypen wie Abominations gezielte Ausrüstung oder Umgehungspläne verlangen.",
+      "Zombiebewegung folgt weitgehend nachvollziehbaren Regeln zu Sicht und Lärm, kann sich bei gleichwertigen Wegen jedoch aufteilen und dadurch zusätzliche Aktivierungen auslösen.",
+      "Missionen kombinieren dieselbe zugängliche Kampf- und Suchstruktur mit wechselnden Zielen, Kartenanordnungen und Sonderregeln.",
+      "Die zweite Edition strafft zentrale Abläufe und richtet das Erlebnis stärker auf flüssige, spektakuläre Zombie-Action als auf kleinteilige Simulation aus."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 2,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 5,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist fast vollständig kooperativ: Positionierung, Zielprioritäten, Ausrüstungstausch und Rettungsaktionen greifen eng ineinander. Ein unbedachter Zug kann die gesamte Gruppe gefährden, während abgestimmte Kombinationen große Horden kontrollierbar machen.",
+    "tension": "Spannung entsteht durch die wachsende Zahl von Zombies, begrenzte sichere Wege, drohende Aktivierungen und die Frage, ob Würfelangriffe ausreichen. Besonders das Öffnen neuer Gebäude und die Spawnphase können eine scheinbar stabile Lage abrupt verschärfen.",
+    "confrontation": "Zwischen den Spielern gibt es regelmechanisch kaum Gegnerschaft. Konflikte entstehen höchstens sozial durch unterschiedliche Risikobereitschaft, Prioritäten oder die Frage, wer wertvolle Ausrüstung erhalten soll.",
+    "planning_vs_reacting": "Routen, Rollen und Aktionsfolgen lassen sich mehrere Schritte vorausplanen, doch Spawnkarten, Suchergebnisse und Kampfwürfel erzwingen häufig kurzfristige Anpassungen. Gute Gruppen planen mit Reserven statt mit einer einzigen perfekten Zugfolge.",
+    "uncertainty_and_luck": "Zufällige Ausrüstung, Zombie-Spawns und Kampfwürfel beeinflussen die Lage deutlich. Die Gruppe kann Risiken durch passende Waffen, konzentriertes Feuer, Positionierung und Notfallpläne reduzieren, aber nicht vollständig kontrollieren.",
+    "communication": "Absprachen sind zentral, weil die Reihenfolge der Überlebendenzüge, das Öffnen von Türen, die Verteilung von Waffen und das gemeinsame Fokussieren gefährlicher Zonen über Erfolg oder Scheitern entscheiden können.",
+    "downtime_and_parallel_play": "Die Überlebenden handeln nacheinander, und komplexe Züge können Wartezeit erzeugen. Da fast jeder Zug die gemeinsame Lage verändert und die Gruppe meist mitplant, bleibt die Beteiligung außerhalb des eigenen Zuges dennoch relativ hoch; echte simultane Ausführung gibt es kaum.",
+    "humor": "Humor entsteht aus überzeichneter Zombie-Action, absurden Waffenmomenten, Würfelkatastrophen und Schadenfreude über spektakuläre Fehlschläge. Wie stark dies hervortritt, hängt deutlich vom Ton der Gruppe ab.",
+    "emotional_intensity": "Große Würfelwürfe, knappe Fluchten, unerwartete Zusatzaktivierungen und das mögliche Scheitern einer längeren Mission erzeugen starke Ausschläge zwischen Triumph, Panik, Erleichterung und Frustration.",
+    "theme": "Sichtlinien, Lärm, Gebäudesuche, Hordenbewegung und eskalierende Gefahr bilden das Zombie-Survival-Thema unmittelbar ab. Die Darstellung ist eher actionfilmhaft und pulpig als realistisch oder psychologisch düster.",
+    "player_agency": "Die Gruppe trifft viele folgenreiche Entscheidungen über Route, Timing, Ausrüstung und Kampfprioritäten. Zufall kann einzelne Pläne vereiteln, doch vorausschauende Koordination und Risikopuffer beeinflussen die Erfolgschancen erheblich.",
+    "mistakes_and_recovery": "Schlecht getimte Türöffnungen, auseinandergezogene Figuren oder unkontrolliertes Aufsteigen können eine Kettenreaktion auslösen. Kleine Fehler sind oft reparierbar, doch eine eingeschlossene Figur oder eine eskalierte Spawnzone kann die Mission dauerhaft kippen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "shared_board_pressure"
+    ],
+    "description": "Alle Spieler arbeiten gegen dasselbe System und beeinflussen einander über Positionen, Lärm, Gefahrenstufe, Ausrüstung und Aktionsreihenfolge. Die Gruppe diskutiert häufig, wer Türen öffnet, welche Zone zuerst geräumt wird und wie ein Rückzugsweg offen bleibt. Direkte Konkurrenz ist nicht vorgesehen, doch individuelle Entscheidungen haben starke kollektive Folgen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "resource_management",
+      "cooperation",
+      "threat_assessment",
+      "action_efficiency",
+      "prioritization",
+      "spatial_reasoning"
+    ],
+    "description": "Die Entscheidungen drehen sich um sichere und effiziente Bewegungsfolgen, Zielprioritäten, Waffenverteilung, Reichweiten, Türöffnungen und die Kontrolle von Engpässen. Viele Optionen sind taktisch konkret: angreifen, suchen, retten, zurückweichen oder das Missionsziel beschleunigen. Langfristige Planung betrifft vor allem Route, Rollenentwicklung und den Umgang mit der steigenden Gefahrenstufe.",
+    "interesting_dilemmas": "Soll die Gruppe Zeit in bessere Ausrüstung investieren oder das Ziel verfolgen, bevor die Horden anwachsen? Wer erhält eine starke Waffe, und darf ein bereits erfahrener Überlebender weitere Kills sammeln, obwohl dadurch alle gefährlichere Spawns auslösen? Häufig steht ein sicherer, langsamer Zug gegen eine riskante Aktion mit großem Zeitgewinn.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei Positionierung, Zugreihenfolge oder Eskalation können Figuren isolieren und zusätzliche Zombieaktivierungen provozieren. Weil Missionen oft gemeinsam verloren werden, kann ein einzelner Fehlzug erhebliche Folgen haben; Würfelglück oder starke Ausrüstung ermöglichen gelegentlich noch eine Rettung.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "random_events",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Spawnkarten bestimmen Art und Menge neuer Zombies, Suchkarten die verfügbare Ausrüstung und Würfel den Ausgang der meisten Angriffe. Die Bewegungslogik der Zombies ist grundsätzlich berechenbar, doch neue Spawns und Fehlschläge können die Belastung einzelner Zonen stark verändern. Missionsaufbau und Sonderregeln variieren zusätzlich die Ausgangslage.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine Gruppe überzeichneter Überlebender kämpft sich durch eine von Zombies überrannte moderne Stadt, plündert Gebäude und erfüllt konkrete Überlebensmissionen.",
+    "integration_level": "integrated",
+    "description": "Die Regeln übersetzen typische Zombie-Action direkt in Entscheidungen: Lärm zieht Gegner an, Sichtlinien lenken die Horde, Gebäude bergen Ausrüstung und Gefahren, und zunehmende Kampferfahrung lässt die Bedrohung eskalieren. Das Thema trägt die räumliche Taktik und die Dramaturgie deutlich, bleibt tonal jedoch bei pulpiger Massenaction statt ernstem Survival-Horror.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "tense",
+      "tactical",
+      "dramatic",
+      "energetic",
+      "playful",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Die Spieler verfolgen Zombiepositionen, rechnen Reichweiten und Bewegungswege durch, beraten über die Reihenfolge kommender Aktionen und reagieren gemeinsam auf Würfelergebnisse. Während längerer Optimierungsdiskussionen kann die aktive Beteiligung einzelner Spieler sinken, grundsätzlich bleibt die gemeinsame Lage aber relevant.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "table_talk"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "pressure",
+      "triumph",
+      "relief"
+    ],
+    "secondary": [
+      "frustration",
+      "surprise",
+      "anticipation",
+      "camaraderie",
+      "panic",
+      "hope",
+      "accomplishment"
+    ],
+    "description": "Das Spiel erzeugt vor allem gemeinsames Anspannen und Entladen: Eine Horde wächst bedrohlich, ein entscheidender Angriff wird gewürfelt, anschließend folgen Jubel oder hektische Schadensbegrenzung. Erfolgreiche Kombinationen und Rettungen vermitteln Teamleistung, während schlechte Würfelserien oder unerwartete Aktivierungen deutlich frustrieren können."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Die überzeichnete Prämisse, große Zombieansammlungen und spektakuläre Würfelergebnisse begünstigen schwarzen und slapstickartigen Humor. Das Regelwerk erzwingt keine Komik; eine ernst spielende Gruppe kann das Erlebnis deutlich nüchterner gestalten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "none"
+    ],
+    "description": "Der eigentliche Konflikt richtet sich gegen das automatisierte Zombiesystem, nicht gegen andere Spieler. Zwischenmenschliche Reibung kann aus unterschiedlichen taktischen Vorstellungen oder ungleicher Beteiligung entstehen, ist aber kein vorgesehener Wettbewerbsmechanismus.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen beratungsintensiven Überlebendenzügen und einer weitgehend prozeduralen Zombiephase. Kämpfe lösen sich schnell über Würfel, doch große Horden, Wegfindung, Aufteilungen und zahlreiche Einzelfiguren können den Ablauf verlangsamen. Mit Regelsicherheit entsteht ein rhythmischer Wechsel aus Planen, Ausführen und Eskalieren.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da Figuren nacheinander aktiviert werden und die Gruppe häufig jeden Zug gemeinsam optimiert, können einzelne Spieler auf ihre Ausführung warten. Die gemeinsame Planung und die Relevanz aller Bewegungen halten sie meist eingebunden; bei grübelnden oder stark dominierenden Gruppen steigt die wahrgenommene Wartezeit deutlich.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundaktionen und Kampfauflösung sind zugänglich. Meisterschaft entsteht weniger aus Regelkomplexität als aus sauberer Zugreihenfolge, räumlicher Kontrolle, Kenntnis der Zombieprioritäten und dem Einplanen ungünstiger Spawn- und Würfelergebnisse.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn erkundet die Gruppe die Karte, sucht Grundausrüstung und versucht, erste Ziele zu erreichen, bevor die Gefahrenstufe steigt. Die Lage wirkt häufig noch kontrollierbar, doch frühe Türöffnungen können sofort Druck erzeugen.",
+    "midgame": "Mit besseren Waffen und Fähigkeiten wächst die Handlungsmacht, gleichzeitig werden die Spawns zahlreicher und gefährlicher. Die Gruppe muss Tempo aufnehmen, Engpässe kontrollieren und verhindern, dass einzelne Überlebende beim Erfahrungsstand zu weit vorauslaufen.",
+    "endgame": "Das Finale wird oft zu einem Wettlauf zwischen Missionsziel und überfülltem Spielplan. Mächtige Figuren können große Horden beseitigen, doch ein schlechter Spawn oder Fehlschlag kann den Rückweg schließen und ein dramatisches gemeinsames Scheitern auslösen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Unterschiedliche Missionen, Kartenaufbauten, Überlebende, Ausrüstung und zufällige Spawnfolgen erzeugen deutlich wechselnde Situationen. Die grundlegende Schleife aus Suchen, Kämpfen, Bewegen und Zielerfüllung bleibt jedoch konstant. Gruppenstil und Risikobereitschaft beeinflussen stark, ob eine Mission kontrolliert, chaotisch oder besonders beratungsintensiv verläuft."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Deutlicher Einfluss von Karten- und Würfelzufall",
+      "why_it_may_bother_some_players": "Gute Planung kann durch schlechte Kampfwürfe oder besonders harte Spawnfolgen erheblich beschädigt werden, was kontrollorientierte Spieler als unfair empfinden können.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene kooperative Planung",
+      "why_it_may_bother_some_players": "Da alle Informationen sichtbar sind und Zugfolgen gemeinsam optimiert werden, kann eine durchsetzungsstarke Person Entscheidungen für andere vorgeben.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Verwaltung großer Zombiehorden",
+      "why_it_may_bother_some_players": "Viele Gegner müssen bewegt, aufgeteilt, entfernt und neu eingesetzt werden; bei großen Ansammlungen kann die administrative Arbeit den Actionfluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kettenreaktionen nach Positionierungsfehlern",
+      "why_it_may_bother_some_players": "Eine schlecht getimte Türöffnung oder ein ungeschützter Endpunkt kann eine Figur verlieren und damit eine längere Mission abrupt kippen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernschleife über viele Missionen",
+      "why_it_may_bother_some_players": "Trotz wechselnder Ziele besteht ein großer Teil des Spiels wiederholt aus Suchen, Bewegen, Würfeln und dem Abarbeiten der Zombiephase.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Gemeinsames Optimieren der Aktionsreihenfolge",
+      "why_it_may_bother_some_players": "Viele kombinierbare Aktionen und die hohen Folgen eines Fehlers können Gruppen dazu verleiten, jeden Zug ausführlich durchzurechnen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Schwer umkehrbare Eskalation",
+      "why_it_may_bother_some_players": "Wenn Figuren eingeschlossen sind oder zu viele Spawnzonen außer Kontrolle geraten, fehlen häufig die Zeit und Ressourcen für eine echte Erholung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mit offener taktischer Diskussion mögen",
+      "Freude an Würfelkämpfen und kalkuliertem Risiko haben",
+      "gerne auf plötzlich wachsende Bedrohungen improvisierend reagieren",
+      "überzeichnete Zombie-Action und emergente Überlebensgeschichten mögen",
+      "räumliche Positionierung, Reichweiten und Aktionsreihenfolgen gemeinsam optimieren",
+      "dramatische Siege und Niederlagen wichtiger finden als vollständige Kontrolle"
+    ],
+    "less_suitable_for_players_who": [
+      "starken Zufall bei langen kooperativen Missionen frustrierend finden",
+      "eine tief strategische, weitgehend berechenbare Planung bevorzugen",
+      "offene Kooperation wegen möglicher Alpha-Spieler-Dynamik meiden",
+      "das Bewegen und Verwalten großer Gegnergruppen als lästig empfinden",
+      "eine subtile oder ernsthafte Survival-Erzählung statt pulpiger Massenaction suchen",
+      "wiederkehrende Kampf- und Suchabläufe schnell monoton finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "thematic",
+      "tactical",
+      "reactive",
+      "story_generating",
+      "swingy",
+      "highly_variable",
+      "group_dependent",
+      "high_agency",
+      "dramatic",
+      "dice_driven",
+      "horde_management"
+    ],
+    "similar_experience_tags": [
+      "cooperative_tactical_survival",
+      "dice_driven_dungeon_crawl",
+      "emergent_story_game",
+      "scenario_based_horde_defense",
+      "cooperative_action_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives taktisches Zombie-Survival",
+    "secondary_experience_families": [
+      "Szenariobasiertes Miniaturen-Actionspiel",
+      "Würfelgetriebener Dungeon-Crawler",
+      "Kooperative räumliche Krisenbewältigung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Zombicide: 2nd Edition ist ein kooperatives, szenariobasiertes Actionspiel über das Durchqueren einer zombieverseuchten Stadt. Die Gruppe sucht Ausrüstung, koordiniert Bewegungen und Reichweiten, bekämpft Horden und erfüllt Missionsziele. Fortschritt macht Überlebende stärker, erhöht aber zugleich die Gefahrenstufe und damit die Stärke neuer Spawns. Die Interaktion ist hoch und fast vollständig kooperativ; offene Informationen fördern intensive Absprachen, aber auch Alpha-Spieler-Dynamik. Zombiebewegungen sind grundsätzlich berechenbar, während Spawnkarten, Suchkarten und Kampfwürfel deutliche Unsicherheit und dramatische Ausschläge erzeugen. Das Spiel fühlt sich taktisch, laut, pulpig und zunehmend angespannt an. Es passt besonders zu Gruppen, die gemeinsame Krisenplanung, Würfelrisiko, räumliche Taktik und emergente Actiongeschichten mögen und gelegentlichen Kontrollverlust akzeptieren.",
+    "preference_match_signals": [
+      "mag offene Kooperation",
+      "mag taktische Anpassung",
+      "mag Würfelkämpfe",
+      "mag räumliche Bedrohungskontrolle",
+      "mag emergente Geschichten",
+      "mag eskalierende Spannung",
+      "mag szenariobasierte Ziele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte vollständige strategische Kontrolle",
+      "mag keine Alpha-Spieler-Dynamik",
+      "mag keine administrative Gegnerverwaltung",
+      "möchte keine wiederkehrende Kampf- und Suchschleife",
+      "bevorzugt subtile statt pulpiger Themenumsetzung"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "zombie_survival",
+      "tactical",
+      "dice_driven",
+      "scenario_based",
+      "horde_management",
+      "high_uncertainty",
+      "open_information",
+      "escalating_threat",
+      "emergent_narrative",
+      "spatial_coordination",
+      "equipment_search"
+    ],
+    "embedding_text": "Zombicide: 2nd Edition bietet kooperative, szenariobasierte Zombie-Action auf modularen Stadtplänen. Die Spieler bewegen Überlebende, öffnen Gebäude, suchen Waffen und Hilfsmittel, tauschen Ausrüstung, bekämpfen Gegner und erfüllen Missionsziele. Zentrale Entscheidungen betreffen Aktionsreihenfolge, Positionierung, Reichweiten, Zielprioritäten, sichere Rückzugswege und das Timing riskanter Türöffnungen. Erfahrung verbessert Fähigkeiten, erhöht jedoch die gemeinsame Gefahrenstufe und macht ungleichmäßigen Fortschritt zum Gruppenrisiko. Die Interaktion ist hoch, weil alle Figuren dieselbe räumliche Lage, Ausrüstung und Eskalation teilen; offene Diskussionen fördern Teamarbeit, können aber einen dominanten Alpha-Spieler begünstigen. Zombiebewegungen folgen weitgehend berechenbaren Sicht- und Lärmregeln, während Spawnkarten, Suchkarten und Kampfwürfel deutliche Unsicherheit erzeugen. Planung ist wichtig, doch taktische Anpassung dominiert, sobald Fehlschläge oder neue Horden sichere Wege blockieren. Das Spielgefühl ist actionreich, angespannt, überzeichnet und häufig humorvoll, mit starken Momenten von Panik, Triumph, Frustration und Erleichterung. Thema und Mechanik greifen eng ineinander: Lärm lockt Gegner, Gebäude bergen Beute und Gefahr, und die Horde wächst mit der Stärke der Überlebenden. Reibung entsteht durch Zufallsschwankungen, wiederkehrende Kampfabläufe, die Verwaltung vieler Gegner und schwer reparierbare Positionierungsfehler. Besonders passend ist das Spiel für Gruppen, die gemeinsame Krisenplanung, Würfeldramatik, räumliche Taktik und emergente Überlebensgeschichten mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit und das Comeback-Potenzial schwanken deutlich zwischen den einzelnen Missionen und mit der gewählten Überlebendengruppe.",
+      "Downtime, Humor und Alpha-Spieler-Risiko hängen stark vom Kommunikationsstil und der Regelsicherheit der Gruppe ab."
+    ]
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Wettlauf nach El Dorado",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man führt eine Expedition über einen modularen Dschungelplan nach El Dorado und verbessert dafür fortlaufend sein Kartendeck. Karten dienen zugleich zur Fortbewegung und zum Kauf stärkerer Karten, sodass jeder Zug zwischen unmittelbarem Tempo und langfristiger Effizienz abwägt. Das Ergebnis ist ein zugängliches, interaktives Wettrennen mit Blockaden, knappen Durchgängen und gut sichtbarem Fortschritt.",
+    "core_hook": "Deckbau wird unmittelbar auf ein räumliches Wettrennen übertragen, in dem jede gekaufte Karte später konkrete Gelände überwinden muss.",
+    "player_mindset": "Welche Karten brauche ich für die kommenden Geländefelder, wann investiere ich statt zu laufen, und wie verhindere ich, dass mir jemand den entscheidenden Weg versperrt?",
+    "one_paragraph_summary": "Wettlauf nach El Dorado verbindet schlanken Deckbau mit einem klaren Ziel auf dem Spielplan: als Erste Expedition die goldene Stadt erreichen. Das Gelände bestimmt, welche Kartenwerte gerade nützlich sind, während der Markt Entscheidungen über Spezialisierung, Decktempo und Kartenentsorgung eröffnet. Andere Expeditionen können Engstellen besetzen und Routen unattraktiv machen, ohne dass direkte Angriffe den Ton bestimmen. Zufälliges Kartenziehen erzeugt kurzfristige Unsicherheit, doch Deckgestaltung, Routenwahl und Timing geben den Spielern viel Kontrolle."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Karten aus der eigenen Hand, um passende Geländefelder zu betreten oder neue Karten zu kaufen. Dabei plant man eine Route durch Dschungel, Dörfer und Wasser, verbessert die Zusammensetzung des Decks und versucht, Engstellen vor den anderen zu passieren. Karten mit unpassenden Symbolen oder Werten bremsen, während gezielte Käufe und das Entfernen schwacher Karten die Expedition verlässlicher machen.",
+    "central_appeal": [
+      {
+        "type": "racing",
+        "label": "Sichtbares Wettrennen",
+        "explanation": "Die Positionen auf dem Plan zeigen jederzeit, wer vorne liegt und welche Engstellen als Nächstes umkämpft sein werden."
+      },
+      {
+        "type": "combo_building",
+        "label": "Deck und Gelände verzahnen",
+        "explanation": "Ein gutes Deck ist nicht abstrakt effizient, sondern muss genau die Geländearten und Schwellenwerte der gewählten Route bewältigen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Route laufend anpassen",
+        "explanation": "Gezogene Karten, gegnerische Positionen und blockierte Wege können dazu zwingen, die geplante Zugfolge oder sogar die Route zu ändern."
+      },
+      {
+        "type": "timing",
+        "label": "Tempo gegen Investition",
+        "explanation": "Wer Karten kauft oder sein Deck bereinigt, verzichtet häufig auf unmittelbare Bewegung und muss abschätzen, wann sich diese Verzögerung noch auszahlt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Stärke des Decks wird nicht nur in Punkten sichtbar, sondern unmittelbar als Bewegung einer Figur über konkrete Hindernisse.",
+      "Figuren blockieren besetzte Felder, wodurch ein grundsätzlich friedlicher Deckbau räumlichen Druck und taktische Umwege erhält.",
+      "Der modulare Streckenaufbau verändert, welche Karten und Routen wertvoll sind, ohne das Grundsystem auszutauschen.",
+      "Das feste Rennziel ersetzt eine abstrakte Schlusswertung und macht Fortschritt sowie Rückstand jederzeit verständlich.",
+      "Starke Karten allein genügen nicht: Unpassende Symbole, überfüllte Hände und schlecht getimte Käufe können ein nominell gutes Deck ausbremsen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Konkurrenz entsteht vor allem durch das Rennen, die gemeinsame Kartenauslage und das Blockieren von Feldern. Besonders an schmalen Passagen beeinflusst die Position anderer Expeditionen unmittelbar die eigene Route und Zugreihenfolge.",
+    "tension": "Der sichtbare Abstand zum Ziel, knappe Durchgänge und die Frage, ob die nächste Hand das benötigte Gelände bewältigt, erzeugen stetigen Druck. Gegen Ende kann ein einzelner effizienter Zug das Rennen entscheiden.",
+    "confrontation": "Es gibt normalerweise keine Angriffe oder Zerstörung fremder Decks. Konfrontation zeigt sich als Wegblockade, Konkurrenz um Positionen und gelegentliches Wegkaufen begehrter Karten.",
+    "planning_vs_reacting": "Die Strecke erlaubt langfristige Vorbereitung auf kommende Geländearten, doch Handreihenfolge und gegnerische Blockaden verlangen taktische Anpassung. Gute Planung besteht daher eher aus robusten Optionen als aus einer exakt festgelegten Zugfolge.",
+    "uncertainty_and_luck": "Die Kartenreihenfolge im eigenen Deck ist die wichtigste Zufallsquelle. Da man das Deck selbst zusammenstellt, Karten zurückkehren und Hände meist mehrere Verwendungsmöglichkeiten bieten, bleibt der Zufall spürbar, aber selten allein entscheidend.",
+    "communication": "Verbale Absprachen sind mechanisch kaum nötig. Kommentare über Blockaden und das Rennen entstehen am Tisch, verändern das System aber normalerweise nicht.",
+    "downtime_and_parallel_play": "Züge sind meist überschaubar, und während fremder Züge kann man die eigene Hand sowie mögliche Routen prüfen. Da gegnerische Bewegung Wege blockieren kann, sollte man den Plan jedoch erst nach deren Zügen endgültig festlegen.",
+    "humor": "Humor ist kein tragendes Element. Er entsteht höchstens aus unerwarteten Blockaden, einer unpassenden Kartenhand oder spielerischer Schadenfreude.",
+    "emotional_intensity": "Das Rennen erzeugt Vorfreude, Druck und Befriedigung durch starke Bewegungszüge. Frust kann entstehen, wenn eine Engstelle knapp verpasst wird oder die benötigten Karten ungünstig verteilt sind.",
+    "theme": "Geländesymbole, Expeditionsbewegung und das Ziel El Dorado geben den Mechanismen eine nachvollziehbare Bedeutung. Das Abenteuer bleibt jedoch funktional und abstrakt; Figuren, Ereignisse und erzählerische Entwicklungen stehen nicht im Mittelpunkt.",
+    "player_agency": "Deckzusammenstellung, Kartenentsorgung, Routenwahl und Bewegungstiming bestimmen den Verlauf stark. Zufällige Hände begrenzen die kurzfristige Ausführung, lassen sich aber durch vorausschauenden Deckbau beeinflussen.",
+    "mistakes_and_recovery": "Unpassende Käufe oder zu spätes Ausdünnen wirken über mehrere Deckdurchläufe nach. Rückstände können durch bessere Deckeffizienz, alternative Wege oder gegnerische Verzögerungen aufgeholt werden, doch auf kurzen oder engen Strecken kann ein früher Tempofehler schwer wiegen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler greifen einander nicht direkt an, stehen aber auf demselben Wegenetz. Besetzte Felder können nicht betreten werden, sodass Figuren Engstellen sperren, günstige Linien unterbrechen und Umwege erzwingen. Zusätzlich konkurriert man um Karten aus einem gemeinsamen Markt und vor allem um das Tempo bis zum Ziel.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "resource_management",
+      "combo_building",
+      "timing",
+      "hand_management",
+      "tempo_management",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Entscheidungen verbinden die aktuelle Kartenhand mit der vorausliegenden Strecke. Man wählt zwischen Bewegung, Kauf und gelegentlicher Deckbereinigung, bewertet verschiedene Routen und entscheidet, ob spezialisierte starke Karten oder flexible Karten wichtiger sind. Dabei muss jede Investition gegen den sichtbaren Tempovorteil der Konkurrenz gerechnet werden.",
+    "interesting_dilemmas": "Soll man jetzt möglichst weit ziehen oder einen Zug teilweise für eine Karte verwenden, die erst später Tempo bringt? Ist der kürzere, enge Weg trotz Blockaderisiko besser als eine längere, flexiblere Route? Lohnt sich eine starke Spezialkarte, wenn ihr Geländetyp nach dem nächsten Abschnitt kaum noch vorkommt?",
+    "mistake_impact": "high",
+    "mistake_description": "Schlechte Käufe verwässern das Deck wiederholt, und ein falsch getimter Zug kann eine Engstelle dauerhaft an die Konkurrenz abgeben. Einzelne Fehler beenden die Partie selten sofort, summieren sich in einem Rennen aber sichtbar.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Man kennt die Karten im eigenen Deck, aber nicht deren genaue Reihenfolge. Ebenso bleibt offen, welche Wege andere Expeditionen besetzen und welche Karten sie aus dem gemeinsamen Angebot nehmen. Der modulare Aufbau verändert die strategischen Anforderungen von Partie zu Partie.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Expeditionen durch unterschiedliche Landschaften auf der Suche nach der sagenhaften Goldstadt El Dorado",
+    "integration_level": "supported",
+    "description": "Karten stehen für Fähigkeiten und Hilfsmittel der Expedition, während ihre Symbole konkrete Geländearten überwinden. Das macht Bewegung und Deckentwicklung thematisch verständlich. Dennoch bleibt die Reise stark systemisch: Es entstehen kaum Figurenbeziehungen, Ereignisse oder eine ausgearbeitete Abenteuergeschichte.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "competitive",
+      "tactical",
+      "focused",
+      "opportunistic",
+      "tense",
+      "race_like"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Route die anderen wählen, ob eine Engstelle frei bleibt und welche Karten aus dem Markt verschwinden. Gleichzeitig lässt sich die eigene Hand vorplanen, wobei gegnerische Bewegung den vorgesehenen Weg noch verändern kann.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "rivalry",
+      "pressure"
+    ],
+    "secondary": [
+      "frustration",
+      "triumph",
+      "regret",
+      "excitement",
+      "cleverness"
+    ],
+    "description": "Befriedigend sind Hände, die genau zum Gelände passen und eine lange Bewegungskette ermöglichen. Das sichtbare Rennen erzeugt Rivalität und Erwartung, während knapp verpasste Engstellen oder unpassende Karten Frust und Reue auslösen können. Der Zieleinlauf wirkt meist klarer und unmittelbarer als eine nachträgliche Punkteabrechnung."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Komische Momente entstehen eher beiläufig, etwa wenn eine Expedition durch eine einzelne Figur feststeckt oder eine vermeintlich starke Hand am falschen Gelände scheitert. Das System zielt nicht primär auf Humor.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "resource_denial"
+    ],
+    "description": "Konflikt ist überwiegend indirekt und räumlich. Wer zuerst eine Engstelle erreicht, kann andere bremsen oder zu einer schlechteren Route zwingen; auch ein Kartenkauf kann eine Option vorübergehend entziehen. Eigene Fortschritte werden jedoch nicht zerstört.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen kurzen Deckbauentscheidungen und unmittelbar sichtbarer Bewegung. Anfangs wird häufiger investiert, später dominiert das Ausspielen effizienter Hände und das taktische Navigieren um andere Figuren. Der klare Rennfortschritt hält den Ablauf zielgerichtet.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Züge bestehen aus wenigen Kartenentscheidungen und laufen zügig. Vorausplanung ist möglich, aber nicht vollständig parallel, weil besetzte Felder und Marktkäufe die Optionen verändern. Grübler können bei verzweigten Routen oder vielseitigen Händen den Rhythmus bremsen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundlogik aus Kartenwerten, Gelände und Kaufkraft ist schnell erfassbar. Meisterschaft zeigt sich in Deckzuschnitt, Kartenentsorgung, Streckenlesen, Tempobewertung und dem rechtzeitigen Wechsel von Aufbau zu Endspurt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Routenentscheidungen getroffen und das schwache Startdeck gezielt ergänzt. Bewegung und Investition stehen bereits in Konkurrenz, doch kleine Abstände sind noch leicht aufzuholen.",
+    "midgame": "Die Decks entwickeln erkennbare Stärken, während Engstellen und unterschiedliche Routen die Expeditionen auseinanderziehen. Jetzt zeigt sich, ob frühe Käufe zur Strecke passen und ob Investitionen rechtzeitig Tempo erzeugen.",
+    "endgame": "Nahe El Dorado sinkt der Wert langfristiger Käufe stark, und nahezu jede Karte wird nach unmittelbarer Reichweite bewertet. Das Rennen verdichtet sich zu wenigen entscheidenden Händen, Blockaden und der Frage, wer den letzten Geländeabschnitt zuerst bewältigt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Anordnungen der Geländetafeln verändern Engstellen, Streckenlänge, Routenkonkurrenz und den Wert einzelner Kartentypen. Der Kartenmarkt bleibt strukturell vertraut, doch Kaufreihenfolge, Deckzuschnitt und Positionen der Expeditionen erzeugen wechselnde Verläufe. Die Varianz entsteht stärker aus Streckenbau und Spielerentscheidungen als aus überraschenden Ereignissen."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Reihenfolge der eigenen Karten",
+      "why_it_may_bother_some_players": "Eine benötigte Karte kann im falschen Moment fehlen, obwohl sie im Deck vorhanden ist. Wer Rennen mit nahezu vollständig berechenbarer Ausführung bevorzugt, kann dies als unnötige Verzögerung empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen unpassender Kartenkäufe",
+      "why_it_may_bother_some_players": "Schwache oder für die Strecke ungeeignete Karten kehren mehrfach auf die Hand zurück und kosten in einem engen Rennen wiederholt Tempo.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Blockaden an schmalen Passagen",
+      "why_it_may_bother_some_players": "Eine gegnerische Figur kann den gewünschten Weg sperren und einen Umweg oder einen verlorenen Zug erzwingen, obwohl kein direkter Angriff stattfindet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere Verwendungen derselben Hand",
+      "why_it_may_bother_some_players": "Bei verzweigten Wegen und flexiblen Karten können Optimierer viele Bewegungs-, Kauf- und Reihenfolgevarianten vergleichen und dadurch das ansonsten flotte Rennen verlangsamen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Streckenaufbau und Sitzreihenfolge",
+      "why_it_may_bother_some_players": "Sehr enge oder unglücklich konstruierte Strecken können frühe Positionierung und Zugreihenfolge stärker gewichten als offenere Aufbauten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Deckbau mögen, dessen Wirkung unmittelbar auf einem gemeinsamen Spielplan sichtbar wird",
+      "gerne zwischen langfristiger Verbesserung und sofortigem Renntempo abwägen",
+      "indirekte Interaktion durch Blockaden und Positionskampf schätzen",
+      "eine Mischung aus planbarer Strategie und taktischer Anpassung an Kartenhände mögen",
+      "modulare Strecken und wechselnde räumliche Anforderungen reizvoll finden",
+      "ein klares Rennziel einer abstrakten Schlusswertung vorziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein vollständig berechenbares Spiel ohne zufällige Kartenreihenfolge möchten",
+      "räumliche Blockaden durch andere Figuren als besonders frustrierend empfinden",
+      "vor allem erzählerische Abenteuer und starke Rollenverkörperung suchen",
+      "Deckbau lieber als komplexe Kombomaschine mit langen Effektketten erleben",
+      "direkte Angriffe, Verhandlungen oder intensive soziale Interaktion erwarten",
+      "Fehlkäufe ohne längerfristige Folgen korrigieren können möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "race_like",
+      "tactical",
+      "strategic",
+      "reactive",
+      "spatial",
+      "competitive",
+      "high_agency",
+      "low_downtime",
+      "opportunistic",
+      "highly_variable",
+      "controlled"
+    ],
+    "similar_experience_tags": [
+      "deck_building_race",
+      "spatial_race",
+      "tactical_route_racing",
+      "interactive_deck_builder",
+      "tempo_driven_competition"
+    ],
+    "primary_experience_family": "Räumliches Deckbau-Wettrennen",
+    "secondary_experience_families": [
+      "Taktisches Rennspiel",
+      "Interaktiver Deckbuilder",
+      "Modulares Routenplanungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Wettlauf nach El Dorado ist ein Deckbau-Wettrennen, bei dem Karten entweder Bewegung über bestimmte Geländearten ermöglichen oder zum Kauf besserer Karten dienen. Der zentrale Reiz liegt in der engen Verbindung von Deckzuschnitt, Routenwahl und Tempo: Investitionen verbessern spätere Hände, kosten aber unmittelbaren Fortschritt. Die Interaktion ist deutlich, jedoch überwiegend indirekt; Figuren blockieren Felder und Engstellen, während alle um Positionen und Karten konkurrieren. Kartenziehen erzeugt kurzfristige Unsicherheit, doch die selbst gewählte Deckzusammensetzung und der offene Spielplan vermitteln hohe Kontrolle. Das Spiel fühlt sich fokussiert, zügig und zunehmend angespannt an. Es passt besonders zu Spielern, die zugänglichen Deckbau, sichtbaren Fortschritt, taktische Blockaden und die Abwägung zwischen Aufbau und Endspurt mögen.",
+    "preference_match_signals": [
+      "mag Deckbau mit räumlicher Wirkung",
+      "mag taktische Rennen",
+      "mag indirekte Spielerinteraktion",
+      "mag hohe Entscheidungskontrolle",
+      "mag modulare Spielpläne",
+      "mag Tempoentscheidungen zwischen Aufbau und Fortschritt",
+      "mag überschaubare Züge mit sichtbaren Konsequenzen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine zufällige Kartenreihenfolge",
+      "mag keine räumlichen Blockaden",
+      "sucht starke narrative Immersion",
+      "möchte direkte Angriffe oder Verhandlungen",
+      "mag keine langfristigen Folgen von Fehlkäufen",
+      "sucht sehr komplexe Kartenkombinationen"
+    ],
+    "comparison_keywords": [
+      "deck_building",
+      "racing",
+      "route_planning",
+      "blocking",
+      "positional_pressure",
+      "tempo",
+      "hand_management",
+      "modular_board",
+      "tactical_adaptation",
+      "high_agency",
+      "shared_market",
+      "spatial_competition"
+    ],
+    "embedding_text": "Wettlauf nach El Dorado verbindet Deckbau mit einem räumlichen Rennen über einen modularen Dschungelplan. Spieler verwenden Karten entweder zur Bewegung über farblich passende Geländearten oder als Kaufkraft für stärkere Karten. Die zentralen Entscheidungen betreffen den Zuschnitt des Decks, die Wahl einer Route und das Timing von Investitionen: Wer jetzt kauft oder schwache Karten entfernt, verliert unmittelbares Tempo, kann später aber effizientere Hände ziehen. Die Interaktion ist deutlich, ohne auf direkte Angriffe zu setzen. Figuren besetzen Felder, sperren Engstellen und können Konkurrenten zu Umwegen zwingen; zusätzlich besteht Konkurrenz um Karten aus einem gemeinsamen Markt. Während fremder Züge beobachtet man Positionen und plant die eigene Hand, muss aber auf neue Blockaden reagieren. Unsicherheit entsteht vor allem durch die Reihenfolge der selbst gewählten Karten und durch gegnerische Bewegung. Dadurch bleibt taktische Improvisation nötig, während Deckgestaltung und Streckenlesen ein hohes Kontrollgefühl vermitteln. Das Spiel wirkt fokussiert, kompetitiv und zunehmend angespannt, besonders im Endspurt. Das Expeditionsthema unterstützt die Mechanismen durch Gelände, Ausrüstung und sichtbaren Fortschritt, erzeugt aber nur wenig Erzählung oder Rollenverkörperung. Typische Reibungspunkte sind unpassende Kartenhände, langfristig störende Fehlkäufe und frustrierende Wegblockaden. Es passt zu Spielern, die zugänglichen Deckbau, räumliche Konkurrenz, modulare Strecken und die Abwägung zwischen langfristiger Effizienz und sofortigem Renntempo mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Stärke von Blockaden, Zugreihenfolgeeffekten und Aufholchancen variiert deutlich mit dem gewählten modularen Streckenaufbau.",
+      "Einzelne Ausgaben können sich in grafischer Gestaltung und enthaltenen Streckenvorschlägen unterscheiden, ohne das hier beschriebene Grundspiel wesentlich zu verändern."
+    ]
+  }
+}

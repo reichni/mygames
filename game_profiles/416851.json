@@ -1,0 +1,344 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Castle Combo",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man stellt aus offen ausliegenden Charakterkarten ein Raster zusammen, bezahlt ihre Kosten und nutzt sofortige Effekte, um Geld, Schlüssel und neue Wertungsmöglichkeiten zu erhalten. Der Reiz liegt darin, Karten nicht nur wegen ihres eigenen Ertrags zu wählen, sondern sie räumlich und symbolisch auf eine zunehmend verzahnte Schlusswertung auszurichten. Das Spiel fühlt sich zügig, taktisch und befriedigend kombinatorisch an, bleibt in der Interaktion aber überwiegend bei Konkurrenz um die gemeinsame Auslage.",
+    "core_hook": "Jede gewählte Figur ist zugleich Soforteffekt, Baustein eines räumlichen Rasters und Bedingung für eine persönliche Kaskade aus Schlusswertungen.",
+    "player_mindset": "Welche verfügbare Karte verbessert mehrere meiner Wertungen zugleich, passt an die richtige Stelle und lässt mir genug Geld und Schlüssel für spätere Gelegenheiten?",
+    "one_paragraph_summary": "Castle Combo ist ein kompaktes Karten-Drafting- und Tableau-Spiel, in dem man Figuren aus zwei offenen Reihen anwirbt und in ein persönliches Raster legt. Ein beweglicher Bote begrenzt zunächst, aus welcher Reihe gewählt werden darf; Schlüssel erlauben zusätzliche Flexibilität. Soforteffekte finanzieren weitere Käufe oder verändern Ressourcen, während viele Karten erst am Ende anhand von Positionen, Symbolen, Farben, Kosten oder benachbarten Figuren punkten. Dadurch entsteht ein zugängliches, aber zunehmend vernetztes Optimierungspuzzle. Andere Spieler beeinflussen vor allem die Verfügbarkeit von Karten und die Bewegung des Boten; direkte Eingriffe in fremde Tableaus fehlen weitgehend. Die offene Auslage ermöglicht Planung, doch Kartenwechsel und gegnerische Zugriffe verlangen regelmäßige Anpassung."
+  },
+  "core_experience": {
+    "what_you_do": "In jedem Zug wählt man eine Figur aus der aktuell zugänglichen offenen Reihe, bezahlt sie und legt sie in das eigene Raster. Dabei wägt man Soforteffekt, Ressourcenbedarf, Position und langfristige Wertungsbeziehungen gegeneinander ab. Schlüssel können den Boten zwischen Dorf und Schloss bewegen oder die Auslage erneuern, wodurch man eingeschränkte Kartenauswahl gegen wertvolle Flexibilität tauscht.",
+    "central_appeal": [
+      {
+        "type": "combo_building",
+        "label": "Verzahnte Kartenwertungen",
+        "explanation": "Figuren belohnen unterschiedliche Symbole, Positionen und Nachbarschaften. Besonders befriedigend sind Karten, die gleichzeitig mehrere bereits angelegte Wertungspläne bedienen."
+      },
+      {
+        "type": "optimization",
+        "label": "Kompaktes Tableau-Puzzle",
+        "explanation": "Jeder Platz im begrenzten Raster zählt. Eine Karte muss nicht nur stark sein, sondern möglichst genau dort liegen, wo ihr Effekt und ihre Schlusswertung den größten Nutzen entfalten."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Arbeiten mit einer wechselnden Auslage",
+        "explanation": "Die besten Pläne müssen an neu aufgedeckte Karten, den Standort des Boten und die Auswahl der Mitspieler angepasst werden."
+      },
+      {
+        "type": "resource_management",
+        "label": "Geld und Flexibilität austarieren",
+        "explanation": "Münzen bestimmen, welche Figuren bezahlbar sind, während Schlüssel Zugriff und Kartenauswahl verbessern. Beide Ressourcen müssen rechtzeitig erzeugt und gezielt ausgegeben werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kartenauswahl ist an zwei thematisch getrennte Reihen und den Standort eines gemeinsamen Boten gebunden, sodass selbst ein weitgehend persönliches Tableau durch eine kleine gemeinsame Positionsentscheidung beeinflusst wird.",
+      "Fast jede Figur verbindet einen sofortigen Nutzen mit einer eigenen Schlusswertungsregel; kurzfristige Finanzierung und langfristige Punkteplanung konkurrieren daher unmittelbar.",
+      "Das feste Raster macht die Reihenfolge der Karten relevant: Früh gelegte Figuren schaffen räumliche Voraussetzungen, können aber später auch wertvolle Positionen blockieren.",
+      "Die Vielzahl unterschiedlicher Wertungsbedingungen erzeugt Kombinationsvielfalt, ohne dass eine umfangreiche Engine mit langen Effektketten abgewickelt werden muss.",
+      "Schlüssel dienen als universelle taktische Ressource für Zugang und Auslagenkontrolle und mildern dadurch unpassende Kartenangebote, ohne sie vollständig zu neutralisieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Kartenauslage und der Bote verbinden die Tableaus indirekt. Mitspieler können begehrte Figuren nehmen oder den Zugang zur gewünschten Reihe verändern, greifen aber nicht in bereits ausgespielte Karten ein.",
+    "tension": "Spannung entsteht vor allem durch knappe Ressourcen, begrenzte Rasterplätze und die Frage, ob eine passende Wertungskarte verfügbar bleibt. Sie ist eher kalkulatorisch als dramatisch.",
+    "confrontation": "Konkurrenz zeigt sich im Wegnehmen von Karten und gelegentlich im ungünstigen Versetzen des Boten. Da es keine Angriffe oder Zerstörung gibt, bleibt die Gegnerschaft mild.",
+    "planning_vs_reacting": "Frühe Karten legen Wertungsrichtungen und räumliche Anforderungen fest, weshalb langfristige Planung wichtig ist. Die wechselnde Auslage verhindert jedoch einen vollständig vorgezeichneten Aufbau und belohnt flexible Mehrfachnutzung.",
+    "uncertainty_and_luck": "Neue Figuren kommen aus einem gemischten Stapel in die offene Auslage. Das beeinflusst die verfügbaren Kombinationen, wird aber durch mehrere offene Optionen, Schlüssel zum Erneuern und alternative Wertungswege abgefedert.",
+    "communication": "Verbale Absprachen sind mechanisch bedeutungslos. Gespräche bestehen meist aus Kommentaren zu Kombinationen oder dem Wegnehmen einer begehrten Karte.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und während fremder Züge kann man das eigene Raster prüfen. Exakte Vorausplanung ist nur begrenzt möglich, weil sich Auslage und Botenposition ändern können.",
+    "humor": "Illustrationen und ungewöhnliche Figuren können ein leicht verspieltes Flair erzeugen, doch Humor ist weder mechanischer Kern noch verlässlicher Bestandteil jeder Partie.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem Zufriedenheit über elegante Kombinationen, leichte Frustration über verlorene Karten und Spannung bei der letzten Rasterplanung. Große Wendungen oder starke soziale Emotionen sind selten.",
+    "theme": "Die Trennung zwischen Schloss- und Dorfbewohnern sowie der reisende Bote erklären die Kartenauswahl plausibel. Das eigentliche Denken bleibt jedoch abstraktes Optimieren von Symbolen, Positionen und Wertungsbedingungen.",
+    "player_agency": "Die offene Information, mehrere Kartenoptionen und der gezielte Einsatz von Schlüsseln geben viel Kontrolle. Zufällige Kartennachzüge setzen Grenzen, bestimmen die Entscheidungen aber nicht allein.",
+    "mistakes_and_recovery": "Ungünstige Positionierung oder eine zu enge Wertungsstrategie kann bis zum Ende nachwirken, weil Karten nicht einfach umgelegt werden. Flexible Karten und neue Auslagenoptionen erlauben Kurskorrekturen, ein deutlich ineffizientes Tableau lässt sich jedoch nur begrenzt reparieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "drafting_competition",
+      "resource_competition",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um dieselben offen ausliegenden Figuren. Wer eine Karte nimmt, verändert das Angebot und kann zugleich den Boten versetzen, wodurch die nächste Person möglicherweise Schlüssel ausgeben muss, um ihre Wunschreihe zu erreichen. Diese Entscheidungen können gezielt störend sein, sind aber meist Nebenwirkungen der eigenen Optimierung. Die persönlichen Raster bleiben unangreifbar.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "optimization",
+      "tactical_adaptation",
+      "resource_management",
+      "spatial_reasoning",
+      "timing",
+      "combo_building",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Die zentrale Entscheidung verbindet Kartenauswahl und Platzierung. Man bewertet Kaufpreis, Soforteffekt, Schlusswertung, Symbole, Farbe, Herkunft und räumliche Beziehungen zugleich und muss außerdem entscheiden, ob Schlüssel für einen Reihenwechsel oder eine erneuerte Auslage ausgegeben werden sollen.",
+    "interesting_dilemmas": "Eine günstige Karte kann dringend benötigte Ressourcen liefern, aber einen wertvollen Rasterplatz besetzen; eine teure Wertungskarte kann langfristig stark sein, aber den nächsten Kauf gefährden. Häufig konkurriert die beste Karte für den aktuellen Plan mit einer flexibleren Karte, die mehrere spätere Richtungen offenhält.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlplatzierte Karten und schlecht abgestimmte Wertungsbedingungen bleiben dauerhaft im Raster. Einzelne suboptimale Züge sind verkraftbar, doch frühe räumliche Fehler oder fehlende Ressourcenplanung können mehrere spätere Karten entwerten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die sichtbare Auslage macht den unmittelbaren Entscheidungsraum gut lesbar, doch nachgenommene Figuren und gegnerische Auswahl verändern ihn fortlaufend. Man kann auf bestimmte Merkmale hinarbeiten, sollte aber nicht darauf vertrauen, eine ganz bestimmte Karte zu erhalten.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein Bote reist zwischen Schloss und Dorf, während man Bewohner beider Orte für eine eigene Gefolgschaft beziehungsweise ein persönliches Tableau anwirbt.",
+    "integration_level": "supported",
+    "description": "Die beiden Kartenreihen, die Herkunft der Figuren und die Bewegung des Boten geben der Auswahlstruktur einen nachvollziehbaren thematischen Rahmen. Einzelne Charakterfähigkeiten wirken passend illustriert, doch die entscheidenden Überlegungen betreffen überwiegend abstrakte Symbole, Kosten, Farben und Rasterpositionen.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man prüft, welche Figuren noch verfügbar sind, beobachtet den Boten und rechnet mögliche Platzierungen oder Wertungsüberschneidungen durch. Da eine begehrte Karte jederzeit verschwinden kann, lohnt sich das Beobachten; ein Teil der Planung bleibt dennoch auf das eigene Raster konzentriert.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "surprise",
+      "rivalry"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn eine Figur mehrere Wertungen gleichzeitig verbessert oder ein Raster am Ende überraschend geschlossen zusammenarbeitet. Das Wegschnappen einer Schlüsselkarte erzeugt kurze Frustration, während schlecht genutzte Positionen häufig erst später als bedauerlicher Fehler sichtbar werden."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "player_interaction"
+    ],
+    "description": "Die karikaturhaften Bewohner und gelegentliche Kommentare über passende oder unpassende Gefolgsleute können für leichte Komik sorgen. Das System selbst baut jedoch keine Pointen oder regelmäßig absurden Situationen auf.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt besteht darin, Figuren vor anderen zu nehmen und den Boten in eine für die nächste Person ungünstige Reihe zu bewegen. Solche Eingriffe sind begrenzt und kosten häufig eigene Effizienz; fremde Tableaus können weder beschädigt noch umgebaut werden.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als gleichmäßige Folge kurzer Auswahl- und Platzierungszüge. Mit wachsendem Raster werden die Entscheidungen dichter, weil mehr Wertungsbeziehungen geprüft werden müssen, ohne dass die Abwicklung selbst wesentlich komplizierter wird.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Meist wartet man nur kurz und kann das eigene Tableau sowie die offene Auslage analysieren. Bei Spielern, die jede mögliche Schlusswertung vollständig durchrechnen, können spätere Züge merklich länger werden; zudem kann eine veränderte Auslage vorbereitete Überlegungen entwerten.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, doch gutes Spiel verlangt Erfahrung darin, flexible Wertungskombinationen zu erkennen, Ressourcen nicht zu früh zu verknappen und räumliche Bedingungen vorauszuplanen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn wählt man erste Wertungsrichtungen und versucht zugleich, eine tragfähige Ressourcenbasis zu schaffen. Da das Raster noch leer ist, bleiben viele Optionen offen, aber frühe Positionen können später entscheidend sein.",
+    "midgame": "Das Tableau entwickelt erkennbare Schwerpunkte. Nun werden Karten besonders wertvoll, die bestehende Symbole und Positionen mehrfach nutzen, während unpassende Angebote taktische Umwege oder den Einsatz von Schlüsseln erzwingen.",
+    "endgame": "Die letzten freien Plätze erhöhen den räumlichen Druck. Man sucht gezielt nach Karten, die Lücken schließen, Ressourcen noch in Punkte umwandeln oder mehrere Schlusswertungen gleichzeitig vollenden.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Kartenreihenfolgen und zahlreiche Wertungsbedingungen erzeugen wechselnde Kombinationsmöglichkeiten. Das Grundgerüst aus Kaufen, Platzieren und Schlusswerten bleibt konstant, doch die sinnvollsten Symbol-, Farb- und Positionsschwerpunkte ändern sich. Mitspieler beeinflussen vor allem, welche Karten erreichbar bleiben, weniger den grundsätzlichen Charakter der Partie."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend unangreifbare persönliche Tableaus",
+      "why_it_may_bother_some_players": "Wer starke Wechselwirkungen oder direkte Eingriffe erwartet, findet neben Kartendrafting und Botenposition nur wenig Einfluss auf die Pläne anderer.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele überlappende Wertungsbedingungen",
+      "why_it_may_bother_some_players": "Späte Züge können zum Vergleich zahlreicher Symbole, Positionen und Endwertungen verleiten, besonders wenn jede Option exakt berechnet wird.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der wechselnden Kartenauslage",
+      "why_it_may_bother_some_players": "Eine sehr spezialisierte Wertungsstrategie kann darunter leiden, dass passende Figuren nicht rechtzeitig erscheinen oder von anderen genommen werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Festlegung",
+      "why_it_may_bother_some_players": "Früh ungünstig platzierte Figuren können spätere Nachbarschafts- und Positionswertungen einschränken, ohne dass sich das Raster einfach korrigieren lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstrakte Optimierungslogik",
+      "why_it_may_bother_some_players": "Trotz charaktervoller Figuren denkt man hauptsächlich in Symbolen, Kosten und Wertungsmultiplikatoren statt in einer erzählten Schlossgeschichte.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einer offenen Kartenauslage taktisch die effizienteste Option auswählen",
+      "Freude an überlappenden Schlusswertungen und kompakten Kombinationspuzzles haben",
+      "räumliche Platzierung mit Ressourcenmanagement verbinden möchten",
+      "ein kontrolliertes Spiel mit moderater Auslagenunsicherheit mögen",
+      "indirekte Konkurrenz bevorzugen, ohne das eigene Tableau angegriffen zu sehen",
+      "gerne langfristige Pläne verfolgen, diese aber an wechselnde Angebote anpassen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion, Verhandlungen oder Angriffe erwarten",
+      "Schlusswertungen mit vielen voneinander abhängigen Bedingungen unübersichtlich finden",
+      "eine vollständig planbare Strategie ohne zufällige Kartenauslage bevorzugen",
+      "ein stark erzählerisches oder immersives Rollengefühl suchen",
+      "dauerhafte Platzierungsfehler besonders frustrierend finden",
+      "bei Optimierungsspielen zu langem Durchrechnen neigen und sehr kurze fremde Züge erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "optimization_heavy",
+      "combo_driven",
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "puzzle_like",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "multiplayer_solitaire"
+    ],
+    "similar_experience_tags": [
+      "tableau_combo_builder",
+      "open_market_drafting",
+      "spatial_scoring_puzzle",
+      "tactical_optimization_game",
+      "indirect_competition_card_game"
+    ],
+    "primary_experience_family": "Taktisches Tableau- und Kombinationsspiel",
+    "secondary_experience_families": [
+      "Offenes Kartendrafting",
+      "Räumliches Optimierungspuzzle",
+      "Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Castle Combo ist ein taktisches Tableau-Spiel, in dem Figuren aus zwei offenen Reihen gekauft und in ein begrenztes persönliches Raster gelegt werden. Jede Karte verbindet meist einen Soforteffekt mit einer Schlusswertung über Symbole, Farben, Kosten, Positionen oder Nachbarschaften. Der Kernreiz besteht darin, mehrere Wertungsbedingungen mit derselben Karte zu bedienen und dabei Münzen sowie Schlüssel für spätere Käufe und flexibleren Zugriff zu verwalten. Interaktion entsteht hauptsächlich durch Konkurrenz um die Auslage und die gemeinsame Botenposition; fremde Tableaus bleiben unangreifbar. Die offene Information vermittelt hohe Kontrolle, während neue Karten und gegnerische Auswahl taktische Anpassung verlangen. Das Spiel wirkt fokussiert, zügig und puzzleartig, kann bei gründlichen Rechnern aber Entscheidungszeiten erzeugen. Es passt besonders zu Spielern, die kompakte Kombos, räumliche Optimierung und milde indirekte Konkurrenz mögen.",
+    "preference_match_signals": [
+      "mag taktische Kartenwahl aus einer offenen Auslage",
+      "mag überlappende Schlusswertungen",
+      "mag räumliche Tableau-Optimierung",
+      "mag Ressourcenmanagement mit hoher Entscheidungskontrolle",
+      "mag indirekte Konkurrenz",
+      "mag Planung mit regelmäßiger taktischer Anpassung",
+      "mag kompakte Kombinationsspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine weitgehend getrennten persönlichen Spielbereiche",
+      "möchte starke direkte Konfrontation",
+      "mag keine zufällige Kartenauslage",
+      "mag keine punktbasierten Kombinationspuzzles",
+      "möchte starkes erzählerisches Eintauchen",
+      "möchte keine dauerhaften Platzierungsentscheidungen",
+      "mag kein Durchrechnen mehrerer Wertungsoptionen"
+    ],
+    "comparison_keywords": [
+      "tableau_building",
+      "card_drafting",
+      "open_market",
+      "combo_scoring",
+      "spatial_placement",
+      "resource_management",
+      "indirect_interaction",
+      "tactical_adaptation",
+      "high_agency",
+      "variable_market",
+      "personal_puzzle",
+      "endgame_scoring"
+    ],
+    "embedding_text": "Castle Combo ist ein kompaktes Karten- und Tableau-Optimierungsspiel. Man wirbt Figuren aus zwei offenen Reihen an, bezahlt sie mit Münzen und platziert sie dauerhaft in einem begrenzten persönlichen Raster. Ein gemeinsamer Bote bestimmt, welche Reihe zugänglich ist; Schlüssel erlauben den Wechsel zwischen Schloss und Dorf oder das Erneuern des Angebots. Jede Figur kombiniert typischerweise einen sofortigen Effekt mit einer Schlusswertung, die sich auf Symbole, Farben, Kosten, Kartenherkunft, Rasterpositionen oder Nachbarschaften bezieht. Die zentrale Entscheidung lautet daher nicht nur, welche Karte aktuell stark ist, sondern welche mehrere bestehende und zukünftige Wertungsbedingungen zugleich unterstützt, an welcher Stelle sie liegen muss und ob danach genug Ressourcen für weitere Käufe bleiben. Das Spiel verbindet langfristige Rasterplanung mit deutlicher taktischer Anpassung an eine wechselnde Auslage. Zufall beeinflusst, welche Kombinationen erscheinen, doch offene Informationen, mehrere Optionen und Schlüssel vermitteln hohe Kontrolle. Interaktion bleibt indirekt: Mitspieler nehmen begehrte Karten, verändern das Angebot und bewegen den Boten, können fremde Tableaus aber nicht angreifen. Die Atmosphäre ist fokussiert, analytisch und eher ruhig; Kommunikation ist unwichtig. Befriedigung entsteht durch elegante Mehrfachwertungen und ein geschlossenes Endtableau, Frustration durch weggeschnappte Karten oder dauerhaft ungünstige Platzierungen. Mögliche Reibungspunkte sind Multiplayer-Solitaire-Tendenz, spätes Durchrechnen vieler Wertungen und ein Thema, das die Mechanik stützt, aber kaum Geschichten erzeugt. Besonders passend ist es für Spieler, die offene Kartenauswahl, räumliche Kombos, Ressourcenknappheit und milde Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktion und Downtime variieren mit der Gruppengröße und der Neigung der Mitspieler, Schlusswertungen exakt durchzurechnen.",
+      "Das Ausmaß gezielter Störung über die Botenposition hängt davon ab, wie aufmerksam die Gruppe fremde Tableaus beobachtet."
+    ]
+  }
+}

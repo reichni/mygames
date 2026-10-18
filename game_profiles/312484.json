@@ -1,0 +1,356 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die verlorenen Ruinen von Arnak",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man entsendet Archäologen zu Fundorten, sammelt Ressourcen, kauft Karten und steigt auf einer Forschungsleiste auf. Deckbuilding und Aktionsplatzierung greifen eng ineinander: Neue Karten liefern nicht nur Effekte, sondern häufig auch die Reisesymbole, mit denen Orte erreichbar werden. Das Spiel fühlt sich wie ein konzentriertes Effizienzrennen an, in dem aus knappen Mitteln zunehmend längere Aktionsketten entstehen.",
+    "core_hook": "Karten sind zugleich Deckbausteine, Reiseoptionen und Aktionsressourcen, wodurch jede Verwendung zwischen unmittelbarem Nutzen und künftiger Effizienz abgewogen wird.",
+    "player_mindset": "Wie verwandle ich meine aktuelle Kartenhand und die verfügbaren Ressourcen in eine möglichst lange, effiziente Aktionskette, ohne dass mir jemand den benötigten Ort, Marktartikel oder Forschungsbonus wegnimmt?",
+    "one_paragraph_summary": "Die verlorenen Ruinen von Arnak verbindet Deckbuilding, Aktionsplatzierung und Ressourcenoptimierung zu einem überwiegend indirekten Wettlauf. Man besucht oder entdeckt Orte, bewältigt Wächter, verbessert sein Deck und treibt zwei Forschungsmarker über einen gemeinsamen Tempelpfad. Die Konkurrenz entsteht vor allem durch besetzte Aktionsfelder, eine wechselnde Kartenauslage, einmalige Boni und das Rennen um Forschungspositionen; direkte Angriffe fehlen weitgehend. Zufällige Karten, Orte und Wächter verlangen Anpassung, doch die eigene Effizienz bleibt stark entscheidungsgetrieben. Das Thema stützt die Abläufe anschaulich, während das eigentliche Spielgefühl eher von Umwandlungsketten und Timing als von Abenteuererzählung geprägt ist."
+  },
+  "core_experience": {
+    "what_you_do": "In jeder Runde spielt man Karten für Effekte oder Reisesymbole, setzt Archäologen auf bekannte oder neu entdeckte Orte, sammelt und tauscht Ressourcen, kauft Gegenstände und Artefakte, bezwingt Wächter und bewegt Lupe sowie Notizbuch auf der Forschungsleiste. Weil nur wenige Aktionen und Ressourcen verfügbar sind, versucht man, Boni in einer günstigen Reihenfolge zu verknüpfen und die eigene Runde durch zusätzliche Effekte zu verlängern.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verzahnte Effizienzketten",
+        "explanation": "Ressourcen, Karten, Ortsaktionen und Forschungsboni lassen sich ineinander umwandeln. Der Reiz liegt darin, aus einer zunächst begrenzten Hand eine überraschend lange und punkteträchtige Zugfolge zu konstruieren."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappes Ressourcenpuzzle",
+        "explanation": "Fast jede Ressource hat mehrere mögliche Verwendungen. Wer früh für Reisen oder Karten ausgibt, verzichtet womöglich auf Forschung, Wächter oder wertvolle Schlusswertungen."
+      },
+      {
+        "type": "combo_building",
+        "label": "Deckbau mit unmittelbarer Wirkung",
+        "explanation": "Gekaufte Karten werden meist schnell verfügbar und können laufende Pläne direkt erweitern. Besonders Artefakte ermöglichen situative Kombinationen, verlangen aber oft zusätzliche Ressourcen für spätere Nutzungen."
+      },
+      {
+        "type": "timing",
+        "label": "Wettlauf um begrenzte Gelegenheiten",
+        "explanation": "Aktionsfelder, Marktangebote und Forschungsboni können verschwinden oder von anderen beansprucht werden. Dadurch muss man gelegentlich eine Aktion früher ausführen, als es für die eigene Kette ideal wäre."
+      }
+    ],
+    "distinctive_traits": [
+      "Deckbuilding und Aktionsplatzierung teilen sich dieselbe Kartenhand: Karten können Effekte liefern oder als Reisezahlung dienen und erzeugen dadurch beständige Opportunitätskosten.",
+      "Die Forschungsleiste ist kein bloßer Punktezähler, sondern ein eigener Ressourcen- und Bonusmotor, der mit der Erkundung konkurriert.",
+      "Neue Karten gelangen so schnell in den eigenen Aktionskreislauf, dass Deckbauentscheidungen häufig schon in derselben Runde taktisch relevant werden.",
+      "Die Kartenauslage verschiebt sich im Verlauf von ausrüstungsorientierten Gegenständen zu mächtigeren Artefakten und verändert damit die verfügbaren Ausbauoptionen.",
+      "Die letzten Runden können aus vielen Bonusaktionen und Umwandlungen bestehen, obwohl die Zahl regulärer Hauptaktionen begrenzt bleibt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist überwiegend indirekt, aber relevant: Andere besetzen Orte, nehmen Karten aus der Auslage, beanspruchen einmalige Forschungsboni und beeinflussen die Verfügbarkeit von Tempelplättchen. Der eigene Motor bleibt jedoch unangreifbar.",
+    "tension": "Druck entsteht durch knappe Ressourcen, begrenzte Runden, blockierbare Orte und die Frage, ob eine geplante Aktionskette vollständig aufgeht. Besonders gegen Ende wird jede fehlende Ressource spürbar.",
+    "confrontation": "Es gibt keine regulären Angriffe, Zerstörung oder Diebstähle. Konkurrenz äußert sich als Wegnehmen und Blockieren, weshalb sie eher ärgerlich als aggressiv wirkt.",
+    "planning_vs_reacting": "Langfristig plant man Deckausrichtung, Forschungsfortschritt und den Umgang mit Wächtern. Zugleich erzwingen wechselnde Karten, neu aufgedeckte Orte und gegnerische Belegungen häufig taktische Umwege.",
+    "uncertainty_and_luck": "Kartenauslage, Kartenhand, Orte, Wächter und Assistenten erzeugen Varianz. Zufall bestimmt die verfügbaren Werkzeuge, doch mehrere Handlungsfelder und Umwandlungsmöglichkeiten erlauben meist sinnvolle Anpassung.",
+    "communication": "Verbale Kommunikation ist spielmechanisch kaum erforderlich. Austausch besteht typischerweise aus kurzen Reaktionen auf begehrte Karten, blockierte Orte oder besonders gelungene Ketten.",
+    "downtime_and_parallel_play": "Viele Optionen lassen sich während fremder Züge prüfen, aber gegnerische Aktionen können den Plan verändern. Späte Kombinationszüge mit zahlreichen Bonusaktionen sind schwer vorauszuberechnen und können merkliche Wartezeit erzeugen.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliches Lachen entsteht eher aus Tischreaktionen oder einer auffällig misslungenen Ressourcenplanung.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem konzentrierte Spannung, Befriedigung über effiziente Ketten und Bedauern über knapp verfehlte Ziele. Große dramatische Wendungen oder persönliche Konflikte sind selten.",
+    "theme": "Reisen, Ausrüstung, Fundorte, Wächter und Forschung sind mechanisch nachvollziehbar miteinander verbunden. Dennoch werden viele Entscheidungen primär als Ressourcenwerte und Effizienzketten wahrgenommen, sodass das Abenteuergefühl nicht durchgehend dominiert.",
+    "player_agency": "Die eigenen Prioritäten und die Reihenfolge der Umwandlungen bestimmen den Erfolg stark. Zufällige Angebote begrenzen konkrete Optionen, nehmen den Spielern aber selten jede sinnvolle Alternative.",
+    "mistakes_and_recovery": "Ineffiziente Käufe, schlecht getimte Reisen oder vernachlässigte Forschung können über mehrere Runden nachwirken. Eine gewisse Erholung ist durch starke Karten und Bonusketten möglich, doch der kurze Entwicklungshorizont erschwert große Aufholjagden."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "drafting_competition",
+      "shared_board_pressure"
+    ],
+    "description": "Man konkurriert um Aktionsplätze, Karten, Assistenten, Forschungsboni und Tempelwertungen. Diese Konkurrenz beeinflusst Timing und Prioritäten deutlich, greift aber kaum in bereits aufgebaute Karten oder Ressourcen eines Gegners ein. Wer die anderen nicht beobachtet, kann wichtige Gelegenheiten verlieren; eine detaillierte Analyse ihrer gesamten Engine ist dagegen selten nötig.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "optimization",
+      "tactical_adaptation",
+      "resource_management",
+      "engine_building",
+      "combo_building",
+      "timing",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Der Entscheidungsraum besteht aus eng verbundenen Mikroentscheidungen: Welche Karte wird für ihren Effekt genutzt, welche für Reise ausgegeben, welcher Ort ist den Archäologen wert, wann lohnt ein Kauf und welche Ressource muss für Forschung oder einen Wächter reserviert bleiben? Die Reihenfolge ist oft ebenso wichtig wie die Auswahl der Aktionen.",
+    "interesting_dilemmas": "Besonders prägend ist der Konflikt zwischen sofortiger Expansion und langfristiger Verbesserung. Ein neuer Ort kann starke Ressourcen liefern, bindet aber Reiseaufwand und einen Archäologen; Forschung bringt Boni und Punkte, verbraucht jedoch genau die Ressourcen, die für Karten oder Wächter fehlen. Auch starke Karten können unpassend sein, wenn ihre Reisekosten oder ihr Kaufzeitpunkt nicht zum aktuellen Plan passen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler sind selten sofort vernichtend, können aber eine ganze Aktionskette abbrechen oder den Zugang zu späteren Boni verzögern. Da nur wenige Runden zur Verfügung stehen, lässt sich eine verlorene Entwicklungsstufe nicht immer nachholen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die eigene Kartenreihenfolge, die wechselnde Marktauslage, zufällig verfügbare Assistenten sowie verdeckte Orte und Wächter verhindern vollständige Vorausplanung. Hinzu kommt, dass Mitspieler begehrte Plätze oder Angebote vor dem eigenen Zug beanspruchen können. Die Unsicherheit verändert vor allem den besten Weg, weniger das grundsätzliche Ziel der Effizienzsteigerung.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Archäologische Expedition auf einer geheimnisvollen Insel mit Erkundung, Artefakten, Wächtern und Tempelforschung",
+    "integration_level": "supported",
+    "description": "Reisesymbole erschließen Orte, Ausrüstung unterstützt die Expedition, Artefakte entfalten besondere Kräfte und Wächter belohnen ihre Überwindung. Diese Zuordnungen sind verständlich und geben dem Ressourcenpuzzle Struktur. Viele konkrete Entscheidungen bleiben jedoch abstrakte Tausch- und Effizienzrechnungen; eine fortlaufende Geschichte oder starke Rollenverkörperung entsteht nur begrenzt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Orte belegt, welche Karten gekauft und welche Forschungsboni beansprucht werden, während man die eigene Ressourcenfolge neu berechnet. Vorausplanung ist sinnvoll, bleibt aber vorläufig, weil ein einzelner gegnerischer Zug die bevorzugte Option entfernen kann.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "delight",
+      "rivalry"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn eine sorgfältig vorbereitete Folge aus Karten, Ortsaktionen und Forschungsboni genau aufgeht. Umgekehrt erzeugen eine fehlende Ressource oder ein kurz zuvor besetzter Ort spürbares Bedauern. Die Emotionen bleiben meist kontrolliert und puzzleorientiert statt laut oder konfrontativ."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil des Systems. Er entsteht allenfalls aus Kommentaren über blockierte Pläne, Ressourcenknappheit oder besonders umständliche Aktionsketten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt findet über begrenzte Plätze und Angebote statt. Man kann anderen eine wichtige Option wegnehmen, aber weder ihre Karten noch ihre Ressourcen beschädigen. Die Konkurrenz ist daher präsent, ohne das Spiel zu einem direkten Schlagabtausch zu machen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die frühen Züge sind knapp und übersichtlich, später werden sie durch freie Aktionen, Assistenten, Artefakte und Forschungsboni länger. Der Wechsel aus einzelnen Hauptaktionen hält die Tischreihenfolge grundsätzlich klar, doch komplexe Ketten können den Rhythmus verlangsamen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Während kurzer Züge bleibt die Wartezeit moderat und kann zum Planen genutzt werden. In späteren Runden können einzelne Spieler viele Bonusaktionen verknüpfen und mehrfach Ressourcen umwandeln; da ihre Entscheidungen die gemeinsame Auslage und Orte verändern, lässt sich der eigene Zug dabei nicht immer vollständig parallel vorbereiten.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur ist vergleichsweise klar, aber gutes Spiel verlangt ein präzises Verständnis von Aktionsreihenfolge, Kartenwert, Reisebedarf und den Wechselwirkungen zwischen Forschung und Erkundung. Meisterschaft liegt stärker in Effizienz und Timing als im Erinnern vieler Sonderregeln.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind Ressourcen und Reisemöglichkeiten knapp. Man legt eine Richtung fest, erschließt erste Orte, verbessert das Deck und versucht, den Anschluss auf der Forschungsleiste nicht zu verlieren.",
+    "midgame": "Die Systeme greifen zunehmend ineinander: Assistenten, bessere Orte und neue Karten erweitern die Aktionsketten. Konkurrenz um attraktive Plätze und Boni wird deutlicher, während man zwischen Spezialisierung und breiter Entwicklung abwägt.",
+    "endgame": "In den letzten Runden werden Ressourcen möglichst vollständig in Forschung, Wächter, Tempelplättchen und Kartenpunkte umgewandelt. Züge können stark anwachsen, und kleine Effizienzunterschiede entscheiden darüber, welche Schlussziele noch erreichbar sind.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Wechselnde Karten, Orte, Wächter, Assistenten und die doppelseitige Forschungsleiste verändern verfügbare Kombinationen und Prioritäten. Die grundlegende Dramaturgie aus Erkundung, Deckverbesserung und Forschung bleibt stabil, doch unterschiedliche Angebote fördern verschiedene Schwerpunkte und taktische Wege."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele verkettete Umwandlungs- und Reihenfolgeentscheidungen",
+      "why_it_may_bother_some_players": "Wer jede mögliche Aktionsfolge vollständig berechnen möchte, kann besonders in späteren Runden lange Züge verursachen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Überwiegend indirekte Konkurrenz",
+      "why_it_may_bother_some_players": "Trotz gemeinsamer Orte und Auslagen konzentriert sich jeder hauptsächlich auf die Optimierung des eigenen Decks und Ressourcenhaushalts. Spieler mit Wunsch nach Verhandlung oder direktem Konflikt können die Interaktion als zu zurückhaltend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Kombinationszüge im späteren Spiel",
+      "why_it_may_bother_some_players": "Bonusaktionen und Ressourcenketten können einzelne Züge deutlich verlängern, während die anderen nur begrenzt beteiligt sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Situativ unterschiedlich wertvolle Markt- und Kartenangebote",
+      "why_it_may_bother_some_players": "Eine neu aufgedeckte Karte kann für den nächsten Spieler besonders passend sein, während die eigene Kartenhand oder verfügbare Auslage weniger gut mit dem Plan harmoniert.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Zeit zum Aufholen",
+      "why_it_may_bother_some_players": "Frühe Effizienzvorteile liefern zwar keinen unangreifbaren Motor, verschaffen aber mehr Zugang zu späteren Boni. Ein deutlicher Rückstand lässt sich ohne sehr gute Gelegenheiten schwer vollständig schließen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abenteuerkulisse über einem ausgeprägten Ressourcenpuzzle",
+      "why_it_may_bother_some_players": "Wer eine erzählerische Expedition oder starke Rollenverkörperung erwartet, kann die häufigen abstrakten Umwandlungen als thematisch distanziert erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus knappen Ressourcen lange und effiziente Aktionsketten bauen",
+      "Deckbuilding mögen, aber Karten zugleich als flexible Aktions- und Reisemittel nutzen möchten",
+      "langfristige Entwicklung mit häufiger taktischer Anpassung verbinden wollen",
+      "indirekte Konkurrenz um Plätze, Angebote und Boni schätzen",
+      "Freude daran haben, Zugreihenfolgen und Opportunitätskosten genau zu durchdenken",
+      "ein thematisch gestütztes Eurogame mit kontrollierbarem Zufall suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "direkte Angriffe, Verhandlungen oder starke soziale Interaktion als Kern erwarten",
+      "lange Optimierungszüge und mögliche Analyseparalyse vermeiden möchten",
+      "eine stark erzählerische Abenteuererfahrung statt eines Ressourcenpuzzles suchen",
+      "Markt- und Kartenzufall auch in moderater Form als störend empfinden",
+      "nach frühen Fehlern besonders hohe Aufholchancen wünschen",
+      "ungern mehrere kleine Ressourcenumwandlungen im Blick behalten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "reactive",
+      "methodical",
+      "puzzle_like",
+      "engine_builder",
+      "combo_driven",
+      "high_agency",
+      "thematic"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "deckbuilding_worker_placement",
+      "resource_conversion_puzzle",
+      "indirect_competition_euro",
+      "tactical_optimization_race"
+    ],
+    "primary_experience_family": "Verzahntes Eurogame aus Deckbuilding, Aktionsplatzierung und Ressourcenoptimierung",
+    "secondary_experience_families": [
+      "Taktisches Engine Building",
+      "Indirektes Wettrennen",
+      "Ressourcen- und Kombinationspuzzle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die verlorenen Ruinen von Arnak ist ein verzahntes Optimierungsspiel, in dem Karten zugleich Effekte, Deckausbau und Reisemittel darstellen. Spieler besuchen oder entdecken Orte, sammeln Ressourcen, kaufen Gegenstände und Artefakte, bezwingen Wächter und steigen auf einer Forschungsleiste auf. Der Kernreiz liegt in der Reihenfolge: Aus wenigen Ausgangsaktionen sollen durch Boni und Umwandlungen lange, effiziente Ketten entstehen. Interaktion erfolgt indirekt über blockierte Orte, eine gemeinsame Kartenauslage und umkämpfte Forschungsboni; direkte Angriffe und notwendige Kommunikation fehlen. Zufällige Angebote und Aufdeckungen verlangen taktische Anpassung, während Entscheidungen insgesamt hohe Kontrolle bieten. Das Spiel passt besonders zu Menschen, die Ressourcenpuzzles, Deckbau und Timing mögen, kann aber durch späte Kombinationszüge, Analyseparalyse und ein eher mechanisches als erzählerisches Abenteuergefühl reiben.",
+    "preference_match_signals": [
+      "mag Ressourcenoptimierung",
+      "mag Deckbuilding mit Mehrfachnutzung von Karten",
+      "mag taktische Anpassung bei hoher eigener Kontrolle",
+      "mag indirekte Konkurrenz",
+      "mag Aktionsketten und Kombos",
+      "mag strategische Eurogames",
+      "mag thematisch gestützte Optimierung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Analyseparalyse",
+      "möchte sehr wenig Downtime",
+      "sucht direkte Konfrontation",
+      "sucht starke Verhandlung oder Kommunikation",
+      "mag keine wechselnden Kartenauslagen",
+      "erwartet ausgeprägtes Geschichtenerzählen",
+      "möchte hohe Aufholchancen"
+    ],
+    "comparison_keywords": [
+      "deckbuilding",
+      "worker_placement",
+      "resource_conversion",
+      "optimization",
+      "combo_chains",
+      "indirect_interaction",
+      "shared_market",
+      "blocking",
+      "research_race",
+      "tactical_adaptation",
+      "high_agency",
+      "adventure_theme"
+    ],
+    "embedding_text": "Die verlorenen Ruinen von Arnak verbindet Deckbuilding, Aktionsplatzierung und Ressourcenoptimierung. Karten werden entweder für ihren Effekt oder als Reisesymbole eingesetzt, wodurch Handmanagement ständig Opportunitätskosten erzeugt. Spieler entsenden Archäologen zu bekannten oder neu entdeckten Orten, sammeln und tauschen Ressourcen, kaufen Gegenstände und Artefakte, bezwingen Wächter und bewegen zwei Marker über eine gemeinsame Forschungsleiste. Der zentrale Reiz besteht darin, aus wenigen regulären Aktionen durch Assistenten, Karten, Ortsboni und Forschung eine lange, effiziente Kette zu bauen. Planung ist wichtig, bleibt aber taktisch: Marktangebote wechseln, Orte und Wächter werden aufgedeckt, Mitspieler blockieren Aktionsfelder oder beanspruchen einmalige Boni. Der Zufall beeinflusst die verfügbaren Werkzeuge moderat, während die eigenen Entscheidungen und die Reihenfolge der Aktionen ein hohes Kontrollgefühl vermitteln. Interaktion ist mittelstark und fast ausschließlich indirekt; es gibt Konkurrenz um Plätze, Karten und Wertungsgelegenheiten, aber keine Angriffe auf den persönlichen Spielbereich. Kommunikation ist unwichtig, die Atmosphäre konzentriert, analytisch und puzzleartig. Das Expeditionsthema erklärt Reisen, Artefakte, Wächter und Forschung schlüssig, erzeugt jedoch nur wenige Geschichten und bleibt hinter dem Ressourcenpuzzle zurück. Typische Emotionen sind Befriedigung über gelungene Kombos, Druck durch knappe Ressourcen und Bedauern über blockierte oder knapp verfehlte Ziele. Späte Kombinationszüge können Analyseparalyse und Wartezeit verursachen; frühe Ineffizienz ist wegen der begrenzten Entwicklungszeit schwer aufzuholen. Passend für Spieler, die verzahnte Eurogames, Deckbau, Timing und indirekte Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Wahrgenommene Downtime und Analyseparalyse hängen stark von der Grübelneigung und Erfahrung der Gruppe ab.",
+      "Die Stärke des Abenteuergefühls variiert deutlich danach, ob Spieler Ressourcenketten thematisch deuten oder primär abstrakt optimieren."
+    ]
+  }
+}

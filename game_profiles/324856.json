@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "The Crew: Mission Deep Sea",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein kooperatives Stichspiel, in dem die Gruppe wechselnde Aufträge erfüllen muss, etwa bestimmte Karten gezielt gewinnen oder besondere Stichbedingungen einhalten. Da Kommunikation stark eingeschränkt ist, werden ausgespielte Karten, Bedienzwang und knappe Funksignale zu den eigentlichen Informationen. Das Ergebnis ist ein konzentriertes, oft angespanntes Gemeinschaftsrätsel mit kurzen Momenten plötzlicher Erkenntnis oder kollektiven Scheiterns.",
+    "core_hook": "Klassisches Stichspielwissen wird zum kooperativen Kommunikationspuzzle, bei dem jede gespielte Karte zugleich Aktion, Hinweis und mögliches Missverständnis ist.",
+    "player_mindset": "Welche Karten könnten die anderen halten, was verraten ihre bisherigen Spielzüge, und wie kann ich meinen Auftrag erfüllen, ohne durch offene Absprachen die zentrale Herausforderung aufzulösen?",
+    "one_paragraph_summary": "The Crew: Mission Deep Sea verwandelt das Gewinnen und Abgeben von Stichen in eine Folge variabler kooperativer Aufgaben. Die Gruppe muss aus knappen Signalen, Kartenverteilung, Bedienzwang und dem Verhalten der anderen ableiten, wie sich die benötigten Ergebnisse herstellen lassen. Zufällige Hände schaffen wechselnde Ausgangslagen, doch Erfolg hängt vor allem von Schlussfolgerungen, Timing und gemeinsamem Verständnis der Stichspiellogik ab. Die Atmosphäre ist meist still, fokussiert und angespannt; ein einziger unbedachter Stich kann eine Mission beenden, während eine elegant gelöste Kartenfolge starke gemeinsame Befriedigung erzeugt."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt reihum Karten in Stiche, muss Farbe bedienen und versucht gemeinsam, die jeweils gezogenen Auftragsbedingungen zu erfüllen. Dabei plant man anhand der eigenen Hand, beobachtet jede ausgespielte Karte, nutzt einen stark begrenzten Kommunikationshinweis und versucht, die Absichten der anderen ohne freie strategische Absprache zu lesen.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsame Präzisionsarbeit",
+        "explanation": "Alle gewinnen oder verlieren zusammen, doch niemand besitzt genügend Informationen, um den Lösungsweg allein festzulegen. Erfolg entsteht aus abgestimmtem Kartenspiel statt aus einem dominierenden Koordinator."
+      },
+      {
+        "type": "deduction",
+        "label": "Absichten aus Karten ableiten",
+        "explanation": "Bediente und abgeworfene Farben, ungewöhnliche Kartenhöhen und der Zeitpunkt eines Funksignals lassen Rückschlüsse auf Hände und Pläne zu."
+      },
+      {
+        "type": "hand_management",
+        "label": "Stiche gezielt formen",
+        "explanation": "Man muss Gewinner, Verlierer, Abwürfe und Trumpfkarten so timen, dass konkrete Aufträge erfüllt werden, ohne spätere Möglichkeiten zu zerstören."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Variable Missionsrätsel",
+        "explanation": "Die Auftragskarten kombinieren unterschiedliche Bedingungen und erzeugen aus demselben Stichspielsystem immer neue logische Probleme."
+      },
+      {
+        "type": "information_management",
+        "label": "Kommunikation unter Beschränkung",
+        "explanation": "Weil offene Karteninformationen und konkrete Handlungsanweisungen tabu sind, muss die Gruppe mit wenigen legalen Signalen möglichst viel Bedeutung transportieren."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Aufträge werden aus einem großen variablen Pool zusammengestellt und erzeugen flexiblere, überraschendere Missionsprobleme als eine rein fest geskriptete Abfolge.",
+      "Kooperation findet überwiegend durch das Kartenspiel selbst statt: Jede Karte verändert nicht nur den Stich, sondern vermittelt zugleich Informationen über Hand und Absicht.",
+      "Der Bedienzwang begrenzt die Handlungsmöglichkeiten und macht dadurch präzise Rückschlüsse auf fehlende Farben und mögliche Abwürfe möglich.",
+      "Fehlschläge sind meist kurz und diagnostisch: Die Gruppe erkennt häufig unmittelbar, welcher Stich oder welche Annahme den Auftrag zerstört hat.",
+      "Erfahrung mit Stichspielen ist ein deutlicher Vorteil, weil Konzepte wie Kontrolle, Entfärben, Abwerfen und Trumpfmanagement den Kern des Rätsels bilden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 0,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 6,
+    "group_dependency": 7,
+    "downtime": 1,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 1
+  },
+  "experience_profile_explanations": {
+    "interaction": "Obwohl es keine Angriffe gibt, hängt fast jede Entscheidung von den Händen, Aufträgen und Signalen der anderen ab. Ein Stich kann nur gemeinsam vorbereitet werden, und eine scheinbar harmlose Karte kann den Plan eines Mitspielers ermöglichen oder zerstören.",
+    "tension": "Spannung entsteht aus der Frage, ob alle dieselbe unausgesprochene Lösung erkannt haben. Sie steigt besonders, wenn nur noch wenige Karten bleiben, ein kritischer Auftrag offen ist oder eine Person eine riskante Karte ausspielen muss.",
+    "confrontation": "Das Spiel ist vollständig kooperativ. Konflikte entstehen höchstens nachträglich durch unterschiedliche Interpretationen oder ungeduldige Reaktionen auf Fehler, nicht durch gegensätzliche Spielziele.",
+    "planning_vs_reacting": "Zu Beginn einer Mission lassen sich mögliche Wege aus eigener Hand, Aufträgen und Signalen ableiten. Da die fremden Hände verborgen bleiben, muss dieser Plan jedoch mit jedem Stich überprüft und häufig taktisch angepasst werden.",
+    "uncertainty_and_luck": "Die zufällige Kartenverteilung und die gezogenen Aufträge bestimmen, wie schwierig oder elegant eine Mission lösbar ist. Zufall setzt das Problem, während Entscheidungen meist darüber bestimmen, ob die Gruppe die vorhandenen Möglichkeiten erkennt und nutzt.",
+    "communication": "Freie soziale Unterhaltung ist nicht der Kern; entscheidend ist die eingeschränkte Übermittlung spielrelevanter Informationen. Ein einzelnes Funksignal und die Bedeutung ausgespielter Karten tragen deshalb ungewöhnlich viel Gewicht.",
+    "downtime_and_parallel_play": "Züge sind kurz, und jede fremde Karte ist für die eigenen Schlussfolgerungen relevant. Man kann die eigene Hand fortlaufend neu bewerten, aber nicht vollständig parallel planen, weil jeder Stich die Informationslage verändert.",
+    "humor": "Das System zielt eher auf Konzentration als auf Komik. Lachen entsteht gelegentlich aus spektakulären Missverständnissen, offensichtlich falschen Annahmen oder einem Fehlschlag im letzten Moment und ist stark gruppenabhängig.",
+    "emotional_intensity": "Knappe Lösungen erzeugen Erleichterung und gemeinsames Triumphgefühl; ein einzelner Fehlzug kann dagegen sofortige Frustration oder Bedauern auslösen. Die kurzen Missionen begrenzen jedoch die Dauer negativer Gefühle.",
+    "theme": "Die Tiefseeexpedition rahmt Missionen und Fortschritt atmosphärisch, doch die konkreten Entscheidungen bleiben überwiegend abstrakte Stichspielprobleme. Das Thema erklärt die Kommunikationsbeschränkung lose, prägt aber selten die Logik einzelner Kartenaktionen.",
+    "player_agency": "Trotz zufälliger Hände bietet das Spiel viel Kontrolle durch Kartenlesen, Timing, Trumpfmanagement und bewusstes Abwerfen. Manche Auftrags-Hand-Kombinationen sind allerdings deutlich schwieriger und können den Handlungsspielraum einzelner Personen stark verengen.",
+    "mistakes_and_recovery": "Ein falsch gewonnener Stich oder eine zu früh verbrauchte Schlüsselkarte kann eine Mission unmittelbar unlösbar machen. Innerhalb derselben Mission gibt es daher kaum Erholung; der unkomplizierte Neustart macht den Fehlschlag aber zu schnellem Feedback."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist eng und vollständig wechselseitig: Man kontrolliert nur die eigene Hand, muss aber gemeinsam festlegen, wer welche Stiche gewinnt oder vermeidet. Weil explizite Absprachen über Karten eingeschränkt sind, geschieht die Abstimmung über Signale, Ausspielentscheidungen, Bedienzwang und das Lesen der anderen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "hand_management",
+      "timing",
+      "information_management",
+      "cooperation",
+      "prioritization",
+      "tactical_adaptation",
+      "risk_management"
+    ],
+    "description": "Die zentralen Entscheidungen betreffen das Ausspiel, das kontrollierte Gewinnen oder Verlieren eines Stichs, das Freispielen von Farben, den Einsatz von Trumpf und den richtigen Zeitpunkt für den einzigen Kommunikationshinweis. Man wägt ständig ab, ob eine Karte jetzt Information schafft oder später als Werkzeug benötigt wird.",
+    "interesting_dilemmas": "Oft muss man zwischen lokaler Sicherheit und späterer Kontrolle wählen: Soll eine hohe Karte jetzt einen Auftrag sichern, obwohl sie danach zum Einspielen einer anderen Person fehlt? Ist ein Funksignal nötig, oder führt es die Gruppe auf eine falsche Interpretation? Darf man einen Stich gewinnen, wenn dadurch eine benötigte Farbe aus der eigenen Hand verschwindet?",
+    "mistake_impact": "high",
+    "mistake_description": "Viele Fehler sind irreversibel, weil gespielte Karten nicht zurückkehren und Aufträge an bestimmte Stichresultate gebunden sind. Ein Fehlzug kann sofort scheitern lassen; subtilere Fehler werden manchmal erst mehrere Stiche später sichtbar.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die eigene Hand ist bekannt, die Hände der anderen müssen aus Spielverlauf und Funksignalen erschlossen werden. Zufällig verteilte Karten und variable Auftragskombinationen verändern sowohl Schwierigkeit als auch Lösungsweg jeder Mission.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine kooperative Tiefseeexpedition, deren Crew unter eingeschränkter Kommunikation wechselnde Missionsaufgaben bewältigt.",
+    "integration_level": "decorative",
+    "description": "Expedition, Logbuch und Missionsrahmen geben der Abfolge einen thematischen Zusammenhang, doch die Aufgaben werden primär als abstrakte Bedingungen an Karten und Stiche erlebt. Die Kommunikationsbeschränkung passt zur Idee einer Crew unter schwierigen Bedingungen, ist aber nicht spezifisch genug, um ein starkes Tiefsee-Rollengefühl zu erzeugen.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tense",
+      "collaborative",
+      "analytical",
+      "puzzle_like",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt jeden Stich, aktualisiert Vermutungen über fehlende Farben und Schlüsselwerte, prüft die offenen Aufträge und versucht, die Absicht hinter ungewöhnlichen Spielzügen zu verstehen. Auch ohne selbst am Zug zu sein, bleibt man nahezu durchgehend beteiligt.",
+    "communication_style": [
+      "restricted_communication",
+      "information_sharing",
+      "social_reading",
+      "cooperation"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "satisfaction",
+      "relief",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "anticipation",
+      "surprise",
+      "camaraderie"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Anspannung und die Befriedigung, einen unausgesprochenen Plan gemeinsam verstanden zu haben. Knappe Erfolge fühlen sich wie kollektive Präzisionsarbeit an; Fehlschläge lösen häufig sofortiges Bedauern aus, weil der entscheidende Irrtum im Rückblick klar erscheint."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "social_misreads",
+      "unexpected_outcomes"
+    ],
+    "description": "Komik entsteht nicht zuverlässig aus dem System, sondern aus den Reaktionen der Gruppe auf Fehlinterpretationen, überdeutliche Signale oder ein spektakuläres Scheitern. In ernsthaft rätselnden Gruppen kann das Spiel nahezu humorlos verlaufen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel, und es gibt keine regelbasierte Möglichkeit, anderen absichtlich zu schaden. Zwischenmenschliche Reibung kann nur entstehen, wenn Fehler bewertet oder Kommunikationsregeln unterschiedlich streng ausgelegt werden.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die einzelnen Kartenentscheidungen folgen schnell aufeinander, werden aber durch kurze Denkpausen vor kritischen Stichen unterbrochen. Missionen bilden kompakte Spannungsbögen und laden nach einem Fehlschlag unmittelbar zu einem erneuten Versuch oder zur nächsten Aufgabe ein.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist sehr gering, da ein Zug nur aus dem Ausspielen einer Karte besteht. Fremde Züge verlangen Aufmerksamkeit, weil jede Karte neue Informationen liefert und die eigene Entscheidung verändern kann.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur des Stichspiels ist knapp, doch die Meisterschaft liegt im Lesen verdeckter Hände, im kontrollierten Entfärben, im Einspielen anderer Personen und in der Interpretation minimaler Signale. Wer Stichspielkonventionen nicht kennt, muss diese Denkweise erst entwickeln.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Gruppe prüft Aufträge und eigene Hand, verteilt gegebenenfalls Aufgaben und versucht, aus wenigen sichtbaren Informationen einen groben Lösungsweg abzuleiten.",
+    "midgame": "Mit jedem Stich werden Verteilungen klarer, zugleich verschwinden wichtige Werkzeuge. Pläne konkretisieren sich oder müssen nach unerwarteten Abwürfen und gewonnenen Stichen angepasst werden.",
+    "endgame": "Die letzten Karten machen die Lösung oft nahezu deterministisch und zugleich besonders angespannt: Entweder greift die vorbereitete Stichfolge, oder ein früheres Missverständnis wird endgültig sichtbar.",
+    "tension_curve": "escalating",
+    "comeback_potential": "very_low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Die große Bandbreite kombinierbarer Auftragskarten, zufällige Hände und unterschiedliche Verteilungen derselben Bedingungen erzeugen sehr viele konkrete Rätsel. Das Grundsystem bleibt stets Stichspiel, doch Lösungsweg, Schwierigkeit und benötigte Kooperation variieren stark. Mit wachsender Gruppenerfahrung verändert sich zudem die gemeinsame Zeichensprache und das Niveau der Schlussfolgerungen."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ein einzelner Fehlzug kann die Mission sofort unlösbar machen",
+      "why_it_may_bother_some_players": "Wer Fehler ungern öffentlich als Ursache eines gemeinsamen Scheiterns erlebt, kann den kooperativen Druck als unangenehm empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Stark unterschiedliche Stichspielerfahrung",
+      "why_it_may_bother_some_players": "Erfahrene Personen erkennen häufig Linien und Konventionen, die Neulinge noch nicht sehen; wegen der Kommunikationsbeschränkung können sie diese während der Mission nicht einfach erklären.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Kooperation ohne vollständige Kartenkenntnis",
+      "why_it_may_bother_some_players": "Spieler, die kooperative Probleme lieber offen diskutieren und vollständig berechnen, können die erzwungenen Missverständnisse als künstlich oder frustrierend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Schwankende Schwierigkeit durch Karten- und Auftragsverteilung",
+      "why_it_may_bother_some_players": "Manche Kombinationen sind deutlich leichter oder härter als ihre nominelle Einstufung erwarten lässt, sodass Fehlschläge nicht immer gleich aussagekräftig wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Stichrätsel unter einer Expeditionskulisse",
+      "why_it_may_bother_some_players": "Wer von der Tiefseeprämisse starke Rollen, Ereignisse oder eine mechanisch erzählte Expedition erwartet, findet vor allem Kartenlogik und nur wenig thematische Verkörperung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Abhängigkeit von Stichspielverständnis",
+      "why_it_may_bother_some_players": "Ohne ein Gefühl für Bedienzwang, Trumpfkontrolle, Abwerfen und das Einspielen anderer kann das Spiel zunächst undurchsichtig wirken, obwohl die formalen Regeln überschaubar sind.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mögen, in denen niemand alle Informationen besitzt",
+      "Freude daran haben, Absichten aus kleinen Hinweisen und Spielzügen abzuleiten",
+      "Stichspielkonzepte gerne als taktisches Rätsel statt als direkten Wettbewerb nutzen",
+      "kurze, präzise Herausforderungen mit unmittelbarem Feedback mögen",
+      "jede fremde Aktion aufmerksam verfolgen möchten",
+      "variable Aufgaben und wiederholte Versuche als Lernprozess schätzen",
+      "eingeschränkte Kommunikation spannender als offene Lösungsdiskussion finden"
+    ],
+    "less_suitable_for_players_who": [
+      "kooperative Züge vollständig und offen besprechen möchten",
+      "mit Stichspielen grundsätzlich wenig anfangen können",
+      "individuelle Fehler in einem gemeinsamen Ziel als starken sozialen Druck empfinden",
+      "eine tief integrierte Tiefseeerzählung oder ausgeprägtes Rollenspiel erwarten",
+      "schwankende Missionsschwierigkeit durch zufällige Hände vermeiden möchten",
+      "lieber langfristige Aufbaupläne als kompakte Kartenlogik verfolgen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "puzzle_like",
+      "low_downtime",
+      "high_agency",
+      "highly_variable",
+      "focused",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "cooperative_trick_taking",
+      "restricted_communication_puzzle",
+      "collaborative_deduction",
+      "variable_mission_game",
+      "information_limited_cooperation"
+    ],
+    "primary_experience_family": "Kooperatives Stichspiel als Informations- und Deduktionspuzzle",
+    "secondary_experience_families": [
+      "Kooperatives Handmanagement",
+      "Eingeschränkte Kommunikation",
+      "Variable Missionsrätsel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "The Crew: Mission Deep Sea ist ein kooperatives Stichspiel, in dem wechselnde Auftragskarten festlegen, welche Karten gewonnen, vermieden oder in bestimmten Zusammenhängen gespielt werden müssen. Die Gruppe kennt nur die eigene Hand und darf konkrete Karteninformationen kaum besprechen; deshalb werden Bedienzwang, Abwürfe, Trumpf und ein begrenztes Funksignal zu Werkzeugen der Deduktion. Die Interaktion ist sehr hoch, aber vollständig kooperativ und nicht konfrontativ. Zufällige Hände und Aufträge schaffen Unsicherheit und schwankende Schwierigkeit, während gutes Timing und Kartenlesen viel Kontrolle ermöglichen. Partien wirken konzentriert, rätselhaft und zunehmend angespannt, bei sehr geringer Downtime. Besonders passend ist das Spiel für Gruppen, die Stichspiellogik, eingeschränkte Kommunikation, kurze Lernschleifen und gemeinsam entschlüsselte Lösungen mögen; weniger passend für offene Planungsrunden oder stark thematisch orientierte Spieler.",
+    "preference_match_signals": [
+      "mag kooperative Deduktion",
+      "mag Stichspiele",
+      "mag eingeschränkte Kommunikation",
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag variable Missionsrätsel",
+      "mag geringe Downtime",
+      "mag gemeinsame Lernprozesse"
+    ],
+    "preference_mismatch_signals": [
+      "möchte kooperative Züge offen besprechen",
+      "mag keine Stichspiele",
+      "mag keinen sozialen Druck durch individuelle Fehler",
+      "erwartet starke thematische Immersion",
+      "mag keine schwankende Schwierigkeit durch Kartenverteilung",
+      "bevorzugt langfristigen Engine-Aufbau"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "trick_taking",
+      "deduction",
+      "restricted_communication",
+      "hidden_information",
+      "hand_management",
+      "variable_missions",
+      "high_interaction",
+      "low_downtime",
+      "tactical",
+      "puzzle_like",
+      "shared_failure"
+    ],
+    "embedding_text": "The Crew: Mission Deep Sea ist ein kooperatives Stichspiel und Informationspuzzle. Die Gruppe erfüllt variable Aufträge, die festlegen, wer bestimmte Karten gewinnen muss, welche Karten gemeinsam oder in einer Reihenfolge fallen dürfen oder welche Stichsituationen vermieden werden sollen. Jeder kennt nur die eigene Hand. Freie Mitteilungen über Karten sind untersagt; ein begrenztes Funksignal, Bedienzwang, Abwürfe, Trumpfeinsatz und ungewöhnliche Ausspielentscheidungen bilden die gemeinsame Sprache. Dadurch ist die Interaktion sehr hoch, obwohl es weder Angriffe noch Konkurrenz gibt. Mental beschäftigt man sich mit der vermuteten Kartenverteilung, dem Timing hoher und niedriger Karten, dem Freispielen von Farben und der Frage, welche Absicht hinter einem Zug steckt. Zufällige Hände und kombinierte Aufträge erzeugen große Variabilität und gelegentlich stark schwankende Schwierigkeit. Der Zufall definiert vor allem das Problem; sorgfältige Deduktion und Handmanagement bestimmen meist, wie gut die Gruppe es löst. Das Spielgefühl ist still, fokussiert, taktisch und zunehmend angespannt. Downtime bleibt gering, weil jede ausgespielte Karte relevante Information liefert. Fehler sind oft irreversibel und können eine Mission sofort beenden, doch schnelle Wiederholungen machen Scheitern zu unmittelbarem Lernfeedback. Die Tiefseeexpedition liefert einen Rahmen, während das eigentliche Erlebnis abstrakte Stichspiellogik bleibt. Passend ist das Spiel für Gruppen, die eingeschränkte Kommunikation, kooperative Deduktion, präzises Kartenlesen und variable Kurzrätsel mögen. Weniger passend ist es für offene Planungsrunden, thematische Immersion oder Gruppen mit großer Abneigung gegen sichtbare individuelle Fehler."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit und der Einfluss der Kartenverteilung schwanken stark zwischen konkreten Auftragskombinationen.",
+      "Gruppenabhängige Kommunikationsnormen beeinflussen, wie streng die Informationsbeschränkung erlebt und ausgelegt wird.",
+      "Humor und sozialer Druck hängen stärker von der Gruppenkultur ab als vom Regelsystem."
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Fischen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Fischen ist ein Stichspiel, in dem gewonnene Karten nicht dauerhaft Punkte liefern, sondern später zum eigenen Nachziehstapel werden. Wer einen Stich verliert, erhält dafür neue Karten aus einem stärkeren Fangstapel und kann so in späteren Runden zurückschlagen. Der Reiz liegt im ungewöhnlichen Kreislauf aus Stichegewinnen, Deckaufbau und bewusst in Kauf genommenen Niederlagen.",
+    "core_hook": "Gewonnene Stiche bilden das eigene zukünftige Deck, während verlorene Stiche Zugang zu neuen, oft stärkeren Karten geben.",
+    "player_mindset": "Will ich diesen Stich wirklich gewinnen, welche Karten möchte ich für die nächste Runde in mein Deck übernehmen, und lohnt es sich, jetzt zu verlieren, um stärkeren Nachschub zu erhalten?",
+    "one_paragraph_summary": "Fischen verbindet klassisches Stichspiel mit einem über mehrere Runden laufenden Deckkreislauf. Karten aus gewonnenen Stichen kehren später in die eigene Hand zurück; wer leer ausgeht, zieht dagegen aus einem gemeinsamen Fangstapel, der stärkere Werte und besondere Karten bereithält. Dadurch ist ein Stichgewinn nie nur kurzfristiger Erfolg: Er bestimmt zugleich die Qualität und Zusammensetzung des künftigen Decks. Das Spiel bleibt stark von Kartenverteilung, Mitspielern und Timing geprägt, bietet aber ungewöhnlich viel Raum für Handmanagement, Gedächtnis und taktisches Verlieren."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Karten in Stiche, bedient die ausgespielte Farbe, wenn möglich, und versucht je nach Lage entweder wertvolle Stiche zu gewinnen oder gezielt nicht zu gewinnen. Die Karten gewonnener Stiche werden gesammelt und in einer späteren Runde zum eigenen Nachziehstapel. Für nicht gewonnene Stiche erhält man Karten aus dem Fangstapel, wodurch neue Werte und Sondermöglichkeiten in den persönlichen Kartenkreislauf gelangen.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Stiche als zukünftiges Deck",
+        "explanation": "Jeder gewonnene Stich verändert die Karten, mit denen man später spielen wird. Man bewertet Karten deshalb zugleich nach ihrem unmittelbaren Nutzen und danach, ob man sie künftig im eigenen Deck haben möchte."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Situativ gewinnen oder verlieren",
+        "explanation": "Nicht jeder Stich ist erstrebenswert. Die aktuelle Wertung, die Karten im Stich und die Aussicht auf Fangstapel-Karten bestimmen, ob ein Sieg oder eine kontrollierte Niederlage günstiger ist."
+      },
+      {
+        "type": "timing",
+        "label": "Karten zum richtigen Zeitpunkt einsetzen",
+        "explanation": "Hohe Karten sichern Stiche, können aber unerwünschte Karten ins eigene Deck holen oder später fehlen. Sonderkarten und ungewöhnliche Werte machen den Zeitpunkt ihres Einsatzes besonders wichtig."
+      },
+      {
+        "type": "information_management",
+        "label": "Den Kartenkreislauf verfolgen",
+        "explanation": "Da gewonnene Karten später wieder auftauchen, lohnt es sich, die entstehenden Decks und bereits sichtbaren starken Karten der Mitspieler im Gedächtnis zu behalten."
+      }
+    ],
+    "distinctive_traits": [
+      "Stichgewinne sind zugleich Punktequelle und Deckbauentscheidung, sodass kurzfristiger Erfolg langfristige Nebenwirkungen hat.",
+      "Verlorene Stiche werden durch Nachschub aus einem stärkeren gemeinsamen Stapel kompensiert und können Teil einer bewussten Aufholstrategie sein.",
+      "Das Deckbuilding entsteht nicht durch einen Markt, sondern unmittelbar aus den Karten, die am Tisch in Stichen gespielt und gewonnen werden.",
+      "Spätere Runden spiegeln frühere Entscheidungen sichtbar wider, weil die zuvor erbeuteten Karten in die eigenen Hände zurückkehren.",
+      "Sonderkarten aus dem Fangstapel lockern die üblichen Erwartungen an Werte, Farben und Stichkontrolle auf."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede gespielte Karte verändert, wer den Stich erhält und welche Karten damit in dessen zukünftiges Deck gelangen. Die Entscheidungen der Mitspieler bestimmen daher unmittelbar den Wert und die langfristigen Folgen eines Stichs.",
+    "tension": "Spannung entsteht aus der Frage, ob ein Stich noch kippt, ob man unerwünschte Karten übernehmen muss und ob eine absichtliche Niederlage tatsächlich den erhofften Nachschub bringt.",
+    "confrontation": "Die Konkurrenz ist deutlich, bleibt aber überwiegend indirekt. Man kann anderen problematische Stiche zuspielen oder begehrte Karten wegnehmen, greift jedoch keinen persönlichen Spielbereich direkt an.",
+    "planning_vs_reacting": "Man kann den eigenen Kartenkreislauf über mehrere Runden formen und bekannte Karten einplanen. Die konkrete Stichfolge verlangt dennoch häufige Anpassung an Ausspiel, Bedienpflicht und überraschende Karten der anderen.",
+    "uncertainty_and_luck": "Anfangshände, Fangstapel und gegnerische Karten erzeugen relevante Unsicherheit. Gute Handführung und das Erinnern bekannter Karten geben Kontrolle, verhindern aber nicht, dass Kartenverteilung und Nachziehreihenfolge einzelne Runden deutlich beeinflussen.",
+    "communication": "Verbale Absprachen sind nicht erforderlich; die wesentliche Kommunikation erfolgt durch ausgespielte Karten. Tischgespräche können die Atmosphäre beleben, sind aber kein tragender Mechanismus.",
+    "downtime_and_parallel_play": "Die einzelnen Karten werden zügig nacheinander gespielt, und jeder Stich ist für die eigene Planung relevant. Parallel lässt sich nur begrenzt handeln, doch die kurzen Züge und die Notwendigkeit, Karten zu beobachten, halten die Wartezeit niedrig.",
+    "humor": "Komik entsteht gelegentlich durch misslungene Versuche, einen Stich loszuwerden, überraschende Sonderkarten oder einen unfreiwillig übernommenen Kartenhaufen. Sie ist eher Nebenprodukt der Spielsituation als Hauptzweck.",
+    "emotional_intensity": "Knapp gewonnene oder bewusst verlorene Stiche erzeugen Freude, Ärger und Schadenfreude. Besonders wirkungsvoll sind Momente, in denen ein vermeintlicher Rückstand durch starke Fangstapel-Karten umschlägt.",
+    "theme": "Das Fischen wird durch Fangstapel, Beute und den Kreislauf der gefangenen Karten nachvollziehbar gestützt. Die zentralen Entscheidungen bleiben jedoch vor allem als abstraktes Stich- und Deckmanagement erfahrbar.",
+    "player_agency": "Die Bedienpflicht begrenzt einzelne Entscheidungen, doch Kartenwahl, Timing und die Abwägung zwischen Gewinnen und Verlieren bieten regelmäßig bedeutsame Kontrolle. Nicht jede ungünstige Hand lässt sich vollständig ausspielen.",
+    "mistakes_and_recovery": "Ein schlecht gewonnener Stich kann das eigene Deck über mehrere Runden belasten, und verschwendete starke Karten sind spürbar. Der Fangstapel unterstützt jedoch Rückkehrmöglichkeiten und verhindert, dass jeder frühe Fehler endgültig ist."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "racing",
+      "resource_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion liegt in der gemeinsamen Stichbildung: Man konkurriert um Karten, beeinflusst die künftigen Decks und versucht, günstige oder ungünstige Stiche gezielt zuzuweisen. Auch ohne direkte Angriffe muss man ständig einschätzen, welche Farben und Werte die anderen noch halten und wer von einem Stich langfristig profitiert.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "tactical_adaptation",
+      "timing",
+      "risk_management",
+      "information_management",
+      "long_term_planning",
+      "opportunism",
+      "probability_assessment"
+    ],
+    "description": "Die Entscheidungen verbinden klassische Stichfragen mit Deckpflege: Welche Karte kann oder muss man spielen, wer dürfte den Stich übernehmen, welche Karten möchte man selbst später ziehen und wann ist der Fangstapel wertvoller als der aktuelle Stich? Bekannte Karten erlauben Planung, doch die genaue Verteilung und die Spielreihenfolge verlangen laufende Neubewertung.",
+    "interesting_dilemmas": "Ein attraktiver Stich bringt unmittelbaren Ertrag, kann aber schwache oder unpassende Karten ins eigene Deck spülen. Umgekehrt kostet absichtliches Verlieren kurzfristige Punkte, eröffnet jedoch Zugang zu neuen Karten, die spätere Runden dominieren können.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler wirken oft über die aktuelle Runde hinaus, weil unvorteilhaft gewonnene Karten wieder in das eigene Deck gelangen. Besonders das falsche Timing starker oder spezieller Karten kann mehrere spätere Stiche erschweren.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die eigene Hand ist bekannt, die Hände der anderen und die Reihenfolge des Fangstapels jedoch nicht. Mit fortschreitender Partie werden Teile der Kartenverteilung ableitbar, weil gewonnene Karten in persönliche Decks wandern, doch Sonderkarten und Nachziehreihenfolgen erhalten die Unsicherheit.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "comeback_support"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Fischen und das Sammeln eines Fangs",
+    "integration_level": "supported",
+    "description": "Gewonnene Karten bilden den eigenen Fang und kehren als persönlicher Kartenbestand zurück; der Fangstapel liefert neue Beute an Spieler ohne Stich. Diese Begriffe und Abläufe geben dem ungewöhnlichen Kartenkreislauf eine verständliche Logik, ohne das abstrakte Stichspiel vollständig in eine Simulation zu verwandeln.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "focused",
+      "competitive",
+      "opportunistic",
+      "tense",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede ausgespielte Karte, aktualisiert die Einschätzung der verbleibenden Farben und Werte und überlegt, ob der aktuelle Stich begehrenswert oder gefährlich ist. Da sich die Lage mit jeder Karte ändern kann, bleibt man auch außerhalb des eigenen kurzen Zuges beteiligt.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "anticipation",
+      "satisfaction",
+      "regret"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "schadenfreude",
+      "triumph",
+      "hope",
+      "rivalry"
+    ],
+    "description": "Das Spiel erzeugt vor allem die konzentrierte Spannung eines Stichspiels, ergänzt um das befriedigende Gefühl, den eigenen Kartenkreislauf geschickt geformt zu haben. Unerwartete Stichwechsel und misslungene Verlustversuche sorgen für Überraschung, Reue und gelegentliche Schadenfreude."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction",
+      "schadenfreude",
+      "system_generated"
+    ],
+    "description": "Humor entsteht vor allem, wenn mehrere Personen denselben Stich vermeiden wollen, ein vermeintlich sicherer Plan durch eine Sonderkarte scheitert oder jemand unfreiwillig einen schlechten Fang übernimmt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "resource_denial",
+      "positional_pressure"
+    ],
+    "description": "Der Konflikt ist in die Stiche eingebettet. Man nimmt anderen begehrte Karten weg, zwingt sie unter Umständen zu unvorteilhaften Gewinnen und konkurriert um die bessere langfristige Deckentwicklung, ohne Kartenbestände direkt zu zerstören.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen Kartenfolgen, unterbrochen von kurzen Momenten der Auswertung und Deckvorbereitung zwischen den Runden. Mit wachsender Kenntnis der Karten werden Entscheidungen gehaltvoller, ohne den grundsätzlichen Rhythmus des Stichspiels zu verlieren.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Züge bestehen meist aus dem Ausspielen einer Karte. Obwohl nicht simultan gespielt wird, ist die Wartezeit gering, weil jede fremde Karte die eigene Entscheidung und den Wert des Stichs verändert.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der grundlegende Stichablauf ist schnell erfassbar; die eigentliche Meisterschaft liegt darin, kurzfristige Stichkontrolle mit dem langfristigen Aufbau des eigenen Decks und dem Gedächtnis für Karten zu verbinden.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn arbeitet man mit einer vergleichsweise konventionellen Kartenverteilung und lernt, welche Karten in die persönlichen Decks wandern. Erste Verluste bestimmen zugleich, wer früh Zugang zum Fangstapel erhält.",
+    "midgame": "Die Decks unterscheiden sich zunehmend. Bereits gewonnene Karten kehren zurück, neue Fangstapel-Karten verändern die Kräfteverhältnisse, und das Wissen über frühere Stiche wird strategisch wertvoll.",
+    "endgame": "Späte Stiche verbinden unmittelbare Wertung mit den Folgen der zuvor aufgebauten Decks. Starke Sonderkarten und bekannte Kartenbestände können zu deutlichen Wendungen führen, auch wenn ein großer Rückstand nicht immer vollständig aufzuholen ist.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Die Kartenbasis bleibt im Kern gleich, doch Verteilung, Fangstapel-Reihenfolge und vor allem die Frage, welche Karten in wessen Deck gelangen, erzeugen stark unterschiedliche Verläufe. Verschiedene Gruppen und Spielstile verändern zudem, wie aggressiv um Stiche gekämpft oder wie häufig bewusst verloren wird."
+  },
+  "friction_points": [
+    {
+      "type": "memory_burden",
+      "aspect": "Vorteil durch Karten- und Deckgedächtnis",
+      "why_it_may_bother_some_players": "Wer sich gut merkt, welche starken Karten in welchem persönlichen Deck gelandet sind, kann spätere Stiche deutlich besser einschätzen. Spieler, die ungern Karten verfolgen, können sich dadurch im Nachteil fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Unterschiedlich wertvoller Nachschub aus dem Fangstapel",
+      "why_it_may_bother_some_players": "Die Reihenfolge neuer Karten kann beeinflussen, wie stark eine verlorene Stichphase kompensiert wird. Einzelne besonders wirkungsvolle Karten können die wahrgenommene Fairness einer Runde beeinträchtigen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen unvorteilhafter Stichgewinne",
+      "why_it_may_bother_some_players": "Ein falsch eingeschätzter Stich kann nicht nur sofort schaden, sondern unerwünschte Karten für spätere Runden im eigenen Deck festhalten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrung mit Stichspielen und Kartenkreislauf",
+      "why_it_may_bother_some_players": "Erfahrene Spieler erkennen früher, wann Verlieren wertvoll ist und welche Karten langfristig gefährlich sind. In gemischten Gruppen kann dieser Wissensvorsprung deutlich ausfallen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Ungewohnte Anreizstruktur",
+      "why_it_may_bother_some_players": "Wer bei Stichspielen intuitiv jeden Stich gewinnen möchte, kann die notwendige Neubewertung von Gewinnen und Verlieren zunächst kontraintuitiv oder schwer lesbar finden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Stichspiele mögen, aber eine ungewöhnliche langfristige Ebene suchen",
+      "gerne abwägen, ob ein kurzfristiger Sieg langfristig wirklich nützlich ist",
+      "ausgespielte Karten und die wahrscheinlichen Hände der anderen aufmerksam verfolgen",
+      "taktische Anpassung mit etwas Deckplanung verbinden möchten",
+      "Aufholmechanismen schätzen, die Rückstände in neue Möglichkeiten umwandeln",
+      "indirekte, aber ständig relevante Spielerinteraktion mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "mit Bedienpflicht und klassischer Stichlogik grundsätzlich wenig anfangen können",
+      "möglichst vollständige Kontrolle ohne verdeckte Karten oder Nachziehglück wünschen",
+      "ungern verfolgen, welche Karten bereits gespielt oder in fremde Decks gelangt sind",
+      "es frustrierend finden, wenn ein gewonnener Stich langfristig nachteilig sein kann",
+      "eine stark erzählerische oder immersiv thematische Erfahrung suchen",
+      "langfristige Folgen früher Fehlentscheidungen möglichst vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "reactive",
+      "opportunistic",
+      "high_agency",
+      "low_downtime",
+      "highly_variable",
+      "controlled",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "strategic_trick_taking",
+      "deck_building_trick_taking",
+      "tactical_card_competition",
+      "high_interaction_card_game",
+      "comeback_oriented_trick_taking"
+    ],
+    "primary_experience_family": "Strategisches Stichspiel mit Deckbuilding-Kreislauf",
+    "secondary_experience_families": [
+      "Taktisches Handmanagement",
+      "Indirektes Konkurrenzspiel",
+      "Aufholorientiertes Kartenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Fischen ist ein interaktives Stichspiel, bei dem gewonnene Karten später das eigene Nachziehdeck bilden. Dadurch bewertet man jeden Stich doppelt: Er kann unmittelbar nützen, aber zugleich unerwünschte Karten in den zukünftigen Kartenkreislauf bringen. Wer keinen Stich gewinnt, erhält Nachschub aus einem gemeinsamen Fangstapel, der stärkere Werte und Sonderkarten einführt und Rückkehrmöglichkeiten schafft. Das Spiel verlangt Handmanagement, Timing, Kartengedächtnis und laufende Anpassung an die Mitspieler. Zufall durch Kartenverteilung und Nachziehreihenfolge ist spürbar, wird aber durch taktische Entscheidungen und zunehmend bekannte Deckinhalte begrenzt. Die Atmosphäre ist konzentriert, konkurrenzbetont und gelegentlich schadenfroh, bei wenig Downtime und ohne notwendige Verhandlung. Besonders passend ist es für Spieler, die Stichspiele mögen und kurzfristige Stichkontrolle mit langfristiger Deckentwicklung verbinden möchten.",
+    "preference_match_signals": [
+      "mag strategische Stichspiele",
+      "mag taktische Anpassung",
+      "mag indirekte, hohe Interaktion",
+      "mag Handmanagement",
+      "mag langfristige Folgen kurzfristiger Entscheidungen",
+      "mag Kartengedächtnis und Informationsverfolgung",
+      "mag Aufholmechanismen",
+      "mag wenig Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Stichspiele mit Bedienpflicht",
+      "mag keinen Einfluss verdeckter Karten",
+      "möchte keine Karten mitzählen oder Decks verfolgen",
+      "mag keine langfristig nachwirkenden Fehler",
+      "sucht starke thematische Immersion",
+      "möchte jeden gewonnenen Stich eindeutig als Vorteil erleben"
+    ],
+    "comparison_keywords": [
+      "trick_taking",
+      "deck_building",
+      "hand_management",
+      "high_interaction",
+      "tactical",
+      "card_memory",
+      "intentional_losing",
+      "comeback_mechanism",
+      "low_downtime",
+      "shared_supply",
+      "long_term_consequences",
+      "reactive"
+    ],
+    "embedding_text": "Fischen verbindet ein klassisches Stichspiel mit einem ungewöhnlichen Deckbuilding-Kreislauf. Die Karten gewonnener Stiche werden nicht nur gewertet, sondern bilden später das eigene Nachziehdeck. Deshalb ist ein Stichgewinn ambivalent: Er kann kurzfristig wertvoll sein, zugleich aber schwache oder unpassende Karten in den zukünftigen Kartenbestand bringen. Wer Stiche verliert, erhält Karten aus einem gemeinsamen Fangstapel, der höhere Werte und Sonderkarten einführt. Kontrolliertes Verlieren kann daher eine sinnvolle Investition und ein Weg zurück ins Rennen sein. Die zentralen Entscheidungen betreffen Handmanagement, Timing, Risikobewertung und die Frage, welche Karten man selbst oder ein Gegner künftig besitzen soll. Die Interaktion ist hoch, weil jede ausgespielte Karte den Stich und die langfristige Deckentwicklung beeinflusst; direkte Angriffe und Verhandlungen spielen dagegen kaum eine Rolle. Fremde Züge bleiben relevant, die Downtime ist gering. Kartenverteilung, verdeckte Hände und die Reihenfolge des Fangstapels erzeugen Unsicherheit und gelegentliche Schwankungen, während Kartengedächtnis und das Beobachten bereits gewonnener Karten zunehmend Kontrolle ermöglichen. Das Spiel fühlt sich konzentriert, taktisch, konkurrenzbetont und gelegentlich schadenfroh an. Das Fischereithema stützt den Kartenkreislauf verständlich, bleibt aber hinter dem abstrakten Stichmanagement zurück. Reibung entsteht durch den Gedächtnisvorteil erfahrener Spieler, langfristig nachwirkende Fehlstiche und unterschiedlich wertvollen Nachschub. Es passt besonders zu Spielern, die Stichspiele, taktische Anpassung und mehrstufige Konsequenzen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Sonderkarten und damit das Ausmaß kurzfristiger Glücksschwankungen kann je nach Kartenverlauf unterschiedlich wahrgenommen werden.",
+      "Humor und Schadenfreude hängen stärker von der Spielgruppe ab als vom Regelsystem allein."
+    ]
+  }
+}

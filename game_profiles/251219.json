@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Istanbul Big Box",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man bewegt einen Kaufmann mit seinem Gehilfenstapel durch einen modularen Basar, erledigt an den besuchten Orten Aktionen und sammelt die zurückgelassenen Gehilfen später wieder ein. Waren, Geld und Sonderfähigkeiten werden in Rubine umgewandelt, wobei kurze Wege, günstige Zeitfenster und die Positionen der Konkurrenz entscheidend sind. Die Big Box verbindet das zugängliche Wettrennen des Grundspiels mit zwei Erweiterungen, die zusätzliche Routen, Ressourcen und taktische Verflechtungen schaffen.",
+    "core_hook": "Jede Ortsaktion verlangt, einen Gehilfen zurückzulassen oder wieder aufzunehmen, sodass effiziente Routenplanung zugleich ein räumliches Logistikpuzzle und ein Wettrennen um Rubine ist.",
+    "player_mindset": "Welche Route bringt mich mit möglichst wenigen Umwegen zum nächsten Rubin, ohne dass mir Gehilfen, Waren oder ein günstiges Aktionsfenster fehlen?",
+    "one_paragraph_summary": "Istanbul Big Box ist ein taktisch geprägtes Ressourcen- und Rennspiel auf einem variablen Ortsraster. Der eigene Kaufmann zieht mit einem schrumpfenden und wieder anwachsenden Gehilfenstapel von Aktion zu Aktion; dadurch muss jede Route nicht nur wirtschaftlich ertragreich, sondern auch logistisch ausführbar sein. Die Konkurrenz wirkt vor allem über das Rennen um Rubine, Begegnungsgebühren, gemeinsam genutzte Orte und veränderliche Angebote. Zufall bei Würfeln, Märkten und Bonuskarten fordert Anpassung, dominiert aber selten die Partie. Die Erweiterungsmodule erhöhen Vielfalt und Kombinationsmöglichkeiten, machen das Basarnetz jedoch auch unübersichtlicher und können die direkte Konkurrenz etwas verteilen."
+  },
+  "core_experience": {
+    "what_you_do": "Man plant kurze Bewegungsfolgen über ein Raster aus Aktionsorten, lässt dort Gehilfen zurück oder nimmt sie wieder auf, beschafft und verkauft Waren, verdient Geld, verbessert den eigenen Wagen und erfüllt unterschiedliche Bedingungen für Rubine. Begegnungen mit anderen Kaufleuten kosten Geld, während neutrale Figuren und Bonuskarten zusätzliche taktische Optionen eröffnen. Mit den Erweiterungen kommen unter anderem Kaffee, Gildenaktionen, Briefe und weitere Wege zu Rubinen hinzu.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Routen als Gehilfenlogistik",
+        "explanation": "Die beste Aktion nützt wenig, wenn der nötige Gehilfe fehlt oder die anschließende Route ineffizient wird. Position und Aktionsökonomie sind deshalb eng miteinander verbunden."
+      },
+      {
+        "type": "racing",
+        "label": "Offenes Wettrennen um Rubine",
+        "explanation": "Mehrere sichtbare Rubinwege werden parallel verfolgt. Man muss erkennen, welche Ziele die Konkurrenz bald erreicht und ob Beschleunigung, Ausweichen oder ein Wechsel der Strategie sinnvoll ist."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an einen lebendigen Basar",
+        "explanation": "Marktpreise, Würfelergebnisse, Bonuskarten und gegnerische Positionen verändern den Wert geplanter Routen, ohne die eigene Kontrolle vollständig aufzuheben."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappe Waren und Geldketten",
+        "explanation": "Waren, Münzen, Wagenkapazität und Erweiterungsressourcen müssen so aufeinander abgestimmt werden, dass möglichst wenige Züge ohne Fortschritt zum nächsten Rubin verstreichen."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Gehilfenstapel macht Bewegung zu einem Abhol- und Ablieferpuzzle: Wer nur den unmittelbaren Ertrag betrachtet, kann sich räumlich festfahren.",
+      "Rubine stammen aus mehreren offen sichtbaren Quellen, deren Kosten sich teilweise während der Partie verändern; dadurch entstehen wechselnde Rennen statt einer einzigen vorgeschriebenen Strategie.",
+      "Die modulare Auslage verändert Entfernungen und Nachbarschaften, sodass bekannte Aktionsketten je nach Aufbau neu bewertet werden müssen.",
+      "Die beiden Erweiterungen können einzeln oder gemeinsam eingesetzt werden und verschieben das Spiel von einem kompakten Routenrennen zu einem breiteren Netzwerk aus Ressourcen und Sonderaktionen.",
+      "Interaktion entsteht überwiegend durch Tempo, Position und Konkurrenz, nicht durch die Zerstörung gegnerischer Aufbauten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere Kaufleute verändern Routen durch Begegnungsgebühren, konkurrieren um günstige Markt- und Rubinfenster und signalisieren durch ihre Positionen ihre nächsten Ziele. Die Interaktion ist spürbar, bleibt aber meist indirekt.",
+    "tension": "Die Spannung steigt, sobald mehrere Spieler nur noch wenige Schritte von ihren nächsten Rubinen entfernt sind. Sichtbare Ressourcen und Positionen erlauben eine grobe Einschätzung, doch Bonusaktionen und alternative Rubinwege halten das Rennen unsicher.",
+    "confrontation": "Man kann Wege verteuern, Gelegenheiten vor anderen nutzen und einzelne neutrale Figuren versetzen, greift aber selten dauerhaft in den persönlichen Aufbau eines Gegners ein.",
+    "planning_vs_reacting": "Effiziente Routen über mehrere Orte werden belohnt, müssen jedoch regelmäßig an Marktveränderungen, Würfelresultate, Bonuskarten und gegnerische Bewegungen angepasst werden. Die Erweiterungen vergrößern sowohl den Planungshorizont als auch die Zahl opportunistischer Abzweigungen.",
+    "uncertainty_and_luck": "Zufall entsteht vor allem durch Würfel an bestimmten Orten, Bonuskarten, variable Nachfrage und einige Erweiterungseffekte. Meist beeinflusst er die Effizienz einzelner Züge oder eröffnet Alternativen, statt langfristige Entscheidungen bedeutungslos zu machen.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Tischgespräche drehen sich eher um Rennstände, überraschende Abkürzungen oder das Bezahlen bei Begegnungen als um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Züge sind gewöhnlich kurz, und die eigene Route lässt sich während fremder Züge vorbereiten. Da gegnerische Bewegungen Kosten und Prioritäten verändern können, sollte man dennoch aufmerksam bleiben; bei stark grübelnden Spielern wächst die Wartezeit.",
+    "humor": "Humor ist kein tragendes Element. Gelegentliche komische Momente entstehen durch unpassende Würfelergebnisse, überraschende Begegnungen oder eine Route, die wegen eines fehlenden Gehilfen zusammenbricht.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem konzentrierten Renndruck, Befriedigung durch effiziente Zugketten und gelegentlichen Ärger über knapp verpasste Gelegenheiten. Direkte persönliche Konflikte bleiben begrenzt.",
+    "theme": "Das Bewegen durch einen Basar, das Handeln mit Waren und das Zurücklassen von Gehilfen ergeben ein nachvollziehbares Gesamtbild. Viele Umwandlungen und Rubinbedingungen bleiben jedoch klar als Eurogame-Ökonomie erkennbar.",
+    "player_agency": "Es gibt meist mehrere erreichbare Aktionen und Rubinpfade, und gute Routenplanung wirkt sich deutlich aus. Zufall und Konkurrenz erzwingen Kurskorrekturen, nehmen den Spielern aber selten die Möglichkeit zu sinnvollen Entscheidungen.",
+    "mistakes_and_recovery": "Eine schlechte Route, fehlende Wagenkapazität oder ein ungünstig zurückgelassener Gehilfe kostet wertvolle Züge. Erholung ist möglich, doch in einem engen Rennen lässt sich ein deutlicher Tempoverlust nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Auslage ist kein hart blockiertes Aktionsbrett, doch besetzte Orte verursachen Kosten und gegnerische Positionen zeigen drohende Käufe, Verkäufe oder Rubinabschlüsse an. Spieler konkurrieren um zeitabhängige Preise, begrenzte Gelegenheiten und das Renntempo. Mit größerer Auslage durch Erweiterungen kann sich die Konkurrenz räumlich stärker verteilen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "logistics",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Die zentrale Entscheidung ist nicht nur, welche Aktion wertvoll ist, sondern in welcher Reihenfolge Orte besucht werden können, ohne Gehilfen oder Bewegungstempo zu verschwenden. Dazu kommen Entscheidungen über Wagenverbesserungen, Warenketten, Geldreserven, Bonuskarten und den Wechsel zwischen verschiedenen Rubinpfaden.",
+    "interesting_dilemmas": "Soll man eine längere, wirtschaftlich starke Route verfolgen oder einen weniger effizienten Rubin vorziehen, bevor die Konkurrenz ihn erreicht? Lohnt sich eine Begegnungsgebühr für die direkte Linie, oder ist der Umweg günstiger? Mit Erweiterungen kommt die Frage hinzu, ob zusätzliche Ressourcen und Sonderaktionen die Route beschleunigen oder nur vom unmittelbaren Rennen ablenken.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei der Gehilfenplanung können mehrere Folgezüge verschlechtern, weil ein wichtiger Ort nicht aktiviert werden kann oder ein Abholweg nötig wird. Auch zu frühe Spezialisierung auf einen umkämpften Rubinpfad kann Tempo kosten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Der modulare Aufbau verändert die räumliche Effizienz, während Bonuskarten, Würfel und wechselnde Marktbedingungen einzelne Chancen und Erträge variieren. Die größte strategische Unsicherheit entsteht jedoch aus dem Tempo und den Zielwechseln der Mitspieler.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Kaufleute bewegen sich mit ihren Gehilfen durch einen geschäftigen Basar, handeln Waren und erschließen zusätzliche Handelswege.",
+    "integration_level": "supported",
+    "description": "Ortsgebundene Aktionen, Warenhandel, Begegnungsgebühren und das Einsammeln der Gehilfen vermitteln Bewegung und Organisation in einem Basar. Die Erweiterungen fügen Kaffeehandel und Gildenaktivitäten plausibel hinzu. Dennoch dienen viele thematische Elemente primär als verständliche Begründung für ein abstraktes Netzwerk aus Ressourcen- und Tempoentscheidungen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wohin andere Kaufleute ziehen, welche Rubinbedingungen sie bald erfüllen und ob sich Preise oder Begegnungskosten verändern. Gleichzeitig plant man die nächsten zwei bis vier Stationen und prüft, wo eigene Gehilfen liegen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "pressure",
+      "cleverness",
+      "rivalry"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "relief",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Gelungene Rundwege und genau passende Ressourcen erzeugen ein deutliches Gefühl von Effizienz. Der offene Rennstand sorgt für Druck und Rivalität, während knapp verpasste Markt- oder Rubingelegenheiten eher taktischen Frust als persönliche Verärgerung auslösen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System zielt nicht auf Komik. Humor entsteht höchstens beiläufig aus überraschenden Würfelergebnissen, kostspieligen Begegnungen oder selbstverschuldeten logistischen Sackgassen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich als Wettlauf und wirtschaftlicher Positionsdruck. Man kann anderen günstige Zeitfenster nehmen oder ihre Route verteuern, zerstört aber weder deren Waren noch deren langfristigen Aufbau.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Grundstruktur ist zügig: bewegen, Gehilfenlogik abwickeln, Ortsaktion ausführen und mögliche Begegnungen klären. Das Grundspiel wirkt kompakt und gut lesbar; mit beiden Erweiterungen entstehen mehr Sonderoptionen und längere Abwägungen, ohne dass der Ablauf grundsätzlich zerfällt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da ein Zug meist aus einer Bewegung und einer Ortsaktion besteht, bleibt formale Wartezeit begrenzt. Vorausplanung ist gut möglich, kann aber durch gegnerische Bewegungen entwertet werden. Viele Bonuskarten und Erweiterungsoptionen erhöhen bei gründlichen Spielern das Grübelpotenzial.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Zugablauf ist schnell verständlich, doch effiziente Routen, gutes Timing und die Bewertung verschiedener Rubinpfade erfordern Erfahrung. Die Erweiterungen erhöhen vor allem die strategische Vernetzung und nicht bloß die Zahl isolierter Regeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Wagenkapazität, erste Waren und eine tragfähige Route aufgebaut. Die variable Anordnung der Orte bestimmt, welche frühen Kreisläufe besonders effizient sind.",
+    "midgame": "Mehrere Rubinpfade werden sichtbar konkret, Gehilfen liegen über den Basar verteilt und die Spieler müssen zwischen Ausbau, Ressourcenumwandlung und unmittelbarem Renntempo abwägen. Erweiterungsressourcen schaffen zusätzliche Abkürzungen und Umwege.",
+    "endgame": "Sobald jemand dem Ziel nahekommt, werden gegnerische Positionen und Bonusmöglichkeiten besonders wichtig. Die letzten Züge sind häufig ein knappes Wettrechnen darüber, wer seine vorbereitete Kette zuerst abschließen kann.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Variable Ortsanordnungen verändern Entfernungen und Routenkombinationen erheblich. Grundspiel, Mokka-und-Bakschisch-Modul und Brief-und-Siegel-Modul lassen sich in unterschiedlichen Kombinationen spielen, wodurch Ressourcenketten und Rubinwege wechseln. Innerhalb einer einzelnen Konfiguration bleiben die grundlegenden Effizienzprinzipien jedoch stabil."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumlich und wirtschaftlich verknüpfte Optionen",
+      "why_it_may_bother_some_players": "Wer jede Route vollständig durchrechnet, kann besonders mit beiden Erweiterungen deutlich längere Züge verursachen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlerhafte Gehilfenlogistik",
+      "why_it_may_bother_some_players": "Ein falsch zurückgelassener Gehilfe oder eine schlecht geplante Route kann mehrere ineffiziente Folgezüge erzwingen, während die Konkurrenz weiter auf Rubine zuläuft.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Tempoverlust im offenen Wettrennen",
+      "why_it_may_bother_some_players": "Ein klarer Rückstand lässt sich ohne gegnerische Fehler oder besonders günstige Gelegenheiten nur schwer aufholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Würfel, Bonuskarten und wechselnde Nachfrage",
+      "why_it_may_bother_some_players": "Obwohl der Zufall meist taktisch abfederbar ist, können einzelne Ergebnisse eine vorbereitete Aktion deutlich auf- oder abwerten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Größeres Aktionsnetz mit beiden Erweiterungen",
+      "why_it_may_bother_some_players": "Die vollständige Kombination bietet viele Möglichkeiten, verliert aber etwas von der Übersichtlichkeit und Direktheit des Grundspiels.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Routen mit Ressourcen- und Aktionsökonomie verbinden",
+      "offene Wettrennen mögen, bei denen gegnerische Fortschritte ständig beobachtet werden sollten",
+      "langfristige Pläne entwerfen, aber auf Marktveränderungen und Konkurrenz flexibel reagieren möchten",
+      "indirekte Interaktion und Positionsdruck direkter Zerstörung vorziehen",
+      "variable Aufbauten und modular kombinierbare Erweiterungen schätzen",
+      "Befriedigung aus kurzen, effizienten Aktionsketten ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein weitgehend konfliktfreies Optimierungspuzzle ohne Einfluss der Mitspieler suchen",
+      "Fehler bei früher Routenplanung ohne längerfristige Folgen erwarten",
+      "Würfel und Kartenziehen auch bei begrenztem Einfluss grundsätzlich ablehnen",
+      "starke thematische Immersion oder emergente Geschichten als Hauptreiz benötigen",
+      "bei vielen offen sichtbaren Optionen leicht in langes Durchrechnen geraten",
+      "ausgeprägte Aufholmechanismen in Rennspielen bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "race_like",
+      "spatial",
+      "reactive",
+      "methodical",
+      "high_agency",
+      "highly_variable",
+      "optimization_heavy"
+    ],
+    "similar_experience_tags": [
+      "spatial_resource_race",
+      "route_optimization_euro",
+      "tactical_pickup_and_deliver",
+      "indirect_interaction_euro",
+      "modular_efficiency_game"
+    ],
+    "primary_experience_family": "Taktisches Routen- und Ressourcenrennen",
+    "secondary_experience_families": [
+      "Räumliches Optimierungsspiel",
+      "Eurogame mit indirekter Interaktion",
+      "Modulares Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Istanbul Big Box ist ein räumliches Ressourcenrennen, in dem ein Kaufmann mit einem Stapel von Gehilfen durch einen modularen Basar zieht. Für Ortsaktionen muss meist ein Gehilfe zurückgelassen oder wieder aufgenommen werden; dadurch wird jede Waren- und Geldkette zugleich zu einem Logistikpuzzle. Ziel ist es, verschiedene offen sichtbare Bedingungen für Rubine schneller als die Konkurrenz zu erfüllen. Interaktion entsteht durch Renntempo, Begegnungsgebühren, gemeinsam genutzte Orte und veränderliche Marktchancen, bleibt aber überwiegend indirekt. Mehrzügige Routenplanung ist wichtig, muss wegen gegnerischer Bewegungen, Bonuskarten, Würfeln und Nachfrage taktisch angepasst werden. Die enthaltenen Erweiterungen erhöhen Vielfalt, Ressourcenverflechtung und Entscheidungsbreite. Passend ist das Spiel für Menschen, die effiziente Aktionsketten, räumliche Planung und kompetitiven Druck ohne starke Zerstörung mögen.",
+    "preference_match_signals": [
+      "mag räumliche Routenplanung",
+      "mag Ressourcenoptimierung",
+      "mag offene Wettrennen",
+      "mag indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag variable Aufbauten",
+      "mag hohe Entscheidungsautonomie"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Folgen früher Planungsfehler",
+      "möchte starke Aufholmechanismen",
+      "mag keinen Zufall durch Würfel oder Karten",
+      "sucht starke narrative Immersion",
+      "möchte sehr wenige offene Optionen",
+      "bevorzugt direkte Angriffe oder Verhandlungen"
+    ],
+    "comparison_keywords": [
+      "route_planning",
+      "resource_race",
+      "spatial_optimization",
+      "assistant_logistics",
+      "indirect_interaction",
+      "modular_board",
+      "tactical_adaptation",
+      "market_timing",
+      "high_agency",
+      "variable_setup",
+      "eurogame",
+      "pickup_and_deliver"
+    ],
+    "embedding_text": "Istanbul Big Box ist ein taktisches Eurogame über Routenplanung, Ressourcenmanagement und ein offenes Wettrennen um Rubine. Der eigene Kaufmann bewegt sich mit einem Stapel von Gehilfen durch ein modulares Raster aus Aktionsorten. Um einen Ort zu nutzen, wird gewöhnlich ein Gehilfe zurückgelassen oder ein früher abgelegter Gehilfe wieder aufgenommen. Dadurch hängt jede wirtschaftliche Aktion von räumlicher Logistik ab: Waren beschaffen, verkaufen, den Wagen erweitern, Geld ansparen und Rubinbedingungen erfüllen funktioniert nur effizient, wenn die Route auch den Gehilfenkreislauf berücksichtigt. Andere Spieler beeinflussen Entscheidungen durch ihre sichtbaren Ziele, Begegnungsgebühren, Konkurrenz um günstige Marktfenster und das Tempo des Rennens. Der Konflikt ist überwiegend indirekt; gegnerische Aufbauten werden kaum zerstört. Mehrzügige Planung wird belohnt, doch Bonuskarten, Würfel, wechselnde Nachfrage und gegnerische Bewegungen verlangen taktische Anpassung. Zufall verändert vor allem Chancen und Effizienz, während die Entscheidungen insgesamt hohe Kontrolle vermitteln. Die Atmosphäre ist konzentriert, methodisch und zunehmend angespannt, sobald mehrere Kaufleute kurz vor dem entscheidenden Rubin stehen. Kommunikation ist nebensächlich, und fremde Züge werden vor allem zur Routenanpassung beobachtet. Die Erweiterungen ergänzen Kaffee, Gildenaktionen, Briefe und weitere Rubinwege; sie steigern Vielfalt und Kombinationsmöglichkeiten, aber auch Übersichtslast und Grübelpotenzial. Fehlerhafte Gehilfenlogistik kann mehrere Züge kosten, und deutliche Rückstände sind schwer aufzuholen. Das Spiel passt zu Vorlieben für räumliche Effizienzpuzzle, variable Aufbauten, indirekte Interaktion und kompetitive Rennen mit hoher Entscheidungsautonomie."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktionsdichte variiert mit der verwendeten Modulkombination und der Größe der Ortsauslage.",
+      "Analyseparalyse und Downtime hängen deutlich davon ab, wie weit die Gruppe Routen im Voraus berechnet."
+    ]
+  }
+}

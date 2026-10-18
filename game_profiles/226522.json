@@ -1,0 +1,338 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "EXIT – Das Spiel: Der Tote im Orient-Express",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Gruppe untersucht einen Mord im Orient-Express, kombiniert Hinweise und löst eine Folge analoger Rätsel, deren Ergebnisse über das EXIT-Decodiersystem geprüft werden. Neben Codes und Manipulationsaufgaben verlangt der Fall, Aussagen und Indizien zu einer schlüssigen Tätertheorie zu verbinden. Das Erlebnis ist konzentriert, kooperativ und stärker kriminalistisch geprägt als viele rein rätselorientierte Titel der Reihe.",
+    "core_hook": "Escape-Room-Rätsel und klassische Mordermittlung greifen ineinander, sodass nicht nur Codes gefunden, sondern Verdächtige anhand widersprüchlicher Indizien beurteilt werden müssen.",
+    "player_mindset": "Welche Details gehören zusammen, welche Aussage widerspricht den Indizien, und wie lässt sich aus dem vorhandenen Material der nächste belastbare Code oder Schluss ableiten?",
+    "one_paragraph_summary": "Der Tote im Orient-Express ist ein kooperatives Einmal-Rätselspiel mit Kriminalfallstruktur. Die Gruppe durchsucht Karten, Heft und weiteres Spielmaterial nach Zusammenhängen, entschlüsselt Codes und prüft Lösungen über eine Decodierscheibe. Hinweise können gemeinsam diskutiert und Aufgaben verteilt werden, doch entscheidende Schlussfolgerungen entstehen häufig erst durch das Zusammenführen aller Beobachtungen. Zufall spielt praktisch keine Rolle; Unsicherheit entsteht aus unvollständiger Information, mehrdeutigen Spuren und der Frage, welche Denkoperation ein Rätsel verlangt. Der Reiz liegt in Aha-Momenten und gemeinsamer Deduktion, während festgefahrene Gruppen das Hinweissystem nutzen müssen. Das Material wird im Verlauf typischerweise beschrieben, gefaltet oder zerschnitten, wodurch die Partie als einmaliges, haptisches Ereignis angelegt ist."
+  },
+  "core_experience": {
+    "what_you_do": "Man untersucht zugängliche Räume und Hinweise, liest Texte aufmerksam, ordnet Symbole und Gegenstände ein, verändert bei Bedarf das Material und übersetzt gefundene Lösungen in dreistellige Codes. Richtige Codes öffnen weitere Informationen. Parallel rekonstruiert die Gruppe den Mordfall, vergleicht Aussagen und Indizien und bestimmt schließlich den Täter.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Mehrstufige analoge Rätsel",
+        "explanation": "Die Aufgaben wechseln zwischen visueller Mustererkennung, Codes, Wort- und Logikrätseln sowie haptischer Manipulation. Der entscheidende Reiz ist meist der Moment, in dem zuvor unverbundene Details plötzlich eine eindeutige Lesart erhalten."
+      },
+      {
+        "type": "deduction",
+        "label": "Kriminalistische Schlussfolgerung",
+        "explanation": "Der Mordfall verlangt, Aussagen und Spuren nicht nur als Rätselmaterial, sondern als Belege für oder gegen Verdächtige zu lesen. Dadurch besitzt die Auflösung eine stärkere deduktive Ebene als ein bloßes Entkommen."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Kombinieren",
+        "explanation": "Verschiedene Personen bemerken oft unterschiedliche Details. Fortschritt entsteht, wenn Beobachtungen ausgesprochen, Hypothesen geprüft und getrennt betrachtete Hinweise zusammengeführt werden."
+      },
+      {
+        "type": "information_management",
+        "label": "Relevante Spuren erkennen",
+        "explanation": "Die Gruppe muss unterscheiden, welche Symbole, Texte und Gegenstände aktuell zusammengehören und welche Informationen erst später Bedeutung erhalten."
+      }
+    ],
+    "distinctive_traits": [
+      "Die übliche EXIT-Codekette ist in einen abgeschlossenen Mordfall eingebettet, dessen Täter zusätzlich aus Indizien erschlossen werden muss.",
+      "Das Zugabteil- und Verdächtigenmotiv unterstützt eine klassische Whodunit-Atmosphäre statt eines abstrakten Rätselparcours.",
+      "Das Spielmaterial ist selbst Teil der Rätsel und darf beschrieben, gefaltet oder zerschnitten werden.",
+      "Das Decodiersystem bestätigt zunächst nur, ob ein Code zu einem bestimmten Ort oder Gegenstand passt, wodurch bloßes Durchprobieren begrenzt wird.",
+      "Die Erfahrung ist bewusst einmalig: Kenntnis der Lösungen und irreversible Materialveränderungen nehmen einer Wiederholung ihren wesentlichen Reiz."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 0,
+    "planning": 3,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 0,
+    "communication": 8,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 1,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist vollständig kooperativ: Spieler tauschen Beobachtungen aus, prüfen gegenseitig Hypothesen und führen Informationen zusammen. Es gibt keine Konkurrenz, aber die Qualität des gemeinsamen Denkens beeinflusst den Fortschritt deutlich.",
+    "tension": "Spannung entsteht aus dem ungelösten Mord, dem Gefühl einer laufenden Ermittlung und längeren Phasen, in denen eine entscheidende Verbindung noch fehlt. Eine Zeit- und Hinweisauswertung kann zusätzlichen Leistungsdruck erzeugen, ist aber nicht die einzige Quelle der Spannung.",
+    "confrontation": "Das System erzeugt keine Gegnerschaft zwischen den Spielern. Meinungsverschiedenheiten betreffen lediglich Lösungsansätze oder die Interpretation von Indizien.",
+    "planning_vs_reacting": "Langfristige Strategie spielt kaum eine Rolle. Wichtiger sind das strukturierte Ordnen verfügbarer Hinweise, das parallele Verfolgen mehrerer Ansätze und die Bereitschaft, eine Hypothese nach neuen Karten oder einem falschen Code zu verwerfen.",
+    "uncertainty_and_luck": "Es gibt praktisch keinen Zufall. Unsicherheit entsteht durch verborgene Zusammenhänge, noch nicht freigeschaltete Informationen und die Mehrdeutigkeit einzelner Spuren; mit sorgfältiger Deduktion lässt sie sich grundsätzlich auflösen.",
+    "communication": "Verbaler Austausch ist zentral, weil Beobachtungen leicht über verschiedene Materialien und Personen verteilt sind. Lautes Denken und präzises Beschreiben helfen, während ungeteilte Einfälle die Gruppe ausbremsen können.",
+    "downtime_and_parallel_play": "Mehrere Personen können häufig verschiedene Karten oder Teilprobleme gleichzeitig untersuchen. Bei linearen Engpässen oder wenn nur eine Person das relevante Material hält, schauen andere jedoch zeitweise zu.",
+    "humor": "Humor ist kein tragendes Element. Gelegentliche Komik entsteht eher aus Fehlinterpretationen, überkomplizierten Theorien oder dem gemeinsamen Scheitern an einem scheinbar offensichtlichen Detail.",
+    "emotional_intensity": "Aha-Momente, Erleichterung und gemeinsamer Stolz können deutlich ausfallen; langes Feststecken erzeugt entsprechend Frustration. Die Mordgeschichte verleiht der Auflösung zusätzliches Gewicht, ohne ein stark dramatisches Rollenspiel zu erzeugen.",
+    "theme": "Rätsel, Verdächtige und Indizien sind nachvollziehbar in eine Zugreise und Mordermittlung eingebettet. Nicht jede Codeoperation ergibt sich vollkommen natürlich aus der Handlung, doch die kriminalistische Schlussaufgabe verbindet Mechanik und Thema enger als eine bloße Kulisse.",
+    "player_agency": "Fortschritt hängt fast vollständig von Beobachtung, Kombination und Schlussfolgerung der Gruppe ab. Das Hinweissystem kann Blockaden lösen, nimmt bei häufiger Nutzung aber einen Teil des selbst erarbeiteten Erfolgsgefühls.",
+    "mistakes_and_recovery": "Falsche Codes und unproduktive Theorien kosten vor allem Zeit und können die Auswertung verschlechtern, schließen die Gruppe aber normalerweise nicht dauerhaft vom Erfolg aus. Hinweise ermöglichen eine wirksame Erholung nach längeren Denkblockaden."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Alle arbeiten auf dieselbe Lösung hin. Die stärkste Interaktion besteht im gemeinsamen Interpretieren: Eine Person erkennt ein Muster, eine andere erinnert sich an eine passende Textstelle, und erst die Kombination ergibt den Code. Aufgaben lassen sich teilweise aufteilen, sollten aber regelmäßig wieder zusammengeführt werden.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "creative_thinking",
+      "prioritization",
+      "cooperation",
+      "tactical_adaptation"
+    ],
+    "description": "Die Entscheidungen betreffen weniger Ressourcen oder langfristige Entwicklung als die Frage, welche Materialien zusammengehören, welche Hypothese plausibel ist und wann ein Ansatz verworfen oder ein Hinweis genutzt werden sollte. Viele Lösungen verlangen einen Perspektivwechsel statt bloßer Berechnung.",
+    "interesting_dilemmas": "Die Gruppe wägt ab, ob sie weiter eigenständig sucht oder einen Hinweis nimmt, ob mehrere Personen dasselbe schwierige Rätsel gemeinsam bearbeiten oder parallel andere Spuren verfolgen und welche Verdächtigenhypothese durch die Gesamtheit der Indizien tatsächlich getragen wird.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehlversuche und Hinweise wirken sich vor allem auf Zeit und Schlusswertung aus. Irreversible Materialeingriffe können unangenehm sein, werden bei regelkonformem Vorgehen jedoch normalerweise erst dann verlangt, wenn ihre Funktion erkennbar ist.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information"
+    ],
+    "description": "Neue Karten und Informationen werden erst durch gelöste Codes zugänglich. Innerhalb eines Rätsels ist oft zunächst unklar, welche Details relevant sind oder welche Transformation erwartet wird; diese Unsicherheit ist konstruiert und logisch auflösbar, nicht zufällig.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Mordermittlung an Bord des Orient-Express",
+    "integration_level": "integrated",
+    "description": "Die Gruppe übernimmt die Rolle von Ermittlern, untersucht Abteile und Hinweise, prüft Aussagen und rekonstruiert einen Mord. Die Verdächtigen- und Indizienstruktur trägt die zentrale Deduktion. Einige Rätsel bleiben erkennbar konstruierte Escape-Room-Aufgaben, doch Schauplatz und Fall geben ihnen einen gemeinsamen erzählerischen Zweck.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "collaborative",
+      "puzzle_like",
+      "tense",
+      "immersive",
+      "analytical"
+    ],
+    "what_happens_between_turns": "Es gibt keine klassischen Einzelzüge. Alle können gleichzeitig Material prüfen, Notizen vergleichen, Hypothesen äußern oder einer anderen Person beim Entschlüsseln folgen; bei einem zentralen Rätsel bündelt sich die Aufmerksamkeit der gesamten Gruppe.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "table_talk"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "tension",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "surprise",
+      "relief",
+      "anticipation",
+      "camaraderie"
+    ],
+    "description": "Die emotionale Kurve wechselt zwischen konzentrierter Suche, Zweifel und plötzlichen Aha-Momenten. Ein selbstständig geknacktes Rätsel erzeugt starke Befriedigung; langes Feststecken kann Frust aufbauen, der durch einen passenden Hinweis oder die gemeinsame Entdeckung rasch in Erleichterung umschlägt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "social_misreads"
+    ],
+    "description": "Das Spiel behandelt seinen Mordfall überwiegend ernst. Lachen entsteht hauptsächlich aus den Umwegen und Fehltheorien der Gruppe, nicht aus einem komischen System oder humoristischen Texten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen mechanischen Konflikt zwischen den Spielern; alle gewinnen oder scheitern gemeinsam. Unterschiedliche Interpretationen können diskutiert werden, bleiben aber Teil der Kooperation.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Kette aus Erkundung, Rätselarbeit, Codeprüfung und Freischaltung neuer Informationen. Erfolgreiche Lösungen erzeugen einen klaren Vorwärtsimpuls; ein einzelner übersehener Zusammenhang kann den Fluss jedoch abrupt stoppen, bis die Gruppe umdenkt oder einen Hinweis nutzt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da ohne feste Zugreihenfolge gemeinsam gearbeitet wird, ist die Wartezeit meist gering. Sie steigt, wenn ein Rätsel nur an einem kleinen Materialstück bearbeitet werden kann oder eine besonders schnelle Person die Analyse an sich zieht.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur des Decodierens ist schnell verstanden. Die eigentliche Herausforderung liegt nicht in Regelbeherrschung, sondern darin, die wechselnde Rätsellogik zu erkennen, Informationen sauber zu organisieren und nicht in falschen Annahmen stecken zu bleiben.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Schauplatz, Mordfall und erste zugängliche Hinweise etabliert. Die Gruppe orientiert sich im Material und versucht zu erkennen, welche Spuren bereits sinnvoll kombiniert werden können.",
+    "midgame": "Gelöste Codes öffnen weitere Bereiche und verdichten das Netz aus Rätseln und Verdächtigeninformationen. Häufig können mehrere Ansätze parallel verfolgt werden, bevor sie wieder in eine gemeinsame Schlussfolgerung münden.",
+    "endgame": "Die zuvor gesammelten Aussagen und Indizien werden zu einer Tätertheorie zusammengeführt. Dadurch fühlt sich das Finale stärker wie die Auflösung eines Kriminalfalls an als wie ein beliebiger letzter Zahlencode.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "very_low",
+    "strategic_variety": "very_low",
+    "group_variability": "low",
+    "description": "Das Spiel ist als einmalige Erfahrung konzipiert. Lösungen, Täterwissen und verändertes Material beseitigen bei einer Wiederholung fast alle Überraschung und Deduktionsleistung. Ein erneutes Spielen mit derselben Gruppe bietet daher kaum eigenständigen Reiz; allenfalls kann eine bereits eingeweihte Person eine neue Gruppe moderierend begleiten."
+  },
+  "friction_points": [
+    {
+      "type": "scripted_feeling",
+      "aspect": "Lineare Freischaltung von Rätseln und Informationen",
+      "why_it_may_bother_some_players": "Wer offene Ermittlungen mit frei wählbaren Wegen erwartet, kann die vorgegebene Codekette als stärker geführt empfinden, als das Kriminalthema zunächst vermuten lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Rätsellogik steht über freier Detektivarbeit",
+      "why_it_may_bother_some_players": "Trotz Mordfall besteht ein großer Teil der Aktivität aus konstruierten Escape-Room-Aufgaben. Spieler, die vor allem realistische Befragung und offene Fallanalyse suchen, könnten diese Gewichtung unpassend finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleich verteilte Beteiligung in der Kooperation",
+      "why_it_may_bother_some_players": "Schnelle oder sehr durchsetzungsstarke Rätsler können Lösungen aussprechen, bevor andere eigene Ansätze entwickeln konnten. Bewusstes Teilen des Materials und Zurückhaltung sind für eine ausgewogene Erfahrung hilfreich.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Einmalige Nutzung und irreversible Materialveränderung",
+      "why_it_may_bother_some_players": "Das Beschreiben, Falten oder Zerschneiden des Materials gehört zum Konzept, verhindert aber eine normale Wiederverwendung und kann Spielern widerstreben, die Spielmaterial unversehrt halten möchten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Mögliche Denkblockaden",
+      "why_it_may_bother_some_players": "Wenn die Gruppe die beabsichtigte Perspektive eines Rätsels nicht erkennt, kann der Fortschritt vollständig stocken. Das Hinweissystem löst dies ab, mindert für manche aber das Erfolgserlebnis.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Verteilte Indizien und frühere Details",
+      "why_it_may_bother_some_players": "Für die Täterermittlung müssen Informationen aus verschiedenen Karten und Rätseln zusammengeführt werden. Ungeordnetes Material oder nicht ausgesprochene Beobachtungen können relevante Zusammenhänge unnötig verschleiern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kooperativ Codes, Muster und Logikaufgaben entschlüsseln",
+      "Freude daran haben, Aussagen und Indizien zu einer Tätertheorie zusammenzuführen",
+      "beim Rätseln laut denken und Beobachtungen aktiv mit der Gruppe teilen",
+      "Aha-Momente wichtiger finden als langfristige Strategie oder Ressourcenoptimierung",
+      "ein einmaliges, haptisches Spielerlebnis mit veränderbarem Material akzeptieren",
+      "eine geführte Kriminalgeschichte mit klar lösbaren Aufgaben mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein Spiel mehrfach mit derselben Gruppe spielen möchten",
+      "Spielmaterial weder beschreiben noch falten oder zerschneiden wollen",
+      "offene Ermittlungen ohne vorgegebene Rätselkette bevorzugen",
+      "bei Denkblockaden schnell frustriert sind oder Hinweise als unbefriedigend empfinden",
+      "kompetitiven Konflikt, Bluff oder strategischen Aufbau suchen",
+      "in kooperativen Spielen ungern ständig Beobachtungen und Hypothesen aussprechen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "puzzle_like",
+      "thematic",
+      "focused",
+      "high_agency",
+      "low_downtime",
+      "group_dependent",
+      "story_generating",
+      "controlled"
+    ],
+    "similar_experience_tags": [
+      "cooperative_puzzle",
+      "collaborative_deduction",
+      "escape_room_puzzle",
+      "narrative_mystery",
+      "one_shot_investigation"
+    ],
+    "primary_experience_family": "Kooperatives Escape-Room-Rätselspiel",
+    "secondary_experience_families": [
+      "Kriminalistisches Deduktionsspiel",
+      "Einmaliges narratives Puzzlespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Der Tote im Orient-Express verbindet die typische EXIT-Struktur aus analogen Rätseln, dreistelligen Codes und schrittweiser Freischaltung mit einem klassischen Mordfall. Die Gruppe untersucht Karten, Texte und veränderbares Material, teilt Beobachtungen und kombiniert Aussagen sowie Indizien, um nicht nur einzelne Aufgaben, sondern schließlich auch die Täterfrage zu lösen. Das Spiel ist stark kooperativ, kommunikationsorientiert und nahezu zufallsfrei; Unsicherheit entsteht aus verborgenen Zusammenhängen und mehrdeutigen Spuren. Langfristige Planung ist unwichtig, während Perspektivwechsel, Informationsorganisation und taktisches Umdenken zentral sind. Die Atmosphäre ist konzentriert und kriminalistisch, mit deutlichen Aha-Momenten und möglichen Frustphasen beim Feststecken. Es passt besonders zu Gruppen, die gemeinsam rätseln und eine geführte, einmalige Erfahrung akzeptieren.",
+    "preference_match_signals": [
+      "mag kooperative Rätsel",
+      "mag kriminalistische Deduktion",
+      "mag nahezu zufallsfreie Herausforderungen",
+      "mag intensive Informationsweitergabe",
+      "mag haptische Einmalerlebnisse",
+      "mag Aha-Momente und Perspektivwechsel"
+    ],
+    "preference_mismatch_signals": [
+      "möchte hohe Wiederspielbarkeit",
+      "möchte Spielmaterial unversehrt lassen",
+      "mag keine linearen Rätselketten",
+      "mag keine möglichen Denkblockaden",
+      "sucht kompetitiven Konflikt",
+      "mag keine kommunikationsabhängige Kooperation"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "escape_room",
+      "murder_mystery",
+      "deduction",
+      "puzzle_solving",
+      "hidden_information",
+      "low_luck",
+      "high_communication",
+      "one_shot",
+      "material_manipulation",
+      "guided_investigation",
+      "aha_moments"
+    ],
+    "embedding_text": "Der Tote im Orient-Express ist ein kooperatives, einmalig spielbares Escape-Room- und Kriminalrätsel. Die Gruppe untersucht einen Mord an Bord eines Zuges, liest Karten und Texte aufmerksam, ordnet Symbole und Gegenstände ein, manipuliert bei Bedarf das Material und übersetzt Lösungen über eine Decodierscheibe in neue Informationen. Neben einzelnen Logik-, Wort-, Bild- und Haptikrätseln müssen Aussagen und Indizien zu einer schlüssigen Tätertheorie verbunden werden. Der Kernreiz liegt in gemeinsamen Aha-Momenten: Verschiedene Personen entdecken Details, sprechen Hypothesen aus und erkennen erst durch Informationsaustausch den entscheidenden Zusammenhang. Es gibt keine Konkurrenz und praktisch keinen Zufall. Unsicherheit entsteht durch verborgene Informationen, mehrdeutige Spuren und wechselnde Rätsellogik. Langfristige Planung ist kaum relevant; gefragt sind Organisation, Deduktion, kreativer Perspektivwechsel und taktisches Verwerfen falscher Ansätze. Die Atmosphäre ist fokussiert, analytisch und durch den Mordfall thematisch angespannt. Feststecken kann deutliche Frustration erzeugen, während gelöste Codes und die abschließende Fallklärung Befriedigung, Erleichterung und gemeinsames Erfolgserleben bieten. Das Hinweissystem verhindert dauerhaftes Scheitern, kann aber das Gefühl eigener Leistung mindern. Reibung entsteht durch die geführte Rätselkette, mögliche Dominanz schneller Rätsler und irreversible Veränderungen am Material. Das Spiel passt zu kommunikativen Gruppen, die kooperative Puzzles, kriminalistische Deduktion und ein abgeschlossenes Einmalerlebnis mögen; es passt weniger zu Spielern, die offene Ermittlungen, Konkurrenz oder hohe Wiederspielbarkeit suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schwierigkeit und das Ausmaß möglicher Denkblockaden hängen stark von Rätselerfahrung und Gruppenzusammensetzung ab.",
+      "Die Beteiligung einzelner Personen variiert je nachdem, wie konsequent die Gruppe Material und Lösungsraum teilt."
+    ]
+  }
+}

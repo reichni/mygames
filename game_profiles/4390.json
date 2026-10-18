@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne: Jäger und Sammler",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man legt Landschaftsplättchen an eine gemeinsam wachsende Steinzeitwelt und setzt Figuren auf Wälder, Flüsse, Wiesen oder besondere Orte, um Mehrheiten und Wertungen zu sichern. Der Reiz liegt im räumlichen Opportunismus: Jedes gezogene Plättchen eröffnet Chancen, kann fremde Gebiete verbinden oder blockieren und zwingt zur Abwägung zwischen sofortigen Punkten und langfristiger Präsenz. Die Partie wirkt zugänglich und ruhig, bleibt durch die gemeinsame Landschaft aber aufmerksam, taktisch und unterschwellig konfrontativ.",
+    "core_hook": "Die gemeinsame Landschaft macht jedes zufällig gezogene Plättchen zugleich zum Bauwerkzeug, Wertungshebel und möglichen Eingriff in die Pläne der anderen.",
+    "player_mindset": "Wo passt mein aktuelles Plättchen am profitabelsten, welche Figur kann ich dafür entbehren, und kann ich dabei eine fremde Mehrheit angreifen oder ein wichtiges Gebiet schwer vollendbar machen?",
+    "one_paragraph_summary": "Carcassonne: Jäger und Sammler ist ein taktisches Legespiel, in dem eine gemeinsame Landschaft aus Wäldern, Flüssen und Wiesen entsteht. Figuren binden sich an Gebiete und kehren meist erst nach deren Abschluss zurück, weshalb Timing und Figurenökonomie ebenso wichtig sind wie die reine Punktzahl. Zufällige Plättchen begrenzen langfristige Gewissheit, doch die offene Auslage und zahlreiche legale Positionen lassen viel Entscheidungsspielraum. Interaktion entsteht vor allem durch Mehrheiten, das Verbinden zuvor getrennter Gebiete, räumliches Blockieren und die Konkurrenz um wertvolle Wiesen. Das Ergebnis ist ein konzentriertes, überwiegend taktisches Spiel mit moderater Konfrontation und einer anschaulichen, aber nicht erzählerisch dominanten Steinzeitkulisse."
+  },
+  "core_experience": {
+    "what_you_do": "In jedem Zug zieht und platziert man ein Landschaftsplättchen passend an die bestehende Auslage. Anschließend kann man eine eigene Figur auf ein neu entstandenes Landschaftselement setzen, um abgeschlossene Wälder und Flusssysteme oder am Ende große Wiesen zu werten; besondere Plättchen und Bonusbedingungen verändern dabei den Wert einzelner Gebiete. Zentral ist, Figuren nicht zu lange in schwer abschließbaren Projekten zu binden und die gemeinsame Karte so zu formen, dass eigene Mehrheiten wachsen, während gegnerische Vorhaben weniger effizient werden.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Gemeinsames Landschaftspuzzle",
+        "explanation": "Jedes Plättchen muss geometrisch passen, doch meist gibt es mehrere sinnvolle Positionen mit unterschiedlichen Folgen für Abschlüsse, Mehrheiten und spätere Erweiterungen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Opportunistische Nutzung des Plättchenzugs",
+        "explanation": "Da das nächste Plättchen unbekannt ist, arbeitet man selten einen starren Plan ab, sondern bewertet in jedem Zug die aktuelle Landschaft neu."
+      },
+      {
+        "type": "interaction",
+        "label": "Mehrheiten und räumliche Eingriffe",
+        "explanation": "Spieler können sich in wertvolle Gebiete einklinken, getrennte Strukturen verbinden, Zugänge verengen oder Projekte so erweitern, dass Figuren länger gebunden bleiben."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappes Figurenmanagement",
+        "explanation": "Jede eingesetzte Figur ist bis zur Rückkehr nicht verfügbar; lukrative Langzeitgebiete konkurrieren daher mit der Fähigkeit, kurzfristige Chancen wahrzunehmen."
+      },
+      {
+        "type": "timing",
+        "label": "Abschluss und Endwertung",
+        "explanation": "Man wägt ab, ob ein Gebiet schnell geschlossen, weiter vergrößert oder bewusst offen gehalten werden soll, während Wiesen erst am Ende ihren vollen Wert zeigen."
+      }
+    ],
+    "distinctive_traits": [
+      "Wälder, Flüsse und Wiesen erzeugen unterschiedliche räumliche Wertungslogiken innerhalb derselben gemeinsam gebauten Landschaft.",
+      "Goldnuggets in abgeschlossenen Wäldern können Bonusplättchen auslösen und schaffen zusätzliche Anreize, bestimmte Projekte selbst zu vollenden.",
+      "Fische und Hütten machen Flusssysteme nicht nur zu kurzfristigen Abschlussprojekten, sondern auch zu langfristig umkämpften Wertungsräumen.",
+      "Wiesen werden über dort vorhandene Tiere und Gefahren bewertet, wodurch ihre Attraktivität während der Partie sichtbar wächst und umkämpfte Großgebiete entstehen können.",
+      "Die offene Landschaft erlaubt direkte Eingriffe, ohne dass das Spiel primär auf zerstörerische Angriffe oder Karteneffekte setzt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle bauen an derselben Landschaft. Mehrheiten können durch spätere Verbindungen verändert, wertvolle Wiesen geteilt und offene Kanten räumlich eingeschränkt werden; selbst ein defensiver Zug verändert damit die Optionen der anderen.",
+    "tension": "Spannung entsteht durch gebundene Figuren, unsichere Abschlussmöglichkeiten, wachsende Endwertungsgebiete und die Frage, ob ein passendes Plättchen rechtzeitig erscheint oder ein Gegner zuerst eingreift.",
+    "confrontation": "Konflikt ist meist indirekt und räumlich: Man konkurriert um Mehrheiten, verbindet sich in fremde Gebiete oder erschwert deren Abschluss. Es gibt wenig offen zerstörerisches Take-that, doch gezieltes Blockieren kann deutlich spürbar sein.",
+    "planning_vs_reacting": "Langfristige Überlegungen betreffen Figurenverfügbarkeit, Wiesenpräsenz und die Form offener Projekte. Der zufällige Plättchenzug und die ständig veränderte Karte machen kurzfristige Anpassung jedoch wichtiger als detaillierte Vorausplanung.",
+    "uncertainty_and_luck": "Das gezogene Plättchen ist zufällig und kann unterschiedlich gut zur aktuellen Lage passen. Glück beeinflusst Chancen und Tempo, wird aber durch mehrere Platzierungsoptionen, offene Informationen und die Möglichkeit gemildert, ein Plättchen defensiv oder opportunistisch zu nutzen.",
+    "communication": "Verbale Kommunikation ist regeltechnisch kaum nötig. Kommentare, Warnungen und informelle Absprachen können vorkommen, doch die wesentliche Interaktion läuft über die sichtbare Landschaft.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und fremde Platzierungen sind relevant genug, um sie zu verfolgen. Vorausplanung ist nur begrenzt möglich, weil sich die Karte bis zum eigenen Zug verändern kann; bei gründlichen Grüblern können einzelne Platzierungsentscheidungen dennoch dauern.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über ein unpassendes Plättchen oder ein misslungenes Blockademanöver ist gruppenabhängig und nebensächlich.",
+    "emotional_intensity": "Die Partie erzeugt eher konzentrierte Spannung als große Dramatik. Besonders emotional sind erfolgreiche Übernahmen, knapp vollendete Großgebiete und Figuren, die bis zum Ende in einem unvollendeten Projekt festsitzen.",
+    "theme": "Die Landschaftsarten und Wertungen passen nachvollziehbar zum Leben von Jägern und Sammlern: Tiere, Fische, Wälder und Flüsse bestimmen den Wert des Landes. Die Entscheidungen bleiben jedoch deutlich als abstrakte Mehrheits- und Legelogik erkennbar.",
+    "player_agency": "Obwohl der Plättchenzug zufällig ist, bestehen meist mehrere legale und strategisch unterschiedliche Einsatzmöglichkeiten. Gute räumliche Bewertung, Figurenökonomie und das Lesen gegnerischer Absichten prägen das Ergebnis spürbar.",
+    "mistakes_and_recovery": "Zu früh gebundene Figuren, verlorene Mehrheiten oder schlecht zugängliche Projekte können lange nachwirken. Einzelne gute Plättchen und lukrative Endwertungen erlauben Aufholbewegungen, beseitigen strukturelle Fehler aber nicht zuverlässig."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "majority_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Karte ist der zentrale Interaktionsraum. Spieler greifen selten durch separate Angriffseffekte an, können aber eigene Figuren über spätere Verbindungen in fremde Gebiete bringen, Mehrheiten teilen oder übernehmen, Abschlussmöglichkeiten verengen und besonders wertvolle Wiesen besetzen. Auch scheinbar neutrale Plättchen verändern offene Kanten und damit die Zukunft aller Projekte.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "resource_management",
+      "timing",
+      "opportunism",
+      "threat_assessment",
+      "prioritization"
+    ],
+    "description": "Die wichtigste Entscheidung ist, wo das aktuelle Plättchen den größten eigenen Nutzen oder den stärksten gegnerischen Nachteil erzeugt. Danach folgt die Frage, ob eine Figur eingesetzt werden sollte, obwohl sie möglicherweise lange gebunden bleibt. Man bewertet unmittelbare Abschlüsse, künftige Erweiterbarkeit, Mehrheitsverhältnisse, Wiesenpotenzial und die verbleibende Figurenreserve.",
+    "interesting_dilemmas": "Ein kleines Gebiet kann sichere Punkte und eine schnelle Figurenrückkehr liefern, während ein großes Projekt mehr Ertrag verspricht, aber angreifbar und schwer abschließbar ist. Ebenso kann ein Plättchen den eigenen Aufbau verbessern oder gezielt eine gegnerische Struktur stören. Besonders bei Wiesen muss man früh investieren, obwohl ihr endgültiger Wert und ihre spätere Verbindung noch unsicher sind.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine Figur in einem kaum abschließbaren Gebiet kann für den Rest der Partie fehlen. Übersehene Verbindungsmöglichkeiten erlauben Gegnern, Mehrheiten zu teilen oder zu übernehmen; schwache Wiesenpositionen werden oft erst bei der Endwertung vollständig sichtbar.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge der verdeckt gezogenen Landschaftsplättchen bestimmt, welche Formen und Abschlüsse verfügbar werden. Gleichzeitig bleibt offen, ob andere Spieler ein Gebiet erweitern, angreifen oder blockieren. Da die Landschaft vollständig sichtbar ist, betrifft die Unsicherheit vor allem zukünftige Möglichkeiten und nicht den aktuellen Zustand.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Jäger-und-Sammler-Gemeinschaften erschließen eine prähistorische Landschaft aus Wäldern, Flüssen und Wiesen und nutzen deren Tiere, Fische und natürliche Ressourcen.",
+    "integration_level": "supported",
+    "description": "Die Wertungsobjekte sind thematisch nachvollziehbar: Wälder liefern Ressourcen, Flüsse werden durch Fischreichtum attraktiv und Wiesen durch Tierbestände wertvoll. Das gemeinsame Entstehen einer Landschaft unterstützt das Erkundungsgefühl. Mehrheiten, Figurenbindung und geometrische Anschlüsse bleiben jedoch primär abstrakte Spielkonstruktionen und erzeugen nur begrenzt das Gefühl konkreter Rollen oder Ereignisse.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche offenen Kanten entstehen, ob Mehrheiten kippen und welche Figuren der anderen gebunden oder verfügbar sind. Häufig prüft man mögliche Anschlussstellen für den nächsten Zug, muss diese Einschätzung nach jeder fremden Platzierung aber aktualisieren.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "tension",
+      "cleverness",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "regret",
+      "schadenfreude",
+      "accomplishment"
+    ],
+    "description": "Befriedigend sind passgenaue Plättchen, effizient geschlossene Gebiete und elegante Verbindungen, die eine Mehrheit sichern. Spannung und Rivalität wachsen um große Wälder, fischreiche Flüsse und wertvolle Wiesen. Frust entsteht vor allem, wenn eine Figur dauerhaft festliegt, ein benötigtes Plättchen ausbleibt oder ein Gegner sich kurz vor dem Abschluss in ein Gebiet einklinkt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens beiläufig durch überraschende Plättchen, misslungene Blockaden oder kommentierte Mehrheitskämpfe. Er ist weder struktureller Kern noch verlässlich vorhanden.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "resource_denial"
+    ],
+    "description": "Konflikt wird über die Landschaft ausgetragen. Man kann gegnerische Projekte schwerer abschließbar machen, sich durch Verbindungen an Wertungen beteiligen und um die Kontrolle großer Gebiete kämpfen. Die Auswirkungen können scharf sein, wirken aber meist als Folge räumlicher Entscheidungen statt als expliziter Angriff.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Ablauf ist klar und wiederkehrend: Plättchen ziehen, passend anlegen, optional eine Figur einsetzen und gegebenenfalls werten. Dadurch entsteht ein stetiger Rhythmus, der nur bei besonders verzweigten Platzierungsoptionen oder komplizierten Mehrheitsfragen ins Stocken gerät.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Züge sind kompakt, und die gemeinsame Karte hält auch außerhalb des eigenen Zuges aufmerksam. Downtime steigt, wenn Spieler jede mögliche Position systematisch prüfen oder große, unübersichtliche Landschaften nach optimalen Anschlüssen absuchen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Zugablauf ist leicht erfassbar, doch gutes Spiel verlangt Erfahrung mit Plättchenformen, Anschlusswahrscheinlichkeiten, Figurenökonomie, Mehrheitsübernahmen und dem langfristigen Wert von Wiesen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Landschaft ist klein und offen; Spieler sichern erste Projekte, testen Expansionsrichtungen und entscheiden, wie früh sie Figuren langfristig auf Wiesen oder Flusssysteme binden.",
+    "midgame": "Gebiete wachsen zusammen, Figuren werden knapper und Mehrheitskämpfe werden konkreter. Jeder neue Anschluss kann mehrere Projekte zugleich beeinflussen, wodurch taktische Eingriffe an Bedeutung gewinnen.",
+    "endgame": "Mit abnehmendem Plättchenvorrat steigt der Druck, Figuren zurückzugewinnen, offene Gebiete noch abzuschließen und die endgültige Kontrolle über wertvolle Wiesen und Flusssysteme zu sichern. Die Schlusswertung kann zuvor unterschätzte Mehrheiten deutlich aufwerten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Der Plättchenbestand bleibt grundsätzlich vertraut, doch seine Reihenfolge und die Entscheidungen der Spieler erzeugen jedes Mal eine andere Landschaft. Besonders die Bereitschaft der Gruppe zu aggressiven Verbindungen, Blockaden und Wiesenmehrheiten verändert das Spielgefühl. Die grundlegenden Ziele bleiben stabil, während konkrete Chancen und räumliche Probleme stark variieren."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Zufälliger Plättchenzug",
+      "why_it_may_bother_some_players": "Ein dringend benötigter Anschluss kann ausbleiben, während ein anderer Spieler zufällig genau die passende Form erhält. Gute Entscheidungen mildern dies, beseitigen die ungleiche Chancenverteilung aber nicht vollständig.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristig gebundene Figuren",
+      "why_it_may_bother_some_players": "Eine unvorsichtig eingesetzte Figur kann in einem schwer vollendbaren Gebiet feststecken und die eigenen Optionen über viele Züge einschränken.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Platzierungsoptionen",
+      "why_it_may_bother_some_players": "Mit wachsender Landschaft kann die Suche nach allen legalen und taktisch besten Positionen den ansonsten schnellen Rhythmus bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Schwer überschaubare Endwertungen",
+      "why_it_may_bother_some_players": "Der endgültige Wert großer Wiesen und Flusssysteme ist während der Partie nicht immer intuitiv zu vergleichen, sodass die tatsächliche Führung schwer erkennbar sein kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezielte Eingriffe in umkämpfte Gebiete",
+      "why_it_may_bother_some_players": "Späte Platzierungen können entscheiden, welcher von zwei Konkurrenten eine wichtige Mehrheit erhält, selbst wenn der platzierende Spieler davon nur begrenzt profitiert.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einem zufälligen Angebot räumlich effiziente und taktisch flexible Züge entwickeln",
+      "eine gemeinsame Spielfläche mögen, auf der fast jede Platzierung die Optionen anderer verändert",
+      "indirekte Konfrontation durch Mehrheiten, Verbindungen und Blockaden schätzen",
+      "knappe Figurenressourcen zwischen sicheren Kurzzeitpunkten und riskanten Langzeitprojekten abwägen möchten",
+      "zugängliche Regeln mit wachsender taktischer Tiefe bevorzugen",
+      "sichtbare Landschaftsentwicklung und befriedigende räumliche Abschlüsse mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "einen langfristigen Plan ohne zufällige Einschränkungen zuverlässig ausführen möchten",
+      "es frustrierend finden, wenn andere sich in eigene Projekte einklinken oder deren Abschluss erschweren",
+      "verdeckte Punktpotenziale und schwer einschätzbare Endwertungen vermeiden möchten",
+      "bei Legespielen jede mögliche Position vollständig analysieren müssen und dadurch zu langen Zügen neigen",
+      "starke Rollenverkörperung oder eine fortlaufende Geschichte erwarten",
+      "direkte Verhandlungen, ausgeprägte Kommunikation oder spektakuläre Konflikte als Kern des Spiels suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "spatial",
+      "opportunistic",
+      "reactive",
+      "high_agency",
+      "controlled",
+      "methodical",
+      "competitive",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying",
+      "spatial_majority_game",
+      "shared_map_competition",
+      "opportunistic_area_building",
+      "indirect_conflict_game"
+    ],
+    "primary_experience_family": "Taktisches Legespiel mit gemeinsamer Landschaft und Mehrheiten",
+    "secondary_experience_families": [
+      "Räumliches Optimierungsspiel",
+      "Indirektes Konfliktspiel",
+      "Opportunistisches Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Carcassonne: Jäger und Sammler ist ein taktisches Legespiel, in dem alle gemeinsam eine Landschaft aus Wäldern, Flüssen und Wiesen bauen. Das gezogene Plättchen wird so platziert, dass eigene Gebiete wachsen oder abgeschlossen, Figuren effizient eingesetzt und gegnerische Mehrheiten angegriffen oder blockiert werden. Die Interaktion ist hoch, aber überwiegend indirekt: Verbindungen, räumlicher Druck und Konkurrenz um wertvolle Endwertungsgebiete ersetzen offene Angriffe. Zufällige Plättchen sorgen für Unsicherheit und verlangen Anpassung, während die vielen Platzierungsoptionen ein deutliches Gefühl von Kontrolle erhalten. Die Atmosphäre ist konzentriert, opportunistisch und moderat konfrontativ; Kommunikation spielt kaum eine Rolle. Besonders passend ist es für Spieler, die räumliche Taktik, knappe Figurenökonomie und eine gemeinsame, ständig relevante Spielfläche mögen, ohne eine starke Erzählung oder Verhandlungen zu benötigen.",
+    "preference_match_signals": [
+      "mag räumliche Legespiele",
+      "mag taktische Anpassung",
+      "mag indirekte Spielerinteraktion",
+      "mag Mehrheitskonkurrenz",
+      "mag knappe Ressourcenverwaltung",
+      "mag gemeinsame Spielflächen",
+      "mag zugängliche Systeme mit taktischer Tiefe"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen zufälligen Plättchenzug",
+      "mag kein räumliches Blockieren",
+      "möchte langfristige Pläne zuverlässig ausführen",
+      "erwartet starke narrative Immersion",
+      "mag keine schwer einschätzbaren Endwertungen",
+      "möchte intensive Kommunikation oder Verhandlung"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "spatial",
+      "majority_competition",
+      "shared_map",
+      "blocking",
+      "tactical",
+      "opportunistic",
+      "meeple_management",
+      "indirect_conflict",
+      "random_draw",
+      "area_connection",
+      "endgame_scoring"
+    ],
+    "embedding_text": "Carcassonne: Jäger und Sammler ist ein taktisches Landschaftslegespiel mit gemeinsamer Karte. In jedem Zug wird ein zufällig gezogenes Plättchen passend an Wälder, Flüsse und Wiesen angelegt; anschließend kann eine begrenzte Figur eingesetzt werden, um abgeschlossene Gebiete oder langfristige Mehrheiten zu werten. Die zentralen Entscheidungen betreffen räumliche Platzierung, Figurenökonomie, Abschlusszeitpunkt und die Frage, ob ein Plättchen den eigenen Ertrag steigern oder gegnerische Projekte stören soll. Interaktion entsteht durch das Verbinden zuvor getrennter Gebiete, Mehrheitskämpfe, Blockieren und Konkurrenz um wertvolle Wiesen und Flusssysteme. Sie ist deutlich, aber selten als direkter Angriff inszeniert. Der zufällige Plättchenzug erzeugt Unsicherheit und zwingt zur Improvisation; offene Informationen und mehrere Einsatzmöglichkeiten bewahren dennoch hohe Handlungsfreiheit. Langfristige Planung ist bei Wiesen und Figurenbindung relevant, doch taktische Anpassung dominiert. Die Atmosphäre ist konzentriert, methodisch und opportunistisch, mit moderater Spannung und wenig notwendiger Kommunikation. Das Steinzeitthema unterstützt die Wertungslogik durch Tiere, Fische und natürliche Landschaften, bleibt aber hinter dem abstrakten räumlichen Wettbewerb zurück. Befriedigung entsteht durch elegante Anschlüsse und rechtzeitige Abschlüsse, Frust durch festliegende Figuren, unpassende Plättchen oder verlorene Mehrheiten. Das Spiel passt zu Vorlieben für räumliche Taktik, gemeinsame Spielflächen und indirekten Konflikt; weniger zu Spielern, die deterministische Planung, starke Erzählung oder konfliktfreie Aufbauarbeit suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Einzelne Wertungsdetails und Bonusplättchen unterscheiden sich zwischen der ursprünglichen Ausgabe und späteren Neuauflagen; das Profil beschreibt die editionsübergreifend prägenden Kernelemente.",
+      "Die wahrgenommene Konfrontation hängt stark davon ab, wie gezielt die Gruppe Mehrheiten angreift und Projekte blockiert."
+    ]
+  }
+}

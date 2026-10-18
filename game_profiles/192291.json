@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sushi Go Party!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle wählen gleichzeitig eine Karte aus ihrer Hand und reichen den Rest weiter, um punkteträchtige Sushi-Kombinationen zu sammeln. Der Reiz liegt darin, den eigenen Plan mit den sichtbaren Auslagen und den Kartenströmen am Tisch abzugleichen: Was kommt vermutlich zurück, und was sollte man den anderen besser wegnehmen? Das Ergebnis ist ein flottes, zugängliches Drafting-Spiel mit leichter Konkurrenz, kleinen Ärgernissen und häufigen Richtungswechseln.",
+    "core_hook": "Ein variabel zusammengestelltes Menü verändert von Partie zu Partie, welche Kartenkombinationen wertvoll sind und worauf man beim Weiterreichen achten muss.",
+    "player_mindset": "Welche Karte bringt mir jetzt Punkte, welche Kombination kann ich noch vollenden, und welche wertvolle Karte darf ich nicht an die Konkurrenz weiterreichen?",
+    "one_paragraph_summary": "Sushi Go Party! verdichtet Kartendrafting auf simultane, schnell verständliche Entscheidungen. Man baut eine offene Auslage aus Sets, Mehrheiten, Paaren und Karten mit unterschiedlichen Wertungsbedingungen auf, während die Hände ständig weiterwandern. Dadurch kennt man einen Teil des kommenden Angebots, muss aber zugleich beobachten, welche Ziele die anderen verfolgen. Die Interaktion ist überwiegend indirekt: Karten werden nicht zerstört, doch jede eigene Wahl verändert das Angebot für die Nachbarn. Das variable Menü sorgt für unterschiedliche Wertungslogiken, ohne den leichten, verspielten Grundcharakter zu verändern."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt gleichzeitig jeweils eine Karte aus der aktuellen Hand, deckt sie auf und gibt die übrigen Karten weiter. Über mehrere Drafting-Runden sammelt man Karten, die durch Sets, Mehrheiten, fortlaufende Werte, Kombinationen oder besondere Timing-Regeln Punkte bringen. Dabei wägt man unmittelbaren Ertrag gegen die Chance ab, eine Kombination später zu vervollständigen, und berücksichtigt, welche Karten die Mitspieler sichtbar sammeln.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Kompaktes Kartendrafting",
+        "explanation": "Jede Wahl ist leicht auszuführen, verändert aber zugleich die eigene Auslage und das Angebot, das an den nächsten Spieler weitergegeben wird."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "An wechselnde Kartenströme anpassen",
+        "explanation": "Geplante Sets können versiegen, während unerwartete Chancen auftauchen; erfolgreiches Spiel verlangt regelmäßiges Umpriorisieren."
+      },
+      {
+        "type": "information_management",
+        "label": "Offene Auslagen lesen",
+        "explanation": "Die bereits gespielten Karten zeigen, welche Wertungen die anderen verfolgen und welche Karten künftig besonders umkämpft sein dürften."
+      },
+      {
+        "type": "optimization",
+        "label": "Einfache Regeln, kombinatorische Wertung",
+        "explanation": "Der Kern besteht darin, aus wenigen verbleibenden Wahlen möglichst effiziente Kombinationen zu formen, ohne sich zu früh auf unerreichbare Sets festzulegen."
+      },
+      {
+        "type": "timing",
+        "label": "Nehmen oder weiterreichen",
+        "explanation": "Eine Karte kann später erneut auftauchen, doch das Risiko wächst, dass ein Mitspieler sie vorher nimmt oder der Kartenstrom anders verläuft als erwartet."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Menü wird aus unterschiedlichen Kartensorten zusammengestellt, sodass sich Wertungslogik und taktische Schwerpunkte gezielt variieren lassen.",
+      "Alle wählen gleichzeitig, wodurch auch bei vielen Beteiligten kaum formale Wartezeit entsteht.",
+      "Die offenen Auslagen machen gegnerische Absichten gut lesbar, obwohl die aktuell gehaltenen Hände verborgen bleiben.",
+      "Interaktion entsteht hauptsächlich durch konkurrierende Kartenwahl und das bewusste Weiterreichen oder Vorenthalten nützlicher Karten.",
+      "Die niedliche Präsentation steht einem klaren Optimierungs- und Beobachtungskern gegenüber, ohne das Spiel konfrontativ wirken zu lassen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 3,
+    "planning": 4,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 4,
+    "emotional_intensity": 4,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede genommene Karte fehlt anderen, und sichtbare Auslagen verraten konkurrierende Ziele. Die Wirkung ist deutlich, bleibt aber meist indirekt und auf Drafting-Konkurrenz beschränkt.",
+    "tension": "Spannung entsteht vor allem bei fast vollständigen Sets, knappen Mehrheiten und der Frage, ob eine weitergereichte Karte noch einmal zurückkommt. Sie bleibt eher leicht als nervenaufreibend.",
+    "confrontation": "Man kann begehrte Karten gezielt wegnehmen oder Mehrheiten angreifen, greift aber normalerweise keine bereits gesammelten Karten direkt an.",
+    "planning_vs_reacting": "Ein grober Plan für bestimmte Wertungen ist hilfreich, doch die wechselnden Hände und sichtbaren Entscheidungen der anderen belohnen kurzfristige Anpassung stärker als langfristige Festlegung.",
+    "uncertainty_and_luck": "Die anfängliche Kartenverteilung und verborgene Hände erzeugen Zufall und unvollständige Information. Da Hände weitergereicht werden und Auslagen offenliegen, kann man Wahrscheinlichkeiten zunehmend einschätzen und schlechte Angebote teilweise durch flexible Wahl abfedern.",
+    "communication": "Verbale Abstimmung ist mechanisch nicht nötig. Kommentare, Neckereien und Reaktionen auf weggegriffene Karten beleben den Tisch, bestimmen aber selten die strategische Substanz.",
+    "downtime_and_parallel_play": "Alle wählen gleichzeitig und können unmittelbar nach dem Aufdecken die nächste Hand prüfen. Nur zögerliche Entscheidungen oder das Abwickeln besonderer Karten unterbrechen den ansonsten sehr flüssigen Rhythmus.",
+    "humor": "Die verspielte Sushi-Thematik und kleine Momente der Schadenfreude erzeugen leichte Komik. Der Humor ist unterstützend, nicht der eigentliche Spielmotor.",
+    "emotional_intensity": "Knapp verpasste Sets, überraschend zurückkehrende Karten und Mehrheitswertungen erzeugen kurze Spitzen aus Freude oder Frust, ohne eine dauerhaft intensive Atmosphäre aufzubauen.",
+    "theme": "Die Kartensorten sind anschaulich als Sushi-Menü inszeniert, und das Zusammenstellen von Kombinationen passt zur Präsentation. Viele Wertungsregeln bleiben jedoch abstrakte Set- und Mehrheitslogik.",
+    "player_agency": "Innerhalb jeder Hand bestehen klare Wahlmöglichkeiten, und gutes Beobachten verbessert die Ergebnisse merklich. Die Qualität der verfügbaren Karten setzt jedoch Grenzen, die man nicht vollständig kontrollieren kann.",
+    "mistakes_and_recovery": "Überinvestitionen in unvollständige Sets oder das Ignorieren gegnerischer Mehrheiten kosten Punkte, ruinieren aber selten die gesamte Partie. Neue Runden und wechselnde Wertungsmöglichkeiten erlauben häufig eine Neuorientierung."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "drafting_competition",
+      "resource_competition",
+      "majority_competition",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um Karten aus gemeinsam zirkulierenden Händen. Weil alle Auslagen offen sind, kann man erkennen, wer bestimmte Sets oder Mehrheiten benötigt, und zwischen Eigennutzen und defensivem Wegnehmen abwägen. Die Sitzposition und Weitergaberichtung beeinflussen, wen man besonders direkt mit Karten versorgt. Trotz dieser Verflechtung bleibt die eigene Auslage unangetastet, weshalb sich die Konkurrenz eher neckisch als aggressiv anfühlt.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "hand_management",
+      "probability_assessment",
+      "prioritization",
+      "opportunism"
+    ],
+    "description": "Die Entscheidungen sind lokal und überschaubar: Welche Karte liefert sofort verlässliche Punkte, welche eröffnet eine stärkere Kombination, und welche könnte später noch einmal verfügbar sein? Das aktuelle Menü bestimmt, ob Mehrheiten, Setgrößen, Reihenfolgen oder Synergien im Vordergrund stehen.",
+    "interesting_dilemmas": "Häufig steht eine sichere, mäßige Wertung gegen eine riskantere Kombination mit höherem Ertrag. Ebenso muss man entscheiden, ob man die beste Karte für sich nimmt, eine Schlüsselkarte eines Gegners blockiert oder darauf vertraut, dass eine benötigte Karte im Umlauf bleibt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein schlecht eingeschätzter Kartenstrom kann ein Set wertlos oder eine Mehrheit teuer machen. Da Entscheidungen auf viele kleine Picks verteilt sind und neue Runden frische Ausgangslagen schaffen, bleiben einzelne Fehler meist begrenzt.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_setup",
+      "player_order"
+    ],
+    "description": "Man kennt die eigene aktuelle Hand und alle offenen Auslagen, aber nicht die übrigen Hände oder die simultanen Entscheidungen der anderen. Bereits gesehene Hände liefern Gedächtnis- und Wahrscheinlichkeitsinformationen, während das variable Menü die Bedeutung einzelner Karten verändert.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein verspieltes Sushi-Buffet, bei dem verschiedene Speisen zu punkteträchtigen Menüs zusammengestellt werden.",
+    "integration_level": "supported",
+    "description": "Das Sammeln passender Sushi-Sorten und Desserts vermittelt das Gefühl, ein Menü zusammenzustellen, und die individuellen Wertungsweisen geben den Speisen etwas Charakter. Der eigentliche Entscheidungsraum bleibt jedoch überwiegend abstraktes Drafting, Set-Sammeln und Mehrheitswertung.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "playful",
+      "competitive",
+      "tactical",
+      "focused",
+      "opportunistic",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es kaum: Alle wählen gleichzeitig, decken gemeinsam auf und prüfen sofort die nächste Hand. Beim Aufdecken beobachtet man, welche Sets wachsen, wer eine Mehrheit bedroht und ob eine erhoffte Karte verschwunden ist.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "delight"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "surprise",
+      "schadenfreude",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Das Spiel erzeugt vor allem kleine, häufige Belohnungsmomente, wenn Kombinationen aufgehen oder eine benötigte Karte zurückkehrt. Knapp verpasste Sets und weggegriffene Karten sorgen für milden Frust, während das gemeinsame Aufdecken kurze Überraschungs- und Schadenfreudemomente schafft."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Die niedlichen Speisen und das gleichzeitige Enthüllen fördern eine lockere Stimmung. Komik entsteht meist durch Kommentare, identische Entscheidungen oder das sichtbare Scheitern einer erhofften Kombination und hängt daher teilweise von der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "majority_fighting",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch das Wegnehmen knapper Karten, das Rennen um Sets und das Überbieten bei Mehrheiten. Defensive Picks können sinnvoll sein, doch sie kosten stets die Gelegenheit, die eigene Auslage zu verbessern. Bereits gesammelte Karten sind normalerweise sicher.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Rhythmus aus wählen, gleichzeitig aufdecken und weiterreichen ist schnell und leicht erfassbar. Mit kleiner werdenden Händen werden Entscheidungen oft eindeutiger; besondere Karten können den Ablauf punktuell erweitern, ohne die Grundstruktur aufzulösen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Da alle gleichzeitig entscheiden, ist die Wartezeit sehr gering. Verzögerungen entstehen hauptsächlich, wenn einzelne Spieler mehrere Wertungsoptionen gründlich vergleichen oder eine besondere Kartenaktion abwickeln.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Ablauf ist schnell verstanden, doch gutes Spiel verlangt Erfahrung mit Kartenhäufigkeiten, Menüsynergien, Sitzposition und dem Lesen zirkulierender Hände. Die strategische Tiefe bleibt bewusst kompakt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn einer Runde sondiert man die Kartenverteilung, erkennt mögliche Kombinationen und beobachtet, welche Ziele die anderen eröffnen.",
+    "midgame": "Sets und Mehrheiten werden sichtbar, wodurch Konkurrenz und defensive Picks zunehmen. Gleichzeitig zeigt sich, ob ein früher Plan realistisch bleibt oder aufgegeben werden sollte.",
+    "endgame": "Die letzten Karten bieten weniger Freiheit, können aber über vollständige Sets und knappe Wertungen entscheiden. Rundenübergreifende Dessertwertungen können zusätzliche Spannung bis zur Schlussabrechnung tragen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die austauschbaren Kartensorten verändern, welche Sets, Mehrheiten, Synergien und Risiken relevant sind. Dadurch lassen sich zugängliche, konfrontativere oder anspruchsvollere Menüs zusammenstellen. Innerhalb eines festen Menüs bleibt der Ablauf konstant, doch Kartenverteilung und Entscheidungen der Mitspieler erzeugen weiterhin taktische Unterschiede."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleich attraktive Kartenangebote",
+      "why_it_may_bother_some_players": "Die anfängliche Verteilung und der Kartenstrom können dazu führen, dass manche Spieler früh bessere Kombinationsmöglichkeiten erhalten als andere, obwohl flexible Entscheidungen den Effekt begrenzen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Teilweise unbekannter Kartenstrom",
+      "why_it_may_bother_some_players": "Wer vollständige Berechenbarkeit bevorzugt, kann es frustrierend finden, dass benötigte Karten in unbekannten Händen liegen oder durch simultane Picks unerwartet verschwinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Stets gleicher Drafting-Rhythmus",
+      "why_it_may_bother_some_players": "Trotz wechselnder Menüs besteht fast jede Aktion aus Karte wählen, aufdecken und Hand weitergeben; Spieler mit Wunsch nach stark wechselnden Aktionsformen können dies als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Merken bereits gesehener Hände",
+      "why_it_may_bother_some_players": "Wer besonders kompetitiv spielen möchte, profitiert davon, Kartenhäufigkeiten und zuvor weitergereichte Hände im Kopf zu behalten, was den ansonsten lockeren Charakter analytischer machen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Menüabhängige Ausgewogenheit und Komplexität",
+      "why_it_may_bother_some_players": "Nicht jede frei zusammengestellte Kartenauswahl erzeugt ein gleich interessantes oder gleich zugängliches Zusammenspiel; unpassende Kombinationen können einzelne Wertungen dominieren oder unnötig komplizieren.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, simultane Entscheidungen und sehr wenig Wartezeit mögen",
+      "gerne Kartenströme lesen und ihre Pläne taktisch anpassen",
+      "Set-Sammeln und kompakte Optimierungsaufgaben reizvoll finden",
+      "indirekte Konkurrenz bevorzugen, bei der die eigene Auslage nicht zerstört wird",
+      "ein zugängliches Drafting-Spiel mit variabel kombinierbaren Wertungsregeln suchen",
+      "Freude an kleinen Risikoabwägungen zwischen sicheren Punkten und unvollständigen Kombinationen haben"
+    ],
+    "less_suitable_for_players_who": [
+      "eine tiefgreifende langfristige Strategie mit weitreichender Vorausplanung suchen",
+      "Zufall bei Kartenverteilung und unbekannten Händen möglichst vermeiden möchten",
+      "starke thematische Immersion oder emergente Geschichten erwarten",
+      "direkte Angriffe, Verhandlungen oder intensive soziale Interaktion als Kernreiz benötigen",
+      "den wiederholten Ablauf aus Wählen, Aufdecken und Weiterreichen schnell monoton finden",
+      "bei Kartenspielen vollständige Kontrolle über das eigene Angebot wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "opportunistic",
+      "controlled",
+      "playful",
+      "high_agency",
+      "highly_variable",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "simultaneous_card_drafting",
+      "tactical_set_collection",
+      "indirect_competition",
+      "light_optimization_game",
+      "variable_menu_drafting"
+    ],
+    "primary_experience_family": "Simultanes Kartendrafting mit Set-Sammeln",
+    "secondary_experience_families": [
+      "Taktisches Optimierungsspiel",
+      "Indirektes Konkurrenzspiel",
+      "Leichtes Familienspiel mit variabler Wertung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Sushi Go Party! ist ein simultanes Kartendrafting-Spiel, in dem alle eine Karte wählen, den Rest der Hand weiterreichen und aus offenen Auslagen punkteträchtige Sets, Mehrheiten und Kombinationen bilden. Der Kernreiz liegt im Abwägen zwischen sicheren Punkten, riskanten Set-Plänen und dem Wegnehmen begehrter Karten. Interaktion entsteht indirekt durch gemeinsam zirkulierende Hände und gut sichtbare gegnerische Ziele; direkte Angriffe fehlen weitgehend. Das Spiel fühlt sich flott, verspielt und taktisch an, mit sehr wenig Wartezeit. Kartenverteilung und verborgene Hände schaffen moderate Unsicherheit, während Beobachtung und flexible Entscheidungen viel Kontrolle erhalten. Das variable Menü verändert Wertungslogiken und erhöht die Abwechslung. Es passt besonders zu Spielern, die zugängliche Optimierung, simultanes Spielen und leichte Konkurrenz mögen, aber weniger zu Gruppen, die tiefe Langzeitplanung, starke Immersion oder intensive Verhandlung suchen.",
+    "preference_match_signals": [
+      "mag simultanes Kartendrafting",
+      "mag taktische Anpassung",
+      "mag Set-Sammeln und kompakte Optimierung",
+      "mag indirekte Spielerinteraktion",
+      "möchte wenig Downtime",
+      "mag variable Wertungsbedingungen",
+      "bevorzugt leichte statt aggressive Konkurrenz"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen Zufall bei Kartenangeboten",
+      "sucht tiefe langfristige Planung",
+      "möchte starke thematische Immersion",
+      "sucht direkte Konfrontation oder Verhandlung",
+      "mag keine wiederholten Drafting-Abläufe",
+      "möchte vollständige Information"
+    ],
+    "comparison_keywords": [
+      "card_drafting",
+      "simultaneous",
+      "set_collection",
+      "indirect_competition",
+      "tactical",
+      "low_downtime",
+      "open_tableau",
+      "variable_setup",
+      "hand_management",
+      "light_optimization",
+      "majority_competition",
+      "family_weight"
+    ],
+    "embedding_text": "Sushi Go Party! bietet simultanes Kartendrafting mit offenen Auslagen und variabel zusammengestellten Wertungsmodulen. Alle wählen eine Karte aus ihrer aktuellen Hand, decken gleichzeitig auf und reichen den Rest weiter. Ziel ist es, Sets, Paare, Mehrheiten, Reihen und andere Kombinationen effizient zu vervollständigen. Die zentralen Entscheidungen betreffen sichere Punkte gegen riskante Set-Pläne, das Timing begehrter Karten und die Frage, ob man den eigenen Ertrag maximiert oder eine Schlüsselkarte der Konkurrenz wegnimmt. Interaktion ist deutlich, aber überwiegend indirekt: Jede Wahl verändert den Kartenstrom, während bereits gesammelte Karten normalerweise unangetastet bleiben. Offene Auslagen machen gegnerische Ziele lesbar; verborgene Hände, simultane Entscheidungen und zufällige Verteilung erzeugen moderate Unsicherheit. Planung ist kurzfristig, taktische Anpassung wichtiger als langfristige Strategie. Der Ablauf wirkt schnell, verspielt und fokussiert, da alle parallel entscheiden und kaum Downtime entsteht. Kommunikation ist optional und besteht meist aus Kommentaren, Neckereien und Reaktionen auf überraschende Picks. Das Sushi-Thema unterstützt die Set-Sammel-Logik, bleibt aber leichter Rahmen statt tiefer Simulation. Typische Emotionen sind Zufriedenheit über gelungene Kombinationen, Vorfreude auf zurückkehrende Karten, milder Frust über verpasste Sets und gelegentliche Schadenfreude. Reibungspunkte sind ungleich attraktive Kartenangebote, ein potenziell repetitiver Drafting-Rhythmus und der Vorteil guten Kartengedächtnisses. Besonders passend ist das Spiel für Fans zugänglicher Optimierung, variabler Wertungen, indirekter Konkurrenz und simultaner Abläufe."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Intensität von Interaktion, Gedächtnisanforderung und Zufall variiert merklich mit dem gewählten Menü und der Sitzkonstellation."
+    ]
+  }
+}

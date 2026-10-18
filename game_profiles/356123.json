@@ -1,0 +1,331 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Turing Machine - Der Lochkartencomputer",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man versucht, einen geheimen dreistelligen Zahlencode zu bestimmen, indem man eigene Vermutungen mit mehreren analogen Prüfern testet. Jeder Prüfer beantwortet genau eine logische Teilfrage, sodass man aus wenigen Ja-Nein-Auskünften möglichst viele Schlüsse ziehen muss. Das Spiel fühlt sich wie ein konzentriertes, elegantes Logikrätsel mit Wettrenncharakter an.",
+    "core_hook": "Übereinandergelegte Lochkarten bilden einen rein analogen Computer, der komplexe Codevermutungen zuverlässig mit Ja oder Nein beantwortet.",
+    "player_mindset": "Welche Vermutung trennt die noch möglichen Codes am effizientesten, und was kann ich aus den Antworten aller Prüfer gemeinsam ableiten?",
+    "one_paragraph_summary": "Turing Machine ist ein kompetitives Deduktionsspiel, dessen Kern weniger im Erraten als im Entwerfen informativer Tests liegt. Man kombiniert drei Ziffern zu einer Vermutung, befragt ausgewählte Prüfer und trägt deren binäre Antworten in die eigene Logik ein. Die Mitspieler verändern das Rätsel kaum, erzeugen aber Zeit- und Effizienzdruck, weil alle denselben Code suchen und gleichzeitig lösen können. Zufall spielt innerhalb eines Rätsels praktisch keine Rolle; Erfolg hängt vor allem von sauberer Schlussfolgerung, Notation und der Fähigkeit ab, mehrere Bedingungen miteinander zu verschränken."
+  },
+  "core_experience": {
+    "what_you_do": "Alle arbeiten am selben vorgegebenen Zahlencode. In jeder Runde stellt man aus drei farblich unterschiedenen Ziffern eine Vermutung zusammen, wählt mehrere Prüfer aus und erhält von jedem eine Ja-Nein-Antwort zu einer unbekannten Bedingung, etwa einem Vergleich, einer Häufigkeit oder einer Beziehung zwischen Ziffern. Aus diesen Antworten grenzt man mögliche Codes ein und entscheidet, wann die Beweislage für einen Lösungsversuch ausreicht.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Mehrstufige logische Deduktion",
+        "explanation": "Einzelne Antworten sind oft wenig aussagekräftig; der Reiz entsteht daraus, Bedingungen zu kombinieren und dadurch ganze Gruppen möglicher Codes auszuschließen."
+      },
+      {
+        "type": "information_management",
+        "label": "Informationsreiche Tests entwerfen",
+        "explanation": "Eine gute Vermutung soll nicht nur plausibel sein, sondern bei mehreren Prüfern zugleich möglichst trennscharfe Erkenntnisse liefern."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Analoger Logikcomputer",
+        "explanation": "Das Lochkartensystem prüft Vermutungen ohne App und macht den abstrakten Auswertungsprozess physisch nachvollziehbar."
+      },
+      {
+        "type": "racing",
+        "label": "Deduktion unter Konkurrenzdruck",
+        "explanation": "Da andere parallel am selben Problem arbeiten, muss man zwischen zusätzlicher Absicherung und einem frühen Lösungsversuch abwägen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Prüfer verraten nicht direkt, welche Regel gilt, sondern nur, ob die aktuelle Vermutung eine unbekannte Bedingung erfüllt.",
+      "Eine einzige dreistellige Vermutung kann bewusst so konstruiert werden, dass sie bei mehreren Prüfern unterschiedliche Hypothesen gleichzeitig testet.",
+      "Das Lochkartensystem führt logische Prüfungen rein mechanisch aus und vermittelt dadurch überzeugend das Gefühl eines einfachen analogen Rechners.",
+      "Die Spieler lösen weitgehend unabhängig dasselbe Rätsel; Interaktion entsteht hauptsächlich durch Tempo, Lösungsankündigungen und den Vergleich der Deduktionseffizienz.",
+      "Die Rätsel reichen von direkt lesbaren Einzelbedingungen bis zu Konstellationen, bei denen erst das Zusammenspiel mehrerer Prüfer den Code eindeutig macht."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 6,
+    "confrontation": 1,
+    "planning": 7,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 1,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Mitspieler blockieren weder Prüfer noch verändern sie die verfügbaren Informationen. Sie beeinflussen vor allem das Timing: Wer vermutet, dass jemand kurz vor der Lösung steht, könnte früher selbst einen Code nennen.",
+    "tension": "Spannung entsteht aus dem Wettlauf, der begrenzten Zahl von Prüfungen und der Frage, ob die eigene Schlusskette bereits belastbar genug für einen Lösungsversuch ist.",
+    "confrontation": "Es gibt keine Angriffe, Sabotage oder Ressourcenverdrängung. Konkurrenz zeigt sich fast ausschließlich darin, schneller oder mit weniger Tests korrekt zu deduzieren.",
+    "planning_vs_reacting": "Man plant Testvermutungen gezielt voraus, muss die nächsten Schritte aber an unerwartete Prüfergebnisse anpassen. Gute Planung bedeutet vor allem, mehrere mögliche Antwortverläufe vorab zu bedenken.",
+    "uncertainty_and_luck": "Ungewiss sind der Code und die genaue Bedeutung der Prüfer, nicht das Ergebnis eines Zufallsexperiments. Sobald ein Rätsel feststeht, sind alle Antworten deterministisch und logisch erschließbar.",
+    "communication": "Während der Lösung ist kaum Austausch nötig und das Teilen eigener Erkenntnisse wäre meist nachteilig. Gespräche entstehen eher nach dem Rätsel beim Vergleich der Lösungswege.",
+    "downtime_and_parallel_play": "Alle denken, notieren und wählen ihre Tests weitgehend gleichzeitig. Kurze Engpässe können entstehen, wenn mehrere Personen dieselben physischen Prüfkarten benötigen, prägen das Erlebnis aber normalerweise nicht.",
+    "humor": "Das System zielt auf konzentrierte Deduktion statt Komik. Lachen entsteht höchstens aus eigenen Denkfehlern oder dem gemeinsamen Staunen über eine übersehene Schlussfolgerung.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem geistigen Druck, Aha-Momente und Befriedigung über elegante Schlüsse. Ein falscher Lösungsversuch oder ein spät entdeckter Notationsfehler kann deutlich frustrieren.",
+    "theme": "Die Darstellung als Codeknacken mit analogem Computer passt eng zum Prüfvorgang und wird durch die Lochkarten physisch getragen. Darüber hinaus gibt es kaum Rollenidentifikation oder erzählerische Entwicklung.",
+    "player_agency": "Testwahl, Schlussfolgerungen und Zeitpunkt des Lösungsversuchs liegen fast vollständig bei den Spielern. Das Ergebnis wird kaum durch Zufall verwischt.",
+    "mistakes_and_recovery": "Ein falsch notiertes Ergebnis oder eine unzulässige Schlussfolgerung kann die gesamte weitere Deduktion in die falsche Richtung lenken. Wer lediglich einen ineffizienten Test wählt, verliert eher Tempo als jede Chance."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "racing",
+      "indirect_competition"
+    ],
+    "description": "Alle bearbeiten dasselbe Problem parallel, aber auf eigenen Notizblättern und ohne die Erkenntnisse der anderen zu kennen. Die Konkurrenz setzt einen zeitlichen Maßstab und kann den Zeitpunkt des Lösungsversuchs beeinflussen; inhaltlich greift man jedoch kaum in fremde Entscheidungen ein.",
+    "multiplayer_solitaire_tendency": "very_high",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "prioritization",
+      "timing",
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management"
+    ],
+    "description": "Die wichtigste Entscheidung ist, welche dreistellige Vermutung bei welchen Prüfern den größten Erkenntnisgewinn verspricht. Dazu muss man mögliche Bedingungen auseinanderhalten, bereits ausgeschlossene Codes berücksichtigen und entscheiden, ob ein weiterer Test mehr wert ist als ein sofortiger Lösungsversuch.",
+    "interesting_dilemmas": "Soll man eine naheliegende Codehypothese direkt prüfen, eine künstlich wirkende Vermutung bauen, die mehrere Prüfer maximal trennt, oder bereits lösen und das Risiko einer übersehenen Alternative eingehen? Besonders reizvoll ist die Suche nach einem Test, dessen verschiedene Ja-Nein-Kombinationen in jedem Fall nützliche Information liefern.",
+    "mistake_impact": "high",
+    "mistake_description": "Logische oder dokumentarische Fehler können sich unbemerkt fortpflanzen und zu einer falschen Lösung führen. Ineffiziente Tests sind weniger fatal, kosten im Rennen aber wertvolle Runden oder verschlechtern die Effizienzwertung.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "variable_setup"
+    ],
+    "description": "Der geheime Code und die konkreten Kriterien der Prüfer müssen aus deterministischen Antworten erschlossen werden. Die Unsicherheit nimmt mit jedem gut gewählten Test kontrolliert ab; sie beruht nicht auf Würfel- oder Kartenglück.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Entschlüsselung eines Zahlencodes mithilfe eines analogen Lochkartencomputers",
+    "integration_level": "supported",
+    "description": "Das physische Prüfsystem bildet glaubwürdig einen einfachen Computer nach: Eingaben werden über Lochkarten codiert und von spezialisierten Prüfern binär bewertet. Diese Verbindung trägt die Kernhandlung, bleibt aber eine abstrakte Darstellung mathematischer Logik ohne weitergehende Welt oder Geschichte.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "competitive",
+      "contemplative",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klassische fremde Züge: Alle analysieren gleichzeitig ihre Notizen, konstruieren die nächste Vermutung und beobachten allenfalls, ob jemand bereits zur Lösung ansetzt. Die Aufmerksamkeit liegt überwiegend auf dem eigenen Schlussprozess.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "confidence",
+      "uncertainty",
+      "regret",
+      "frustration",
+      "relief"
+    ],
+    "description": "Typisch ist ein Wechsel aus konzentrierter Unsicherheit und klaren Aha-Momenten. Elegante Tests und zwingende Schlussketten vermitteln starke intellektuelle Befriedigung; überhastete Lösungen oder spät bemerkte Denkfehler erzeugen dagegen Regret und Frustration."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [],
+    "description": "Humor ist weder systemisch noch thematisch vorgesehen und hängt fast vollständig von beiläufigen Reaktionen der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt ist ein friedlicher Wettlauf um dieselbe Lösung. Niemand kann fremde Informationen zerstören, Tests verhindern oder den Denkprozess direkt stören.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kompakten Zyklen aus Vermutung bilden, Prüfer auswählen, Antworten auswerten und Schlussfolgerungen notieren. Weil alle gleichzeitig arbeiten, bleibt der Ablauf zügig, während die individuelle Denkzeit stark vom Rätsel und vom eigenen Deduktionsstil abhängt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, da Analyse und Planung parallel stattfinden. Gelegentlich wartet man kurz auf eine gemeinsam benötigte Prüfkarte oder darauf, dass alle ihre Auswertung abgeschlossen haben.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Grundablauf ist schnell verständlich; die eigentliche Meisterschaft liegt darin, informationsreiche Vermutungen zu konstruieren, Prüfer logisch miteinander zu verknüpfen und Ergebnisse fehlerfrei zu dokumentieren.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn versucht man, die möglichen Bedeutungen der Prüfer grob zu trennen und einen ersten Test zu finden, der mehrere Hypothesen gleichzeitig aufspaltet.",
+    "midgame": "Die Antwortkombinationen verdichten sich zu einem Netz von Bedingungen. Nun werden gezielte Tests wichtiger, die verbleibende Alternativen voneinander unterscheiden statt nur einzelne Vermutungen zu bestätigen.",
+    "endgame": "Sobald nur noch wenige Codes plausibel erscheinen, entsteht Druck zwischen zusätzlicher Verifikation und einem frühen Lösungsversuch. Das Ende ist eher ein logischer Durchbruch als ein erzählerischer Höhepunkt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Viele vorgegebene Aufgaben und weitere generierbare Rätsel verändern Code, Prüfer und erforderliche Schlussketten erheblich. Der grundlegende Ablauf bleibt konstant, doch unterschiedliche Kriterien verlangen andere Testdesigns. Ein bereits gelöstes konkretes Rätsel verliert durch die bekannte Lösung deutlich an Reiz."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend unabhängige Parallelrätsel",
+      "why_it_may_bother_some_players": "Wer von einem kompetitiven Spiel direkte Wechselwirkungen, Blockaden oder lebhafte Tischgespräche erwartet, erhält hauptsächlich ein Rennen zwischen getrennten Denkprozessen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Suche nach dem theoretisch besten Test",
+      "why_it_may_bother_some_players": "Die vielen Kombinationen aus Vermutung und Prüferwahl können dazu verleiten, den Informationswert jeder Option lange im Kopf durchzurechnen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fortpflanzung kleiner Logik- und Notationsfehler",
+      "why_it_may_bother_some_players": "Eine falsch übertragene Antwort oder vorschnelle Annahme kann mehrere spätere Schlüsse entwerten, ohne dass die Fehlerquelle sofort sichtbar wird.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Reines Logikrätsel statt breiter Spielhandlung",
+      "why_it_may_bother_some_players": "Das Erlebnis konzentriert sich fast vollständig auf formale Deduktion und bietet kaum soziale, narrative oder kreative Ausweichmöglichkeiten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Prüf- und Auswertungszyklus",
+      "why_it_may_bother_some_players": "Obwohl die Rätsel wechseln, bleibt die Tätigkeit aus Vermuten, Prüfen und Notieren strukturell ähnlich.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Freude an formaler Logik, Ausschlussverfahren und eindeutig lösbaren Rätseln haben",
+      "gerne Tests entwerfen, die mit möglichst wenigen Fragen viel Information erzeugen",
+      "ein kontrolliertes Spiel ohne nennenswerten Zufall bevorzugen",
+      "konzentriertes paralleles Denken mit geringem Gesprächsbedarf mögen",
+      "aus einem Wettlauf zusätzlichen Druck ziehen, ohne direkte Angriffe zu benötigen",
+      "Aha-Momente und elegante Schlussketten wichtiger finden als Geschichte oder Rollenverkörperung"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Einfluss auf fremde Pläne erwarten",
+      "während einer Partie viel verhandeln, erzählen oder gemeinsam lachen möchten",
+      "abstrakte Zahlenlogik und systematisches Notieren anstrengend finden",
+      "kleine Denkfehler nicht über längere Schlussketten hinweg nachverfolgen möchten",
+      "ein atmosphärisches Thema oder emergente Geschichten suchen",
+      "bei offenen Optimierungsfragen leicht lange nach der perfekten Informationsabfrage suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "deduction_focused",
+      "puzzle_like",
+      "analytical",
+      "simultaneous",
+      "low_downtime",
+      "low_interaction",
+      "multiplayer_solitaire",
+      "controlled",
+      "high_agency",
+      "race_like",
+      "methodical",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "competitive_logic_puzzle",
+      "parallel_deduction_race",
+      "information_efficiency_puzzle",
+      "deterministic_code_breaking"
+    ],
+    "primary_experience_family": "Kompetitives Logik- und Deduktionsrätsel",
+    "secondary_experience_families": [
+      "Paralleles Rennspiel",
+      "Informationsoptimierung",
+      "Abstraktes Codeknacken"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Turing Machine ist ein weitgehend paralleles Deduktionsrennen um einen geheimen dreistelligen Code. Spieler bilden Vermutungen und lassen sie von analogen Lochkarten-Prüfern mit Ja oder Nein bewerten. Entscheidend ist nicht bloß, plausible Codes auszuprobieren, sondern Vermutungen zu konstruieren, die bei mehreren Prüfern möglichst viele Hypothesen trennen. Das feste Rätsel ist deterministisch; Zufall beeinflusst die Lösung praktisch nicht, während Logik, Notation und Informationsökonomie den Erfolg bestimmen. Interaktion bleibt gering und besteht vor allem aus dem Druck, vor den anderen zu lösen. Das Spiel wirkt konzentriert, methodisch und abstrakt, bietet starke Aha-Momente und wenig Downtime. Es passt besonders zu Menschen, die formale Logik, hohe Kontrolle und eigenständiges Knobeln mögen, weniger zu Gruppen, die direkte Konflikte, Gespräche oder Geschichten suchen.",
+    "preference_match_signals": [
+      "mag formale Deduktion",
+      "mag deterministische Spiele mit hoher Kontrolle",
+      "mag informationsreiche Entscheidungen",
+      "mag paralleles Spielen mit wenig Downtime",
+      "mag kompetitive Logikrätsel",
+      "mag abstraktes Codeknacken",
+      "mag Aha-Momente durch Schlussfolgerungen"
+    ],
+    "preference_mismatch_signals": [
+      "möchte starke direkte Spielerinteraktion",
+      "mag keine zahlenbasierten Logikrätsel",
+      "möchte viel Kommunikation am Tisch",
+      "sucht emergente Geschichten",
+      "mag kein systematisches Notieren",
+      "möchte Fehler leicht korrigieren können"
+    ],
+    "comparison_keywords": [
+      "deduction",
+      "logic_puzzle",
+      "code_breaking",
+      "parallel_play",
+      "low_interaction",
+      "racing",
+      "deterministic",
+      "high_agency",
+      "information_efficiency",
+      "low_luck",
+      "low_downtime",
+      "analytical",
+      "punch_cards"
+    ],
+    "embedding_text": "Turing Machine ist ein kompetitives, weitgehend solitäres Logikrätsel, bei dem alle denselben geheimen dreistelligen Zahlencode suchen. Spieler legen eine Vermutung aus drei farbigen Ziffern und befragen ausgewählte Prüfer. Ein analoges System aus Lochkarten liefert zu jeder unbekannten Prüferbedingung eine eindeutige Ja-Nein-Antwort. Der zentrale Reiz liegt im Entwurf informationsreicher Tests: Eine Vermutung sollte mehrere mögliche Kriterien gleichzeitig unterscheiden und unabhängig vom Antwortmuster möglichst viele Codes ausschließen. Die Entscheidungen verbinden Deduktion, Informationsmanagement, Priorisierung und Timing. Innerhalb eines Rätsels gibt es praktisch keinen Zufall; Unsicherheit entsteht ausschließlich aus verborgenem Code und unbekannten Bedingungen. Dadurch sind Kontrolle und Eigenverantwortung sehr hoch, zugleich können Notations- oder Logikfehler die gesamte Schlusskette beschädigen. Alle analysieren und notieren parallel, weshalb kaum Downtime entsteht. Die Mitspieler greifen nicht in fremde Pläne ein, erzeugen aber als konkurrierende Löser Zeitdruck und können einen riskanten frühen Lösungsversuch provozieren. Das Spielgefühl ist konzentriert, methodisch, abstrakt und puzzleartig, mit befriedigenden Aha-Momenten statt erzählerischer Dramatik. Das Lochkartenthema unterstützt die Kernmechanik überzeugend, erzeugt jedoch weder Rollenverkörperung noch Geschichten. Unterschiedliche Aufgaben und generierbare Rätsel sorgen für hohe Variabilität, obwohl der Zyklus aus Vermuten, Prüfen und Auswerten konstant bleibt. Besonders passend ist das Spiel für Menschen, die formale Logik, geringe Zufallsabhängigkeit, paralleles Knobeln und Effizienzvergleiche mögen. Weniger passend ist es bei Wunsch nach direkter Interaktion, lebhaftem Austausch, Humor oder thematischer Immersion."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Spannung und Analyseparalyse hängen deutlich von der Schwierigkeit des gewählten Rätsels und der Erfahrung der Gruppe ab.",
+      "Die genaue Härte eines falschen Lösungsversuchs kann je nach verwendetem Spielmodus beziehungsweise Wertungsverfahren unterschiedlich wahrgenommen werden."
+    ]
+  }
+}

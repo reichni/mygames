@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Harmonies",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man wählt Gruppen farbiger Landschaftssteine aus einer gemeinsamen Auslage und baut daraus auf dem eigenen Tableau Wälder, Berge, Felder, Gewässer und Gebäude. Tierkarten belohnen bestimmte räumliche Muster, verlangen aber zugleich passende freie Plätze für Tiermarker. Der Reiz liegt in einem ruhigen, zunehmend engen Legespiel, in dem Landschaftswertung, Tierhabitate und begrenzter Raum miteinander verzahnt werden.",
+    "core_hook": "Dieselben dreidimensionalen Landschaftsstrukturen sollen zugleich Punkte liefern, mehrere Tiermuster erfüllen und genügend geeignete Plätze für weitere Tiere offenhalten.",
+    "player_mindset": "Welche Steingruppe verbessert mehrere Wertungen zugleich, ohne mein Tableau zu früh zu verbauen oder den anderen eine besonders passende Auswahl zu überlassen?",
+    "one_paragraph_summary": "Harmonies ist ein überwiegend persönliches räumliches Optimierungsspiel mit gemeinsamem Drafting. Aus jeweils drei zusammengehörigen Landschaftssteinen formt man ein kompaktes Ökosystem und versucht, die geometrischen Anforderungen eigener Tierkarten in diese Landschaft einzubetten. Die Entscheidungen sind leicht zu erfassen, werden aber durch knappen Platz, Höhenregeln und konkurrierende Wertungsziele zunehmend anspruchsvoll. Interaktion entsteht vor allem durch die gemeinsame Auslage und das Beobachten begehrter Farben; direkte Eingriffe in fremde Tableaus fehlen. Das Spiel wirkt ruhig, konzentriert und befriedigend, kann bei gründlichen Optimierern jedoch zu längeren Denkpausen führen."
+  },
+  "core_experience": {
+    "what_you_do": "Man nimmt eine komplette Dreiergruppe von Landschaftssteinen aus der gemeinsamen Auslage, platziert alle drei einzeln auf dem eigenen Raster und darf anschließend eine Tierkarte wählen oder Tiermarker auf bereits gebaute passende Habitate setzen. Dabei entstehen mehrstöckige Berge und Bäume, Gebäude, Felder und Gewässer, die nach eigenen räumlichen Regeln punkten. Tierkarten verlangen konkrete Anordnungen und Höhen; ihre Marker belegen passende Landschaftsfelder und machen die Karte schrittweise wertvoll.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Mehrschichtiger Landschaftsbau",
+        "explanation": "Jeder Stein verändert nicht nur die Fläche, sondern teilweise auch Höhe, Nachbarschaften und künftige Platzierungsmöglichkeiten. Gute Züge schaffen Strukturen, die mehrere Anforderungen gleichzeitig erfüllen."
+      },
+      {
+        "type": "optimization",
+        "label": "Überlagerte Wertungsziele",
+        "explanation": "Landschaftstypen und Tierhabitate greifen auf dieselben Felder zu. Der Kernreiz besteht darin, aus begrenztem Raum möglichst viele kompatible Wertungen herauszuholen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an die gemeinsame Auslage",
+        "explanation": "Da Landschaftssteine nur in vorgegebenen Dreiergruppen genommen werden, muss man regelmäßig mit unvollkommenen Kombinationen arbeiten und Prioritäten neu ordnen."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Wachsendes räumliches Puzzle",
+        "explanation": "Mit zunehmender Bebauung werden freie Felder und passende Höhen knapp. Das Tableau entwickelt sich von offenem Gestalten zu einem engen Puzzle aus Restflächen und Mehrfachnutzung."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Landschaft ist nicht nur farbig, sondern dreidimensional: Stapelhöhen und Aufbauformen bestimmen, was ein Feld darstellt und welche Tiermuster dort möglich sind.",
+      "Tierkarten werden nicht bloß einmal erfüllt; ihre Marker werden schrittweise auf passende Habitate gesetzt, wodurch frühe Karten wiederholt Aufmerksamkeit verlangen.",
+      "Jede Auswahl liefert genau drei fest gekoppelte Steine, sodass fast jeder Zug einen besonders nützlichen und mindestens einen schwerer einzuordnenden Baustein enthält.",
+      "Das Tableau wirkt organisch und frei gestaltet, wird mechanisch aber durch präzise Muster, Höhen und knappe Flächen bestimmt.",
+      "Die gemeinsame Auslage erzeugt Konkurrenz, ohne dass jemand bereits gebaute Landschaften beschädigen kann."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 4,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Landschaftsauslage und die verfügbaren Tierkarten sind umkämpft. Man kann anderen eine ideale Dreiergruppe wegnehmen, greift aber nie direkt in deren Tableau ein; der Großteil der Arbeit bleibt persönlich.",
+    "tension": "Druck entsteht vor allem durch schwindenden Platz, drohende Sackgassen und die Frage, ob eine benötigte Farbe oder Tierkarte noch verfügbar sein wird. Die Spannung ist eher leise und räumlich als dramatisch.",
+    "confrontation": "Konkurrenz äußert sich als Wegnehmen und gelegentliches defensives Drafting. Zerstörung, Angriffe oder starke Take-that-Effekte gibt es nicht.",
+    "planning_vs_reacting": "Tierkarten und Landschaftswertungen geben mittelfristige Baupläne vor, doch die wechselnden Dreiergruppen erzwingen taktische Anpassung. Erfolgreiches Spiel verbindet eine grobe räumliche Architektur mit opportunistischer Nutzung der aktuellen Auslage.",
+    "uncertainty_and_luck": "Neue Landschaftsgruppen und Tierkarten erscheinen zufällig, und fremde Auswahlentscheidungen verändern das Angebot. Zufall bestimmt die Optionen, nicht die konkrete Platzierung; meist gibt es mehrere brauchbare Wege, aber einzelne Farben oder Muster können ungünstig ausbleiben.",
+    "communication": "Verbale Kommunikation ist spielmechanisch nahezu bedeutungslos. Gespräche sind begleitend, nicht Teil der Entscheidungsstruktur.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man das eigene Tableau prüfen, doch die endgültige Planung hängt von der verbleibenden Auslage ab. Grübler können die Partie bremsen, weil jede Dreiergruppe zahlreiche Platzierungen und Wertungsfolgen eröffnet.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Kommentare über unpassende Steine oder verbauten Lebensraum sind gruppenbedingt.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem konzentrierte Zufriedenheit, wenn mehrere Muster ineinandergreifen, sowie milden Frust über fehlende Farben oder selbst verursachte Engstellen. Große emotionale Ausschläge sind untypisch.",
+    "theme": "Die räumlichen Regeln lassen erkennbare Berge, Wälder, Felder, Gewässer und Siedlungen entstehen, und Tiere benötigen passende Habitate. Dennoch bleibt das Erleben stärker ein abstraktes Musterpuzzle als eine Simulation eines Ökosystems.",
+    "player_agency": "Die eigene Landschaft wird fast vollständig durch persönliche Auswahl- und Platzierungsentscheidungen geprägt. Zufällige Angebote begrenzen die Möglichkeiten, lassen aber gewöhnlich genug Alternativen für eigenverantwortliche Planung.",
+    "mistakes_and_recovery": "Ungünstig gesetzte Steine bleiben liegen und können spätere Muster dauerhaft blockieren. Kleine Ineffizienzen lassen sich oft durch neue Tierkarten oder alternative Landschaftswertungen auffangen, grundlegende Raumfehler dagegen nur schwer."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "drafting_competition",
+      "resource_competition",
+      "indirect_competition",
+      "blocking"
+    ],
+    "description": "Alle greifen auf dieselben Landschaftsgruppen und Tierkarten zu. Deshalb lohnt es sich, sichtbare Bedürfnisse der anderen zu erkennen und abzuschätzen, welche Auswahl bis zum nächsten Zug verschwinden dürfte. Das Blockieren bleibt indirekt: Man nimmt etwas selbst, statt gegnerische Strukturen zu verändern. Wer nur das eigene Tableau betrachtet, kann effizient bauen, übersieht aber wichtige Drafting-Informationen.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "optimization",
+      "tactical_adaptation",
+      "long_term_planning",
+      "prioritization",
+      "resource_management",
+      "opportunism",
+      "action_efficiency"
+    ],
+    "description": "Jeder Zug verbindet die Wahl einer Dreiergruppe mit drei einzelnen Platzierungsentscheidungen. Dabei wägt man unmittelbare Tiermarker, langfristige Landschaftswertungen, Höhenaufbau, freie Restflächen und den Wert einer möglichen neuen Tierkarte gegeneinander ab.",
+    "interesting_dilemmas": "Eine attraktive Gruppe enthält oft nur einen dringend benötigten Stein, während die übrigen beiden Platz kosten oder eine andere Struktur erzwingen. Ebenso konkurrieren frühes Erfüllen bestehender Tierkarten, das Offenhalten flexibler Flächen und der Aufbau punkteträchtiger Landschaften um dieselben Positionen.",
+    "mistake_impact": "high",
+    "mistake_description": "Da gesetzte Steine nicht frei umgebaut werden, können falsche Höhen, geschlossene Korridore oder isolierte Farben mehrere spätere Wertungen verhindern. Ein einzelner suboptimaler Stein ist selten fatal, eine Folge räumlich kurzsichtiger Entscheidungen kann jedoch dauerhaft Punkte kosten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "variable_market",
+      "card_draw",
+      "opponent_actions",
+      "shared_supply",
+      "variable_setup"
+    ],
+    "description": "Die offene Auslage zeigt die aktuellen Möglichkeiten klar, aber ihre spätere Entwicklung ist nicht planbar. Neue Dreiergruppen und Tierkarten werden zufällig aufgedeckt, während Mitspieler begehrte Optionen entfernen. Die Unsicherheit verlangt flexible Baupläne, ohne die Partie in ein Glücksspiel zu verwandeln.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "replay_variability",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau einer harmonischen Landschaft mit unterschiedlichen Geländeformen und passenden Tierhabitaten",
+    "integration_level": "supported",
+    "description": "Farben, Stapelregeln und Nachbarschaften erzeugen lesbare Landschaften: Bäume wachsen auf Stämmen, Berge steigen in die Höhe, Gewässer und Felder breiten sich aus, und Tiere werden in passenden räumlichen Mustern angesiedelt. Diese Verbindung unterstützt das Thema überzeugend, doch die exakten Habitatmuster und Punktbedingungen werden primär als Optimierungsaufgaben erlebt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "competitive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man prüft, welche Landschaftsgruppen und Tierkarten übrig bleiben, liest mögliche Bedürfnisse der anderen ab und überarbeitet den eigenen Platzierungsplan. Da fremde Züge das eigene Tableau nicht verändern, kann ein Teil der räumlichen Überlegung vorausgeplant werden; die konkrete Auswahl muss jedoch bis zum eigenen Zug offenbleiben.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "pride",
+      "tension"
+    ],
+    "description": "Besonders befriedigend sind Platzierungen, die gleichzeitig eine Landschaft verbessern, ein Tiermuster vervollständigen und künftige Optionen erhalten. Frust und Reue entstehen eher aus selbst geschaffenen Engstellen oder einer knapp weggeschnappten Steingruppe als aus direkter Aggression."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk"
+    ],
+    "description": "Humor ist kein systemischer Schwerpunkt und entsteht höchstens durch beiläufige Kommentare der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing"
+    ],
+    "description": "Konflikt beschränkt sich auf das Rennen um offene Landschaftsgruppen und Tierkarten. Gezieltes Wegnehmen kann sinnvoll sein, kostet aber meist die Gelegenheit, die eigene Landschaft optimal weiterzubauen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Zugstruktur ist klar und wiederholt sich zügig: Gruppe wählen, drei Steine platzieren, gegebenenfalls Tierkarte nehmen und Tiermarker einsetzen. Der Ablauf selbst ist flüssig, doch die wachsende Zahl räumlicher Wechselwirkungen kann einzelne Züge deutlich verlängern.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Bei entschlossenen Spielern bleibt die Wartezeit moderat, weil man das eigene Tableau analysieren und die Auslage beobachten kann. Ausgeprägte Optimierer können jedoch viele Gruppen, Reihenfolgen und Positionen durchrechnen; dann lässt sich wegen möglicher Änderungen der Auslage nur begrenzt vollständig vorausplanen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundaktionen sind schnell verständlich, während gutes Spiel ein Gespür für Höhen, Restflächen, Mehrfachnutzung und den richtigen Zeitpunkt für neue Tierkarten verlangt. Die Herausforderung liegt stärker in räumlicher Meisterschaft als in Regelverwaltung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist das Tableau offen und flexibel. Man legt erste Landschaftsschwerpunkte fest, wählt Tierkarten und versucht, Strukturen so anzulegen, dass sie später erweitert oder mehrfach genutzt werden können.",
+    "midgame": "Mehrere Tieranforderungen und Landschaftswertungen überlagern sich. Die besten Züge verbinden verschiedene Ziele, während die verfügbare Fläche bereits klare Grenzen setzt.",
+    "endgame": "Freie Felder und passende Höhen werden knapp, sodass jede Dreiergruppe schwieriger unterzubringen ist. Der Schluss ist ein verdichtetes Restflächenpuzzle, bei dem unvollendete Tierkarten und schlecht vorbereitete Lücken sichtbar werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Tierkarten, wechselnde Landschaftsgruppen, alternative Tableau-Seiten und optionale Naturgeistkarten verändern Prioritäten und räumliche Anforderungen. Das Grundsystem bleibt konstant, doch die Kombination der Tiermuster und das zufällige Angebot führen zu deutlich verschiedenen Landschaften. Mit konkurrenzbewussten Gruppen gewinnt das Drafting an Bedeutung; zurückhaltende Gruppen erleben stärker ein paralleles Puzzle."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Folgen pro Auswahl",
+      "why_it_may_bother_some_players": "Eine Dreiergruppe kann in zahlreichen Reihenfolgen und Positionen eingesetzt werden, wobei mehrere Tier- und Landschaftswertungen betroffen sind. Gründliches Durchrechnen kann den ansonsten schlanken Ablauf bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Tableaus",
+      "why_it_may_bother_some_players": "Abseits der gemeinsamen Auslage beeinflusst man einander kaum. Wer direkte Reaktionen, Angriffe oder Verhandlungen erwartet, kann die Konkurrenz als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Fehlentscheidungen",
+      "why_it_may_bother_some_players": "Ungünstig platzierte oder gestapelte Steine lassen sich nicht einfach korrigieren und können erst später als schwerwiegende Sackgasse erkennbar werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit vom offenen Angebot",
+      "why_it_may_bother_some_players": "Benötigte Farben oder passende Tierkarten können spät erscheinen oder vor dem eigenen Zug genommen werden. Spieler mit hohem Bedürfnis nach langfristiger Berechenbarkeit können dies als störend empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Thema dient einem präzisen Optimierungspuzzle",
+      "why_it_may_bother_some_players": "Trotz anschaulicher Landschaften stehen Mustererfüllung und Punkteffizienz klar im Vordergrund; eine erzählerische Naturerfahrung entsteht kaum.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Muster auf engem Raum optimieren",
+      "einfache Zugregeln mit wachsender Entscheidungstiefe mögen",
+      "mehrere Wertungsziele in einer gemeinsamen Struktur verzahnen möchten",
+      "taktische Anpassung an eine wechselnde offene Auslage schätzen",
+      "ruhige Konkurrenz und indirektes Drafting direkten Angriffen vorziehen",
+      "Freude an einem sichtbaren, individuell aufgebauten Tableau haben"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion, Verhandlungen oder Angriffe erwarten",
+      "räumliche Optimierung und Mustererfüllung als trocken empfinden",
+      "dauerhafte Platzierungsfehler nur schwer akzeptieren",
+      "ein vollständig planbares Angebot ohne zufälliges Nachziehen bevorzugen",
+      "bei fremden Zügen möglichst keine längeren Denkpausen erleben möchten",
+      "vom Naturthema vor allem Geschichte oder Simulation erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "tactical",
+      "strategic",
+      "methodical",
+      "reactive",
+      "controlled",
+      "quiet",
+      "high_agency",
+      "multiplayer_solitaire"
+    ],
+    "similar_experience_tags": [
+      "spatial_tableau_puzzle",
+      "pattern_building_draft",
+      "low_conflict_optimization",
+      "shared_market_puzzle",
+      "habitat_building_game"
+    ],
+    "primary_experience_family": "Räumliches Tableau- und Musteroptimierungsspiel",
+    "secondary_experience_families": [
+      "Offenes Drafting",
+      "Mehrschichtiger Landschaftsbau",
+      "Set- und Mustererfüllung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Harmonies ist ein ruhiges räumliches Optimierungsspiel, in dem man Dreiergruppen farbiger Landschaftssteine aus einer gemeinsamen Auslage nimmt und auf dem eigenen Raster zu Wäldern, Bergen, Feldern, Gewässern und Gebäuden anordnet. Tierkarten verlangen konkrete Muster und Höhen, sodass dieselben Felder zugleich Landschaftswertungen, Habitate und künftige Bauoptionen tragen sollen. Die Interaktion bleibt indirekt und konzentriert sich auf konkurrierendes Drafting; fremde Tableaus werden nicht angegriffen. Langfristige Raumplanung trifft auf taktische Anpassung an zufällig wechselnde Angebote. Das Spiel vermittelt hohe Kontrolle über die eigene Landschaft, bestraft aber frühe Platzierungsfehler und kann bei Optimierern Denkpausen erzeugen. Es passt besonders zu Spielern, die kompakte räumliche Puzzles, Mehrfachnutzung und friedliche Konkurrenz mögen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag Mustererfüllung",
+      "mag taktische Anpassung",
+      "mag ruhige indirekte Konkurrenz",
+      "mag hohe Kontrolle über das eigene Tableau",
+      "mag einfache Abläufe mit wachsender Tiefe",
+      "mag offene Drafting-Auslagen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine weitgehend getrennten Spielbereiche",
+      "möchte direkte Konfrontation",
+      "mag keine dauerhaften Platzierungsfehler",
+      "möchte vollständig planbare Angebote",
+      "mag keine Analyseparalyse",
+      "erwartet starke narrative Immersion"
+    ],
+    "comparison_keywords": [
+      "spatial_puzzle",
+      "tableau_building",
+      "pattern_building",
+      "open_drafting",
+      "shared_market",
+      "low_confrontation",
+      "optimization",
+      "habitat_building",
+      "three_dimensional",
+      "tactical_adaptation",
+      "high_agency",
+      "multiplayer_solitaire"
+    ],
+    "embedding_text": "Harmonies ist ein ruhiges, kompetitives Landschafts- und Habitatpuzzle. Man wählt jeweils eine offen ausliegende Dreiergruppe farbiger Steine und platziert alle Steine auf dem eigenen Raster. Durch Farben, Nachbarschaften und Stapelhöhen entstehen Wälder, Berge, Felder, Gewässer und Gebäude mit unterschiedlichen Wertungsbedingungen. Tierkarten fordern konkrete räumliche Muster; passende Tiermarker werden schrittweise in die gebaute Landschaft eingesetzt. Die zentrale Entscheidung besteht darin, dieselben knappen Felder für mehrere Zwecke zu nutzen: Landschaftspunkte, Tierhabitate, Höhenaufbau und flexible Erweiterungsflächen. Mittelfristige Planung ist wichtig, doch das wechselnde Angebot und die Auswahl der Mitspieler erzwingen taktische Anpassung. Interaktion entsteht fast ausschließlich durch Konkurrenz um Landschaftsgruppen und Tierkarten. Sie ist relevant, aber indirekt; Angriffe, Verhandlungen und Eingriffe in fremde Tableaus fehlen. Das Spielgefühl ist konzentriert, methodisch und befriedigend, besonders wenn eine Platzierung mehrere Muster zugleich verbessert. Zufall bestimmt, welche Optionen erscheinen, während die konkrete Gestaltung stark in der Hand der Spieler bleibt. Mit fortschreitender Partie steigt der Druck, weil freie Felder und passende Höhen knapp werden. Dauerhafte Platzierungen können frühe Fehler später schmerzhaft machen, und gründliche Optimierer können längere Denkpausen verursachen. Das Naturthema wird durch erkennbare Landschaften und Habitatmuster unterstützt, bleibt aber einem abstrakten räumlichen Puzzle untergeordnet. Geeignet ist das Spiel für Fans von Musterbau, Tableau-Optimierung, hoher Eigenkontrolle und friedlicher Drafting-Konkurrenz."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktion und Downtime variieren deutlich damit, wie aufmerksam die Gruppe gegnerische Bedürfnisse beobachtet und wie lange einzelne Spieler Platzierungen optimieren.",
+      "Optionale Naturgeistkarten und unterschiedliche Tableau-Seiten können Varianz und Planungsdruck verändern; die Bewertung beschreibt das Grundspiel einschließlich dieser üblichen Variabilitätsquellen, ohne eine bestimmte Variante vorauszusetzen."
+    ]
+  }
+}

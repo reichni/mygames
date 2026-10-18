@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Toy Battle",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Duell setzt man Spielzeugtruppen mit unterschiedlichen Fähigkeiten auf ein verzweigtes Schlachtfeld, um das gegnerische Hauptquartier zu erreichen oder genügend Medaillen zu sammeln. Jeder Einsatz verändert Mehrheiten, Wege und mögliche Folgezüge, sodass einfache Regeln einen scharf taktischen Positionskampf erzeugen. Die Partie fühlt sich schnell, konfrontativ und von kleinen Tempovorteilen geprägt an.",
+    "core_hook": "Jede neue Figur muss an die eigene Stellungskette anschließen, wodurch Mehrheitenkampf und Wegbau zu einem einzigen taktischen Problem verschmelzen.",
+    "player_mindset": "Wo kann ich meine Verbindungslinie ausbauen, ohne dem Gegner einen entscheidenden Durchbruch oder eine wertvolle Mehrheit zu überlassen?",
+    "one_paragraph_summary": "Toy Battle ist ein direktes taktisches Duell um verbundene Positionen, lokale Stärke und zwei konkurrierende Siegwege. Man zieht Truppenplättchen, setzt sie entlang der eigenen Verbindungslinie ein und nutzt ihre individuellen Effekte, um Räume zu sichern, gegnerische Pläne zu stören oder den Vormarsch zu beschleunigen. Die offene Brettlage erlaubt gezielte Planung, doch gezogene Truppen, gegnerische Einsätze und unterschiedliche Schlachtfelder verlangen laufende Anpassung. Weil jeder Zug die gemeinsame Front verändert und ein Durchbruch plötzlich drohen kann, bleibt man auch während des gegnerischen Zuges aufmerksam."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht Truppen aus dem eigenen Vorrat und setzt jeweils eine davon auf ein Feld, das über die eigene Stellungskette erreichbar ist. Dabei vergleicht man lokale Stärke, löst die Fähigkeit der eingesetzten Einheit aus und versucht, entweder eine Route zum gegnerischen Hauptquartier zu öffnen oder über kontrollierte Medaillenfelder zu gewinnen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Verbundene Frontlinien aufbauen",
+        "explanation": "Die Platzierungsregel zwingt dazu, jede Stellung als Teil eines Netzes zu betrachten. Ein starkes Feld ist nur dann nützlich, wenn es erreichbar bleibt und weitere Angriffswege eröffnet."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf jeden gegnerischen Einsatz reagieren",
+        "explanation": "Mehrheiten und Verbindungen können sich mit einem einzigen Plättchen verschieben. Gute Züge beantworten eine unmittelbare Bedrohung und verbessern zugleich die eigene Position."
+      },
+      {
+        "type": "timing",
+        "label": "Einheitenfähigkeiten im richtigen Moment nutzen",
+        "explanation": "Die Truppen unterscheiden sich nicht nur in ihrer Stärke, sondern auch in ihren Effekten. Ihr Wert hängt stark davon ab, wann und wo sie eingesetzt werden."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Offener Kampf um dieselben Räume",
+        "explanation": "Beide Seiten konkurrieren unmittelbar um zentrale Felder, Medaillen und Durchbruchsrouten; Fortschritt entsteht häufig auf Kosten der gegnerischen Stellung."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Pflicht, an die eigene kontrollierte Linie anzuschließen, macht aus jeder Platzierung zugleich Gebietskampf und Routenplanung.",
+      "Zwei Siegbedingungen zwingen dazu, sowohl den gegnerischen Durchbruch als auch dessen Medaillenfortschritt zu überwachen.",
+      "Asymmetrische Truppenfähigkeiten erzeugen taktische Kombinationen, ohne den klaren räumlichen Kern zu überdecken.",
+      "Unterschiedliche Schlachtfelder verändern Wege, Engstellen und Sonderregeln und damit die Prioritäten der Partie.",
+      "Die offene, kompakte Lage macht Drohungen meist sichtbar, aber nicht immer gleichzeitig beantwortbar."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Platzierung verändert gemeinsame Mehrheiten, blockiert oder öffnet Wege und beeinflusst die gegnerischen Siegchancen. Die eigene Planung lässt sich nicht vom gegnerischen Stellungsspiel trennen.",
+    "tension": "Sichtbare Durchbruchsrouten und der parallele Wettlauf um Medaillen erzeugen beständigen Druck. Häufig muss man entscheiden, welche von mehreren drohenden Entwicklungen zuerst beantwortet wird.",
+    "confrontation": "Beide Seiten kämpfen offen um dieselben Felder und können gegnerische Kontrolle verdrängen oder deren Verbindungen unter Druck setzen. Der Konflikt ist systemisch direkt, aber nicht von willkürlichen Angriffskarten geprägt.",
+    "planning_vs_reacting": "Mehrzügige Routen, Engstellen und die Verteilung eigener Truppen belohnen Vorausplanung. Da der Gegner dieselben Räume verändert und die verfügbaren Truppen nicht vollständig planbar sind, dominiert dennoch die taktische Anpassung.",
+    "uncertainty_and_luck": "Unsicherheit entsteht vor allem durch das Ziehen der eigenen Truppen und durch gegnerische Entscheidungen. Der Zufall bestimmt die verfügbaren Werkzeuge, während Positionierung, Timing und Risikomanagement meist darüber entscheiden, wie gut sie genutzt werden.",
+    "communication": "Verbale Kommunikation ist für das System praktisch bedeutungslos. Die Auseinandersetzung findet über sichtbare Züge, Drohungen und das Lesen gegnerischer Absichten statt.",
+    "downtime_and_parallel_play": "Die Züge sind kurz, und der gegnerische Zug ist unmittelbar relevant für die eigene Lage. Parallel ausgeführt wird wenig, doch Beobachtung und Vorausplanung halten die Wartezeit gering.",
+    "humor": "Die Spielzeugthematik kann charmante oder leicht komische Kontraste erzeugen, doch Humor ist weder mechanischer Kern noch regelmäßige Quelle des Spielerlebnisses.",
+    "emotional_intensity": "Knapp abgewehrte Durchbrüche, überraschende Fähigkeiten und entscheidende Mehrheitswechsel erzeugen spürbare Spannung und Triumph. Die Intensität bleibt eher die eines konzentrierten Duells als die eines dramatischen Erzählspiels.",
+    "theme": "Die Einheiten besitzen unterscheidbare Fähigkeiten und kämpfen auf fantasievollen Spielzeugschlachtfeldern, wodurch das Thema die Mechanik unterstützt. Der Kern bleibt jedoch ein abstrahierbarer Positions- und Mehrheitenkampf.",
+    "player_agency": "Die offene Brettlage und die Bedeutung jeder Platzierung vermitteln hohe Kontrolle. Zufälliges Nachziehen begrenzt die perfekte Planbarkeit, nimmt den Spielern aber selten die Verantwortung für ihre räumlichen Entscheidungen.",
+    "mistakes_and_recovery": "Ein schlecht geschützter Weg oder ein verlorenes Schlüsselfeld kann schnell entscheidend werden. Gegenwehr bleibt durch Einheitenfähigkeiten und alternative Siegziele möglich, doch manche Tempoverluste lassen sich in der kompakten Partie kaum vollständig aufholen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "area_control",
+      "majority_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig im gemeinsamen Schlachtfeld verankert. Jeder Einsatz kann eine lokale Mehrheit verändern, eine Verbindung sichern, einen Vormarsch blockieren oder eine unmittelbare Siegbedrohung schaffen. Selbst ein defensiver Zug beeinflusst, welche Räume dem Gegner künftig offenstehen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "threat_assessment",
+      "tempo_management",
+      "hand_management",
+      "prioritization",
+      "risk_management"
+    ],
+    "description": "Die Entscheidungen drehen sich darum, welche verfügbare Truppe an welcher erreichbaren Position den größten unmittelbaren und zukünftigen Nutzen erzeugt. Dabei müssen Stärke, Fähigkeit, Anschlussmöglichkeiten, gegnerische Antworten und beide Siegbedingungen gleichzeitig berücksichtigt werden.",
+    "interesting_dilemmas": "Starke Einheiten können eine akute Bedrohung abwehren, wären aber später für den entscheidenden Durchbruch wertvoller. Ein Vormarsch zum Hauptquartier erhöht den Druck, während Medaillenfelder einen alternativen Siegweg und oft bessere Positionskontrolle bieten. Häufig ist unklar, ob man eine gegnerische Route sofort blockieren oder mit einer eigenen stärkeren Drohung antworten sollte.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer eine Verbindung ungeschützt lässt, eine Fähigkeit zu früh verbraucht oder eine zweite Siegbedingung übersieht, kann dem Gegner einen kaum noch abzufangenden Tempovorteil geben. Einzelne Fehler sind nicht automatisch endgültig, werden aber wegen der kurzen taktischen Distanz deutlich bestraft.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Die Brettlage ist offen, doch die Reihenfolge der gezogenen Truppen begrenzt, welche Antworten und Kombinationen gerade verfügbar sind. Hinzu kommen die schwer vollständig vorhersehbaren Prioritäten des Gegners und die strategischen Unterschiede zwischen den Schlachtfeldern.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "replay_variability",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Fantasievolle Spielzeugarmeen kämpfen auf wechselnden Schlachtfeldern um Medaillen und das gegnerische Hauptquartier.",
+    "integration_level": "supported",
+    "description": "Unterschiedliche Truppentypen erhalten charakteristische Kräfte, und die Schlachtfelder formen nachvollziehbare Fronten, Engstellen und Ziele. Diese Elemente vermitteln ein leichtes Gefechtsgefühl, obwohl Mehrheiten, Verbindungen und abstrakte Werte den eigentlichen Systemkern bilden.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tense",
+      "tactical",
+      "competitive",
+      "confrontational",
+      "analytical"
+    ],
+    "what_happens_between_turns": "Man prüft, welche Verbindung der Gegner gerade geschaffen hat, ob eine Mehrheit gekippt ist und welche unmittelbaren Siegbedrohungen daraus entstehen. Da sich die relevante Lage mit jedem Zug verändert, ist konkretes Vorausplanen sinnvoll, aber stets vorläufig.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "rivalry",
+      "satisfaction"
+    ],
+    "secondary": [
+      "anticipation",
+      "triumph",
+      "frustration",
+      "relief",
+      "surprise"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierten Konkurrenzdruck: Man erkennt eine drohende Route, sucht nach einer effizienten Antwort und hofft, dass die eigene Gegenbedrohung hält. Gelungene Fähigkeitskombinationen und knapp gewonnene Mehrheiten fühlen sich clever an; übersehene Anschlusswege können entsprechend frustrieren."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "unexpected_outcomes"
+    ],
+    "description": "Der Kontrast zwischen niedlichen Spielzeugtruppen und ernsthaftem Positionskampf kann gelegentlich amüsieren. Das System zielt jedoch stärker auf taktische Spannung als auf Komik.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "blocking",
+      "area_control",
+      "majority_fighting",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch den offenen Kampf um Felder, Verbindungen und lokale Stärke. Man greift nicht primär einen privaten Aufbau an, sondern verändert die gemeinsame Front so, dass gegnerische Wege schwächer und eigene Siegoptionen stärker werden.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Abwechselnde Einzelzüge halten den Rhythmus klar und zügig. Ziehen, Platzieren und Ausführen einer Fähigkeit sind schnell erledigt, während die taktische Bewertung der veränderten Front den größten Denkanteil ausmacht.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist gering, und der gegnerische Zug verlangt Aufmerksamkeit, weil er die eigene Route oder eine Siegbedrohung unmittelbar verändern kann. Nur bei besonders verzweigten Stellungen können längere Denkpausen entstehen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht erfassbar; Meisterschaft entsteht aus räumlicher Voraussicht, Kenntnis der Truppenfähigkeiten, Tempoeinschätzung und dem gleichzeitigen Überwachen beider Siegwege.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Anschlusslinien etabliert und erste Schlüsselräume beansprucht. Frühe Züge wirken vorbereitend, legen aber bereits fest, welche Routen später effizient erreichbar sind.",
+    "midgame": "Die Fronten treffen aufeinander, Mehrheiten werden umkämpft und Einheitenfähigkeiten gewinnen an Bedeutung. Nun entstehen mehrere konkurrierende Drohungen, zwischen denen priorisiert werden muss.",
+    "endgame": "Das Ende verdichtet sich meist zu einem Wettlauf zwischen Durchbruch, Blockade und den letzten benötigten Medaillen. Ein einzelner Tempozug oder eine passend eingesetzte Fähigkeit kann die Partie unmittelbar entscheiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Wechselnde Schlachtfelder verändern Topologie, Engstellen und teils die geltenden Besonderheiten. Die Reihenfolge der Truppen und die gegnerische Schwerpunktsetzung sorgen zusätzlich dafür, dass sich Frontverläufe und taktische Kombinationen unterscheiden. Der klare Systemkern bleibt dabei konstant und erleichtert das Übertragen gelernter Prinzipien."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Gezogene Truppen begrenzen die aktuellen Optionen",
+      "why_it_may_bother_some_players": "Wer ein vollständig berechenbares abstraktes Duell erwartet, kann es als störend empfinden, wenn eine benötigte Stärke oder Fähigkeit nicht rechtzeitig verfügbar ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Übersehene Wege und Tempoverluste werden deutlich bestraft",
+      "why_it_may_bother_some_players": "Die kompakte Front lässt manchmal nur wenig Zeit, einen geöffneten Durchbruch oder eine falsch priorisierte Verteidigung zu korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Fortschritt entsteht durch unmittelbaren Positionskampf",
+      "why_it_may_bother_some_players": "Spieler, die ihren eigenen Bereich ungestört entwickeln möchten, finden hier kaum Rückzugsmöglichkeiten vor gegnerischem Druck.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere räumliche Folgen müssen gleichzeitig geprüft werden",
+      "why_it_may_bother_some_players": "Bei engen Stellungen kann die Kombination aus Mehrheiten, Verbindungen, Fähigkeiten und zwei Siegbedingungen zu längeren Denkpausen führen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Schlachtfelder und Truppenfähigkeiten verlangen Erfahrung in der Bewertung",
+      "why_it_may_bother_some_players": "Unterschiedliche Kartenlagen können zunächst ungleich wirken, wenn Engstellen, Sonderregeln oder der situative Wert einzelner Truppen noch nicht verstanden werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte taktische Duelle auf einem vollständig gemeinsamen Spielfeld mögen",
+      "gerne räumliche Verbindungen, Engstellen und lokale Mehrheiten gegeneinander abwägen",
+      "kurze Züge mit hoher Positionsrelevanz bevorzugen",
+      "auf gegnerische Drohungen reagieren und zugleich eigene Gegenbedrohungen aufbauen möchten",
+      "moderaten Ziehzufall als Anstoß zur Improvisation akzeptieren",
+      "durch wechselnde Schlachtfelder unterschiedliche taktische Probleme erkunden möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ihren eigenen Aufbau möglichst ohne gegnerische Eingriffe verfolgen möchten",
+      "ein vollständig deterministisches abstraktes Duell suchen",
+      "direkten Positionsverlust und Blockaden frustrierend finden",
+      "vor allem erzählerische Immersion oder soziale Kommunikation erwarten",
+      "Fehler gern über einen langen Zeitraum wieder ausgleichen möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "spatial",
+      "reactive",
+      "race_like",
+      "low_downtime",
+      "high_agency",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "tactical_area_control",
+      "positional_majority_battle",
+      "route_building_conflict",
+      "tactical_race"
+    ],
+    "primary_experience_family": "Taktisches räumliches Duell",
+    "secondary_experience_families": [
+      "Mehrheiten- und Gebietskampf",
+      "Verbindungs- und Routenplanung",
+      "Fähigkeitsgetriebener Wettlauf"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Toy Battle ist ein hochinteraktives taktisches Duell, in dem Spielzeugtruppen entlang einer eigenen verbundenen Stellungslinie eingesetzt werden. Jede Figur bringt Stärke und eine besondere Fähigkeit ein; Ziel ist ein Durchbruch zum gegnerischen Hauptquartier oder der Gewinn über Medaillenfelder. Der Kernreiz liegt im räumlichen Abwägen von Mehrheiten, Anschlusswegen, Timing und konkurrierenden Bedrohungen. Die offene Brettlage vermittelt hohe Kontrolle, während gezogene Truppen und gegnerische Züge laufende Improvisation verlangen. Kommunikation spielt kaum eine Rolle, Aufmerksamkeit während fremder Züge dagegen sehr. Das Spiel wirkt konzentriert, konfrontativ und zügig, bestraft übersehene Wege aber deutlich. Es passt besonders zu Spielern, die kompakte Positionskämpfe, direkte Gegenwehr und wechselnde Schlachtfelder mögen, ohne ein vollständig deterministisches abstraktes Spiel zu verlangen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag räumliche Positionskämpfe",
+      "mag kurze und relevante Züge",
+      "mag offene Bedrohungen und Gegenbedrohungen",
+      "mag variable Schlachtfelder",
+      "akzeptiert moderaten Ziehzufall"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "möchte einen ungestörten eigenen Aufbau",
+      "mag keinen Zufall in taktischen Duellen",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starke Kommunikation oder Verhandlung",
+      "sucht ausgeprägtes narratives Erleben"
+    ],
+    "comparison_keywords": [
+      "spatial_duel",
+      "high_interaction",
+      "area_control",
+      "majority_competition",
+      "route_building",
+      "tactical",
+      "reactive",
+      "unit_abilities",
+      "dual_victory_conditions",
+      "low_downtime",
+      "moderate_luck",
+      "variable_battlefields"
+    ],
+    "embedding_text": "Toy Battle ist ein kompaktes, hochinteraktives Positionsduell auf einem gemeinsamen Schlachtfeld. Spieler ziehen Truppen mit unterschiedlichen Stärkewerten und Fähigkeiten und setzen sie auf Felder, die an ihre eigene kontrollierte Stellungslinie angeschlossen sind. Dadurch verbindet jede Platzierung Routenbau, lokale Mehrheiten und Gebietskampf. Gewonnen wird entweder durch einen Durchbruch zum gegnerischen Hauptquartier oder über genügend Medaillen, weshalb offensive Wege, Verteidigung und alternative Siegfortschritte gleichzeitig beobachtet werden müssen. Die offene Brettlage ermöglicht gezielte Planung und vermittelt hohe Handlungsfreiheit, doch die Reihenfolge gezogener Truppen und die gegnerischen Einsätze erzwingen häufig taktische Anpassung. Zufall liefert wechselnde Werkzeuge, dominiert das Ergebnis aber weniger als Positionierung, Timing und das Erkennen von Bedrohungen. Die Züge sind kurz; während des gegnerischen Zuges bleibt man beteiligt, weil jede neue Figur Verbindungen, Mehrheiten oder unmittelbare Siegchancen verändern kann. Kommunikation ist unwichtig, das Spielgefühl konzentriert, angespannt, kompetitiv und deutlich konfrontativ. Die Spielzeugthematik wird durch individuelle Einheitenkräfte und unterschiedliche Schlachtfelder unterstützt, bleibt jedoch leichter als der abstrakte räumliche Kern. Wechselnde Karten erhöhen die taktische Vielfalt. Reibung entsteht durch moderaten Ziehzufall, deutlich bestrafte Stellungsfehler und den permanenten gegnerischen Druck. Besonders passend ist das Spiel für Freunde räumlicher Duelle, sichtbarer Drohungen, schneller Gegenreaktionen und variabler taktischer Karten."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Zufallseffekte und ihr Einfluss auf erfahrene Partien können je nach Schlachtfeld und Truppenverteilung variieren.",
+      "Die Balancewahrnehmung der unterschiedlichen Schlachtfelder ist ohne umfangreiche Langzeiterfahrung nur eingeschränkt beurteilbar.",
+      "Einzelne Detailwirkungen der Truppenfähigkeiten wurden zugunsten einer systemischen Erlebnisbeschreibung nicht separat bewertet."
+    ]
+  }
+}

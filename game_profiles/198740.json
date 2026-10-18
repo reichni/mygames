@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Lovecraft Letter",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man zieht jeweils eine Karte, spielt eine von zwei Handkarten aus und versucht, die übrigen Personen durch Deduktion, riskante Effekte oder direkte Treffer aus der Runde zu drängen. Die bekannte Minimalstruktur von Love Letter wird durch Wahnsinnskarten erweitert, die mächtige Möglichkeiten eröffnen, zugleich aber das eigene Ausscheiden provozieren können. Das Ergebnis ist ein schnelles, konfrontatives Bluff- und Deduktionsspiel mit deutlichen Glücksschwankungen und schwarzhumorigen Wendungen.",
+    "core_hook": "Mächtige Wahnsinnseffekte verführen zum Risiko, doch jede weitere Wahnsinnskarte erhöht die Gefahr, beim nächsten Zug an der eigenen geistigen Instabilität zu scheitern.",
+    "player_mindset": "Welche Karten könnten die anderen halten, wem kann ich mit meiner knappen Information trauen, und lohnt sich ein stärkerer Wahnsinnseffekt trotz des wachsenden Risikos, selbst auszuscheiden?",
+    "one_paragraph_summary": "Lovecraft Letter verdichtet Handmanagement, Deduktion und direkte Angriffe auf sehr wenige Karten und Entscheidungen. Informationen entstehen aus ausgespielten Effekten, Ausschlüssen, sichtbaren Ablagen und dem Verhalten der Mitspielenden, bleiben wegen des Kartenziehens und der kurzen Runden aber lückenhaft. Wahnsinnskarten erweitern den Entscheidungsraum: Wer bereits dem Wahnsinn verfallen ist, kann ihre stärkeren Effekte nutzen, muss zu Beginn späterer Züge jedoch eine Stabilitätsprüfung überstehen. Dadurch wechseln sich clevere Treffer, Bluff, kalkuliertes Risiko und plötzliche, teils willkürliche Ausfälle ab."
+  },
+  "core_experience": {
+    "what_you_do": "In jedem Zug zieht man eine Karte und spielt anschließend eine der beiden Handkarten. Deren Effekt liefert Informationen, schützt, tauscht oder vergleicht Karten, zwingt zu Abwürfen oder eliminiert andere direkt. Über mehrere kurze Runden sammelt man Siegmarker; dabei kann man auf die vergleichsweise kontrollierte normale Kartenwelt setzen oder durch Wahnsinnskarten stärkere Effekte und zusätzliche Risiken aktivieren.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Deduktion aus knappen Spuren",
+        "explanation": "Da jede Person meist nur eine Karte hält, können einzelne Informationen, Ablagen und Reaktionen überraschend aussagekräftig sein. Die Schlussfolgerungen bleiben jedoch probabilistisch, weil unbekannte Karten und neue Ziehungen das Bild verändern."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Verlockender Wahnsinn",
+        "explanation": "Wahnsinnskarten bieten stärkere Effekte, machen spätere Züge aber riskanter. Man entscheidet wiederholt, ob der unmittelbare Vorteil die steigende Gefahr eines selbstverschuldeten Ausscheidens rechtfertigt."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Bluff und Menschenlesen",
+        "explanation": "Zielwahl, Zögern und scheinbar unlogische Spielzüge können Hinweise auf Handkarten geben oder bewusst falsche Fährten legen."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Schnelle persönliche Angriffe",
+        "explanation": "Viele Effekte richten sich unmittelbar gegen einzelne Personen. Treffer, erzwungene Abwürfe und riskante Vergleiche sorgen für kurze, scharf konfrontative Runden."
+      }
+    ],
+    "distinctive_traits": [
+      "Die vertraute Ein-Karten-Hand erzeugt weiterhin extrem verdichtete Entscheidungen, wird aber durch einen zweiten, riskanteren Effektmodus erweitert.",
+      "Wahnsinn ist zugleich Ressource und Gefahr: Er schaltet stärkere Aktionen frei, kann den eigenen Zug jedoch schon vor der eigentlichen Entscheidung beenden.",
+      "Runden können durch präzise Deduktion entschieden werden, ebenso aber durch einen glücklichen Blindtreffer oder eine misslungene Stabilitätsprüfung.",
+      "Die alternative Siegbedingung über bestimmte Wahnsinnskarten erzeugt eine seltene, dramatische Nebenroute, die Gegner aufmerksam beobachten müssen.",
+      "Ausscheiden ist häufig, bleibt wegen der sehr kurzen Runden aber meist zeitlich begrenzt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 6,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 5,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede ausgespielte Karte verändert die Informationslage oder greift eine konkrete Person an. Zielwahl, Schutz, Kartentausch, Vergleiche und Eliminierungen machen die Mitspielenden zum eigentlichen Entscheidungsraum.",
+    "tension": "Die einzelne Handkarte ist verletzlich, Informationen können jederzeit zu einem gezielten Treffer führen, und wahnsinnige Personen müssen zusätzlich fürchten, bereits bei der Stabilitätsprüfung auszuscheiden.",
+    "confrontation": "Angriffe sind persönlich und häufig: Man benennt Ziele, errät Karten, erzwingt Abwürfe oder versucht direkte Eliminierungen. Wegen der kurzen Runden wirkt dies meist bissig statt langfristig zerstörerisch.",
+    "planning_vs_reacting": "Langfristige Pläne sind wegen der kleinen Hand, zufälliger Ziehungen und möglicher Eliminierung begrenzt. Wichtiger sind unmittelbare Zielwahl, das Ausnutzen neuer Informationen und die Entscheidung, ob man Wahnsinn weiter eskalieren lässt.",
+    "uncertainty_and_luck": "Verdeckte Hände, unbekannte Karten und Kartenziehen erzeugen hohe Unsicherheit. Stabilitätsprüfungen und Blindtreffer können Runden abrupt entscheiden; Deduktion und Risikomanagement beeinflussen die Chancen, beseitigen die Varianz aber nicht.",
+    "communication": "Regelnotwendige Kommunikation ist begrenzt, doch Anschuldigungen, Bluff, Kommentare und Reaktionen bereichern das Menschenlesen. Eine schweigsame Gruppe kann das Spiel vollständig spielen, verliert aber einen Teil seiner sozialen Komik.",
+    "downtime_and_parallel_play": "Züge sind gewöhnlich sehr kurz, und fremde Aktionen liefern relevante Informationen. Wer früh ausscheidet, kann bis zum Rundenende nicht mehr eingreifen, doch die kurze Rundenstruktur begrenzt diese Wartezeit.",
+    "humor": "Komik entsteht vor allem durch überzogene Anschuldigungen, spektakulär falsche Vermutungen, Schadenfreude und selbstverschuldete Wahnsinnsausfälle. Wie stark dies trägt, hängt deutlich von der Tischkultur ab.",
+    "emotional_intensity": "Treffer und Ausfälle kommen plötzlich und persönlich. Spannung, Triumph, Frust und Schadenfreude sind stärker als die geringe Regel- und Zuglänge vermuten lässt, werden aber durch den schnellen Neustart einer Runde abgefedert.",
+    "theme": "Der Wahnsinn ist nicht nur Illustration, sondern verändert verfügbare Effekte, Risiko und mögliche Siegwege. Die abstrakte Kartenlogik bleibt sichtbar, doch das Verlockende und Selbstzerstörerische verbotenen Wissens wird mechanisch nachvollziehbar.",
+    "player_agency": "Zielwahl, Kartenkenntnis, Bluff und Risikobereitschaft sind bedeutsam, aber die extrem kleine Hand schränkt Optionen ein. Ungünstige Ziehungen oder eine misslungene Stabilitätsprüfung können gute Entscheidungen überstimmen.",
+    "mistakes_and_recovery": "Ein unbedachter Abwurf, ein verräterisches Ziel oder eine falsche Vermutung kann sofort zum Ausscheiden führen. Innerhalb einer Runde gibt es dann keine Erholung, über die Folgepartien beziehungsweise Siegmarker hinweg bleibt ein Rückstand jedoch aufholbar."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "deduction",
+      "bluffing",
+      "take_that",
+      "information_exchange",
+      "indirect_competition"
+    ],
+    "description": "Das Spiel besteht fast vollständig aus dem Lesen und Manipulieren anderer Personen. Karten werden gezielt gegen Gegner eingesetzt, Informationen werden erfragt oder indirekt gewonnen, und selbst defensive Züge beeinflussen, wer als nächstes angreifbar ist. Die Interaktion ist unmittelbar, persönlich und häufig eliminierend.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "deduction",
+      "probability_assessment",
+      "psychological_reading",
+      "risk_management",
+      "hand_management",
+      "timing",
+      "threat_assessment"
+    ],
+    "description": "Der formale Entscheidungsraum ist klein: Meist wählt man eine von zwei Karten, ein Ziel und gegebenenfalls eine Vermutung. Die Qualität der Entscheidung hängt jedoch davon ab, sichtbare Ablagen, bekannte Karten, Schutzstatus, bisherige Aktionen und Wahnsinnsrisiken korrekt zusammenzuführen.",
+    "interesting_dilemmas": "Soll man eine nützliche Karte behalten und dadurch möglicherweise verdächtig werden, oder sie für einen sofortigen Effekt abwerfen? Nutzt man einen mächtigen Wahnsinnseffekt und akzeptiert weitere Stabilitätsrisiken? Greift man die wahrscheinlich gefährlichste Person an oder ein Ziel, dessen Hand man besser einschätzen kann?",
+    "mistake_impact": "high",
+    "mistake_description": "Da eine einzige falsche Vermutung, ein schlecht gewähltes Ziel oder das Offenlegen der eigenen Hand zur sofortigen Eliminierung führen kann, sind lokale Fehler hart. Die kurze Runde verhindert jedoch, dass ein Fehler lange nachwirkt.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "push_your_luck"
+    ],
+    "description": "Man kennt nur einen kleinen Teil der Kartenverteilung und muss aus Effekten und Verhalten schließen, was noch im Umlauf ist. Neue Ziehungen verändern die Lage laufend. Wer wahnsinnig ist, trägt zusätzlich ein wachsendes, zufallsabhängiges Ausscheidensrisiko.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Lovecraftscher kosmischer Horror, verbotenes Wissen und der Verlust geistiger Stabilität",
+    "integration_level": "integrated",
+    "description": "Normale und wahnsinnige Karten bilden zwei Zustände mit unterschiedlichen Handlungsmöglichkeiten. Der Kontakt mit Wahnsinn eröffnet stärkere, oft aggressivere Effekte, erhöht aber das Risiko, an der eigenen Instabilität zu scheitern. Damit übersetzt das Spiel die Versuchung gefährlichen Wissens in eine klare Push-your-Luck-Struktur, auch wenn viele Grundeffekte weiterhin abstrakte Kartenmanipulation bleiben.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "social",
+      "humorous",
+      "tactical",
+      "competitive",
+      "suspicious",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt ausgespielte Karten, aktualisiert Vermutungen über die verbleibenden Hände, beobachtet Zielwahl und Reaktionen und hofft, nicht als nächstes enttarnt oder zufällig getroffen zu werden. Ausgeschiedene Personen bleiben bis zum schnellen Rundenende Zuschauer.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "accusation",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "suspicion",
+      "surprise",
+      "excitement",
+      "uncertainty"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "laughter",
+      "regret",
+      "cleverness",
+      "anticipation"
+    ],
+    "description": "Die emotionale Kurve ist kurz und spitz: Man fühlt sich mit nur einer Handkarte exponiert, freut sich über eine korrekte Schlussfolgerung und kann im nächsten Moment durch einen Blindtreffer oder die eigene Stabilitätsprüfung ausscheiden. Der schnelle Rundenwechsel verwandelt Frust häufig in Schadenfreude oder den Wunsch nach sofortiger Revanche."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads",
+      "theme"
+    ],
+    "description": "Humor entsteht weniger aus geschriebenen Witzen als aus dramatisch falschen Anschuldigungen, übertriebenem Misstrauen und dem absurden Scheitern an der eigenen Wahnsinnsstrategie. Eine expressive Gruppe verstärkt diesen Effekt erheblich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "take_that",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt wird über gezielte Karteneffekte ausgetragen. Man versucht, gegnerische Hände zu identifizieren, zwingt Kartenwechsel oder Abwürfe und eliminiert Personen direkt. Die Angriffe können willkürlich wirken, wenn kaum Informationen vorliegen, werden mit wachsender Kenntnis aber zunehmend gezielt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Abfolge aus Ziehen, einer Karte spielen und Effekt ausführen hält die Züge knapp. Das Spiel springt schnell zwischen Informationsgewinn, Angriff und Eliminierung; Stabilitätsprüfungen setzen zusätzliche kurze Spannungsspitzen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Aktive Wartezeit ist gering, weil Züge kurz sind und jede ausgespielte Karte neue Hinweise liefert. Nur eine frühe Eliminierung erzeugt echte Untätigkeit bis zum Ende der laufenden Runde.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht zu erfassen, doch gutes Spiel verlangt Kartenkenntnis, Erinnerung an Ablagen, Wahrscheinlichkeitsgefühl und ein Gespür dafür, wann Informationen belastbar genug für einen Angriff sind.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Rundenbeginn sind Informationen knapp; Angriffe beruhen häufiger auf Wahrscheinlichkeiten, zufälliger Zielwahl oder ersten Verhaltenssignalen.",
+    "midgame": "Mit jeder ausgespielten Karte verdichten sich die Hinweise. Schutz, bekannte Hände und wachsender Wahnsinn schaffen klarere Ziele und erhöhen zugleich das Risiko abrupter Ausfälle.",
+    "endgame": "Wenige verbleibende Personen und ein kleineres Kartendeck machen Schlussfolgerungen schärfer. Die Runde endet oft durch einen gezielten Treffer, einen Kartenvergleich, eine Stabilitätsprüfung oder den Wert der letzten Handkarte.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Der Kartenpool ist kompakt, doch Verteilung, Ziehreihenfolge, frühe Informationen, Zielwahl und der Zeitpunkt des Wahnsinns erzeugen stark wechselnde Runden. Die grundlegenden Entscheidungen wiederholen sich bewusst; langfristige Abwechslung kommt vor allem aus Menschenlesen, Risikoverläufen und unterschiedlichen Gruppendynamiken."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Abrupte Ausfälle durch Ziehglück und Stabilitätsprüfungen",
+      "why_it_may_bother_some_players": "Eine Runde kann trotz guter Deduktion durch einen glücklichen Blindtreffer oder eine misslungene Prüfung enden. Wer kurze, dramatische Varianz nicht mag, kann dies als willkürlich empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Persönliche Angriffe und direkte Eliminierung",
+      "why_it_may_bother_some_players": "Viele Effekte wählen eine konkrete Person als Ziel und können sie sofort aus der Runde entfernen. Konfliktscheue Gruppen könnten die Angriffe als unangenehm statt spielerisch empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Warten nach früher Eliminierung",
+      "why_it_may_bother_some_players": "Wer früh ausscheidet, trifft bis zum Rundenende keine Entscheidungen mehr. Die Runden sind zwar kurz, vollständige Spielereliminierung bleibt aber Bestandteil des Erlebnisses.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Nutzen sichtbarer und kurzzeitig bekannter Informationen",
+      "why_it_may_bother_some_players": "Wer Ablagen, frühere Aussagen und aufgedeckte Hände schlecht behält, verliert einen Teil der deduktiven Kontrolle und ist stärker auf Vermutungen angewiesen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst enge Grundschleife",
+      "why_it_may_bother_some_players": "Jeder Zug folgt derselben sehr knappen Struktur, und viele Karteneffekte kehren häufig wieder. Wer breite strategische Entwicklung erwartet, kann die Wiederholung trotz wechselnder Situationen als begrenzt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Spiele mit sehr hoher direkter Interaktion mögen",
+      "aus wenigen Hinweisen Wahrscheinlichkeiten und gegnerische Handkarten ableiten möchten",
+      "Bluff, Anschuldigungen und spielerische Schadenfreude am Tisch genießen",
+      "Push-your-Luck-Entscheidungen mit der Möglichkeit eines abrupten Scheiterns reizvoll finden",
+      "kurze Runden bevorzugen, in denen Fehler und Glückstreffer sofortige Folgen haben",
+      "thematisch begründete Regelvarianten gegenüber rein dekorativem Horror schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien und den Aufbau eines eigenen Spielbereichs suchen",
+      "direkte Angriffe oder Spielereliminierung frustrierend finden",
+      "starke Ergebnisschwankungen durch Kartenziehen und Prüfungen vermeiden möchten",
+      "vollständige Kontrolle und verlässlich planbare Züge erwarten",
+      "sich ungern Karteninformationen merken oder andere Personen bluffend lesen",
+      "mit kosmischem Horror und Wahnsinn als Thema wenig anfangen können"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "bluff_heavy",
+      "push_your_luck",
+      "reactive",
+      "swingy",
+      "social",
+      "low_downtime",
+      "thematic",
+      "story_generating"
+    ],
+    "similar_experience_tags": [
+      "compact_social_deduction",
+      "tactical_take_that",
+      "push_your_luck_deduction",
+      "hidden_hand_conflict",
+      "fast_elimination_game"
+    ],
+    "primary_experience_family": "Kompaktes Bluff- und Deduktionsspiel mit Spielereliminierung",
+    "secondary_experience_families": [
+      "Push-your-Luck-Kartenspiel",
+      "Direkt konfrontatives Handmanagement",
+      "Soziales Mikrospiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Lovecraft Letter ist ein kompaktes Bluff-, Deduktions- und Angriffsspiel, in dem man eine Karte zieht, eine von zwei Handkarten ausspielt und gegnerische Hände zu enttarnen oder zu eliminieren versucht. Sichtbare Ablagen, Karteneffekte und Verhalten liefern Hinweise, doch Ziehglück und verborgene Informationen halten die Lage unsicher. Wahnsinnskarten sind der besondere Kern: Sie ermöglichen stärkere Effekte, erhöhen aber durch spätere Stabilitätsprüfungen das Risiko eines abrupten Selbstausscheidens. Das Spiel ist sehr interaktiv, taktisch, persönlich und emotional spitz; langfristige Planung spielt kaum eine Rolle. Kurze Züge begrenzen Wartezeit, obwohl früh Eliminierte bis zum Rundenende zuschauen. Es passt zu Gruppen, die direkte Angriffe, Bluff, Schadenfreude und kalkulierte Risiken mögen und deutliche Glücksschwankungen akzeptieren.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag Bluff und soziale Deduktion",
+      "mag taktische Anpassung",
+      "mag Push-your-Luck",
+      "mag kurze konfrontative Runden",
+      "mag thematisch begründete Risikomechanismen",
+      "akzeptiert Spielereliminierung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "mag keine direkte Konfrontation",
+      "möchte langfristig planen",
+      "mag keine Spielereliminierung",
+      "möchte vollständige Kontrolle",
+      "mag keine Memory-Elemente"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "bluffing",
+      "high_interaction",
+      "take_that",
+      "player_elimination",
+      "push_your_luck",
+      "hidden_information",
+      "tactical",
+      "swingy",
+      "low_downtime",
+      "cosmic_horror",
+      "sanity_checks"
+    ],
+    "embedding_text": "Lovecraft Letter ist ein stark verdichtetes Karten- und Deduktionsspiel: Man hält gewöhnlich nur eine Karte, zieht eine zweite und spielt eine davon aus. Effekte liefern Informationen, schützen, tauschen oder vergleichen Hände, erzwingen Abwürfe und eliminieren Gegner direkt. Der Kernreiz liegt darin, aus sichtbaren Ablagen, früheren Effekten, Zielwahl und Verhalten auf verborgene Karten zu schließen, obwohl neue Ziehungen jede Gewissheit begrenzen. Die Interaktion ist sehr hoch und persönlich; fast jeder Zug betrifft eine konkrete andere Person. Wahnsinnskarten unterscheiden das Spiel von einer rein minimalistischen Deduktionsstruktur. Wer dem Wahnsinn verfallen ist, kann stärkere Effekte nutzen, muss in späteren Zügen jedoch Stabilitätsprüfungen bestehen und riskiert ein abruptes Selbstausscheiden. Dadurch verbindet das Spiel taktische Deduktion mit Push-your-Luck, deutlichen Glücksschwankungen und dramatischen Wendungen. Langfristige Planung ist schwach, kurzfristige Anpassung, Wahrscheinlichkeitsabschätzung, Bluff und Risikomanagement sind zentral. Züge verlaufen schnell; während fremder Züge beobachtet man neue Informationen und mögliche Bedrohungen. Frühe Eliminierung erzeugt vorübergehende Untätigkeit, wird aber durch kurze Runden begrenzt. Das kosmische Horrorthema ist mechanisch vor allem über verlockende, selbstgefährdende Wahnsinnseffekte integriert. Typische Emotionen sind Spannung, Misstrauen, Triumph, Frust, Überraschung und Schadenfreude. Geeignet ist es für Gruppen, die direkte Angriffe, soziale Lesbarkeit und swingige Kurzpartien mögen; weniger passend für Menschen, die planbare Strategie, geringe Varianz oder konfliktfreies Spielen bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humor und Intensität des Table Talks hängen stark von der jeweiligen Gruppe ab.",
+      "Die wahrgenommene Härte der Zufallseffekte variiert je nachdem, ob die Gruppe kurze Runden als ausreichenden Ausgleich für abrupte Eliminierungen empfindet."
+    ]
+  }
+}

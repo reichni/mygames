@@ -1,0 +1,127 @@
+{
+  "id": 419195,
+  "name": "Fischen",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 40,
+  "maxPlaytime": 60,
+  "complexity": 1.87,
+  "rating": 7.21,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag strategische Stichspiele",
+    "mag taktische Anpassung",
+    "mag indirekte, hohe Interaktion",
+    "mag Handmanagement",
+    "mag langfristige Folgen kurzfristiger Entscheidungen",
+    "mag Kartengedächtnis und Informationsverfolgung",
+    "mag Aufholmechanismen",
+    "mag wenig Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Stichspiele mit Bedienpflicht",
+    "mag keinen Einfluss verdeckter Karten",
+    "möchte keine Karten mitzählen oder Decks verfolgen",
+    "mag keine langfristig nachwirkenden Fehler",
+    "sucht starke thematische Immersion",
+    "möchte jeden gewonnenen Stich eindeutig als Vorteil erleben"
+  ],
+  "comparison_keywords": [
+    "trick_taking",
+    "deck_building",
+    "hand_management",
+    "high_interaction",
+    "tactical",
+    "card_memory",
+    "intentional_losing",
+    "comeback_mechanism",
+    "low_downtime",
+    "shared_supply",
+    "long_term_consequences",
+    "reactive"
+  ],
+  "short_profile": {
+    "elevator_description": "Fischen ist ein Stichspiel, in dem gewonnene Karten nicht dauerhaft Punkte liefern, sondern später zum eigenen Nachziehstapel werden. Wer einen Stich verliert, erhält dafür neue Karten aus einem stärkeren Fangstapel und kann so in späteren Runden zurückschlagen. Der Reiz liegt im ungewöhnlichen Kreislauf aus Stichegewinnen, Deckaufbau und bewusst in Kauf genommenen Niederlagen.",
+    "core_hook": "Gewonnene Stiche bilden das eigene zukünftige Deck, während verlorene Stiche Zugang zu neuen, oft stärkeren Karten geben.",
+    "player_mindset": "Will ich diesen Stich wirklich gewinnen, welche Karten möchte ich für die nächste Runde in mein Deck übernehmen, und lohnt es sich, jetzt zu verlieren, um stärkeren Nachschub zu erhalten?"
+  },
+  "compact_summary": "Fischen ist ein interaktives Stichspiel, bei dem gewonnene Karten später das eigene Nachziehdeck bilden. Dadurch bewertet man jeden Stich doppelt: Er kann unmittelbar nützen, aber zugleich unerwünschte Karten in den zukünftigen Kartenkreislauf bringen. Wer keinen Stich gewinnt, erhält Nachschub aus einem gemeinsamen Fangstapel, der stärkere Werte und Sonderkarten einführt und Rückkehrmöglichkeiten schafft. Das Spiel verlangt Handmanagement, Timing, Kartengedächtnis und laufende Anpassung an die Mitspieler. Zufall durch Kartenverteilung und Nachziehreihenfolge ist spürbar, wird aber durch taktische Entscheidungen und zunehmend bekannte Deckinhalte begrenzt. Die Atmosphäre ist konzentriert, konkurrenzbetont und gelegentlich schadenfroh, bei wenig Downtime und ohne notwendige Verhandlung. Besonders passend ist es für Spieler, die Stichspiele mögen und kurzfristige Stichkontrolle mit langfristiger Deckentwicklung verbinden möchten.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Stichspiele mögen, aber eine ungewöhnliche langfristige Ebene suchen",
+      "gerne abwägen, ob ein kurzfristiger Sieg langfristig wirklich nützlich ist",
+      "ausgespielte Karten und die wahrscheinlichen Hände der anderen aufmerksam verfolgen",
+      "taktische Anpassung mit etwas Deckplanung verbinden möchten",
+      "Aufholmechanismen schätzen, die Rückstände in neue Möglichkeiten umwandeln",
+      "indirekte, aber ständig relevante Spielerinteraktion mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "mit Bedienpflicht und klassischer Stichlogik grundsätzlich wenig anfangen können",
+      "möglichst vollständige Kontrolle ohne verdeckte Karten oder Nachziehglück wünschen",
+      "ungern verfolgen, welche Karten bereits gespielt oder in fremde Decks gelangt sind",
+      "es frustrierend finden, wenn ein gewonnener Stich langfristig nachteilig sein kann",
+      "eine stark erzählerische oder immersiv thematische Erfahrung suchen",
+      "langfristige Folgen früher Fehlentscheidungen möglichst vermeiden möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "memory_burden",
+      "aspect": "Vorteil durch Karten- und Deckgedächtnis",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer sich gut merkt, welche starken Karten in welchem persönlichen Deck gelandet sind, kann spätere Stiche deutlich besser einschätzen. Spieler, die ungern Karten verfolgen, können sich dadurch im Nachteil fühlen."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Unterschiedlich wertvoller Nachschub aus dem Fangstapel",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Reihenfolge neuer Karten kann beeinflussen, wie stark eine verlorene Stichphase kompensiert wird. Einzelne besonders wirkungsvolle Karten können die wahrgenommene Fairness einer Runde beeinträchtigen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen unvorteilhafter Stichgewinne",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein falsch eingeschätzter Stich kann nicht nur sofort schaden, sondern unerwünschte Karten für spätere Runden im eigenen Deck festhalten."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrung mit Stichspielen und Kartenkreislauf",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Erfahrene Spieler erkennen früher, wann Verlieren wertvoll ist und welche Karten langfristig gefährlich sind. In gemischten Gruppen kann dieser Wissensvorsprung deutlich ausfallen."
+    },
+    {
+      "type": "other",
+      "aspect": "Ungewohnte Anreizstruktur",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer bei Stichspielen intuitiv jeden Stich gewinnen möchte, kann die notwendige Neubewertung von Gewinnen und Verlieren zunächst kontraintuitiv oder schwer lesbar finden."
+    }
+  ]
+}

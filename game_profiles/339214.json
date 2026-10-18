@@ -1,0 +1,325 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Hit!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem schnellen Kartenspiel spielt man Früchte aus und versucht, passende Karten aus der Tischmitte zu erbeuten, bevor ein Fehlschlag den Zug beendet. Der Reiz liegt im Abwägen zwischen einem sicheren Ausstieg und einem weiteren riskanten Versuch auf eine grössere Ausbeute. Die Partien fühlen sich leicht, direkt und von Schadenfreude sowie plötzlichen Wendungen geprägt an.",
+    "core_hook": "Jeder weitere ausgespielte Fruchtwert kann zusätzliche Beute bringen, aber ein unpassender Treffer lässt den gesamten aktuellen Zug scheitern.",
+    "player_mindset": "Wie viel habe ich bereits sicher in Aussicht, welche Treffer sind noch wahrscheinlich, und lohnt sich das Risiko eines weiteren Versuchs?",
+    "one_paragraph_summary": "Hit! ist ein kompaktes Push-your-Luck-Kartenspiel, in dem man Früchte ausspielt, passende Karten aus der gemeinsamen Auslage nimmt und rechtzeitig aufhören möchte. Die sichtbare Tischlage erlaubt einfache Wahrscheinlichkeitsüberlegungen, doch Kartenziehen und die wechselnde Auslage verhindern verlässliche Langzeitplanung. Andere Spieler beeinflussen die eigenen Chancen, indem sie begehrte Karten entfernen und die gemeinsame Situation verändern; die Interaktion bleibt dabei überwiegend indirekt. Spannung entsteht vor allem innerhalb einzelner Züge, wenn eine wachsende Ausbeute gegen das Risiko eines vollständigen Fehlschlags steht."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Fruchtkarten aus, prüft, ob sie zu Karten in der gemeinsamen Tischmitte passen, nimmt bei Treffern Beute und entscheidet nach erfolgreichen Schritten wiederholt, ob man den Zug beendet oder für weitere Karten und Punkte weitermacht. Dabei beobachtet man, welche Früchte verfügbar sind und welche Chancen die verbleibenden Karten ungefähr bieten.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Rechtzeitig aufhören",
+        "explanation": "Mit jedem Erfolg wächst die mögliche Ausbeute, zugleich kann ein weiterer Versuch den bisherigen Zug zunichtemachen."
+      },
+      {
+        "type": "probability_management",
+        "label": "Sichtbare Chancen einschätzen",
+        "explanation": "Die offene Auslage liefert Anhaltspunkte dafür, welche Fruchtwerte lohnend oder riskant sind, ohne den Ausgang vollständig berechenbar zu machen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf eine wechselnde Auslage reagieren",
+        "explanation": "Da Mitspieler Karten aus der Mitte nehmen und die Situation laufend verändern, sind kurzfristige Entscheidungen wichtiger als langfristige Pläne."
+      }
+    ],
+    "distinctive_traits": [
+      "Der gesamte Spannungsbogen eines Zuges konzentriert sich auf die wiederholte Entscheidung zwischen Sichern und Weitermachen.",
+      "Die offene Tischmitte verbindet leicht verständliches Push-your-Luck mit einer kleinen, aber relevanten Wahrscheinlichkeitsabschätzung.",
+      "Fehlschläge sind unmittelbar und sichtbar, wodurch auch einfache Entscheidungen Schadenfreude und kurze dramatische Momente erzeugen.",
+      "Die Konkurrenz verändert Chancen vor allem durch das Wegnehmen passender Karten statt durch komplexe Angriffe."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 8,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 5,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Auslage schafft Konkurrenz: Genommene Karten fehlen den anderen und verändern deren Trefferchancen. Die Interaktion ist spürbar, aber meist indirekt und weniger prägend als das eigene Risikomanagement.",
+    "tension": "Spannung entsteht in jedem Zug neu, sobald bereits gewonnene Beute durch einen weiteren Versuch gefährdet wird. Sie steigt schnell an und löst sich ebenso schnell durch Ausstieg oder Fehlschlag.",
+    "confrontation": "Man kann anderen günstige Karten wegnehmen und ihre Möglichkeiten verschlechtern, greift ihre Bestände jedoch nicht dauerhaft oder strategisch tief an.",
+    "planning_vs_reacting": "Langfristige Pläne spielen kaum eine Rolle. Entscheidend sind die aktuelle Auslage, die bereits erzielten Treffer und die Frage, ob man angesichts der momentanen Chancen weitermacht.",
+    "uncertainty_and_luck": "Kartenziehen bestimmt stark, ob ein Versuch gelingt. Sichtbare Informationen und die freiwillige Entscheidung zum Aufhören geben dem Zufall jedoch einen Rahmen, in dem Wahrscheinlichkeiten und Risikobereitschaft zählen.",
+    "communication": "Regelnotwendige Kommunikation ist gering. Kommentare, Anfeuern und Warnungen vor einem gierigen weiteren Versuch können die Partie beleben, sind aber nicht spielentscheidend.",
+    "downtime_and_parallel_play": "Die Züge laufen nacheinander und können nicht wirklich parallel abgewickelt werden. Da Entscheidungen kurz sind und das Risiko fremder Züge leicht mitzuverfolgen ist, bleibt die wahrgenommene Wartezeit meist gering.",
+    "humor": "Komik entsteht vor allem durch übermütiges Weitermachen, sofortige Fehlschläge und die Reaktionen der Gruppe. Das System liefert Anlässe, die Stärke des Humors hängt aber vom Tisch ab.",
+    "emotional_intensity": "Die Einsätze sind leichtgewichtig, doch einzelne Züge erzeugen deutliche Hoffnung, Gier, Erleichterung und Schadenfreude. Emotionen sind kurz und wiederholen sich häufig.",
+    "theme": "Die Früchte machen Werte und Übereinstimmungen anschaulich, bilden aber keine ausgeprägte Handlung oder Rolle ab. Das Thema ist überwiegend funktionale Kulisse.",
+    "player_agency": "Man kontrolliert vor allem, welche Karte man einsetzt und wann man aufhört. Der Ausgang einzelner Versuche bleibt stark zufallsabhängig, sodass sich Kontrolle eher im Umgang mit Risiko als im Erzwingen eines Ergebnisses zeigt.",
+    "mistakes_and_recovery": "Zu gieriges Weiterspielen kann einen guten Zug kosten, führt aber selten zu einer dauerhaft aussichtslosen Lage. Die hohe Varianz ermöglicht schnelle Rückschläge ebenso wie spätere Aufholzüge."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "shared_board_pressure"
+    ],
+    "description": "Alle greifen auf dieselbe offene Kartenauslage zu. Wer passende Früchte nimmt, verbessert die eigene Ausbeute und verändert zugleich die Optionen und Wahrscheinlichkeiten der anderen. Das verlangt Aufmerksamkeit, bleibt aber weniger konfrontativ als direkte Angriffe oder gezieltes Take-that.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "timing",
+      "opportunism",
+      "hand_management"
+    ],
+    "description": "Die Entscheidungen sind überschaubar und kurzfristig: Welche Frucht bietet angesichts der Auslage eine gute Chance, welche Beute ist erreichbar, und wann ist der richtige Moment zum Ausstieg? Die Tiefe entsteht weniger aus vielen Optionen als aus wiederholten Risikoentscheidungen unter unvollständiger Gewissheit.",
+    "interesting_dilemmas": "Ein früher Ausstieg schützt eine kleine Ausbeute, während ein weiterer Versuch einen deutlich besseren Zug ermöglichen kann. Gleichzeitig können attraktive Karten aus der Mitte verschwinden, wenn man Chancen nicht nutzt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schlechtes Einschätzen der sichtbaren Chancen oder unnötige Gier kann einen ganzen Zug kosten. Wegen der kurzen Horizonte und der Varianz bleiben solche Fehler meist aufholbar.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die offene Auslage zeigt einen Teil der relevanten Lage, doch der nächste Kartenwert und die Eingriffe der Mitspieler bleiben unsicher. Man kann Chancen grob einschätzen, aber keinen Zug verlässlich durchplanen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "comeback_support"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Ein spielerischer Wettstreit um verschiedene Früchte",
+    "integration_level": "decorative",
+    "description": "Fruchtsorten dienen vor allem als leicht erkennbare Kategorien für Treffer und Sammlungen. Die Entscheidungen würden mit anderen Symbolen nahezu gleich funktionieren; ein ausgeprägtes Rollen- oder Handlungserleben entsteht nicht.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "playful",
+      "tense",
+      "opportunistic",
+      "competitive",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten aus der Mitte verschwinden, schätzt die veränderten Chancen ein und beobachtet, ob der aktive Spieler seine Ausbeute sichert oder zu lange weitermacht. Häufig begleiten kurze Kommentare und Reaktionen die Risikomomente.",
+    "communication_style": [
+      "table_talk",
+      "minimal"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "greed",
+      "surprise",
+      "relief"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "frustration",
+      "excitement",
+      "hope",
+      "regret"
+    ],
+    "description": "Das Spiel erzeugt kurze emotionale Spitzen: Hoffnung vor dem nächsten Versuch, Gier nach einem Erfolg, Erleichterung beim rechtzeitigen Ausstieg und Frust oder Schadenfreude beim Fehlschlag. Die Stimmung bleibt durch den schnellen Wechsel der Chancen meist leicht."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Besonders komisch sind selbstverschuldete Fehlschläge nach demonstrativem Übermut. Das Spiel schafft solche Situationen regelmässig, doch lebhafte Reaktionen der Gruppe machen einen grossen Teil des Humors aus.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch den Zugriff auf dieselben Karten und das Wegnehmen günstiger Gelegenheiten. Er ist klar wahrnehmbar, aber selten persönlich oder zerstörerisch.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus kurzen, leicht lesbaren Zügen mit einer wiederkehrenden Abfolge aus Ausspielen, Prüfen, Beute nehmen und der Entscheidung über das Weitermachen. Dadurch entsteht ein zügiger Rhythmus mit kleinen Spannungsspitzen statt langer Aufbauphasen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da nur der aktive Spieler handelt, gibt es formale Wartezeit. Die Züge sind jedoch meist kurz, und das Beobachten der offenen Auslage sowie des aktuellen Risikos hält die übrigen Spieler zumindest teilweise beteiligt.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidungen sind schnell verständlich; bessere Einschätzung zeigt sich vor allem darin, sichtbare Wahrscheinlichkeiten, verfügbare Früchte und den Wert eines sicheren Ausstiegs nüchterner zu beurteilen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Schon früh werden die Grundmuster sichtbar: kleine sichere Gewinne stehen gegen die Versuchung, mit einem weiteren Treffer schneller davonzuziehen.",
+    "midgame": "Die wechselnde Auslage und unterschiedliche Zwischenstände erhöhen den Druck, gute Gelegenheiten zu nutzen. Erfolgsserien und Fehlschläge können die Führung rasch verändern.",
+    "endgame": "Mit näher rückendem Ziel werden sichere Ausstiege wertvoller, während zurückliegende Spieler eher grosse Risiken eingehen. Der Abschluss kann durch einen glücklichen Lauf plötzlich erfolgen.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Die Regeln und grundlegenden Entscheidungen bleiben von Partie zu Partie ähnlich. Unterschiedliche Kartenfolgen, wechselnde Auslagen und die Risikobereitschaft der Gruppe sorgen dennoch für variierende Verläufe und emotionale Höhepunkte."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss der Kartenfolge",
+      "why_it_may_bother_some_players": "Gute Wahrscheinlichkeitsentscheidungen garantieren keinen Erfolg, und einzelne glückliche Serien können Zwischenstände deutlich verändern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrende Risikoentscheidung",
+      "why_it_may_bother_some_players": "Wer vielfältige strategische Wege oder langfristigen Aufbau erwartet, kann die wiederholte Frage nach Aufhören oder Weitermachen als schmal empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Plötzliche Erfolgs- und Fehlschlagsserien",
+      "why_it_may_bother_some_players": "Ein starker Lauf kann Rückstände schnell drehen, wodurch sorgfältiges Spiel weniger ausschlaggebend wirken kann als gewünscht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Früchte als funktionale Symbolik",
+      "why_it_may_bother_some_players": "Die Gestaltung vermittelt keine ausgeprägte Rolle oder Geschichte; thematische Immersion ist nicht Teil des Kernreizes.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, wiederholte Push-your-Luck-Entscheidungen mögen",
+      "Wahrscheinlichkeiten grob einschätzen möchten, ohne ein vollständig berechenbares Spiel zu erwarten",
+      "Freude an plötzlichen Wendungen und aufholbaren Rückständen haben",
+      "leichte Konkurrenz um eine gemeinsame Auslage mögen",
+      "Schadenfreude und lebhafte Reaktionen auf riskante Züge unterhaltsam finden"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien und mehrere deutlich unterschiedliche Entwicklungswege suchen",
+      "starken Einfluss des Kartenglücks als unfair empfinden",
+      "ein immersives Thema oder emergente Geschichten erwarten",
+      "wiederkehrende Entscheidungen zwischen Sichern und Weitermachen schnell monoton finden",
+      "Ergebnisse möglichst vollständig durch planbare Entscheidungen kontrollieren möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "swingy",
+      "playful",
+      "race_like",
+      "comeback_friendly",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "light_push_your_luck",
+      "tactical_set_collection",
+      "shared_display_competition",
+      "probability_driven_card_game",
+      "swingy_tactical_race"
+    ],
+    "primary_experience_family": "Push-your-Luck-Kartenspiel",
+    "secondary_experience_families": [
+      "Taktisches Sammelspiel",
+      "Leichtes Wahrscheinlichkeits- und Risikospiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Hit! ist ein leichtes Push-your-Luck-Kartenspiel um Früchte in einer gemeinsamen Auslage. Man spielt Karten aus, nimmt bei passenden Treffern Beute und entscheidet wiederholt, ob man den aktuellen Gewinn sichert oder für eine grössere Ausbeute weitermacht. Ein Fehlschlag kann den Zug zunichtemachen, weshalb Spannung vor allem aus Gier, Wahrscheinlichkeitsabschätzung und rechtzeitigem Aufhören entsteht. Die Interaktion ist mittelstark und überwiegend indirekt: Mitspieler entfernen begehrte Karten und verändern damit die Chancen. Langfristige Planung ist kaum möglich; taktische Anpassung und Kartenglück dominieren. Die Züge sind kurz, gut zu beobachten und erzeugen häufig Schadenfreude oder Erleichterung. Das Spiel passt zu Gruppen, die schnelle Risikoentscheidungen, deutliche Zufallsschwankungen und aufholbare Rückstände mögen, weniger zu Spielern mit Wunsch nach strategischer Tiefe oder hoher Ergebniskontrolle.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag taktische Anpassung",
+      "mag kurze Risikoentscheidungen",
+      "mag plötzliche Wendungen",
+      "mag gemeinsame Auslagen",
+      "mag aufholbare Rückstände",
+      "mag leichte Schadenfreude"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "sucht langfristige Planung",
+      "möchte hohe Ergebniskontrolle",
+      "sucht strategische Vielfalt",
+      "erwartet starke thematische Immersion",
+      "mag keine wiederkehrenden Risikoabwägungen"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "card_draw",
+      "shared_display",
+      "risk_management",
+      "probability_assessment",
+      "tactical",
+      "swingy",
+      "indirect_interaction",
+      "set_collection",
+      "comeback_friendly",
+      "lightweight",
+      "schadenfreude"
+    ],
+    "embedding_text": "Hit! ist ein leichtes, taktisches Push-your-Luck-Kartenspiel mit einer gemeinsamen Fruchtauslage. Im eigenen Zug spielt man Früchte aus, sucht passende Treffer in der Mitte, nimmt Beute und entscheidet nach Erfolgen, ob man den Gewinn sichert oder weiter riskiert. Der zentrale Konflikt liegt zwischen einer kleinen sicheren Ausbeute und der Aussicht auf einen stärkeren Zug, der durch einen unpassenden weiteren Versuch scheitern kann. Sichtbare Karten ermöglichen grobe Wahrscheinlichkeitsabschätzungen, doch die Kartenfolge beeinflusst Erfolg und Ergebnis deutlich. Langfristige Planung spielt kaum eine Rolle; wichtiger sind taktische Anpassung, Timing, Handmanagement und die Bereitschaft, nach Veränderungen der Auslage umzudenken. Die Interaktion ist mittelstark und indirekt: Alle konkurrieren um dieselben Karten, sodass jeder Treffer Optionen entfernt und Chancen verschiebt. Fremde Züge sind kurz und wegen ihres Risikos gut zu beobachten. Kommunikation ist nicht erforderlich, aber Kommentare, Anfeuern und Schadenfreude verstärken die spielerische Atmosphäre. Das Fruchtthema dient hauptsächlich als anschauliche Symbolik und erzeugt weder starke Rollenbindung noch eine ausgeprägte Geschichte. Typische Emotionen sind Erwartung, Gier, Erleichterung, Überraschung, Frust und Schadenfreude. Glücksserien ermöglichen Aufholjagden, können aber Spielern mit hohem Kontrollbedürfnis willkürlich erscheinen. Das Spiel passt zu Menschen, die schnelle Risikoentscheidungen, wechselnde Chancen und leichte Konkurrenz mögen; strategische Vielfalt, tiefe Planung oder thematische Immersion stehen nicht im Vordergrund."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Einzelne Detailregeln und die genaue Tragweite eines Fehlschlags konnten nicht anhand eines offiziellen Regeltexts verifiziert werden.",
+      "Die Stärke der direkten Einflussnahme auf Mitspieler kann je nach konkreter Kartenauslage und Regelvariante leicht abweichen."
+    ]
+  }
+}

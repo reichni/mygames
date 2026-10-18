@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "High Society",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In High Society bietet man mit einem begrenzten, nicht wechselbaren Geldvorrat auf Statussymbole und versucht, Skandale möglichst günstig abzuwehren. Der Reiz liegt weniger im Wert einzelner Karten als darin, Zahlungsbereitschaft, Restvermögen und Nervosität der anderen einzuschätzen. Die Partie fühlt sich elegant, angespannt und zunehmend riskant an, weil ihr Ende unvorhersehbar näher rückt und die ärmste Person unabhängig von ihrem Prestige verliert.",
+    "core_hook": "Man muss mehr Prestige als die Konkurrenz ersteigern, darf dabei aber keinesfalls mit dem geringsten Restvermögen enden.",
+    "player_mindset": "Wie viel kann ich jetzt ausgeben, ohne am unvorhersehbaren Ende als ärmste Person aus der Wertung zu fallen, und wer lässt sich zu einem überteuerten Gebot drängen?",
+    "one_paragraph_summary": "High Society ist ein kompaktes Auktionsspiel über relative Zahlungsbereitschaft. Positive Karten werden offen hochgeboten; bei negativen Karten zahlt dagegen, wer aussteigt, während die letzte verbleibende Person den Nachteil nimmt. Da Geldkarten nicht gewechselt werden und ausgegebene Scheine dauerhaft fehlen, zählt neben der Summe auch die Stückelung. Die offene Vermögenslage ermöglicht scharfe Einschätzungen, doch das zufällige Partieende verhindert perfekte Kalkulation. Besonders prägend ist die doppelte Wertung: Prestige entscheidet nur unter denen, die nicht das wenigste Geld behalten haben."
+  },
+  "core_experience": {
+    "what_you_do": "Man steigert mit festen Geldkarten auf offen aufgedeckte Luxus- und Prestigekarten, entscheidet bei jeder Gebotsrunde zwischen Weiterbieten und Aussteigen und verwaltet dabei nicht nur den Gesamtwert, sondern auch die unflexible Stückelung des eigenen Geldes. Bei negativen Karten kehrt sich der Druck um: Aussteigende bezahlen ihre bisherigen Gebote, während die letzte verbleibende Person den Nachteil erhält. Gleichzeitig verfolgt man die Ausgaben der Konkurrenz, weil am Ende die Person mit dem geringsten Restvermögen ausscheidet.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Zahlungsbereitschaft lesen",
+        "explanation": "Jede Auktion verlangt eine Einschätzung, wie dringend die anderen die Karte brauchen, wie viel Geld sie noch besitzen und ob ihr aktuelles Gebot glaubwürdig weiter steigen kann."
+      },
+      {
+        "type": "risk_management",
+        "label": "Prestige gegen Zahlungsfähigkeit abwägen",
+        "explanation": "Ein gewonnener Luxus kann wertvoll sein, doch zu hohe Ausgaben drohen die gesamte Prestigewertung durch den Armuts-Ausschluss wertlos zu machen."
+      },
+      {
+        "type": "hand_management",
+        "label": "Unteilbare Geldkarten verwalten",
+        "explanation": "Da es kein Wechselgeld gibt, kann eine ungünstige Stückelung spätere Gebote erschweren; kleine Scheine bieten Flexibilität, große Scheine Reichweite."
+      },
+      {
+        "type": "timing",
+        "label": "Unter unsicherem Partieende handeln",
+        "explanation": "Niemand weiß genau, wann die Partie endet. Dadurch muss man entscheiden, ob man Reserven für spätere Gelegenheiten hält oder vorhandene Chancen nutzt, bevor keine weitere Auktion mehr kommt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Person mit dem geringsten Restvermögen verliert unabhängig vom gesammelten Prestige, wodurch Sparsamkeit und Statusjagd gleichzeitig relevant bleiben.",
+      "Positive und negative Karten erzeugen zwei gegensätzliche Auktionslogiken: einmal bezahlt der Gewinner, einmal bezahlen die Aussteigenden.",
+      "Geld ist offen und endlich, kann aber nicht gewechselt werden; deshalb ist die Stückelung ebenso wichtig wie der nominelle Restwert.",
+      "Das zufällige Ende wird durch das Aufdecken bestimmter Karten ausgelöst und macht jede späte Auktion potenziell zur letzten.",
+      "Multiplikatoren und Halbierungseffekte verändern den Wert des gesamten bisherigen Kartenbestands und können die relative Lage abrupt verschieben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung ist relativ zu den Mitspielern: Der Wert einer Karte hängt von ihren bisherigen Erwerbungen, ihrem Restgeld und ihrer Bereitschaft zum Weiterbieten ab. Man kann Preise treiben, Gegner zu unvorteilhaften Stückelungen zwingen und bei negativen Auktionen ihre Schmerzgrenzen testen.",
+    "tension": "Der begrenzte Geldvorrat, der Ausschluss der ärmsten Person und das ungewisse Ende erzeugen dauerhaften Druck. Besonders spät kann ein einziges Gebot darüber entscheiden, ob man Prestige gewinnt oder trotz guter Sammlung vollständig ausscheidet.",
+    "confrontation": "Die Konkurrenz ist unmittelbar, aber überwiegend wirtschaftlich und psychologisch statt destruktiv. Man greift keine Auslage direkt an, kann andere jedoch bewusst überbieten, zum Zahlen drängen oder mit einem Nachteil sitzen lassen.",
+    "planning_vs_reacting": "Eine grobe Ausgabenstrategie und flexible Geldstückelung sind wichtig, doch jede neue Karte und jedes gegnerische Gebot verlangt taktische Neubewertung. Langfristige Planung bleibt wegen der unbekannten Kartenreihenfolge und des variablen Endes begrenzt.",
+    "uncertainty_and_luck": "Die Reihenfolge der Status- und Unglückskarten sowie der Zeitpunkt des Endes sind zufällig. Zufall bestimmt damit Gelegenheiten und Zeitdruck, während die Ergebnisse der Auktionen überwiegend aus Entscheidungen und gegenseitiger Einschätzung entstehen.",
+    "communication": "Verbale Verhandlung ist nicht erforderlich; die Gebote selbst bilden die zentrale Kommunikation. Kommentare, Täuschungsversuche und sichtbare Nervosität können das psychologische Spiel verstärken, sind aber nicht systemisch notwendig.",
+    "downtime_and_parallel_play": "Alle verfolgen dieselbe Auktion und müssen nach jedem Gebot reagieren, weshalb kaum echte Wartezeit entsteht. Parallel ausgeführt wird wenig, doch die ständige Beteiligung hält das Tempo hoch.",
+    "humor": "Komik entsteht gelegentlich durch grotesk überteuerte Statuskäufe, Schadenfreude bei Skandalen oder das Ausscheiden einer scheinbar führenden Person wegen Geldmangels. Sie ist ein Nebenprodukt der Gruppe, nicht der Hauptzweck.",
+    "emotional_intensity": "Gebotsduelle erzeugen Nervosität, Triumph und Reue. Das Ende kann starke Erleichterung oder Frustration auslösen, weil eine prestigeträchtige Sammlung durch den geringsten Geldrest wertlos werden kann.",
+    "theme": "Die Mechanismen stützen die Satire auf gesellschaftlichen Status: Luxus wird irrational teuer, Skandale kosten Geld, und wer sich für Prestige finanziell ruiniert, fällt aus der Gesellschaft. Das Thema erklärt die Regeln gut, bleibt aber eher pointierte ökonomische Satire als immersive Rollenverkörperung.",
+    "player_agency": "Gebotshöhe, Ausstiegszeitpunkt und Geldstückelung liegen vollständig bei den Spielern. Die Kartenreihenfolge begrenzt die Vorhersehbarkeit, nimmt den Entscheidungen aber nicht ihre starke Wirkung.",
+    "mistakes_and_recovery": "Überzahlungen und ungeschickte Stückelung sind dauerhaft, weil ausgegebenes Geld nicht zurückkehrt. Gegner können eine erkennbare Schwäche ausnutzen; dennoch können günstige spätere Käufe, gegnerische Überausgaben oder ein passender Endzeitpunkt die Lage noch verändern."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Die gemeinsame Auktion ist das gesamte Spielfeld. Gebote verändern unmittelbar die Kosten und Optionen aller anderen, während offene Geldbestände und erworbene Karten ständig neue relative Werte schaffen. Interaktion erfolgt vor allem durch Preisdruck, Ausstiegstiming und das Ausnutzen gegnerischer Bedürfnisse, nicht durch Angriffe auf bereits erworbene Karten.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "hand_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "threat_assessment"
+    ],
+    "description": "Der Entscheidungsraum ist formal eng, aber relational dicht: weiterbieten, mit welcher Geldkarte erhöhen oder aussteigen. Dafür müssen Kartenwert, eigener Prestigezustand, Restvermögen, Stückelung, gegnerische Reserven und die Möglichkeit eines nahen Endes gleichzeitig bewertet werden.",
+    "interesting_dilemmas": "Eine attraktive Karte kann den eigenen Punktestand deutlich verbessern, doch jeder zusätzliche Schein erhöht das Risiko, als ärmste Person auszuscheiden. Kleine Geldkarten sind für präzise Gebote wertvoll, können aber früh verbraucht werden; große Karten sparen Schritte, führen jedoch leicht zu Überzahlungen. Bei negativen Auktionen muss man wählen, ob man jetzt sicher bezahlt oder länger bleibt und riskiert, den gesamten Nachteil zu erhalten.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein zu hohes Gebot kostet dauerhaft Geld und kann zugleich die spätere Gebotsflexibilität zerstören. Besonders schwer wiegt es, den relativen Geldstand falsch einzuschätzen und trotz hoher Prestigeausbeute am Ende ausgeschlossen zu werden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Karten erscheinen in unbekannter Reihenfolge, und das Ende tritt ein, sobald genügend Endauslöser aufgedeckt wurden. Dadurch ist weder sicher, welche Gelegenheiten noch kommen, noch wie viele Auktionen verbleiben. Die offenen Geldbestände reduzieren Informationsunsicherheit, doch gegnerische Schmerzgrenzen bleiben psychologisch ungewiss.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Wohlhabende Mitglieder der feinen Gesellschaft ersteigern Luxus und gesellschaftliches Prestige, während sie Skandale und finanzielle Blamage vermeiden.",
+    "integration_level": "supported",
+    "description": "Die zentrale Pointe ist mechanisch klar: Status kostet, Unglück muss abgewehrt werden, und wer sich finanziell am stärksten verausgabt, wird trotz äußerem Glanz ausgeschlossen. Multiplikatoren und Halbierungen wirken abstrakter, passen aber als gesellschaftlicher Aufstieg beziehungsweise Skandal in die satirische Rahmung.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "focused",
+      "competitive",
+      "tactical",
+      "opportunistic",
+      "analytical"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klar getrennte Einzelzüge: Alle beobachten fortlaufend die Gebote, rechnen Restvermögen und Stückelungen nach und entscheiden, ob sie beim nächsten Umlauf erhöhen oder aussteigen. Auch nach dem eigenen Gebot bleibt man unmittelbar beteiligt.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "pressure",
+      "cleverness",
+      "regret"
+    ],
+    "secondary": [
+      "triumph",
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "rivalry"
+    ],
+    "description": "Die emotionale Kurve entsteht aus wiederholten Mutproben: Man freut sich über einen günstigen Zuschlag, bereut ein Gebot sofort nach dem Ausstieg der Konkurrenz oder hofft, dass die Partie endet, bevor die eigene knappe Kasse offengelegt wird. Der Ausschluss der ärmsten Person macht selbst eine scheinbare Führung fragil."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Humor entsteht vor allem aus der satirischen Diskrepanz zwischen Prestige und finanzieller Vernunft sowie aus überzogenen Gebotsduellen. Wie häufig darüber gelacht wird, hängt stark vom Ton der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "economic_pressure",
+      "racing",
+      "positional_pressure",
+      "resource_denial"
+    ],
+    "description": "Konflikt entsteht durch konkurrierende Gebote und den Versuch, andere zu hohen Ausgaben zu bewegen. Bei negativen Karten kann man Gegner unter Druck setzen, entweder Geld zu verlieren oder den Nachteil zu nehmen. Bereits erworbene Karten werden jedoch nicht zerstört oder gestohlen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus einer schnellen Folge gemeinsamer Auktionen. Die Regeln bieten wenige Handlungsoptionen, doch jede Erhöhung verändert die Lage sichtbar; dadurch entsteht ein konzentrierter Rhythmus aus Gebot, Prüfung und Ausstieg.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Wartezeit ist gering, weil jede Person in derselben Auktion steckt und fremde Gebote sofort die eigene Entscheidung verändern. Kurze Denkpausen können bei knappen Geldständen auftreten, ohne die Beteiligung der übrigen Gruppe aufzuheben.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, während gutes Spiel genaue Geldbeobachtung, Bewertung relativer Kartenwerte, Stückelungsmanagement und ein Gefühl für gegnerische Schmerzgrenzen verlangt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Auktionen wirken vergleichsweise offen: Geldreserven sind groß, doch niemand weiß, ob eine Karte günstig ist oder ob später bessere Werte erscheinen. Bereits hier kann eine Überzahlung die gesamte Partie prägen.",
+    "midgame": "Unterschiedliche Prestigeprofile und Geldstückelungen machen die Interessen lesbarer. Multiplikatoren, Halbierungen und negative Karten können bestehende Pläne neu bewerten und gezielte Gebotsduelle auslösen.",
+    "endgame": "Mit jedem aufgedeckten Endauslöser wächst die Möglichkeit, dass die aktuelle Auktion die letzte relevante Entscheidung ist. Restvermögen wird nun ebenso kritisch wie Prestige, und das tatsächliche Ende kann plötzlich eintreten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "abrupt",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Der Kartenbestand ist überschaubar, doch Reihenfolge, Endzeitpunkt, Preisbildung und unterschiedliche Risikobereitschaft erzeugen stark wechselnde Auktionen. Die grundlegende Strategie bleibt stabil, während die konkreten Werte und psychologischen Dynamiken von Partie zu Partie variieren."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen früher Überzahlungen",
+      "why_it_may_bother_some_players": "Ausgegebenes Geld und verlorene Stückelungsflexibilität lassen sich kaum reparieren; ein schlecht eingeschätztes frühes Gebot kann die späteren Optionen stark einschränken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Unvorhersehbarer Partieabschluss",
+      "why_it_may_bother_some_players": "Die Partie kann enden, bevor zurückgehaltenes Geld oder eine geplante Aufholjagd eingesetzt werden kann. Wer einen klar planbaren Schluss bevorzugt, kann dies als unbefriedigend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Einfluss der Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Frühe Multiplikatoren, Halbierungen oder eine ungewöhnlich schnelle Folge von Endauslösern können den Wert vorheriger Entscheidungen deutlich verändern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Psychologischer und wirtschaftlicher Gebotsdruck",
+      "why_it_may_bother_some_players": "Das Spiel belohnt es, gegnerische Bedürfnisse auszunutzen und andere zu Überzahlungen oder unangenehmen Ausstiegen zu drängen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung nach schlechtem Geldmanagement",
+      "why_it_may_bother_some_players": "Wer zu viel Geld oder wichtige kleine Scheine verbraucht hat, kann zwar noch auf Fehler der Konkurrenz hoffen, besitzt aber nur wenige direkte Wege zur Wiederherstellung seiner Flexibilität.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Auktionen mögen, bei denen der Wert einer Karte vollständig von der aktuellen Gruppe abhängt",
+      "gerne Restvermögen, Stückelungen und Zahlungsbereitschaft der Konkurrenz beobachten",
+      "knappe Entscheidungen zwischen sofortigem Gewinn und langfristiger Sicherheit schätzen",
+      "mit einem unvorhersehbaren Partieende und kalkuliertem Risiko umgehen können",
+      "direkte wirtschaftliche Interaktion ohne zerstörerische Angriffe mögen",
+      "einfache Handlungsregeln mit psychologischer Tiefe bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Aufbauplan verfolgen möchten",
+      "frühe Fehlentscheidungen leicht korrigieren können wollen",
+      "ein zufällig ausgelöstes, potenziell abruptes Ende ablehnen",
+      "Gebotsduelle und das Lesen gegnerischer Schmerzgrenzen nicht mögen",
+      "vollständig berechenbare Kartenfolgen und langfristige Planung bevorzugen",
+      "wirtschaftlichen Druck als unangenehm konfrontativ empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "reactive",
+      "unforgiving",
+      "serious",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "interactive_auction_game",
+      "economic_push_and_pull",
+      "psychological_bidding",
+      "tactical_risk_management",
+      "shared_market_competition"
+    ],
+    "primary_experience_family": "Interaktives Auktions- und Risikomanagementspiel",
+    "secondary_experience_families": [
+      "Psychologisches Wirtschaftsspiel",
+      "Taktisches Handmanagement",
+      "Relative Mehrheiten- und Vermögenskonkurrenz"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "High Society ist ein hochinteraktives Auktionsspiel, in dem Luxus- und Prestigekarten mit einem festen Vorrat unteilbarer Geldkarten ersteigert werden. Positive Karten belohnen das höchste Gebot; bei negativen Karten zahlen die Aussteigenden, während die letzte verbleibende Person den Nachteil nimmt. Zentral ist der Ausschluss der Person mit dem geringsten Restvermögen: Prestige zählt nur, wenn man sich nicht finanziell ruiniert hat. Deshalb beobachtet man ständig Geldstand, Stückelung und Kartenbestand der Konkurrenz. Die offene Information ermöglicht kalkuliertes Spiel, während zufällige Kartenreihenfolge und ein unvorhersehbares Ende taktische Anpassung verlangen. Das Erlebnis ist angespannt, schnell und psychologisch, mit wenig Downtime und ohne notwendige Verhandlung. Es passt besonders zu Spielern, die relative Werte, Gebotsduelle und riskante Abwägungen mögen.",
+    "preference_match_signals": [
+      "mag hochinteraktive Auktionen",
+      "mag psychologisches Lesen der Mitspieler",
+      "mag taktische Anpassung",
+      "mag knappes Ressourcenmanagement",
+      "mag kalkuliertes Risiko",
+      "mag geringe Downtime",
+      "mag einfache Regeln mit hoher Entscheidungstiefe"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine abrupten Spielenden",
+      "mag keinen Einfluss zufälliger Kartenreihenfolgen",
+      "möchte frühe Fehler leicht korrigieren können",
+      "mag keine wirtschaftliche Konfrontation",
+      "bevorzugt langfristig stabile Aufbaupläne",
+      "mag keine Gebotsmechanismen"
+    ],
+    "comparison_keywords": [
+      "auction",
+      "high_interaction",
+      "psychological_bidding",
+      "risk_management",
+      "money_management",
+      "open_information",
+      "variable_ending",
+      "economic_pressure",
+      "low_downtime",
+      "tactical",
+      "hand_management",
+      "high_agency"
+    ],
+    "embedding_text": "High Society ist ein konzentriertes Auktionsspiel über Prestige, Zahlungsbereitschaft und die Gefahr finanzieller Selbstüberschätzung. Die Spieler bieten mit einem festen Vorrat offen sichtbarer, nicht wechselbarer Geldkarten auf Luxus- und Statuskarten. Bei positiven Karten zahlt der Höchstbietende; bei negativen Karten zahlen dagegen die Aussteigenden ihre bisherigen Gebote, während die letzte verbleibende Person den Nachteil erhält. Dadurch wechseln sich klassische Preisduelle und umgekehrte Auktionen mit unterschiedlichem psychologischem Druck ab. Entscheidend ist nicht nur das gesammelte Prestige: Wer am Ende das geringste Restvermögen besitzt, scheidet vor der Wertung aus. Jede Ausgabe muss deshalb gegen die relative Finanzlage der Konkurrenz abgewogen werden. Kleine Scheine schaffen Gebotsflexibilität, große Scheine Reichweite, können aber Überzahlungen erzwingen. Die offene Information unterstützt genaue Beobachtung und hohe Spieleragentur; Unsicherheit entsteht durch gegnerische Schmerzgrenzen, die Kartenreihenfolge und ein zufällig ausgelöstes Ende. Das Spiel fühlt sich schnell, angespannt, opportunistisch und wirtschaftlich konfrontativ an. Fremde Gebote sind ständig relevant, sodass kaum Downtime entsteht, obwohl wenig parallel gespielt wird. Das Thema der dekadenten Statusjagd stützt die Mechanismen satirisch, ohne starke Immersion oder Erzählung zu erzeugen. Typische Emotionen sind Druck, Triumph, Reue, Erleichterung und Schadenfreude. Reibung entsteht durch dauerhafte Überzahlungen, begrenzte Erholung und den abrupten Schluss. Besonders passend ist es für Spieler, die Auktionen, kalkuliertes Risiko, offene Geldinformation und psychologisches Lesen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Stärke von Tischgesprächen und Humor variiert deutlich mit der Gruppe.",
+      "Das empfundene Comeback-Potenzial hängt davon ab, ob Rückstand als zu wenig Prestige, zu wenig Geld oder ungünstige Geldstückelung verstanden wird."
+    ]
+  }
+}

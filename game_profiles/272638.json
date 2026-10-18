@@ -1,0 +1,382 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root: Exilanten und Partisanen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Dieses alternative Kartendeck ersetzt in Root das Standarddeck und verändert damit Handkarten, herstellbare Effekte und die taktische Bedeutung der vier Farben. Man sammelt und nutzt Karten weiterhin für fraktionsspezifische Aktionen, Herstellung und Dominanz, erhält aber stärker situative, interaktive und oft unmittelbar wirksame Fähigkeiten. Das Ergebnis ist ein etwas schärferes, reaktiveres Root, in dem Karten häufiger überraschende Wendungen ermöglichen.",
+    "core_hook": "Das Ersatzdeck macht Root nicht zu einem anderen Spiel, verschiebt seine Kartenebene aber von vielen dauerhaften Standardboni hin zu situativen Effekten, die Positionierung, Timing und gegnerische Pläne stärker berühren.",
+    "player_mindset": "Welche Karte sollte ich für meine Fraktionsaktionen behalten, welche jetzt herstellen, und wie kann ich einen situativen Effekt genau dann einsetzen, wenn er die Machtverhältnisse auf der Karte verändert?",
+    "one_paragraph_summary": "Exilanten und Partisanen ist ein vollständiges Ersatzdeck für Root und daher kein eigenständiges Spiel. Es behält die grundlegenden Funktionen der Karten bei, verändert aber die verfügbaren Herstellungseffekte und damit zahlreiche taktische Abwägungen. Viele Karten belohnen gutes Timing, genaue Kenntnis der Brettlage und das Ausnutzen kurzer Gelegenheitsfenster; Partisanenkarten können etwa Kämpfe in passenden Lichtungen verstärken, verlangen dafür aber einen schmerzhaften Kartenabwurf. Das Deck erhöht weder Verhandlung noch Zufall grundsätzlich, macht die Kartenhand jedoch interessanter als taktisches Werkzeug. Sein Wert zeigt sich besonders bei Gruppen, die Root bereits kennen und mehr Abwechslung sowie weniger dominante oder wenig spannende Effekte des Standarddecks wünschen."
+  },
+  "core_experience": {
+    "what_you_do": "Man ersetzt das Standarddeck von Root vollständig, zieht und verwaltet Karten wie gewohnt und entscheidet fortlaufend, ob sie für Fraktionsaktionen, Herstellung, Dominanz oder andere regelgebundene Zwecke wertvoller sind. Die neuen Effekte greifen häufiger direkt in Bewegung, Kampf, Kartenökonomie und Positionierung ein, sodass das richtige Einsatzfenster wichtiger wird.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Situative Werkzeuge",
+        "explanation": "Viele Effekte sind nur in bestimmten Brettlagen besonders stark. Man beobachtet deshalb genauer, wo sich ein kurzfristiges Fenster für Bewegung, Kampf oder Störung öffnet."
+      },
+      {
+        "type": "hand_management",
+        "label": "Mehrfachnutzung knapper Karten",
+        "explanation": "Eine Karte kann für die eigene Fraktion, zur Herstellung oder als taktischer Effekt wichtig sein. Das Deck verschärft die Frage, ob man sie behält, ausgibt oder für einen unmittelbaren Vorteil opfert."
+      },
+      {
+        "type": "interaction",
+        "label": "Interaktive Kartenwirkungen",
+        "explanation": "Mehrere Fähigkeiten reagieren auf gegnerische Präsenz oder verändern konkrete Konflikte, wodurch die Kartenebene enger mit dem gemeinsamen Spielplan verzahnt wird."
+      },
+      {
+        "type": "timing",
+        "label": "Entscheidende Einsatzfenster",
+        "explanation": "Starke Effekte sind häufig nicht pauschal nützlich, sondern verlangen den richtigen Moment und eine passende Position auf der Karte."
+      }
+    ],
+    "distinctive_traits": [
+      "Es ersetzt das gesamte gemeinsame Deck, ohne Fraktionen, Karte oder Grundablauf von Root auszutauschen.",
+      "Die Kartenfähigkeiten sind überwiegend situativer und stärker an konkrete Brettzustände gebunden als viele Effekte des Standarddecks.",
+      "Partisanenkarten verstärken Kämpfe in einer Farbe, verlangen dafür aber das Abwerfen aller andersfarbigen Karten und erzeugen dadurch eine markante Kosten-Nutzen-Entscheidung.",
+      "Das Deck entfernt einige berüchtigte Effekte des Standarddecks und verändert dadurch bekannte Machtspitzen und Gegenmaßnahmen.",
+      "Die Wirkung ist fraktionsabhängig: Kartenfarben, Herstellungsmöglichkeiten und Handkartenkosten sind für die asymmetrischen Fraktionen unterschiedlich wertvoll."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Grundinteraktion stammt aus Root: Gebietskontrolle, Kämpfe, Blockaden, Bündnisse und politische Einschätzungen bestimmen fast jede Entscheidung. Das Ersatzdeck verstärkt diese Verflechtung, weil viele Karten konkrete Konflikte oder Positionen beeinflussen.",
+    "tension": "Root erzeugt Druck durch fragile Positionen, sichtbare Punkteläufe und mögliche Angriffe. Das Deck ergänzt verdeckte taktische Möglichkeiten, sodass selbst ein scheinbar berechenbarer Kampf durch eine hergestellte Fähigkeit anders verlaufen kann.",
+    "confrontation": "Direkte Kämpfe und das Entfernen gegnerischer Einheiten bleiben zentral. Einige neue Karten machen diese Auseinandersetzungen effizienter oder eröffnen überraschende Wege, ohne den Konfliktcharakter des Grundspiels grundsätzlich zu verändern.",
+    "planning_vs_reacting": "Fraktionsstrategien und Herstellungsmöglichkeiten verlangen Vorausplanung, doch die situativen Karten belohnen kurzfristige Anpassung besonders stark. Die Erweiterung verschiebt das Verhältnis leicht in Richtung Reaktion und Timing.",
+    "uncertainty_and_luck": "Kartenziehen erzeugt ungleiche Optionen, und die verdeckten Hände der Gegner erschweren vollständige Berechnung. Der Zufall liefert Möglichkeiten, entscheidet aber selten allein: Fraktionsökonomie, Brettlage und Timing bestimmen, ob eine gezogene Karte tatsächlich wertvoll ist.",
+    "communication": "Das Deck schreibt kaum zusätzliche Kommunikation vor. Da es in Root jedoch Machtverhältnisse verändert, werden Drohungen, Versprechen und Argumente über gefährliche Karten oder mögliche Angriffe weiterhin wichtig.",
+    "downtime_and_parallel_play": "Während fremder Züge muss man die Brettlage und neue Kartenfähigkeiten verfolgen, kann den eigenen Zug aber nur begrenzt fest planen, weil sich Positionen stark ändern. Grüblerische Züge bleiben möglich; simultane Abwicklung spielt kaum eine Rolle.",
+    "humor": "Humor entsteht eher aus Root-typischen Wendungen, Überreaktionen und Schadenfreude als aus dem Deck selbst. Einzelne thematische Effekte können amüsante Situationen erzeugen, Humor ist aber kein Kernzweck.",
+    "emotional_intensity": "Überraschende Kampfboni, Bewegungen oder Störungen können Erleichterung, Triumph und Frustration auslösen. Da Karten oft in bereits politisch aufgeladenen Situationen eingesetzt werden, wirken ihre Folgen emotional stärker als ihr isolierter Effekt vermuten lässt.",
+    "theme": "Die Karten zeigen Außenseiter, lokale Gruppen und Kriegspraktiken des Waldlands; viele Effekte lassen sich als Hinterhalt, Propaganda, Mobilisierung oder improvisierte Unterstützung lesen. Die Integration ist nachvollziehbar, bleibt aber der abstrakten Kartenökonomie von Root untergeordnet.",
+    "player_agency": "Die Erweiterung bietet zusätzliche Werkzeuge und interessante Opferentscheidungen. Welche Karten man zieht, ist zufällig, doch ihr Einsatz und die Einbettung in die eigene Fraktionsstrategie liegen weitgehend bei den Spielern.",
+    "mistakes_and_recovery": "Ein schlecht getimter Effekt, ein unnötiger Kartenabwurf oder das Offenlassen einer taktischen Schwäche kann dauerhaft schaden. Aufholchancen entstehen durch Politik, Angriffe auf Führende und situative Karten, sind aber stark von Fraktion und Tischdynamik abhängig."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "negotiation",
+      "shared_incentives",
+      "racing",
+      "take_that",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Das Deck wird innerhalb des hochinteraktiven Root-Systems verwendet. Karten können Kämpfe verstärken, Bewegung ermöglichen, gegnerische Pläne stören oder politische Argumente liefern. Da ihre Stärke von Lichtungsfarbe, Position und Fraktion abhängt, muss man nicht nur die eigene Hand optimieren, sondern auch abschätzen, wer einen Effekt besonders gefährlich nutzen könnte.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "political_positioning",
+      "hand_management",
+      "tempo_management",
+      "threat_assessment"
+    ],
+    "description": "Die Erweiterung fügt keine separate Aktionsstruktur hinzu, sondern verändert die Qualität der Kartenentscheidungen. Man wägt den unmittelbaren Effekt einer Herstellung gegen den fraktionsspezifischen Nutzen der Karte, mögliche spätere Gelegenheiten und die Gefahr ab, durch Abwürfe Flexibilität zu verlieren.",
+    "interesting_dilemmas": "Besonders prägend ist die Frage, ob eine starke situative Karte jetzt eingesetzt werden sollte oder für eine wichtigere Fraktionsaktion erhalten bleiben muss. Partisanenfähigkeiten können einen entscheidenden Kampf drehen, vernichten aber andersfarbige Handkarten und damit potenzielle Aktionen, Herstellungsmöglichkeiten oder politische Optionen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlerhafte Kartenverwendung kann nicht nur einen Effekt verschwenden, sondern die eigene Fraktionsökonomie beschädigen oder einem Gegner ein offenes Angriffsfenster geben. Die Folgen variieren stark nach Fraktion und Spielsituation.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Zusammensetzung der eigenen Hand und die verdeckten Hände der Gegner schaffen Unsicherheit darüber, welche taktischen Effekte verfügbar sind. Noch wichtiger ist die Unberechenbarkeit der asymmetrischen Fraktionen und der politischen Entscheidungen am Tisch. Das Deck erweitert die Bandbreite möglicher Überraschungen, ohne Root in ein primär glücksgetriebenes Spiel zu verwandeln.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Exilierte Figuren, Partisanen und lokale Kräfte greifen mit Hinterhalten, Propaganda, Mobilisierung und improvisierten Mitteln in den Machtkampf um das Waldland ein.",
+    "integration_level": "integrated",
+    "description": "Die Karteneffekte sind überwiegend so benannt und gestaltet, dass ihre taktische Funktion zur dargestellten Aktion oder Gruppe passt. Besonders die Partisanen vermitteln konzentrierte lokale Unterstützung gegen den Preis, anderswo Verbindungen aufzugeben. Dennoch bleibt das Deck ein modularer Satz abstrakter Handkartenoptionen innerhalb des größeren Root-Systems.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt Bewegungen, Kämpfe, hergestellte Fähigkeiten und Veränderungen der Bedrohungslage. Zugleich prüft man, ob die eigene Hand durch die neue Brettlage wertvoller oder nutzloser geworden ist, und beteiligt sich gegebenenfalls an Verhandlungen über gemeinsame Gefahren.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "surprise",
+      "regret",
+      "schadenfreude",
+      "relief"
+    ],
+    "description": "Das Deck erzeugt vor allem Befriedigung durch gut getimte, unerwartete Anwendungen. Ein Kampfbonus oder eine Bewegungsoption kann einen Plan elegant vollenden, während ein übersehener gegnerischer Effekt Frustration und Reue auslöst. Diese Emotionen verstärken die ohnehin spannungsgeladene politische Konkurrenz von Root."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Komik entsteht meist aus überraschenden Wendungen, überzogenen politischen Rechtfertigungen oder dem Scheitern eines vermeintlich sicheren Plans. Das Deck kann solche Momente auslösen, ist aber nicht als humorzentrierte Erweiterung angelegt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "take_that",
+      "negotiation_pressure",
+      "alliance_conflict"
+    ],
+    "description": "Die Erweiterung lebt vom Konfliktsystem des Grundspiels und liefert zusätzliche Mittel, um Kämpfe, Bewegung und Kontrolle zu beeinflussen. Die Effekte sind meist Werkzeuge innerhalb eines bereits offenen Machtkampfs und keine isolierte Folge zufälliger Angriffe.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Das Deck fügt kaum Verwaltungsphasen hinzu, erhöht aber die Zahl relevanter Karteneffekte, die vor und während eines Zuges bedacht werden müssen. Erfahrene Gruppen erleben dadurch mehr taktische Dichte; unerfahrene Spieler können zusätzliche Lesepausen und übersehene Wechselwirkungen erleben.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Die formale Zugstruktur bleibt nacheinander. Fremde Züge können lang sein, doch ihre Folgen sind meist relevant und sollten aufmerksam verfolgt werden. Das neue Deck kann Denkzeit erhöhen, weil situative Effekte und mögliche Kombinationen geprüft werden müssen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Das Austauschen des Decks ist regeltechnisch einfach, doch die Bewertung der Karten verlangt Kenntnis der Fraktionen, Herstellungsmöglichkeiten und typischen Brettlagen. Der eigentliche Anspruch liegt in Timing und Systemverständnis, nicht in einer umfangreichen neuen Regelstruktur.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Karten beeinflussen Aufbau, Herstellungsperspektiven und die Frage, welche taktischen Optionen man zunächst zurückhält. Manche Effekte sind anfangs noch wenig wertvoll, weil die nötige Brettlage fehlt.",
+    "midgame": "Mit dichterer Präsenz auf der Karte gewinnen situative Bewegungs- und Kampfeffekte an Bedeutung. Karten werden häufiger zu Werkzeugen für Tempo, Störung und politische Machtverschiebungen.",
+    "endgame": "Kurzfristige Effekte und Kampfboni können entscheidende Punktezüge ermöglichen oder verhindern. Verdeckte Kartenoptionen erhöhen die Unsicherheit darüber, ob ein scheinbar sicherer Abschluss tatsächlich gelingt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Das Deck selbst ist ein fester Kartensatz, doch seine Wirkung verändert sich stark mit Fraktionskombination, Karte, gezogenen Farben, Herstellungskapazitäten und politischem Verhalten. Dieselbe Karte kann für eine Fraktion zentral und für eine andere kaum herstellbar oder vor allem als Aktionsressource wertvoll sein."
+  },
+  "friction_points": [
+    {
+      "type": "balance_dependency",
+      "aspect": "Fraktionsabhängiger Kartenwert",
+      "why_it_may_bother_some_players": "Farben, Herstellungsmöglichkeiten und Handkartenkosten sind asymmetrisch verteilt, sodass einzelne Karten je nach Fraktion sehr unterschiedlich zugänglich oder wertvoll sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Zusätzliche taktische Einsatzfenster",
+      "why_it_may_bother_some_players": "Situative Effekte erweitern die bereits große Zahl möglicher Wechselwirkungen und können bei gründlichen Spielern die Zugplanung verlängern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Überraschende Kartenwirkungen",
+      "why_it_may_bother_some_players": "Wer Root möglichst vollständig berechnen möchte, kann unerwartete Kampf- oder Bewegungseffekte aus verdeckten Händen als störend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Hohe Kosten schlecht getimter Karten",
+      "why_it_may_bother_some_players": "Ein unnötiger Abwurf oder ein übersehener Effekt kann eine Fraktionsaktion verhindern und einen ohnehin schwierigen Rückstand verschärfen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von Root-Erfahrung und Tischpolitik",
+      "why_it_may_bother_some_players": "Das Deck entfaltet seine Feinheiten vor allem, wenn die Gruppe Bedrohungen realistisch einschätzt und die neuen Effekte kennt; große Erfahrungsunterschiede können Überraschungen einseitig machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Entscheidende Eingriffe in späte Konflikte",
+      "why_it_may_bother_some_players": "Wie im Grundspiel kann die Wahl, gegen wen ein starker Karteneffekt eingesetzt wird, den Ausgang zwischen anderen Parteien maßgeblich beeinflussen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root regelmäßig spielen und das Standarddeck durch taktischere Kartenentscheidungen ersetzen möchten",
+      "gerne situative Effekte auf der gemeinsamen Karte zum richtigen Zeitpunkt einsetzen",
+      "Freude an Handmanagement mit mehreren konkurrierenden Verwendungszwecken haben",
+      "verdeckte taktische Möglichkeiten als spannenden Teil offener Konflikte mögen",
+      "asymmetrische Wechselwirkungen und fraktionsabhängige Kartenwerte interessant finden",
+      "bereit sind, gegnerische Züge und hergestellte Fähigkeiten aufmerksam zu verfolgen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine eigenständig spielbare Erweiterung erwarten",
+      "Root zunächst mit möglichst wenigen unbekannten Karteneffekten kennenlernen möchten",
+      "überraschende Eingriffe in Kämpfe oder Bewegung als unfair empfinden",
+      "möglichst kurze, leicht berechenbare Züge bevorzugen",
+      "starke direkte Konfrontation und politische Zielwahl vermeiden möchten",
+      "von einem Kartendeck grundlegende neue Fraktionen oder Spielsysteme erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "confrontational",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "group_dependent",
+      "political",
+      "highly_variable",
+      "reactive"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "tactical_area_control",
+      "political_conflict_game",
+      "hand_driven_interaction",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Modulare Kartendeck-Erweiterung für asymmetrischen Gebietskonflikt",
+    "secondary_experience_families": [
+      "Taktisches Handmanagement",
+      "Politisches Konfliktspiel",
+      "Situative Karteninteraktion"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Exilanten und Partisanen ist ein vollständiges Ersatzdeck für Root, kein eigenständiges Spiel. Karten werden weiterhin für fraktionsspezifische Aktionen, Herstellung und andere Zwecke verwaltet, doch die neuen Fähigkeiten sind häufig situativer, interaktiver und enger an die Brettlage gebunden. Dadurch gewinnen Timing, Handmanagement und taktische Anpassung an Gewicht. Partisanenkarten können Kämpfe in passenden Lichtungen verstärken, verlangen aber den Abwurf andersfarbiger Karten und erzeugen schmerzhafte Opportunitätskosten. Die hohe Interaktion, Konfrontation und politische Gruppendynamik stammen primär aus Root; das Deck liefert zusätzliche Überraschungen und verändert bekannte Machtspitzen. Kartenziehen schafft Unsicherheit, während der Erfolg weiterhin stark von Positionierung und Entscheidungen abhängt. Besonders passend ist es für Root-erfahrene Gruppen, die mehr Kartenvielfalt und reaktive Werkzeuge wünschen.",
+    "preference_match_signals": [
+      "mag hochinteraktive Konfliktspiele",
+      "mag taktische Anpassung",
+      "mag vielseitiges Handmanagement",
+      "mag situative Kartenfähigkeiten",
+      "mag asymmetrische Wechselwirkungen",
+      "mag politische Tischdynamik",
+      "mag emergente Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keine verdeckten taktischen Überraschungen",
+      "möchte geringe Gruppenabhängigkeit",
+      "möchte wenig Analyseparalyse",
+      "mag keine fraktionsabhängigen Machtunterschiede",
+      "sucht eine eigenständig spielbare Erweiterung"
+    ],
+    "comparison_keywords": [
+      "replacement_deck",
+      "root_expansion",
+      "high_interaction",
+      "asymmetric_conflict",
+      "hand_management",
+      "tactical",
+      "reactive",
+      "political",
+      "area_control",
+      "timing",
+      "hidden_information",
+      "situational_effects"
+    ],
+    "embedding_text": "Root: Exilanten und Partisanen ersetzt das Standarddeck von Root vollständig und ist nur zusammen mit dem Grundspiel nutzbar. Die grundlegende Kartenökonomie bleibt erhalten: Karten dienen je nach Fraktion als Aktionsressource, werden hergestellt oder für besondere Zwecke zurückgehalten. Das alternative Deck macht diese Entscheidungen taktischer, weil viele Fähigkeiten konkrete Brettlagen, Lichtungsfarben, Bewegungen oder Kämpfe betreffen. Besonders markant sind Partisanenkarten, die Kämpfe in einer passenden Farbe verstärken, dafür aber den Abwurf aller andersfarbigen Handkarten verlangen. Dadurch konkurrieren unmittelbare Kampfkraft, langfristige Flexibilität und fraktionsspezifische Bedürfnisse direkt miteinander. Die Erweiterung übernimmt Roots sehr hohe Interaktion, offene Konfrontation, Gebietskontrolle und politische Tischdynamik; sie fügt zusätzliche verdeckte Werkzeuge und überraschende Einsatzfenster hinzu. Planung bleibt wichtig, doch Beobachtung, Timing und taktische Anpassung gewinnen an Gewicht. Zufälliges Kartenziehen beeinflusst die verfügbaren Optionen, während Positionierung und Entscheidungen meist wichtiger bleiben als reines Glück. Das Deck erzeugt Spannung, Triumph, Reue und gelegentliche Schadenfreude, wenn ein Effekt einen scheinbar sicheren Zug dreht. Mögliche Reibungspunkte sind längere Denkphasen, fraktionsabhängig ungleicher Kartenwert, harte Kosten schlecht getimter Abwürfe und zusätzliche Wissensvorteile erfahrener Gruppen. Es passt besonders zu Spielern, die Root bereits kennen, situative Handkarten mögen und mehr Vielfalt wünschen, ohne das Grundsystem zu verändern."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Intensitätswerte beschreiben das Erlebnis des Grundspiels mit diesem Ersatzdeck; der isolierte Beitrag des Decks lässt sich von Roots Fraktions- und Gruppendynamik nicht vollständig trennen.",
+      "Einzelne Kartenwerte und Balanceeindrücke variieren deutlich mit Fraktionskombination, verwendeter Karte und Erfahrung der Gruppe."
+    ]
+  }
+}

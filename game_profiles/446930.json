@@ -1,0 +1,318 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Match Me If You Can",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein kommunikatives Zuordnungsspiel, in dem man versucht, mit den Einschätzungen anderer übereinzustimmen. Statt eine objektiv richtige Lösung zu suchen, überlegt man, welche Verbindung für die Mitspieler naheliegend ist und wie sie die Vorgabe interpretieren werden. Das Spielgefühl ist leicht, sozial und von überraschenden Übereinstimmungen oder knapp verfehlten Gedankengängen geprägt.",
+    "core_hook": "Erfolg entsteht nicht durch die cleverste Einzelantwort, sondern dadurch, die Assoziationen anderer möglichst treffend vorherzusehen.",
+    "player_mindset": "Welche Zuordnung werden die anderen wahrscheinlich wählen, und sollte ich der naheliegenden Verbindung folgen oder mit einer persönlicheren Interpretation rechnen?",
+    "one_paragraph_summary": "Match Me If You Can stellt soziale Einschätzung über strategische Planung: Die Beteiligten treffen Zuordnungen oder Auswahlentscheidungen und hoffen, mit anderen auf derselben gedanklichen Spur zu liegen. Spannung entsteht vor allem beim Aufdecken, wenn sich zeigt, ob eine vermeintlich offensichtliche Verbindung tatsächlich geteilt wurde. Die Entscheidungen sind zugänglich, aber nicht völlig beliebig, weil man zwischen eigener Intuition, vermuteten Mehrheitsassoziationen und Kenntnis der Gruppe abwägt. Das Erlebnis hängt stark davon ab, ob die Runde Freude an Assoziationen, gegenseitigem Einschätzen und Gesprächen über unterschiedliche Gedankengänge hat."
+  },
+  "core_experience": {
+    "what_you_do": "Man interpretiert Vorgaben, bildet passende Zuordnungen und versucht dabei nicht nur die eigene Sicht auszudrücken, sondern die Entscheidungen der anderen vorherzusagen. Anschließend werden die Antworten verglichen; Übereinstimmungen erzeugen Erfolg und Gesprächsstoff, Abweichungen überraschende oder komische Erklärungen.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Gedankengänge der Gruppe einschätzen",
+        "explanation": "Die zentrale Entscheidung lautet, welche Verbindung andere für plausibel halten werden. Vertrautheit mit ihren Denkweisen kann wichtiger sein als abstraktes Wissen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Übereinstimmung als soziales Ereignis",
+        "explanation": "Das Aufdecken macht sichtbar, wer ähnlich denkt und wer eine Vorgabe völlig anders verstanden hat; genau diese Momente tragen die Runde."
+      },
+      {
+        "type": "information_management",
+        "label": "Zwischen Intuition und erwarteter Konvention wählen",
+        "explanation": "Man muss entscheiden, ob die eigene spontane Assoziation wahrscheinlich geteilt wird oder ob eine allgemeinere, sicherere Zuordnung erfolgversprechender ist."
+      }
+    ],
+    "distinctive_traits": [
+      "Die vermeintlich beste Antwort ist nur dann wertvoll, wenn mindestens ein anderer Spieler denselben Gedankengang nachvollzieht.",
+      "Persönliche Vertrautheit kann die Qualität der Vorhersagen erhöhen, zugleich aber zu falschen Annahmen über vermeintlich offensichtliche Gemeinsamkeiten führen.",
+      "Das Aufdecken ist wichtiger als die eigentliche Auswahl, weil dort Übereinstimmung, Überraschung und Gespräch entstehen.",
+      "Unterschiedliche Interpretationen sind nicht bloß Fehler, sondern ein wesentlicher Teil des Unterhaltungswerts."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 4,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 2,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Auswahl erfolgt zwar individuell, erhält ihren Wert aber erst durch den Vergleich mit den Entscheidungen anderer. Man spielt fortlaufend gegen die vermuteten Denkweisen der Gruppe.",
+    "tension": "Der Druck bleibt leicht, ist beim verdeckten Festlegen und unmittelbar vor dem Aufdecken aber deutlich spürbar: Eine scheinbar sichere Übereinstimmung kann sich als persönliche Fehlannahme erweisen.",
+    "confrontation": "Die Konkurrenz ist überwiegend indirekt. Andere werden weder angegriffen noch dauerhaft behindert; Rivalität entsteht hauptsächlich über erfolgreichere Übereinstimmungen.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Man reagiert auf die aktuelle Vorgabe und passt seine Einschätzung im Verlauf an beobachtete Vorlieben und Denkmuster der Mitspieler an.",
+    "uncertainty_and_luck": "Die größte Unsicherheit stammt aus den verdeckten, simultanen Entscheidungen der anderen. Zufällige Vorgaben schaffen Abwechslung, bestimmen den Erfolg aber weniger als Interpretation und soziale Einschätzung.",
+    "communication": "Während Entscheidungen nicht vorweggenommen werden sollten, erzeugt die Auflösung regelmäßig Erklärungen, Vergleiche und Diskussionen über die gewählten Verbindungen.",
+    "downtime_and_parallel_play": "Da alle ihre Entscheidungen weitgehend gleichzeitig treffen können, bleibt die formale Wartezeit gering. Verzögerungen entstehen vor allem, wenn einzelne Personen lange über mehrdeutige Zuordnungen nachdenken.",
+    "humor": "Komik entsteht aus unerwarteten Fehlzuordnungen, vermeintlich identischen Gedankengängen und den nachträglichen Begründungen. Wie lustig dies wird, hängt stark von der Gesprächsfreude der Runde ab.",
+    "emotional_intensity": "Treffer erzeugen kurze Momente von Bestätigung und Verbundenheit, Fehlschläge eher erstaunte Frustration oder Gelächter als nachhaltigen Ärger.",
+    "theme": "Das Spiel besitzt vor allem einen funktionalen Rahmen für Assoziationen und soziale Einschätzung. Das Erlebnis wird nicht durch eine ausgeprägte fiktionale Rolle oder Erzählwelt getragen.",
+    "player_agency": "Die eigene Wahl ist bewusst und relevant, doch ihr Erfolg hängt davon ab, ob andere unabhängig ähnlich entscheiden. Dadurch fühlt sich das Spiel beeinflussbar, aber nie vollständig kontrollierbar an.",
+    "mistakes_and_recovery": "Ein unglücklicher Gedankengang wirkt gewöhnlich nur auf die aktuelle Wertungssituation. Spätere Aufgaben bieten neue Chancen, sodass Rückstände nicht zwingend dauerhaft festgeschrieben sind."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "racing",
+      "information_exchange"
+    ],
+    "description": "Die Interaktion ist sozial und psychologisch statt konfrontativ. Jede Wahl richtet sich auf die erwarteten Entscheidungen anderer, und die anschließende Auflösung liefert neue Hinweise auf deren Assoziationsmuster. Direkte Eingriffe in fremde Entscheidungen sind gering; die Mitspieler bilden vielmehr das eigentliche Rätsel.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "psychological_reading",
+      "information_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind meist kompakt: Man bewertet mögliche Verbindungen, schätzt ihre soziale Plausibilität ein und wählt zwischen persönlicher Intuition und einer vermutlich verbreiteten Lesart. Mit jeder Auflösung lernt man etwas über die Gruppe und kann spätere Einschätzungen anpassen.",
+    "interesting_dilemmas": "Soll man die für sich selbst eleganteste Verbindung wählen, die offensichtlichste Mehrheitsantwort suchen oder gezielt auf den Gedankengang einer bestimmten Person setzen? Zu naheliegende Antworten können von allen erwartet werden, während originelle Antworten nur dann tragen, wenn jemand denselben Sprung macht.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehleinschätzungen kosten gewöhnlich eine einzelne Gelegenheit zur Übereinstimmung, liefern aber zugleich Informationen über die Denkweise der Runde. Sie beschädigen keine langfristig aufgebaute Position.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_setup"
+    ],
+    "description": "Bis zur Auflösung bleibt verborgen, wie die anderen dieselbe Vorgabe interpretiert haben. Selbst eine semantisch klare Verbindung kann scheitern, weil persönliche Erfahrungen, Sprachgefühl oder unterschiedliche Prioritäten zu anderen Zuordnungen führen.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability",
+      "tactical_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Soziale Übereinstimmung und das gegenseitige Erraten von Assoziationen",
+    "integration_level": "decorative",
+    "description": "Der Rahmen unterstützt die Idee, gedanklich mit anderen zusammenzufinden, bildet aber keine ausgeprägte Welt oder Rolle ab. Die Bedeutung entsteht aus den konkreten Vorgaben und den Personen am Tisch, nicht aus thematischer Simulation.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "playful",
+      "conversational",
+      "competitive",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Die Beteiligten treffen ihre Auswahl häufig parallel, beobachten beim Aufdecken die Reaktionen und sprechen anschließend darüber, warum eine Verbindung offensichtlich oder völlig abwegig erschien. Frühere Antworten werden zu Hinweisen auf spätere Entscheidungen.",
+    "communication_style": [
+      "table_talk",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "surprise",
+      "delight",
+      "cleverness"
+    ],
+    "secondary": [
+      "laughter",
+      "satisfaction",
+      "frustration",
+      "camaraderie",
+      "curiosity"
+    ],
+    "description": "Der emotionale Rhythmus besteht aus Erwartung vor dem Vergleich und kurzen Ausschlägen beim Aufdecken. Gemeinsame Antworten fühlen sich bestätigend an; unerwartete Abweichungen erzeugen Verwunderung, Gespräch und häufig Gelächter. Der Wettbewerb bleibt meist leicht und persönlich, ohne starke Aggression."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes",
+      "social_misreads",
+      "table_talk"
+    ],
+    "description": "Humor entsteht vor allem, wenn jemand eine vermeintlich eindeutige Verbindung ganz anders deutet oder zwei Personen aus unerwarteten Gründen übereinstimmen. Das System liefert Anlässe, die eigentliche Komik kommt jedoch aus Reaktionen und Erklärungen der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt beschränkt sich weitgehend auf den Vergleich des Erfolgs. Es gibt wenig Anlass, andere gezielt zu schädigen; die Spannung liegt darin, ihre Entscheidungen besser vorherzusagen als die Konkurrenz.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Kurze Interpretationsphasen wechseln mit simultaner Auswahl, Aufdeckung und sozialer Reaktion. Dadurch entsteht ein zugänglicher, wiederholbarer Rhythmus, dessen Energie stärker von den Gesprächen als von komplexen Abläufen abhängt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Beteiligten können gleichzeitig überlegen und entscheiden. Wahrnehmbare Pausen entstehen nur, wenn eine Person zwischen mehreren plausiblen Zuordnungen festhängt oder die Diskussion nach einer Auflösung ausgedehnt wird.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundidee ist schnell erfassbar; besseres Spiel entsteht weniger durch Regelbeherrschung als durch ein wachsendes Gespür für Konventionen, Mehrdeutigkeit und die konkreten Mitspieler.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn tastet man sich an die Denkweisen der Gruppe heran und verlässt sich stärker auf allgemein naheliegende Verbindungen.",
+    "midgame": "Frühere Auflösungen liefern soziale Informationen. Spieler können gezielter auf bestimmte Denkmuster setzen, während wiederkehrende Fehlannahmen zu Running Gags werden können.",
+    "endgame": "Mit näher rückender Wertungsentscheidung gewinnen einzelne Übereinstimmungen an Bedeutung, ohne dass sich die grundlegende Aufgabe stark verändert.",
+    "tension_curve": "gradual",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Neue Vorgaben und Kombinationen verändern die konkreten Assoziationen, während wechselnde Gruppen das Erlebnis besonders stark prägen. Die grundlegende Entscheidung bleibt ähnlich, doch unterschiedliche Sprachgewohnheiten, Erfahrungen und Beziehungen führen zu deutlich anderen Treffern und Diskussionen."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächsfreude und gemeinsamer Wellenlänge",
+      "why_it_may_bother_some_players": "Eine sehr stille oder desinteressierte Runde kann die Auflösungen auf bloße Punktevergabe reduzieren und damit einen großen Teil des sozialen Reizes verlieren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Erfolg hängt von nicht sicher ableitbaren Entscheidungen anderer ab",
+      "why_it_may_bother_some_players": "Wer eindeutige, vollständig kontrollierbare Lösungen bevorzugt, kann plausible Fehlschläge als willkürlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Rhythmus aus Zuordnen und Vergleichen",
+      "why_it_may_bother_some_players": "Die sozialen Inhalte wechseln, doch die mentale Kernaufgabe bleibt ähnlich und bietet wenig langfristigen Aufbau.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Sprachliche und kulturelle Unterschiede können Übereinstimmungen erschweren",
+      "why_it_may_bother_some_players": "Assoziationen, Begriffe und vermeintlich offensichtliche Verbindungen können je nach Sprachgefühl oder Hintergrund unterschiedlich verstanden werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne einschätzen, wie andere Menschen Begriffe und Zusammenhänge interpretieren",
+      "Freude an simultanen, leicht zugänglichen Entscheidungen mit schneller Auflösung haben",
+      "über überraschende Übereinstimmungen und unterschiedliche Gedankengänge sprechen möchten",
+      "soziale Interaktion ohne aggressive Angriffe oder harte Verhandlungen bevorzugen",
+      "gruppenabhängigen Humor und kleine Momente gegenseitiger Bestätigung mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige strategische Entwicklung und komplexe Planung suchen",
+      "Erfolg möglichst vollständig aus objektiv berechenbaren Entscheidungen ableiten möchten",
+      "wenig Interesse an Assoziationen oder am Erklären persönlicher Gedankengänge haben",
+      "ein stark thematisches oder erzählerisches Erlebnis erwarten",
+      "wiederkehrende Zuordnungsaufgaben schnell als repetitiv empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "social",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "reactive",
+      "playful",
+      "high_agency",
+      "funny",
+      "table_talk_heavy"
+    ],
+    "similar_experience_tags": [
+      "social_matching_game",
+      "association_party_game",
+      "psychological_prediction_game",
+      "simultaneous_social_game"
+    ],
+    "primary_experience_family": "Soziales Assoziations- und Übereinstimmungsspiel",
+    "secondary_experience_families": [
+      "Psychologisches Vorhersagespiel",
+      "Kommunikatives Partyspiel",
+      "Simultanes Auswahlspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Match Me If You Can ist ein soziales Zuordnungsspiel, bei dem nicht die objektiv beste Antwort zählt, sondern die Übereinstimmung mit den Entscheidungen anderer. Man interpretiert Vorgaben, wählt weitgehend gleichzeitig und versucht dabei, persönliche Intuition gegen vermutete Gruppenassoziationen abzuwägen. Die Interaktion ist hoch, aber kaum konfrontativ: Mitspieler werden nicht angegriffen, sondern bilden durch ihre verdeckten Gedankengänge das eigentliche Rätsel. Spannung und Humor entstehen beim Aufdecken, besonders durch überraschende Treffer und völlig unterschiedliche Lesarten. Langfristige Planung spielt kaum eine Rolle; wichtiger sind soziale Beobachtung und Anpassung an bereits erkennbare Denkmuster. Das Spiel passt zu Runden, die leichte psychologische Einschätzung, Gespräche und gruppenabhängige Komik mögen, weniger zu Spielern auf der Suche nach tiefer Strategie oder vollständig kontrollierbaren Lösungen.",
+    "preference_match_signals": [
+      "mag soziale Einschätzung",
+      "mag Assoziationsspiele",
+      "mag simultane Entscheidungen",
+      "mag geringe Downtime",
+      "mag gruppenabhängigen Humor",
+      "mag nichtkonfrontative Interaktion",
+      "mag überraschende Auflösungen"
+    ],
+    "preference_mismatch_signals": [
+      "sucht langfristige strategische Planung",
+      "möchte vollständig berechenbare Entscheidungen",
+      "mag keine gruppenabhängigen Spiele",
+      "sucht starke thematische Immersion",
+      "mag keine wiederkehrenden Zuordnungsaufgaben",
+      "möchte wenig Gespräch am Tisch"
+    ],
+    "comparison_keywords": [
+      "social_matching",
+      "association",
+      "psychological_reading",
+      "simultaneous_choices",
+      "hidden_answers",
+      "group_dependent",
+      "low_confrontation",
+      "low_downtime",
+      "table_talk",
+      "unexpected_matches"
+    ],
+    "embedding_text": "Match Me If You Can ist ein leichtes soziales Zuordnungs- und Vorhersagespiel. Die Beteiligten interpretieren Vorgaben, treffen ihre Auswahl weitgehend gleichzeitig und versuchen, mit den Assoziationen anderer übereinzustimmen. Der Kern besteht nicht darin, eine objektiv richtige oder besonders originelle Lösung zu finden, sondern abzuschätzen, welche Verbindung die Gruppe oder eine bestimmte Person wahrscheinlich wählen wird. Dadurch werden die Mitspieler selbst zum wichtigsten Unsicherheitsfaktor. Langfristige Planung ist kaum relevant; taktische Anpassung entsteht, weil frühere Auflösungen Hinweise auf Sprachgefühl, Vorlieben und Denkmuster liefern. Die Interaktion ist deutlich, aber indirekt und wenig konfrontativ. Es gibt kaum Angriffe, Blockaden oder Verhandlungen. Spannung konzentriert sich auf das Aufdecken verdeckter Entscheidungen, während überraschende Treffer, soziale Fehleinschätzungen und nachträgliche Begründungen häufig Humor erzeugen. Entscheidungen bleiben bewusst, ihr Erfolg ist jedoch nicht vollständig kontrollierbar, weil plausible Assoziationen subjektiv und kulturell verschieden sein können. Simultanes Spielen hält die Wartezeit gering. Das Thema ist funktional und erzeugt keine starke Rollenidentifikation oder Erzählung. Das Erlebnis hängt stark von einer gesprächsfreudigen Gruppe ab; stille Runden können den sozialen Reiz auf reine Punktevergleiche reduzieren. Geeignet ist es für Spieler, die Assoziationen, psychologische Einschätzung, schnelle Auflösungen und nichtaggressive Interaktion mögen. Weniger passend ist es für Vorlieben nach langfristiger Strategie, objektiv lösbaren Aufgaben, starker thematischer Immersion oder geringer Gruppenabhängigkeit."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Für BGG-ID 446930 lagen keine verlässlich überprüfbaren Detailregeln vor; die Analyse stützt sich auf die erkennbare Grundidee des sozialen Zuordnungs- und Übereinstimmungsspiels.",
+      "Die genaue Wertungsstruktur, Rundendramaturgie und konkrete Form der Vorgaben konnten nicht sicher verifiziert werden.",
+      "Aussagen zu Comeback-Potenzial, Konfliktformen und Inhaltsvariabilität sind daher vorsichtige Einordnungen des wahrscheinlichen Spielerlebnisses."
+    ]
+  }
+}

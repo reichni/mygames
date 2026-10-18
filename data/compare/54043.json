@@ -1,0 +1,119 @@
+{
+  "id": 54043,
+  "name": "Jaipur",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2009,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.46,
+  "rating": 7.48,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag gemeinsame Märkte",
+    "mag indirekte Spielerinteraktion",
+    "mag Handmanagement",
+    "mag Timing- und Risikodilemmata",
+    "mag geringe Downtime",
+    "mag kompakte Duelle"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen zufälligen Marktnachschub",
+    "möchte vollständig offene Wertung",
+    "sucht langfristigen Engine-Aufbau",
+    "sucht starke thematische Immersion",
+    "mag keine sofort ausnutzbaren Fehler",
+    "sucht Verhandlung oder direkte Angriffe"
+  ],
+  "comparison_keywords": [
+    "market_duel",
+    "shared_market",
+    "hand_management",
+    "set_collection",
+    "timing",
+    "resource_competition",
+    "tactical",
+    "reactive",
+    "indirect_conflict",
+    "low_downtime",
+    "camels",
+    "declining_values"
+  ],
+  "short_profile": {
+    "elevator_description": "In Jaipur sammeln und verkaufen die Spieler Warenkarten, tauschen mehrere Karten mit einem offenen Markt und konkurrieren um zunehmend weniger wertvolle Verkaufsplättchen. Der Reiz liegt im Timing: Früh verkaufen sichert hohe Werte, längeres Sammeln ermöglicht jedoch lukrative Mengenboni. Das Spiel fühlt sich zügig, taktisch und wie ein ständiges Abwägen zwischen Tempo, Risiko und Marktbeobachtung an.",
+    "core_hook": "Jeder grosse Markttausch kann dem Gegner eine wertvolle Auslage hinterlassen, während frühes Verkaufen gegen die Aussicht auf stärkere Mengenboni abgewogen werden muss.",
+    "player_mindset": "Soll ich jetzt verkaufen, weiter auf ein grösseres Set hoffen oder den Markt so verändern, dass mein Gegner möglichst wenig davon profitiert?"
+  },
+  "compact_summary": "Jaipur ist ein taktisches Handelsduell um einen gemeinsamen Kartenmarkt. Spieler nehmen Waren, sammeln Kamele als flexible Tauschwährung, tauschen mehrere Karten und verkaufen Sets. Frühzeitige Verkäufe sichern wertvolle Plättchen, während grössere Sets verdeckte Mengenboni bringen; daraus entsteht ein beständiges Timing- und Risikodilemma. Die Interaktion ist hoch, aber indirekt: Fast jeder Zug verändert die Optionen des Gegners, ohne dessen Bestand anzugreifen. Kurze Pläne sind möglich, doch zufälliger Marktnachschub und gegnerische Entscheidungen verlangen häufige Anpassung. Das Spiel bleibt zügig, konzentriert und weitgehend kontrollierbar, obwohl Nachziehglück und Bonuswerte knappe Runden beeinflussen können. Es passt besonders zu Spielern, die Marktbeobachtung, Handmanagement, Tempoentscheidungen und konfliktarme Konkurrenz mit sehr geringer Downtime mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Duelle mit ständig relevantem gemeinsamem Markt mögen",
+      "gerne den Gegner beobachten und aus sichtbaren Zügen auf dessen Hand schliessen",
+      "Timing-Dilemmata zwischen sicherem Ertrag und grösserem Bonus schätzen",
+      "taktische Anpassung und Handmanagement stärker mögen als langfristigen Engine-Aufbau",
+      "indirekte Konkurrenz ohne Angriffe oder Take-that bevorzugen",
+      "kurze, flüssige Züge und geringe Wartezeit schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig berechenbare Ergebnisse ohne zufälligen Kartennachzug oder verdeckte Bonuswerte möchten",
+      "eine breite Auswahl langfristig unterschiedlicher Strategien erwarten",
+      "stark thematische Rollenverkörperung oder emergente Geschichten suchen",
+      "direkte Konfrontation, Verhandlung oder intensive Kommunikation als Kern eines Duells wünschen",
+      "es frustrierend finden, wenn ein einzelner Marktfehler sofort vom Gegner ausgenutzt wird"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Zufälliges Nachfüllen des Marktes",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Nach einem Kamelzug oder grossen Tausch kann der Gegner durch günstige neue Karten unverhofft eine sehr starke Auslage erhalten, obwohl die vorherige Entscheidung vernünftig war."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Werte der Mengenboni",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Zwei ähnlich gut gespielte Runden können durch unterschiedlich hohe Bonusplättchen entschieden werden, was Spielern mit Wunsch nach vollständig berechenbarer Wertung missfallen kann."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Sofort ausnutzbare Marktfehler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein einziger unbedachter Mehrkartentausch oder verspäteter Verkauf kann dem Gegner einen deutlichen Vorteil verschaffen, der innerhalb der laufenden Runde schwer aufzuholen ist."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Aktions- und Warenrahmen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer starke inhaltliche Abwechslung oder grundlegend verschiedene Strategien erwartet, kann die wiederkehrende Schleife aus Sammeln, Tauschen und Verkaufen als begrenzt empfinden."
+    }
+  ]
+}

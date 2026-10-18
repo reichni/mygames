@@ -1,0 +1,318 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Krakel Orakel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kreativen Zeichenspiel deutet man zufällig entstandene Linien als Motive und ergänzt sie so, dass die anderen das Gemeinte erkennen können. Der Reiz liegt weniger in zeichnerischer Präzision als darin, in einem unübersichtlichen Gekritzel brauchbare Formen zu entdecken und mit wenigen Ergänzungen sichtbar zu machen. Die Partien fühlen sich leicht, gleichzeitig kreativ und von gegenseitigem Rätseln geprägt an.",
+    "core_hook": "Statt frei zu zeichnen, muss man gesuchte Motive in vorgegebenen Kritzel-Linien entdecken und für die Mitspieler erkennbar herausarbeiten.",
+    "player_mindset": "Welche vorhandene Linie erinnert am ehesten an mein Motiv, und wie kann ich diese Assoziation mit möglichst verständlichen Ergänzungen vermitteln?",
+    "one_paragraph_summary": "Krakel Orakel verbindet Zeichnen mit visueller Improvisation: Vorgegebene Linien schränken die Darstellung ein und liefern zugleich überraschende Ideen. Man sucht nach Formen, ergänzt Details und versucht anschließend, die Zeichnungen der anderen richtig zu deuten. Dadurch entsteht eine Mischung aus räumlichem Erkennen, kreativer Problemlösung und sozialem Ratespiel. Zufällige Linien beeinflussen, wie leicht sich ein Begriff umsetzen lässt, entscheiden aber nicht allein über den Erfolg; wichtiger sind Einfallsreichtum und ein Gespür dafür, welche visuellen Hinweise die Gruppe versteht."
+  },
+  "core_experience": {
+    "what_you_do": "Man betrachtet ein Feld aus zufälligen Linien, sucht darin eine geeignete Grundform für ein vorgegebenes Motiv und ergänzt die Zeichnung, ohne völlig frei bei null anzufangen. Danach versucht die Gruppe, die entstandenen Bilder zu deuten und den passenden Motiven zuzuordnen.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Formen im Chaos entdecken",
+        "explanation": "Die zentrale Leistung besteht darin, mehrdeutige Linien neu zu interpretieren und daraus mit wenigen Ergänzungen ein verständliches Bild zu entwickeln."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Visuelles Umdeuten",
+        "explanation": "Jedes Motiv ist ein kleines räumliches Rätsel: Man muss eine passende Stelle finden und die Einschränkungen der Vorlage produktiv nutzen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsames Deuten",
+        "explanation": "Die Wirkung einer Zeichnung zeigt sich erst in den Vermutungen der anderen; unterschiedliche Assoziationen erzeugen Gespräch, Überraschung und häufig Komik."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Linienvorlage ist zugleich Hindernis und Inspirationsquelle: Sie verhindert routiniertes freies Zeichnen und belohnt spontane visuelle Assoziationen.",
+      "Zeichnerisches Können ist weniger entscheidend als die Fähigkeit, vorhandene Formen geschickt umzudeuten.",
+      "Die Ratephase macht sichtbar, wie unterschiedlich Menschen dasselbe Liniengewirr wahrnehmen.",
+      "Missverständnisse sind nicht bloß Fehlschläge, sondern ein wesentlicher Teil der Unterhaltung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 6,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 7,
+    "emotional_intensity": 4,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die kreative Arbeit erfolgt weitgehend individuell, erhält ihren Sinn aber durch das anschließende Deuten der Bilder. Andere beeinflussen weniger die eigene Ausführung als vielmehr deren Erfolg und die Atmosphäre der Partie.",
+    "tension": "Leichter Zeit- und Vermittlungsdruck kann entstehen, wenn keine passende Form auffällt oder eine Zeichnung schwer lesbar bleibt. Die Spannung ist eher spielerisch als kompetitiv.",
+    "confrontation": "Direkte Angriffe, Blockaden oder Ressourcenentzug spielen praktisch keine Rolle; Konkurrenz entsteht vor allem über den Vergleich erfolgreicher Darstellungen und Deutungen.",
+    "planning_vs_reacting": "Langfristige Planung ist unbedeutend. Man reagiert unmittelbar auf das aktuelle Linienfeld und entscheidet opportunistisch, welche Form sich für das gesuchte Motiv nutzen lässt.",
+    "uncertainty_and_luck": "Die zufälligen Linien bestimmen, welche visuellen Ansätze leicht zugänglich sind, während die Reaktionen der Gruppe schwer vorhersehbar bleiben. Kreative Entscheidungen können ungünstige Vorlagen meist teilweise ausgleichen.",
+    "communication": "Die Rate- und Auflösungsphasen leben von Vermutungen, Reaktionen und Gesprächen über die Zeichnungen. Während des Zeichnens steht dagegen die individuelle visuelle Arbeit im Vordergrund.",
+    "downtime_and_parallel_play": "Da die kreative Phase weitgehend gleichzeitig abläuft, wartet man wenig. Beim Deuten bleibt man durch die Bilder und Vermutungen der anderen beteiligt.",
+    "humor": "Komik entsteht aus schiefen Darstellungen, unerwarteten Interpretationen und dem Kontrast zwischen beabsichtigtem Motiv und tatsächlichen Vermutungen. Wie stark dies trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Typisch sind Neugier, kleine Aha-Momente, Freude über eine gelungene Darstellung und gutmütige Frustration bei völligen Fehlinterpretationen; starke emotionale Ausschläge sind selten.",
+    "theme": "Das Orakel- und Kritzelmotiv rahmt die Tätigkeit passend ein, doch das Erlebnis beruht primär auf einem abstrakten kreativen Zeichensystem und nicht auf einer ausgeprägten thematischen Rolle.",
+    "player_agency": "Die Vorlage schränkt ein, lässt aber viele mögliche Deutungen und Ergänzungen zu. Erfolg hängt spürbar von der eigenen Idee und davon ab, wie verständlich sie umgesetzt wird.",
+    "mistakes_and_recovery": "Eine missverständliche Zeichnung kostet höchstens den Erfolg der aktuellen Aufgabe. Einzelne Fehlschläge wirken kaum langfristig nach, sodass Rückstände wenig belastend sind."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "indirect_competition",
+      "information_exchange"
+    ],
+    "description": "Die Spieler greifen nicht in die Zeichnungen der anderen ein, interagieren aber intensiv über deren Bedeutung. Das Erraten und Zuordnen macht die individuellen Kreativleistungen zu einer gemeinsamen sozialen Erfahrung.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "information_management",
+      "prioritization"
+    ],
+    "description": "Entscheidend ist, welche vorhandene Linie als Ausgangspunkt dient, welche Teile man hervorhebt und welche Ergänzungen das Motiv erkennbar machen, ohne die Darstellung unnötig zu überladen.",
+    "interesting_dilemmas": "Eine naheliegende Form ist schnell nutzbar, kann aber zu allgemein wirken; eine originellere Interpretation passt womöglich besser, ist für andere jedoch schwerer zu lesen. Zusätzliche Details können Klarheit schaffen oder das Bild verwirren.",
+    "mistake_impact": "low",
+    "mistake_description": "Eine ungünstige Formwahl oder ein missverständliches Detail betrifft hauptsächlich die aktuelle Zeichnung und lässt sich in späteren Aufgaben ohne bleibenden Nachteil vermeiden.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "variable_setup",
+      "unknown_objectives",
+      "opponent_actions"
+    ],
+    "description": "Die Linienkonstellationen bieten wechselnd günstige Ausgangspunkte, und die Motive beziehungsweise Absichten der anderen sind während des Deutens nicht vollständig bekannt. Vor allem bleibt offen, ob die eigene visuelle Assoziation von der Gruppe geteilt wird.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aus chaotischen Kritzel-Linien werden wie bei einem Orakel verborgene Bilder herausgelesen.",
+    "integration_level": "supported",
+    "description": "Die Orakelidee erklärt anschaulich, warum man in mehrdeutigen Linien Motive sucht. Mechanisch bleibt das Spiel jedoch ein kreatives Zeichen- und Deutungsspiel ohne weitergehende thematische Simulation.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "playful",
+      "humorous",
+      "creative",
+      "social",
+      "focused"
+    ],
+    "what_happens_between_turns": "Ein großer Teil der kreativen Arbeit geschieht gleichzeitig. In den gemeinsamen Phasen betrachtet man die Bilder, bildet Hypothesen, reagiert auf Fehlinterpretationen und vergleicht die unterschiedlichen Lösungswege.",
+    "communication_style": [
+      "table_talk",
+      "creative_expression",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "laughter",
+      "surprise"
+    ],
+    "secondary": [
+      "satisfaction",
+      "delight",
+      "frustration",
+      "accomplishment"
+    ],
+    "description": "Das Spiel erzeugt vor allem neugieriges Suchen und kleine Aha-Momente, wenn aus einer chaotischen Linie plötzlich ein Motiv wird. Gelungene Verständigung fühlt sich befriedigend an; völlig andere Deutungen sorgen eher für Lachen als für ernsthaften Ärger."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "creative_expression",
+      "social_misreads",
+      "unexpected_outcomes",
+      "player_interaction",
+      "absurd_situations"
+    ],
+    "description": "Humor entsteht vor allem dann, wenn eine vermeintlich eindeutige Zeichnung ganz anders gelesen wird oder eine improvisierte Lösung unfreiwillig grotesk aussieht. Das System schafft dafür regelmäßig Anlässe, die Gruppe muss sie aber aufgreifen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Wettbewerb bleibt leicht und punktbezogen. Es gibt keine nennenswerten Angriffe auf andere; der Vergleich entsteht daraus, wer Motive verständlich darstellen und fremde Bilder richtig deuten kann.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen konzentriertem, weitgehend simultanem Zeichnen und lebhaften gemeinsamen Deutungs- beziehungsweise Auflösungsphasen. Dieser Rhythmus hält die Beteiligung hoch und verhindert lange Einzelzüge.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil alle gleichzeitig nach Formen suchen und zeichnen können. Auch die Auswertung bleibt durch das Betrachten und Interpretieren sämtlicher Bilder aktiv.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundidee ist unmittelbar verständlich; besser wird man vor allem darin, Linien schnell als Formen zu lesen und visuelle Hinweise auf das Wesentliche zu reduzieren.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Linienfelder werden neugierig abgesucht, während die Gruppe ein Gefühl dafür entwickelt, wie frei oder wörtlich Motive dargestellt werden können.",
+    "midgame": "Mit wachsender Vertrautheit werden Lösungen schneller und mutiger; wiederkehrende Fehlinterpretationen und gruppenspezifische Bildsprache prägen die Atmosphäre.",
+    "endgame": "Das Ende ergibt sich eher aus der abgeschlossenen Folge kreativer Aufgaben als aus einem großen Höhepunkt. Die letzten Auflösungen können dennoch besonders erinnerungswürdig sein.",
+    "tension_curve": "variable",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Neue Kombinationen aus Motiven, Linien und individuellen Assoziationen erzeugen viele unterschiedliche Zeichnungen. Das Grundverfahren bleibt ähnlich, doch andere Gruppen lesen dieselben Bilder oft völlig anders und verändern damit Humor und Erfolgskriterien."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Unterhaltung durch gemeinsame Reaktionen",
+      "why_it_may_bother_some_players": "Eine sehr stille oder stark ergebnisorientierte Gruppe kann die komischen Fehlinterpretationen und Gespräche weniger auskosten, wodurch das Erlebnis flacher wirkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Unterschiedlich brauchbare Linienvorlagen",
+      "why_it_may_bother_some_players": "Manche Motive lassen sich in einer gegebenen Linienstruktur deutlich leichter erkennen und darstellen als andere, was den Wettbewerb weniger kontrollierbar machen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Ablauf aus Suchen, Ergänzen und Deuten",
+      "why_it_may_bother_some_players": "Wer starke mechanische Entwicklung oder wechselnde strategische Aufgaben erwartet, kann den bewusst gleichförmigen Kreativzyklus als repetitiv empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Visuell-kreative Hürde",
+      "why_it_may_bother_some_players": "Menschen, denen das Erkennen von Formen in abstrakten Linien schwerfällt oder die Zeichenspiele grundsätzlich unangenehm finden, können sich trotz geringer Anforderungen an Zeichenkunst blockiert fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne in abstrakten Formen Bilder und Muster entdecken",
+      "kreative Einschränkungen inspirierender als völlig freies Zeichnen finden",
+      "Freude an gegenseitigem Rätseln und unerwarteten Interpretationen haben",
+      "leichte, simultane Spiele mit wenig Wartezeit mögen",
+      "Zeichenspiele bevorzugen, bei denen Ideen wichtiger als technische Zeichenkunst sind"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategie oder mechanische Entwicklung erwarten",
+      "visuelle Improvisation und Zeichnen grundsätzlich ungern mögen",
+      "ungleiche Ausgangslagen durch zufällige Vorlagen als störend empfinden",
+      "ein weitgehend ernstes, kontrolliertes Wettbewerbserlebnis suchen",
+      "wiederkehrende kreative Aufgaben schnell als repetitiv erleben"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "creative",
+      "social",
+      "funny",
+      "simultaneous",
+      "low_downtime",
+      "tactical",
+      "reactive",
+      "group_dependent",
+      "playful",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "creative_drawing_game",
+      "visual_association_game",
+      "social_guessing_game",
+      "simultaneous_creativity_game",
+      "constrained_drawing_puzzle"
+    ],
+    "primary_experience_family": "Kreatives Zeichen- und Assoziationsspiel",
+    "secondary_experience_families": [
+      "Visuelles Rätselspiel",
+      "Soziales Ratespiel",
+      "Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Krakel Orakel ist ein kreatives Zeichen- und Ratespiel, in dem Spieler Motive nicht auf leerem Papier entwerfen, sondern in zufälligen Kritzel-Linien entdecken und durch Ergänzungen erkennbar machen. Der Kernreiz liegt im visuellen Umdeuten: Eine störende Linie kann plötzlich zum Umriss, Körperteil oder Gegenstand werden. Die kreative Phase verläuft weitgehend simultan und mit wenig Wartezeit; anschließend entsteht die eigentliche soziale Interaktion beim Betrachten, Zuordnen und Fehlinterpretieren der Bilder. Langfristige Planung spielt keine Rolle, dafür sind spontane Anpassung, räumliche Vorstellung und verständliche visuelle Hinweise wichtig. Zufällige Vorlagen schaffen wechselnde Herausforderungen, lassen aber viel Entscheidungsspielraum. Besonders passend ist das Spiel für Gruppen, die kreative Einschränkungen, leichtes gemeinsames Rätseln und Humor aus Missverständnissen mögen.",
+    "preference_match_signals": [
+      "mag kreative Zeichenaufgaben",
+      "mag visuelle Assoziationen",
+      "mag simultanes Spielen",
+      "mag wenig Downtime",
+      "mag soziale Ratespiele",
+      "mag Humor durch Fehlinterpretationen",
+      "mag taktische Improvisation"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Zeichen- oder Kreativspiele",
+      "möchte langfristige Strategie",
+      "mag keine zufälligen Ausgangsvorlagen",
+      "möchte geringe Gruppenabhängigkeit",
+      "sucht starke direkte Konfrontation",
+      "mag keine wiederkehrenden Aufgabenstrukturen"
+    ],
+    "comparison_keywords": [
+      "creative_drawing",
+      "visual_association",
+      "constrained_creativity",
+      "social_guessing",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "humorous",
+      "tactical_improvisation",
+      "pattern_recognition"
+    ],
+    "embedding_text": "Krakel Orakel ist ein kreatives Zeichen- und Deutungsspiel, bei dem Motive aus bereits vorhandenen, zufällig wirkenden Kritzel-Linien entwickelt werden. Spieler suchen in einem Linienfeld nach einer brauchbaren Grundform und ergänzen sie so, dass andere das beabsichtigte Motiv erkennen oder richtig zuordnen können. Die wichtigste Entscheidung ist nicht, was man frei zeichnet, sondern welche Linie man umdeutet, welche Details man hervorhebt und wie viel zusätzliche Information nötig ist. Dadurch verbindet das Spiel räumliches Erkennen, spontane Improvisation und visuelle Kommunikation. Die kreative Phase läuft weitgehend gleichzeitig ab, weshalb wenig Wartezeit entsteht. Soziale Interaktion konzentriert sich auf das anschließende Betrachten, Raten und Auflösen; direkte Konfrontation oder gezielte Behinderung fehlen. Spannung entsteht aus der Frage, ob die eigene Assoziation für andere nachvollziehbar ist. Zufällige Linien schaffen unterschiedlich günstige Ausgangslagen und erzwingen Anpassung, lassen aber erheblichen kreativen Spielraum. Humor entsteht häufig durch groteske Zeichnungen, unerwartete Deutungen und die Diskrepanz zwischen Absicht und Wahrnehmung. Das Erlebnis hängt daher merklich von einer Gruppe ab, die solche Missverständnisse spielerisch aufgreift. Langfristige Planung, strategische Entwicklung und thematische Immersion sind kaum relevant. Passend ist das Spiel für Menschen, die visuelle Rätsel, kreative Einschränkungen, simultanes Spielen und leichtes gemeinsames Raten mögen. Weniger passend ist es für Spieler, die Zeichnen unangenehm finden, vollständige Kontrolle erwarten oder einen sich mechanisch entwickelnden Wettbewerb suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Einzelheiten der Wertung und der genaue Ablauf der Zuordnung wurden für das Erlebnisprofil bewusst nur allgemein beschrieben.",
+      "Die Stärke von Zeitdruck und Wettbewerb kann je nach konkreter Regelumsetzung beziehungsweise Ausgabe leicht variieren."
+    ]
+  }
+}

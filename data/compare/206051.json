@@ -1,0 +1,126 @@
+{
+  "id": 206051,
+  "name": "Insider",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2016,
+  "minPlayers": 4,
+  "maxPlayers": 8,
+  "recommendedPlayersRaw": "4-8",
+  "bestPlayersRaw": "5-6",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.11,
+  "rating": 7.02,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 2,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 1,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag soziale Deduktion",
+    "mag Bluffen und psychologisches Lesen",
+    "mag hohe verbale Interaktion",
+    "mag schnelle taktische Anpassung",
+    "mag kooperative Aufgaben mit verborgenem Verräter",
+    "mag wenig Downtime",
+    "mag Wort- und Begriffsratespiele"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine öffentlichen Anschuldigungen",
+    "mag keine stark gruppenabhängigen Spiele",
+    "möchte langfristig strategisch planen",
+    "mag keine subjektive Verhaltensdeutung",
+    "spricht ungern in schnellen Gruppendiskussionen",
+    "mag keine verdeckten Rollen"
+  ],
+  "comparison_keywords": [
+    "social_deduction",
+    "bluffing",
+    "hidden_role",
+    "word_guessing",
+    "yes_no_questions",
+    "high_interaction",
+    "table_talk",
+    "psychological_reading",
+    "shared_incentives",
+    "low_downtime",
+    "group_dependent",
+    "tactical"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Gruppe versucht durch Ja-Nein-Fragen einen geheimen Begriff zu erraten, während eine eingeweihte Person unauffällig in die richtige Richtung lenkt. Nach erfolgreicher Lösung kippt das Spiel von gemeinsamer Wortsuche in soziale Deduktion: Wer wusste zu viel, fragte zu gezielt oder hielt sich verdächtig zurück? Der Reiz liegt weniger im Begriff selbst als darin, hilfreiches Verhalten von geschickt getarnter Einflussnahme zu unterscheiden.",
+    "core_hook": "Eine Person muss der Gruppe beim Lösen helfen und zugleich verbergen, dass sie die Antwort von Anfang an kannte.",
+    "player_mindset": "Welche Frage bringt uns weiter, und wirkt das Verhalten der anderen wie ehrliches Raten oder wie absichtliche, dosierte Führung?"
+  },
+  "compact_summary": "Insider kombiniert gemeinsames Ja-Nein-Wortraten mit sozialer Deduktion. Eine eingeweihte Person kennt den Begriff und muss die Gruppe unter Zeitdruck zur Lösung führen, ohne durch zu präzise Fragen oder auffällige Initiative erkannt zu werden. Nach der Lösung wird der Gesprächsverlauf rekonstruiert und über den mutmaßlichen Insider abgestimmt. Das Erlebnis ist sehr interaktiv, kommunikativ und reaktiv; langfristige Planung ist kaum relevant, während Timing, Bluff, Beobachtung und glaubwürdige Rechtfertigungen zählen. Zufall wirkt vor allem über die unterschiedliche Eignung der Begriffe, die Ergebnisse hängen jedoch stark von sozialem Geschick und Gruppendynamik ab. Passend ist es für Gruppen, die schnelle Gespräche, Verdächtigungen und psychologisches Lesen mögen; zurückhaltende oder bluffaverse Personen können sich überlagert oder unter Druck gesetzt fühlen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus Wortwahl, Timing und Gesprächsinitiative auf verborgenes Wissen schließen",
+      "Bluffen mögen, ohne lange Rollen oder komplexe Sonderfähigkeiten verwalten zu wollen",
+      "Freude an schnellen Ja-Nein-Fragen und gemeinsamer Begriffseingrenzung haben",
+      "soziale Deduktion mit wenig Leerlauf und unmittelbarer Diskussion bevorzugen",
+      "es reizvoll finden, gleichzeitig kooperativ zu helfen und persönliche Absichten zu verbergen",
+      "über falsche Verdächtigungen und unglaubwürdige Verteidigungen lachen können"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern im Mittelpunkt von Anschuldigungen oder Rechtfertigungen stehen",
+      "ein stilles, langfristig planbares Strategiespiel suchen",
+      "soziale Interpretation und Bluff als zu subjektiv empfinden",
+      "in schnell geführten Gruppengesprächen nur schwer zu Wort kommen",
+      "stark unterschiedliche Rundenschwierigkeit durch wechselnde Begriffe störend finden",
+      "von wiederholten Partien deutlich neue mechanische Systeme erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächskultur und sozialer Beteiligung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Sehr stille Gruppen erzeugen wenig Material für die Deduktion, während besonders dominante Personen das Gespräch und die Verdachtsbildung übermäßig prägen können."
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliche Anschuldigungen und Rechtfertigungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ungern blufft, spontan argumentiert oder das eigene Verhalten vor der Gruppe verteidigt, kann die Enttarnungsphase als unangenehm empfinden."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Schwankende Schwierigkeit durch Begriff und Rollenbesetzung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Manche Begriffe lassen sich sehr natürlich eingrenzen, andere benötigen auffällig starke Lenkung; außerdem hängt die Herausforderung deutlich vom Bluffvermögen des Insiders ab."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Rekonstruktion des Gesprächsverlaufs",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die spätere Deduktion verlangt, sich an Fragen, Reihenfolge und Initiative zu erinnern. Wer diese Details nicht verfolgt, muss stärker nach Bauchgefühl abstimmen."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Zweiphasenstruktur",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Trotz wechselnder Begriffe wiederholt sich der Kern aus Ja-Nein-Fragen und anschließender Verdachtsdiskussion sehr direkt."
+    }
+  ]
+}

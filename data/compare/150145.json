@@ -1,0 +1,126 @@
+{
+  "id": 150145,
+  "name": "Skull King",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2013,
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.73,
+  "rating": 7.53,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag interaktive Stichspiele",
+    "mag exakte Vorhersagen und Risikomanagement",
+    "mag taktische Anpassung",
+    "mag Kartenlesen und Handmanagement",
+    "mag kurze, wiederkehrende Spannungsbögen",
+    "mag gezieltes Stören gegnerischer Pläne",
+    "mag geringe Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen spürbaren Einfluss zufälliger Kartenhände",
+    "mag keine gezielte Störung",
+    "bevorzugt langfristig stabile Planung",
+    "möchte Fehler leicht korrigieren können",
+    "sucht starke thematische Immersion",
+    "mag keine Stichspiele"
+  ],
+  "comparison_keywords": [
+    "trick_taking",
+    "exact_bidding",
+    "high_interaction",
+    "tactical",
+    "hand_management",
+    "card_counting",
+    "risk_management",
+    "special_cards",
+    "low_downtime",
+    "take_that",
+    "hidden_information",
+    "reactive"
+  ],
+  "short_profile": {
+    "elevator_description": "Skull King ist ein Stichspiel, in dem man vor jeder Runde exakt vorhersagt, wie viele Stiche man gewinnen wird. Mit steigender Handkartenzahl wachsen Informationsmenge und Risiko; Sonderkarten brechen die normale Farbhierarchie auf und sorgen für überraschende Wendungen. Der Reiz liegt nicht im Maximieren der Stiche, sondern darin, das eigene Gebot punktgenau zu erfüllen und dabei die Absichten der anderen zu lesen.",
+    "core_hook": "Jeder gewonnene Stich kann ebenso schädlich wie nützlich sein, weil nur die exakte Erfüllung des eigenen Gebots zählt.",
+    "player_mindset": "Wie steuere ich meine Hand auf genau die angesagte Stichzahl, welche Sonderkarten sind noch im Umlauf, und wann kann ich anderen einen unerwünschten Stich zuschieben?"
+  },
+  "compact_summary": "Skull King ist ein interaktives Stichspiel, in dem alle vor jeder Runde gleichzeitig und exakt ansagen, wie viele Stiche sie gewinnen werden. Der Kernreiz besteht darin, eine zufällige Hand realistisch einzuschätzen und anschließend sowohl gewünschte Stiche zu sichern als auch unerwünschte zu vermeiden. Offene Gebote machen die Ziele aller sichtbar, sodass Spieler einander gezielt Stiche entziehen oder aufzwingen können. Sonderkarten durchbrechen die normale Farbhierarchie und erzeugen taktische Konter, Überraschungen und moderate Glücksschwankungen. Das Spiel fühlt sich flott, angespannt und gelegentlich schadenfroh an; fremde Züge bleiben wegen des Kartenlesens relevant. Es belohnt flexible Planung, Timing, Risikobereitschaft und genaue Beobachtung, passt aber weniger zu Spielern, die stabile Langzeitkontrolle, geringe Konfrontation oder ein stark immersives Thema suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Stichspiele mögen, bei denen exakte Vorhersage wichtiger ist als möglichst viele Stiche",
+      "gerne aus gespielten Karten und fehlenden Farben Informationen ableiten",
+      "Freude an taktischer Anpassung und riskanten Geboten haben",
+      "direkte Konkurrenz innerhalb eines klaren Kartensystems mögen",
+      "knappe Erfolge, überraschende Wendungen und etwas Schadenfreude schätzen",
+      "während fremder Züge aufmerksam bleiben und gegnerische Ziele beobachten möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "zufällige Kartenverteilung als starken Fairnessverlust empfinden",
+      "gezieltes Vereiteln des eigenen Plans frustrierend finden",
+      "lieber langfristige Strategien mit stabiler Kontrolle verfolgen",
+      "keine Freude an Stichspielkonventionen und Kartenlesen haben",
+      "Fehler innerhalb einer Runde leicht korrigieren können möchten",
+      "ein stark erzählerisches oder immersives Piratenerlebnis erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Stark unterschiedliche Kartenhände und überraschende Sonderkarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Einige Hände lassen sich deutlich zuverlässiger prognostizieren als andere, und eine unerwartete Sonderkarte kann einen sorgfältig vorbereiteten Stich kippen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Exakte Gebote verzeihen einzelne Fehlentscheidungen kaum",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein einziger überzähliger oder fehlender Stich kann den Erfolg einer ganzen Runde zunichtemachen, selbst wenn der übrige Plan funktioniert hat."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Vereiteln gegnerischer Gebote",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ungern persönlich ausgewählt oder absichtlich über sein Gebot getrieben wird, kann die taktische Störung als unnötig konfrontativ empfinden."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Kartenlesen und Merken wichtiger Sonderkarten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Erfahrene Spieler profitieren davon, gespielte Trumpf- und Sonderkarten sowie fehlende Farben im Blick zu behalten, was Gelegenheitsspieler überfordern oder benachteiligen kann."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Offener Punktestand und leicht erkennbare Gebotsziele",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Eine führende Person kann in knappen Situationen gezielt gestört werden, sofern die Karten der anderen dies zulassen."
+    }
+  ]
+}

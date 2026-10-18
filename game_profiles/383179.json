@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Age of Innovation",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man entwickelt eine asymmetrische Fraktion auf einer eng umkämpften Landschaft, terraformt Gelände, errichtet Gebäude und verbindet sie zu Städten. Einkommen, Aktionsökonomie, Forschung und wechselnde Rundenziele müssen langfristig aufeinander abgestimmt werden, während gegnerische Expansion den eigenen Raum laufend verändert. Das Spiel fühlt sich dicht, kontrolliert und stark strategisch an, verlangt aber regelmäßig taktische Kurskorrekturen.",
+    "core_hook": "Die frei kombinierbaren Fraktions-, Heimatgelände- und Palastfähigkeiten machen aus einem hochgradig verzahnten Gebietsentwicklungsspiel in jeder Partie ein neues strategisches Optimierungsproblem.",
+    "player_mindset": "Wie verzahne ich Expansion, Einkommenszyklen, Forschung, Städtebau und Rundenziele so, dass ich effizient wachse, ohne mir wichtige Räume oder Aktionsfenster nehmen zu lassen?",
+    "one_paragraph_summary": "Age of Innovation verbindet asymmetrische Fraktionsentwicklung mit einem engen räumlichen Wettbewerb und einer anspruchsvollen Ressourcenökonomie. Gebäude verbessern das Einkommen, werden für stärkere Funktionen aufgewertet und bilden bei ausreichender Vernetzung Städte; zugleich eröffnen Forschung, Bücher, Innovationen und Paläste unterschiedliche Entwicklungspfade. Die Interaktion entsteht vor allem durch Raumkonkurrenz, Aktionsfelder, Machtgewinn durch benachbarte Bautätigkeit und das Timing gemeinsamer Möglichkeiten, nicht durch Zerstörung. Zufall spielt nach dem Aufbau kaum eine Rolle, doch gegnerische Entscheidungen erzwingen Anpassung. Der Reiz liegt in langfristiger Planung unter knappen Ressourcen, variabler Asymmetrie und der Suche nach effizienten Kettenzügen."
+  },
+  "core_experience": {
+    "what_you_do": "Man formt Gelände passend zur eigenen Fraktion um, baut und verbessert Gebäude, verbindet Siedlungen zu Städten, steigt auf Forschungsleisten auf und erwirbt Innovationen. Dabei wandelt man ein enges Geflecht aus Arbeitern, Münzen, Werkzeugen, Macht und Büchern in Expansion, Einkommen und Punkte um. Jede Runde setzt andere Wertungsanreize, sodass langfristige Infrastruktur und kurzfristige Gelegenheiten miteinander ausbalanciert werden müssen.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Mehrstufige Entwicklungsplanung",
+        "explanation": "Frühe Gebäude, Einkommensquellen und Forschungsentscheidungen bestimmen, welche Aufwertungen, Städte und Wertungsfenster später erreichbar sind."
+      },
+      {
+        "type": "optimization",
+        "label": "Verzahnte Ressourcenökonomie",
+        "explanation": "Fast jede Aktion konkurriert um mehrere knappe Ressourcen; starke Züge entstehen durch sorgfältige Umwandlungen, Rabatte und zeitlich abgestimmte Aktionsketten."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Enger Landschaftswettbewerb",
+        "explanation": "Expansion muss zugleich günstiges Gelände, Stadtverbindungen, Nachbarschaftsvorteile und die drohende Blockade durch andere berücksichtigen."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Modulare Fraktionsidentität",
+        "explanation": "Fraktion, Heimatgelände und Palastfähigkeit werden variabel kombiniert, wodurch sich Ausgangslage, Prioritäten und Entwicklungsmöglichkeiten deutlich verändern."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung innerhalb eines langfristigen Plans",
+        "explanation": "Besetzte Felder, genutzte gemeinsame Aktionen und unerwartete Passzeitpunkte verlangen häufig eine neue Reihenfolge oder einen alternativen Weg zum geplanten Ziel."
+      }
+    ],
+    "distinctive_traits": [
+      "Fraktionsfähigkeit, Heimatgelände und Palastfähigkeit sind voneinander entkoppelt, wodurch Asymmetrie nicht an starre Völkerpakete gebunden ist.",
+      "Räumliche Nähe ist zugleich Bedrohung und Vorteil: Andere können Wege versperren, ihre Bautätigkeit kann aber Machtgewinn auslösen und Gebäudeaufwertungen verbilligen.",
+      "Der Ausbau des eigenen Gebäudenetzes verändert nicht nur die Aktionsmöglichkeiten, sondern auch das Einkommen kommender Runden.",
+      "Bücher und Innovationen ergänzen die klassische Gebietsentwicklung um einen variablen Technologie- und Fähigkeitsmarkt.",
+      "Die weitgehend deterministische Aktionsökonomie macht Effizienzfehler sichtbar, ohne den Verlauf vollständig berechenbar zu machen, weil der gemeinsame Raum umkämpft bleibt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 4,
+    "luck_influence": 1,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere prägen die eigene Planung durch Besetzung von Landschaftsfeldern, Konkurrenz um gemeinsame Aktionen und Innovationen, Passreihenfolge sowie Nachbarschaftseffekte. Es gibt keine klassische Zerstörung, aber räumliche und zeitliche Entscheidungen können Pläne empfindlich verteuern oder verhindern.",
+    "tension": "Spannung entsteht aus knappen Ressourcen, begrenzten Aktionsfenstern und der Frage, ob eine geplante Stadt, Aufwertung oder Wertungskette noch rechtzeitig gelingt. Besonders das Abwarten vor dem Passen und die Konkurrenz um Schlüsselpositionen erzeugen Druck.",
+    "confrontation": "Der Konflikt ist überwiegend strukturell: Man blockiert Gelände, beansprucht gemeinsame Möglichkeiten und setzt Gegner unter räumlichen Druck. Direkte Angriffe oder das Entfernen gegnerischer Gebäude fehlen.",
+    "planning_vs_reacting": "Langfristige Planung dominiert, weil Einkommen, Gebäudepfade, Forschung und Städte über mehrere Runden vorbereitet werden. Dennoch muss die Reihenfolge einzelner Aktionen häufig an gegnerische Expansion, verfügbare Innovationen und Passzeitpunkte angepasst werden.",
+    "uncertainty_and_luck": "Nach dem variablen Aufbau entsteht Unsicherheit fast ausschließlich durch gegnerische Entscheidungen und die Reihenfolge, in der gemeinsame Optionen verschwinden. Zufall entscheidet kaum über einzelne Aktionen; Risiken sind meist lesbar und strategisch beeinflussbar.",
+    "communication": "Verbale Kommunikation ist für das System nicht erforderlich. Tischgespräche können Absichten verschleiern oder kommentieren, Verhandlung und Informationsaustausch sind aber keine tragenden Mechanismen.",
+    "downtime_and_parallel_play": "Eigene Züge bestehen oft aus einer einzelnen Aktion, doch komplexe Ketten und viele Abhängigkeiten können Denkpausen verursachen. Vorausplanung ist möglich, wird jedoch durch gegnerische Züge regelmäßig verändert; deshalb bleibt Beobachtung wichtig, ohne Wartezeit vollständig aufzufangen.",
+    "humor": "Das System erzeugt kaum gezielt Komik. Gelegentliches Lachen entsteht eher aus der Gruppe oder aus einem vereitelten Plan als aus Thema oder Mechanismen.",
+    "emotional_intensity": "Die Emotionen sind eher konzentriert als ausgelassen: Befriedigung über effiziente Ketten, Druck bei knappen Ressourcen und Frustration über Blockaden oder eigene Fehlkalkulationen prägen die Partie.",
+    "theme": "Terraforming, Gebäudewachstum, Städte und Forschung werden mechanisch nachvollziehbar dargestellt, doch das Erleben bleibt vor allem abstrakte Wirtschafts- und Raumoptimierung. Die Fraktionen unterscheiden sich spielerisch stärker als erzählerisch.",
+    "player_agency": "Die Ergebnisse hängen stark von Aufbau, Priorisierung, Timing und Ressourcennutzung ab. Gegner begrenzen Optionen, doch meist existieren mehrere steuerbare Entwicklungspfade; Zufall nimmt Entscheidungen kaum aus der Hand.",
+    "mistakes_and_recovery": "Fehler bei Einkommen, Gebäudereihenfolge oder räumlicher Positionierung können mehrere Runden nachwirken. Kleine taktische Umwege sind möglich, ein deutlicher Effizienzrückstand lässt sich ohne gegnerische Fehler jedoch nur schwer aufholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Landschaft ist der wichtigste Interaktionsraum. Wer früh ein Feld besetzt oder eine Verbindung unterbricht, verändert Terraformingkosten und Stadtmöglichkeiten anderer; zugleich kann Nachbarschaft Macht und günstigere Aufwertungen liefern. Gemeinsame Aktionen, Innovationen und Wertungsgelegenheiten erzeugen zusätzliche Rennen. Die Interaktion ist dauerhaft relevant, aber meist indirekt und wirtschaftlich statt destruktiv.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "spatial_reasoning",
+      "resource_management",
+      "engine_building",
+      "timing",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "tactical_adaptation"
+    ],
+    "description": "Man entscheidet fortlaufend zwischen sofortiger Expansion, Einkommensaufbau, Gebäudeaufwertung, Forschung, Innovationen und punkteträchtigen Rundenzielen. Diese Ebenen greifen ineinander: Ein räumlich guter Bau kann wirtschaftlich zu früh sein, eine starke Aufwertung kann das Einkommen verändern, und eine kurzfristige Wertung kann langfristige Entwicklung verzögern.",
+    "interesting_dilemmas": "Typisch ist die Wahl zwischen effizientem Aufbau und dem vorgezogenen Sichern eines umkämpften Feldes. Ebenso muss man abwägen, ob Macht ausgegeben, geopfert oder für spätere Aktionen bewahrt wird, ob Bücher in Innovationen oder andere Fortschritte fließen und wann man passt, obwohl noch produktive Züge möglich wären.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlende Einkommensressourcen, eine ungünstige Gebäudereihenfolge oder eine abgeschnittene Expansion können den gesamten weiteren Plan verteuern. Viele Fehler sind nicht endgültig, kosten aber Tempo und damit mehrere spätere Gelegenheiten.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Ausgangskombinationen, Rundenziele, Innovationen und weitere variable Elemente verändern die strategische Landschaft. Während der Partie ist der Zustand weitgehend offen sichtbar; unvorhersehbar bleibt vor allem, wann andere bauen, welche gemeinsamen Optionen sie beanspruchen und wann sie passen.",
+    "luck_function": [
+      "replay_variability",
+      "forced_adaptation",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Fantastische Gesellschaften terraformen eine Landschaft, errichten Siedlungen und Städte und entwickeln Wissenschaft sowie Innovationen.",
+    "integration_level": "supported",
+    "description": "Geländeanpassung, Ausbau von Gebäuden, Vernetzung zu Städten und Fortschritt auf Forschungsgebieten passen schlüssig zum Zivilisations- und Innovationsrahmen. Die konkreten Entscheidungen werden jedoch überwiegend als abstrakte Kosten-, Timing- und Positionsprobleme erlebt, nicht als erzählerische Handlungen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "competitive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Landschaftsfelder, gemeinsamen Aktionen und Innovationen gefährdet sind, rechnet Ressourcen neu und prüft, ob die geplante Zugfolge noch funktioniert. Da ein einzelner gegnerischer Bau die eigene Route verändern kann, ist vollständiges Vorausplanen nur begrenzt möglich.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "tension",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "regret",
+      "confidence",
+      "rivalry"
+    ],
+    "description": "Gelungene Ressourcenketten, rechtzeitig vollendete Städte und passend ausgelöste Wertungen erzeugen starke Befriedigung. Dem stehen der Druck knapper Aktionsfenster, Ärger über blockierte Räume und das gut erkennbare Bedauern eigener Effizienzfehler gegenüber."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction"
+    ],
+    "description": "Humor ist kein systemischer Schwerpunkt und entsteht fast nur durch Kommentare der Gruppe oder die Ironie eines knapp vereitelten Plans.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht durch konkurrierende Expansion und das Wegnehmen begrenzter Möglichkeiten. Ein Bau kann gegnerische Wege verteuern oder schließen, doch er kann dem Nachbarn zugleich Macht verschaffen; dadurch ist Nähe ambivalent statt rein aggressiv.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in wiederholten Aktionsrunden, in denen jeder Zug meist kompakt ist, die zugrunde liegende Entscheidung aber komplex sein kann. Der Rhythmus wechselt zwischen zügigen vorbereiteten Aktionen und längeren Rechenpausen vor wichtigen Aufwertungen, Städten oder Passentscheidungen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Bei gut vorbereiteten Gruppen bleiben Einzelzüge kurz und die relevante Brettentwicklung bindet Aufmerksamkeit. Grübler können den Ablauf deutlich bremsen, weil Kosten, Machtkreislauf, Forschung, Rundenziele und räumliche Folgen gleichzeitig geprüft werden müssen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur wiederholt sich klar, doch Meisterschaft verlangt ein tiefes Verständnis von Einkommensrhythmus, Gebäudepfaden, Machtökonomie, variablen Fähigkeiten und räumlichem Tempo. Die Herausforderung liegt stärker in der Verzahnung als in einzelnen Regelideen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Einkommensbasis, Expansionsrichtung und strategische Schwerpunkte festgelegt. Frühe Positionierung ist besonders folgenreich, weil sie spätere Stadtverbindungen und Terraformingkosten vorbereitet.",
+    "midgame": "Die Wirtschaft öffnet sich, Paläste, Innovationen und Forschung erzeugen stärkere Spezialisierung, und die Landschaft wird enger. Rundenziele und gegnerische Expansion zwingen zunehmend zu Timingentscheidungen.",
+    "endgame": "Die letzten Runden verdichten sich zu Punktketten, Stadtabschlüssen, Forschungsfortschritten und der Nutzung verbliebener Ressourcen. Langfristige Vorbereitung wird sichtbar, während kaum noch Zeit bleibt, strukturelle Fehler zu korrigieren.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "very_high",
+    "group_variability": "high",
+    "description": "Variable Kombinationen aus Fraktionen, Heimatgeländen und Palastfähigkeiten sowie wechselnde Innovationen, Wertungen und Aufbauten verändern Prioritäten erheblich. Zusätzlich erzeugen unterschiedliche Expansionsmuster der Mitspieler neue räumliche Probleme. Nicht jede Kombination ist gleich intuitiv, doch das System bietet viele tragfähige Entwicklungsrichtungen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Hohe Zahl miteinander verknüpfter Folgen",
+      "why_it_may_bother_some_players": "Vor wichtigen Aktionen müssen Ressourcen, Einkommen, Macht, Forschung, Wertungen und räumliche Konsequenzen gleichzeitig geprüft werden, was bei gründlichen Spielern lange Denkpausen erzeugen kann.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Fehlentscheidungen wirken lange nach",
+      "why_it_may_bother_some_players": "Eine schwache Einkommensstruktur oder ungünstige Expansion kostet nicht nur sofort Effizienz, sondern kann mehrere spätere Runden einschränken.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmöglichkeiten",
+      "why_it_may_bother_some_players": "Das Spiel bietet wenig künstliche Unterstützung für Zurückliegende; ein wirtschaftlicher oder räumlicher Rückstand wird häufig durch geringere spätere Optionen verstärkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Räumliche Blockaden ohne direkte Angriffe",
+      "why_it_may_bother_some_players": "Auch ohne Zerstörung kann das Besetzen eines einzigen Feldes einen langfristig vorbereiteten Stadt- oder Expansionsplan stark verteuern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Erleben trotz Fantasy-Zivilisationsrahmen",
+      "why_it_may_bother_some_players": "Wer aus Fraktionen und Innovationen eine starke Geschichte oder Rollenidentität erwartet, erlebt vor allem ein anspruchsvolles Optimierungssystem.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Variable Kombinationen und unterschiedliche Einstiegshürden",
+      "why_it_may_bother_some_players": "Die modulare Asymmetrie erzeugt reizvolle Vielfalt, kann aber Kombinationen hervorbringen, deren Stärke oder sinnvoller Spielplan für unerfahrene Spieler schwer einzuschätzen ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Wirtschafts- und Expansionspläne über mehrere Runden aufbauen",
+      "Freude an knapper Ressourcenoptimierung und effizienten Aktionsketten haben",
+      "indirekten, aber folgenreichen Wettbewerb auf einem gemeinsamen Spielplan mögen",
+      "variable asymmetrische Fähigkeiten erkunden und ihre Synergien selbst erschließen möchten",
+      "mit sehr wenig Zufall und hoher Verantwortung für eigene Entscheidungen spielen wollen",
+      "bereit sind, gegnerische Pläne ständig zu beobachten und die eigene Zugfolge anzupassen"
+    ],
+    "less_suitable_for_players_who": [
+      "frühe Fehler schnell und großzügig ausgleichen können möchten",
+      "lange Optimierungsüberlegungen und Rechenpausen am Tisch vermeiden wollen",
+      "räumliche Blockaden als besonders frustrierend empfinden",
+      "eine stark erzählerische oder emotional immersive Zivilisationserfahrung suchen",
+      "lieber durch überraschende Karten oder Würfel als durch offene Systemkomplexität improvisieren",
+      "ein leicht lesbares Kräfteverhältnis ohne variable asymmetrische Kombinationen bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "highly_interactive",
+      "spatial",
+      "methodical",
+      "high_agency",
+      "unforgiving",
+      "reactive",
+      "highly_variable",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "spatial_engine_builder",
+      "asymmetric_optimization_game",
+      "resource_conversion_strategy",
+      "shared_board_economic_game"
+    ],
+    "primary_experience_family": "Strategisches Gebietsentwicklungs- und Ressourcenoptimierungsspiel",
+    "secondary_experience_families": [
+      "Asymmetrisches Eurogame",
+      "Räumliches Engine Building",
+      "Technologie- und Fortschrittsentwicklung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Age of Innovation ist ein dichtes, weitgehend deterministisches Strategiespiel über Terraforming, Gebäudewachstum, Städtebau, Forschung und Innovationen. Man entwickelt eine variable asymmetrische Fraktion, baut eine Einkommensökonomie auf und versucht, räumliche Expansion mit wechselnden Rundenzielen und langfristigen Wertungen zu verzahnen. Die Interaktion ist hoch, aber überwiegend indirekt: Gegner besetzen Gelände, konkurrieren um gemeinsame Aktionen und verändern durch ihre Bautätigkeit Kosten und Machtgewinn. Langfristige Planung dominiert, muss jedoch wegen Blockaden, Passreihenfolge und knapper Optionen taktisch angepasst werden. Zufall beeinflusst vor allem den variablen Aufbau, nicht die Ausführung. Das Spiel passt zu Menschen, die anspruchsvolle Ressourcenoptimierung, offene Information, asymmetrische Synergien und folgenreichen Raumwettbewerb mögen; frühe Fehler, Grübelpotenzial und geringe Aufholhilfe können abschrecken.",
+    "preference_match_signals": [
+      "mag langfristige strategische Planung",
+      "mag anspruchsvolle Ressourcenoptimierung",
+      "mag räumlichen Wettbewerb und Blockieren",
+      "mag variable asymmetrische Fähigkeiten",
+      "mag hohe Kontrolle und wenig Zufall",
+      "mag taktische Anpassung innerhalb eines langfristigen Plans",
+      "mag verzahnte Wirtschaftssysteme"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine harten Folgen früher Fehler",
+      "möchte geringes Analyseparalyse-Risiko",
+      "mag keine räumlichen Blockaden",
+      "möchte starke Aufholmechanismen",
+      "sucht starkes narratives Eintauchen",
+      "bevorzugt einfache und unmittelbar lesbare Strategien"
+    ],
+    "comparison_keywords": [
+      "high_interaction_euro",
+      "terraforming",
+      "spatial_competition",
+      "asymmetry",
+      "resource_optimization",
+      "engine_building",
+      "technology_tracks",
+      "city_building",
+      "low_luck",
+      "high_agency",
+      "long_term_planning",
+      "blocking",
+      "variable_setup",
+      "unforgiving"
+    ],
+    "embedding_text": "Age of Innovation ist ein strategisches Eurogame, in dem eine asymmetrische Gesellschaft Gelände terraformt, Gebäude errichtet und aufwertet, zusammenhängende Städte bildet, Forschungsgebiete entwickelt und variable Innovationen erwirbt. Der Kern liegt in einer eng verzahnten Ökonomie aus Arbeitern, Münzen, Werkzeugen, Macht und Büchern. Spieler planen Einkommenszyklen und Gebäudepfade über mehrere Runden, richten ihre Entwicklung an wechselnden Wertungen aus und suchen effiziente Aktionsketten. Die gemeinsame Landschaft erzeugt starke indirekte Interaktion: Gegner besetzen wichtige Felder, verteuern Verbindungen, konkurrieren um gemeinsame Aktionen und beeinflussen durch benachbarte Bautätigkeit Machtgewinn und Aufwertungskosten. Nähe ist daher zugleich nützlich und gefährlich. Zufall spielt nach dem variablen Aufbau kaum eine Rolle; Unsicherheit entsteht hauptsächlich aus gegnerischen Aktionen, Passzeitpunkten und der Verfügbarkeit gemeinsamer Optionen. Das Spielgefühl ist analytisch, konzentriert, angespannt und kontrolliert. Langfristige Planung dominiert, doch räumliche Blockaden und Timingrennen verlangen taktische Anpassung. Kommunikation ist nebensächlich, Beobachtung dagegen wichtig. Das Fantasy-Zivilisationsthema unterstützt Terraforming, Wachstum und Forschung, bleibt im Erleben aber abstrakter als die Mechanik. Gelungene Ressourcenketten erzeugen Befriedigung und ein starkes Gefühl eigener Wirksamkeit; Fehlkalkulationen können lange nachwirken. Hohe Entscheidungsdichte birgt erhebliches Grübelpotenzial, und Rückstände sind schwer aufzuholen. Besonders passend ist das Spiel für Menschen, die wenig Zufall, modulare Asymmetrie, räumlichen Wettbewerb und anspruchsvolle Wirtschaftsoptimierung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke einzelner variabler Fraktions-, Gelände- und Palastkombinationen hängt von Aufbau, Karte und Erfahrungsstand der Gruppe ab.",
+      "Downtime und Analyseparalyse variieren stark mit Regelkenntnis und Neigung der Gruppe zur vollständigen Zugberechnung."
+    ]
+  }
+}

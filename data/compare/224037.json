@@ -1,0 +1,125 @@
+{
+  "id": 224037,
+  "name": "Codenames Duett",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Cooperative"
+  ],
+  "year": 2017,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 15,
+  "maxPlaytime": 30,
+  "complexity": 1.36,
+  "rating": 7.4,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 0,
+    "planning": 5,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag kooperative Wortspiele",
+    "mag kreative Assoziationen",
+    "mag asymmetrisch verteilte Informationen",
+    "mag soziale Deduktion ohne Verräter",
+    "mag Risikomanagement unter Zeitdruck",
+    "mag hohe Interaktion bei einfachen Grundregeln",
+    "mag gruppenabhängige Rätsel"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine sprachabhängigen Spiele",
+    "mag keine abrupten Niederlagen durch Einzelfehler",
+    "möchte ein stark erzählerisches Thema",
+    "mag keine offenen Denkpausen",
+    "bevorzugt objektiv herleitbare Rätsellösungen",
+    "mag keine stark partnerabhängigen Spiele"
+  ],
+  "comparison_keywords": [
+    "cooperative",
+    "word_association",
+    "deduction",
+    "asymmetric_information",
+    "restricted_communication",
+    "high_interaction",
+    "risk_management",
+    "group_dependent",
+    "low_downtime",
+    "creative_clue_giving",
+    "shared_puzzle"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Beteiligten geben sich abwechselnd Einwort-Hinweise, um mehrere ausliegende Begriffe miteinander zu verbinden und die richtigen Wörter zu identifizieren. Da beide Seiten unterschiedliche Zielinformationen besitzen, müssen sie zugleich präzise Hinweise formulieren und die Denkweise des Gegenübers entschlüsseln. Das Ergebnis ist ein kooperatives Wortassoziationsspiel mit knappen Fehlertoleranzen, produktiven Missverständnissen und stetigem Zeitdruck.",
+    "core_hook": "Beide Seiten kennen jeweils nur einen Teil der gesuchten Wörter und müssen durch abwechselnde Einwort-Hinweise gemeinsam ein asymmetrisches Begriffsnetz entschlüsseln.",
+    "player_mindset": "Welche gesuchten Wörter lassen sich mit genau einem Begriff verbinden, ohne dass mein Gegenüber auf neutrale Wörter oder einen tödlichen Attentäter gelenkt wird, und wie hat es seinen eigenen Hinweis vermutlich gemeint?"
+  },
+  "compact_summary": "Codenames Duett ist ein kooperatives Wortassoziationsspiel, in dem beide Seiten abwechselnd Einwort-Hinweise geben und Begriffe erraten. Unterschiedliche Ansichten derselben Schlüsselkarte verteilen Ziel- und Gefahrenwissen asymmetrisch, sodass niemand das Rätsel allein kontrollieren kann. Der Kernreiz liegt darin, mehrere Zielwörter effizient zu bündeln, ohne neutrale Begriffe oder einen sofort tödlichen Attentäter nahezulegen. Die Interaktion ist sehr hoch, aber nicht konfrontativ; Erfolg hängt von Sprachgefühl, Risikobereitschaft und dem Verständnis für die Denkweise des Gegenübers ab. Zufall erzeugt vor allem wechselnde Ausgangsrätsel, während Entscheidungen das Ergebnis stark bestimmen. Das Spiel wirkt fokussiert, angespannt und oft humorvoll, kann jedoch durch lange Hinweissuche stocken. Es passt besonders zu Menschen, die kreative Sprachrätsel, geteiltes Wissen und produktive Missverständnisse mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kreative Oberbegriffe für mehrere Wörter suchen",
+      "Freude daran haben, die Denkweise eines vertrauten Gegenübers zu entschlüsseln",
+      "kooperative Rätsel mit asymmetrisch verteilten Informationen mögen",
+      "Risiko und Effizienz unter einem knappen Zugbudget abwägen möchten",
+      "Missverständnisse als unterhaltsamen Teil sozialer Wortspiele akzeptieren",
+      "einfache Regeln mit langfristig wachsender zwischenmenschlicher Meisterschaft schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Wortassoziationen und sprachliche Mehrdeutigkeit wenig reizvoll finden",
+      "kooperative Spiele mit sofortiger Niederlage durch einen einzelnen Fehler vermeiden möchten",
+      "lange stille Denkpausen beim Hinweisgeben als störend empfinden",
+      "ein stark thematisches oder erzählerisches Agentenerlebnis erwarten",
+      "bei unterschiedlichen Sprachkenntnissen möglichst gleiche Voraussetzungen benötigen",
+      "Rätsel bevorzugen, deren Lösung unabhängig von der Denkweise anderer Personen eindeutig herleitbar ist"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamer Sprache und Assoziationsstil",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Unterschiedliches Vokabular, kulturelles Wissen oder sehr verschiedene Denkweisen können Hinweise willkürlich wirken lassen und den Erfolg stärker von der konkreten Paarung abhängig machen."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene Hinweissuche ohne feste Denkzeit",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jeden gefährlichen Bezug ausschliessen möchte, kann lange über einem einzigen Hinweis grübeln und damit den ansonsten direkten Spielfluss bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Attentäter beenden die Partie sofort",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine einzelne plausible Fehlinterpretation kann den gesamten gemeinsamen Fortschritt abrupt zunichtemachen."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Frühere Hinweise bleiben für spätere Vermutungen relevant",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer sich ältere Hinweise und ihre mögliche Reichweite schlecht merkt, kann sinnvolle Restverbindungen übersehen oder bereits verworfene Gedankengänge wiederholen."
+    },
+    {
+      "type": "other",
+      "aspect": "Sprachliche und kulturelle Abhängigkeit",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Mehrdeutigkeit, Wortformen und gemeinsames Hintergrundwissen sind zentral; bei ungleichen Sprachkenntnissen verliert das Rätsel an Präzision und Fairnessgefühl."
+    }
+  ]
+}

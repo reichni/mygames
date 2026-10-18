@@ -1,0 +1,118 @@
+{
+  "id": 339214,
+  "name": "Hit!",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2021,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.02,
+  "rating": 7.06,
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 2,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 8,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 5,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag Push-your-Luck",
+    "mag taktische Anpassung",
+    "mag kurze Risikoentscheidungen",
+    "mag plötzliche Wendungen",
+    "mag gemeinsame Auslagen",
+    "mag aufholbare Rückstände",
+    "mag leichte Schadenfreude"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "sucht langfristige Planung",
+    "möchte hohe Ergebniskontrolle",
+    "sucht strategische Vielfalt",
+    "erwartet starke thematische Immersion",
+    "mag keine wiederkehrenden Risikoabwägungen"
+  ],
+  "comparison_keywords": [
+    "push_your_luck",
+    "card_draw",
+    "shared_display",
+    "risk_management",
+    "probability_assessment",
+    "tactical",
+    "swingy",
+    "indirect_interaction",
+    "set_collection",
+    "comeback_friendly",
+    "lightweight",
+    "schadenfreude"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem schnellen Kartenspiel spielt man Früchte aus und versucht, passende Karten aus der Tischmitte zu erbeuten, bevor ein Fehlschlag den Zug beendet. Der Reiz liegt im Abwägen zwischen einem sicheren Ausstieg und einem weiteren riskanten Versuch auf eine grössere Ausbeute. Die Partien fühlen sich leicht, direkt und von Schadenfreude sowie plötzlichen Wendungen geprägt an.",
+    "core_hook": "Jeder weitere ausgespielte Fruchtwert kann zusätzliche Beute bringen, aber ein unpassender Treffer lässt den gesamten aktuellen Zug scheitern.",
+    "player_mindset": "Wie viel habe ich bereits sicher in Aussicht, welche Treffer sind noch wahrscheinlich, und lohnt sich das Risiko eines weiteren Versuchs?"
+  },
+  "compact_summary": "Hit! ist ein leichtes Push-your-Luck-Kartenspiel um Früchte in einer gemeinsamen Auslage. Man spielt Karten aus, nimmt bei passenden Treffern Beute und entscheidet wiederholt, ob man den aktuellen Gewinn sichert oder für eine grössere Ausbeute weitermacht. Ein Fehlschlag kann den Zug zunichtemachen, weshalb Spannung vor allem aus Gier, Wahrscheinlichkeitsabschätzung und rechtzeitigem Aufhören entsteht. Die Interaktion ist mittelstark und überwiegend indirekt: Mitspieler entfernen begehrte Karten und verändern damit die Chancen. Langfristige Planung ist kaum möglich; taktische Anpassung und Kartenglück dominieren. Die Züge sind kurz, gut zu beobachten und erzeugen häufig Schadenfreude oder Erleichterung. Das Spiel passt zu Gruppen, die schnelle Risikoentscheidungen, deutliche Zufallsschwankungen und aufholbare Rückstände mögen, weniger zu Spielern mit Wunsch nach strategischer Tiefe oder hoher Ergebniskontrolle.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, wiederholte Push-your-Luck-Entscheidungen mögen",
+      "Wahrscheinlichkeiten grob einschätzen möchten, ohne ein vollständig berechenbares Spiel zu erwarten",
+      "Freude an plötzlichen Wendungen und aufholbaren Rückständen haben",
+      "leichte Konkurrenz um eine gemeinsame Auslage mögen",
+      "Schadenfreude und lebhafte Reaktionen auf riskante Züge unterhaltsam finden"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien und mehrere deutlich unterschiedliche Entwicklungswege suchen",
+      "starken Einfluss des Kartenglücks als unfair empfinden",
+      "ein immersives Thema oder emergente Geschichten erwarten",
+      "wiederkehrende Entscheidungen zwischen Sichern und Weitermachen schnell monoton finden",
+      "Ergebnisse möglichst vollständig durch planbare Entscheidungen kontrollieren möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss der Kartenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gute Wahrscheinlichkeitsentscheidungen garantieren keinen Erfolg, und einzelne glückliche Serien können Zwischenstände deutlich verändern."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrende Risikoentscheidung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer vielfältige strategische Wege oder langfristigen Aufbau erwartet, kann die wiederholte Frage nach Aufhören oder Weitermachen als schmal empfinden."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Plötzliche Erfolgs- und Fehlschlagsserien",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein starker Lauf kann Rückstände schnell drehen, wodurch sorgfältiges Spiel weniger ausschlaggebend wirken kann als gewünscht."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Früchte als funktionale Symbolik",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Gestaltung vermittelt keine ausgeprägte Rolle oder Geschichte; thematische Immersion ist nicht Teil des Kernreizes."
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Wildes Weltall",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man entsendet Raumschiffe zu Planeten, um Karten auszuspielen, neue Crewmitglieder anzuwerben und Kettenaktionen auszulösen. Der zentrale Reiz liegt darin, aus wenigen Einsätzen möglichst lange und punkteträchtige Kombos zu bauen. Das Spiel fühlt sich flott, optimierungsorientiert und überwiegend friedlich an, mit etwas Konkurrenz um Planeten und offen ausliegende Karten.",
+    "core_hook": "Ein einzelner Planeteneinsatz kann eine Kaskade aus Karten, Ressourcen und weiteren Crewmitgliedern auslösen, wenn die eigene Auslage geschickt aufeinander abgestimmt ist.",
+    "player_mindset": "Welche Aktion eröffnet mir jetzt die stärkste Kette, und wie forme ich meine Crew zugleich zu wertvollen Arten- und Berufssammlungen?",
+    "one_paragraph_summary": "Wildes Weltall ist ein kompaktes Karten- und Kombospiel, in dem Raumschiffe Aktionsorte besuchen und die eigene Crew schrittweise zu einer punkteträchtigen Auslage wächst. Karten liefern Soforteffekte, Ressourcen, Symbole und Bedingungen für weitere Ausspielaktionen; dadurch können kurze Züge zu befriedigenden Ketten anwachsen. Langfristig plant man auf Mehrheiten beziehungsweise Sammlungen bestimmter Tierarten und auf Sets unterschiedlicher Berufe hin, muss aber mit Kartenangebot und Hand flexibel umgehen. Die Interaktion bleibt meist indirekt: Andere können Plätze auf Planeten besetzen und begehrte Karten nehmen, greifen die eigene Engine jedoch kaum an."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt Raumschiffe auf freigeschaltete Planeten, wählt dort eine Aktion und nutzt sie meist zum Ziehen oder Ausspielen von Crewkarten. Beim Ausspielen bezahlt man Ressourcen, erhält Soforteffekte und versucht, zusätzliche Karten unmittelbar nachzulegen. Parallel baut man Sammlungen aus Tierarten und Berufen auf, deren Zusammensetzung die Schlusswertung stark bestimmt.",
+    "central_appeal": [
+      {
+        "type": "combo_building",
+        "label": "Ketten aus Crewkarten",
+        "explanation": "Viele Karten erlauben weitere Karten auszuspielen oder liefern genau die Ressourcen und Symbole, die eine längere Aktionskette ermöglichen."
+      },
+      {
+        "type": "optimization",
+        "label": "Effizienz aus wenigen Einsätzen",
+        "explanation": "Da die Zahl der Raumschiffe und damit der Hauptaktionen begrenzt ist, zählt nicht nur die einzelne Aktion, sondern wie viel Folgeertrag sie aus der eigenen Auslage erzeugt."
+      },
+      {
+        "type": "hand_management",
+        "label": "Hand und Angebot aufeinander abstimmen",
+        "explanation": "Man muss entscheiden, welche Karten sofort in eine Kombo passen, welche für spätere Wertungen wichtig sind und wann neue Karten wichtiger als unmittelbares Ausspielen sind."
+      },
+      {
+        "type": "set_collection",
+        "label": "Crew gezielt zusammensetzen",
+        "explanation": "Tierarten und Berufe belohnen unterschiedliche Sammelmuster, sodass eine starke Kombo nicht automatisch auch die beste Schlusswertung ergibt."
+      }
+    ],
+    "distinctive_traits": [
+      "Worker-Placement-artige Planeteneinsätze dienen vor allem als Zünder für Kartenkombos statt als alleinige Quelle des Ertrags.",
+      "Bereits ausgespielte Crewmitglieder können spätere Kartenketten verstärken, wodurch die Auslage zunehmend produktiver wird.",
+      "Die Wertung verbindet Spezialisierung auf einzelne Tierarten mit Vielfalt bei Berufen und erzeugt konkurrierende Sammelziele.",
+      "Neue Planeten werden im Verlauf zugänglich, sodass sich der Aktionsraum erweitert, während die eigene Crew leistungsfähiger wird.",
+      "Die eigene Engine bleibt weitgehend sicher; Konkurrenz entsteht eher beim Zugang zu Aktionen und Karten als durch Zerstörung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 3,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Mitspieler beeinflussen die Verfügbarkeit von Planetenplätzen und offenen Karten. Da die eigene Crew nicht direkt angegriffen wird und viele Entscheidungen im persönlichen Tableau stattfinden, bleibt die Interaktion jedoch überwiegend indirekt.",
+    "tension": "Druck entsteht aus der begrenzten Zahl eigener Einsätze, dem Wettlauf um passende Karten und der Frage, ob eine geplante Kette vollständig aufgeht. Die Spannung ist eher optimierend als konfrontativ.",
+    "confrontation": "Blockieren und Wegnehmen kommen vor, doch es gibt kaum aggressive Eingriffe in fremde Auslagen. Konflikte fühlen sich meist wie Konkurrenz um Gelegenheiten an.",
+    "planning_vs_reacting": "Man verfolgt längerfristige Sammelziele und baut Synergien auf, muss aber häufig auf gezogene Karten, das wechselnde Angebot und besetzte Aktionsplätze reagieren. Erfolgreiches Spiel verbindet eine grobe Richtung mit opportunistischer Anpassung.",
+    "uncertainty_and_luck": "Kartenziehen und das offene Angebot bestimmen, welche Crewmitglieder verfügbar werden. Der Zufall kann Kombos erleichtern oder verzögern, wird aber durch Auswahlmöglichkeiten, Handmanagement und alternative Wertungswege gedämpft.",
+    "communication": "Verbale Absprachen sind mechanisch nicht erforderlich. Gespräche bestehen meist aus Kommentaren zu Kombos, Punkten oder weggenommenen Karten.",
+    "downtime_and_parallel_play": "Fremde Züge sind meist überschaubar, können bei längeren Komboketten aber anwachsen. Eigene Optionen lassen sich teilweise vorausplanen, wobei Kartenentnahmen und Platzierungen eine Neubewertung nötig machen können.",
+    "humor": "Die tierische Weltraumcrew besitzt einen verspielten Charme, doch Humor ist weder mechanischer Kern noch regelmäßiger Auslöser komischer Situationen.",
+    "emotional_intensity": "Gelungene Ketten erzeugen Zufriedenheit und gelegentliche Überraschung; misslungene Kartenziehungen oder knapp verpasste Aktionen sorgen für moderate Frustration. Große dramatische Wendungen sind selten.",
+    "theme": "Planetenbesuche, Raumschiffe und Crewaufbau geben den abstrakten Aktionen einen nachvollziehbaren Rahmen. Die Mechanismen bilden jedoch eher ein effizientes Kartenpuzzle als eine ausgeprägte Weltraumerzählung ab.",
+    "player_agency": "Die Wahl von Planet, Aktion, Kartenreihenfolge und Sammelrichtung hat deutlichen Einfluss. Zufällige Kartenverfügbarkeit begrenzt die vollständige Planbarkeit, ohne Entscheidungen bedeutungslos zu machen.",
+    "mistakes_and_recovery": "Ineffiziente frühe Karten oder schlecht vorbereitete Ketten kosten knappe Aktionen und können sich bis zur Wertung auswirken. Da neue Karten und alternative Sammelrichtungen verfügbar bleiben, ist Erholung möglich, aber verlorenes Tempo lässt sich nicht immer aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um Aktionsplätze auf Planeten und um Karten aus dem gemeinsamen Angebot. Man beobachtet daher, welche Orte knapp werden und welche Crewkarten andere wahrscheinlich nehmen. Der Großteil der eigentlichen Komboplanung findet dennoch in der eigenen Auslage statt, und fremde Engines lassen sich kaum stören.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Jeder Raumschiffeinsatz verlangt die Abwägung zwischen neuen Karten, unmittelbarem Ausspielen, Ressourcenaufbau und dem Zugang zu späteren Aktionen. Innerhalb einer Kombo ist die Reihenfolge entscheidend, weil Soforteffekte Ressourcen oder zusätzliche Ausspielmöglichkeiten liefern können.",
+    "interesting_dilemmas": "Eine Karte kann für ihre Sofortwirkung attraktiv sein, aber schlecht zur gewünschten Arten- oder Berufswertung passen. Ebenso muss man entscheiden, ob man eine brauchbare Kette jetzt ausführt oder auf eine potenziell stärkere Kombination wartet, obwohl ein Planet oder eine offene Karte vorher verschwinden könnte.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein schlecht genutzter Einsatz oder eine Karte ohne Anschluss kann die Effizienz der gesamten Partie senken. Fehler zerstören die Auslage nicht, doch die begrenzte Zahl an Hauptaktionen macht verlorenes Tempo spürbar.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die genaue Crewentwicklung hängt davon ab, welche Karten gezogen oder offen angeboten werden und welche davon Mitspieler vorher nehmen. Planeten und verfügbare Plätze schaffen zusätzliche situative Unsicherheit, während die eigene Auslage offen und grundsätzlich kontrollierbar bleibt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Tierische Raumfahrer erkunden Planeten und stellen eine vielfältige Crew zusammen.",
+    "integration_level": "supported",
+    "description": "Raumschiffe reisen zu Planeten, um dort Aktionen auszulösen, und die gesammelten Karten bilden sichtbar eine wachsende Crew. Diese Zuordnung ist verständlich und stimmungsvoll, doch Ressourcen, Symbole und Kombobedingungen funktionieren überwiegend als abstrakte Optimierungsbausteine.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Planetenplätze belegt und welche offenen Karten genommen werden, prüft mögliche eigene Ketten und passt die Reihenfolge geplanter Einsätze an. Bei langen gegnerischen Kombos schaut man eher deren Ablauf zu, sofern die eigene Planung dadurch nicht betroffen ist.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "surprise",
+      "regret"
+    ],
+    "description": "Das stärkste Gefühl ist die Befriedigung, wenn eine vorbereitete Kartenfolge mehrere Crewmitglieder in einem Zug hervorbringt. Spannung entsteht vor dem Zugriff auf wichtige Karten oder Aktionsplätze; Frust bleibt meist auf ineffiziente Züge und unpassende Kartenauslagen begrenzt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "player_interaction"
+    ],
+    "description": "Die ungewöhnlichen Tierfiguren im Weltraum können für leichte Heiterkeit sorgen. Das Spielsystem selbst baut jedoch nicht auf Pointen, absurden Eskalationen oder komischer Darbietung auf.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt zeigt sich vor allem darin, einen Planetenplatz oder eine passende Karte vor jemand anderem zu beanspruchen. Es gibt keine ausgeprägte Zerstörung, kein Stehlen aus persönlichen Auslagen und nur wenig gezieltes Take-that.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie entwickelt einen klaren Rhythmus aus Raumschiff einsetzen, Aktion wählen und gegebenenfalls eine Kartenkette abwickeln. Anfangs sind Züge oft kurz; mit wachsender Crew werden sie produktiver und gelegentlich länger. Das Tempo bleibt meist zügig, kann aber durch die Prüfung vieler Handkarten und Komboreihenfolgen stocken.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Meist kann man während fremder Züge die eigene Hand und Auslage prüfen. Wenn ein Spieler eine längere Kombo ausführt oder viele mögliche Reihenfolgen durchrechnet, entsteht merkliche, aber gewöhnlich begrenzte Wartezeit.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der grundlegende Zugablauf ist geradlinig; die eigentliche Lernkurve liegt im Erkennen effizienter Kartenfolgen, im Timing der Planeteneinsätze und in der Balance zwischen Komboertrag und Schlusswertung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Einsätze dienen dem Aufbau von Hand, Ressourcen und ersten Crew-Synergien. Der Aktionsraum und die eigene Kombofähigkeit wirken noch begrenzt.",
+    "midgame": "Weitere Planeten und eine wachsende Crew eröffnen stärkere Züge. Nun wird deutlicher, welche Tierarten und Berufe man sammelt und welche Karten besonders umkämpft sind.",
+    "endgame": "Die letzten Einsätze werden auf maximale Ketten und das Schließen von Wertungslücken optimiert. Das Ende ist eher eine kalkulierte Effizienzspitze als ein erzählerischer Höhepunkt.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "low",
+    "description": "Unterschiedliche Kartenfolgen, offene Angebote und Planetenkonstellationen verändern die verfügbaren Kombos. Die grundlegende Aufgabe bleibt jedoch konstant: Karten effizient ausspielen und Arten- sowie Berufswertungen optimieren. Gruppenverhalten verändert vor allem die Knappheit einzelner Plätze und Karten, nicht den Charakter des Systems."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Großer Anteil persönlicher Komboplanung",
+      "why_it_may_bother_some_players": "Wer starke gegenseitige Eingriffe erwartet, kann die Konkurrenz um Planeten und Karten als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von verfügbaren Crewkarten",
+      "why_it_may_bother_some_players": "Passende Arten, Berufe oder Kombosymbole erscheinen nicht immer rechtzeitig, sodass ein gewünschter Aufbau trotz guter Planung unvollständig bleiben kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele mögliche Reihenfolgen innerhalb einer Kombo",
+      "why_it_may_bother_some_players": "Das Durchrechnen von Ressourcen, Soforteffekten und Folgeausspielungen kann Züge verlangsamen, besonders bei einer großen Hand.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Verlorene Aktionseffizienz ist schwer aufzuholen",
+      "why_it_may_bother_some_players": "Eine früh produktivere Crew erzeugt häufig auch später bessere Ketten, während es nur begrenzte direkte Aufholmechanismen gibt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Thema dient vor allem als verständlicher Rahmen",
+      "why_it_may_bother_some_players": "Wer von der Weltraumerkundung eine starke Geschichte oder ausgeprägte Rollenidentität erwartet, findet hauptsächlich ein abstraktes Kartenpuzzle.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Kartenketten vorbereiten und in einer effizienten Reihenfolge auslösen",
+      "kompakte Engine- und Tableau-Spiele mit überschaubarer direkter Konfrontation mögen",
+      "langfristige Sammelziele mit taktischer Anpassung an ein wechselndes Kartenangebot verbinden möchten",
+      "Befriedigung daraus ziehen, aus wenigen Hauptaktionen möglichst viel Ertrag zu gewinnen",
+      "indirekte Konkurrenz um Aktionsplätze und Karten als ausreichende Interaktion empfinden"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Angriffe, Verhandlungen oder politische Dynamik suchen",
+      "Kartenziehen als Einfluss auf die eigene Strategie möglichst vermeiden möchten",
+      "bei fremden Komboketten ungern zuschauen",
+      "ein stark erzählerisches oder immersives Weltraumerlebnis erwarten",
+      "lieber vollständig langfristig planen als auf wechselnde Kartenangebote reagieren"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "combo_driven",
+      "optimization_heavy",
+      "tactical",
+      "opportunistic",
+      "engine_builder",
+      "puzzle_like",
+      "controlled",
+      "reactive",
+      "high_agency",
+      "low_confrontation"
+    ],
+    "similar_experience_tags": [
+      "combo_tableau_builder",
+      "efficiency_engine_builder",
+      "tactical_card_optimization",
+      "indirect_competition_euro",
+      "set_collection_puzzle"
+    ],
+    "primary_experience_family": "Kartenbasiertes Combo- und Tableau-Building",
+    "secondary_experience_families": [
+      "Aktionsplatz-Optimierung",
+      "Set Collection",
+      "Indirektes Wettrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Wildes Weltall verbindet Planeteneinsätze mit einem Karten- und Kombopuzzle. Raumschiffe aktivieren Orte, über die man Crewkarten zieht oder ausspielt; deren Soforteffekte können Ressourcen liefern und weitere Karten unmittelbar in die Auslage bringen. Der Kernreiz besteht darin, aus wenigen Hauptaktionen lange, effiziente Ketten zu erzeugen und zugleich Tierarten sowie Berufe für die Schlusswertung sinnvoll zu sammeln. Die Interaktion ist moderat und überwiegend indirekt: Planetenplätze werden besetzt und begehrte Karten aus dem gemeinsamen Angebot genommen, persönliche Engines bleiben aber weitgehend unangetastet. Kartenziehen erzeugt Unsicherheit und verlangt taktische Anpassung, während Handmanagement und mehrere Wertungswege ein deutliches Kontrollgefühl erhalten. Das Spiel passt besonders zu Spielern, die kompakte Engine-Builder, Komboreihenfolgen und friedliche Konkurrenz mögen.",
+    "preference_match_signals": [
+      "mag Kartenkombos und Kettenaktionen",
+      "mag Engine- und Tableau-Aufbau",
+      "mag taktische Anpassung an ein Kartenangebot",
+      "mag Optimierung begrenzter Aktionen",
+      "mag indirekte Konkurrenz",
+      "mag Set Collection"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine zufällige Kartenverfügbarkeit",
+      "sucht starke direkte Konfrontation",
+      "möchte ein stark erzählerisches Thema",
+      "mag keine längeren Komboketten fremder Spieler",
+      "bevorzugt vollständig langfristig planbare Spiele"
+    ],
+    "comparison_keywords": [
+      "combo_building",
+      "tableau_building",
+      "engine_building",
+      "card_chaining",
+      "action_efficiency",
+      "set_collection",
+      "worker_placement_light",
+      "indirect_interaction",
+      "variable_market",
+      "tactical_adaptation",
+      "low_confrontation"
+    ],
+    "embedding_text": "Wildes Weltall ist ein kompaktes Karten- und Tableau-Spiel, in dem Raumschiffe Planeten besuchen und dort Aktionen zum Ziehen oder Ausspielen von Crewkarten auslösen. Die zentrale Aufgabe besteht darin, aus einer begrenzten Zahl von Einsätzen möglichst viel Ertrag zu gewinnen. Crewkarten liefern Ressourcen, Symbole und Soforteffekte, die weitere Karten ins Spiel bringen können; dadurch entstehen befriedigende Ketten, deren Reihenfolge sorgfältig geplant wird. Gleichzeitig sammelt man Tierarten und Berufe für unterschiedliche Wertungsmuster, sodass die stärkste unmittelbare Kombo nicht immer die beste langfristige Entscheidung ist. Das Spiel verbindet mittelfristige Aufbauplanung mit deutlicher taktischer Anpassung an Handkarten, offenes Angebot und verfügbare Planetenplätze. Interaktion entsteht durch Blockieren, Kartenkonkurrenz und ein indirektes Rennen, bleibt aber moderat, weil persönliche Auslagen kaum angegriffen werden. Zufällige Kartenverfügbarkeit beeinflusst die konkreten Möglichkeiten, während Auswahl, Ressourcenmanagement und alternative Sammelrichtungen ein hohes Maß an Entscheidungsfreiheit erhalten. Kommunikation ist unwichtig; während fremder Züge beobachtet man das Angebot und plant eigene Ketten. Das Weltraumthema mit tierischer Crew unterstützt die Abläufe, erzeugt jedoch wenig Geschichte oder Rollenidentität. Typische Emotionen sind Zufriedenheit über elegante Kombos, Vorfreude auf vorbereitete Ketten und moderate Frustration über unpassende Karten. Mögliche Reibungspunkte sind indirekte Interaktion, Analyse längerer Kartenfolgen und begrenzte Aufholmöglichkeiten. Besonders passend ist es für Spieler, die effiziente Engines, Set Collection und friedlich-kompetitive Optimierung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen deutlich davon ab, wie schnell die Gruppe Kartenketten berechnet.",
+      "Die Stärke der Konkurrenz um Planetenplätze variiert mit der konkreten Besetzung und dem Spielverlauf."
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Grand Austria Hotel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man betreibt ein Wiener Hotel, lockt Gäste ins Café, erfüllt ihre Speisewünsche und bringt sie anschließend in passend vorbereiteten Zimmern unter. Würfel bestimmen, welche Aktionsarten in einer Runde besonders ergiebig sind, während Personal, Gäste und Zimmer zu einer punkteträchtigen Hotelmaschine verzahnt werden. Das Spiel fühlt sich planungsintensiv und belohnend an, verlangt aber regelmäßig taktische Kurskorrekturen.",
+    "core_hook": "Ein gemeinsamer Würfelpool macht dieselbe Aktion umso stärker, je häufiger ihr Wert gewürfelt wurde, doch jeder Zugriff schwächt sie für alle Nachfolgenden.",
+    "player_mindset": "Wie verknüpfe ich verfügbare Würfelaktionen, Gästewünsche, Zimmerfarben und Personalfähigkeiten so, dass mein Hotel effizient läuft, ohne an Geld, Platz oder Zugreihenfolge zu scheitern?",
+    "one_paragraph_summary": "Grand Austria Hotel ist ein verzahntes Eurogame über das Bewirten und Unterbringen von Gästen. Der gemeinsame Würfelpool erzeugt wechselnde Aktionsstärken und Konkurrenz um besonders ergiebige Möglichkeiten; innerhalb des eigenen Hotels dominiert dagegen ein anspruchsvolles Optimierungs- und Kombinationspuzzle. Langfristige Entscheidungen über Personal, Zimmer und Wertungsziele treffen auf taktische Anpassung an Würfel, Gästekarten und die ungewöhnliche Zugreihenfolge. Erfolgreiche Züge können befriedigende Kettenreaktionen auslösen, während knappe Ressourcen und schlecht abgestimmte Gäste erhebliche Engpässe verursachen."
+  },
+  "core_experience": {
+    "what_you_do": "Man bereitet Zimmer vor, nimmt Gäste aus einer offenen Auslage auf, beschafft Speisen und Getränke für ihre Bestellungen, schließt erfüllte Gästekarten ab und nutzt deren Belohnungen. Dazu wählt man Würfel aus einem gemeinsamen Aktionsangebot, dessen Stärke von der Anzahl gleichwertiger Würfel abhängt. Personal, Kaiserleiste, politische Ziele, Geld und Zimmerbelegung müssen so koordiniert werden, dass Aktionen und Boni möglichst effizient ineinandergreifen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verzahntes Effizienzpuzzle",
+        "explanation": "Fast jede Ressource dient mehreren Zwecken, und starke Spielzüge entstehen daraus, Gäste, Zimmer, Geld und Bonusaktionen in der richtigen Reihenfolge zu verbinden."
+      },
+      {
+        "type": "combo_building",
+        "label": "Belohnende Aktionsketten",
+        "explanation": "Erfüllte Gäste und Personalfähigkeiten können Ressourcen, Geld, Fortschritt oder weitere Aktionen liefern und dadurch mehrstufige Ketten auslösen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an den Würfelpool",
+        "explanation": "Die gewürfelten Aktionsstärken und die Auswahl der Mitspieler verändern laufend, welche Pläne effizient ausführbar sind."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Langfristiger Hotelaufbau",
+        "explanation": "Zimmerstruktur, Personal, politische Ziele und Kaiserwertung verlangen frühzeitige Schwerpunktsetzung, deren Nutzen sich oft erst später entfaltet."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappe Betriebsressourcen",
+        "explanation": "Geld, Caféplätze, vorbereitete Zimmer und passende Speisen begrenzen einander und machen Reihenfolge sowie Timing entscheidend."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Stärke einer Würfelaktion hängt von der Häufigkeit ihres Wertes ab und nimmt durch die Auswahl anderer Spieler unmittelbar ab.",
+      "Gäste blockieren bis zu ihrer vollständigen Bedienung Plätze im Café, sodass schlecht abgestimmte Aufträge den eigenen Betrieb festsetzen können.",
+      "Das Unterbringen erfüllter Gäste verbindet Kartenbelohnungen mit einem räumlichen Zimmerpuzzle und farbabhängigen Mehrheiten beziehungsweise Wertungen.",
+      "Die Zugreihenfolge verläuft in einer Runde zunächst vorwärts und dann rückwärts, wodurch frühe Positionen lange Pausen, aber auch zwei relativ nahe Züge am Rundenübergang erzeugen können.",
+      "Personal- und Gästekarten ermöglichen starke Synergien, ohne die taktische Abhängigkeit vom aktuellen Würfelangebot vollständig aufzuheben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 7,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Interaktion entsteht vor allem durch den gemeinsamen Würfelpool, die offene Gästeauslage, politische Ziele und Konkurrenz auf der Kaiserleiste. Andere greifen das eigene Hotel nicht direkt an, können aber begehrte Gäste nehmen oder eine starke Würfelgruppe verkleinern.",
+    "tension": "Knappe Caféplätze, Geldmangel, drohende Kaiserabzüge und die Frage, ob benötigte Aktionen rechtzeitig verfügbar bleiben, erzeugen stetigen Effizienzdruck.",
+    "confrontation": "Die Konkurrenz ist spürbar, aber überwiegend indirekt. Blockieren und Wegnehmen kommen vor, während Zerstörung, Angriffe oder ausgeprägtes Take-that fehlen.",
+    "planning_vs_reacting": "Personal, Zimmergruppen und Wertungsziele belohnen langfristige Planung. Würfelergebnisse, wechselnde Gäste und fremde Auswahlentscheidungen verlangen zugleich häufig, die konkrete Zugfolge neu zu berechnen.",
+    "uncertainty_and_luck": "Würfel bestimmen die relative Stärke der Aktionen, und Kartenangebote verändern verfügbare Synergien. Der Zufall setzt Rahmenbedingungen, doch Zusatzwürfel, Modifikationen, alternative Aktionen und flexible Planung lassen meist relevante Entscheidungen bestehen.",
+    "communication": "Verbale Kommunikation ist mechanisch kaum erforderlich. Gespräche drehen sich eher um Beobachtungen und Reaktionen als um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Komplexe Kombinationszüge können lange dauern, und fremde Würfelwahl kann den eigenen Plan verändern, sodass Vorausplanung nur begrenzt zuverlässig ist. Die vorwärts-rückwärts verlaufende Zugfolge verschärft die Wartezeit für bestimmte Positionen.",
+    "humor": "Das System zielt nicht auf Komik; gelegentliche amüsante Gästekombinationen oder Tischkommentare sind nebensächlich und gruppenabhängig.",
+    "emotional_intensity": "Die stärksten Reaktionen entstehen durch gelungene Kettenzüge, knapp erfüllte Gäste, blockierte Pläne und schmerzhafte Kaiserwertungen. Das bleibt eher konzentrierter Optimierungsdruck als dramatischer Konflikt.",
+    "theme": "Speisen servieren, Gäste zufriedenstellen, Zimmer vorbereiten und Personal beschäftigen bilden einen nachvollziehbaren Hotelbetrieb ab. Viele Details unterstützen das Thema, doch das Erlebnis bleibt deutlich von abstrakter Ressourcenoptimierung geprägt.",
+    "player_agency": "Trotz wechselnder Würfelstärken gibt es meist mehrere Wege, Ressourcen umzuwandeln, Aktionen zu verstärken oder Ziele neu zu priorisieren. Gute Entscheidungen prägen das Ergebnis stärker als einzelne Würfe.",
+    "mistakes_and_recovery": "Unpassende Gäste, zu wenig Geld oder eine schlecht vorbereitete Zimmerstruktur können mehrere Züge belasten. Da das Spiel nur begrenzt aufholt und frühe Synergien kumulieren, sind grundlegende Fehlplanungen schwer zu reparieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "blocking",
+      "indirect_competition",
+      "drafting_competition",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um Würfelgruppen, Gäste, politische Ziele und Positionen auf der Kaiserleiste. Besonders die Würfelwahl ist interaktiv: Wer einen Würfel nimmt, reduziert unmittelbar die Stärke dieser Aktion für spätere Spieler. Der Großteil der eigentlichen Kombinationsarbeit findet jedoch im eigenen Hotel statt.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "resource_management",
+      "combo_building",
+      "timing",
+      "action_efficiency",
+      "prioritization",
+      "hand_management"
+    ],
+    "description": "Man entscheidet, welche Gäste zum eigenen Ressourcenfluss passen, wann Zimmer vorbereitet werden, welche Würfelaktion trotz Konkurrenz den besten Ertrag bringt und wie Personal- sowie Gästefähigkeiten zu Ketten verbunden werden. Dabei müssen unmittelbare Engpässe gegen langfristige Wertungspläne abgewogen werden.",
+    "interesting_dilemmas": "Ein attraktiver Gast kann starke Punkte oder Boni versprechen, aber einen Caféplatz lange blockieren. Eine aktuell mächtige Würfelaktion kann vom langfristigen Plan ablenken, während das Warten auf die ideale Aktion riskant ist. Geld für Zusatzaktionen erhöht die Effizienz, fehlt dann aber für Personal oder spätere Flexibilität.",
+    "mistake_impact": "high",
+    "mistake_description": "Zu viele schwer erfüllbare Gäste, fehlende Zimmerfarben oder ein vernachlässigter Geldfluss können den Handlungsspielraum dauerhaft verengen. Einzelne taktische Fehler sind oft auffangbar, strukturelle Fehlentscheidungen hingegen selten vollständig.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "variable_market",
+      "opponent_actions",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Würfel jeder Runde bestimmen, welche Aktionsarten stark oder schwach sind. Offene Gäste und verfügbare Personalkarten schaffen weitere Variabilität, während Mitspieler durch ihre Auswahl relevante Optionen abschwächen oder entfernen. Die Informationen sind überwiegend offen, aber der genaue Verlauf bleibt schwer vorauszuplanen.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "uncertainty_creation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Betrieb eines Wiener Grandhotels zu Beginn des 20. Jahrhunderts: Gäste bewirten, Zimmer herrichten, Personal einsetzen und gesellschaftliches Ansehen am Kaiserhof pflegen.",
+    "integration_level": "supported",
+    "description": "Der Ablauf vom Gast im Café über die Bestellung bis zum Bezug eines vorbereiteten Zimmers ist thematisch schlüssig. Personalrollen und Hotelbereiche unterstützen die Vorstellung eines laufenden Betriebs, während Würfelstärken, Farbvorgaben und viele Wertungsdetails als klar erkennbare Eurogame-Abstraktionen funktionieren.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "methodical",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man beobachtet, welche Würfelgruppen schrumpfen, welche Gäste verschwinden und ob politische Ziele oder Kaiserpositionen gefährdet sind. Gleichzeitig versucht man vorauszuplanen, muss Berechnungen aber nach gegnerischen Zügen häufig anpassen; bei langen Kombinationszügen bleibt dennoch merkliche Wartezeit.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "tension",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "relief",
+      "regret",
+      "pride"
+    ],
+    "description": "Das Spiel erzeugt vor allem Befriedigung, wenn mehrere Gäste, Zimmer und Personalfähigkeiten sauber ineinandergreifen. Spannung und Frust entstehen durch knappe Ressourcen, weggenommene Würfel oder Gäste sowie durch Wertungsfristen, die einen unvollständigen Plan bestrafen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "theme"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens aus Kommentaren über anspruchsvolle Gäste oder aus der Diskrepanz zwischen elegantem Hotelthema und nüchterner Effizienzrechnung.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "economic_pressure",
+      "racing"
+    ],
+    "description": "Konflikt äußert sich durch das Abschwächen gemeinsamer Würfelaktionen, das Wegnehmen passender Gäste und den Wettlauf um Ziele sowie Kaiserpositionen. Der eigene Aufbau bleibt vor direkten Eingriffen geschützt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Eine Runde wechselt zwischen kurzen Auswahlentscheidungen und potenziell langen, mehrstufigen Kombinationszügen. Wenn Synergien vertraut sind, entsteht ein befriedigender Rhythmus aus Vorbereiten, Bedienen und Auslösen; bei gründlichen Rechnern kann dieser Rhythmus deutlich stocken.",
+    "turn_structure_feeling": "stop_and_go",
+    "downtime_description": "Die ungewöhnliche Reihenfolge, in der die Spielenden zunächst vorwärts und anschließend rückwärts handeln, kann zwischen den beiden eigenen Zügen sehr unterschiedliche Abstände erzeugen. Da Würfelwahl und Gästeauslage Pläne verändern, lässt sich die Wartezeit nicht immer vollständig zum Vorausplanen nutzen; lange Bonusketten verstärken sie.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Der grundlegende Ablauf ist strukturiert, doch gutes Spiel verlangt ein tiefes Verständnis von Timing, Ressourcenengpässen, Kartenkombinationen und der Reichweite möglicher Bonusketten.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Entscheidungen legen Personal, Zimmerstruktur und wirtschaftliche Grundlage fest. Der Betrieb wirkt zunächst eng, weil Geld, Speisen und vorbereitete Zimmer gleichzeitig fehlen.",
+    "midgame": "Synergien werden sichtbar, Gäste wechseln häufiger in Zimmer und politische Ziele sowie Kaiserfortschritt erzeugen zusätzlichen Zeitdruck. Die stärksten Effizienzketten beginnen sich auszuzahlen.",
+    "endgame": "Die letzten Runden werden zu einem dichten Rennen um vollständige Zimmergruppen, erfüllte Gäste und abschließende Wertungen. Offene Pläne müssen unter knappen Aktionen abgeschlossen werden, wobei das Ende eher berechenbar als erzählerisch klimaktisch wirkt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Wechselnde Würfelergebnisse, Gäste, Personalkarten und politische Ziele verändern Engpässe und Synergien deutlich. Unterschiedliche Personalstrategien, Zimmerfarben und Wertungsschwerpunkte erlauben mehrere Ansätze, auch wenn der grundlegende Kreislauf aus Bewirten und Unterbringen konstant bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "downtime",
+      "aspect": "Lange Abstände und ausgedehnte Kombinationszüge",
+      "why_it_may_bother_some_players": "Die Zugreihenfolge und mehrstufige Bonusaktionen können dazu führen, dass einzelne Spieler lange warten, während zuverlässiges Vorausplanen nur eingeschränkt möglich ist.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Optimierungsoptionen",
+      "why_it_may_bother_some_players": "Würfelstärke, Geldkosten, Gäste, Zimmer und Kartenboni müssen häufig gemeinsam durchgerechnet werden, was bei gründlichen Spielern den Spielfluss stark bremsen kann.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Blockierende Gäste und langfristige Ressourcenengpässe",
+      "why_it_may_bother_some_players": "Ein unpassender Gast oder fehlendes Geld kann mehrere spätere Aktionen erzwingen und den eigenen Cafébereich lange blockieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulierende Vorteile effizienter Engines",
+      "why_it_may_bother_some_players": "Früh aufgebaute Synergien erzeugen wiederholt bessere Züge, während ein strukturell zurückliegendes Hotel nur begrenzte Aufholhilfen erhält.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Schwankende Stärke der Würfelaktionen",
+      "why_it_may_bother_some_players": "Ein langfristiger Plan kann ineffizient werden, wenn die benötigten Werte selten fallen oder vor dem eigenen Zug stark ausgedünnt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Großer Anteil des Puzzles im eigenen Hotel",
+      "why_it_may_bother_some_players": "Trotz Konkurrenz um gemeinsame Angebote finden die komplexesten Entscheidungen ohne direkte Eingriffe in fremde Hotels statt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrere Ressourcen- und Bonussysteme zu effizienten Ketten verbinden",
+      "langfristige Aufbaupläne mit taktischer Anpassung an ein wechselndes Angebot kombinieren möchten",
+      "Freude an anspruchsvoller Aktionsoptimierung und knappen wirtschaftlichen Entscheidungen haben",
+      "indirekte Konkurrenz um gemeinsame Aktionen mögen, ohne direkte Angriffe zu benötigen",
+      "es befriedigend finden, aus einem zunächst engen System eine leistungsfähige Engine zu entwickeln",
+      "bereit sind, Karten- und Zimmerkombinationen gründlich vorauszudenken"
+    ],
+    "less_suitable_for_players_who": [
+      "während fremder Züge möglichst wenig warten möchten",
+      "direkte Verhandlung, Konflikt oder intensive soziale Interaktion als Kern erwarten",
+      "Zufall bei der Verfügbarkeit und Stärke von Aktionen grundsätzlich ablehnen",
+      "Fehlentscheidungen schnell und großzügig korrigieren können möchten",
+      "übersichtliche Züge mit wenigen Abhängigkeiten bevorzugen",
+      "ein stark erzählerisches oder immersives Hotelerlebnis suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "reactive",
+      "engine_builder",
+      "combo_driven",
+      "puzzle_like",
+      "methodical",
+      "high_agency",
+      "high_downtime",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "dice_driven_action_selection",
+      "efficiency_engine_builder",
+      "tactical_optimization_euro",
+      "combo_heavy_resource_management",
+      "indirect_competition_euro"
+    ],
+    "primary_experience_family": "Verzahntes Eurogame mit Würfel-Aktionswahl und Engine-Aufbau",
+    "secondary_experience_families": [
+      "Ressourcenoptimierung",
+      "Kartenkombinationsspiel",
+      "Taktisches Aktionsauswahlspiel",
+      "Räumliches Set- und Zimmermanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Grand Austria Hotel ist ein verzahntes Optimierungs-Eurogame, in dem Gäste aufgenommen, mit passenden Speisen versorgt und in vorbereiteten Zimmern untergebracht werden. Ein gemeinsamer Würfelpool bestimmt die Stärke der verfügbaren Aktionen; jede Auswahl schwächt die entsprechende Aktion für nachfolgende Spieler. Der Kernreiz liegt in effizienten Ketten aus Gästebelohnungen, Personal, Zimmergruppen und Zusatzaktionen. Das eigene Hotel bildet ein anspruchsvolles, weitgehend geschütztes Puzzle, während Interaktion vor allem über Würfel, Gäste, Ziele und Kaiserleiste entsteht. Langfristiger Aufbau ist wichtig, muss aber regelmäßig an Würfelergebnisse und fremde Entscheidungen angepasst werden. Zufall beeinflusst die Möglichkeiten, lässt durch flexible Nutzung und Modifikationen jedoch viel Handlungskontrolle. Das Spiel passt besonders zu Menschen, die dichte Ressourcenplanung, Kombos und taktische Optimierung mögen; lange Denk- und Wartezeiten sowie schwer korrigierbare Fehlplanungen können stören.",
+    "preference_match_signals": [
+      "mag anspruchsvolle Ressourcenoptimierung",
+      "mag Engine- und Combo-Aufbau",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag indirekte Konkurrenz um gemeinsame Angebote",
+      "mag hohe Entscheidungsdichte",
+      "mag variable Aktionsstärken durch Würfel",
+      "mag belohnende Kettenzüge"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr wenig Downtime",
+      "mag keine komplexen Optimierungszüge",
+      "mag keinen Zufall bei Aktionsmöglichkeiten",
+      "möchte starke direkte Interaktion",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starkes narratives Eintauchen"
+    ],
+    "comparison_keywords": [
+      "dice_action_selection",
+      "optimization",
+      "engine_building",
+      "combo_building",
+      "resource_management",
+      "indirect_interaction",
+      "shared_action_pool",
+      "tactical_adaptation",
+      "long_term_planning",
+      "card_synergies",
+      "high_downtime",
+      "high_agency",
+      "variable_setup"
+    ],
+    "embedding_text": "Grand Austria Hotel ist ein dicht verzahntes Eurogame über den Betrieb eines Wiener Hotels. Man nimmt Gäste aus einer offenen Auslage auf, beschafft ihre gewünschten Speisen und Getränke, bereitet farblich passende Zimmer vor und löst beim Unterbringen Kartenbelohnungen aus. Personal, Gäste, Zimmergruppen, Geld, politische Ziele und die Kaiserleiste bilden ein anspruchsvolles Optimierungssystem. Die zentrale Aktionswahl nutzt einen gemeinsamen Würfelpool: Die Anzahl gleicher Würfel bestimmt die Stärke einer Aktion, und jeder entnommene Würfel schwächt diese Möglichkeit für nachfolgende Spieler. Dadurch entstehen indirekte Konkurrenz, Timingdruck und taktische Anpassung, obwohl die eigentliche Engine im eigenen Hotel weitgehend geschützt bleibt. Langfristige Planung wird durch wechselnde Würfelergebnisse, Gästeangebote und gegnerische Auswahlentscheidungen regelmäßig gestört, aber Modifikationen und alternative Verwendungen erhalten ein hohes Gefühl von Kontrolle. Besonders befriedigend sind Kettenzüge, in denen erfüllte Gäste Ressourcen, Geld oder weitere Aktionen liefern. Spannung entsteht aus knappen Caféplätzen, fehlendem Geld, drohenden Kaiserabzügen und dem Wettlauf um Wertungsziele. Kommunikation ist unwichtig; die Atmosphäre ist analytisch, konzentriert und puzzleartig. Das Hotelthema erklärt viele Abläufe plausibel, bleibt jedoch einer abstrakten Effizienzlogik untergeordnet. Reibung entsteht durch hohe Analyseparalyse, lange Kombinationszüge, die ungewöhnliche Zugreihenfolge und schwer korrigierbare frühe Fehlplanungen. Geeignet ist das Spiel für Menschen, die Ressourcenmanagement, Kartenkombos, variable Aktionsangebote und anspruchsvolle Effizienzplanung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Downtime und Analyseparalyse schwanken stark mit Gruppengröße, Erfahrung und individuellem Denktempo.",
+      "Die wahrgenommene Stärke des Zufalls hängt davon ab, wie flexibel Spieler ihre Personal- und Gästekombinationen an den Würfelpool anpassen."
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "The Castles of Burgundy: Special Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man setzt Würfel ein, um Landschaftsplättchen aus gemeinsamen Depots zu nehmen, sie im eigenen Fürstentum zu platzieren, Waren zu verkaufen und weitere Aktionen vorzubereiten. Der Reiz liegt darin, scheinbar unpassende Würfelergebnisse durch Arbeiter, Silber und Bonusaktionen in effiziente Aktionsketten zu verwandeln. Das Spiel fühlt sich überwiegend ruhig und analytisch an, erzeugt aber durch knappe Plättchen, Wettrennen um Boni und zunehmend verzahnte Züge beständigen Konkurrenzdruck.",
+    "core_hook": "Zwei Würfel bestimmen den Aktionsrahmen, doch zahlreiche Möglichkeiten zur Manipulation und Verkettung machen aus dieser Beschränkung ein kontrollierbares Optimierungspuzzle.",
+    "player_mindset": "Wie nutze oder verändere ich meine Würfel so, dass ich jetzt wertvolle Plättchen sichere, Gebiete rechtzeitig abschließe und zugleich spätere Aktionsketten vorbereite?",
+    "one_paragraph_summary": "The Castles of Burgundy: Special Edition ist ein taktisch geprägtes Eurogame, in dem man ein persönliches Fürstentum aus sechseckigen Plättchen entwickelt. Würfel begrenzen, welche Depots, Felder, Waren und Aktionen erreichbar sind, ohne die Entscheidungen vollständig dem Zufall zu überlassen: Arbeiter verändern Werte, Silber eröffnet zusätzliche Käufe und viele Plättchen erzeugen Folgeaktionen. Die Interaktion bleibt meist indirekt, ist aber relevant, weil alle um dieselben Plättchen, Waren, Wissensvorteile und Reihenfolgen konkurrieren. Langfristige Ziele wie große Gebiete und passende Wissensplättchen treffen auf kurzfristige Anpassung an Würfe und Auslage. Die Special Edition bündelt zahlreiche Module und Varianten; das Grundgefühl bleibt ein fokussiertes, belohnendes Effizienzpuzzle mit moderater Wartezeit und begrenzter narrativer Wirkung."
+  },
+  "core_experience": {
+    "what_you_do": "In jeder Runde würfelt man zwei Würfel und verwendet jeden für eine Aktion: ein Plättchen aus einem entsprechend nummerierten Depot nehmen, ein vorbereitetes Plättchen auf ein passendes Feld des eigenen Plans legen, Waren verkaufen oder Arbeiter erhalten. Plättchen erweitern das Fürstentum und lösen je nach Typ Einkommen, Tiere, Schiffe, Gebäudeaktionen, Minenproduktion oder dauerhafte Regelvorteile aus. Man plant Gebietsschlüsse, sammelt passende Waren und Tiere, konkurriert um zentrale Auslagen und versucht, aus wenigen Aktionen möglichst viele Folgeeffekte zu gewinnen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Aktionsökonomie verdichten",
+        "explanation": "Starke Züge erledigen nicht nur eine Aufgabe, sondern lösen Gebäude-, Schiffs- oder Wissenseffekte aus, die weitere Schritte ermöglichen und knappe Aktionen sparen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Würfel produktiv umdeuten",
+        "explanation": "Die Würfe setzen kurzfristige Grenzen, doch Arbeiter, Plättcheneffekte und alternative Aktionen erlauben es, fast jedes Ergebnis sinnvoll in den bestehenden Plan einzubauen."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Fürstentum räumlich entwickeln",
+        "explanation": "Plättchen müssen angrenzend und auf passende Farbfelder gelegt werden; Größe, Lage und Zeitpunkt eines Gebietsschlusses beeinflussen Wertung und weitere Entwicklung."
+      },
+      {
+        "type": "timing",
+        "label": "Plättchen und Boni rechtzeitig sichern",
+        "explanation": "Gemeinsame Depots wechseln regelmäßig, begehrte Plättchen können verschwinden und frühe Gebietsschlüsse sind wertvoller, wodurch Reihenfolge und Tempo entscheidend werden."
+      },
+      {
+        "type": "combo_building",
+        "label": "Folgeaktionen verketten",
+        "explanation": "Vor allem Gebäude und bestimmte Wissensplättchen ermöglichen Züge, in denen eine Platzierung weitere Käufe, Platzierungen oder Ressourcenbewegungen auslöst."
+      }
+    ],
+    "distinctive_traits": [
+      "Würfel dienen nicht primär als Erfolgsprobe, sondern als flexible Aktionscodes, deren Werte gezielt verändert oder anderweitig genutzt werden können.",
+      "Das persönliche Tableau verbindet räumliche Einschränkungen mit wirtschaftlicher Optimierung, ohne zu einem reinen Legespiel zu werden.",
+      "Gebietsschlüsse belohnen sowohl Größe als auch frühes Timing und erzeugen dadurch einen ständigen Konflikt zwischen schnellen kleinen und langsameren großen Projekten.",
+      "Gebäudeplättchen können aus zwei regulären Würfelaktionen deutlich längere, befriedigende Aktionsketten entstehen lassen.",
+      "Die Special Edition bietet durch zusätzliche Pläne, Erweiterungsmodule und optionale Inhalte eine ungewöhnlich breite Variabilität, ohne den Kern des Würfel-Aktionssystems zu verändern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Fürstentümer werden getrennt gebaut, doch die gemeinsame Plättchenauslage, die Reihenfolge auf der Zugleiste, begrenzte Bonusplättchen und das Timing von Käufen schaffen spürbare Konkurrenz. Man greift einander nicht direkt an, kann aber wichtige Plättchen wegnehmen oder Pläne durch unerwartete Käufe erschweren.",
+    "tension": "Spannung entsteht aus knappen Aktionen, dem bevorstehenden Austausch der Depots, frühen Gebietswertungen und der Frage, ob benötigte Plättchen oder passende Würfelwerte rechtzeitig verfügbar werden. Sie bleibt eher analytisch als dramatisch.",
+    "confrontation": "Konflikt äußert sich fast ausschließlich als Wegnehmen, Wettrennen und Positionsdruck. Eigene Ausbauten werden normalerweise weder zerstört noch gestohlen.",
+    "planning_vs_reacting": "Gebietsstruktur, Wissensplättchen und langfristige Wertungswege verlangen Vorausplanung. Gleichzeitig zwingen Würfe, wechselnde Auslagen und gegnerische Käufe häufig dazu, Reihenfolge und konkrete Umsetzung kurzfristig anzupassen.",
+    "uncertainty_and_luck": "Würfel, zufällige Plättchenverteilung und wechselnde Waren erzeugen Unsicherheit. Da Würfelwerte modifiziert werden können und jeder Wert mehrere Verwendungen besitzt, beeinflusst Zufall die Effizienz und das Timing stärker als die grundsätzliche Handlungsfähigkeit.",
+    "communication": "Verbale Abstimmung ist mechanisch kaum erforderlich. Gespräche sind meist beiläufig; entscheidend ist das Beobachten der Tableaus und der gemeinsamen Auslage.",
+    "downtime_and_parallel_play": "Man kann während fremder Züge Optionen prüfen, muss Plättchenentnahmen aber beobachten, weil sie den eigenen Plan verändern können. Komplexe Aktionsketten und viele offene Möglichkeiten können dennoch merkliche Wartezeiten erzeugen, besonders bei gründlichen Spielern.",
+    "humor": "Das System erzeugt kaum gezielt Komik. Gelegentlich sorgen besonders glückliche Ketten oder vereitelte Plättchenpläne für gruppenabhängige Schadenfreude.",
+    "emotional_intensity": "Das Spiel belohnt vor allem mit Zufriedenheit über effiziente Ketten und abgeschlossene Gebiete. Frustration entsteht eher aus verpassten Plättchen oder ineffizienten Würfen als aus persönlicher Konfrontation.",
+    "theme": "Die Entwicklung eines burgundischen Fürstentums wird durch Städte, Schiffe, Tiere, Minen und Wissen nachvollziehbar gestützt. Viele Effekte bleiben jedoch abstrakte Aktions- und Punktefunktionen; das Thema erklärt das System nur teilweise.",
+    "player_agency": "Trotz Würfeln bestehen fast immer mehrere sinnvolle Aktionen, und Arbeiter erlauben gezielte Korrekturen. Erfolg hängt stark davon ab, wie gut man Ressourcen, Raum, Timing und Folgeaktionen koordiniert.",
+    "mistakes_and_recovery": "Schlecht platzierte Plättchen, versäumte Gebietsschlüsse oder unpassende Wissensinvestitionen können über viele Runden nachwirken. Eine gewisse Erholung ist durch flexible Würfelnutzung und neue Auslagen möglich, große Effizienz- und Punkterückstände lassen sich jedoch nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf die zentrale Auslage und das Wettrennen um wertvolle Plättchen, Bonuswertungen und Zugreihenfolge. Wer erkennt, welches Plättchen ein Gegner dringend benötigt, kann es selbst nehmen oder dessen Verfügbarkeit in die eigene Priorisierung einbeziehen. Da die persönlichen Pläne nicht direkt verändert werden, bleibt die Konkurrenz sachlich und indirekt.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "action_efficiency",
+      "prioritization",
+      "probability_assessment"
+    ],
+    "description": "Jeder Würfel kann mehrere Funktionen erfüllen, während das eigene Tableau, die Depots, Silber, Arbeiter und mögliche Folgeeffekte zahlreiche Kombinationen eröffnen. Entscheidungen verbinden räumliche Entwicklung, Aktionsökonomie und Timing: Man muss nicht nur das beste Plättchen erkennen, sondern auch klären, wann es genommen, zwischengelagert und platziert werden kann.",
+    "interesting_dilemmas": "Typisch ist der Konflikt zwischen einem sofort wertvollen Plättchen und einem Schritt, der eine spätere Kette vorbereitet. Ebenso konkurrieren frühe kleine Gebietsschlüsse mit großen, punkteträchtigen Gebieten, Arbeiterreserven mit unmittelbaren Aktionen und eigene Optimierung mit dem Wegnehmen eines für andere wichtigen Plättchens.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler sind selten sofort vernichtend, können aber durch blockierte Räume, verpasste Phasenboni oder schlecht abgestimmte Plättchen mehrere spätere Aktionen kosten. Besonders frühe strukturelle Entscheidungen wirken lange nach.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die eigenen Würfelwerte, die zufällige Verteilung der Plättchen auf Depots und die Entscheidungen der Mitspieler bestimmen, welche Wege gerade effizient sind. Langfristige Ziele sind planbar, ihre genaue Umsetzung und Reihenfolge bleiben jedoch beweglich.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ausbau eines burgundischen Fürstentums mit Siedlungen, Landwirtschaft, Handel, Schifffahrt, Bergbau und Wissen",
+    "integration_level": "supported",
+    "description": "Die Plättchenarten bilden unterschiedliche Bereiche eines Fürstentums ab und ihre Funktionen sind teilweise intuitiv: Schiffe bringen Waren und beeinflussen die Reihenfolge, Minen erzeugen Einkommen, Tiere punkten als Herden. Dennoch werden viele Entscheidungen primär als abstrakte Würfel-, Raum- und Effizienzoptimierung erlebt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Plättchen aus den Depots verschwinden, prüft die Bedürfnisse der anderen und berechnet mögliche Verwendungen der eigenen Würfel. Vorausplanung ist sinnvoll, muss nach gegnerischen Entnahmen aber häufig angepasst werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "rivalry",
+      "relief"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn ein scheinbar unpassender Wurf durch Arbeiter und Plättcheneffekte zu einer langen, effizienten Kette wird oder ein großes Gebiet rechtzeitig fertiggestellt wird. Verpasste Plättchen und knapp nicht erreichbare Abschlüsse erzeugen eher stille Frustration als offene Dramatik."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht allenfalls aus Tischreaktionen auf überraschende Würfe, weggenommene Plättchen oder übermäßig aufwendige Aktionsketten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Konflikt bleibt indirekt: Spieler konkurrieren um Plättchen, Bonuswertungen, Warenzugriff und Zugreihenfolge. Das gezielte Wegnehmen eines benötigten Plättchens ist möglich, kostet aber eine eigene Aktion und muss daher wirtschaftlich sinnvoll sein.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Grundstruktur aus Würfeln und zwei Aktionen ist klar und wiederkehrend, während Plättcheneffekte einzelne Züge zu längeren Ketten ausbauen. Mit wachsendem Fürstentum werden Entscheidungen komplexer, weil mehr Synergien, Wertungen und räumliche Folgen gleichzeitig zu berücksichtigen sind.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Kurze Züge können zügig aufeinanderfolgen, doch Spieler mit vielen Optionen oder komplexen Gebäude-Ketten können den Rhythmus bremsen. Fremde Züge bleiben wegen der gemeinsamen Auslage relevant, bieten aber nur selten aktive Beteiligung.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die wiederkehrenden Kernaktionen sind überschaubar; Meisterschaft entsteht aus dem Erkennen effizienter Reihenfolgen, räumlicher Vorbereitung, Plättchenbewertung und dem flexiblen Umgang mit Würfeln. Zusätzliche Module erhöhen die Zahl der Sonderfälle und strategischen Möglichkeiten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man räumliche Entwicklungsrichtungen fest, sichert erste Einkommens- oder Aktionsvorteile und entscheidet, welche Gebiete früh geschlossen werden sollen. Die wenigen bereits platzierten Felder machen jede Erweiterung strukturell bedeutsam.",
+    "midgame": "Das Fürstentum bietet mehr Anschlussmöglichkeiten, Wissens- und Gebäudeeffekte greifen ineinander und die Konkurrenz um passende Plättchen wird konkreter. Aktionsketten werden häufiger und langfristige Pläne müssen mit den aktuellen Depots abgeglichen werden.",
+    "endgame": "Die letzten Phasen sind von Abschlussdruck geprägt: offene Gebiete, unverkaufte Waren und verbleibende Wertungsziele konkurrieren um wenige Aktionen. Der Schluss ist rechnerisch angespannt, aber eher ein Verdichten der Optimierung als ein dramatischer Showdown.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Fürstentumspläne, zufällige Plättchenverteilungen, Würfe und die umfangreichen optionalen Inhalte der Special Edition verändern Prioritäten und räumliche Probleme deutlich. Der zentrale Ablauf bleibt konstant, doch Wissensplättchen, Auslagen und Module eröffnen verschiedene Wertungs- und Effizienzwege."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele kombinierbare Optionen pro Würfel",
+      "why_it_may_bother_some_players": "Würfelmodifikation, gemeinsame Auslage, räumliche Folgen und mögliche Aktionsketten können gründliche Spieler zu langen Berechnungen verleiten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Einzelzüge durch Folgeaktionen",
+      "why_it_may_bother_some_players": "Wenn ein Zug mehrere Gebäude- und Bonusaktionen verkettet, können andere nur beobachten und ihre Planung wird durch die Entnahmen möglicherweise wieder verändert.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Getrennte persönliche Fürstentümer",
+      "why_it_may_bother_some_players": "Wer direkte Eingriffe, Verhandlungen oder gemeinsame Konfliktflächen erwartet, kann die Konkurrenz um die zentrale Auslage als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Platzierung und Priorisierung",
+      "why_it_may_bother_some_players": "Ungünstige räumliche Entscheidungen oder verpasste frühe Abschlüsse können später zusätzliche Aktionen kosten und sind nur eingeschränkt korrigierbar.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Würfel und zufällige Plättchenverteilung",
+      "why_it_may_bother_some_players": "Obwohl viele Werkzeuge den Zufall abfedern, können wiederholt unpassende Würfe oder ungünstig erscheinende Plättchen die Effizienz eines Plans beeinträchtigen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Wirkung vieler Plättchen",
+      "why_it_may_bother_some_players": "Spieler, die aus dem Thema heraus entscheiden oder eine Geschichte erleben möchten, können die Fürstentumsentwicklung vor allem als Zahlen- und Aktionspuzzle wahrnehmen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus begrenzten Aktionen möglichst viele Folgeeffekte herausholen",
+      "Würfel als taktische Einschränkung mögen, aber starke Möglichkeiten zur Kontrolle erwarten",
+      "räumliche Planung mit Ressourcen- und Timingentscheidungen verbinden möchten",
+      "indirekte Konkurrenz um eine gemeinsame Auslage interessanter finden als direkte Angriffe",
+      "langfristige Ziele verfolgen und ihre konkrete Umsetzung flexibel anpassen",
+      "Freude an variablen Tableaus, Modulen und unterschiedlichen Optimierungswegen haben"
+    ],
+    "less_suitable_for_players_who": [
+      "direkte Konfrontation, Verhandlung oder intensive Tischkommunikation als Kern eines Spiels suchen",
+      "während fremder Züge möglichst wenig warten möchten",
+      "offene, leicht überblickbare Entscheidungen ohne längere Effizienzberechnungen bevorzugen",
+      "jede Form würfelbedingter Einschränkung als unfair empfinden",
+      "eine stark erzählerische oder immersive Fürstentumsentwicklung erwarten",
+      "frühe räumliche Fehler problemlos und vollständig korrigieren möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "optimization_heavy",
+      "tactical",
+      "strategic",
+      "methodical",
+      "puzzle_like",
+      "reactive",
+      "high_agency",
+      "spatial",
+      "combo_driven",
+      "indirect_competition",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "dice_driven_optimization",
+      "spatial_euro_puzzle",
+      "tactical_tableau_building",
+      "indirect_competition_euro",
+      "action_efficiency_combo_game"
+    ],
+    "primary_experience_family": "Taktisches Euro-Optimierungsspiel mit Würfelaktionswahl",
+    "secondary_experience_families": [
+      "Räumliches Tableau-Building",
+      "Aktionsketten- und Effizienzpuzzle",
+      "Indirektes Wettrennen um gemeinsame Ressourcen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "The Castles of Burgundy: Special Edition ist ein taktisch-strategisches Eurogame, in dem Würfel als Aktionscodes dienen. Spieler nehmen Plättchen aus gemeinsamen Depots, platzieren sie räumlich passend im eigenen Fürstentum, verkaufen Waren und nutzen Gebäude, Schiffe, Tiere, Minen und Wissen für Punkte und Folgeaktionen. Der Kernreiz besteht darin, Würfelwerte mit Arbeitern und Synergien zu kontrollieren und aus zwei Grundaktionen effiziente Ketten zu bauen. Die Interaktion ist mittelstark und überwiegend indirekt: Begehrte Plättchen, Boni und Zugreihenfolge sind umkämpft, persönliche Tableaus bleiben unangetastet. Langfristige Gebietsplanung trifft auf häufige taktische Anpassung an Würfe und Auslage. Das Spiel passt besonders zu Spielern, die räumliche Optimierung, hohe Entscheidungsfreiheit und variable Aufbauten mögen, aber keine starke Kommunikation oder erzählerische Immersion benötigen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag räumliche Optimierung",
+      "mag kontrollierbaren Würfelzufall",
+      "mag Aktionsketten und Effizienz",
+      "mag langfristige Planung mit flexibler Umsetzung",
+      "mag indirekte Konkurrenz",
+      "mag hohe Variabilität"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Analyseparalyse",
+      "möchte sehr wenig Downtime",
+      "mag keine würfelbedingte Unsicherheit",
+      "sucht direkte Konfrontation",
+      "sucht intensive Kommunikation",
+      "sucht starke narrative Immersion"
+    ],
+    "comparison_keywords": [
+      "dice_action_selection",
+      "optimization",
+      "spatial_tableau",
+      "combo_chains",
+      "indirect_interaction",
+      "shared_market",
+      "tactical_adaptation",
+      "long_term_planning",
+      "high_agency",
+      "variable_setup",
+      "area_completion",
+      "worker_modification"
+    ],
+    "embedding_text": "The Castles of Burgundy: Special Edition ist ein taktisch-strategisches Euro-Optimierungsspiel über den Ausbau eines persönlichen Fürstentums. Zwei Würfel geben pro Runde den Aktionsrahmen vor: Plättchen aus nummerierten Depots nehmen, vorbereitete Plättchen auf passende Felder legen, Waren verkaufen oder Arbeiter zur Würfelmodifikation erhalten. Die zentrale Entscheidung besteht darin, räumliche Gebietsentwicklung, knappe Aktionen, Silber, Arbeiter und Wertungszeitpunkte so zu koordinieren, dass Gebäude und andere Plättchen Folgeaktionen auslösen. Würfel erzeugen Anpassungsdruck, funktionieren aber nicht als einfache Erfolgsproben; mehrere Verwendungen und Wertmodifikationen vermitteln hohe Kontrolle. Langfristige Planung betrifft Gebietsschlüsse, Wissensvorteile und Wertungswege, während wechselnde Auslagen und gegnerische Käufe taktische Reaktionen verlangen. Interaktion entsteht indirekt durch Konkurrenz um gemeinsame Plättchen, Waren, Boni und Zugreihenfolge. Direkte Angriffe, Verhandlungen und intensive Kommunikation fehlen weitgehend. Das Spielgefühl ist fokussiert, methodisch und puzzleartig, mit Befriedigung durch effiziente Aktionsketten und rechtzeitig abgeschlossene Gebiete. Thema und Mechanismen passen nachvollziehbar zusammen, bleiben jedoch überwiegend abstrakt und erzeugen kaum Geschichten. Mögliche Reibungspunkte sind Analyseparalyse, Wartezeit bei langen Ketten, langfristige Folgen früher Platzierungsfehler und gelegentlich unpassende Würfe. Die umfangreiche Special Edition erhöht durch verschiedene Pläne und optionale Module die Variabilität. Besonders passend ist das Erlebnis für Spieler, die räumliche Optimierung, kontrollierbaren Zufall, hohe Entscheidungsfreiheit und indirekte Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue wahrgenommene Variabilität und Regelbelastung hängt stark davon ab, welche der in der Special Edition enthaltenen optionalen Erweiterungen und Module verwendet werden.",
+      "Downtime und Analyseparalyse variieren deutlich mit der Grübelneigung und Erfahrung der Gruppe."
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Azul: Meister-Chocolatier",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man nimmt Schokoladenplättchen einer Sorte aus gemeinsamen Auslagen und legt sie zunächst in eigene Vorbereitungsreihen, um vollständige Reihen später in die Pralinenschachtel zu übertragen. Der Reiz liegt im räumlichen Punkten, im richtigen Timing und darin, aus jeder Entnahme zugleich Nutzen für sich und Probleme für andere zu erzeugen. Das Spiel wirkt elegant und zugänglich, kann unter seiner freundlichen Präsentation aber überraschend scharf und berechnend sein.",
+    "core_hook": "Jede Entnahme verändert das gemeinsame Angebot und kann Gegner dazu zwingen, unpassende Überschüsse mit Minuspunkten aufzunehmen.",
+    "player_mindset": "Welche Sorte bringt mir jetzt den besten räumlichen Ertrag, was gebe ich dadurch für die anderen frei, und kann ich jemanden zu schädlichem Überschuss zwingen?",
+    "one_paragraph_summary": "Azul: Meister-Chocolatier ist im Kern das bekannte Azul-System in einer Schokoladen-Neugestaltung, ergänzt um optionale Varianten der Manufaktur-Auslagen. Man draftet gleichartige Plättchen aus einer gemeinsamen Mitte, füllt damit eigene Reihen und überträgt aus jeder vollständigen Reihe ein Plättchen in ein fest strukturiertes Raster. Punkte entstehen durch angrenzende Plättchen, während nicht unterbringbare Stücke Minuspunkte verursachen. Dadurch verbindet das Spiel ein persönliches räumliches Optimierungsproblem mit gut sichtbarer Konkurrenz: Wer nur auf das eigene Tableau schaut, übersieht oft, welche Sorten er freigibt oder wem er eine unangenehme Restmenge hinterlässt. Zufall bestimmt das Angebot, doch offene Information, Zählbarkeit und Timing geben den Entscheidungen erhebliches Gewicht."
+  },
+  "core_experience": {
+    "what_you_do": "Du wählst alle Plättchen einer Sorte aus einer gemeinsamen Manufaktur-Auslage oder aus der Tischmitte. Die gewählte Sorte kommt in genau eine passende Vorbereitungsreihe; übrige Plättchen der Auslage wandern in die Mitte. Vollständige Reihen liefern später je ein Plättchen für das eigene Raster, wo zusammenhängende horizontale und vertikale Nachbarschaften Punkte erzeugen. Überschüsse, unpassende Mengen und schlecht vorbereitete Reihen landen auf der Minusleiste. Optional verändern besondere Manufaktur-Auslagen einzelne Drafting-Regeln und verlangen zusätzliche Anpassung.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Wertungsketten",
+        "explanation": "Jedes dauerhaft platzierte Plättchen soll möglichst an bestehende Reihen und Spalten anschließen; die wertvollsten Züge entstehen durch das gleichzeitige Erweitern beider Richtungen."
+      },
+      {
+        "type": "timing",
+        "label": "Timing im gemeinsamen Angebot",
+        "explanation": "Eine Sorte früh zu sichern kann wichtig sein, doch jede Entnahme schiebt andere Plättchen in die Mitte und verändert damit, welche großen Mengen später genommen werden müssen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an wechselnde Auslagen",
+        "explanation": "Das zufällig verfügbare Angebot und die Entnahmen der Mitspieler verhindern einen vollständig festen Plan; man muss laufend zwischen Wunschfarbe, brauchbarer Menge und Schadensbegrenzung abwägen."
+      },
+      {
+        "type": "optimization",
+        "label": "Effizienz unter Platzierungszwängen",
+        "explanation": "Eine Entnahme ist nur dann wirklich stark, wenn Menge, freie Vorbereitungsreihe, spätere Rasterposition und langfristige Bonusziele zusammenpassen."
+      },
+      {
+        "type": "interaction",
+        "label": "Indirekt scharfe Konkurrenz",
+        "explanation": "Man greift keine gegnerischen Tableaus direkt an, kann aber begehrte Sorten wegnehmen, Restmengen formen und Gegner zu Minuspunkten drängen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Drafting ist zugleich Auswahl und Umverteilung: Genommene Plättchen verändern sofort die Zusammensetzung der gemeinsamen Mitte.",
+      "Die feste Zuordnung der Sorten zu Rasterpositionen macht jede Vorbereitungsreihe zu einer langfristigen räumlichen Verpflichtung.",
+      "Große Mengen können Geschenk oder Falle sein, weil alle genommen werden müssen und Überschüsse unmittelbar schaden.",
+      "Die Interaktion entsteht überwiegend aus vollständig sichtbaren Konsequenzen statt aus Angriffskarten oder verdeckten Effekten.",
+      "Optionale Spezial-Manufakturen variieren einzelne Auswahlregeln, ohne das grundlegende Drafting- und Legemuster zu ersetzen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle greifen auf dasselbe Angebot zu. Entnahmen nehmen anderen Optionen weg, öffnen neue Mengen in der Mitte und können gezielt so gewählt werden, dass ein Gegner später unerwünschte Plättchen aufnehmen muss.",
+    "tension": "Spannung entsteht vor allem gegen Ende jeder Runde, wenn die verbleibenden Mengen größer und die freien Reihen knapper werden. Dann wird sichtbar, wer eine Sorte noch unterbringen kann und wem Minuspunkte drohen.",
+    "confrontation": "Der Konflikt ist indirekt, aber deutlich. Es gibt keine Zerstörung des gegnerischen Tableaus, doch Wegnehmen, Blockieren und das Vorbereiten schädlicher Restmengen können bewusst gegen einzelne Gegner gerichtet sein.",
+    "planning_vs_reacting": "Das eigene Raster belohnt mehrzügige Planung, insbesondere beim Aufbau von Nachbarschaften und Bonusmustern. Das gemeinsame Angebot verändert sich jedoch nach fast jedem Zug, sodass gute Spieler Pläne flexibel halten und taktische Gelegenheiten nutzen.",
+    "uncertainty_and_luck": "Die zufällige Befüllung der Auslagen bestimmt, welche Sorten und Mengen verfügbar sind. Danach liegen die Informationen weitgehend offen; der größere Unsicherheitsfaktor sind die Prioritäten und Entnahmen der Mitspieler. Zufall fordert Anpassung, entscheidet aber selten allein.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Tischgespräche können Drohungen, Hinweise oder Schadenfreude begleiten, haben aber keine formale Funktion.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und fremde Entnahmen sind relevant, weil sie das Angebot unmittelbar verändern. Man kann das eigene Raster parallel prüfen, aber die konkrete Auswahl oft erst nach dem vorherigen Zug festlegen.",
+    "humor": "Das Spiel erzeugt kaum eigenständige Komik. Gelegentlich entsteht Schadenfreude, wenn jemand eine große unpassende Menge nehmen muss; das hängt stark von der Gruppe ab.",
+    "emotional_intensity": "Die Emotionen bleiben meist kontrolliert und analytisch, können aber bei einem knapp weggeschnappten Plättchen oder einer erzwungenen Minusaufnahme spürbar ansteigen.",
+    "theme": "Die Schokoladenproduktion erklärt Auswahl, Vorbereitung und Präsentation anschaulich, doch die Entscheidungen bleiben überwiegend abstrakte Farb-, Mengen- und Rasteroptimierung. Die optionale Variante gibt den Manufakturen etwas mehr Eigenart, ohne eine starke Simulation zu erzeugen.",
+    "player_agency": "Trotz zufälliger Auslagen bestimmen Auswahl, Reihenmanagement, räumliche Planung und Gegnerbeobachtung den eigenen Erfolg stark. Einschränkungen sind sichtbar und meist durch frühere Entscheidungen oder gegnerisches Timing erklärbar.",
+    "mistakes_and_recovery": "Eine schlecht gewählte Reihe kann über mehrere Runden Platz binden, und unnötige Überschüsse kosten direkt Punkte. Rückstände sind nicht völlig unumkehrbar, doch das Spiel bietet nur begrenzte Aufholmechanismen; effiziente Gegner geben ihren Vorsprung selten freiwillig ab."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "drafting_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Auslage ist ein eng gekoppeltes System: Wer eine Sorte nimmt, entfernt sie für andere und verschiebt den Rest in die Mitte. Dadurch kann man nicht nur den eigenen Bedarf decken, sondern auch Mengen formen, Zugzwänge vorbereiten und erkennen, welche Sorten Gegner dringend benötigen oder nicht mehr unterbringen können. Die Interaktion ist vollständig regelgebunden und meist nonverbal, aber für gutes Spiel zentral.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "timing",
+      "resource_management",
+      "optimization",
+      "prioritization",
+      "action_efficiency",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug verbindet vier Ebenen: Welche Sorte wird genommen, wie groß ist die Menge, welche eigene Reihe kann sie aufnehmen und welche Optionen entstehen dadurch für die anderen? Zusätzlich muss man abschätzen, welche spätere Rasterposition den besten Anschluss liefert und ob eine kurzfristig schwächere Entnahme eine gefährliche Restmenge verhindert.",
+    "interesting_dilemmas": "Häufig steht man vor der Wahl, eine dringend benötigte kleine Menge sofort zu sichern oder zunächst eine andere Sorte zu nehmen, um später mehr Punkte zu erzielen. Ebenso kann ein eigener effizienter Zug einem Gegner eine perfekte Auswahl öffnen, während ein defensiver Zug das eigene Tableau weniger gut entwickelt. Große Mengen sind attraktiv, wenn sie eine Reihe exakt füllen, aber teuer, sobald auch nur wenige Plättchen überlaufen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler wirken oft über die aktuelle Runde hinaus: Eine unvollständige Reihe bleibt belegt, eine bereits verwendete Sorte schränkt weitere Platzierungen ein, und ein schlecht gesetztes Rasterplättchen verschenkt wiederholt Nachbarschaftspunkte. Einzelne Fehlzüge entscheiden nicht zwingend die Partie, summieren sich aber deutlich.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "variable_setup",
+      "opponent_actions",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Zu Beginn einer Runde ist das Angebot zufällig zusammengesetzt, danach aber offen einsehbar. Unsicherheit entsteht vor allem daraus, in welcher Reihenfolge Mitspieler Sorten nehmen und welche Restmengen sie in die Mitte schieben. Vieles lässt sich zählen und vorausberechnen, doch mehrere plausible gegnerische Prioritäten verhindern vollständige Sicherheit.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Herstellung und Zusammenstellung kunstvoller Pralinen in einer Schokoladenmanufaktur",
+    "integration_level": "supported",
+    "description": "Die Plättchen stehen für Pralinen, die aus Manufakturen ausgewählt, in Reihen vorbereitet und schließlich in einer Schachtel angeordnet werden. Dieser Ablauf ist thematisch nachvollziehbar, doch Mengenrestriktionen, feste Muster und Nachbarschaftswertung funktionieren primär als abstraktes Optimierungssystem. Die Schokoladenfassung verändert die Atmosphäre stärker als die grundlegende Bedeutung der Entscheidungen.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Sorten aus den Manufakturen verschwinden, welche Mengen in der Mitte wachsen und welche Reihen auf gegnerischen Tableaus noch offen sind. Gleichzeitig prüft man mögliche Anschlüsse im eigenen Raster. Da jeder Zug das Angebot verändert, bleibt Beobachtung sinnvoll.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "tension",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "schadenfreude",
+      "accomplishment",
+      "rivalry"
+    ],
+    "description": "Befriedigend sind exakt gefüllte Reihen und Platzierungen, die gleichzeitig horizontal und vertikal punkten. Spannung und Ärger entstehen, wenn eine benötigte Sorte verschwindet oder eine große Restmenge nicht mehr sauber unterzubringen ist. Besonders prägend ist das Gefühl, eine Auslage so gelesen zu haben, dass der eigene Zug effizient ist und zugleich gegnerische Optionen verschlechtert."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Lachen entsteht höchstens aus kommentierten Fehlkalkulationen oder der Schadenfreude über eine erzwungene große Minusmenge.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt findet über das gemeinsame Angebot statt. Man kann benötigte Sorten wegnehmen, eine Mitte mit problematischen Mengen erzeugen oder das Rundenende so beeinflussen, dass andere ihre Reihen nicht mehr vollenden. Das eigene Tableau bleibt unangreifbar, weshalb sich der Konflikt scharf, aber nicht zerstörerisch anfühlt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in klaren Drafting-Runden mit kurzen Einzelzügen und einer anschließenden weitgehend routinierten Wertungsphase. Anfangs sind viele Optionen offen; mit jeder Entnahme wird die Lage enger und taktischer. Die optionale Manufaktur-Variante kann einzelne Züge erklärungs- oder prüfungsintensiver machen, ohne den Grundrhythmus aufzulösen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist meist gering. Fremde Züge verdienen Aufmerksamkeit, weil sie die eigene Auswahl direkt verändern; bei stark grübelnden Spielern kann sich der Rhythmus dennoch verlangsamen, besonders wenn mehrere Entnahmen ähnlich attraktiv erscheinen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Zugablauf ist leicht zu erfassen, doch gutes Spiel verlangt Mengenlesen, räumliche Vorausplanung, Timing und genaue Beobachtung gegnerischer Zwänge. Die strategische Tiefe liegt stärker in den Konsequenzen einfacher Regeln als in Regelkomplexität.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind die Auslagen reichhaltig und viele Vorbereitungsreihen frei. Man legt räumliche Schwerpunkte fest, ohne bereits sicher zu wissen, welche Sorten später zuverlässig verfügbar sein werden.",
+    "midgame": "Das eigene Raster entwickelt wertvolle Anschlussstellen, während belegte Reihen und bereits gesetzte Sorten die Flexibilität reduzieren. Gegnerische Bedürfnisse werden leichter lesbar, wodurch defensive und opportunistische Entnahmen wichtiger werden.",
+    "endgame": "Das nahende Vervollständigen einer horizontalen Reihe setzt ein sichtbares Ende in Gang. Bonusziele für vollständige Reihen, Spalten und Sortensätze gewinnen an Gewicht, und die letzten Drafting-Runden können durch knappe Sorten und drohende Minuspunkte besonders scharf werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Die zufällige Verteilung der Sorten und die Entscheidungen der Mitspieler erzeugen wechselnde Mengen- und Timingprobleme, obwohl Raster und Grundziele stabil bleiben. Die Spezial-Manufakturen dieser Ausgabe fügen regelverändernde Auslagen hinzu und erhöhen die Abwechslung. Langfristig entsteht der größte Unterschied jedoch aus dem Spielstil der Gruppe: defensives Wegnehmen, aggressives Fallenstellen und rein effizienzorientiertes Drafting führen zu spürbar anderen Partien."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Reihen- und Platzierungsfehler",
+      "why_it_may_bother_some_players": "Eine ungünstig belegte Vorbereitungsreihe kann Flexibilität über mehrere Runden binden, während verschenkte Anschlüsse und Minuspunkte nur begrenzt korrigierbar sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele sichtbare Folgewirkungen einer einfachen Entnahme",
+      "why_it_may_bother_some_players": "Wer jede mögliche Restmenge, gegnerische Reihe und spätere Rasterwertung vollständig berechnen möchte, kann kurze Züge deutlich verlängern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmöglichkeiten",
+      "why_it_may_bother_some_players": "Ein effizient aufgebauter Vorsprung lässt sich schwer einholen, weil es keine starke automatische Unterstützung für Zurückliegende gibt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Optimieren trotz anschaulicher Schokoladenkulisse",
+      "why_it_may_bother_some_players": "Wer eine ausgeprägte Simulation der Pralinenherstellung oder erzählerische Entwicklung erwartet, findet vor allem Farben, Mengen und räumliche Wertung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Indirekte, aber gezielt schädliche Auswahlentscheidungen",
+      "why_it_may_bother_some_players": "Das freundliche Erscheinungsbild kann darüber hinwegtäuschen, dass erfahrene Spieler Sorten bewusst wegnehmen und Gegner in hohe Minuspunkte drängen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "einfache Zugregeln mit beträchtlicher taktischer Tiefe mögen",
+      "gerne gemeinsame Auslagen lesen und gegnerische Bedürfnisse beobachten",
+      "Freude an räumlicher Optimierung und effizienten Wertungsketten haben",
+      "indirekte Interaktion schätzen, die scharf sein kann, ohne fremde Tableaus zu zerstören",
+      "langfristige Rasterplanung mit laufender taktischer Anpassung verbinden möchten",
+      "offene Informationen und weitgehend kontrollierbare Entscheidungen bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark erzählerische oder immersive Umsetzung des Schokoladenthemas erwarten",
+      "das gezielte Wegnehmen benötigter Optionen als unangenehm empfinden",
+      "Fehler möglichst schnell und vollständig korrigieren können möchten",
+      "starke Aufholmechanismen für Zurückliegende bevorzugen",
+      "bei abstrakten Optimierungsspielen wenig Freude am Berechnen von Mengen und Positionen haben",
+      "ein kommunikatives, verhandlungsreiches Spielerlebnis suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "controlled",
+      "spatial",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "abstract"
+    ],
+    "similar_experience_tags": [
+      "interactive_tile_drafting",
+      "spatial_optimization",
+      "shared_supply_pressure",
+      "tactical_set_collection",
+      "indirect_conflict_puzzle"
+    ],
+    "primary_experience_family": "Interaktives Plättchen-Drafting mit räumlicher Optimierung",
+    "secondary_experience_families": [
+      "Abstraktes Taktikspiel",
+      "Gemeinsame-Angebots-Konkurrenz",
+      "Musterbau mit Risikomanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Azul: Meister-Chocolatier nutzt das klassische Azul-System in einer Schokoladenfassung und ergänzt optionale Spezial-Manufakturen. Man nimmt alle Plättchen einer Sorte aus einer gemeinsamen Auslage, füllt damit eigene Vorbereitungsreihen und überträgt aus vollständigen Reihen einzelne Plättchen in ein festes Raster. Dort erzeugen horizontale und vertikale Nachbarschaften Punkte; nicht unterbringbare Überschüsse bringen Minuspunkte. Der Kernreiz verbindet räumliche Optimierung mit indirekter, aber deutlicher Interaktion: Jede Entnahme verändert das gemeinsame Angebot, kann begehrte Sorten entfernen und problematische Restmengen für andere erzeugen. Das Angebot ist zufällig, danach jedoch offen und gut analysierbar. Langfristige Rasterplanung muss deshalb ständig an gegnerische Züge angepasst werden. Passend ist das Spiel für Menschen, die elegante Regeln, hohe Entscheidungswirksamkeit, taktisches Drafting und kontrollierten Konkurrenzdruck mögen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag interaktives Drafting",
+      "mag offene Informationen",
+      "mag taktische Anpassung",
+      "mag indirekten Konkurrenzdruck",
+      "mag einfache Regeln mit strategischer Tiefe",
+      "mag hohe Entscheidungswirksamkeit"
+    ],
+    "preference_mismatch_signals": [
+      "mag kein gezieltes Wegnehmen",
+      "möchte starke Aufholmechanismen",
+      "mag keine langfristig wirksamen Fehler",
+      "sucht starke thematische Immersion",
+      "sucht viel Kommunikation oder Verhandlung",
+      "mag keine abstrakte Mengenoptimierung"
+    ],
+    "comparison_keywords": [
+      "tile_drafting",
+      "spatial_optimization",
+      "shared_supply",
+      "blocking",
+      "indirect_conflict",
+      "open_information",
+      "tactical_adaptation",
+      "pattern_building",
+      "overflow_penalties",
+      "high_agency",
+      "low_downtime",
+      "set_collection"
+    ],
+    "embedding_text": "Azul: Meister-Chocolatier ist ein interaktives Plättchen-Drafting- und Musterbauspiel mit überwiegend abstraktem Kern. Aus gemeinsamen Manufaktur-Auslagen nimmt man jeweils alle Plättchen einer Sorte; die übrigen wandern in die Tischmitte und bilden dort zunehmend große, potenziell gefährliche Mengen. Die gewählten Pralinen füllen eigene Vorbereitungsreihen. Vollständige Reihen liefern später je ein Plättchen für ein fest strukturiertes Raster, in dem horizontale und vertikale Nachbarschaften Punkte erzeugen. Überschüsse und nicht sinnvoll unterbringbare Plättchen verursachen Minuspunkte. Zentrale Entscheidungen betreffen Sorte, Menge, Timing, freie Reihen, spätere Rasteranschlüsse und die Folgen für gegnerische Optionen. Die Interaktion ist indirekt, aber stark: Man nimmt benötigte Sorten weg, formt Restmengen und kann Gegner gezielt in unpassende Aufnahmen drängen. Das zufällige Angebot schafft Variabilität, liegt anschließend jedoch offen; Können zeigt sich im Zählen, Vorausplanen und flexiblen Reagieren. Fremde Züge bleiben relevant, weshalb die wahrgenommene Wartezeit meist gering ist. Das Spielgefühl ist fokussiert, methodisch, taktisch und zunehmend angespannt. Die Schokoladenkulisse unterstützt den Ablauf, erzeugt aber kaum Rollen- oder Erzählgefühl. Befriedigung entsteht durch exakt gefüllte Reihen und doppelt wertende Anschlüsse; Frust durch weggeschnappte Sorten, Überlauf und schwer korrigierbare Fehler. Geeignet ist es für Spieler, die räumliche Optimierung, offene Information, hohe Entscheidungswirksamkeit und scharfe Konkurrenz ohne direkte Zerstörung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Häufigkeit und Wirkung der optionalen Spezial-Manufakturen hängt davon ab, ob die Varianten dieser Ausgabe verwendet werden; das Profil bewertet primär das Grundspiel und behandelt sie als zusätzliche Variabilität."
+    ]
+  }
+}

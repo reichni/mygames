@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Skull",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle legen verdeckt Blumen- oder Totenkopfplättchen aus und entscheiden anschließend, ob sie weiter auslegen oder eine Wette eröffnen. Wer bietet, wie viele Plättchen er gefahrlos aufdecken kann, muss jedoch mit dem eigenen Stapel beginnen und darf keinen Totenkopf erwischen. Der Reiz liegt fast vollständig im Bluffen, Lesen der Mitspieler und im Mut, eine Behauptung bis zur riskanten Probe zu treiben.",
+    "core_hook": "Jede Wette zwingt den Höchstbietenden, zuerst den eigenen verdeckten Stapel aufzudecken, sodass glaubwürdiges Bluffen immer auch Selbstgefährdung bedeutet.",
+    "player_mindset": "Wer hat wahrscheinlich einen Totenkopf gelegt, wer will nur abschrecken, und wie hoch kann ich bieten, ohne selbst in die Falle zu laufen?",
+    "one_paragraph_summary": "Skull verdichtet Bluff, Risikoeinschätzung und psychologisches Lesen auf wenige Handlungen: verdeckt auslegen, die Zahl sicher aufdeckbarer Plättchen steigern oder aus der Auktion aussteigen. Die Regeln liefern kaum strategische Infrastruktur; fast alle relevanten Informationen entstehen aus Verhalten, bisherigen Enthüllungen und der Frage, wem man welche Absicht zutraut. Dadurch ist das Spiel hochinteraktiv, angespannt und stark gruppenabhängig. Zufall spielt regeltechnisch fast keine Rolle, doch verdeckte Entscheidungen der anderen erzeugen erhebliche Unsicherheit. Gelungene Bluffs, überzogene Gebote und spektakuläre Fehleinschätzungen sorgen für kurze, emotionale Höhepunkte."
+  },
+  "core_experience": {
+    "what_you_do": "Man legt reihum eigene Plättchen verdeckt auf einen persönlichen Stapel. Statt weiter auszulegen, kann man eine Wette eröffnen; danach erhöhen die Beteiligten die Zahl der Plättchen, die sie ohne Totenkopf aufzudecken behaupten, oder steigen aus. Der Höchstbietende deckt zunächst den eigenen Stapel und anschließend frei gewählte fremde Stapel von oben auf. Ein Erfolg bringt einen von zwei nötigen Siegpunkten, ein Fehlschlag kostet zufällig eines der eigenen Plättchen.",
+    "central_appeal": [
+      {
+        "type": "bluffing",
+        "label": "Bluff mit unmittelbarer Bewährungsprobe",
+        "explanation": "Behauptungen bleiben nicht abstrakt: Das höchste Gebot muss tatsächlich ausgeführt werden. Wer einen Totenkopf gelegt hat, kann andere abschrecken oder ködern, schränkt aber zugleich die eigene sichere Aufdeckung ein."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Absichten aus Verhalten lesen",
+        "explanation": "Gebotshöhen, Zögern, frühere Bluffs und die Reihenfolge ausgelegter Plättchen werden zu Indizien. Erfolgreiches Spiel beruht stärker auf Menschenkenntnis und Mustererkennung als auf berechenbarer Optimierung."
+      },
+      {
+        "type": "risk_management",
+        "label": "Mut gegen Glaubwürdigkeit abwägen",
+        "explanation": "Man muss einschätzen, wann ein hohes Gebot noch plausibel sicher ist und wann es nur durch Druck oder Täuschung gewonnen werden kann."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsam erzeugte Spannung",
+        "explanation": "Blicke, Kommentare, demonstrative Sicherheit und die Reputation einzelner Personen verändern, wie jede verdeckte Auslage interpretiert wird."
+      }
+    ],
+    "distinctive_traits": [
+      "Die eigenen Plättchen müssen zuerst aufgedeckt werden; dadurch kann niemand gefahrlos aggressiv bieten, nachdem er selbst einen Totenkopf gelegt hat.",
+      "Es gibt nahezu keine zufällige Informationsverteilung: Die Unsicherheit entsteht aus bewussten Entscheidungen und Täuschungen der Beteiligten.",
+      "Ein einziges aufgedecktes Symbol kann eine lange Bluffsequenz sofort in Triumph, Erleichterung oder Schadenfreude auflösen.",
+      "Der Verlust eines zufällig bestimmten eigenen Plättchens verändert die psychologische Lage, weil niemand außer dem Besitzer sicher weiß, welche Bluffmöglichkeiten noch vorhanden sind.",
+      "Die sehr knappe Struktur lässt unterschiedliche Gruppenstile besonders deutlich hervortreten, von stiller Beobachtung bis zu offensivem Tischgespräch."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 2,
+    "communication": 7,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 2,
+    "narrative_emergence": 6,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Auslage und jedes Gebot richtet sich an die Einschätzungen der anderen. Fremde Entscheidungen bestimmen nicht nur das Risiko, sondern sind der eigentliche Spielinhalt.",
+    "tension": "Die Spannung steigt mit jedem zusätzlichen Plättchen und jedem erhöhten Gebot. Beim Aufdecken wird die zuvor soziale Unsicherheit schrittweise und öffentlich aufgelöst.",
+    "confrontation": "Man stellt die Glaubwürdigkeit anderer infrage, lockt sie in Fallen und kann gezielt ihre Stapel wählen. Die Konfrontation ist psychologisch und kompetitiv, nicht durch komplexe Angriffe geprägt.",
+    "planning_vs_reacting": "Langfristige Pläne beschränken sich auf Reputation, wiederkehrende Muster und den Umgang mit dem eigenen Plättchenbestand. Meist reagiert man taktisch auf aktuelle Auslagen, Gebote und das Verhalten der Gruppe.",
+    "uncertainty_and_luck": "Die verdeckten Plättchen erzeugen hohe Unsicherheit, obwohl ihre Platzierung vollständig von den Spielern kontrolliert wird. Nennenswerter Zufall tritt vor allem auf, wenn nach einem Fehlschlag eines der eigenen Plättchen zufällig verloren geht.",
+    "communication": "Verbale Täuschung ist nicht zwingend erforderlich, kann aber das Spiel stark prägen. Auch Schweigen, Tonfall, Blickkontakt und Gebotstempo transportieren Informationen.",
+    "downtime_and_parallel_play": "Die einzelnen Entscheidungen sind meist kurz, und fremde Züge liefern ständig relevante Hinweise. Formal wird nacheinander gehandelt; sinnvolles paralleles Ausführen spielt kaum eine Rolle.",
+    "humor": "Komik entsteht aus dreisten Bluffs, selbstverschuldeten Fallen, falscher Sicherheit und den Reaktionen beim Aufdecken. Wie stark dies hervortritt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Hohe Gebote und langsames Aufdecken erzeugen Druck, gefolgt von Erleichterung, Triumph, Frustration oder Schadenfreude. Die Konsequenzen sind einfach und unmittelbar verständlich.",
+    "theme": "Die floralen und gefährlichen Symbole geben dem Bluff eine klare Bildsprache, bilden aber keine ausgearbeitete Rolle oder Handlung ab. Das Erlebnis ist im Kern abstrakt.",
+    "player_agency": "Fast alle entscheidenden Unsicherheiten werden von den Beteiligten selbst erzeugt. Erfolg hängt stark davon ab, wann man blufft, bietet, aussteigt und welche fremden Stapel man auswählt.",
+    "mistakes_and_recovery": "Ein misslungener Versuch kostet ein Plättchen und kann bei weiterem Verlust zur Eliminierung führen; ein schlecht gewählter Bluff kann daher lange nachwirken. Dennoch können ein erfolgreicher hoher Versuch oder Fehleinschätzungen der Führenden die Lage rasch verändern."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "racing",
+      "information_exchange",
+      "positional_pressure"
+    ],
+    "description": "Die Beteiligten erzeugen füreinander verdeckte Risiken und konkurrieren in einer Auktion um das Recht beziehungsweise die Pflicht zur Aufdeckung. Man beeinflusst andere durch die Zusammensetzung des eigenen Stapels, die Höhe der Gebote und soziale Signale. Selbst ein scheinbar passiver Ausstieg verändert, wie glaubwürdig das verbleibende Gebot wirkt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "psychological_reading",
+      "risk_management",
+      "timing",
+      "information_management",
+      "tactical_adaptation",
+      "probability_assessment",
+      "threat_assessment"
+    ],
+    "description": "Die formalen Optionen sind klein, ihre Bedeutung hängt jedoch stark vom vermuteten Wissen und Verhalten der anderen ab. Man entscheidet, welches Symbol man auslegt, wann man die Auktion eröffnet, wie weit man erhöht und welche fremden Stapel beim Aufdecken am vertrauenswürdigsten erscheinen.",
+    "interesting_dilemmas": "Eine Blume hält den eigenen Stapel sicher und macht hohe Gebote glaubwürdiger, während ein Totenkopf Gegner bestrafen kann, aber die eigene Aufdeckung gefährdet. Ein frühes Gebot kann günstig sein, verrät jedoch Zuversicht; ein spätes hohes Gebot kann die Konkurrenz vertreiben oder einen selbst in eine vorbereitete Falle zwingen.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine falsche Einschätzung kostet ein Plättchen und schwächt sowohl die tatsächlichen Optionen als auch die wahrgenommene Position. Wiederholte Fehler können zur Eliminierung führen, während ein unvorsichtiger Bluff den Gegnern verwertbare Verhaltensmuster offenbart.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information"
+    ],
+    "description": "Jeder kennt nur die eigenen verdeckten Symbole sicher. Die zentrale Unsicherheit besteht darin, ob fremde Stapel Blumen oder Fallen enthalten und ob Gebote ehrliche Zuversicht, Druck oder Köder sind. Mit jeder Enthüllung und jeder beobachteten Gewohnheit entstehen neue, aber nie vollständige Informationen.",
+    "luck_function": [
+      "uncertainty_creation",
+      "tactical_variability",
+      "forced_adaptation",
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abstraktes Bluffduell mit Blumen als sicheren Symbolen und Totenköpfen als Fallen",
+    "integration_level": "decorative",
+    "description": "Die Symbolik kommuniziert Sicherheit und Gefahr unmittelbar, doch die Handlungen bilden keine konkrete Welt, Rolle oder Geschichte ab. Das Thema unterstützt Lesbarkeit und Atmosphäre, während das eigentliche Erlebnis aus Auktion, Bluff und Menschenkenntnis entsteht.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "social",
+      "competitive",
+      "suspicious",
+      "playful",
+      "focused",
+      "dramatic"
+    ],
+    "what_happens_between_turns": "Man beobachtet, welches Plättchen andere vermutlich gelegt haben, wie schnell sie bieten und wie sie auf Erhöhungen reagieren. Häufig wird kommentiert, provoziert oder demonstrativ geschwiegen; spätestens beim Aufdecken richtet sich die Aufmerksamkeit der ganzen Runde auf jedes einzelne Plättchen.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "social_reading",
+      "persuasion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "suspicion",
+      "anticipation",
+      "cleverness",
+      "pressure"
+    ],
+    "secondary": [
+      "triumph",
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "laughter",
+      "regret",
+      "surprise"
+    ],
+    "description": "Das Spiel lebt vom Wechsel zwischen kontrollierter Fassade und öffentlicher Bewährungsprobe. Ein erfolgreich gelesener Bluff vermittelt Cleverness und Triumph; ein Totenkopf im vermeintlich sicheren Stapel erzeugt abrupt Frustration, Überraschung und oft gemeinsames Lachen."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht weniger aus Text oder Thema als aus übertriebener Selbstsicherheit, durchschaubaren Täuschungen und spektakulär falschen Einschätzungen. Eine zurückhaltende, ernste Gruppe kann dasselbe System deutlich nüchterner erleben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "bluffing",
+      "information_warfare",
+      "racing"
+    ],
+    "description": "Der Konflikt besteht darin, andere zu riskanten Geboten zu verleiten, ihre Glaubwürdigkeit zu testen und als Höchstbietender zwei erfolgreiche Herausforderungen zu erreichen. Man kann Gegner gezielt unter Druck setzen, aber keine konkreten Plättchen stehlen oder zerstören.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Kurze Auslegeentscheidungen gehen in eine zunehmend angespannte Bietphase über, die in einer klaren Aufdecksequenz kulminiert. Die Abläufe sind flüssig, solange niemand jede soziale Möglichkeit überanalysiert.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formale Wartezeiten sind kurz, und nahezu jede fremde Handlung ist als Hinweis relevant. Ausgeschiedene Personen können allerdings bis zum Ende der Partie nur noch zuschauen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die wenigen Regeln sind schnell erfassbar; Meisterschaft entsteht aus Timing, variierenden Bluffmustern, Reputationsmanagement und dem Lesen konkreter Mitspieler.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Verhaltensmuster getestet: Manche legen zunächst sicher, andere etablieren früh eine aggressive oder unberechenbare Reputation.",
+    "midgame": "Erfolgreiche Herausforderungen, verlorene Plättchen und bekannte Bluffgewohnheiten verdichten die Informationslage. Wer bereits einen Erfolg erzielt hat, wird als unmittelbare Bedrohung genauer beobachtet.",
+    "endgame": "Ein weiterer erfolgreicher Versuch kann sofort entscheiden, wodurch Gebote gegen führende Personen besonders aufgeladen werden. Eliminierungen oder stark reduzierte Plättchenbestände können die verbleibenden Optionen zugleich verengen.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Das materielle und regeltechnische System verändert sich kaum, doch die Partien leben von wechselnden Personen, Reputation und sich entwickelnden Bluffmustern. Wiederholtes Spiel mit derselben Gruppe erzeugt ein Metaspiel: Erwartete Gewohnheiten können bestätigt, gebrochen oder gezielt gegen andere verwendet werden."
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen und Menschenlesen bilden fast den gesamten Spielkern",
+      "why_it_may_bother_some_players": "Wer lieber aus offenen Informationen optimiert oder sich beim bewussten Täuschen unwohl fühlt, findet nur wenig alternative strategische Substanz.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Qualität hängt stark von Engagement und Lesbarkeit der Gruppe ab",
+      "why_it_may_bother_some_players": "Sehr schweigsame, beliebig spielende oder stark unterschiedlich erfahrene Gruppen können die psychologische Tiefe und Spannung deutlich reduzieren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen auf unsicheren sozialen Indizien",
+      "why_it_may_bother_some_players": "Es gibt oft keine objektiv beweisbare beste Wahl; wer eindeutige Berechnung bevorzugt, kann Fehlschläge als willkürlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlgeschlagene Herausforderungen kosten dauerhaft Optionen",
+      "why_it_may_bother_some_players": "Der Verlust eines Plättchens erschwert spätere Bluffs, und wiederholte Fehlschläge können zur Eliminierung führen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Mögliche Spielereliminierung",
+      "why_it_may_bother_some_players": "Wer alle eigenen Plättchen verliert, nimmt nicht mehr aktiv teil und kann bei einer längeren Restpartie nur zuschauen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Führende Personen werden sozial und taktisch stärker unter Druck gesetzt",
+      "why_it_may_bother_some_players": "Wer bereits einen erfolgreichen Versuch hat, wird häufiger misstrauisch betrachtet oder gezielt zu riskanten Entscheidungen verleitet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Bluffen und das Lesen von Körpersprache oder Verhaltensmustern als Hauptentscheidung mögen",
+      "hohe Interaktion mit sehr wenigen formalen Regeln schätzen",
+      "gerne kalkulierte Risiken eingehen und unter öffentlichem Druck entscheiden",
+      "Freude an kurzen, dramatischen Enthüllungen und Schadenfreude haben",
+      "ein gruppenabhängiges Metaspiel über wiederholte Partien entwickeln möchten",
+      "auch während fremder Züge aufmerksam beobachten und soziale Hinweise auswerten"
+    ],
+    "less_suitable_for_players_who": [
+      "lieber langfristige Pläne aus offenen, berechenbaren Informationen entwickeln",
+      "Bluffen oder direkte psychologische Konfrontation unangenehm finden",
+      "Fehlschläge durch verdeckte Informationen als unfair empfinden",
+      "Spielereliminierung grundsätzlich vermeiden möchten",
+      "ein stark ausgearbeitetes Thema oder eine erzählerische Rolle erwarten",
+      "von der konkreten Gruppe möglichst unabhängige strategische Tiefe bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "bluff_heavy",
+      "social",
+      "tense",
+      "tactical",
+      "high_agency",
+      "group_dependent",
+      "low_downtime",
+      "reactive",
+      "story_generating",
+      "confrontational"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "psychological_bidding",
+      "high_interaction_mind_game",
+      "risk_driven_deduction",
+      "minimalist_bluff_game"
+    ],
+    "primary_experience_family": "Soziales Bluff- und Risikospiel",
+    "secondary_experience_families": [
+      "Psychologisches Bietspiel",
+      "Verdecktes Informationsspiel",
+      "Push-your-Luck-artige Herausforderung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Skull ist ein minimalistisches Bluffspiel, in dem alle verdeckt Blumen oder Totenköpfe auf eigene Stapel legen und anschließend darum bieten, wie viele Plättchen sie gefahrlos aufdecken können. Der Höchstbietende muss beim eigenen Stapel beginnen, weshalb ein gelegter Totenkopf zugleich Falle und Selbstbeschränkung ist. Fast jede Entscheidung betrifft Menschenkenntnis: Wer blufft, wer ködert, welche Stapel wirken sicher und wann ist ein Gebot zu hoch? Die Interaktion ist sehr hoch, die Konfrontation psychologisch und die Spannung beim schrittweisen Aufdecken unmittelbar. Regeltechnischer Zufall ist gering; Unsicherheit entsteht hauptsächlich durch bewusste verdeckte Entscheidungen. Das Spiel passt besonders zu Gruppen, die Bluff, Tischgespräch, kalkuliertes Risiko und kurze dramatische Wendungen mögen. Wer offene Optimierung, langfristige Planung oder gruppenunabhängige Tiefe sucht, erhält davon wenig.",
+    "preference_match_signals": [
+      "mag starkes Bluffen",
+      "mag sehr hohe Spielerinteraktion",
+      "mag psychologisches Lesen",
+      "mag kalkuliertes Risiko",
+      "mag kurze dramatische Enthüllungen",
+      "mag geringe regelbedingte Downtime",
+      "mag gruppenabhängiges Metaspiel"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine verdeckten Informationen",
+      "mag keine psychologische Konfrontation",
+      "möchte langfristig strategisch planen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte Spielereliminierung vermeiden",
+      "erwartet ein stark integriertes Thema"
+    ],
+    "comparison_keywords": [
+      "social_bluffing",
+      "high_interaction",
+      "psychological_reading",
+      "bidding",
+      "hidden_information",
+      "risk_management",
+      "low_luck",
+      "group_dependent",
+      "low_downtime",
+      "dramatic_reveal",
+      "high_agency",
+      "player_elimination"
+    ],
+    "embedding_text": "Skull ist ein stark interaktives, minimalistisches Bluff- und Risikospiel. Die Beteiligten legen verdeckt Blumen oder Totenköpfe auf persönliche Stapel. Statt weiter auszulegen, kann jemand eine Wette eröffnen; anschließend wird darum geboten, wie viele Plättchen ohne Totenkopf aufgedeckt werden können. Der Höchstbietende muss zuerst den eigenen Stapel aufdecken und wählt danach fremde Stapel. Dadurch ist ein eigener Totenkopf zugleich wirksame Falle und Einschränkung für aggressive Gebote. Die zentralen Entscheidungen betreffen Timing, Risikoeinschätzung, Informationsmanagement und psychologisches Lesen: Wer blufft, wer versucht zu ködern, welche Gebotshöhe ist glaubwürdig und welche Stapel wirken sicher? Langfristige Planung ist begrenzt, doch Reputation und wiederkehrende Verhaltensmuster erzeugen über mehrere Runden ein Metaspiel. Regeltechnischer Zufall ist gering; hohe Unsicherheit entsteht aus verdeckten, bewusst kontrollierten Entscheidungen. Tischgespräch, Blickkontakt und demonstrative Sicherheit können wichtig sein, sind aber nicht formal erforderlich. Fremde Züge bleiben relevant, weshalb die wahrgenommene Downtime niedrig ist. Das schrittweise Aufdecken erzeugt starke Spannung, gefolgt von Triumph, Erleichterung, Frustration, Schadenfreude oder Lachen. Das Thema ist überwiegend abstrakte Symbolik. Reibungspunkte sind die starke Gruppen- und Bluffabhängigkeit, harte Plättchenverluste und mögliche Spielereliminierung. Das Spiel passt zu Personen, die soziale Täuschung, hohe Interaktion, kalkuliertes Risiko und dramatische Enthüllungen mögen, weniger zu Fans offener Optimierung oder langfristiger strategischer Planung."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humor, Umfang des Tischgesprächs und dominante Persönlichkeitsdynamiken variieren stark zwischen Gruppen.",
+      "Kingmaking- und Bash-the-Leader-Effekte hängen von der konkreten Spielsituation und dem Verhalten der Beteiligten ab."
+    ]
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Kuhhandel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man ersteigert Tierkarten und handelt vollständige Tierquartette aus, wobei Gebote und Zahlungen verdeckt bleiben. Der Kernreiz liegt weniger in exakter Kalkulation als darin, den Wert fremder Geldbestände einzuschätzen, überzeugend zu bluffen und im richtigen Moment einen Kuhhandel zu erzwingen. Die Partie wirkt lebhaft, schadenfroh und zunehmend konfrontativ.",
+    "core_hook": "Beim direkten Kuhhandel bieten beide Seiten verdeckt Geld, doch der Herausforderer darf bluffen und zwingt den Gegner damit zu einer riskanten Einschätzung seines Angebots.",
+    "player_mindset": "Wie viel Geld besitzen die anderen vermutlich noch, wer blufft gerade, und wann kann ich ein umkämpftes Tierquartett günstig an mich ziehen?",
+    "one_paragraph_summary": "Kuhhandel verbindet offene Tierauktionen mit verdeckten Duellen um zusammengehörige Karten. Geldwerte sind verborgen, Wechselgeld gibt es nicht, und wertlose Karten können als glaubwürdige Gebote eingesetzt werden. Dadurch zählen Gedächtnis, Timing und Menschenkenntnis mindestens ebenso stark wie der nominelle Wert der Tiere. Die Auktionen verteilen Karten und Informationen, während die Kuhhandel-Duelle die emotionalen Höhepunkte erzeugen: Man reizt Gegner, täuscht Zahlungsbereitschaft vor und riskiert, durch eine falsche Einschätzung wertvolle Tiere abzugeben."
+  },
+  "core_experience": {
+    "what_you_do": "Man versteigert aufgedeckte Tiere an die Mitspieler, verwaltet verdeckte Geldkarten und fordert Besitzer passender Tiere zu direkten Kuhhandel-Duellen heraus. Dabei versucht man, Tierquartette zu vervollständigen, ohne für sie mehr zu zahlen als nötig, und nutzt wertlose Geldkarten, Stückelung sowie beobachtete Zahlungen zum Bluffen.",
+    "central_appeal": [
+      {
+        "type": "bluffing",
+        "label": "Verdeckte Gebote mit glaubwürdigen Täuschungen",
+        "explanation": "Da Angebote verdeckt abgegeben werden und wertlose Karten wie echtes Geld aussehen, kann ein selbstbewusstes Auftreten ein schwaches Gebot stark erscheinen lassen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Gegner und Geldbestände lesen",
+        "explanation": "Erfolgreiche Entscheidungen beruhen darauf, frühere Zahlungen, verfügbare Stückelungen und das Verhalten der Mitspieler zu einer Einschätzung ihrer tatsächlichen Zahlungsfähigkeit zu verbinden."
+      },
+      {
+        "type": "interaction",
+        "label": "Auktionen und direkte Tierduelle",
+        "explanation": "Fast jeder relevante Fortschritt entsteht im Wettbewerb mit anderen: entweder durch gemeinsames Hochbieten oder durch einen gezielten Kuhhandel gegen den Besitzer passender Tiere."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Moment für den Kuhhandel wählen",
+        "explanation": "Ein Angriff ist besonders wirkungsvoll, wenn der Gegner knapp bei Kasse scheint oder ein Tierbestand so wertvoll geworden ist, dass er ihn kaum kampflos aufgeben kann."
+      },
+      {
+        "type": "information_management",
+        "label": "Unvollständige Finanzinformationen verwerten",
+        "explanation": "Geld bleibt verborgen, doch Auktionen und Zahlungen liefern Hinweise. Wer diese Informationen besser behält, kann Risiken genauer einschätzen."
+      }
+    ],
+    "distinctive_traits": [
+      "Wertlose Geldkarten sind keine bloßen Nieten, sondern zentrale Bluffwerkzeuge in verdeckten Kuhhandel-Angeboten.",
+      "Die fehlende Möglichkeit, Wechselgeld zu erhalten, macht die Stückelung des eigenen Vermögens strategisch relevant und erschwert exakte Gebote.",
+      "Der Auktionator ist nicht neutral: Er kann das Höchstgebot selbst bezahlen und das Tier behalten, wodurch jede Versteigerung auch ein taktisches Preisduell ist.",
+      "Geteilte Tiergruppen führen zwangsläufig zu direkten Auseinandersetzungen, weil vollständige Quartette für die Wertung entscheidend sind.",
+      "Der nominelle Tierwert beeinflusst die Wertung, bestimmt aber nicht zuverlässig den Marktpreis; Knappheit, Geldlage und persönliche Rivalität können Auktionen stark verzerren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 5,
+    "narrative_emergence": 5,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Auktionen beziehen alle ein, und Kuhhandel-Duelle greifen gezielt in fremde Tierbestände ein. Die Zahlungsbereitschaft und vermutete Geldlage der anderen bestimmen fast jede Entscheidung.",
+    "tension": "Verdeckte Geldbestände, Bluffkarten und die Möglichkeit, bei einer Fehleinschätzung Tiere zu verlieren, erzeugen besonders in direkten Kuhhandeln hohen Druck.",
+    "confrontation": "Man bietet andere offen hoch, zwingt sie in Duelle und versucht, ihnen passende Tiere abzunehmen. Der Konflikt bleibt regelgebunden und wirtschaftlich, kann sich aber persönlich anfühlen.",
+    "planning_vs_reacting": "Eine grobe Planung von Geldreserven und gewünschten Tiergruppen hilft, doch neue Auktionen, überraschende Preise und gegnerische Herausforderungen verlangen häufige taktische Anpassung.",
+    "uncertainty_and_luck": "Die Reihenfolge der aufgedeckten Tiere bringt Zufall in Angebot und Timing. Stärker prägend ist jedoch die soziale Unsicherheit über verdeckte Geldwerte, Bluffs und gegnerische Absichten.",
+    "communication": "Formale Verhandlungen sind begrenzt, aber Gebote, Provokationen, Kommentare und Körpersprache sind ein wesentlicher Teil des Erlebnisses. Schweigsames Spiel ist möglich, nimmt dem Bluff jedoch viel Farbe.",
+    "downtime_and_parallel_play": "Auch außerhalb des eigenen Zuges ist man als Bieter, mögliches Ziel oder Beobachter beteiligt. Parallel wird wenig abgewickelt, doch die hohe Relevanz fremder Aktionen hält die wahrgenommene Wartezeit niedrig.",
+    "humor": "Komik entsteht aus dreisten Nullwert-Geboten, überteuerten Tieren, falschen Einschätzungen und sichtbarer Schadenfreude. Wie stark dies hervortritt, hängt deutlich von der Tischkultur ab.",
+    "emotional_intensity": "Ein erfolgreich verkaufter Bluff kann Triumph und Gelächter auslösen; ein verlorenes Tierquartett oder ein unnötig teurer Kauf erzeugt spürbaren Ärger und Reue.",
+    "theme": "Viehauktionen und Kuhhandel passen anschaulich zu Bieten, Feilschen und Täuschen. Die Mechanismen tragen das Händlergefühl, bilden einen realistischen Markt aber nur locker ab.",
+    "player_agency": "Die Ergebnisse werden überwiegend durch Gebotshöhe, Timing, Geldmanagement und das Lesen der Gegner bestimmt. Zufällige Tierfolgen setzen Rahmenbedingungen, nehmen den Spielern aber selten die entscheidenden Wahlmöglichkeiten.",
+    "mistakes_and_recovery": "Überzahlungen und verlorene Duelle können Geld und wertvolle Tiere zugleich kosten. Erholung ist möglich, wenn Gegner sich gegenseitig schwächen oder ein Bluff gelingt, aber schwere Fehler bleiben oft bis zur Wertung relevant."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "resource_competition",
+      "bluffing",
+      "racing",
+      "indirect_competition",
+      "information_exchange",
+      "positional_pressure"
+    ],
+    "description": "Die offenen Auktionen schaffen gemeinsame Preiskämpfe, während Kuhhandel-Duelle einzelne Gegner direkt unter Druck setzen. Selbst ein Spieler ohne Kaufabsicht kann Preise hochtreiben oder durch sein Verhalten Informationen streuen. Da Tiergruppen zwischen Spielern geteilt sein können, entstehen konkrete Rivalitäten und wiederholte Angriffe.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "hand_management",
+      "information_management",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen sind meist kompakt, aber sozial vieldeutig: Wie hoch bietet man, wann steigt man aus, welche Geldstückelung opfert man und wann fordert man einen Gegner heraus? Neben dem sichtbaren Tierbestand muss man rekonstruieren, wer welche Geldkarten ausgegeben oder erhalten haben könnte.",
+    "interesting_dilemmas": "Ein begehrtes Tier kann ein hohes Gebot rechtfertigen, doch jeder ausgegebene Geldschein fehlt später im direkten Kuhhandel. Beim verdeckten Duell muss man entscheiden, ob man echten Wert riskiert, mit Nullkarten blufft oder ein gegnerisches Angebot annimmt und damit möglicherweise ein wertvolles Tierpaket abgibt.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine einzelne Überzahlung schwächt mehrere spätere Auktionen; ein falsch gelesener Kuhhandel kann zusätzlich eine ganze Tiergruppe verschieben. Weil vollständige Quartette entscheidend sind, können solche Fehler langfristig nachwirken.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "player_order"
+    ],
+    "description": "Die Reihenfolge der Tiere ist nicht bekannt, und die Geldbestände der Mitspieler bleiben verdeckt. Frühere Zahlungen liefern zwar Anhaltspunkte, doch Nullkarten, unterschiedliche Stückelungen und bewusst irreführendes Verhalten verhindern vollständige Sicherheit.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Viehauktionen und listiger Handel zwischen Bauern beziehungsweise Viehhändlern",
+    "integration_level": "supported",
+    "description": "Das Versteigern von Tieren, das Feilschen um zusammengehörige Bestände und der namensgebende Kuhhandel vermitteln ein klares Markt- und Händlergefühl. Bluffkarten und abstrakte Quartettwertung dienen jedoch vor allem dem Spielsystem und nicht einer realistischen Wirtschaftssimulation.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "social",
+      "humorous",
+      "competitive",
+      "conversational",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man bietet bei Auktionen mit, beobachtet Zahlungen, merkt sich vermutete Geldwerte und verfolgt, welche Tiergruppen zwischen welchen Spielern geteilt sind. Auch als unbeteiligter Zuschauer eines Kuhhandels gewinnt man Informationen und erlebt häufig den dramatischsten Moment der Runde.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "bluffing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "rivalry",
+      "schadenfreude",
+      "regret"
+    ],
+    "secondary": [
+      "laughter",
+      "triumph",
+      "surprise",
+      "anticipation",
+      "frustration",
+      "uncertainty"
+    ],
+    "description": "Die stärksten Gefühle entstehen beim Aufdecken verdeckter Angebote: Ein erfolgreicher Bluff wirkt clever und triumphal, ein unnötig großzügiges Gegenangebot schmerzhaft. Auktionen erzeugen Rivalität und Erwartung, während überzogene Preise und dreiste Täuschungen oft Gelächter oder Schadenfreude auslösen."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Das System liefert gute Vorlagen für Humor, vor allem wenn ein wertloses Angebot ernst genommen oder ein Tier absurd teuer ersteigert wird. Die eigentliche Komik entsteht jedoch durch Reaktionen, Kommentare und die Bereitschaft der Gruppe, Täuschungen spielerisch auszukosten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt entsteht durch das Hochbieten knapper Tiere und durch direkte Kuhhandel-Duelle um bereits erworbene Karten. Man zerstört keine Bestände willkürlich, kann Gegner aber gezielt finanziell ausbluten lassen oder ihnen durch einen gelungenen Bluff wichtige Tiere abnehmen.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen schnellen, für alle offenen Auktionen und kurzen, konzentrierten Kuhhandel-Duellen. Mit zunehmender Verteilung der Tiergruppen werden die Duelle häufiger und bedeutsamer, wodurch das Spiel persönlicher und spannungsgeladener wird.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Züge laufen nacheinander, doch Auktionen binden alle unmittelbar ein. Bei fremden Kuhhandeln bleibt man durch Beobachtung und Informationsgewinn beteiligt; längere Wartephasen entstehen hauptsächlich bei sehr grübelnden oder theatralisch ausspielenden Gruppen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, doch gutes Spiel verlangt Erfahrung mit Preisbildung, Geldstückelung, Gedächtnis, Blufffrequenz und dem richtigen Zeitpunkt für Herausforderungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn dominieren Auktionen und erste Preisfindung. Geldbestände sind noch relativ schwer einzuschätzen, und die entstehenden Tierverteilungen legen spätere Rivalitäten fest.",
+    "midgame": "Geteilte Tiergruppen werden sichtbar, Geldinformationen verdichten sich und erste Kuhhandel-Duelle testen Bluffs sowie Zahlungsreserven. Einzelne Tiere erhalten nun stark unterschiedliche strategische Bedeutung.",
+    "endgame": "Wenn die letzten Tiere verteilt sind, müssen offene Tierkonflikte bereinigt werden. Die verbleibenden Kuhhandel-Duelle können ganze Quartette verschieben und machen frühere Geldentscheidungen endgültig spürbar.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Das Material und die grundlegenden Ziele bleiben konstant, doch Tierreihenfolge, Preisentwicklung, verteilte Quartette und Bluffverhalten erzeugen unterschiedliche Konfliktlagen. Besonders stark verändert sich das Erlebnis mit der Risikobereitschaft, dem Gedächtnis und der Ausdrucksstärke der Gruppe."
+  },
+  "friction_points": [
+    {
+      "type": "bluff_dependency",
+      "aspect": "Bluffen ist ein zentraler Erfolgsfaktor",
+      "why_it_may_bother_some_players": "Wer ungern täuscht oder Körpersprache interpretiert, kann die entscheidenden Kuhhandel-Duelle als unangenehm oder willkürlich empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Verdeckte Geldbestände müssen aus früheren Zahlungen rekonstruiert werden",
+      "why_it_may_bother_some_players": "Spieler mit besserem Gedächtnis können deutlich präzisere Gebote abgeben; wer den Geldfluss nicht verfolgt, muss wesentlich stärker raten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Duelle um bereits erworbene Tiere",
+      "why_it_may_bother_some_players": "Der Verlust wichtiger Tiere durch einen gezielten Kuhhandel kann persönlicher wirken als bloße Konkurrenz um einen gemeinsamen Markt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Stimmung und Tiefe hängen stark vom Verhalten der Gruppe ab",
+      "why_it_may_bother_some_players": "Sehr stille, vorsichtige oder leicht gekränkte Gruppen können sowohl den Humor als auch die psychologische Dynamik deutlich abschwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlgebote können Geld und Tierposition dauerhaft schwächen",
+      "why_it_may_bother_some_players": "Eine grobe Überzahlung oder ein falsch eingeschätztes verdecktes Angebot lässt sich nicht immer durch spätere Effizienz ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Gebote können den Ausgang zwischen führenden Spielern beeinflussen",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch Siegchancen sieht, kann durch Hochbieten oder die Abwicklung geteilter Tiergruppen weiterhin bestimmen, wer Ressourcen verliert oder Quartette erhält.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne bluffen und das Verhalten anderer Spieler interpretieren",
+      "Auktionen mit aggressiver Preisbildung und taktischem Hochbieten mögen",
+      "Freude an direkter, aber regelgebundener Konfrontation haben",
+      "verdeckte Informationen aus beobachteten Zahlungen rekonstruieren möchten",
+      "Schadenfreude und dramatische Enthüllungen als Teil des Spielspaßes akzeptieren",
+      "lieber taktisch auf Menschen und Marktpreise reagieren als langfristige Engines aufzubauen"
+    ],
+    "less_suitable_for_players_who": [
+      "Täuschung und psychologischen Druck am Spieltisch ungern mögen",
+      "bereits erworbene Karten nicht in direkten Duellen riskieren möchten",
+      "vollständig berechenbare Entscheidungen ohne verdeckte Informationen bevorzugen",
+      "sich Geldflüsse und frühere Zahlungen nur ungern merken",
+      "eine ruhige, weitgehend konfliktfreie Optimierungsaufgabe suchen",
+      "stark gruppenabhängigen Humor und Tischgespräche vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "confrontational",
+      "bluff_heavy",
+      "social",
+      "funny",
+      "low_downtime",
+      "high_agency",
+      "group_dependent",
+      "reactive",
+      "table_talk_heavy"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "interactive_auction_game",
+      "hidden_money_bidding",
+      "psychological_trading_game",
+      "tactical_set_competition"
+    ],
+    "primary_experience_family": "Interaktives Auktions- und Bluffspiel",
+    "secondary_experience_families": [
+      "Psychologisches Bietspiel",
+      "Taktische Set-Collection",
+      "Direktes Wirtschaftsduell"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Kuhhandel ist ein stark interaktives Auktions- und Bluffspiel um vollständige Tierquartette. Tiere werden offen versteigert; geteilte Tiergruppen führen später zu direkten Kuhhandel-Duellen mit verdeckten Geldangeboten. Wertlose Geldkarten ermöglichen dreiste Bluffs, während fehlendes Wechselgeld die Stückelung und den Zeitpunkt jeder Zahlung wichtig macht. Man beobachtet laufend, wer wie viel ausgegeben hat, schätzt fremde Reserven ein und entscheidet zwischen echtem Einsatz und Täuschung. Zufall bestimmt vor allem die Reihenfolge der Tiere, das Ergebnis aber überwiegend Menschenkenntnis, Timing und Geldmanagement. Die Atmosphäre ist konfrontativ, lebhaft und häufig schadenfroh, mit wenig gefühlter Wartezeit. Besonders passend ist es für Gruppen, die direkte Konkurrenz, Auktionen, soziale Fehleinschätzungen und dramatische Enthüllungen mögen; weniger für Spieler, die Bluff, Gedächtnisarbeit oder den Verlust bereits erworbener Karten vermeiden möchten.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag Auktionen und taktisches Hochbieten",
+      "mag Bluffen und psychologisches Lesen",
+      "mag verdeckte Informationen",
+      "mag schadenfrohen Gruppenhumor",
+      "mag taktische Anpassung",
+      "mag geringe gefühlte Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag kein Bluffen",
+      "möchte vollständig berechenbare Entscheidungen",
+      "mag keine Gedächtnisarbeit",
+      "möchte erworbene Karten nicht wieder verlieren",
+      "mag keine stark gruppenabhängigen Spiele"
+    ],
+    "comparison_keywords": [
+      "auction",
+      "bluffing",
+      "hidden_money",
+      "high_interaction",
+      "direct_duels",
+      "set_collection",
+      "psychological_reading",
+      "tactical",
+      "memory",
+      "table_talk",
+      "low_downtime",
+      "group_dependent"
+    ],
+    "embedding_text": "Kuhhandel verbindet offene Tierauktionen mit direkten, verdeckten Geldduellen um vollständige Tierquartette. In Auktionen entscheidet man, wie weit man den Preis treibt, ob man nur einen Gegner belastet oder das Tier selbst wirklich erwerben will; der Auktionator kann das Höchstgebot übernehmen und das Tier behalten. Sobald passende Tiere auf verschiedene Besitzer verteilt sind, entstehen Kuhhandel-Duelle. Beide Seiten arbeiten mit verdeckten Geldkarten, wobei wertlose Karten glaubwürdige Bluffs ermöglichen. Fehlendes Wechselgeld macht die Stückelung des Vermögens wichtig. Mental beschäftigt man sich vor allem mit früheren Zahlungen, vermuteten Geldreserven, gegnerischer Risikobereitschaft und dem richtigen Zeitpunkt für einen Angriff. Die Interaktion ist sehr hoch und häufig konfrontativ, aber nicht destruktiv im klassischen Angriffssinn: Druck entsteht durch Hochbieten, wirtschaftliches Ausbluten und den möglichen Verlust umkämpfter Tiere. Zufall beeinflusst die Reihenfolge des Angebots; stärker wirkt die Unsicherheit über Menschen und verdeckte Werte. Die Atmosphäre ist angespannt, lebhaft und oft schadenfroh. Erfolgreiche Nullwert-Bluffs, überteuerte Käufe und soziale Fehleinschätzungen erzeugen Gelächter, Triumph oder Reue. Fremde Züge bleiben relevant, weil man mitbietet oder Informationen sammelt. Reibung entsteht für Spieler, die Bluffen, Gedächtnisarbeit, direkte Duelle oder gruppenabhängige Tischdynamik nicht mögen. Das Spiel passt zu Gruppen, die Auktionen, taktische Anpassung, psychologisches Lesen und dramatische Enthüllungen suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Einzelne ältere oder lokalisierte Ausgaben können sich in Geldkartenverteilung und Detailregeln unterscheiden; das Profil beschreibt das etablierte Grundspielerlebnis der BGG-ID 1117.",
+      "Humor, Tischgespräch und die wahrgenommene Härte direkter Kuhhandel-Duelle variieren stark mit der Gruppe."
+    ]
+  }
+}

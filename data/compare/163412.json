@@ -1,0 +1,126 @@
+{
+  "id": 163412,
+  "name": "Patchwork",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2014,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 15,
+  "maxPlaytime": 30,
+  "complexity": 1.6,
+  "rating": 7.58,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 4,
+    "luck_influence": 1,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 1,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Puzzles",
+    "mag hohe Planbarkeit und Kontrolle",
+    "mag offene Information",
+    "mag taktische Anpassung",
+    "mag Ressourcen- und Tempomanagement",
+    "mag subtile direkte Konkurrenz",
+    "mag kompakte Optimierungsspiele"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine dauerhaften Platzierungsfehler",
+    "möchte starke thematische Immersion",
+    "sucht intensive Kommunikation oder Verhandlung",
+    "mag keine geringe Aufholmöglichkeit",
+    "mag keine räumliche Optimierung",
+    "bevorzugt starke Zufallswendungen"
+  ],
+  "comparison_keywords": [
+    "spatial_duel",
+    "polyomino",
+    "open_information",
+    "optimization",
+    "tempo_management",
+    "resource_management",
+    "shared_display",
+    "indirect_interaction",
+    "high_agency",
+    "low_luck",
+    "variable_turn_order",
+    "tactical_drafting"
+  ],
+  "short_profile": {
+    "elevator_description": "Man kauft unregelmäßig geformte Stoffteile aus einer gemeinsamen Auslage und legt sie möglichst lückenlos auf das eigene Raster. Bezahlt wird sowohl mit Knöpfen als auch mit Zeit, wobei stets die weiter hinten liegende Person am Zug ist. Der Reiz liegt in der Verbindung aus räumlichem Puzzeln, wirtschaftlicher Effizienz und einem subtilen Wettrennen um begehrte Teile.",
+    "core_hook": "Jedes Stoffteil kostet zugleich Geld und Zeit, sodass ein räumlich perfektes Teil wirtschaftlich oder im Zugtempo trotzdem die falsche Wahl sein kann.",
+    "player_mindset": "Welches der drei erreichbaren Teile verbessert mein Raster, meine Knopfeinnahmen und meine Position auf der Zeitleiste, ohne der Gegenseite eine zu gute Vorlage zu geben?"
+  },
+  "compact_summary": "Patchwork ist ein offenes räumliches Optimierungsduell. Man kauft eines von drei erreichbaren Stoffteilen, bezahlt mit Knöpfen und Zeit und legt es dauerhaft auf das eigene Raster. Der Kernreiz entsteht aus der gleichzeitigen Bewertung von Passform, Einkommen, Preis und Zugtempo: Wer auf der Zeitleiste zurückliegt, ist erneut am Zug und kann Aktionsketten bilden. Die Decken werden getrennt gebaut, doch die gemeinsame Teileauslage sorgt für mittlere, ständig relevante Interaktion durch Wegnehmen, Blockieren und Vorausberechnen. Laufender Zufall ist nahezu bedeutungslos; gegnerische Entscheidungen und die variable Teilefolge verlangen dennoch taktische Anpassung. Das Spiel wirkt ruhig, konzentriert und kompetitiv und passt besonders zu Menschen, die Polyomino-Puzzles, hohe Kontrolle und subtile Duellinteraktion mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne unregelmäßige Formen effizient in begrenzte Flächen einpassen",
+      "offene, weitgehend zufallsfreie Duelle mit hoher Eigenverantwortung mögen",
+      "räumliche Planung mit Ressourcen- und Tempomanagement verbinden möchten",
+      "subtile Interaktion durch Wegnehmen, Timing und Beobachtung bevorzugen",
+      "Freude daran haben, kurzfristige Chancen gegen langfristige Einkommenspläne abzuwägen",
+      "kompakte Regeln mit beträchtlicher spielerischer Tiefe schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Polyomino-Puzzles und räumliches Vorstellungsvermögen anstrengend finden",
+      "starke thematische Immersion oder emergente Geschichten erwarten",
+      "direkte Angriffe, Verhandlungen oder lebhafte Tischkommunikation suchen",
+      "dauerhafte Fehler und geringe Aufholmöglichkeiten frustrierend finden",
+      "bei offenen Optimierungsentscheidungen zu langem Grübeln neigen",
+      "hohe Zufallsvarianz und überraschende Wendungen als wichtigen Reiz benötigen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starker Fokus auf räumliche Optimierung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Polyomino-Puzzles oder das gedankliche Drehen und Spiegeln von Formen nicht mag, findet einen großen Teil der Entscheidungen eher mühsam als befriedigend."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Platzierungsfehler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein früh erzeugtes Loch oder eine ungünstige Restform kann bis zum Ende bestehen bleiben, da gelegte Teile nicht mehr umgebaut werden."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche und wirtschaftliche Folgen pro Auswahl",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gründliches Prüfen aller drei Teile, ihrer Platzierungen und der folgenden Auslage kann den ansonsten kompakten Rhythmus deutlich bremsen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulative Effizienzvorteile",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine bessere Knopfökonomie und sauberere Rasterstruktur verstärken sich über die Partie; es gibt nur wenige Mechanismen, die einen deutlichen Rückstand gezielt ausgleichen."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Duell trotz anschaulichem Handarbeitsthema",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Das Legen der Flicken ist thematisch nachvollziehbar, erzeugt aber weder Rollenidentifikation noch eine Geschichte; wer starke Immersion sucht, erlebt vor allem ein Optimierungspuzzle."
+    }
+  ]
+}

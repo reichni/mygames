@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Take Time",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Take Time ist ein kooperatives Deduktionsspiel, in dem Zahlenkarten verdeckt um eine Uhr angeordnet werden, damit jeder Abschnitt die vorgegebene Bedingung erfüllt. Nach einer offenen Beratungsphase verstummt die Gruppe und muss den gemeinsam entworfenen Plan ohne weitere Abstimmung umsetzen. Der Reiz liegt im präzisen Vorausdenken, im Vertrauen auf ein gemeinsames Verständnis und in der angespannten Auflösung.",
+    "core_hook": "Die Gruppe darf ihren Plan ausführlich besprechen, muss ihn danach aber mit verdeckten Karten und ohne weitere Kommunikation gemeinsam ausführen.",
+    "player_mindset": "Welche Kartenverteilung und Reihenfolge könnte alle Bedingungen erfüllen, und wie formulieren wir einen Plan, den später jeder ohne Rückfragen korrekt interpretieren kann?",
+    "one_paragraph_summary": "Das Spiel verbindet ein gemeinsames Zahlenpuzzle mit eingeschränkter Kommunikation. Zunächst analysiert die Gruppe die aktuelle Uhr und ihre besonderen Regeln, entwickelt eine belastbare Vorgehensweise und versucht, mögliche Kartenwerte und Zuständigkeiten mitzudenken. In der anschließenden stillen Phase werden Karten verdeckt platziert; dadurch wird aus einer scheinbar nüchternen Rechenaufgabe ein Vertrauens- und Verständnistest. Zufällige Kartenverteilungen erzwingen Anpassung, doch Erfolg hängt vor allem von Logik, Planung und klarer vorheriger Abstimmung ab. Die abschließende Enthüllung erzeugt regelmäßig Spannung, Erleichterung oder gemeinsames Bedauern."
+  },
+  "core_experience": {
+    "what_you_do": "Die Gruppe untersucht die Bedingungen einer Uhr, bespricht eine gemeinsame Strategie und verteilt anschließend ihre Zahlenkarten schweigend und verdeckt auf die vorgesehenen Bereiche. Erst nach Abschluss der Platzierung werden die Karten aufgedeckt und die Summen beziehungsweise Reihenfolgen gegen die aktuellen Vorgaben geprüft.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsam geplante, still ausgeführte Kooperation",
+        "explanation": "Alle arbeiten auf dieselbe Lösung hin, können sich während der entscheidenden Ausführung aber nicht mehr korrigieren oder rückversichern."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Variable Zahlenpuzzles",
+        "explanation": "Jede Uhr verändert die Bedingungen, unter denen Kartenwerte, Summen und Positionen miteinander vereinbar sein müssen."
+      },
+      {
+        "type": "information_management",
+        "label": "Planen mit unvollständiger Information",
+        "explanation": "Die Gruppe muss vorab eine Strategie formulieren, obwohl die konkrete Verteilung der Karten auf die einzelnen Hände nicht vollständig gemeinsam bekannt ist."
+      },
+      {
+        "type": "deduction",
+        "label": "Absichten aus Platzierungen erschließen",
+        "explanation": "Während der stillen Phase muss man aus dem gemeinsamen Plan und bereits gelegten Karten ableiten, welche Aufgabe andere vermutlich verfolgen."
+      },
+      {
+        "type": "timing",
+        "label": "Reihenfolge als Teil der Lösung",
+        "explanation": "Nicht nur der Kartenwert, sondern auch der richtige Moment und Ort der Platzierung entscheiden darüber, ob der Gruppenplan verständlich und erfüllbar bleibt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Trennung zwischen freier Planung und vollständig stiller Ausführung macht Kommunikationspräzision selbst zum Spielgegenstand.",
+      "Verdeckte Platzierungen verhindern unmittelbare Bestätigung und bündeln die Spannung in der gemeinsamen Enthüllung.",
+      "Die Uhr dient nicht nur als Gestaltung, sondern strukturiert ein räumliches Puzzle aus Abschnitten, Summen und Reihenfolgen.",
+      "Neue Uhren führen schrittweise Sonderbedingungen ein und verändern damit, welche gemeinsamen Konventionen funktionieren.",
+      "Fehlschläge werden als Gruppenproblem analysiert; die interessante Frage ist häufig nicht nur, welche Karte falsch lag, sondern wo das gemeinsame Verständnis auseinanderlief."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 0,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Platzierung verändert, welche Lösungen für die gesamte Gruppe noch möglich sind. Obwohl es keinen Konflikt gibt, sind die Entscheidungen eng miteinander verzahnt und müssen als Teile eines gemeinsamen Plans gelesen werden.",
+    "tension": "Die stille Ausführung erlaubt keine Korrektur und die verdeckten Werte liefern kaum unmittelbare Gewissheit. Die Spannung steigt bis zur Aufdeckung, bei der sich der gesamte Plan auf einmal bewährt oder scheitert.",
+    "confrontation": "Es gibt keine gegnerischen Ziele, Angriffe oder Konkurrenz um den Sieg. Reibung entsteht höchstens bei der gemeinsamen Interpretation eines Fehlers.",
+    "planning_vs_reacting": "Die Beratungsphase belohnt systematische Vorausplanung und klare Konventionen. Sobald die konkreten Hände und Platzierungen ins Spiel kommen, muss jeder innerhalb dieses Plans taktisch reagieren, ohne ihn verbal neu aushandeln zu können.",
+    "uncertainty_and_luck": "Die Kartenverteilung schafft wechselnde Ausgangslagen und kann Pläne unterschiedlich gut unterstützen. Sie bestimmt jedoch nicht allein den Erfolg; Risikoverteilung, Schlussfolgerungen und flexible Platzierung geben der Gruppe beträchtliche Kontrolle.",
+    "communication": "Verbale Abstimmung ist vor der Ausführung zentral, danach ist Kommunikation bewusst untersagt. Entscheidend ist daher weniger dauerhaftes Reden als die Qualität und Eindeutigkeit der vorher vereinbarten Strategie.",
+    "downtime_and_parallel_play": "Alle können die Uhr und den Gruppenplan fortlaufend mitdenken. Einzelne Platzierungen sind kurz und relevant, sodass Wartezeit gering bleibt; ein Teil der Analyse findet sinnvoll parallel statt.",
+    "humor": "Komik entsteht gelegentlich durch spektakuläre Missverständnisse oder die Erkenntnis, dass mehrere Personen denselben Plan völlig unterschiedlich verstanden haben. Sie ist aber kein tragendes Systemziel.",
+    "emotional_intensity": "Stille Platzierungen erzeugen Nervosität und Erwartung, während die Enthüllung deutliche Erleichterung, Triumph oder Frustration auslösen kann. Die Emotionen sind gemeinschaftlich statt gegeneinander gerichtet.",
+    "theme": "Uhr, Zeitabschnitte und die schrittweise Reise durch verschiedene Herausforderungen geben dem abstrakten Zahlenpuzzle eine nachvollziehbare Struktur. Das konkrete Spielgeschehen bleibt dennoch überwiegend mathematisch und symbolisch.",
+    "player_agency": "Erfolg hängt stark von der Qualität des Gruppenplans und den individuellen Schlussfolgerungen ab. Zufällige Hände setzen Grenzen, lassen aber meist mehrere sinnvolle Wege und Risikoverteilungen zu.",
+    "mistakes_and_recovery": "Eine unpassende verdeckte Karte kann erst bei der Auflösung sichtbar werden und die gesamte Aufgabe scheitern lassen. Innerhalb eines Versuchs sind Korrekturen begrenzt; über mehrere Versuche hinweg kann die Gruppe ihre Konventionen verbessern und aus Fehlern lernen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion besteht aus gemeinsamer Analyse, dem Aufbau eines geteilten Plans und dem anschließenden Interpretieren stiller Platzierungen. Jede Karte beansprucht einen Ort und verändert die verbleibenden Möglichkeiten, sodass niemand unabhängig optimiert. Die Kommunikation ist zeitlich asymmetrisch: zunächst offen und intensiv, danach vollständig eingeschränkt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "deduction",
+      "probability_assessment",
+      "timing",
+      "information_management",
+      "prioritization",
+      "cooperation",
+      "risk_management"
+    ],
+    "description": "Die Gruppe muss festlegen, wie sie Wertebereiche, sichere Karten, riskante Lücken und Zuständigkeiten behandelt. Individuell entscheidet man anschließend, welche eigene Karte den Plan am besten unterstützt, welche Information eine Platzierung indirekt vermittelt und wann Zurückhaltung sinnvoller ist.",
+    "interesting_dilemmas": "Eine sichere Karte kann früh Orientierung geben, später aber an einer kritischeren Stelle fehlen. Eine riskante Platzierung kann einen Abschnitt elegant lösen oder anderen eine falsche Annahme aufzwingen. Häufig muss man zwischen strikter Befolgung der Absprache und einer situativ besseren, aber schwer lesbaren Abweichung wählen.",
+    "mistake_impact": "high",
+    "mistake_description": "Da Karten verdeckt liegen und während der Ausführung nicht diskutiert werden dürfen, bleiben Fehlinterpretationen oft unentdeckt. Eine einzelne falsche Annahme kann mehrere nachfolgende Entscheidungen verzerren und den gesamten Versuch kosten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die Gruppe kennt die aktuelle Aufgabe, aber nicht alle individuell verteilten Karten und während der Ausführung auch nicht die Werte verdeckter Platzierungen. Neue Uhren verändern zusätzlich die Rahmenbedingungen. Unsicherheit entsteht daher sowohl aus der Kartenverteilung als auch aus der Frage, wie andere den gemeinsamen Plan interpretieren.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Eine kooperative Reise durch Uhren und zeitbezogene Herausforderungen, dargestellt als Anordnung von Zahlenkarten um ein Zifferblatt.",
+    "integration_level": "supported",
+    "description": "Das Zifferblatt organisiert Positionen und Abschnitte anschaulich, während die Abfolge neuer Uhren einen Fortschrittsrahmen schafft. Zeit und Uhr erklären die räumliche Präsentation gut, doch die eigentlichen Entscheidungen drehen sich primär um Zahlenwerte, Summen und logische Einschränkungen.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "collaborative",
+      "focused",
+      "puzzle_like",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede Platzierung, gleicht sie mit der vorherigen Absprache ab und aktualisiert im Kopf, welche Werte und Positionen noch plausibel sind. Weil die Karten verdeckt bleiben, beobachtet man vor allem Reihenfolge, Ort und mögliche Absicht statt konkrete Ergebnisse.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "restricted_communication"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "relief",
+      "accomplishment"
+    ],
+    "secondary": [
+      "uncertainty",
+      "frustration",
+      "surprise",
+      "camaraderie",
+      "regret",
+      "triumph"
+    ],
+    "description": "Das Spiel erzeugt konzentrierte Anspannung, weil niemand während der Ausführung bestätigen kann, ob alle denselben Plan verfolgen. Eine gelungene Enthüllung fühlt sich wie gemeinsam bewiesenes Verständnis an; ein knappes Scheitern führt häufig zu sofortiger Ursachenanalyse und dem Wunsch nach einem verbesserten Versuch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht vor allem rückblickend, wenn eine vermeintlich eindeutige Absprache zu gegensätzlichen Platzierungen geführt hat. In stark konzentrierten Gruppen kann dieser Aspekt nahezu verschwinden.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel; es gibt weder Angriffe noch konkurrierende Wertungen. Unterschiedliche Lösungsansätze können Diskussionen auslösen, sind aber kein mechanischer Konflikt.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Eine Aufgabe verläuft in einem klaren Rhythmus aus Regelanalyse, gemeinsamer Beratung, stiller Kartenplatzierung und gespannter Auflösung. Die Ausführung ist zügig, während die Planungsphase bei schwierigen Uhren deutlich länger und diskussionsreicher werden kann.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist gering, weil jede fremde Platzierung neue Hinweise und Einschränkungen liefert. Grüblerische Gruppen können die Beratung verlängern, doch dabei bleiben grundsätzlich alle beteiligt.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundidee ist schnell erfassbar, aber die wechselnden Uhren verlangen immer präzisere Konventionen, Risikoeinschätzung und ein gemeinsames Verständnis darüber, wie verdeckte Platzierungen zu lesen sind.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Gruppe liest die aktuelle Uhr, identifiziert neue Bedingungen und versucht, eine gemeinsame Sprache für die bevorstehende Aufgabe zu entwickeln.",
+    "midgame": "Mit jeder verdeckten Platzierung schrumpft der Lösungsraum. Schweigen und fehlende Bestätigung machen selbst kleine Entscheidungen zunehmend angespannt.",
+    "endgame": "Die letzten Karten werden unter wachsendem Druck gelegt, danach folgt die gebündelte Enthüllung und Prüfung. Erfolg oder Scheitern wird meist unmittelbar und gemeinsam erlebt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Die Abfolge unterschiedlicher Uhren und Sonderregeln verändert die konkreten Denkaufgaben deutlich. Zufällige Kartenverteilungen verhindern eine vollständig feste Lösung, während verschiedene Gruppen eigene Konventionen und Kommunikationsmuster entwickeln. Wiederholungen derselben Aufgabe können allerdings zunehmend von erlernten Lösungsansätzen profitieren."
+  },
+  "friction_points": [
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Gemeinsame Planung vor der stillen Phase",
+      "why_it_may_bother_some_players": "Eine besonders durchsetzungsstarke oder schnelle Person kann die Strategie vorgeben, sodass andere eher einen Plan ausführen als ihn gemeinsam entwickeln.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene Suche nach einem möglichst robusten Plan",
+      "why_it_may_bother_some_players": "Die Gruppe kann versuchen, vorab jede mögliche Kartenverteilung abzudecken und dadurch die Beratungsphase stark verlängern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Spät sichtbare Fehlinterpretationen",
+      "why_it_may_bother_some_players": "Eine einzelne missverstandene Absprache kann erst bei der Enthüllung auffallen und einen ansonsten gelungenen Versuch vollständig scheitern lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von gemeinsamer Denk- und Kommunikationskultur",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche Vorstellungen von Präzision, Risikobereitschaft oder Diskussionslänge können das Erlebnis stärker prägen als das Puzzle selbst.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starker Fokus auf Zahlenlogik und Einschränkungen",
+      "why_it_may_bother_some_players": "Wer kooperative Spiele vor allem wegen Geschichte, Rollen oder thematischer Entscheidungen spielt, kann die Aufgaben als zu abstrakt und rechnerisch empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Erinnern der vorher vereinbarten Konventionen",
+      "why_it_may_bother_some_players": "Während der stillen Phase müssen Absprachen und mögliche Bedeutungen von Platzierungen ohne Rückfrage präsent bleiben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Logik- und Zahlenpuzzles gemeinsam lösen möchten",
+      "Freude daran haben, einen robusten Plan für unvollständige Informationen zu entwickeln",
+      "eingeschränkte Kommunikation als spannende Herausforderung statt als Hindernis erleben",
+      "gerne aus den Handlungen anderer auf deren Absichten schließen",
+      "knappe gemeinsame Erfolge und sofort analysierbare Fehlschläge mögen",
+      "eine konzentrierte, weitgehend konfliktfreie Tischatmosphäre bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "mit Zahlenlogik und abstrakten Einschränkungspuzzles wenig anfangen können",
+      "während der gesamten Partie frei kommunizieren und Entscheidungen korrigieren möchten",
+      "kooperative Spiele mit starken Rollen, Geschichte oder thematischer Immersion suchen",
+      "es frustrierend finden, wenn ein einzelnes Missverständnis einen Versuch scheitern lässt",
+      "in offenen Gruppendiskussionen leicht von dominanten Stimmen übergangen werden",
+      "möglichst spontan spielen möchten, ohne längere gemeinsame Planungsphasen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "puzzle_like",
+      "strategic",
+      "reactive",
+      "highly_interactive",
+      "low_downtime",
+      "high_agency",
+      "group_dependent",
+      "controlled",
+      "tense",
+      "restricted_communication"
+    ],
+    "similar_experience_tags": [
+      "cooperative_puzzle",
+      "restricted_communication_deduction",
+      "shared_logic_challenge",
+      "silent_coordination_game",
+      "variable_constraint_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives Logikspiel mit eingeschränkter Kommunikation",
+    "secondary_experience_families": [
+      "Deduktionsspiel",
+      "Zahlenpuzzle",
+      "Gemeinsames Planungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Take Time ist ein kooperatives Zahlen- und Deduktionspuzzle, bei dem Karten verdeckt um eine Uhr platziert werden müssen, sodass deren Abschnitte die aktuellen Bedingungen erfüllen. Die Gruppe darf zunächst offen planen, muss die entscheidende Ausführung danach jedoch schweigend bewältigen. Dadurch sind klare Absprachen, ein gemeinsames Verständnis und das Lesen fremder Platzierungen wichtiger als bloßes Rechnen. Zufällige Kartenverteilungen und wechselnde Uhren verlangen taktische Anpassung, während die Entscheidungen insgesamt hohe Kontrolle bieten. Die Atmosphäre ist konzentriert, konfliktfrei und zunehmend angespannt; die gemeinsame Enthüllung liefert den emotionalen Höhepunkt. Besonders passend ist das Spiel für Gruppen, die kooperative Logikaufgaben, eingeschränkte Kommunikation und wiederholtes Lernen aus knappen Fehlschlägen mögen. Weniger passend ist es für Spieler, die starke Themenerzählung, spontane Gespräche während der Ausführung oder individuelle Unabhängigkeit suchen.",
+    "preference_match_signals": [
+      "mag kooperative Logikpuzzles",
+      "mag eingeschränkte Kommunikation",
+      "mag gemeinsame strategische Planung",
+      "mag Deduktion aus fremden Handlungen",
+      "mag hohe Spielerabhängigkeit",
+      "mag spannende gemeinsame Auflösungen",
+      "mag abstrakte Zahlenaufgaben"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Zahlenpuzzles",
+      "möchte jederzeit frei kommunizieren",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte starke thematische Immersion",
+      "mag keine spät sichtbaren Fehler",
+      "möchte keine dominante gemeinsame Planungsphase"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "logic_puzzle",
+      "numbers",
+      "restricted_communication",
+      "silent_coordination",
+      "hidden_cards",
+      "deduction",
+      "shared_planning",
+      "high_interaction",
+      "low_downtime",
+      "variable_constraints",
+      "tense_reveal",
+      "group_dependent"
+    ],
+    "embedding_text": "Take Time ist ein kooperatives Logik- und Zahlenpuzzle mit einer klaren Trennung zwischen offener Planung und stiller Ausführung. Die Gruppe untersucht eine Uhr mit besonderen Bedingungen und entwickelt gemeinsam eine Strategie dafür, wie Zahlenkarten verdeckt auf ihre Abschnitte verteilt werden sollen. Danach darf nicht mehr kommuniziert werden. Jede Person muss aus der Absprache, der eigenen Hand und den Positionen bereits gelegter Karten ableiten, welche Platzierung den gemeinsamen Plan unterstützt. Weil die Werte bis zur Auflösung verborgen bleiben, gibt es kaum unmittelbare Bestätigung; Spannung entsteht aus Vertrauen, Unsicherheit und der Frage, ob alle dieselben Konventionen verstanden haben. Wechselnde Uhren und zufällige Kartenverteilungen erzwingen sowohl langfristige Planung als auch taktische Anpassung. Der Zufall variiert die Aufgabe, während Erfolg überwiegend von Schlussfolgerungen, Risikoverteilung und Kommunikationspräzision abhängt. Die Interaktion ist hoch, aber vollständig kooperativ und konfliktfrei. Fremde Züge bleiben relevant, die Wartezeit ist gering, und die Enthüllung erzeugt Erleichterung, Triumph oder gemeinsames Bedauern. Das Uhrenthema unterstützt die räumliche Struktur, bleibt gegenüber dem abstrakten Zahlenpuzzle jedoch sekundär. Mögliche Reibungspunkte sind dominante Stimmen in der Beratung, lange Optimierungsdiskussionen und Fehlschläge durch ein einziges spät sichtbares Missverständnis. Das Spiel passt besonders zu Gruppen, die eingeschränkte Kommunikation, gemeinsame Deduktion, konzentrierte Atmosphäre und wiederholbares Lernen aus Fehlern mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Zufalls- und Wiederspielbarkeitswerte kann je nach Fortschritt durch die enthaltenen Uhren und nach wiederholtem Spielen derselben Aufgaben variieren.",
+      "Gruppenabhängigkeit, Analyseparalyse und Alpha-Spieler-Risiko hängen stark davon ab, wie gleichberechtigt und ausführlich die Beratungsphase gestaltet wird."
+    ]
+  }
+}

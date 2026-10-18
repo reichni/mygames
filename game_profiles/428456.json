@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Emberleaf: Heldenpaket 2 – Saisonaler Spass",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Dieses kleine Erweiterungspaket ergänzt Emberleaf um weitere Helden, deren individuelle Fähigkeiten die Aktionsplanung und den Aufbau des eigenen Dorfes verändern. Man nutzt weiterhin Karten zugleich als Arbeiter, Ressourcen und Baupläne, erhält durch die neuen Rollen aber zusätzliche Anreize für bestimmte Kombinationen und Vorgehensweisen. Das Erlebnis bleibt ein überwiegend planungsorientierter Aufbauwettlauf mit indirekter Konkurrenz und variableren Ausgangsbedingungen.",
+    "core_hook": "Neue saisonal gestaltete Helden verschieben mit individuellen Fähigkeiten die Prioritäten innerhalb des bekannten Mehrzweckkarten- und Dorfbausystems.",
+    "player_mindset": "Wie nutze ich die Fähigkeit meines Helden, ohne mich auf eine zu enge oder ineffiziente Strategie festzulegen?",
+    "one_paragraph_summary": "Heldenpaket 2 – Saisonaler Spass ist eine modulare Inhaltserweiterung für Emberleaf und kein eigenständiges Spiel. Ihr wesentlicher Beitrag liegt in zusätzlichen Helden, die über asymmetrische Fähigkeiten unterschiedliche strategische Schwerpunkte setzen. Dadurch verändern sich Eröffnungen, Kartenbewertungen und attraktive Kombinationen, während der grundlegende Ablauf aus Aktionswahl, Ressourcenmanagement, Kartenmehrfachnutzung und räumlichem Dorfaufbau erhalten bleibt. Die Erweiterung erhöht vor allem die strategische Vielfalt und den Wiederspielreiz; sie verändert weder den Interaktionsgrad noch das Spielgefühl des Grundspiels grundlegend."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt einen zusätzlichen Helden für Emberleaf und bindet dessen besondere Fähigkeit in die bestehende Planung ein: Karten werden als Arbeiter eingesetzt, für Ressourcen verwendet oder als Gebäude in das eigene Dorf gelegt. Der Held beeinflusst dabei, welche Aktionen, Karten oder räumlichen Entwicklungen besonders lohnend sind.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Zusätzliche Heldenidentitäten",
+        "explanation": "Jeder neue Held gibt der Partie einen eigenen strategischen Akzent und verändert, welche Möglichkeiten man früh priorisiert."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Fähigkeitsgeleitete Planung",
+        "explanation": "Die Heldenfähigkeit soll über mehrere Runden hinweg genutzt werden, ohne dass situativ bessere Optionen ignoriert werden."
+      },
+      {
+        "type": "combo_building",
+        "label": "Neue Synergien",
+        "explanation": "Der Reiz liegt darin, die Heldenfähigkeit mit passenden Karten, Aktionen und der Entwicklung des eigenen Dorfes zu verzahnen."
+      },
+      {
+        "type": "replay_variability",
+        "label": "Mehr Abwechslung im Grundspiel",
+        "explanation": "Zusätzliche Helden erweitern die Zahl sinnvoll unterschiedlicher Ausgangslagen, ohne ein neues Subsystem einzuführen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert primär die strategische Perspektive auf das Grundspiel, nicht dessen Ablauf.",
+      "Die saisonale Gestaltung verleiht den Helden eine verspielte Identität, während ihr spielerischer Wert aus asymmetrischen Fähigkeiten entsteht.",
+      "Neue Fähigkeiten können vertraute Karten und Aktionen anders gewichten, wodurch auch bekannte Partien neue Eröffnungsfragen erhalten.",
+      "Das Paket ist modular und lässt sich als zusätzliche Auswahl in das bestehende Heldensystem integrieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die neuen Helden wirken vor allem auf den eigenen Aufbau. Die Interaktion bleibt die des Grundspiels: Konkurrenz um gemeinsame Möglichkeiten, Rennen um Ziele und die Notwendigkeit, gegnerische Fortschritte zu beobachten.",
+    "tension": "Spannung entsteht aus knappen Aktionen, dem Wettlauf um Wertungschancen und der Frage, ob sich die Investition in die eigene Heldenstrategie rechtzeitig auszahlt.",
+    "confrontation": "Die Konkurrenz ist spürbar, aber meist indirekt. Das Paket fügt dem Grundspiel nach gesichertem Kenntnisstand keinen zentralen Angriffs- oder Take-that-Schwerpunkt hinzu.",
+    "planning_vs_reacting": "Die Helden fördern langfristige Leitlinien, doch Kartenverfügbarkeit, gemeinsame Konkurrenz und wechselnde Chancen verlangen weiterhin taktische Anpassung. Zu starres Spielen auf die Fähigkeit kann ineffizient werden.",
+    "uncertainty_and_luck": "Unsicherheit entsteht hauptsächlich durch Kartenverfügbarkeit und gegnerische Entscheidungen. Zufall beeinflusst die Optionen, bestimmt das Ergebnis aber weniger stark als die effiziente Nutzung der verfügbaren Möglichkeiten.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche dienen eher der Tischatmosphäre als der eigentlichen Entscheidungsfindung.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man den eigenen Aufbau weiterdenken, muss Pläne wegen veränderter gemeinsamer Optionen aber gelegentlich neu bewerten. Grübler können die Wartezeit erhöhen.",
+    "humor": "Die saisonale Präsentation kann charmant oder augenzwinkernd wirken, doch Humor ist kein tragender Mechanismus.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem konzentrierte Spannung, Zufriedenheit über Synergien und gelegentlichen Ärger über verpasste Gelegenheiten; dramatische soziale Ausschläge bleiben selten.",
+    "theme": "Die Heldenfähigkeiten geben den Figuren eine funktionale Identität und unterstützen das Gefühl unterschiedlicher Rollen. Das Thema bleibt jedoch stärker in Aufbau und Fähigkeiten verankert als in einer entstehenden Geschichte.",
+    "player_agency": "Die Mehrfachnutzung der Karten und die Wahl, wie stark man die Heldenfähigkeit verfolgt, lassen viele Entscheidungen bedeutsam erscheinen. Die Erweiterung vergrößert diesen Entscheidungsraum eher, als ihn durch Zufall zu ersetzen.",
+    "mistakes_and_recovery": "Eine schlecht genutzte Heldenfähigkeit oder ineffiziente frühe Ausrichtung kann sich über die Partie fortsetzen. Taktische Umsteuerung ist möglich, doch verlorenes Tempo lässt sich nicht immer vollständig aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Erweiterung belässt Emberleaf im Bereich mittelstarker, überwiegend indirekter Interaktion. Andere Spieler beeinflussen die Verfügbarkeit gemeinsamer Chancen und den Zeitdruck, während die neuen Helden hauptsächlich den eigenen Entscheidungsraum formen. Beobachtung bleibt wichtig, damit man erkennt, welche Ziele umkämpft sind und wann eine geplante Aktion vorgezogen werden muss.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "resource_management",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "timing",
+      "prioritization",
+      "spatial_reasoning"
+    ],
+    "description": "Die neuen Helden ergänzen die bereits verzahnten Entscheidungen des Grundspiels um eine asymmetrische Leitlinie. Man wägt ab, ob eine Karte als Arbeiter, Ressource oder Teil des Dorfes wertvoller ist und ob die Heldenfähigkeit den unmittelbaren Verzicht langfristig rechtfertigt.",
+    "interesting_dilemmas": "Besonders interessant ist der Konflikt zwischen Spezialisierung und Flexibilität: Eine konsequente Nutzung des Helden kann starke Synergien erzeugen, während die aktuelle Auslage oder gegnerische Konkurrenz oft eine allgemein effizientere Alternative anbietet.",
+    "mistake_impact": "high",
+    "mistake_description": "Frühe Fehlbewertungen können Ressourcen, Tempo und räumliche Entwicklung gleichzeitig beeinträchtigen. Wer die Heldenfähigkeit überschätzt oder zu selten nutzt, verschenkt zudem einen Teil der gewählten Asymmetrie.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die Helden selbst schaffen vor allem variable Ausgangsbedingungen. Laufende Unsicherheit kommt aus der Kartenverfügbarkeit, der Nutzung gemeinsamer Möglichkeiten und den Prioritäten der Mitspieler.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Tierische Helden bauen und schützen eine Waldsiedlung; dieses Paket ergänzt saisonal gestaltete Heldenfiguren.",
+    "integration_level": "supported",
+    "description": "Die individuellen Fähigkeiten unterstützen die Vorstellung unterschiedlicher Heldenrollen und passen in den Aufbaukontext von Emberleaf. Die saisonale Ausgestaltung ist vor allem charaktergebende Rahmung; sie erzeugt nach gesichertem Kenntnisstand keine eigenständige saisonale Simulation.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche gemeinsamen Optionen verschwinden, vergleicht den Fortschritt der Dörfer und plant alternative Nutzungen der eigenen Karten. Die Heldenfähigkeiten machen es zusätzlich sinnvoll, die strategische Ausrichtung der anderen einzuschätzen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "pride",
+      "rivalry"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn eine Heldenfähigkeit mehrere Entscheidungen elegant zusammenführt oder eine ungewöhnliche Strategie tragfähig macht. Verpasste Zeitfenster und ineffiziente Kartennutzung erzeugen eher stillen Ärger als offene Konfrontation."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "table_talk"
+    ],
+    "description": "Die saisonalen Figuren können durch ihre Gestaltung für leichte Heiterkeit sorgen. Das eigentliche Spielsystem zielt jedoch auf Optimierung und Planung, nicht auf wiederkehrende komische Situationen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht überwiegend durch Konkurrenz um gemeinsame Chancen und durch Tempo. Die neuen Helden erhöhen eher die strategische Differenzierung als die direkte Aggression.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Das Paket fügt sich in den bestehenden Rhythmus aus Aktionswahl, Kartenabwägung und Dorfentwicklung ein. Da kein umfangreiches Zusatzsystem im Vordergrund steht, bleibt der Ablauf vertraut; zusätzliche Synergien können die Entscheidungszeit jedoch verlängern.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Vorausplanung ist möglich, aber nicht vollständig parallel, weil fremde Aktionen gemeinsame Optionen verändern können. Bei Spielern, die jede Wechselwirkung zwischen Held, Handkarten und Dorf prüfen, entstehen merkliche Denkpausen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der zusätzliche Regelaufwand einzelner Helden ist voraussichtlich begrenzt; die eigentliche Tiefe liegt darin, ihre Fähigkeiten im Mehrzweckkartensystem richtig zu bewerten und nicht mechanisch zu verfolgen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Heldenfähigkeit beeinflusst bereits die ersten Prioritäten und kann eine strategische Richtung nahelegen, ohne einen vollständig festen Pfad vorzugeben.",
+    "midgame": "Synergien zwischen Held, Karten und Dorfstruktur werden sichtbar. Gleichzeitig steigt der Druck, umkämpfte Chancen rechtzeitig zu nutzen und bei Bedarf umzusteuern.",
+    "endgame": "Die aufgebauten Vorteile werden in Wertung und Zielerfüllung überführt. Frühere Effizienzunterschiede treten deutlicher hervor, während verbleibende Aktionen stark auf ihren unmittelbaren Ertrag geprüft werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Der Hauptzweck des Pakets ist zusätzliche Varianz durch neue Helden. Unterschiedliche Fähigkeiten verändern Prioritäten und Kombinationen, während das zugrunde liegende System gleich bleibt. Der Mehrwert ist daher besonders groß für Gruppen, die Emberleaf wiederholt spielen und gezielt neue strategische Ausgangslagen suchen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Zusätzliche Synergieprüfung",
+      "why_it_may_bother_some_players": "Die Heldenfähigkeit erweitert die ohnehin verzahnte Abwägung zwischen mehreren Kartennutzungen und kann bei gründlichen Spielern längere Züge fördern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Wahrgenommene Stärke asymmetrischer Helden",
+      "why_it_may_bother_some_players": "Unterschiedliche Fähigkeiten können je nach Kartenauslage, Erfahrung und Spielweise ungleich stark wirken, selbst wenn ihre tatsächliche Balance kontextabhängig ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Fokus auf den eigenen Helden und das eigene Dorf",
+      "why_it_may_bother_some_players": "Wer von neuen Helden deutlich mehr direkte Interaktion erwartet, erhält vor allem zusätzliche persönliche Optimierungswege.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Überbindung an die Heldenfähigkeit",
+      "why_it_may_bother_some_players": "Eine zu enge Spezialisierung kann Tempo kosten und lässt sich später nur begrenzt korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Begrenzter Umfang einer modularen Inhaltserweiterung",
+      "why_it_may_bother_some_players": "Das Paket erweitert die Auswahl, verändert aber weder den Kernablauf noch die Interaktionsstruktur grundlegend.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Emberleaf häufig spielen und zusätzliche asymmetrische Ausgangslagen suchen",
+      "gerne eine besondere Fähigkeit in einen langfristigen Plan einbauen",
+      "Mehrzweckkarten und verzahnte Effizienzentscheidungen mögen",
+      "strategische Spezialisierung mit taktischer Flexibilität verbinden möchten",
+      "neue Kombinationen bevorzugen, ohne ein umfangreiches Zusatzsystem zu lernen"
+    ],
+    "less_suitable_for_players_who": [
+      "von einer Erweiterung einen grundlegend neuen Spielmodus erwarten",
+      "asymmetrische Fähigkeiten wegen möglicher Balancewahrnehmungen ungern verwenden",
+      "bei Optimierungsspielen möglichst wenige zusätzliche Synergien prüfen möchten",
+      "vor allem direkte Angriffe oder intensive Verhandlungen suchen",
+      "das Grundspiel nur selten spielen und daher wenig Nutzen aus zusätzlicher Heldenauswahl ziehen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "combo_driven",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "asymmetric",
+      "highly_variable",
+      "spatial"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_engine_builder",
+      "efficiency_engine_builder",
+      "tactical_village_building",
+      "multi_use_card_optimization",
+      "spatial_resource_management"
+    ],
+    "primary_experience_family": "Asymmetrische Optimierungs- und Aufbau-Erweiterung",
+    "secondary_experience_families": [
+      "Mehrzweckkarten-Management",
+      "Räumlicher Dorfaufbau",
+      "Taktischer Ressourcenwettlauf"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Heldenpaket 2 – Saisonaler Spass erweitert Emberleaf modular um zusätzliche saisonal gestaltete Helden mit individuellen Fähigkeiten. Diese verändern vor allem die strategische Perspektive: Karten, Aktionen und räumliche Dorfentwicklung werden je nach Held anders bewertet, während das bekannte Mehrzweckkartensystem und der grundlegende Aufbauwettlauf unverändert bleiben. Die Interaktion ist mittelstark und überwiegend indirekt; man konkurriert um gemeinsame Chancen, beobachtet gegnerische Fortschritte und passt den eigenen Plan an, greift andere aber kaum direkt an. Langfristige Spezialisierung und taktische Flexibilität sind gleichermaßen wichtig. Zufall schafft wechselnde Optionen, die Entscheidungen bleiben jedoch stark kontrollierbar. Das Paket passt besonders zu regelmäßigen Emberleaf-Spielern, die mehr Asymmetrie, Kombinationen und Wiederspielreiz wünschen, nicht zu Gruppen, die einen neuen Modus oder deutlich mehr Konfrontation erwarten.",
+    "preference_match_signals": [
+      "mag asymmetrische Spielerfähigkeiten",
+      "mag strategische Planung",
+      "mag taktische Anpassung",
+      "mag Mehrzweckkarten",
+      "mag Combo-Optimierung",
+      "mag räumlichen Aufbau",
+      "sucht zusätzliche Varianz für ein vertrautes Grundspiel"
+    ],
+    "preference_mismatch_signals": [
+      "erwartet einen grundlegend neuen Spielmodus",
+      "mag keine asymmetrischen Fähigkeiten",
+      "möchte sehr kurze Entscheidungsphasen",
+      "sucht direkte Konfrontation",
+      "mag keine Optimierung",
+      "spielt das Grundspiel nur selten"
+    ],
+    "comparison_keywords": [
+      "hero_expansion",
+      "asymmetry",
+      "strategic",
+      "tactical",
+      "multi_use_cards",
+      "combo_building",
+      "village_building",
+      "spatial_optimization",
+      "indirect_competition",
+      "high_agency",
+      "replay_variability"
+    ],
+    "embedding_text": "Emberleaf: Heldenpaket 2 – Saisonaler Spass ist eine modulare Erweiterung, die zusätzliche saisonal gestaltete Helden mit individuellen Fähigkeiten in das Grundspiel einführt. Der Kern bleibt die verzahnte Nutzung von Karten als Arbeiter, Ressourcen oder Bauoptionen sowie der räumliche Aufbau des eigenen Dorfes. Die neuen Helden geben dieser Entscheidungsstruktur unterschiedliche strategische Schwerpunkte: Bestimmte Aktionen, Kombinationen oder Entwicklungswege werden attraktiver, ohne dass man die wechselnde Kartenlage und die Konkurrenz um gemeinsame Möglichkeiten ignorieren darf. Das Spielgefühl bleibt konzentriert, methodisch und optimierungsorientiert. Langfristige Planung ist wichtig, doch taktische Anpassung verhindert, dass die Heldenfähigkeit als starres Drehbuch funktioniert. Interaktion entsteht überwiegend indirekt durch Ressourcen- und Zielkonkurrenz, Rennen und die Beobachtung gegnerischer Fortschritte; direkte Angriffe, Verhandlungen und Take-that stehen nicht im Mittelpunkt. Zufall sorgt über Kartenverfügbarkeit und variable Ausgangslagen für Abwechslung, während die Entscheidungen ein hohes Kontrollgefühl vermitteln. Typische Emotionen sind Zufriedenheit über gelungene Synergien, Druck durch knappe Zeitfenster und Bedauern über ineffiziente Kartennutzung. Die saisonale Thematik verleiht den Helden Charakter, erzeugt aber kaum eigenständige Geschichten oder systemischen Humor. Mögliche Reibungspunkte sind zusätzliche Grübelzeit, wahrgenommene Balanceunterschiede zwischen asymmetrischen Fähigkeiten und der begrenzte Umfang eines Pakets, das vor allem Auswahl und Wiederspielreiz erhöht. Es passt zu regelmäßigen Emberleaf-Spielern, die neue strategische Ausgangslagen und Combo-Potenzial suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die exakten Fähigkeiten und Namen der in diesem Paket enthaltenen Helden konnten nicht zuverlässig verifiziert werden und werden daher nicht einzeln beschrieben.",
+      "Die Bewertung von Interaktion, Dramaturgie und Spielfluss leitet sich überwiegend aus dem Grundspiel ab, da das Paket dessen Kernstruktur offenbar nicht grundlegend verändert.",
+      "Mögliche editions- oder lokalisierungsspezifische Unterschiede sind nicht bekannt."
+    ]
+  }
+}

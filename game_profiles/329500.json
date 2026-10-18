@@ -1,0 +1,374 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Das Unbewusste",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man führt eine Praxis im Wien der frühen Psychoanalyse, sammelt Einsichten, entwickelt therapeutische Methoden und behandelt Klienten, indem man ihre verborgenen Traumschichten deutet. Ein verzahntes Worker-Placement- und Engine-Building-System zwingt dazu, Aktionsstärke, Ressourcenketten und den richtigen Zeitpunkt für Therapiesitzungen aufeinander abzustimmen. Das Spiel fühlt sich planungsintensiv, belohnend und thematisch ungewöhnlich an, bleibt in seiner Interaktion aber überwiegend indirekt.",
+    "core_hook": "Die eingesetzten Ideenfiguren bestimmen nicht nur verfügbare Aktionen, sondern bewegen beim Zurückholen auch das eigene Tintenfass über ein persönliches Tableau und lösen dadurch eine zweite, eng verzahnte Aktionsökonomie aus.",
+    "player_mindset": "Wie takte ich meine Ideen, Tintenfassbewegungen, Einsichten und Therapiesitzungen so, dass mehrere Systeme ineinandergreifen, ohne dass mir andere wichtige Plätze, Klienten oder Ziele wegnehmen?",
+    "one_paragraph_summary": "Das Unbewusste ist ein anspruchsvolles Eurogame über die frühe Psychoanalyse, in dem man eine persönliche Praxis entwickelt, Klienten übernimmt und ihre manifeste Trauer über mehrere Therapiesitzungen bis zu verborgenen Schichten bearbeitet. Der Kern liegt in der Verzahnung eines gemeinsamen Aktionsplans mit einem persönlichen Tableau: Ideen werden auf Aktionsfeldern platziert, verstärken diese und bewegen beim Zurückholen das Tintenfass, das weitere Effekte auslöst. Dadurch entstehen lange Planungsketten, bei denen Einsichten, Kaffee, Methoden, Publikationen, Ziele und Klientenbehandlung zeitlich koordiniert werden müssen. Konkurrenz besteht vor allem um Aktionsstärke, Karten, Klienten und Mehrheiten; direkte Angriffe fehlen. Das Thema ist mechanisch gut gestützt, doch die Partie bleibt stärker Optimierungs-Euro als psychologisches Rollenspiel."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt Ideen auf einen gemeinsamen Aktionsplan, nutzt dort zunehmend stärkere Aktionen, zieht die Figuren später zurück und bewegt dabei ein Tintenfass über das eigene Tableau. So gewinnt und wandelt man Einsichten, verbessert Methoden, veröffentlicht Arbeiten, erfüllt Ziele, übernimmt Klienten und führt Therapiesitzungen durch. Bei der Behandlung werden Trauerschichten schrittweise entfernt, wobei Traumkarten und die verfügbaren Einsichtsarten bestimmen, welche Ressourcenketten vorbereitet werden müssen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Verzahnte Aktionsökonomie",
+        "explanation": "Fast jede Entscheidung berührt mehrere Teilsysteme. Gute Züge entstehen, wenn Platzierung, Aktionsstärke, Tintenfassbewegung, Ressourcenwandlung und spätere Therapie in einer gemeinsamen Sequenz aufgehen."
+      },
+      {
+        "type": "engine_building",
+        "label": "Wachsende therapeutische Praxis",
+        "explanation": "Methoden, Tableauverbesserungen und freigeschaltete Effekte machen spätere Aktionen flexibler und ertragreicher. Der Aufbau dient nicht nur Punkten, sondern verändert konkret, welche Behandlungsketten möglich werden."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Mehrstufige Vorbereitung",
+        "explanation": "Klienten und Ziele verlangen vorausschauende Beschaffung bestimmter Einsichten und eine sinnvolle Reihenfolge von Sitzungen. Kurzfristige Effizienz muss mit langfristigen Therapie- und Wertungsplänen verbunden werden."
+      },
+      {
+        "type": "timing",
+        "label": "Platzieren und Zurückholen im richtigen Moment",
+        "explanation": "Das Zurückholen der Ideen ist selbst ein produktiver Zug und steuert das Tintenfass. Der richtige Zeitpunkt entscheidet darüber, ob vorbereitete Effekte zusammenfallen oder eine Kette ins Leere läuft."
+      },
+      {
+        "type": "resource_management",
+        "label": "Einsichten als flexible, aber knappe Währung",
+        "explanation": "Verschiedene Einsichtsarten werden für Therapie, Verbesserungen und andere Aktionen benötigt. Ihre Gewinnung und Umwandlung bildet ein zentrales logistisches Puzzle."
+      }
+    ],
+    "distinctive_traits": [
+      "Der gemeinsame Aktionsplan wird durch bereits platzierte Ideen stärker, sodass fremde Figuren eine Aktion attraktiver machen können, ohne sie vollständig zu blockieren.",
+      "Das Zurückholen der Arbeiter ist kein Verwaltungsakt, sondern bewegt das Tintenfass und bildet eine zweite Aktionsschicht mit eigener räumlicher Planung.",
+      "Klientenbehandlung ist ein mehrstufiger Prozess: sichtbare Trauer wird entfernt, verborgene Schichten werden aufgedeckt und Traumkarten beeinflussen die benötigten Einsichten.",
+      "Die historische Psychoanalyse wird durch Klienten, Träume, Methoden und Publikationen mechanisch gestützt, obwohl das Spielgeschehen weiterhin stark abstrakt und ressourcenorientiert bleibt.",
+      "Mehrere Wertungs- und Entwicklungsachsen bieten strategische Richtungen, verlangen aber eine sorgfältige Abstimmung statt isolierter Spezialisierung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 9,
+    "tactical_adaptation": 6,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 6,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere beeinflussen die Stärke und Verfügbarkeit gemeinsamer Aktionen, konkurrieren um Klienten, Karten, Ziele und Mehrheiten und können günstige Zeitfenster verändern. Die eigene Praxis bleibt jedoch weitgehend unangreifbar.",
+    "tension": "Druck entsteht aus knappen Aktionsfenstern, dem Wettlauf um offene Angebote und der Frage, ob vorbereitete Ressourcenketten rechtzeitig in Therapien und Wertung umgesetzt werden können.",
+    "confrontation": "Konkurrenz ist spürbar, aber selten persönlich oder destruktiv. Man nimmt einander Optionen weg oder verändert Aktionswerte, greift jedoch keine aufgebauten Engines direkt an.",
+    "planning_vs_reacting": "Langfristige Planung dominiert: Klienten, Ziele und Tableauentwicklung verlangen mehrere vorbereitende Schritte. Offene Auslagen, gegnerische Platzierungen und wechselnde Aktionsstärken erzwingen dennoch regelmäßige taktische Anpassungen.",
+    "uncertainty_and_luck": "Unsicherheit kommt vor allem aus offenen Kartenauslagen, variabler Vorbereitung und den Entscheidungen der Mitspieler. Zufall verändert verfügbare Wege, entscheidet aber selten ohne vorherige Spielerentscheidungen über Erfolg oder Misserfolg.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche drehen sich typischerweise um Beobachtungen, Regelfragen oder die thematische Deutung, nicht um Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Vieles lässt sich während fremder Züge vorausplanen, doch gegnerische Aktionen können relevante Angebote und Aktionsstärken verändern. Komplexe Ketten und zahlreiche Effekte können Züge verlängern, sodass die Wartezeit bei gründlichen Spielern merklich wird.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik. Gelegentliche amüsante Deutungen von Träumen oder historischen Figuren entstehen eher aus der Gruppe als aus dem System.",
+    "emotional_intensity": "Die vorherrschenden Gefühle sind konzentrierte Anspannung, Befriedigung über gelungene Ketten und gelegentlicher Frust über verpasste Zeitfenster. Dramatische Konfrontationen oder starke Zufallsschwünge sind selten.",
+    "theme": "Therapie, Trauer, Träume, Methoden und Publikationen sind nachvollziehbar in die Abläufe eingebunden. Viele konkrete Entscheidungen werden dennoch als Ressourcenoptimierung erlebt, sodass die thematische Rolle nicht durchgehend im Vordergrund steht.",
+    "player_agency": "Die Vielzahl an Wegen, Umwandlungen und Timingentscheidungen vermittelt hohe Kontrolle. Marktwechsel und Konkurrenz begrenzen die Planbarkeit, lassen aber meist mehrere produktive Alternativen offen.",
+    "mistakes_and_recovery": "Schlecht abgestimmte Ressourcen, ineffiziente Tintenfasswege oder zu spät begonnene Therapien kosten mehrere Züge. Eine gewisse Umsteuerung ist möglich, doch verlorenes Tempo und ungenutzte Synergien lassen sich nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "indirect_competition",
+      "racing",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf den gemeinsamen Aktionsplan und offene Angebote. Ideen können Aktionsbereiche verstärken und zugleich Positionen oder Boni beanspruchen; Klienten, Karten und Ziele sind umkämpft. Dadurch muss man die Pläne der anderen beobachten, obwohl der Großteil der eigentlichen Optimierung auf dem persönlichen Tableau stattfindet.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "resource_management",
+      "engine_building",
+      "timing",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "tactical_adaptation"
+    ],
+    "description": "Man entscheidet fortlaufend, welche Aktionsgruppe genutzt, wie stark sie aktiviert, wann Ideen zurückgenommen und wohin das Tintenfass bewegt werden soll. Parallel müssen Einsichten erzeugt und umgewandelt, Methoden verbessert, Klienten ausgewählt und Therapiesitzungen in eine effiziente Reihenfolge gebracht werden.",
+    "interesting_dilemmas": "Eine attraktive Aktion kann jetzt schwach sein, später durch weitere Ideen stärker werden oder vorher von anderen genutzt werden. Das Zurückholen eröffnet Tintenfasseffekte, gibt aber Positionen auf dem Aktionsplan frei. Ressourcen können in den Ausbau der Praxis fließen oder unmittelbar zur Behandlung dienen; frühe Investitionen versprechen Effizienz, verzögern jedoch Punkte und Klientenfortschritt.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler sind selten sofort vernichtend, können aber ganze Ketten entwerten. Wer eine benötigte Einsichtsart, einen Tintenfassschritt oder das Therapietiming übersieht, verliert häufig mehr als nur eine einzelne Aktion.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die eigene Engine ist grundsätzlich berechenbar, aber offene Klienten, Traumkarten, Ziele und andere Angebote verändern sich. Mitspieler beeinflussen zudem Aktionsstärken und nehmen begehrte Optionen. Die Unsicherheit verlangt Anpassung, ohne die strategische Planung zu verdrängen.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Psychoanalyse im Wien des frühen 20. Jahrhunderts: Aufbau einer Praxis, Entwicklung therapeutischer Methoden, Traumdeutung, Publikation und Behandlung von Klienten mit verschiedenen Trauerschichten.",
+    "integration_level": "supported",
+    "description": "Die Behandlung von Klienten als schrittweises Freilegen und Bearbeiten verborgener Schichten vermittelt den psychoanalytischen Gegenstand nachvollziehbar. Methoden, Einsichten, Träume und wissenschaftliche Arbeit greifen thematisch ineinander. Gleichzeitig bleiben Einsichten und viele Effekte stark abstrahierte Ressourcen, weshalb die Partie eher eine thematisch gestützte Optimierung als eine Simulation konkreter Gesprächstherapie ist.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "methodical",
+      "competitive",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Aktionsbereiche stärker werden, welche offenen Karten oder Klienten verschwinden könnten und ob sich die eigene geplante Kette noch ausführen lässt. Gleichzeitig kann man Ressourcenbedarf und Tintenfassroute vorausberechnen; bei langen gegnerischen Optimierungen bleibt dennoch passive Wartezeit.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "curiosity",
+      "pride"
+    ],
+    "description": "Das Spiel belohnt das Gefühl, eine komplizierte Folge aus Platzierung, Rückruf, Tintenfassbewegung und Therapie sauber vorbereitet zu haben. Spannung entsteht weniger aus dramatischen Wendungen als aus knappen Zeitfenstern und der Gefahr, dass ein fehlendes Glied die geplante Kette schwächt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "theme"
+    ],
+    "description": "Humor ist kein tragendes Element. Er kann entstehen, wenn die Gruppe Traumdarstellungen oder die Behandlung fiktiver Klienten kommentiert, wird aber kaum durch Regeln oder Ergebnisse erzwungen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich als Konkurrenz um Aktionspositionen, offene Angebote und Mehrheiten. Man kann anderen günstige Optionen vor der Nase wegnehmen oder ihre Planung indirekt erschweren, zerstört aber weder deren Praxis noch bereits erreichte Fortschritte.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen dem Aufbau von Ressourcen und Methoden sowie deren Umsetzung in Therapien und Wertung. Einzelne Züge können sehr befriedigende Ketten auslösen, verlangen aber häufig eine genaue Prüfung von Voraussetzungen, Boni und Folgewirkungen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Kurze Platzierungszüge können flüssig verlaufen, komplexe Rückruf- oder Therapiezüge dagegen mehrere Effekte verbinden. Vorausplanung reduziert die gefühlte Wartezeit, wird jedoch erschwert, wenn offene Angebote oder Aktionsstärken kurz vor dem eigenen Zug wechseln.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundschleife aus Ideen einsetzen und zurückholen ist klar, doch gutes Spiel verlangt das Verständnis zahlreicher Wechselwirkungen, Timingfenster und Wertungswege. Beherrschung entsteht vor allem durch bessere Sequenzierung und Priorisierung, nicht durch das bloße Erinnern einzelner Regeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden strategische Richtungen gewählt, erste Methoden und Ressourcen aufgebaut und geeignete Klienten oder Ziele identifiziert. Die Praxis ist noch eingeschränkt, weshalb Investitionen und frühes Tempo gegeneinander abgewogen werden.",
+    "midgame": "Die Systeme greifen zunehmend ineinander. Aktionsstärken, Tintenfasswege und verbesserte Methoden ermöglichen größere Ketten, während die Konkurrenz um Klienten, Karten und Mehrheiten deutlicher wird.",
+    "endgame": "Zum Schluss versucht man, begonnene Therapien abzuschließen, Ziele zu erfüllen und aufgebaute Wertungsachsen auszuschöpfen. Der Druck steigt, weil nicht mehr jede vorbereitete Kette vollständig umgesetzt werden kann.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Variable Klienten, Traumkarten, Ziele, Methoden und andere Auslagen verändern Prioritäten und Ressourcenbedarf. Das Grundgerüst bleibt stabil, bietet aber mehrere Entwicklungs- und Wertungsrichtungen. Unterschiedliche Mitspieler verändern vor allem den Druck auf Aktionsbereiche und Angebote, weniger den grundsätzlichen Charakter der Partie."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele miteinander verknüpfte Optionen und Folgewirkungen",
+      "why_it_may_bother_some_players": "Wer jeden Tintenfassschritt, Bonus und späteren Therapiebedarf vollständig durchrechnen möchte, kann Züge deutlich verlängern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Optimierungs- und Kettenzüge",
+      "why_it_may_bother_some_players": "Komplexe Züge anderer lassen sich nicht immer vollständig parallel planen, weil sie gemeinsame Angebote und Aktionsstärken verändern können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlerhafte Sequenzierung kostet mehrere Schritte",
+      "why_it_may_bother_some_players": "Ein übersehener Ressourcenbedarf oder ein ungünstiger Rückruf kann eine vorbereitete Therapie verzögern und langfristig Tempo kosten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Viele Ressourcen, Verbesserungen und ausgelöste Effekte",
+      "why_it_may_bother_some_players": "Das Verwalten verschiedener Einsichten, Klientenschichten und Tableaueffekte kann die thematische Vorstellung zeitweise hinter administrativer Optimierung verschwinden lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Großer Anteil persönlicher Engine-Optimierung",
+      "why_it_may_bother_some_players": "Trotz Konkurrenz auf dem gemeinsamen Plan kann niemand die persönliche Praxis direkt verändern; Spieler mit Wunsch nach ständiger Konfrontation könnten die Interaktion als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktion psychologischer Prozesse",
+      "why_it_may_bother_some_players": "Wer eine erzählerische oder realistische Therapiesimulation erwartet, kann die Behandlung als stark abstrahierten Ressourcentausch erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Frühe Effizienzvorteile wirken lange nach",
+      "why_it_may_bother_some_players": "Eine besser aufgebaute Praxis erzeugt über viele Runden Vorteile, während verlorenes Tempo nur begrenzt durch Aufholmechanismen ausgeglichen wird.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrere Aktions- und Ressourcenketten langfristig aufeinander abstimmen",
+      "Freude an anspruchsvollem Engine Building und effizienter Sequenzierung haben",
+      "indirekte Konkurrenz um Aktionsstärke, Karten und Ziele mögen",
+      "ein ungewöhnliches Thema schätzen, auch wenn es als komplexes Eurogame abstrahiert wird",
+      "gerne zwischen Ausbau der eigenen Möglichkeiten und unmittelbarer Zielerfüllung abwägen",
+      "taktische Anpassung innerhalb eines grundsätzlich strategischen Plans mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Züge ohne umfangreiche Vorausberechnung bevorzugen",
+      "während fremder Züge möglichst wenig warten möchten",
+      "direkte Konflikte, Verhandlungen oder starke soziale Dynamik als Kern erwarten",
+      "bei komplexen Spielen großzügige Aufholmöglichkeiten wünschen",
+      "eine erzählerische oder realistische Darstellung von Psychotherapie suchen",
+      "viele Ressourcenarten und ineinandergreifende Bonuseffekte als administrativ empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "engine_builder",
+      "methodical",
+      "puzzle_like",
+      "high_agency",
+      "thematic",
+      "indirect_interaction",
+      "analysis_paralysis_prone",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "heavy_efficiency_engine_builder",
+      "indirect_interaction_euro",
+      "worker_placement_optimization",
+      "resource_conversion_puzzle",
+      "tableau_driven_action_chaining"
+    ],
+    "primary_experience_family": "Verzahntes strategisches Eurogame mit Worker Placement und Engine Building",
+    "secondary_experience_families": [
+      "Ressourcenumwandlungs- und Sequenzierungspuzzle",
+      "Indirekter Wettbewerb um gemeinsame Aktionsräume",
+      "Thematisch gestütztes Tableau Building"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Das Unbewusste ist ein planungsintensives Eurogame über den Aufbau einer psychoanalytischen Praxis. Spieler setzen Ideen auf einen gemeinsamen Aktionsplan, dessen Felder durch weitere Figuren stärker werden, und holen sie später zurück, um ein Tintenfass über das persönliche Tableau zu bewegen und zusätzliche Effekte auszulösen. Einsichten, Methoden und Verbesserungen werden vorbereitet, um Klienten über mehrere Sitzungen zu behandeln und verborgene Trauerschichten aufzudecken. Der Reiz liegt in der präzisen Verzahnung langer Aktions- und Ressourcenketten. Interaktion entsteht indirekt durch Konkurrenz um Aktionsstärke, Klienten, Karten, Ziele und Mehrheiten; direkte Angriffe fehlen. Zufall sorgt vor allem über variable Auslagen für Anpassungsdruck, während Entscheidungen den Verlauf stark bestimmen. Das Spiel passt zu Menschen, die komplexe Optimierung, Engine Building und langfristige Sequenzierung mögen, kann aber durch Analyseparalyse, Verwaltungsaufwand und begrenzte Aufholmöglichkeiten fordern.",
+    "preference_match_signals": [
+      "mag komplexe Ressourcenoptimierung",
+      "mag langfristige Planung",
+      "mag Engine Building",
+      "mag Aktionsketten und Timingpuzzle",
+      "mag indirekte Spielerinteraktion",
+      "mag hohe Entscheidungskontrolle",
+      "mag thematisch ungewöhnliche Eurogames"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr kurze und intuitive Züge",
+      "möchte wenig Downtime",
+      "mag keine Analyseparalyse",
+      "sucht direkte Konfrontation oder Verhandlung",
+      "mag keine langfristig wirksamen Fehler",
+      "möchte starke Aufholmechanismen",
+      "sucht erzählerische statt abstrakte Therapie"
+    ],
+    "comparison_keywords": [
+      "worker_placement",
+      "engine_building",
+      "action_chaining",
+      "resource_conversion",
+      "long_term_planning",
+      "indirect_interaction",
+      "shared_action_board",
+      "tableau_development",
+      "high_agency",
+      "analysis_paralysis",
+      "psychoanalysis_theme",
+      "client_treatment",
+      "variable_market"
+    ],
+    "embedding_text": "Das Unbewusste ist ein komplexes, strategisches Eurogame über eine psychoanalytische Praxis im Wien des frühen 20. Jahrhunderts. Spieler platzieren Ideen auf einem gemeinsamen Aktionsplan, nutzen dadurch stärker werdende Aktionsbereiche und holen die Figuren später zurück. Dieser Rückruf bewegt ein Tintenfass über das persönliche Tableau und löst eine zweite Ebene von Effekten aus. Der Kern ist die präzise Sequenzierung beider Systeme: Einsichten gewinnen und umwandeln, Methoden verbessern, Publikationen und Ziele verfolgen, Klienten übernehmen und ihre Trauerschichten in mehreren Therapiesitzungen bearbeiten. Langfristige Planung dominiert, weil Behandlungen bestimmte Ressourcenketten und mehrere vorbereitende Schritte verlangen. Offene Auslagen, gegnerische Platzierungen und umkämpfte Klienten erzwingen taktische Anpassung. Die Interaktion ist mittelstark und überwiegend indirekt; Konkurrenz entsteht um Aktionsstärke, Positionen, Karten, Ziele und Mehrheiten, während persönliche Engines nicht angegriffen werden. Zufall beeinflusst hauptsächlich die verfügbaren Angebote und schafft Variabilität, die Entscheidungskontrolle bleibt hoch. Das Spielgefühl ist analytisch, methodisch und puzzleartig, mit Befriedigung durch gelungene Aktionsketten und Druck durch knappe Zeitfenster. Das Thema wird durch Träume, Einsichten, Methoden und schrittweise Therapie nachvollziehbar gestützt, bleibt aber deutlich abstrahiert. Reibungspunkte sind Analyseparalyse, längere Züge, Verwaltungsaufwand, langfristig wirksame Sequenzierungsfehler und begrenzte Aufholmöglichkeiten. Besonders passend ist es für Spieler, die Engine Building, Ressourcenoptimierung und anspruchsvolle langfristige Planung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen stark von der Vertrautheit und Grübelneigung der Gruppe ab.",
+      "Die thematische Integration wird unterschiedlich erlebt: Manche Spieler empfinden die Klientenbehandlung als anschaulich, andere vor allem als abstrakte Ressourcenoptimierung.",
+      "Interaktionsdruck und Kingmaking-Potenzial können je nach Besetzung und Aufmerksamkeit für Mehrheiten variieren."
+    ]
+  }
+}

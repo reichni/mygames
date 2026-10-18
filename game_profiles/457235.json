@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Chat GPT: Schlag die KI – Krass kombiniert",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein wissens- und assoziationsorientiertes Quizspiel, in dem Hinweise kombiniert werden, um gesuchte Begriffe oder Zusammenhänge zu erkennen und dabei gegen vorgegebene ChatGPT-Antworten anzutreten. Der Reiz liegt weniger in langfristiger Strategie als im schnellen Verknüpfen von Informationen und im gemeinsamen Staunen über richtige, falsche oder überraschende Lösungen. Das Spielgefühl ist locker, kommunikativ und stark von den verwendeten Aufgaben sowie vom Wissensstand der Gruppe abhängig.",
+    "core_hook": "Die Gruppe misst ihre menschliche Kombinationsgabe an vorab erzeugten KI-Antworten, deren Fehler ebenso unterhaltsam sein können wie ihre Treffer.",
+    "player_mindset": "Welche gemeinsame Lösung ergibt sich aus den Hinweisen, und kann ich sie schneller oder zuverlässiger erkennen als die vorgegebene KI?",
+    "one_paragraph_summary": "Im Mittelpunkt stehen kurze Denkaufgaben, bei denen Hinweise gedanklich verbunden und passende Begriffe oder Zusammenhänge gefunden werden. Die KI ist dabei kein dynamischer Gegenspieler, sondern ein thematischer Vergleichsmaßstab mit vorbereiteten Antworten. Dadurch entsteht ein zugängliches Quiz- und Rätselerlebnis mit Gesprächsanlässen, spontanen Einfällen und gelegentlicher Schadenfreude über Fehlantworten. Planung, Ressourcenverwaltung und langfristiger Aufbau spielen kaum eine Rolle; entscheidend sind Allgemeinwissen, Assoziationsfähigkeit und schnelles Schlussfolgern. Wie lebendig die Partie wirkt, hängt deutlich davon ab, ob die Gruppe ihre Gedankengänge und Reaktionen miteinander teilt."
+  },
+  "core_experience": {
+    "what_you_do": "Man betrachtet mehrere Hinweise, sucht nach einem verbindenden Begriff oder Zusammenhang, nennt beziehungsweise notiert eine Lösung und vergleicht das menschliche Ergebnis mit der vorbereiteten Antwort von ChatGPT. Punkte oder Fortschritt entstehen vor allem durch korrektes Kombinieren, nicht durch den Aufbau einer längerfristigen Position.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Hinweise zu einer Lösung verbinden",
+        "explanation": "Der Kernreiz besteht darin, zunächst getrennt wirkende Informationen auf einen gemeinsamen Begriff oder Zusammenhang zurückzuführen."
+      },
+      {
+        "type": "information_management",
+        "label": "Relevante Bedeutung erkennen",
+        "explanation": "Mehrdeutige Hinweise müssen gewichtet und so interpretiert werden, dass sie gemeinsam eine plausible Lösung ergeben."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Mensch gegen KI als Gesprächsanlass",
+        "explanation": "Der Vergleich mit den vorgegebenen KI-Antworten erzeugt Reaktionen, Diskussionen und häufig humorvolle Momente, besonders wenn die KI auffällig danebenliegt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die KI fungiert als vorbereiteter Benchmark und nicht als live reagierender digitaler Gegner.",
+      "Der thematische Wettbewerb Mensch gegen Maschine rahmt ein ansonsten klassisches Kombinations- und Quizprinzip.",
+      "Unterhaltung entsteht nicht nur aus richtigen Lösungen, sondern auch aus der Bewertung überraschender oder offensichtlich unpassender KI-Antworten.",
+      "Der Erfolg hängt stärker von Wissen, Sprachverständnis und Assoziationen ab als von strategischer Planung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 4,
+    "confrontation": 2,
+    "planning": 1,
+    "tactical_adaptation": 3,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 6,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 6,
+    "replay_variability": 4,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Aufgaben selbst können weitgehend individuell gelöst werden; Interaktion entsteht vor allem durch den Leistungsvergleich, spontane Kommentare und Diskussionen über Hinweise und KI-Antworten. Ohne lebhafte Tischgespräche bleibt die mechanische Wechselwirkung begrenzt.",
+    "tension": "Spannung entsteht aus dem Moment vor der Auflösung und aus der Frage, ob Mensch oder KI den Zusammenhang besser erkannt hat. Sie bleibt meist leicht und episodisch, da einzelne Aufgaben nur geringe langfristige Folgen haben.",
+    "confrontation": "Der Wettbewerb ist überwiegend indirekt und quiztypisch. Es gibt kaum Möglichkeiten, andere gezielt zu behindern oder ihnen etwas wegzunehmen.",
+    "planning_vs_reacting": "Langfristige Planung ist praktisch bedeutungslos. Man reagiert jeweils auf eine neue Hinweiskombination und passt die eigene Deutung an, wenn einzelne Hinweise zunächst nicht zusammenpassen.",
+    "uncertainty_and_luck": "Unsicherheit entsteht durch mehrdeutige Hinweise, Wissenslücken und die unbekannte Auflösung. Zufall beeinflusst vor allem, ob eine Aufgabe den eigenen Wissensgebieten entgegenkommt; die eigentliche Lösung beruht überwiegend auf Denken und Wissen.",
+    "communication": "Kommentare, alternative Deutungen und Reaktionen auf die KI tragen wesentlich zur Unterhaltung bei. Je nach konkretem Antwortformat kann das eigentliche Lösen still oder parallel erfolgen, während die Auflösung Gespräch erzeugt.",
+    "downtime_and_parallel_play": "Da alle dieselben Hinweise gleichzeitig verarbeiten können, bleibt die Wartezeit meist gering. Kurze Verzögerungen entstehen, wenn einzelne Personen lange nachdenken oder Lösungen ausführlich diskutiert werden.",
+    "humor": "Komik entsteht vor allem durch absurde Fehlassoziationen, überraschende Antworten und Schadenfreude über Fehler der KI oder der Mitspielenden. Wie stark dies trägt, hängt deutlich von der Gesprächsfreude der Gruppe ab.",
+    "emotional_intensity": "Typisch sind kurze Momente von Aha-Erlebnis, Überraschung, Stolz oder Frustration. Die Emotionen sind eher häufige kleine Ausschläge als eine über die gesamte Partie aufgebaute Dramaturgie.",
+    "theme": "Der Mensch-gegen-KI-Rahmen ist direkt mit dem Antwortvergleich verbunden und damit mehr als reine Dekoration. Da die KI jedoch nicht live denkt oder auf die Gruppe reagiert, bleibt das Rollen- und Technikgefühl begrenzt.",
+    "player_agency": "Die eigenen Antworten beruhen klar auf Wissen und Schlussfolgerungen. Gleichzeitig können unbekannte Begriffe oder schwer nachvollziehbare Hinweise einzelne Aufgaben nahezu unlösbar machen.",
+    "mistakes_and_recovery": "Fehler kosten gewöhnlich nur den Ertrag einer einzelnen Aufgabe. Neue Aufgaben schaffen rasch neue Chancen, sodass Rückstände selten durch einen einzelnen Fehlgriff dauerhaft festgeschrieben werden."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "information_exchange"
+    ],
+    "description": "Die Beteiligten bearbeiten dieselben Denkimpulse und vergleichen ihre Ergebnisse miteinander sowie mit der KI. Direkte Eingriffe in fremde Entscheidungen fehlen weitgehend; die soziale Qualität entsteht durch Tempo, Reaktionen, Erklärungen und Diskussionen über plausible Lösungen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "creative_thinking",
+      "prioritization"
+    ],
+    "description": "Der Entscheidungsraum ist lokal und auf jede Aufgabe begrenzt: Hinweise werden interpretiert, mögliche Verbindungen gebildet und konkurrierende Lösungen gegeneinander abgewogen. Es gibt kaum strategische Entscheidungen, die spätere Runden vorbereiten.",
+    "interesting_dilemmas": "Das zentrale Dilemma besteht darin, ob man einer naheliegenden ersten Assoziation vertraut oder weiter nach einer Lösung sucht, die wirklich alle Hinweise erklärt. Mehrdeutige Begriffe belohnen den Wechsel zwischen breitem Assoziieren und gezieltem Ausschließen.",
+    "mistake_impact": "low",
+    "mistake_description": "Eine falsche Antwort betrifft normalerweise nur die aktuelle Aufgabe. Wissenslücken können wiederholt Punkte kosten, erzeugen aber keine beschädigte Position oder langfristige Handlungsnachteile.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "variable_setup"
+    ],
+    "description": "Die gesuchte Lösung und die vorbereitete KI-Antwort bleiben bis zur Auflösung unbekannt. Unterschiedliche Aufgaben bringen wechselnde Wissensgebiete und Grade der Mehrdeutigkeit ein; Unsicherheit entsteht daher stärker aus Sprache und Wissen als aus Zufallsereignissen.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Menschen treten in Kombinations- und Wissensaufgaben gegen die Antworten von ChatGPT an.",
+    "integration_level": "supported",
+    "description": "Der Vergleich menschlicher Lösungen mit KI-Antworten ist unmittelbar Teil der Auflösung und prägt die Wahrnehmung der Aufgaben. Weil die Antworten jedoch vorproduziert sind und keine echte Interaktion mit einem Sprachmodell stattfindet, simuliert das Spiel eher einen KI-Wettstreit, als ihn dynamisch abzubilden.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "focused",
+      "playful",
+      "puzzle_like",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Die Beteiligten denken häufig gleichzeitig über dieselben Hinweise nach, beobachten Reaktionen und kommentieren nach der Auflösung alternative Gedankengänge oder Fehler der KI. Formale Nichtbeteiligung ist gering, solange Lösungen nicht nacheinander langwierig abgefragt werden.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "surprise",
+      "satisfaction"
+    ],
+    "secondary": [
+      "laughter",
+      "frustration",
+      "pride",
+      "schadenfreude",
+      "anticipation"
+    ],
+    "description": "Das Spiel erzeugt vor allem kurze Aha-Momente: Eine zunächst rätselhafte Kombination wird plötzlich verständlich, oder eine vermeintlich sichere Antwort erweist sich als falsch. KI-Fehler können Schadenfreude auslösen, während schwer nachvollziehbare Lösungen eher leichte Frustration hervorrufen."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "unexpected_outcomes",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht überwiegend aus falschen Assoziationen und dem Kontrast zwischen dem Anspruch der KI und ihren gelegentlich unpassenden Antworten. Das Material liefert Anlässe, doch die Gruppe muss diese durch Kommentare und Reaktionen ausspielen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt beschränkt sich auf den Vergleich richtiger Antworten und gegebenenfalls auf Schnelligkeit. Andere können weder angegriffen noch systematisch blockiert werden; der prominenteste Gegner ist die statisch vorgegebene KI-Leistung.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, weitgehend eigenständigen Aufgabenzyklen aus Hinweisen, Denkphase, Antwort und Auflösung. Dieser Rhythmus ist zugänglich und zügig, kann aber bei ähnlichen Aufgaben repetitiv wirken.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Gleichzeitiges Nachdenken hält die meisten Beteiligten aktiv. Wartezeit entsteht hauptsächlich, wenn Antworten einzeln präsentiert, lange erklärt oder von besonders grübelnden Personen verzögert werden.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Abläufe sind leicht erfassbar; bessere Ergebnisse entstehen vor allem durch breites Wissen, flexible Assoziationen und Erfahrung mit der Logik der Hinweise, nicht durch das Beherrschen eines komplexen Regelsystems.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Das Grundprinzip ist sofort präsent: Erste Hinweise werden kombiniert und der Vergleich mit der KI etabliert den spielerischen Ton.",
+    "midgame": "Die Partie lebt von einer Folge unabhängiger Aha-Momente, Fehlversuche und KI-Vergleiche. Eine übergreifende Entwicklung entsteht hauptsächlich über den Punktestand und die Stimmung am Tisch.",
+    "endgame": "Das Ende ergibt sich eher aus dem Abschluss der vorgesehenen Aufgaben und der Auswertung als aus einem mechanischen Höhepunkt.",
+    "tension_curve": "flat",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "low",
+    "strategic_variety": "low",
+    "group_variability": "high",
+    "description": "Abwechslung kommt primär aus unterschiedlichen Aufgaben und aus den Assoziationen der jeweiligen Gruppe. Bereits bekannte Lösungen verlieren einen großen Teil ihres Rätselreizes, während das zugrunde liegende System selbst nur wenig neue strategische Situationen erzeugt."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Unterhaltung durch Reaktionen und Gespräche",
+      "why_it_may_bother_some_players": "Eine stille oder stark ergebnisorientierte Gruppe kann den KI-Vergleich nüchtern abarbeiten, wodurch ein wesentlicher Teil der Komik und sozialen Energie verloren geht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Aufgabenrhythmus",
+      "why_it_may_bother_some_players": "Wer mechanische Entwicklung oder wechselnde Entscheidungsstrukturen erwartet, kann die Folge aus Hinweisen, Lösung und Auflösung als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Begrenzter Wiederspielwert bekannter Aufgaben",
+      "why_it_may_bother_some_players": "Sobald eine Lösung erinnert wird, entfällt die eigentliche Kombinationsleistung; die Variabilität hängt daher stark vom noch unbekannten Aufgabenbestand ab.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiede in Wissen und Assoziationsfähigkeit",
+      "why_it_may_bother_some_players": "Stark unterschiedliche Wissensstände können dazu führen, dass einzelne Personen regelmäßig dominieren oder bei bestimmten Themenfeldern kaum sinnvoll mitraten können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Statischer statt echter KI-Gegner",
+      "why_it_may_bother_some_players": "Wer eine live reagierende oder lernende ChatGPT-Integration erwartet, könnte den Vergleich mit vorab erzeugten Antworten als weniger dynamisch empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Begriffe und Zusammenhänge aus mehreren Hinweisen erschließen",
+      "Quizspiele mit kurzen Aha-Momenten und wenig Regelaufwand mögen",
+      "Freude daran haben, ungewöhnliche oder falsche KI-Antworten gemeinsam zu kommentieren",
+      "gleichzeitiges Nachdenken und geringe Wartezeiten bevorzugen",
+      "lockeren Leistungsvergleich ohne direkte Angriffe mögen",
+      "ihre Gedankengänge und Fehlassoziationen gern am Tisch teilen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategie, Aufbau oder verzahnte Entscheidungen erwarten",
+      "von einem ChatGPT-Spiel eine echte digitale oder live reagierende KI erwarten",
+      "Quizspiele wegen unterschiedlicher Wissensstände ungern spielen",
+      "bekannte Aufgaben häufig mit derselben Gruppe wiederholen möchten",
+      "ein stark konfrontatives oder mechanisch interaktives Wettbewerbsspiel suchen",
+      "wiederkehrende Rätselabläufe schnell als monoton empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "social",
+      "funny",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "reactive",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "social_quiz_game",
+      "association_puzzle",
+      "simultaneous_word_puzzle",
+      "light_knowledge_competition"
+    ],
+    "primary_experience_family": "Soziales Kombinations- und Quizspiel",
+    "secondary_experience_families": [
+      "Assoziationsspiel",
+      "Wissensspiel",
+      "Leichtes Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ein leichtes Quiz- und Kombinationsspiel, bei dem Hinweise zu einem gesuchten Begriff oder Zusammenhang verbunden und die menschlichen Lösungen mit vorbereiteten ChatGPT-Antworten verglichen werden. Der Kernreiz liegt in kurzen Aha-Momenten, flexiblen Assoziationen und der Frage, ob die Gruppe die KI übertrifft oder über ihre Fehler lachen kann. Die mechanische Interaktion ist eher indirekt; lebendig wird das Spiel durch gleichzeitiges Rätseln, Kommentare und Diskussionen über alternative Deutungen. Langfristige Planung fehlt nahezu vollständig, während Wissen, Sprachverständnis und spontanes Schlussfolgern entscheidend sind. Zufall wirkt hauptsächlich über die Auswahl passender oder unpassender Wissensgebiete. Es passt zu Gruppen, die lockere Rätsel, geringe Wartezeit und gesprächige Auflösungen mögen, weniger zu Spielern, die strategische Entwicklung oder eine echte live reagierende KI erwarten.",
+    "preference_match_signals": [
+      "mag Assoziations- und Kombinationsrätsel",
+      "mag kurze Aha-Momente",
+      "mag lockere Quizspiele",
+      "mag gleichzeitiges Nachdenken",
+      "mag humorvolle Tischgespräche",
+      "mag indirekten Wettbewerb",
+      "bevorzugt geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "sucht langfristige strategische Planung",
+      "erwartet eine live reagierende KI",
+      "mag keine wissensabhängigen Spiele",
+      "möchte starke direkte Interaktion",
+      "mag keine wiederkehrenden Aufgabenstrukturen",
+      "benötigt hohen Wiederspielwert mit bekanntem Material"
+    ],
+    "comparison_keywords": [
+      "quiz",
+      "association",
+      "combination_puzzle",
+      "human_vs_ai",
+      "simultaneous",
+      "social",
+      "light_competition",
+      "low_downtime",
+      "knowledge_dependent",
+      "group_dependent",
+      "aha_moments"
+    ],
+    "embedding_text": "Chat GPT: Schlag die KI – Krass kombiniert ist ein leichtes Wissens- und Assoziationsspiel, in dem mehrere Hinweise zu einem gesuchten Begriff oder Zusammenhang verbunden werden. Die Beteiligten wägen erste Einfälle gegen alternative Deutungen ab und prüfen, welche Lösung alle Hinweise am überzeugendsten erklärt. Anschließend werden die menschlichen Ergebnisse mit vorbereiteten Antworten von ChatGPT verglichen. Die KI reagiert nicht live, sondern dient als thematischer Benchmark; ihr Erfolg oder ihre auffälligen Fehler liefern Gesprächsstoff. Mechanische Interaktion bleibt überwiegend indirekt, weil niemand fremde Lösungen blockiert oder angreift. Das soziale Erlebnis entsteht durch gleichzeitiges Rätseln, Leistungsvergleich, Erklärungen, Fehlassoziationen und Kommentare bei der Auflösung. Dadurch sind Wartezeiten meist gering und der Ton eher locker, neugierig und humorvoll als konfrontativ. Langfristige Planung, Aufbau und Ressourcenentscheidungen fehlen nahezu vollständig. Kontrolle beruht auf Allgemeinwissen, Sprachverständnis und flexiblem Schlussfolgern, während Unsicherheit aus mehrdeutigen Hinweisen, unbekannten Lösungen und wechselnden Wissensgebieten entsteht. Einzelne Fehler sind wenig folgenreich, und neue Aufgaben ermöglichen schnelle Aufholchancen. Typische Emotionen sind Neugier, Aha-Erlebnisse, Stolz, Überraschung, leichte Frustration und Schadenfreude über KI-Fehler. Reibungspunkte sind der wiederkehrende Aufgabenrhythmus, Vorteile durch ungleiche Wissensstände, der sinkende Rätselwert bereits bekannter Lösungen und eine mögliche Enttäuschung, falls eine echte interaktive KI erwartet wird. Besonders passend ist das Spiel für gesprächige Gruppen, die kurze Kombinationsrätsel, paralleles Denken und lockeren Wettbewerb mögen."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Für diesen wenig dokumentierten Titel lagen keine verlässlich überprüfbaren Detailregeln vor.",
+      "Die genaue Form der Antwortabgabe, Wertung und Team- beziehungsweise Wettbewerbsstruktur ist unsicher.",
+      "Die Einschätzung basiert auf dem bekannten Titelkonzept und der wahrscheinlichen Struktur eines Kombinations- und Quizspiels mit vorbereiteten ChatGPT-Antworten.",
+      "Skalen zu Interaktion, Kommunikation, Downtime und Comeback-Potenzial können je nach tatsächlichem Regelablauf abweichen."
+    ]
+  }
+}

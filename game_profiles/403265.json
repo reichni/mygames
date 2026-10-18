@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Marabunta",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell teilt eine Person einen Würfelwurf in zwei Aktionsgruppen, während die andere zuerst eine davon auswählt. Mit den gewählten Ergebnissen breitet man die eigene Ameisenkolonie auf einer gemeinsamen Karte aus, beansprucht Gebiete und sammelt Cupcakes. Der Reiz liegt im ständigen Abwägen, wie man ein Angebot so gestaltet, dass beide Hälften nützlich wirken, ohne dem Gegenüber die entscheidende Aktion zu überlassen.",
+    "core_hook": "Jeder Würfelwurf wird nach dem Prinzip „Ich teile, du wählst“ aufgeteilt, sodass schon das Zusammenstellen der Angebote zum psychologischen Positionskampf wird.",
+    "player_mindset": "Welche zwei Pakete sind für mein Gegenüber ähnlich verlockend, obwohl mir seine wahrscheinliche Wahl möglichst wenig schadet?",
+    "one_paragraph_summary": "Marabunta verbindet Roll-and-Write-Elemente mit einem eng verzahnten Gebietskampf. Zufällige Würfel und Plättchen liefern die aktuellen Möglichkeiten, doch die entscheidende Kontrolle entsteht beim Aufteilen und Auswählen dieser Möglichkeiten. Jede Runde verlangt zugleich räumliche Planung, Bewertung der gegnerischen Bedürfnisse und taktische Schadensbegrenzung. Das Spiel wirkt konzentriert, konfrontativ und häufig überraschend gemein, ohne auf direkte Zerstörung zu setzen: Man nimmt einander vor allem wertvolle Zahlen, Zugänge, Mehrheiten und Zeitfenster weg."
+  },
+  "core_experience": {
+    "what_you_do": "Man würfelt Aktionswürfel, ergänzt sie um ein Plättchen und teilt die Ergebnisse in zwei Gruppen. Das Gegenüber wählt zuerst eine Gruppe, danach nutzt die teilende Person die andere. Zahlen werden in erreichbare Regionen eingetragen, Spezialeffekte verändern die Ausbreitung oder Wertung, und Cupcakes treiben eine separate Wertungsleiste voran. Dabei versucht man, Regionen durch Präsenz und Mehrheiten zu kontrollieren, bevor ihre Wertung ausgelöst wird.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Angebote mit eingebautem Dilemma",
+        "explanation": "Beim Aufteilen muss man einschätzen, welche Option das Gegenüber bevorzugt und welche Konsequenzen beide möglichen Entscheidungen für die gemeinsame Karte haben."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumlicher Mehrheitenkampf",
+        "explanation": "Neue Einträge hängen von der eigenen Ausbreitung ab; Zugänge, Grenzräume und die Verteilung hoher Zahlen bestimmen, wer Regionen kontrolliert."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit wechselnden Angeboten",
+        "explanation": "Würfel und Plättchen ändern die verfügbaren Aktionen fortlaufend, sodass langfristige Absichten immer wieder an die aktuelle Auslage angepasst werden müssen."
+      },
+      {
+        "type": "timing",
+        "label": "Kontrolle über Wertungszeitpunkte",
+        "explanation": "Das Auslösen einer Regionswertung kann einen knappen Vorteil sichern, dem Gegenüber aber ebenfalls Punkte verschaffen oder spätere Chancen abschneiden."
+      }
+    ],
+    "distinctive_traits": [
+      "Das „Ich teile, du wählst“-Prinzip macht aus jedem Zufallsergebnis eine interaktive Verhandlung ohne Worte.",
+      "Beide Kolonien schreiben auf dieselbe Karte, wodurch jeder Eintrag zugleich Aufbau und räumlicher Druck ist.",
+      "Die Person, die ein Angebot erstellt, besitzt Gestaltungsmacht, aber nicht die Kontrolle darüber, welche Hälfte sie tatsächlich erhält.",
+      "Regionen werden nicht nur am Ende betrachtet; ihr Wertungszeitpunkt ist selbst ein taktisches Instrument.",
+      "Die Cupcake-Leiste ergänzt den Gebietskampf um ein alternatives Wettrennen und erschwert eindeutig faire Paketaufteilungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung hängt unmittelbar von den Bedürfnissen des Gegenübers ab. Man teilt dessen Auswahlmöglichkeiten, wählt aus dessen Angebot und konkurriert auf derselben Karte um Zugänge, Mehrheiten und Wertungszeitpunkte.",
+    "tension": "Spannung entsteht durch knappe Mehrheiten und durch die Frage, welche Hälfte eines sorgfältig konstruierten Angebots gewählt wird. Besonders brisant sind Züge, die eine Region werten oder einen wichtigen Zugang sichern können.",
+    "confrontation": "Es gibt keinen klassischen Angriff, doch das Wegnehmen passender Aktionen, das Besetzen strategischer Räume und das Kippen von Mehrheiten sind klar gegnerisch und oft schmerzhaft.",
+    "planning_vs_reacting": "Eine räumliche Grundstrategie und die Vorbereitung späterer Wertungen sind wichtig. Die konkreten Würfel, Plättchen und gegnerischen Einträge verlangen jedoch häufiger taktische Anpassung als starres Vorausplanen.",
+    "uncertainty_and_luck": "Würfel und wechselnde Plättchen bestimmen, welche Optionen überhaupt verteilt werden können. Ihr Einfluss wird durch das Aufteilen und die Wahlentscheidung deutlich gefiltert, aber ungünstige Kombinationen können Pläne stören.",
+    "communication": "Verbale Kommunikation ist spielerisch kaum erforderlich. Die eigentliche Verständigung erfolgt über Angebote, Auswahlentscheidungen und Einträge auf der Karte.",
+    "downtime_and_parallel_play": "Die Züge sind eng miteinander verschränkt: Auch außerhalb des eigenen Teilens muss man das Angebot bewerten und dessen Folgen verfolgen. Parallel lässt sich wenig abwickeln, doch echte Untätigkeit ist selten.",
+    "humor": "Das Ameisenthema und die Cupcakes wirken leicht verspielt, erzeugen aber kaum systematischen Humor. Gelegentliche Schadenfreude über ein unangenehmes Angebot hängt von den Beteiligten ab.",
+    "emotional_intensity": "Knappe Auswahlentscheidungen, vereitelte Mehrheiten und überraschend wirksame Paketaufteilungen erzeugen Druck, Genugtuung und gelegentlich deutlichen Ärger über eigene Fehleinschätzungen.",
+    "theme": "Die Ausbreitung benachbarter Ameisenkolonien und der Kampf um Territorien werden mechanisch nachvollziehbar gestützt. Das Erlebnis bleibt dennoch überwiegend abstrakt; Cupcakes und Kolonien liefern eher Lesbarkeit und Charme als eine Geschichte.",
+    "player_agency": "Trotz zufälliger Ausgangsoptionen bestimmen Paketbildung, Auswahl, Platzierung und Timing den Verlauf stark. Allerdings kontrolliert die teilende Person nie vollständig, welche ihrer vorbereiteten Optionen sie erhält.",
+    "mistakes_and_recovery": "Ein schlecht ausbalanciertes Angebot kann dem Gegenüber genau die benötigte Aktion geben, und verlorene Zugänge oder bereits gewertete Regionen sind schwer zu reparieren. Andere Regionen und die Cupcake-Leiste bieten begrenzte Ausweichmöglichkeiten."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "area_control",
+      "majority_competition",
+      "blocking",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist strukturell allgegenwärtig. Beide Seiten gestalten abwechselnd die verfügbaren Aktionspakete, wählen gegnerische Angebote und verändern dieselbe Karte. Selbst ein scheinbar eigener Aufbauzug beeinflusst erreichbare Räume, regionale Mehrheiten oder den Zeitpunkt einer Wertung. Das Gegenüber muss daher nicht nur beobachtet, sondern bei jeder Paketbildung ausdrücklich mitgedacht werden.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "psychological_reading",
+      "timing",
+      "prioritization",
+      "threat_assessment",
+      "probability_assessment",
+      "risk_management"
+    ],
+    "description": "Die zentrale Entscheidung besteht darin, Würfel und Plättchen zu zwei Paketen zu kombinieren, deren relative Attraktivität für beide Seiten verstanden werden muss. Danach geht es um die räumlich beste Nutzung der erhaltenen Aktionen: neue Gebiete erschließen, Mehrheiten verstärken, Cupcakes sammeln oder eine Wertung zum passenden Zeitpunkt auslösen.",
+    "interesting_dilemmas": "Starke Effekte lassen sich selten vollständig für sich reservieren. Legt man zwei begehrte Aktionen zusammen, erhält man womöglich ein schwaches Restpaket; trennt man sie, bekommt das Gegenüber sicher eine davon. Auf der Karte konkurrieren kurzfristige Mehrheiten mit langfristiger Ausbreitung, während eine frühe Wertung einen Vorsprung sichern, aber das Potenzial einer Region begrenzen kann.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler beim Aufteilen sind unmittelbar ausnutzbar, und räumliche Fehlentscheidungen können Zugänge dauerhaft verschließen oder eine Region vorzeitig verloren geben. Da Informationen offenliegen, lassen sich solche Fehler selten auf verborgenes Wissen zurückführen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup"
+    ],
+    "description": "Die verfügbaren Zahlen und Effekte entstehen aus Würfelwürfen und wechselnden Plättchen. Zusätzlich bleibt offen, wie das Gegenüber sein Angebot aufteilt beziehungsweise welches eigene Paket es auswählt. Die Karte selbst ist offen und berechenbar, doch die nächste konkrete Aktionskombination nicht.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Rivalisierende Ameisenkolonien breiten sich in einem Garten aus, kämpfen um Territorien und sammeln Cupcakes.",
+    "integration_level": "supported",
+    "description": "Das Eintragen angrenzender Felder vermittelt die Ausbreitung einer Kolonie, und regionale Mehrheiten bilden territoriale Konkurrenz ab. Spezialeffekte und Cupcakes sind funktional in dieses Bild eingebettet, bleiben aber deutlich als abstrakte Wertungs- und Aktionssymbole erkennbar.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "competitive",
+      "tactical",
+      "focused",
+      "confrontational"
+    ],
+    "what_happens_between_turns": "Man prüft das gegnerische Angebot, vergleicht beide Pakete, verfolgt Veränderungen der Mehrheiten und überlegt, welche Option dem Gegenüber am meisten nützt. Da Auswahl und Paketbildung abwechseln, bleibt man fast durchgehend beteiligt.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "frustration",
+      "regret",
+      "triumph",
+      "schadenfreude"
+    ],
+    "description": "Ein gelungenes Angebot fühlt sich clever an, besonders wenn beide Optionen für das Gegenüber unangenehm sind. Umgekehrt erzeugt eine falsch eingeschätzte Wahl schnell Reue. Knappe regionale Mehrheiten und das Wegschnappen entscheidender Aktionen fördern eine konzentrierte Rivalität."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "schadenfreude",
+      "player_interaction"
+    ],
+    "description": "Die niedlichen Ameisen und ihre Cupcake-Jagd lockern den abstrakten Konflikt auf. Humor entsteht eher aus neckischer Schadenfreude über ein besonders fieses Angebot als aus den Regeln selbst.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "area_control",
+      "majority_fighting",
+      "blocking",
+      "resource_denial",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt wird über Raum, Mehrheiten und Aktionszugang ausgetragen. Man zerstört keine gegnerischen Einträge, kann aber wichtige Felder beanspruchen, Wertungen im ungünstigen Moment auslösen und durch die Paketbildung begehrte Optionen mit unattraktiven Alternativen verknüpfen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, eng gekoppelten Entscheidungszyklen aus Würfeln, Aufteilen, Auswählen und Eintragen. Anfangs sind räumliche Möglichkeiten noch breit, später werden Paketbewertungen anspruchsvoller, weil einzelne Zahlen und Effekte konkrete Mehrheiten oder Wertungen entscheiden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil die nicht aktive Seite das aktuelle Angebot auswählt oder dessen Entstehung aufmerksam verfolgt. Längere Pausen entstehen hauptsächlich, wenn jemand viele mögliche Paketaufteilungen und Kartenfolgen vollständig durchrechnet.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Ablauf ist schnell erfassbar, doch gute Paketbildung verlangt Erfahrung mit relativen Aktionswerten, räumlichen Folgewirkungen und den aktuellen Prioritäten des Gegenübers.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Ausbreitungswege vorbereitet und erste regionale Schwerpunkte gesetzt. Die offene Karte bietet noch mehrere plausible Richtungen, sodass frühe Einträge vor allem zukünftige Reichweite definieren.",
+    "midgame": "Mehrheiten und Zugänge werden konkreter, während Spezialeffekte und Cupcakes konkurrierende Prioritäten schaffen. Paketaufteilungen gewinnen an Schärfe, weil der Wert einzelner Aktionen stärker auseinandergeht.",
+    "endgame": "Verbleibende Wertungen, knappe Regionen und Fortschritte auf der Cupcake-Leiste machen fast jede Auswahl folgenreich. Bereits verlorene Räume lassen sich nur begrenzt kompensieren, sodass frühere Positionsentscheidungen sichtbar nachwirken.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Wechselnde Würfel, Plättchen und Kartenseiten verändern die konkreten taktischen Probleme. Noch wichtiger ist, dass jede Paketaufteilung und Auswahl die räumliche Entwicklung verzweigt. Die strategischen Grundfragen bleiben stabil, doch ihre Gewichtung und die entstehenden Mehrheiten unterscheiden sich deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele Folgen einer Paketaufteilung sind offen berechenbar",
+      "why_it_may_bother_some_players": "Wer jede mögliche Auswahl und deren räumliche Konsequenzen vollständig prüfen möchte, kann den ansonsten zügigen Rhythmus merklich bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Aktionsmöglichkeiten werden durch Würfel und Plättchen vorgegeben",
+      "why_it_may_bother_some_players": "Obwohl das Teilungsprinzip den Zufall stark vermittelt, können unpassende Zahlen oder Effekte einen vorbereiteten Plan erschweren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlerhafte Angebote und verlorene Zugänge wirken lange nach",
+      "why_it_may_bother_some_players": "Eine einzige schlecht eingeschätzte Paketbildung kann eine wichtige Mehrheit oder Position abgeben, ohne dass später eine einfache Korrektur möglich ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Ständige Konkurrenz auf einer gemeinsamen Karte",
+      "why_it_may_bother_some_players": "Wer Roll-and-Write-Spiele vor allem als ruhige persönliche Optimierung mag, kann das gezielte Vorenthalten und Blockieren als ungewöhnlich scharf empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Das Ameisenthema bleibt hinter dem abstrakten Positionsspiel zurück",
+      "why_it_may_bother_some_players": "Die Mechanismen passen zur territorialen Ausbreitung, erzeugen aber kaum Rollenidentifikation oder erzählerische Entwicklung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "„Ich teile, du wählst“-Dilemmata und das Lesen gegnerischer Prioritäten mögen",
+      "gerne auf einer gemeinsamen Karte um Mehrheiten und Zugänge kämpfen",
+      "taktische Anpassung an Würfel bevorzugen, ohne Entscheidungen vollständig dem Zufall zu überlassen",
+      "kompakte Duelle mit fast permanenter gegenseitiger Relevanz suchen",
+      "Freude daran haben, mehrere offene Konsequenzen eines Angebots gegeneinander abzuwägen",
+      "konfrontative Roll-and-Write-Varianten interessanter finden als parallele Optimierung"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen persönlichen Aufbauplan verfolgen möchten",
+      "Gebietsblockaden und das gezielte Vorenthalten guter Optionen frustrierend finden",
+      "vollständig deterministische abstrakte Spiele bevorzugen",
+      "bei offenen Entscheidungslagen zum langen Durchrechnen neigen und einen sehr schnellen Spielfluss erwarten",
+      "vor allem thematische Immersion oder emergente Geschichten suchen",
+      "Fehler gern durch starke Aufholmechanismen ausgleichen möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "spatial",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "unforgiving",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "tactical_area_control",
+      "interactive_roll_and_write",
+      "divide_and_choose_game",
+      "majority_control_duel"
+    ],
+    "primary_experience_family": "Taktisches Gebietskontroll-Duell mit „Ich teile, du wählst“",
+    "secondary_experience_families": [
+      "Interaktives Roll-and-Write",
+      "Räumliches Mehrheitenspiel",
+      "Psychologisches Angebotsdilemma"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Marabunta ist ein stark interaktives, abstrakt geprägtes Gebietskontroll-Duell. Eine Person würfelt und teilt Würfel sowie ein Aktionsplättchen in zwei Pakete; das Gegenüber wählt zuerst, die teilende Person erhält den Rest. Anschließend werden Zahlen und Effekte genutzt, um die eigene Ameisenkolonie auf einer gemeinsamen Karte auszubreiten, regionale Mehrheiten zu sichern, Wertungen auszulösen und Cupcakes zu sammeln. Der Kernreiz liegt weniger im Würfelglück als in der Frage, wie man zwei Angebote konstruiert, ohne dem Gegenüber eine eindeutig starke Wahl zu geben. Räumliche Planung ist wichtig, doch wechselnde Ergebnisse und gegnerische Entscheidungen verlangen ständige Anpassung. Das Spiel fühlt sich konzentriert, angespannt und konfrontativ an, bietet wenig Downtime und bestraft schlecht eingeschätzte Angebote. Es passt besonders zu Spielern, die offene Information, taktische Positionskämpfe und psychologische Auswahlprobleme mögen.",
+    "preference_match_signals": [
+      "mag hohe direkte Spielerrelevanz",
+      "mag taktische Anpassung",
+      "mag räumliche Mehrheitenkämpfe",
+      "mag „Ich teile, du wählst“-Entscheidungen",
+      "mag offene Information",
+      "mag kompakte konfrontative Duelle",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Gebietsblockaden",
+      "möchte ungestört den eigenen Bereich optimieren",
+      "mag keinen Würfelzufall",
+      "möchte starke Aufholmechanismen",
+      "sucht thematische Immersion",
+      "neigt bei offenen Optionen zu starker Analyseparalyse"
+    ],
+    "comparison_keywords": [
+      "divide_and_choose",
+      "high_interaction",
+      "spatial_duel",
+      "area_control",
+      "majority_competition",
+      "roll_and_write",
+      "tactical",
+      "reactive",
+      "open_information",
+      "dice_mitigation",
+      "low_downtime",
+      "psychological_reading"
+    ],
+    "embedding_text": "Marabunta ist ein interaktives Roll-and-Write-Duell mit Gebietskontrolle und dem Prinzip „Ich teile, du wählst“. Eine Person würfelt Aktionswürfel, ergänzt ein Plättchen und bildet daraus zwei Pakete. Das Gegenüber wählt zuerst eines, die teilende Person nutzt das andere. Zahlen und Spezialeffekte lassen Ameisenkolonien auf einer gemeinsamen Karte wachsen, sichern regionale Mehrheiten, lösen Wertungen aus oder treiben eine Cupcake-Leiste voran. Die wichtigste Entscheidung ist nicht nur, welche Aktion stark ist, sondern wie zwei Angebote zusammengestellt werden, sodass die gegnerische Wahl möglichst wenig Schaden verursacht. Dadurch sind psychologisches Lesen, räumliche Planung, Timing und taktische Anpassung eng verbunden. Die Interaktion ist sehr hoch: Beide Seiten konkurrieren um dieselben Räume, Zugänge und Wertungsfenster, obwohl gegnerische Einträge nicht direkt zerstört werden. Würfel und wechselnde Plättchen erzeugen Unsicherheit, doch Paketbildung und Auswahl geben den Spielern beträchtliche Kontrolle. Das Spiel wirkt konzentriert, angespannt, konfrontativ und weitgehend sprachunabhängig; außerhalb des eigenen Zuges bewertet man Angebote und beobachtet Mehrheiten, weshalb wenig Downtime entsteht. Fehlerhafte Aufteilungen oder verlorene Zugänge können lange nachwirken, während Aufholmöglichkeiten begrenzt sind. Das Ameisenthema unterstützt die territoriale Ausbreitung, bleibt aber abstrakt und erzeugt kaum Geschichten. Passend ist das Spiel für Menschen, die offene Information, taktische Duelle, Mehrheitenkämpfe und schwierige Auswahlangebote mögen; weniger passend für solitäre Optimierer oder Spieler, die Zufall, Blockaden und harte Fehlerfolgen vermeiden möchten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Aufholmöglichkeiten kann je nach Kartenseite, Wertungsverlauf und Erfahrung der Beteiligten variieren.",
+      "Das Ausmaß der Analyseparalyse hängt stark davon ab, wie vollständig die Spieler mögliche Paketfolgen durchrechnen."
+    ]
+  }
+}

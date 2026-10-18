@@ -1,0 +1,126 @@
+{
+  "id": 140934,
+  "name": "Arboretum",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2015,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 2.11,
+  "rating": 7.24,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag anspruchsvolles Handmanagement",
+    "mag räumliche Kartenpuzzles",
+    "mag indirekte Spielerinteraktion",
+    "mag verdeckte Information",
+    "mag taktische Anpassung",
+    "mag irreversible Entscheidungen",
+    "beobachtet gerne gegnerische Pläne"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine entwerteten Aufbauten",
+    "mag keine verdeckten Wertungsrechte",
+    "möchte Fehler leicht korrigieren können",
+    "mag keinen relevanten Kartenziehzufall",
+    "sucht starke thematische Immersion",
+    "möchte möglichst kurze Entscheidungsphasen"
+  ],
+  "comparison_keywords": [
+    "hand_management",
+    "spatial_tableau",
+    "indirect_conflict",
+    "hidden_information",
+    "resource_denial",
+    "set_scoring",
+    "open_discard_piles",
+    "tactical_adaptation",
+    "high_agency",
+    "unforgiving",
+    "card_counting",
+    "route_building"
+  ],
+  "short_profile": {
+    "elevator_description": "Man legt Baumkarten zu einem persönlichen Wegenetz aus und versucht, wertvolle auf- oder absteigende Pfade derselben Baumart zu bilden. Gleichzeitig muss man passende Karten auf der Hand zurückhalten, denn nur wer am Ende die Spielberechtigung für eine Baumart besitzt, darf deren Wege werten. Das Ergebnis ist ein ruhiges, elegantes und überraschend gehässiges Kartenspiel voller Handmanagement, Beobachtung und schmerzhafter Abwürfe.",
+    "core_hook": "Die Karten, die man für die Wertung auf der Hand behalten muss, fehlen beim Bau des eigenen Arboretums und können bis zuletzt sogar verhindern, dass ein scheinbar perfekter Weg überhaupt Punkte bringt.",
+    "player_mindset": "Welche Karte kann ich ausspielen oder abwerfen, ohne meine Wertungsrechte preiszugeben, einem Gegner zu helfen oder einen späteren Weg zu verbauen?"
+  },
+  "compact_summary": "Arboretum ist ein angespanntes Kartenlegespiel, in dem Spieler nummerierte Baumkarten zu auf- oder absteigenden Wegen im eigenen Raster verbinden. Der Kernreiz liegt im Konflikt zwischen Auslegen und Zurückhalten: Nur wer am Ende genügend Handwert einer Baumart besitzt, darf den entsprechenden Weg überhaupt werten. Offene Ablagestapel, begrenzte Karten und sichtbare gegnerische Raster erzeugen starke indirekte Interaktion, obwohl niemand fremde Auslagen angreift. Langfristige Raumplanung trifft auf taktische Anpassung an Ziehungen und Abwürfe. Zufall beeinflusst das Angebot, doch Beobachtung, Kartenerinnerung, Timing und flexible Prioritäten vermitteln hohe Kontrolle. Das Spiel passt besonders zu Spielern, die kompakte, elegante und eher ernste Kartenspiele mit schmerzhaften Entscheidungen, verdeckter Information und dauerhaft relevanten Fehlern mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit dauerhaft folgenreichen Entscheidungen mögen",
+      "gerne räumliche Planung mit anspruchsvollem Handmanagement verbinden",
+      "offene Auslagen und gegnerische Spielbereiche aufmerksam lesen",
+      "indirekte, aber scharf spürbare Konkurrenz reizvoll finden",
+      "mit unvollständiger Information kalkulieren und Karten bewusst vorenthalten",
+      "elegante Regelsysteme mögen, deren Beherrschung deutlich anspruchsvoller als ihre Zugstruktur ist"
+    ],
+    "less_suitable_for_players_who": [
+      "ein friedliches Tableau ohne gegnerische Entwertung der eigenen Arbeit erwarten",
+      "es frustrierend finden, wenn ein fertig gebauter Weg wegen verdeckter Handkarten nicht zählt",
+      "irreversible Platzierungs- und Abwurffehler nur schwer akzeptieren",
+      "bei Kartenspielen möglichst wenig Zufall oder verdeckte Information möchten",
+      "starke thematische Immersion oder erzählerische Entwicklung suchen",
+      "lange Abwägungen bei kleinen, aber folgenreichen Entscheidungen vermeiden möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere irreversible Funktionen jeder Karte",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Da Auslegen, Zurückhalten und Abwerfen jeweils langfristige Folgen haben, können entscheidungsfreudige Spieler auf gründliche Abwägungen anderer warten müssen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Platzierungs- und Abwurffehler",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein früh blockierter Anschluss oder eine verschenkte Schlüsselkarte lässt sich häufig nicht zurücknehmen und kann erst spät in seiner vollen Tragweite sichtbar werden."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Wertungsrechte bleiben bis zum Ende unsicher",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein sorgfältig gebauter Weg kann null Punkte bringen, wenn ein Gegner unbemerkt die stärkere Hand derselben Baumart gehalten hat."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit vom Kartenangebot",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ungünstige Ziehungen können geplante Wege ausbremsen oder dazu zwingen, wertvolle Handkarten aufzugeben, auch wenn offene Ablagen und flexible Planung den Einfluss begrenzen."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Wertungslogik unter botanischer Oberfläche",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer eine starke Rollen- oder Naturerfahrung erwartet, könnte den Kampf um Handwerte als mechanisch und thematisch wenig plausibel empfinden."
+    }
+  ]
+}

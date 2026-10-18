@@ -1,0 +1,133 @@
+{
+  "id": 118048,
+  "name": "Targi",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2012,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 60,
+  "maxPlaytime": 60,
+  "complexity": 2.34,
+  "rating": 7.58,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag hohe indirekte Spielerinteraktion",
+    "mag räumliche Aktionswahl",
+    "mag taktische Anpassung",
+    "mag Ressourcenoptimierung",
+    "mag Tableau-Aufbau",
+    "mag gezieltes Blockieren",
+    "mag hohe Entscheidungskontrolle"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Blockaden durch Mitspieler",
+    "möchte ungestört langfristig planen",
+    "erwartet starke thematische Immersion",
+    "mag keine harten frühen Fehler",
+    "möchte hohe Aufholchancen",
+    "vermeidet analyseintensive Züge"
+  ],
+  "comparison_keywords": [
+    "spatial_action_selection",
+    "worker_placement",
+    "high_interaction",
+    "blocking",
+    "resource_management",
+    "tableau_building",
+    "tactical",
+    "strategic",
+    "high_agency",
+    "low_luck",
+    "opponent_reading",
+    "optimization"
+  ],
+  "short_profile": {
+    "elevator_description": "In Targi setzt man abwechselnd Figuren auf den Rand eines Kartenrasters und erhält zusätzlich die Karten an den Kreuzungspunkten der eigenen Figuren. Man sammelt Waren, tauscht sie gegen Stammeskarten und baut eine punkteträchtige Auslage mit möglichen Reihenboni auf. Der Reiz liegt in der ungewöhnlich räumlichen Aktionswahl: Jeder Einsatz reserviert nicht nur etwas für einen selbst, sondern verändert zugleich die Möglichkeiten des Gegenübers.",
+    "core_hook": "Randfiguren bestimmen über ihre Schnittpunkte zusätzliche Aktionen im Inneren, sodass jede Platzierung zugleich Aktionsplanung, Blockade und räumliches Kalkül ist.",
+    "player_mindset": "Welche Randpositionen sichern mir die besten Kreuzungen, welche Optionen braucht mein Gegenüber, und in welcher Reihenfolge muss ich meine Aktionen ausführen, bevor sich Ressourcen oder Karten verändern?"
+  },
+  "compact_summary": "Targi ist ein konzentriertes Euro-Duell, in dem Randfiguren sowohl feste Aktionen als auch zusätzliche Aktionen an ihren Kreuzungspunkten im Kartenraster bestimmen. Spieler sammeln und tauschen Waren, kaufen Stammeskarten und bauen eine Auslage mit Effekten und Reihenboni auf. Der Kernreiz liegt in der räumlichen Mehrfachwirkung jeder Platzierung: Sie verbessert den eigenen Aktionsplan, sperrt Positionen und verändert die erreichbaren Kreuzungen des Gegners. Die Interaktion ist hoch, aber überwiegend indirekt und nicht destruktiv. Langfristige Tableau-Planung trifft auf starke taktische Anpassung an Kartenauslage und gegnerische Züge. Zufall schafft Gelegenheiten, dominiert das Ergebnis jedoch nicht. Passend ist das Spiel für Menschen, die kontrollierte Optimierung, genaue Gegnerbeobachtung und scharfes Blockieren mögen; weniger passend für Fans ungestörten Aufbaus oder starker thematischer Immersion.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne jeden gegnerischen Zug beobachten und ihre Planung laufend anpassen",
+      "räumliche Aktionswahl und kombinatorische Kreuzungspuzzles mögen",
+      "indirekte, aber gezielte Blockaden als reizvolle Interaktion empfinden",
+      "knappe Ressourcen effizient in Karten und Punkte umwandeln möchten",
+      "langfristigen Tableau-Aufbau mit taktischem Opportunismus verbinden wollen",
+      "hohe Kontrolle und geringe, aber relevante Zufallsvariabilität bevorzugen",
+      "Freude an einem konzentrierten, weitgehend kommunikationsfreien Duell haben"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Aufbauplan verfolgen möchten",
+      "gezieltes Blockieren oder Wegnehmen offener Optionen frustrierend finden",
+      "ein stark erzählerisches oder immersives Thema erwarten",
+      "bei vielen räumlich und wirtschaftlich verknüpften Optionen schnell ins Grübeln geraten",
+      "deutliche Aufholmechanismen und häufige Führungswechsel bevorzugen",
+      "soziale Kommunikation, Verhandlung oder Humor als zentralen Teil des Spielerlebnisses suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrschichtige Folgen jeder Platzierung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein Randfeld muss nach eigener Aktion, Kreuzungen, Blockadewirkung, Aktionsreihenfolge und gegnerischen Antworten bewertet werden. Grübler können dadurch den ansonsten kompakten Rhythmus deutlich bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler können mehrere Runden nachwirken",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ungünstige frühe Kartenpositionen, verschwendetes Gold oder eine schwache Platzierungsrunde lassen sich nur begrenzt korrigieren und können einen erfahrenen Gegner dauerhaft in Führung bringen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge sind schwer aufzuholen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer bessere Karteneffekte und eine stabilere Ressourcenökonomie aufgebaut hat, kann daraus weitere Vorteile ziehen. Es gibt nur wenige systematische Hilfen für zurückliegende Spieler."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezieltes Blockieren ist unvermeidlich",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Auch ohne direkte Angriffe werden wichtige Felder bewusst gesperrt und Karten vor dem Gegner gekauft. Wer Eingriffe in den eigenen Plan als unangenehm empfindet, kann das Duell als scharf erleben."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Zentrum trotz stimmigem Handelsrahmen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Linien und Kreuzungspunkte sind mechanisch elegant, vermitteln aber kaum eine konkrete thematische Handlung. Spieler mit starkem Wunsch nach Immersion könnten das Thema als funktionale Kulisse wahrnehmen."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Kartenauslage kann Gelegenheiten ungleich verteilen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Neu aufgedeckte Stammes- oder Warenkarten können einem Spieler besser in den aktuellen Aufbau passen. Der Einfluss bleibt begrenzt, kann in engen Partien aber spürbar sein."
+    }
+  ]
+}

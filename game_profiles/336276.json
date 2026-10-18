@@ -1,0 +1,378 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root: Marodeur-Heuerlinge und Heuerlinge Schachtel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Root um sechs Heuerlingsgruppen, die als neutrale Kräfte auf der Karte beginnen und im Verlauf von wechselnden Spielern kontrolliert werden. Man wirbt sie über den Fortschritt auf der Ruhmesleiste an und nutzt ihre individuellen Fähigkeiten für Kämpfe, Bewegung, Kartenökonomie oder Gebietskontrolle. Dadurch wird Root besonders in kleineren Runden dichter, interaktiver und politischer, ohne seinen asymmetrischen Konfliktkern zu verändern.",
+    "core_hook": "Mächtige neutrale Gruppen wechseln wiederholt die Seite, sodass ein kurzfristiger Vorteil später als Werkzeug eines Gegners zurückkehren kann.",
+    "player_mindset": "Welche Heuerlinge helfen mir jetzt am meisten, wie lange kann ich sie behalten, und wem überlasse ich ihre Fähigkeiten, wenn meine Kontrolle endet?",
+    "one_paragraph_summary": "Das Paket ist kein eigenständiges Spiel, sondern ein Interaktionsmodul für Root. Seine sechs Heuerlingsgruppen sind thematisch an die Fraktionen der Marodeur-Erweiterung sowie an Flussvolk und Unterwelt angelehnt und greifen mit jeweils eigenen Regeln in die Karte ein. Sie besetzen Lichtungen, kämpfen, bewegen sich oder verändern die Nutzung von Karten und Wegen. Weil ihre Kontrolle zeitlich begrenzt ist und anschließend weitergegeben wird, entstehen zusätzliche Timingfragen, politische Abwägungen und überraschende Machtverschiebungen. Der Effekt ist in kleinen Besetzungen besonders deutlich: Die Karte wirkt belebter und umkämpfter, zugleich steigen Regelaufwand, Zustandsverwaltung und die Gefahr, dass eine bereits starke Position kurzfristig noch stärker wird."
+  },
+  "core_experience": {
+    "what_you_do": "Zusätzlich zu den Aktionen der eigenen Root-Fraktion beobachtet man sechs neutrale Heuerlingsgruppen, gewinnt ihre Kontrolle über die Ruhmesleiste und setzt ihre besonderen Fähigkeiten gezielt ein. Je nach Gruppe bewegt oder rekrutiert man zusätzliche Krieger, beeinflusst Kämpfe und Herrschaft über Lichtungen, nutzt Flüsse und Wälder anders oder erhält neue Möglichkeiten für Karten. Da die Kontrolle ausläuft und an einen anderen Spieler übergeht, plant man nicht nur den eigenen Nutzen, sondern auch die spätere Übergabe.",
+    "central_appeal": [
+      {
+        "type": "interaction",
+        "label": "Dichtere Kartenkonkurrenz",
+        "explanation": "Zusätzliche Figuren und Fähigkeiten schaffen mehr Berührungspunkte, blockieren Wege und machen Lichtungen auch dann relevant, wenn wenige Hauptfraktionen auf der Karte stehen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Wechselnde Zusatzwerkzeuge",
+        "explanation": "Die verfügbaren Heuerlinge und ihre zeitlich begrenzte Kontrolle verändern kurzfristig, welche Angriffe, Bewegungen und Positionen attraktiv sind."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Politik der Übergabe",
+        "explanation": "Beim Ende der Kontrolle ist entscheidend, welcher Gegner die Gruppe als Nächstes erhält und wie gefährlich die hinterlassene Position für einen selbst wird."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Sechs eigenständige Minifraktionen",
+        "explanation": "Jede Heuerlingsgruppe greift mit einem anderen kleinen Regelpaket in Root ein und erzeugt dadurch spezifische taktische Möglichkeiten."
+      }
+    ],
+    "distinctive_traits": [
+      "Heuerlinge sind keine dauerhafte persönliche Verstärkung, sondern umkämpfte Kräfte, deren Kontrolle regelmäßig zwischen den Spielern wechselt.",
+      "Die sechs Gruppen decken sehr unterschiedliche Eingriffe ab: militärische Präsenz, Mobilität, Kartenmanipulation und ungewöhnliche Nutzung der Karte.",
+      "Die schwächere Seite einer Heuerlingskarte kann in größeren Runden eingesetzt werden, während die stärkere Seite vor allem kleinere Partien verdichtet.",
+      "Die Erweiterung verändert bestehende Fraktionen indirekt, weil manche von zusätzlicher Kartenpräsenz, neuen Zielen oder bestimmten Heuerlingsfähigkeiten stärker profitieren als andere.",
+      "Der zentrale Spannungsbogen entsteht nicht nur beim Erwerb, sondern beim Ablauf der Kontrolle und der Frage, wer anschließend profitiert."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 5,
+    "parallel_play": 2,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Heuerlinge stehen auf der gemeinsamen Karte, beeinflussen Herrschaft, Bewegung und Kämpfe und werden zwischen Spielern weitergereicht. Fast jede Nutzung verändert damit auch die Optionen der Gegner.",
+    "tension": "Spannung entsteht durch den Wettlauf auf der Ruhmesleiste, die begrenzte Kontrollzeit und die drohende Übergabe einer gut positionierten Gruppe. Ein bevorstehender Kontrollwechsel kann ganze Zugfolgen prägen.",
+    "confrontation": "Viele Heuerlinge verstärken den ohnehin direkten Gebietskonflikt von Root. Selbst wirtschaftlichere Gruppen werden politisch relevant, weil ihre Kontrolle exklusiv ist und ihre Fähigkeiten Gegnern vorenthalten werden.",
+    "planning_vs_reacting": "Langfristige Fraktionspläne bleiben wichtig, doch Heuerlinge erhöhen den taktischen Anteil deutlich. Kontrollwechsel, Würfelwürfe, Karten und gegnerische Züge können eine geplante Nutzung schnell verändern.",
+    "uncertainty_and_luck": "Root behält seine Würfel- und Kartenunsicherheit; hinzu kommen variable Heuerlingskombinationen und schwer vollständig vorhersehbare Übergaben. Zufall setzt Rahmenbedingungen, während Positionierung, Timing und politische Entscheidungen meist den größeren Einfluss behalten.",
+    "communication": "Die Regeln verlangen keine Verhandlung, doch Drohungen, Absprachen und Argumente darüber, wer eine Gruppe erhalten oder angegriffen werden sollte, liegen nahe. Schweigsame Gruppen können das Modul dennoch vollständig spielen.",
+    "downtime_and_parallel_play": "Fremde Züge müssen aufmerksam verfolgt werden, weil sich Karte und Heuerlingskontrolle laufend ändern. Die zusätzlichen Optionen können Züge verlängern; sinnvolle parallele Planung ist wegen der hohen Reaktivität begrenzt.",
+    "humor": "Humor ist kein Kernziel. Er entsteht gelegentlich aus überraschenden Seitenwechseln, misslungenen Kämpfen oder der Schadenfreude, wenn eine zuvor hilfreiche Gruppe gegen ihren früheren Besitzer eingesetzt wird.",
+    "emotional_intensity": "Gelungene Übernahmen und taktische Kombinationen erzeugen Triumph, während eine ungünstige Übergabe oder ein durch Heuerlinge verstärkter Angriff deutlich frustrieren kann. Das Modul verschärft die bereits emotionale Konfliktdynamik von Root.",
+    "theme": "Die Gruppen wirken wie kleinere Waldland-Fraktionen mit eigenen Interessen und Fähigkeiten. Ihr wechselnder Dienst vermittelt glaubhaft opportunistische Bündnisse, auch wenn die genaue Kontrollmechanik abstrakt bleibt.",
+    "player_agency": "Spieler entscheiden über Erwerb, Einsatz, Positionierung und häufig auch über die politische Folge der Übergabe. Die Wirkung ist hoch, wird aber durch Würfel, Karten und gegnerische Eingriffe begrenzt.",
+    "mistakes_and_recovery": "Schlechte Positionierung kann dem nächsten Besitzer eine vorbereitete Streitmacht überlassen oder einen entscheidenden Angriff ermöglichen. Heuerlinge können Rückstände abfedern, garantieren aber keinen Ausgleich und können auch eine Führung verstärken."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "racing",
+      "indirect_competition",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Das Modul erhöht die Dichte der gemeinsamen Karte und fügt einen weiteren exklusiven Machtfaktor hinzu. Spieler konkurrieren um die Kontrolle, greifen Heuerlinge an, nutzen sie gegen gegnerische Positionen und berücksichtigen, wer sie später übernehmen könnte. Die genaue Interaktionsform hängt stark von den ausgewählten Gruppen ab: Manche wirken unmittelbar militärisch, andere über Karten, Mobilität oder wirtschaftliche Vorteile.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "timing",
+      "political_positioning",
+      "threat_assessment",
+      "spatial_reasoning",
+      "risk_management",
+      "tempo_management",
+      "opportunism",
+      "hand_management"
+    ],
+    "description": "Die Heuerlinge legen eine zusätzliche Entscheidungsschicht über die asymmetrischen Fraktionssysteme von Root. Man bewertet, wann man eine Gruppe gewinnt, welche ihrer Aktionen den eigenen Zug am stärksten ergänzt, wie viel Aufwand ihre Verteidigung rechtfertigt und welche Position nach dem Kontrollwechsel vertretbar ist. Dabei muss man die unterschiedlichen Wechselwirkungen mit allen beteiligten Fraktionen kennen.",
+    "interesting_dilemmas": "Eine starke Gruppe sofort maximal auszunutzen kann sie so positionieren, dass der nächste Besitzer einen verheerenden Gegenschlag erhält. Umgekehrt kann ein defensiver Einsatz wertvolles Tempo verschenken. Auch die Wahl des nächsten Kontrolleurs ist politisch heikel: Man möchte einen Rückständigen unterstützen, ohne ihm genau die Fähigkeit zu geben, die den eigenen Plan zerstört.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei Timing und Übergabe wirken oft über mehrere Züge. Besonders teuer ist es, Heuerlinge in einer Position zu hinterlassen, die ein Gegner unmittelbar gegen den früheren Besitzer oder für einen entscheidenden Punkteschub nutzen kann.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "player_order"
+    ],
+    "description": "Die Erweiterung übernimmt Roots Kampf- und Kartenunsicherheit und ergänzt sie um wechselnde Heuerlingskombinationen sowie schwer vorhersehbare gegnerische Nutzung. Die Kontrollmechanik ist grundsätzlich sichtbar, doch Zeitpunkt, Dauer und Folgen einer Übernahme lassen sich nicht vollständig festschreiben.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "forced_adaptation",
+      "uncertainty_creation",
+      "replay_variability",
+      "narrative_generation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Kleine Fraktionen und Söldnergruppen des Waldlands schließen sich vorübergehend den großen Mächten an und verfolgen dabei ihre eigenen charakteristischen Methoden.",
+    "integration_level": "integrated",
+    "description": "Jede Gruppe besitzt eine erkennbare Identität, die sich in ihrer Kartenpräsenz und ihren Fähigkeiten ausdrückt. Dass die Gruppen nur zeitweise dienen und anschließend die Seite wechseln, erzeugt passende opportunistische Bündnisse und kleine politische Geschichten. Die Ruhmes- und Kontrollwürfelmechanik bleibt dabei ein sichtbares abstraktes Steuerungssystem.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "tactical",
+      "political",
+      "opportunistic",
+      "dramatic",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wie Gegner die Karte verändern, ob sie auf der Ruhmesleiste eine Übernahme auslösen und welche Heuerlinge bald weitergereicht werden. Häufig werden Bedrohungen neu bewertet, mögliche Übergaben diskutiert und eigene Pläne angepasst.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "alliance_building"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "rivalry",
+      "anticipation",
+      "cleverness",
+      "pressure"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "surprise",
+      "regret",
+      "schadenfreude",
+      "hope"
+    ],
+    "description": "Das Modul verstärkt vor allem die Spannung vor Kontrollwechseln und die Rivalität um taktisch wertvolle Gruppen. Befriedigend sind Kombinationen, bei denen eine Heuerlingsfähigkeit genau eine Lücke der eigenen Fraktion schließt. Frust und Reue entstehen, wenn dieselbe Gruppe kurz darauf dem Gegner einen vorbereiteten Angriff ermöglicht."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Komik entsteht beiläufig aus wechselnden Loyalitäten, unerwarteten Kampfergebnissen und dem Kontrast zwischen den eigenwilligen Waldlandgruppen. Sie hängt stärker von der Tischrunde als vom Regelmodul selbst ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "blocking",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "resource_denial",
+      "alliance_conflict"
+    ],
+    "description": "Heuerlinge sind zusätzliche Akteure im Gebietskonflikt und können Angriffe, Herrschaft und Bewegungsräume erheblich verändern. Selbst nichtmilitärische Gruppen erzeugen Konflikt, weil nur ein Spieler ihre Vorteile kontrolliert. Die Übergabe kann politische Bündnisse fördern, aber auch gezielte Vergeltung ermöglichen.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Grundstruktur von Root bleibt erhalten, erhält aber zusätzliche Aktivierungen, Kontrollmarker und Sonderregeln. Erfahrene Gruppen integrieren die Heuerlinge meist flüssig in ihre Züge; bei neuen Kombinationen wird häufiger nachgelesen und über Wechselwirkungen nachgedacht.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Die Heuerlinge verlängern einzelne Züge durch weitere Optionen und Regelprüfungen. Da ihre Bewegung und Kontrolle die eigene Lage direkt verändern können, bleibt Beobachtung sinnvoll; dennoch kann die Wartezeit bei gründlichen oder grübelnden Spielern merklich steigen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Einzelregeln der Gruppen sind überschaubar, doch ihre Beherrschung verlangt Kenntnis der Root-Grundregeln, der beteiligten Fraktionen und zahlreicher Wechselwirkungen. Die eigentliche Tiefe liegt in Timing, Positionierung und Übergabepolitik.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die ausgewählten Heuerlinge verteilen zusätzliche Präsenz und Ziele auf der Karte. Früh wird abgeschätzt, welche Gruppe zur eigenen Fraktion passt und wer sie voraussichtlich zuerst kontrollieren kann.",
+    "midgame": "Mehrere Übernahmen und Übergaben verdichten den Konflikt. Heuerlinge werden in Angriffe, Verteidigung und Punktetempo eingebaut, während ihre künftige Loyalität zunehmend wichtig wird.",
+    "endgame": "Kurzfristige Kontrolle kann einen entscheidenden Zug ermöglichen oder einen Führenden angreifbar machen. Eine ungünstige Übergabe kann das Finale abrupt drehen, während eine gut vorbereitete Nutzung den eigenen Sieg absichert.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Sechs unterschiedliche Gruppen, ihre starken und schwachen Seiten sowie die Kombination mit zahlreichen Root-Fraktionen erzeugen viele Wechselwirkungen. Derselbe Heuerling kann je nach Karte, Fraktionsmix und politischer Lage eine völlig andere Rolle spielen. Die Varianz steigt weiter, wenn dieses Paket mit anderen Heuerlingssets kombiniert wird."
+  },
+  "friction_points": [
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche asymmetrische Sonderregeln",
+      "why_it_may_bother_some_players": "Jede Gruppe bringt eigene Fähigkeiten und Wechselwirkungen mit, die zusätzlich zu den bereits asymmetrischen Fraktionsregeln verstanden werden müssen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Verwaltung von Kontrolle und Zuständen",
+      "why_it_may_bother_some_players": "Ruhmesleiste, Kontrollmarker, Kontrollwürfel und zusätzliche Figuren erhöhen den Verwaltungsaufwand und können leicht übersehen werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr taktische Optionen und Wechselwirkungen",
+      "why_it_may_bother_some_players": "Die Frage, wie eine Gruppe jetzt und nach ihrer Übergabe wirkt, erweitert den ohnehin anspruchsvollen Entscheidungsraum von Root.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche Synergien mit Fraktionen und Kartenlagen",
+      "why_it_may_bother_some_players": "Bestimmte Heuerlinge ergänzen einzelne Fraktionen oder Ausgangslagen deutlich besser als andere; erfahrene Gruppen müssen diese Kombinationen politisch und taktisch einordnen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Folgen der Weitergabe",
+      "why_it_may_bother_some_players": "Die Wahl oder Bestimmung des nächsten Kontrolleurs kann im späten Spiel erheblichen Einfluss darauf haben, wer gewinnt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "snowballing",
+      "aspect": "Heuerlinge können eine starke Position verstärken",
+      "why_it_may_bother_some_players": "Obwohl das System Rückstände teilweise berücksichtigt, kann eine gut passende Gruppe einem bereits führenden Spieler zusätzliches Tempo oder militärische Sicherheit geben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Verlängerte Züge durch Zusatzaktionen",
+      "why_it_may_bother_some_players": "Mehr Figuren und Fähigkeiten schaffen weitere Entscheidungszweige, wodurch besonders bei neuen oder gründlichen Spielern längere Züge entstehen können.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root besonders in kleineren Runden mit mehr Kartenpräsenz und Konflikt spielen möchten",
+      "gerne wechselnde taktische Werkzeuge in bestehende asymmetrische Strategien einbauen",
+      "ständig beobachten möchten, wie gegnerische Züge die eigene Position verändern",
+      "politische Entscheidungen über temporäre Bündnisse und Machtübergaben mögen",
+      "Freude an vielen fraktionsabhängigen Wechselwirkungen und deren Entdeckung haben",
+      "emergente Geschichten über Seitenwechsel, Vergeltung und opportunistische Allianzen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Root möglichst ohne zusätzliche Sonderregeln und Verwaltungsmarker spielen möchten",
+      "eine langfristige Strategie mit möglichst wenigen taktischen Störungen verfolgen wollen",
+      "Kingmaking und politisch folgenreiche Übergaben stark ablehnen",
+      "direkte Angriffe und dichte Gebietskonkurrenz frustrierend finden",
+      "bei asymmetrischen Kombinationen eine leicht erkennbare und stabile Balance erwarten",
+      "während fremder Züge möglichst wenig beobachten oder warten möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "political",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "highly_variable",
+      "group_dependent",
+      "spatial",
+      "opportunistic"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "tactical_area_control",
+      "political_control_transfer",
+      "high_interaction_expansion",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Modulare Erweiterung für asymmetrischen Gebietskonflikt",
+    "secondary_experience_families": [
+      "Taktische Kontrolle neutraler Kräfte",
+      "Politische Machtübergabe",
+      "Kartenverdichtung für kleinere Runden"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dieses nicht eigenständig spielbare Root-Modul fügt sechs Heuerlingsgruppen hinzu, die zunächst neutral auf der Karte stehen und über die Ruhmesleiste zeitweise kontrolliert werden. Ihre unterschiedlichen Fähigkeiten ergänzen Bewegung, Kampf, Kartenökonomie und Gebietskontrolle. Der Kernreiz liegt in der temporären Nutzung: Eine Gruppe soll den eigenen Plan beschleunigen, wird später aber an einen anderen Spieler weitergegeben und kann gegen ihren früheren Besitzer wirken. Das macht Root besonders in kleinen Runden dichter, taktischer und politischer. Interaktion und Beobachtungsbedarf sind sehr hoch; langfristige Fraktionspläne bleiben relevant, müssen jedoch häufiger an Kontrollwechsel, Kämpfe und gegnerische Entscheidungen angepasst werden. Das Paket passt zu Gruppen, die asymmetrische Wechselwirkungen, direkte Kartenkonkurrenz und emergente Geschichten mögen. Zusätzliche Sonderregeln, Verwaltungsaufwand, längere Züge und potenziell spielentscheidende Übergaben können dagegen stören.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag asymmetrische Fähigkeiten",
+      "mag politischen Gebietskonflikt",
+      "mag emergente Geschichten",
+      "mag hohe Variabilität",
+      "mag temporäre Kontrolle neutraler Kräfte"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine zusätzlichen Regelmodule",
+      "mag keine direkte Konfrontation",
+      "mag keine politisch folgenreichen Übergaben",
+      "möchte geringe Verwaltungsdichte",
+      "möchte wenig Analyseparalyse",
+      "bevorzugt stabile langfristige Planung",
+      "mag keine gruppenabhängige Balance"
+    ],
+    "comparison_keywords": [
+      "hirelings",
+      "temporary_control",
+      "asymmetric_conflict",
+      "high_interaction",
+      "area_control",
+      "political",
+      "tactical",
+      "reactive",
+      "control_transfer",
+      "variable_setup",
+      "story_generating",
+      "small_group_scaling"
+    ],
+    "embedding_text": "Root: Marodeur-Heuerlinge und Heuerlinge Schachtel ist eine modulare Erweiterung, die sechs kleine, asymmetrische Gruppen als neutrale Kräfte auf die gemeinsame Karte bringt. Spieler gewinnen ihre zeitlich begrenzte Kontrolle über die Ruhmesleiste und nutzen individuelle Fähigkeiten für Kampf, Bewegung, Herrschaft, Kartenökonomie oder besondere Wege durch das Waldland. Die zentrale Entscheidung ist nicht nur, welche Gruppe den eigenen Fraktionsplan am besten ergänzt, sondern wie sie eingesetzt und positioniert werden soll, bevor ihre Kontrolle endet. Eine maximal ausgenutzte Streitmacht kann anschließend einem Gegner als vorbereitete Waffe dienen. Dadurch entstehen politische Übergaben, neue Bedrohungsbewertungen und häufige taktische Anpassungen. Das Modul erhöht Kartenpräsenz und Konfliktdichte besonders in kleineren Root-Runden. Interaktion, Konfrontation und Gegnerbeobachtung sind sehr hoch; Kommunikation ist nicht vorgeschrieben, aber Drohungen, Absprachen und Argumente über den nächsten Kontrolleur liegen nahe. Würfel, Karten, variable Heuerlingsauswahl und gegnerische Entscheidungen erzeugen Unsicherheit, während Timing und Positionierung ein starkes Kontrollgefühl erhalten. Wechselnde Loyalitäten passen thematisch zum opportunistischen Waldlandkonflikt und erzeugen Geschichten über Bündnisse, Vergeltung und überraschende Seitenwechsel. Reibung entsteht durch zusätzliche Sonderregeln, Zustandsverwaltung, längere Entscheidungsbäume, ungleiche Fraktionssynergien und potenziell spielentscheidende Übergaben. Geeignet ist das Paket für Root-Gruppen, die dichten Gebietskonflikt, hohe Variabilität und temporäre taktische Werkzeuge mögen; weniger für Spieler, die ein schlankes, planstabiles oder politisch neutrales Erlebnis suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Balance einzelner Heuerlings- und Fraktionskombinationen hängt stark von Karte, Besetzung, Erfahrung und den zusätzlich verwendeten Root-Modulen ab.",
+      "Downtime und Kommunikationsintensität variieren deutlich mit der Regelsicherheit und politischen Spielweise der Gruppe."
+    ]
+  }
+}

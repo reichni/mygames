@@ -1,0 +1,366 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Spirit Island – Natur Erwacht",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung vertieft Spirit Island mit neuen Geistern, Aspekten, Mächten und Szenarien sowie dem zentralen Incarna-Konzept: Einige Geister manifestieren einen beweglichen oder sich entwickelnden Teil ihrer selbst direkt auf der Insel. Man plant gemeinsam, kombiniert sehr unterschiedliche Fähigkeiten und versucht, die Ausbreitung der Invasoren durch Kontrolle, Zerstörung und Furcht zu brechen. Das Erlebnis bleibt anspruchsvoll, kooperativ und stark verzahnt, wird aber noch asymmetrischer und experimenteller.",
+    "core_hook": "Incarna lassen bestimmte Geister als konkrete, regelwirksame Präsenz auf der Insel auftreten und verbinden räumliche Positionierung mit individueller Entwicklung.",
+    "player_mindset": "Welche Bedrohungen müssen wir sofort entschärfen, welche dürfen wir bewusst hinnehmen, und wie verzahnen wir unsere stark asymmetrischen Kräfte über langsame und schnelle Phasen hinweg?",
+    "one_paragraph_summary": "Natur Erwacht ist keine eigenständige Erfahrung, sondern eine umfangreiche Vertiefung für Spirit Island. Die Erweiterung richtet sich vor allem an Gruppen, die das kooperative Krisenmanagement des Grundsystems bereits beherrschen und mehr asymmetrische Geister, ungewöhnliche Regelideen und variable Kombinationen suchen. Besonders prägend sind die Incarna, durch die einzelne Geister räumlich greifbarer werden und neue Positionsfragen erhalten. Gleichzeitig erhöhen zusätzliche Sonderregeln, Zustände und Wechselwirkungen die kognitive Belastung. Kommunikation ist wichtig, doch das Spiel belohnt verteilte Verantwortung stärker als eine vollständig zentralisierte Gruppenplanung."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt Wachstum, gewinnt Energie und Machtkarten, spielt Kräfte mit unterschiedlichen Geschwindigkeiten und Elementen aus und stimmt sich darüber ab, welche Länder geschützt, kontrolliert oder aufgegeben werden. Dabei plant jeder Geist seine eigene Entwicklung und kombiniert seine Fähigkeiten mit denen der anderen, um Invasoren zu verschieben, zu schwächen, zu vernichten oder durch Furcht zur Flucht zu bringen. Die neuen Incarna-Geister müssen zusätzlich berücksichtigen, wo ihre besondere Manifestation steht, wie sie sich bewegt und welche Fähigkeiten oder Zustände an sie gebunden sind.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Verzahnte Krisenbewältigung",
+        "explanation": "Bedrohungen werden gemeinsam priorisiert, während jeder Geist andere Probleme besonders effizient lösen kann. Gute Absprachen vermeiden Doppelarbeit und schaffen Kombinationen, ohne dass alle Details zentral geplant werden müssen."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Ausgeprägte Geisteridentitäten",
+        "explanation": "Die neuen Geister unterscheiden sich nicht nur in Stärkeverteilungen, sondern in ihren räumlichen Regeln, Entwicklungswegen und ihrem Umgang mit Präsenz, Incarna, Dahan und Invasoren."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Mehrstufiges Bedrohungspuzzle",
+        "explanation": "Man bewertet kommende Verwüstungen und Bauaktionen, ordnet begrenzte Kräfte nach Geschwindigkeit und Reichweite zu und sucht nach Lösungen, die zugleich die langfristige Position verbessern."
+      },
+      {
+        "type": "combo_building",
+        "label": "Element- und Kraftkombinationen",
+        "explanation": "Machtkarten liefern nicht nur Effekte, sondern auch Elemente für angeborene Fähigkeiten. Dadurch entstehen Züge, deren Wert aus sorgfältig abgestimmten Schwellenwerten und Synergien hervorgeht."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Manifestation durch Incarna",
+        "explanation": "Bei mehreren neuen Geistern wird die Position einer besonderen Manifestation zum Kern ihrer Reichweite, Entwicklung oder Wirkung und macht Bewegung auf der Insel strategisch bedeutsamer."
+      }
+    ],
+    "distinctive_traits": [
+      "Incarna sind keine einheitliche Zusatzfigur, sondern werden von jedem betroffenen Geist anders verwendet, etwa als bewegliches Wirkungszentrum, Entwicklungsanker oder verwundbare Manifestation.",
+      "Die Erweiterung setzt auf komplexe, stark charakterisierte Geister, deren Sonderregeln das vertraute System gezielt verbiegen, statt lediglich neue Varianten bekannter Rollen anzubieten.",
+      "Neue Aspekte verändern bestehende Geister teilweise grundlegend und können vertraute Spielweisen neu ausrichten, ohne einen vollständig neuen Geist einzuführen.",
+      "Die Kombination aus neuen Geistern, Aspekten, Machtkarten, Szenarien und weiteren modularen Inhalten steigert vor allem die systemische Vielfalt des Gesamtspiels.",
+      "Die thematische Identität entsteht aus regelmechanischem Verhalten: Geister fühlen sich durch Reichweite, Wachstum, Bewegung und Kraftaufbau unterschiedlich an, nicht nur durch Illustration oder Text."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 8,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 9,
+    "narrative_emergence": 7,
+    "player_agency": 9,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kooperation ist mechanisch eng: Verschieben, Verteidigen, Furcht, Schaden und Reichweitenhilfe können Probleme für andere Geister vorbereiten oder vollständig lösen. Dennoch verwaltet jeder einen eigenen Geist und kann Teilprobleme zeitweise selbstständig bearbeiten.",
+    "tension": "Die Invasoren kündigen einen Teil ihrer nächsten Aktionen an, wodurch sichtbare Krisen und harte Priorisierungen entstehen. Eskalierende Ausbreitung, drohende Verödung und begrenzte Zeit halten den Druck hoch.",
+    "confrontation": "Der Konflikt richtet sich gegen das Spielsystem, nicht gegeneinander. Meinungsverschiedenheiten betreffen Prioritäten und Ressourceneinsatz, während direkte Schädigung anderer Spieler praktisch keine Rolle spielt.",
+    "planning_vs_reacting": "Wachstum, Kartenrückgewinnung, Energieökonomie und Elementkombinationen verlangen langfristige Planung. Neue Invasorenkarten, Furchteffekte und Machtkarten erzwingen zugleich regelmäßige taktische Neubewertung.",
+    "uncertainty_and_luck": "Kartenziehen bestimmt neue Optionen und die Invasorenfolge, doch viele Gefahren werden vor ihrer Ausführung sichtbar. Zufall verändert das Puzzle, entscheidet es aber meist weniger stark als Priorisierung, Positionierung und Kooperation.",
+    "communication": "Absprachen über Zuständigkeiten, Reichweiten, Verschiebungen und benötigte Unterstützung sind zentral. Vollständige Transparenz ermöglicht detaillierte Planung, kann aber bei zu viel Mikromanagement den Spielfluss bremsen.",
+    "downtime_and_parallel_play": "Die Geisterphase erlaubt viel gleichzeitiges Planen und Ausführen. Wartezeit entsteht vor allem, wenn komplexe Geister ihre Kombinationsmöglichkeiten lange prüfen oder die Gruppe jeden Einzelschritt gemeinsam optimiert.",
+    "humor": "Das System zielt eher auf Bedrohung, Ermächtigung und thematische Konsequenz als auf Komik. Gelegentliche absurde Kettenreaktionen oder drastische Überlösungen können am Tisch dennoch Lachen auslösen.",
+    "emotional_intensity": "Knapp verhinderte Verwüstungen, starke Kombinationszüge und plötzliche Furchtkaskaden erzeugen Erleichterung und Triumph. Übersehene Reichweiten oder eskalierende Problemgebiete können entsprechend frustrieren.",
+    "theme": "Die Geister verändern die Insel auf eine Weise, die ihrer Identität entspricht. Incarna verstärken dies, weil manche Wesen nun als konkrete Manifestation räumlich handeln, wachsen oder gefährdet werden.",
+    "player_agency": "Trotz Kartenziehen bietet das System viele kontrollierbare Hebel: Wachstum, Kartenwahl, Geschwindigkeit, Zielgebiet, Elemente und Kooperation. Niederlagen wirken meist als Folge kumulierter Entscheidungen statt eines einzelnen Zufallsschlags.",
+    "mistakes_and_recovery": "Fehler können durch zusätzliche Invasoren, Verödung und verlorenes Tempo mehrere Runden nachwirken. Starke Synergien und Furchteffekte erlauben Erholung, doch ein weit eskalierter Inselzustand lässt sich nicht beliebig zurücksetzen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Alle arbeiten gegen dieselbe Invasorenstruktur, teilen aber keine identischen Werkzeuge. Interaktion entsteht durch räumliche Überschneidungen, vorbereitende Verschiebungen, gemeinsame Furchterzeugung und die Frage, wer welches Problem effizient übernimmt. Die Erweiterung fördert diese Verzahnung durch Geister, deren besondere Positionen und Zustände für die gemeinsame Planung relevant sind.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "resource_management",
+      "combo_building",
+      "spatial_reasoning",
+      "prioritization",
+      "cooperation",
+      "action_efficiency",
+      "hand_management",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen reichen von langfristigen Wachstumspfaden und Kartenzyklen bis zur konkreten Zuordnung einzelner Kräfte zu bedrohten Ländern. Bei Incarna-Geistern kommt hinzu, wann und wohin die Manifestation bewegt oder entwickelt wird und welche Risiken ihre Position erzeugt.",
+    "interesting_dilemmas": "Häufig muss man zwischen sofortiger Schadensbegrenzung und langfristigem Aufbau wählen. Eine Verwüstung kann bewusst zugelassen werden, wenn dadurch Kräfte für gefährlichere Kettenreaktionen frei werden; eine langsame, starke Kraft kann langfristig besser sein, obwohl eine schnelle Lösung kurzfristig sicherer wirkt. Auch die Entscheidung, den eigenen Geist optimal zu entwickeln oder Ressourcen in ein gemeinsames Problem zu investieren, bleibt wiederkehrend.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei Reichweite, Geschwindigkeit, Elementschwellen oder Priorisierung können ganze Aktionsketten entwerten. Strategische Fehlentwicklungen wirken länger, während einzelne taktische Fehler gelegentlich durch Mitspieler oder Furchteffekte aufgefangen werden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "random_events",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Unsicherheit entsteht aus der Reihenfolge der Invasorenkarten, gezogenen Machtkarten, Furchtkarten und – bei Verwendung – Ereignissen. Viele Konsequenzen werden jedoch schrittweise angekündigt, sodass die Gruppe mit unvollständiger, aber reichhaltiger Information plant.",
+    "luck_function": [
+      "tactical_variability",
+      "forced_adaptation",
+      "uncertainty_creation",
+      "replay_variability",
+      "narrative_generation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Naturgeister verteidigen ihre Insel und deren Bewohner gegen koloniale Invasoren; Natur Erwacht betont Geister, die sich als Incarna unmittelbar auf der Insel manifestieren.",
+    "integration_level": "integrated",
+    "description": "Wachstum, Präsenz, Reichweite, Furcht und die Veränderung von Landschaften übersetzen die Identität der Geister in Entscheidungen. Die Incarna-Regeln machen bestimmte Geister körperlicher und ortsgebundener: Ihre Manifestation ist nicht bloß ein Marker, sondern beeinflusst, wie sie sich bewegen, entwickeln und Kräfte ausüben.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "collaborative",
+      "focused",
+      "strategic",
+      "puzzle_like",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge treten in den Hintergrund. Während der gemeinsamen Geisterphase prüfen alle ihre Karten, Elemente und Reichweiten, melden mögliche Lösungen und passen Pläne aneinander an. In der Invasorenphase verfolgt die Gruppe gemeinsam die Konsequenzen und aktualisiert ihre Prioritäten.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "relief",
+      "triumph",
+      "frustration",
+      "anticipation",
+      "camaraderie",
+      "surprise"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierten Druck und die Befriedigung, mehrere Systeme sauber ineinandergreifen zu lassen. Besonders starke Momente entstehen, wenn eine scheinbar unkontrollierbare Lage durch abgestimmte Kräfte kippt oder ein Geist seine charakteristische Macht voll entfaltet."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht eher aus überdimensionierten Lösungen, unerwarteten Kettenreaktionen oder Kommentaren der Gruppe als aus bewusst komischen Regeln oder Texten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern besteht kein struktureller Konflikt; sie verfolgen vollständig gemeinsame Ziele. Reibung kann nur sozial aus unterschiedlichen Einschätzungen oder einem zu dominanten Planungsstil entstehen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen offener, weitgehend simultaner Planung und klar abgewickelten Systemphasen. Wenn die Gruppe Zuständigkeiten verteilt, entsteht ein konzentrierter Rhythmus; der Versuch, jede mögliche Kombination kollektiv zu berechnen, kann ihn deutlich verlangsamen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Wartezeit ist gering, weil die Spieler gleichzeitig planen und viele Effekte gemeinsam verfolgen. Wahrgenommene Pausen entstehen bei komplexen Geistern, langen Kombinationsprüfungen oder wenn ein Spieler seine Entscheidung erst nach allen anderen beginnt.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur bleibt systematisch, doch die Erweiterung setzt erhebliche Vertrautheit mit Spirit Island voraus. Meisterschaft entsteht weniger aus dem bloßen Erinnern von Regeln als aus dem Verständnis von Tempo, Elementökonomie, räumlicher Reichweite und geisterübergreifenden Synergien.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Wachstumsrichtung, erste Kartenzyklen und räumliche Zuständigkeiten festgelegt. Die Geister wirken oft noch begrenzt, während bereits sichtbar wird, welche Regionen später eskalieren könnten.",
+    "midgame": "Die Insel füllt sich mit miteinander verknüpften Problemen, zugleich erreichen die Geister stärkere Elementschwellen und größere Reichweite. Hier entscheidet sich häufig, ob die Gruppe nur reagiert oder die Initiative übernimmt.",
+    "endgame": "Mit wachsender Macht und sinkender Furchtschwelle können große Kombinationszüge die Lage rasch drehen. Das Ende kann als befriedigender Durchbruch wirken, aber auch plötzlich eintreten, wenn eine neue Furchtstufe die Siegbedingung vereinfacht oder eine Verlustbedingung unerwartet erreicht wird.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Neue Geister, Aspekte, Machtkarten, Szenarien und weitere Module treffen auf die bereits variable Insel-, Gegner- und Geisterstruktur. Vor allem die Kombination unterschiedlicher Geister verändert Zuständigkeiten, Synergien und räumliche Prioritäten grundlegend. Die Erweiterung erhöht daher nicht nur die Menge an Inhalt, sondern auch die Zahl qualitativ verschiedener Spielsituationen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr großer kombinatorischer Entscheidungsraum",
+      "why_it_may_bother_some_players": "Viele offene Informationen, Elementschwellen, Reichweiten und mögliche Kooperationen laden dazu ein, Züge vollständig auszurechnen. Perfektionistische Gruppen können dadurch erheblich an Tempo verlieren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Individuelle Sonderregeln der Geister und Incarna",
+      "why_it_may_bother_some_players": "Die neuen Inhalte setzen auf stark eigenständige Regelmodelle. Wer einheitliche, leicht übertragbare Abläufe bevorzugt, kann das Nachschlagen und Interpretieren geisterspezifischer Details als belastend empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene Information und gemeinsame Optimierung",
+      "why_it_may_bother_some_players": "Eine sehr erfahrene oder dominante Person kann versuchen, die Züge anderer mitzusteuern. Die hohe individuelle Komplexität der Geister begrenzt dies teilweise, verhindert es aber nicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kumulative Folgen übersehener Bedrohungen",
+      "why_it_may_bother_some_players": "Eine falsch priorisierte Region kann zusätzliche Gebäude, Verödung und Folgeprobleme erzeugen. Fehler werden dadurch oft erst später vollständig sichtbar und sind dann teuer zu korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Hohe Zustands- und Effekt­dichte",
+      "why_it_may_bother_some_players": "Incarna-Zustände, Geistersonderregeln und zahlreiche gleichzeitige Effekte erhöhen den Verwaltungsaufwand gegenüber einem schlankeren kooperativen Spiel.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Sieg über wechselnde Furchtbedingungen",
+      "why_it_may_bother_some_players": "Eine Partie kann nach langer Krisenbewältigung plötzlich enden, sobald die aktuelle Furchtstufe eine erfüllbare Siegbedingung freigibt. Manche empfinden dies als thematischen Zusammenbruch des Widerstands, andere als weniger klimaktisch.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "komplexe kooperative Probleme gerne in Zuständigkeiten aufteilen und anschließend wieder zusammenführen",
+      "stark asymmetrische Rollen mit eigenen Regeln und Lernkurven mögen",
+      "langfristige Entwicklung mit taktischer Krisenreaktion verbinden möchten",
+      "Freude an räumlicher Planung, Elementkombinationen und mehrstufigen Synergien haben",
+      "thematische Identität vor allem durch Mechanismen statt durch vorgegebene Erzähltexte erleben möchten",
+      "bereits mit Spirit Island vertraut sind und gezielt experimentellere Inhalte suchen",
+      "hohe Variabilität und wiederholtes Erlernen unterschiedlicher Spielstile schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine eigenständig spielbare Erweiterung oder einen sanften Einstieg in Spirit Island suchen",
+      "bei kooperativen Spielen möglichst wenige Sonderregeln und Zustände verwalten möchten",
+      "offene Gruppenplanung schnell als anstrengend oder übergriffig empfinden",
+      "kurze, intuitive Entscheidungen statt detaillierter Kombinationsprüfung bevorzugen",
+      "Zufall vollständig vermeiden oder umgekehrt starke dramatische Glücksschwankungen erwarten",
+      "ein leichtes, humorvolles oder primär erzählgetriebenes Kooperationserlebnis suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "strategic",
+      "tactical",
+      "highly_interactive",
+      "puzzle_like",
+      "thematic",
+      "high_agency",
+      "highly_variable",
+      "group_dependent",
+      "spatial",
+      "combo_driven",
+      "methodical"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_cooperative_puzzle",
+      "high_interaction_cooperative",
+      "spatial_crisis_management",
+      "combo_driven_defense",
+      "thematic_systemic_cooperation"
+    ],
+    "primary_experience_family": "Komplexes asymmetrisches Kooperationspuzzle",
+    "secondary_experience_families": [
+      "Räumliches Krisenmanagement",
+      "Kartengetriebener Kraftaufbau",
+      "Thematische Systemverteidigung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Natur Erwacht erweitert Spirit Island um anspruchsvolle Geister, Aspekte, Mächte und Szenarien sowie Incarna: besondere Manifestationen, deren Position und Entwicklung für einzelne Geister zentral sind. Die Gruppe plant Wachstum, Karten, Elemente und räumliche Effekte, um angekündigte Invasorenaktionen zu verhindern, umzulenken oder bewusst hinzunehmen. Das Erlebnis ist hochgradig kooperativ, analytisch und thematisch integriert; Interaktion entsteht durch Zuständigkeitsverteilung, vorbereitende Effekte und geisterübergreifende Kombinationen. Zufall verändert über Karten und optionale Ereignisse die Lage, während offene Informationen und zahlreiche kontrollierbare Entscheidungen ein starkes Gefühl von Einfluss erhalten. Vieles kann parallel geplant werden, doch der enorme Kombinationsraum birgt Analyseparalyse und dominante Gruppenplanung. Besonders passend ist die Erweiterung für erfahrene Spirit-Island-Gruppen, die noch stärkere Asymmetrie, räumliche Sondermechanismen und langfristig hohe Variabilität suchen.",
+    "preference_match_signals": [
+      "mag komplexe Kooperation",
+      "mag stark asymmetrische Rollen",
+      "mag strategische Planung und taktische Anpassung",
+      "mag räumliche Krisenpuzzles",
+      "mag Combo- und Elementoptimierung",
+      "mag hohe thematische Integration",
+      "mag hohe Variabilität",
+      "mag offene strategische Kommunikation"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine hohe Regel- und Zustandsdichte",
+      "möchte kurze intuitive Entscheidungen",
+      "mag keine Analyseparalyse",
+      "mag keine offene Gruppenoptimierung",
+      "sucht einen einfachen Einstieg",
+      "möchte ein eigenständig spielbares Produkt",
+      "bevorzugt geringe Asymmetrie"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "asymmetric",
+      "incarna",
+      "spatial",
+      "crisis_management",
+      "high_agency",
+      "combo_driven",
+      "thematic",
+      "strategic",
+      "tactical",
+      "open_information",
+      "high_variability",
+      "analysis_paralysis",
+      "shared_board"
+    ],
+    "embedding_text": "Spirit Island – Natur Erwacht ist eine komplexe Erweiterung für das kooperative Inselverteidigungssystem. Die Spieler entwickeln stark asymmetrische Naturgeister, wählen Wachstum, verwalten Energie und Karten, sammeln Elemente für angeborene Fähigkeiten und ordnen schnelle sowie langsame Kräfte räumlichen Bedrohungen zu. Zentral neu sind Incarna, besondere Manifestationen einzelner Geister, deren Position, Bewegung, Zustand oder Entwicklung den jeweiligen Spielstil prägt. Die Gruppe sieht viele kommende Invasorenaktionen im Voraus und entscheidet, welche Verwüstungen, Bauaktionen und Ausbreitungen verhindert, verschoben oder bewusst akzeptiert werden. Interaktion ist hoch: Kräfte bereiten Ziele füreinander vor, Zuständigkeiten überschneiden sich, Furcht wird gemeinsam erzeugt und räumliche Hilfe kann ganze Aktionsketten ermöglichen. Gleichzeitig besitzt jeder Geist ein anspruchsvolles eigenes Puzzle, sodass viel parallel geplant werden kann. Zufall durch Invasoren-, Macht-, Furcht- und optionale Ereigniskarten erzwingt Anpassung, dominiert aber selten die Entscheidungen; das Kontrollgefühl bleibt hoch. Das Spiel wirkt angespannt, analytisch, methodisch und stark thematisch integriert. Erfolgreiche Kombinationen erzeugen Befriedigung, Erleichterung und Triumph, während übersehene Reichweiten oder eskalierende Gebiete hart nachwirken können. Die enorme Zahl offener Möglichkeiten birgt deutliche Analyseparalyse, und offene Information kann dominante Gruppenplanung fördern. Natur Erwacht passt besonders zu erfahrenen Spirit-Island-Spielern, die experimentelle Asymmetrie, räumliches Krisenmanagement, komplexe Synergien und sehr hohe Wiederspielvariabilität suchen; für einen einfachen Einstieg oder schlanke Kooperation ist es weniger geeignet."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Wirkung auf Downtime und Gruppenabhängigkeit variiert stark mit Erfahrung, gewählten Geistern und dem Planungsstil der Gruppe.",
+      "Einzelne Bewertungen zu Dramaturgie und Comeback-Potenzial hängen von den kombinierten Gegnern, Szenarien und weiteren verwendeten Erweiterungsmodulen ab."
+    ]
+  }
+}

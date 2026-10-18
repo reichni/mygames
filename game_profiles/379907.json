@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Zombicide 2. Edition – Rio Z Janeiro",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Kampagnenerweiterung für Zombicide 2. Edition führt eine Gruppe Überlebender durch ein von Zombies überranntes Rio de Janeiro. Man durchsucht Gebäude, verbessert Ausrüstung, erfüllt Missionsziele und versucht, wachsende Horden durch koordinierte Bewegung und massiven Würfeleinsatz zu kontrollieren. Das Erlebnis ist actionreich, kooperativ und bewusst spektakulär, mit Kampagnenfortschritt und überraschenden Wendungen statt präzise berechenbarer Planung.",
+    "core_hook": "Eine verzweigte Kampagne verbindet das bekannte Würfel- und Hordenmanagement von Zombicide mit fortlaufenden Entscheidungen, Überraschungskarten und einer Tageszeit, die Sicht und Zombieverhalten verändert.",
+    "player_mindset": "Wie teilen wir Waffen, Positionen und Aktionen so auf, dass wir das aktuelle Ziel erreichen, niemanden zurücklassen und die nächste Eskalation der Horde überstehen?",
+    "one_paragraph_summary": "Rio Z Janeiro erweitert Zombicide 2. Edition um eine zusammenhängende Kampagne mit neuen Überlebenden, Zombies, Ausrüstung und Missionsregeln. Im Zentrum bleibt das gemeinsame taktische Räumen von Straßenzügen und Gebäuden: Lärm lenkt Gegner, Erfahrung erhöht zugleich die Kampfkraft und die Gefahr, und schlechte Würfe oder ungünstige Spawnfolgen können sichere Pläne plötzlich kippen. Kampagnenentscheidungen, Überraschungen und die wechselnde Tageszeit geben den Szenarien mehr Zusammenhang und Atmosphäre. Die Kooperation ist eng, aber offen besprochene Züge bergen ein deutliches Alpha-Spieler-Risiko."
+  },
+  "core_experience": {
+    "what_you_do": "Die Gruppe bewegt Überlebende über modulare Stadtpläne, öffnet Gebäude, sucht nach Ausrüstung, bekämpft Zombiegruppen mit Würfeln und arbeitet unter Zeit- und Positionsdruck auf wechselnde Missionsziele hin. Zwischen den Missionen werden Folgen und Fortschritte der Kampagne verwaltet; innerhalb der Szenarien müssen Waffen, Spezialfähigkeiten und sichere Wege gemeinsam abgestimmt werden.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Überleben unter wachsendem Druck",
+        "explanation": "Die Gruppe muss Aktionen, Ausrüstung und Positionen koordinieren, weil einzelne Figuren schnell eingeschlossen werden können und Fehler häufig alle betreffen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation gegen eskalierende Horden",
+        "explanation": "Spawnkarten, Würfelergebnisse, Überraschungen und veränderte Sichtbedingungen zwingen dazu, Pläne laufend an neue Gefahren anzupassen."
+      },
+      {
+        "type": "storytelling",
+        "label": "Fortlaufende Zombie-Kampagne",
+        "explanation": "Verknüpfte Missionen, Entscheidungen und Überraschungskarten geben den Gefechten einen stärkeren narrativen Zusammenhang als isolierte Standardszenarien."
+      },
+      {
+        "type": "risk_management",
+        "label": "Machtgewinn als Eskalationsrisiko",
+        "explanation": "Erfahrung schaltet stärkere Fähigkeiten frei, erhöht aber zugleich die Gefahrenstufe und damit Zahl und Qualität der auftauchenden Zombies."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kampagne verbindet einzelne Massengefechte durch fortlaufende Entscheidungen und Konsequenzen.",
+      "Tag und Nacht verändern Sichtweiten und taktische Prioritäten, statt nur als atmosphärische Kulisse zu dienen.",
+      "Überraschungskarten bringen geskriptete Wendungen direkt in laufende Missionen.",
+      "Das Spiel kombiniert leicht zugängliche Würfelkämpfe mit räumlichem Hordenmanagement und starkem Eskalationsgefühl.",
+      "Der Schauplatz Rio de Janeiro prägt Karten, Figuren und Szenarien, während der mechanische Kern klar Zombicide bleibt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 2,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kooperation ist eng: Positionierung, Zielreihenfolge, Ausrüstungstausch und die Aktivierung besonderer Fähigkeiten müssen aufeinander abgestimmt werden. Es gibt kaum gegnerische Spielerinteraktion, aber die Entscheidungen der Mitspieler bestimmen unmittelbar die eigenen Möglichkeiten und Risiken.",
+    "tension": "Spannung entsteht durch anwachsende Spawnmengen, begrenzte Fluchtwege, Missionsdruck und die Gefahr, dass ein einzelner ungünstiger Zug eine Kettenreaktion auslöst. Nachtregeln und Kampagnenüberraschungen verstärken die Unsicherheit.",
+    "confrontation": "Der Konflikt richtet sich fast vollständig gegen das Spielsystem. Zwischen den Spielern kann es Diskussionen über Prioritäten geben, aber keine vorgesehene direkte Gegnerschaft.",
+    "planning_vs_reacting": "Routen, Zielreihenfolge und Rollenverteilung lassen sich vorausplanen, doch Spawnkarten, Würfel und Überraschungen begrenzen die Reichweite verlässlicher Pläne. Erfolgreiche Gruppen verbinden einen groben Missionsplan mit kurzfristiger Neupriorisierung.",
+    "uncertainty_and_luck": "Kampfresultate, gefundene Ausrüstung und Zombie-Spawns sind zufallsabhängig. Gute Positionierung und passende Waffen reduzieren Risiken, verhindern aber keine dramatischen Ausreißer; Zufall dient vor allem der Eskalation und erzwingt Anpassung.",
+    "communication": "Offene strategische Diskussion ist ein Kernbestandteil. Die Gruppe bespricht Bewegungsfolgen, Angriffsziele, Ausrüstung und Rettungsaktionen, wobei sehr bestimmende Personen leicht die Entscheidungen anderer übernehmen können.",
+    "downtime_and_parallel_play": "Züge werden nacheinander ausgeführt und können bei vielen Figuren oder komplexen Gefechten dauern. Da sich die Lage laufend verändert und gemeinsame Planung wichtig ist, bleibt man meist beteiligt; echte parallele Abwicklung ist jedoch gering.",
+    "humor": "Komik entsteht vor allem aus übertriebenen Zombie-Massen, spektakulären Fehlschlägen, absurden Rettungsaktionen und Schadenfreude über unerwartete Würfelergebnisse. Wie stark dies hervortritt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Knapp überlebte Angriffe, plötzliche Horden und entscheidende Würfe erzeugen starke Erleichterung, Panik und Triumph. Kampagnenfolgen können Niederlagen oder Opfer zusätzlich aufladen.",
+    "theme": "Bewegung, Lärm, Sicht, Waffenwirkung und anwachsende Horden erzeugen nachvollziehbare Zombie-Action. Die Rio-Kulisse und Kampagnenereignisse geben dem bekannten System lokalen und narrativen Charakter, auch wenn viele Grundabläufe abstrakt vereinfacht bleiben.",
+    "player_agency": "Routenwahl, Aktionsreihenfolge, Risikoverteilung und Ausrüstungsnutzung haben erheblichen Einfluss. Zufall kann Entscheidungen überlagern, doch meist lässt sich erkennen, ob die Gruppe Risiken gut vorbereitet oder unnötig verschärft hat.",
+    "mistakes_and_recovery": "Schlechte Positionierung, zu frühes Öffnen von Gebäuden oder unkontrollierter Erfahrungsanstieg können schnell eskalieren. Rettungen sind möglich, kosten aber oft mehrere Züge; bei starkem Rückstand oder Verlust zentraler Figuren ist eine Erholung schwierig."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives",
+      "shared_board_pressure"
+    ],
+    "description": "Alle arbeiten gegen dasselbe System und teilen weitgehend dieselben unmittelbaren Ziele. Die stärkste Interaktion liegt in der gemeinsamen Zugplanung, dem Ausrüstungstausch, dem Freihalten von Wegen und dem Absichern gefährdeter Überlebender. Weil Informationen offen sind, kann Kooperation sehr befriedigend, aber auch anfällig für Fremdsteuerung sein.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "cooperation",
+      "threat_assessment",
+      "prioritization",
+      "action_efficiency"
+    ],
+    "description": "Die meisten Entscheidungen betreffen sichere Bewegungsfolgen, Zielprioritäten, Reichweiten, Lärm, Ausrüstungsverteilung und den richtigen Zeitpunkt zum Öffnen neuer Bereiche. Langfristig zählt, wie schnell die Gruppe Erfahrung sammelt und welche Kampagnenfolgen sie akzeptiert; unmittelbar dominiert jedoch die taktische Lage auf dem Plan.",
+    "interesting_dilemmas": "Soll man schnell Erfahrung und bessere Fähigkeiten gewinnen, obwohl dadurch gefährlichere Zombies erscheinen? Öffnet man ein Gebäude früh, um an Ziel oder Ausrüstung zu gelangen, oder räumt man erst die Straßen? Nutzt man Aktionen für den Missionsfortschritt oder rettet man eine schlecht positionierte Figur?",
+    "mistake_impact": "high",
+    "mistake_description": "Ein ungesicherter Durchgang, eine falsche Aktivierungsreihenfolge oder ein zu aggressiver Vorstoß kann zusätzliche Angriffe und Spawnketten auslösen. Manche Fehler lassen sich mit Ressourcen und Teamaktionen auffangen, andere führen rasch zum Scheitern der Mission.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "random_events",
+      "variable_setup"
+    ],
+    "description": "Würfel bestimmen die Zuverlässigkeit von Angriffen, Karten steuern Ausrüstung und Zombie-Spawns, und Kampagnenüberraschungen können neue Regeln oder Gefahren einführen. Die Gruppe kennt ihre Ziele und viele Systemregeln, aber nicht die genaue Form der nächsten Eskalation.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Kooperatives Überleben während einer Zombie-Epidemie in Rio de Janeiro",
+    "integration_level": "integrated",
+    "description": "Die Regeln übersetzen typische Zombie-Fiktion direkt in Entscheidungen: Lärm zieht Gefahren an, Gebäude bergen Ausrüstung und neue Gegner, Sicht verändert sich mit der Tageszeit, und anwachsende Horden können Wege überrennen. Kampagnenereignisse und der Schauplatz geben den Missionen Zusammenhang, ohne den pulpigen Actioncharakter des Grundsystems aufzugeben.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "tense",
+      "tactical",
+      "dramatic",
+      "energetic",
+      "immersive",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt Bewegungen und Angriffe der anderen, prüft gemeinsam Reichweiten und Gefahrenzonen und passt den Gruppenplan an. Während längerer Würfelabwicklungen kann die Beteiligung sinken, doch wichtige Züge betreffen meist die Sicherheit aller.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "table_talk"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "pressure",
+      "relief",
+      "triumph"
+    ],
+    "secondary": [
+      "panic",
+      "frustration",
+      "surprise",
+      "camaraderie",
+      "hope",
+      "regret",
+      "laughter"
+    ],
+    "description": "Das Spiel lebt von wechselnden Phasen aus kontrollierter Vorbereitung und plötzlicher Eskalation. Große Würfelwürfe und knapp geschlossene Fluchtwege erzeugen unmittelbare Höhepunkte; Fehlschläge können frustrieren, werden aber häufig zu erinnerungswürdigen Gruppengeschichten."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Der Humor ist pulpig und situationsbezogen: übertriebene Waffenwirkung, riesige Horden und spektakulär misslungene Pläne laden zu Kommentaren und Gelächter ein. Das System liefert Anlässe, doch die Gruppe entscheidet, ob daraus Komik oder eher angespannte Zombie-Atmosphäre wird.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern gibt es keinen vorgesehenen Kampf; der massive Konflikt richtet sich gegen Zombies und Missionssystem. Meinungsverschiedenheiten entstehen höchstens bei der gemeinsamen Planung oder Ressourcenverteilung.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen planenden Überlebendenzügen und einer weitgehend automatisierten Zombiephase. Anfangs sind Abläufe oft übersichtlich, später führen große Horden, viele Angriffe und Sonderregeln zu längeren Abwicklungen. Die Kampagnenüberraschungen setzen gezielte Unterbrechungen und Wendepunkte.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da Figuren nacheinander handeln, können umfangreiche Züge und Würfelserien Wartezeit erzeugen. Gemeinsame Beratung und die hohe Relevanz fremder Positionierung halten die meisten Beteiligten geistig im Spiel; bei starkem Alpha-Spiel oder vielen verwalteten Figuren kann sich die Wartezeit deutlicher anfühlen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundaktionen sind zugänglich, doch gutes Spiel verlangt Erfahrung mit Spawnlogik, Sichtlinien, Zielprioritäten, Aktionsreihenfolgen und der kontrollierten Eskalation der Gefahrenstufe. Szenario- und Kampagnenregeln erhöhen die situative Regeldichte.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Die Gruppe orientiert sich, sucht erste Ausrüstung und versucht, Missionswege zu öffnen, ohne die Gefahrenstufe unnötig schnell zu erhöhen.",
+    "midgame": "Mehr Gebäude sind offen, die Überlebenden werden stärker und die Spawnmengen wachsen. Rollen und Waffenprofile werden klarer, während die Gruppe mehrere Gefahrenachsen gleichzeitig kontrollieren muss.",
+    "endgame": "Der Weg zum letzten Ziel wird häufig zu einem Wettlauf gegen überfüllte Zonen, knappe Aktionen und mögliche Überraschungen. Das Ende kann als spektakuläre Flucht oder als plötzlicher Zusammenbruch der Gruppenposition auftreten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Überlebende, Ausrüstung, Spawnfolgen, Würfelergebnisse und Kampagnenentscheidungen verändern konkrete Situationen deutlich. Die Missionsziele bleiben bei Wiederholung bekannt und die grundlegende Strategie folgt oft ähnlichen Prinzipien, doch das emergente Hordenverhalten sorgt weiterhin für variable taktische Verläufe."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Würfel- und Kartenabhängigkeit",
+      "why_it_may_bother_some_players": "Gut vorbereitete Angriffe können scheitern, während ungünstige Spawnfolgen die Lage stark verschärfen. Wer Ergebnisse eng an strategische Präzision koppeln möchte, kann dies als Kontrollverlust empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Vollständig offene Kooperation",
+      "why_it_may_bother_some_players": "Da fast alle Informationen offenliegen, kann eine erfahrene oder dominante Person optimale Züge für die gesamte Gruppe vorgeben und individuelle Entscheidungen verdrängen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Verwaltung großer Zombiegruppen und situativer Kampagnenregeln",
+      "why_it_may_bother_some_players": "Bei hoher Gegnerdichte erfordern Bewegung, zusätzliche Aktivierungen, Spawnabwicklung und Sonderregeln Aufmerksamkeit und können den Spielfluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Serielle Züge und umfangreiche Kampfaktionen",
+      "why_it_may_bother_some_players": "Einzelne Züge können durch mehrere Bewegungen, Angriffe und Würfelwürfe länger dauern, besonders wenn eine Person mehrere Überlebende verwaltet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kettenreaktionen nach Positionierungsfehlern",
+      "why_it_may_bother_some_players": "Ein schlecht gesicherter Weg oder falsch getimtes Öffnen eines Gebäudes kann eine Mission unverhältnismäßig schnell kippen und frühere Fortschritte entwerten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erweiterung setzt das Grundspiel voraus",
+      "why_it_may_bother_some_players": "Das Erlebnis ist nicht eigenständig und hängt von den Regeln und Komponenten von Zombicide 2. Edition ab; zudem können Kombinationen mit weiterem Material die vorgesehene Szenariobalance verändern.",
+      "severity": "major",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mit viel offener Abstimmung mögen",
+      "Freude an Würfelkämpfen und spektakulären Hordenmomenten haben",
+      "taktische Improvisation wichtiger finden als vollständige Planbarkeit",
+      "eine zusammenhängende Kampagne mit Entscheidungen und Überraschungen suchen",
+      "gerne räumliche Gefahren, Sichtlinien und Aktionsreihenfolgen optimieren",
+      "aus mechanischen Fehlschlägen und knappen Rettungen gemeinsame Geschichten entstehen lassen"
+    ],
+    "less_suitable_for_players_who": [
+      "starken Zufall bei Kampf und Gegneraufkommen als unfair empfinden",
+      "ein vollständig berechenbares kooperatives Puzzle bevorzugen",
+      "offene Kooperation mit möglicher Fremdsteuerung vermeiden möchten",
+      "Verwaltung großer Gegnergruppen und häufige Sonderabwicklungen störend finden",
+      "während fremder Züge möglichst wenig warten möchten",
+      "eine eigenständig spielbare Box statt einer Erweiterung suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "thematic",
+      "tactical",
+      "reactive",
+      "story_generating",
+      "swingy",
+      "highly_variable",
+      "group_dependent",
+      "high_agency",
+      "dramatic"
+    ],
+    "similar_experience_tags": [
+      "cooperative_tactical_survival",
+      "campaign_dungeon_crawl",
+      "dice_driven_horde_management",
+      "emergent_story_game",
+      "scenario_based_cooperative"
+    ],
+    "primary_experience_family": "Kooperatives taktisches Zombie-Survival mit Kampagnenstruktur",
+    "secondary_experience_families": [
+      "Szenariobasiertes Miniaturen-Abenteuer",
+      "Würfelgetriebenes Hordenmanagement",
+      "Narrative Kampagnenerweiterung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Rio Z Janeiro ist eine Kampagnenerweiterung für Zombicide 2. Edition. Die Gruppe bewegt Überlebende durch ein von Zombies überranntes Rio, sucht Waffen, erfüllt Szenarioziele und kontrolliert Horden durch Positionierung, Lärmmanagement und koordinierte Angriffe. Verknüpfte Missionen, Kampagnenentscheidungen, Überraschungskarten sowie Tag- und Nachtregeln geben dem bekannten System mehr Zusammenhang und situative Wendungen. Das Spiel ist stark kooperativ und kommunikationsintensiv, aber nicht konfrontativ zwischen den Spielern. Planung ist wichtig, bleibt wegen Würfeln, Spawnkarten und Ereignissen jedoch kurzfristig und reaktiv. Typisch sind eskalierende Spannung, spektakuläre Rettungen und gelegentlich harte Fehlschläge. Es passt zu Gruppen, die thematische Zombie-Action, offene Abstimmung und emergente Geschichten mögen, weniger zu Spielern, die geringe Varianz, wenig Verwaltung oder vollständig eigenständige Entscheidungen bevorzugen.",
+    "preference_match_signals": [
+      "mag kooperative taktische Abstimmung",
+      "mag thematische Zombie-Action",
+      "mag Würfelkämpfe und dramatische Schwankungen",
+      "mag Kampagnen mit verknüpften Missionen",
+      "mag taktische Anpassung",
+      "mag emergente Geschichten",
+      "mag räumliches Hordenmanagement"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "mag kein Alpha-Spieler-Risiko",
+      "möchte wenig Verwaltungsaufwand",
+      "möchte sehr geringe Downtime",
+      "bevorzugt vollständig berechenbare Rätsel",
+      "sucht ein eigenständig spielbares Spiel"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "campaign",
+      "zombie_survival",
+      "tactical",
+      "dice_driven",
+      "horde_management",
+      "scenario_based",
+      "high_uncertainty",
+      "open_information",
+      "story_generating",
+      "day_night_cycle",
+      "alpha_player_risk"
+    ],
+    "embedding_text": "Zombicide 2. Edition – Rio Z Janeiro ist eine nicht eigenständig spielbare Kampagnenerweiterung, in der Überlebende gemeinsam durch ein von Zombies überranntes Rio ziehen. Die Kernaktivität besteht aus räumlicher Bewegung, Gebäudesuche, Ausrüstungsmanagement, würfelbasierten Angriffen und dem Erfüllen wechselnder Missionsziele. Entscheidungen drehen sich um Aktionsreihenfolgen, sichere Wege, Sichtlinien, Lärm, Waffenverteilung und den richtigen Zeitpunkt, neue Bereiche zu öffnen. Erfahrung macht Figuren stärker, erhöht aber zugleich die Gefahrenstufe und verschärft die Spawns. Verknüpfte Missionen, Kampagnenentscheidungen, Überraschungskarten sowie Tag- und Nachtregeln erzeugen narrative Kontinuität und unerwartete Wendungen. Die Interaktion ist stark kooperativ: Pläne, Rettungsaktionen und Ressourcen werden offen besprochen, wodurch allerdings ein deutliches Alpha-Spieler-Risiko entsteht. Langfristige Planung ist begrenzt; Würfel, Ausrüstungskarten, Zombie-Spawns und Ereignisse verlangen häufige taktische Anpassung. Das Spielgefühl ist energetisch, angespannt und pulpig, mit eskalierenden Horden, spektakulären Erfolgen und frustrierenden Fehlschlägen. Zufall beeinflusst Ergebnisse deutlich, lässt sich durch Positionierung und Risikomanagement aber teilweise kontrollieren. Große Gegnergruppen und situative Sonderregeln können Verwaltungsaufwand und Wartezeit erzeugen. Passend ist die Erweiterung für Gruppen, die offene Kooperation, thematische Zombie-Action, Kampagnenfortschritt und emergente Geschichten mögen; weniger passend für Spieler, die deterministische Planung, geringe Varianz oder individuelle Entscheidungsautonomie ohne Gruppendiskussion bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Kampagnenverzweigungen und dauerhafter Konsequenzen kann je nach gewähltem Verlauf variieren.",
+      "Downtime und Alpha-Spieler-Risiko hängen stark davon ab, wie viele Überlebende einzelne Personen verwalten und wie die Gruppe gemeinsame Planung handhabt."
+    ]
+  }
+}

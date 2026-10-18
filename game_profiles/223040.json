@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Fantastische Reiche",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man stellt aus einer kleinen Kartenhand ein möglichst punkteträchtiges Reich zusammen, indem man Karten zieht und jeweils eine andere offen abwirft. Der Reiz liegt in den zahlreichen Synergien, Bedingungen und Strafen: Eine scheinbar starke Karte kann die ganze Hand aufwerten oder zentrale Karten neutralisieren. Das Spiel fühlt sich wie ein kompaktes, wechselhaftes Kombinationspuzzle mit offenem Wettrennen um begehrte Karten an.",
+    "core_hook": "Nur die endgültige Kartenhand zählt, doch nahezu jede Karte verändert durch Boni, Strafen oder Neutralisierung den Wert mehrerer anderer Karten.",
+    "player_mindset": "Welche Karte verbessert mein gesamtes Synergienetz am stärksten, welche kann ich gefahrlos abgeben, und sollte ich auf eine perfekte Kombination hoffen oder eine robuste Hand absichern?",
+    "one_paragraph_summary": "Fantastische Reiche verdichtet Handmanagement und Combo-Building auf die fortlaufende Optimierung einer einzigen Kartenhand. In jedem Zug entscheidet man zwischen einer unbekannten Karte vom Stapel und einer bekannten Karte aus der offenen Auslage; anschließend muss wieder eine Karte abgelegt werden. Dadurch konkurriert man indirekt um sichtbare Bausteine und beeinflusst zugleich, welche Optionen die anderen erhalten. Langfristige Zielbilder sind möglich, werden aber durch Kartenzug, wechselnde Auslage und opportunistische Funde regelmäßig angepasst. Die Interaktion bleibt überwiegend indirekt, während das eigentliche Vergnügen aus dem Entdecken und Bewerten verschachtelter Kartenkombinationen entsteht."
+  },
+  "core_experience": {
+    "what_you_do": "Man hält eine feste Anzahl Karten und tauscht pro Zug genau eine davon aus. Dafür zieht man entweder verdeckt vom Stapel oder nimmt eine offen abgelegte Karte; anschließend legt man eine Handkarte offen in die gemeinsame Auslage. Währenddessen baut man ein Netz aus Kartenklassen, Namen und Eigenschaften auf, das möglichst viele Boni aktiviert, Strafen vermeidet oder neutralisiert und am Ende den höchsten Gesamtwert erzielt.",
+    "central_appeal": [
+      {
+        "type": "combo_building",
+        "label": "Verschachtelte Kartenkombinationen",
+        "explanation": "Karten beziehen sich auf Klassen, konkrete Namen und Eigenschaften anderer Karten. Der Wert einer Karte lässt sich deshalb nur im Zusammenhang mit der gesamten Hand beurteilen."
+      },
+      {
+        "type": "hand_management",
+        "label": "Konsequentes Austauschen",
+        "explanation": "Jede Verbesserung verlangt, eine andere Karte preiszugeben. Das erzeugt fortlaufend schwierige Entscheidungen zwischen aktuellem Nutzen, künftigem Potenzial und dem Risiko, einem Gegner eine passende Karte anzubieten."
+      },
+      {
+        "type": "optimization",
+        "label": "Kompaktes Wertungspuzzle",
+        "explanation": "Das Spiel fordert dazu auf, viele positive und negative Wechselwirkungen gleichzeitig zu verrechnen und aus wenigen Karten eine möglichst effiziente Gesamtstruktur zu formen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Opportunistische Kurswechsel",
+        "explanation": "Die offene Auslage und zufällige Nachziehkarten können neue Kombinationslinien eröffnen, sodass ein ursprünglich verfolgter Plan häufig angepasst oder aufgegeben werden muss."
+      }
+    ],
+    "distinctive_traits": [
+      "Die gesamte Entwicklung findet in einer kleinen Hand statt; es gibt keinen schrittweise wachsenden Tableau-Motor.",
+      "Kartenwerte sind extrem kontextabhängig: Hohe Grundwerte können durch Strafen wertlos werden, während unscheinbare Karten ganze Kombinationen freischalten.",
+      "Abgelegte Karten bleiben als gemeinsames Angebot sichtbar und machen jeden Verzicht potenziell für andere nutzbar.",
+      "Das Spielende wird durch das Anwachsen der offenen Auslage ausgelöst, wodurch Kartentausch und Endtempo miteinander verknüpft sind.",
+      "Die Schlusswertung ist ein eigener Höhepunkt, weil manche Wechselwirkungen erst bei vollständiger Betrachtung der Hand eindeutig werden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion entsteht vor allem über die gemeinsame offene Auslage. Man nimmt anderen begehrte Karten weg, beobachtet ihre aufgenommenen Karten und entscheidet, welche eigenen Karten man ihnen durch das Abwerfen zugänglich macht. Direkte Eingriffe in fremde Hände gibt es kaum.",
+    "tension": "Spannung entsteht aus der Hoffnung auf einen bestimmten Kombinationsbaustein, dem Risiko beim verdeckten Ziehen und dem näher rückenden Ende. Besonders heikel ist die Frage, ob man eine brauchbare Hand weiter verbessert oder durch zusätzliche Züge gegnerische Kombinationen ermöglicht.",
+    "confrontation": "Konkurrenz ist spürbar, aber selten aggressiv. Man kann Karten vor anderen nehmen oder ihnen nützliche Karten vorenthalten, greift ihre bereits gebildete Hand jedoch normalerweise nicht direkt an.",
+    "planning_vs_reacting": "Man kann früh eine Kombination oder Kartenfamilie anvisieren, doch die verfügbaren Karten bestimmen, wie realistisch dieser Plan bleibt. Erfolgreiches Spiel verbindet ein grobes Zielbild mit der Bereitschaft, auf unerwartete Synergien umzuschwenken.",
+    "uncertainty_and_luck": "Verdecktes Ziehen und die unbekannten Hände der anderen erzeugen erhebliche Unsicherheit. Glück beeinflusst, ob passende Karten rechtzeitig erscheinen; die Wahl zwischen offenem Angebot und blindem Zug sowie flexible Kombinationslinien geben dennoch relevante Kontrolle.",
+    "communication": "Verbale Kommunikation ist für das System nicht erforderlich. Gespräche bestehen meist aus Reaktionen auf starke Karten, Spekulationen über Kombinationen oder beiläufigem Table Talk.",
+    "downtime_and_parallel_play": "Die Züge sind strukturell kurz, und während fremder Züge kann man die eigene Hand neu bewerten. Da sich die offene Auslage verändert, sollte man dennoch verfolgen, welche Karten genommen und abgelegt werden.",
+    "humor": "Humor ist kein tragender Bestandteil. Gelegentliche Komik entsteht durch widersprüchliche Reiche, drastische Wertungsumschwünge oder eine Karte, die eine vermeintlich perfekte Kombination ruiniert.",
+    "emotional_intensity": "Die Partie erzeugt vor allem Vorfreude, Bedauern und Befriedigung beim Vollenden einer Kombination. Einzelne glückliche Züge oder überraschende Schlusswerte können deutliche Ausschläge verursachen, ohne dass das Spiel dauerhaft hochdramatisch wird.",
+    "theme": "Die Fantasybegriffe machen viele Beziehungen intuitiv und verleihen den Kombinationen Charakter, etwa wenn Wetter, Gelände, Armeen oder Anführer zusammenwirken. Im Kern bleibt das Reich jedoch ein abstraktes Wertungsgefüge, das kaum eine fortlaufende Geschichte erzählt.",
+    "player_agency": "Jeder Zug bietet eine klare Wahl zwischen sicher sichtbaren und unbekannten Optionen, und die Entscheidung über den Abwurf prägt die eigene Hand stark. Die Qualität des verfügbaren Kartenangebots setzt der Kontrolle jedoch Grenzen.",
+    "mistakes_and_recovery": "Eine falsch abgelegte Schlüsselkarte oder eine übersehene Strafe kann viele Punkte kosten und lässt sich nicht zuverlässig korrigieren. Gleichzeitig kann eine einzige passende Karte spät noch mehrere Synergien aktivieren und einen deutlichen Rückstand ausgleichen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "shared_board_pressure"
+    ],
+    "description": "Die offene Ablage ist zugleich Markt, Gedächtnisstütze und Konfliktzone. Wer eine Karte nimmt, entzieht sie den anderen; wer eine Karte ablegt, schafft eine neue Gelegenheit. Da fremde Hände verborgen bleiben, kann man den Nutzen eines Abwurfs nur aus beobachteten Aufnahmen und bekannten Karten ableiten. Das erzeugt relevante, aber überwiegend indirekte Konkurrenz.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "combo_building",
+      "optimization",
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "prioritization",
+      "timing"
+    ],
+    "description": "Die zentrale Entscheidung ist stets, welche Karte die eigene Hand verlassen soll und ob die beste Ersatzoption offen sichtbar oder im verdeckten Stapel zu suchen ist. Dafür muss man Grundwerte, aktive Boni, Strafen, Neutralisierungseffekte und mögliche spätere Anschlüsse gemeinsam bewerten. Zusätzlich ist relevant, welchen Nutzen der eigene Abwurf für andere haben könnte und wie nah das Spielende ist.",
+    "interesting_dilemmas": "Eine Karte kann aktuell schwach sein, aber als notwendiger Baustein einer sehr wertvollen Kombination dienen. Umgekehrt kann eine sofort starke Karte mehrere andere Karten bestrafen. Häufig wägt man sichere, moderate Punkte gegen die Chance auf eine seltene Spitzenkombination ab und entscheidet, ob man eine flexible Karte behält oder sich früh auf eine engere Strategie festlegt.",
+    "mistake_impact": "high",
+    "mistake_description": "Übersehene Wechselwirkungen können ganze Karten neutralisieren oder mehrere Strafen auslösen. Da abgelegte Karten meist nicht verlässlich zurückkehren, ist der Verlust eines Schlüsselbausteins oft dauerhaft; spätere Funde können die Hand aber noch grundlegend umformen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die offene Auslage liefert verlässliche Optionen, während der Stapel unbekannte Chancen bietet. Fremde Hände bleiben verborgen, doch aufgenommene Karten geben Hinweise auf mögliche Strategien. Weil niemand sicher weiß, welche Kombinationskarten noch erscheinen oder bereits gebunden sind, bleibt die Bewertung spekulativ.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Zusammenstellung eines Fantasyreichs aus Herrschern, Armeen, Kreaturen, Artefakten, Landschaften, Wetterphänomenen und weiteren fantastischen Elementen",
+    "integration_level": "supported",
+    "description": "Viele Boni und Strafen sind thematisch nachvollziehbar: Bestimmte Anführer stärken Armeen, Landschaften harmonieren mit passenden Wesen, und zerstörerische Kräfte beeinträchtigen andere Bestandteile des Reichs. Diese Beziehungen helfen beim Erinnern und erzeugen ein stimmiges Gesamtbild. Dennoch werden die Karten primär als Punktwerte und Kombinationsschlüssel behandelt, nicht als Akteure einer simulierten Welt.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man prüft die eigene Hand auf neue Wechselwirkungen, beobachtet Veränderungen der offenen Auslage und merkt sich, welche Karten andere aufgenommen haben. Häufig werden mögliche Abwürfe bereits vorbereitet, müssen nach einem fremden Zug aber neu bewertet werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "regret"
+    ],
+    "secondary": [
+      "tension",
+      "surprise",
+      "frustration",
+      "delight",
+      "accomplishment"
+    ],
+    "description": "Das stärkste Gefühl ist die Befriedigung, wenn mehrere Karten gleichzeitig ineinandergreifen und eine Hand plötzlich deutlich wertvoller wird. Dem stehen das Bedauern über einen zu frühen Abwurf und die Frustration über ausbleibende Schlüsselkarte gegenüber. Die Schlusswertung kann überraschen, weil hohe Einzelwerte weniger wichtig sein können als ein sauber abgestimmtes Gesamtnetz."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "absurd_situations",
+      "player_interaction"
+    ],
+    "description": "Komische Momente entstehen eher beiläufig, etwa durch ein thematisch widersprüchliches Reich oder eine unerwartet katastrophale Kartenbeziehung. Das System zielt jedoch stärker auf Kombinationsbefriedigung als auf Lachen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt besteht im Zugriff auf die offene Ablage und in der Entscheidung, welche Karte man den anderen anbietet. Gezieltes Vorenthalten ist möglich, setzt aber voraus, dass man gegnerische Bedürfnisse aus ihren bisherigen Aufnahmen ableiten kann. Direkte Angriffe, Zerstörung und Take-that-Effekte prägen das Spiel nicht.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus einer Karte nehmen und einer Karte ablegen ist schnell und klar. Die eigentliche Zeit steckt in der Neubewertung der Hand, weil ein einzelner Tausch mehrere Wertungen verändern kann. Mit wachsender Kartenkenntnis werden Züge flüssiger, während komplexe Hände weiterhin kurze Denkpausen erzeugen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist gering, und die eigene Hand lässt sich parallel prüfen. Längere Pausen entstehen vor allem, wenn jemand zahlreiche Wechselwirkungen neu berechnet oder zwischen mehreren ähnlich starken Abwürfen schwankt.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Zugablauf ist sehr einfach; die Beherrschung liegt in Kartenkenntnis, schneller Synergiebewertung, Wahrscheinlichkeitsgefühl und dem Erkennen flexibler Übergänge zwischen Kombinationen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sucht man Orientierung in der zufälligen Starthand, identifiziert mögliche Synergiekerne und trennt flexible Karten von offensichtlichen Belastungen.",
+    "midgame": "Die offene Auslage wächst, Kombinationen werden konkreter und die Konkurrenz um sichtbare Schlüsselstücke nimmt zu. Häufig entscheidet sich nun, ob man eine ambitionierte Linie weiterverfolgt oder auf eine robustere Alternative umschwenkt.",
+    "endgame": "Mit dem nahenden Auslöser des Spielendes steigt der Druck, letzte Schwachstellen zu beseitigen. Ein einzelner Tausch kann noch große Wertungssprünge auslösen; anschließend bildet die vollständige Auswertung der Hände den eigentlichen Abschluss.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Regeln und der Zugrhythmus bleiben konstant, doch unterschiedliche Starthände, Zugreihenfolgen und Kartenverfügbarkeiten erzeugen immer neue Kombinationsprobleme. Zahlreiche mögliche Synergien fördern verschiedene Handstrukturen. Mit wachsender Kartenkenntnis verschiebt sich der Reiz vom Entdecken stärker zur effizienten Bewertung und zum Lesen der offenen Auslage."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Passende Karten können zufällig im richtigen oder falschen Moment erscheinen",
+      "why_it_may_bother_some_players": "Ein verdeckter Zug kann eine außergewöhnlich starke Kombination vollenden, während ein anderer Spieler trotz sinnvoller Entscheidungen keinen passenden Baustein findet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Kartenwerte",
+      "why_it_may_bother_some_players": "Wer jede mögliche Wechselwirkung und jeden potenziellen Abwurf exakt durchrechnen möchte, kann den ansonsten schnellen Spielfluss deutlich bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Aufwendige Schlusswertung",
+      "why_it_may_bother_some_players": "Boni, Strafen, Neutralisierungen und Sonderbedingungen müssen in der richtigen Reihenfolge geprüft werden; ohne Hilfsmittel sind Rechen- oder Regelfehler möglich.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Begrenzte Einschätzbarkeit gegnerischer Hände",
+      "why_it_may_bother_some_players": "Ob ein eigener Abwurf einem Gegner stark hilft, lässt sich oft nur vermuten. Wer vollständige strategische Transparenz erwartet, kann diese Unsicherheit als unbefriedigend empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Fantasythema dient überwiegend der Strukturierung des Kombinationspuzzles",
+      "why_it_may_bother_some_players": "Trotz plausibler Kartenbeziehungen entsteht kaum das Gefühl, ein Reich zu führen oder eine fortlaufende Geschichte zu erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Übersehene Kartentexte können große Punktverluste verursachen",
+      "why_it_may_bother_some_players": "Eine nicht bemerkte Strafe oder eine vorschnell abgelegte Schlüsselkarte kann mehrere Synergien gleichzeitig zerstören und ist häufig nicht mehr zu reparieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus wenigen Karten dichte Synergien und Kombinationsketten konstruieren",
+      "Freude daran haben, Kartenwerte ständig im Kontext der gesamten Hand neu zu bewerten",
+      "taktische Anpassung und opportunistische Kurswechsel mögen",
+      "eine Mischung aus offenem Angebot und riskantem verdecktem Ziehen reizvoll finden",
+      "indirekte Konkurrenz bevorzugen, ohne den eigenen Spielbereich direkten Angriffen auszusetzen",
+      "kurze Zugstrukturen mit einem anspruchsvollen Optimierungspuzzle verbinden möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "Zufall beim Zugang zu entscheidenden Kombinationskarten stark ablehnen",
+      "eine immersive Fantasygeschichte oder ausgeprägtes Rollengefühl erwarten",
+      "direkte Konfrontation, Verhandlung oder intensive soziale Interaktion als Hauptreiz suchen",
+      "verschachtelte Kartentexte und rechnerische Schlusswertungen mühsam finden",
+      "eine langfristige Strategie ohne häufige Anpassung verfolgen möchten",
+      "frustriert sind, wenn ein übersehener Nebeneffekt eine ansonsten starke Hand deutlich entwertet"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "combo_driven",
+      "optimization_heavy",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "puzzle_like",
+      "highly_variable",
+      "low_downtime",
+      "controlled",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "hand_optimization_puzzle",
+      "tactical_combo_builder",
+      "shared_market_card_game",
+      "indirect_competitive_drafting",
+      "set_synergy_game"
+    ],
+    "primary_experience_family": "Taktisches Handoptimierungs- und Combo-Spiel",
+    "secondary_experience_families": [
+      "Indirektes Konkurrenzspiel mit gemeinsamer Kartenauslage",
+      "Set- und Synergiepuzzle",
+      "Risikoabwägung zwischen offenem Angebot und verdecktem Zug"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Fantastische Reiche ist ein kompaktes Handoptimierungsspiel, in dem man durch fortlaufenden Kartentausch ein möglichst wertvolles Netz aus Boni, Strafen und Neutralisierungen bildet. Pro Zug wählt man zwischen einer unbekannten Karte vom Stapel und einer bekannten Karte aus der gemeinsamen Ablage und gibt anschließend selbst eine Karte frei. Der Kernreiz liegt im Combo-Building: Kartenwerte hängen stark von Klassen, Namen und Eigenschaften der übrigen Hand ab. Die Interaktion ist mittelstark und indirekt, weil Spieler um sichtbare Karten konkurrieren und mit jedem Abwurf fremde Optionen verändern. Planung ist möglich, doch Kartenzug und Auslage verlangen häufig taktische Kurswechsel. Das Spiel passt besonders zu Spielern, die dichte Synergiepuzzles, flexible Handplanung und kurze Züge mögen, aber keine starke direkte Konfrontation benötigen.",
+    "preference_match_signals": [
+      "mag Combo-Building",
+      "mag Handoptimierung",
+      "mag taktische Anpassung",
+      "mag indirekte Konkurrenz",
+      "mag variable Kartenpuzzles",
+      "mag Risikoabwägung beim Kartenziehen",
+      "mag kurze Züge und paralleles Planen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Kartenziehzufall",
+      "möchte starke direkte Interaktion",
+      "mag keine verschachtelten Karteneffekte",
+      "möchte keine rechnerische Schlusswertung",
+      "erwartet starke thematische Immersion",
+      "möchte langfristige Pläne ohne häufige Anpassung verfolgen"
+    ],
+    "comparison_keywords": [
+      "combo_building",
+      "hand_management",
+      "hand_optimization",
+      "shared_discard_market",
+      "indirect_interaction",
+      "tactical_adaptation",
+      "card_draw",
+      "set_synergies",
+      "low_downtime",
+      "variable_scoring",
+      "push_or_secure",
+      "fantasy_theme"
+    ],
+    "embedding_text": "Fantastische Reiche ist ein taktisches Karten- und Handoptimierungsspiel, bei dem ausschließlich die endgültige Hand gewertet wird. In jedem Zug nimmt man entweder eine bekannte Karte aus der gemeinsamen offenen Ablage oder zieht verdeckt vom Stapel und wirft anschließend eine andere Handkarte offen ab. Die zentrale Aufgabe besteht darin, ein dichtes Synergienetz aus Kartenklassen, konkreten Namen, Boni, Strafen und Neutralisierungseffekten zu bilden. Hohe Einzelwerte sind weniger wichtig als die Frage, wie jede Karte den Gesamtwert der Hand verändert. Spieler planen mögliche Kombinationen, müssen aber flexibel auf zufällige Züge und neue Karten in der Auslage reagieren. Die Interaktion ist indirekt und mittelstark: Man konkurriert um sichtbare Karten, beobachtet gegnerische Aufnahmen und versucht, keine offensichtlich nützlichen Bausteine abzugeben. Verhandlungen und direkte Angriffe spielen kaum eine Rolle. Die kurzen Züge erlauben paralleles Nachdenken, doch komplexe Hände können Analysepausen und eine fehleranfällige Schlusswertung verursachen. Unsicherheit entsteht durch verdecktes Ziehen, verborgene Hände und die Frage, ob benötigte Karten noch verfügbar sind. Das Fantasythema stützt viele Kartenbeziehungen, bleibt aber hinter dem abstrakten Kombinationspuzzle zurück; emergente Geschichten sind selten. Typische Emotionen sind Vorfreude auf eine Schlüsselkarte, Befriedigung über elegante Kombinationen, Bedauern über Abwürfe und Überraschung bei der Endwertung. Geeignet ist das Spiel für Fans variabler Synergiepuzzles, taktischer Anpassung und indirekter Konkurrenz; weniger passend für Spieler, die Kartenziehglück, verschachtelte Effekte oder rechnerische Wertungen ablehnen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktion und Downtime variieren mit der Gruppengröße und der Kartenkenntnis, obwohl diese Metadaten hier nicht separat ausgewiesen werden.",
+      "Die Bedeutung einzelner Wertungs- und Komfortaspekte kann sich zwischen Auflagen oder Lokalisierungen geringfügig unterscheiden."
+    ]
+  }
+}

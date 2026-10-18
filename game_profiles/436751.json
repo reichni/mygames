@@ -1,0 +1,324 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Wuselige Wiesen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem naturbezogenen Legespiel baut man mit Karten oder Plättchen eine eigene Wiesenlandschaft auf und versucht, Tiere sowie Pflanzen in günstige räumliche Beziehungen zu bringen. Der Reiz liegt im schrittweisen Verdichten eines kleinen Ökosystems, dessen Wert von Platzierung, Kombinationen und verfügbaren Elementen abhängt. Das Spielgefühl ist überwiegend ruhig, puzzelig und optimierungsorientiert, mit Konkurrenz um gemeinsam verfügbare Optionen.",
+    "core_hook": "Jede neue Platzierung verändert zugleich die Landschaft und die Wertigkeit ihrer Bewohner, sodass aus einfachen Naturmotiven ein zunehmend verzahntes räumliches Puzzle entsteht.",
+    "player_mindset": "Welche verfügbare Platzierung verbessert mehrere Beziehungen zugleich, ohne mir wichtige Anschlussmöglichkeiten für spätere Züge zu verbauen?",
+    "one_paragraph_summary": "Wuselige Wiesen konzentriert sich auf den Aufbau einer persönlichen, belebten Wiesenlandschaft. Man wählt aus begrenzt verfügbaren Elementen und ordnet sie so an, dass Tiere, Pflanzen und Lebensräume möglichst gut zusammenspielen. Die wesentliche Interaktion entsteht über Konkurrenz um die gemeinsame Auslage und darüber, dass andere einem passende Optionen wegnehmen können; direkte Eingriffe in fremde Landschaften stehen nicht im Mittelpunkt. Dadurch bleibt die Atmosphäre friedlich, während die Entscheidungen mit wachsender Auslage anspruchsvoller werden. Zufällige Verfügbarkeit verlangt Anpassung, doch die eigene Platzierung vermittelt weiterhin deutliche Kontrolle."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt Landschafts- und Naturmotive aus einem wechselnden Angebot, fügt sie der eigenen Wiese hinzu und richtet ihre Position an räumlichen Bedingungen sowie Wertungsbeziehungen aus. Dabei wägt man unmittelbare Punkte oder Synergien gegen offene Flächen und spätere Kombinationsmöglichkeiten ab.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Eine Wiese räumlich verdichten",
+        "explanation": "Die Position eines neuen Elements entscheidet darüber, welche Nachbarschaften und Lebensraumbeziehungen entstehen und welche künftigen Anschlüsse offenbleiben."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrfachnutzen aus Platzierungen ziehen",
+        "explanation": "Besonders befriedigend sind Züge, die mehrere Bedingungen gleichzeitig erfüllen und vorhandene Strukturen effizient aufwerten."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit dem verfügbaren Angebot arbeiten",
+        "explanation": "Da passende Elemente nicht jederzeit verfügbar sind, muss man den ursprünglichen Plan regelmäßig an neue Optionen und die Auswahl der Mitspieler anpassen."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Ein wachsendes Naturpuzzle lösen",
+        "explanation": "Mit jeder Platzierung wird die eigene Landschaft enger und stärker verknüpft, wodurch spätere Entscheidungen mehr Bedingungen berücksichtigen müssen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Naturdarstellung ist nicht nur Sammelmotiv, sondern wird über räumliche Beziehungen zwischen Lebensräumen und Bewohnern spielerisch aufgegriffen.",
+      "Die eigene Auslage entwickelt sich von einer offenen Fläche zu einem zunehmend eingeschränkten Optimierungspuzzle.",
+      "Konkurrenz bleibt überwiegend indirekt: Andere verändern vor allem das verfügbare Angebot, nicht die bereits gebaute Wiese.",
+      "Die friedliche Präsentation steht einem durchaus kalkulatorischen Kern gegenüber."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 3,
+    "parallel_play": 6,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 6,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Mitspieler beeinflussen vor allem, welche Elemente aus dem gemeinsamen Angebot verfügbar bleiben. Das eigene Landschaftspuzzle wird jedoch weitgehend unabhängig gebaut und nicht direkt angegriffen.",
+    "tension": "Druck entsteht, wenn ein besonders passendes Element offenliegt, aber auch andere es gebrauchen könnten, sowie durch knapper werdenden Platz in der eigenen Auslage.",
+    "confrontation": "Es gibt Konkurrenz und gelegentliches Wegnehmen begehrter Optionen, aber kaum persönliche Angriffe oder zerstörerische Eingriffe.",
+    "planning_vs_reacting": "Eine grobe räumliche und wertungsbezogene Ausrichtung lohnt sich, doch das wechselnde Angebot verhindert einen vollständig vorgezeichneten Plan. Erfolgreiches Spiel verbindet vorbereitete Anschlussflächen mit opportunistischer Auswahl.",
+    "uncertainty_and_luck": "Unsicherheit kommt hauptsächlich aus der wechselnden Verfügbarkeit und den Entscheidungen der anderen. Zufall bestimmt die Optionen mit, entscheidet aber nicht allein über deren Nutzung oder die Qualität der eigenen Platzierung.",
+    "communication": "Verbale Abstimmung ist mechanisch kaum erforderlich. Gespräche bleiben meist beiläufig oder beziehen sich auf attraktive Motive und verpasste Gelegenheiten.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man die eigene Wiese prüfen und mögliche Platzierungen vorbereiten. Da sich das gemeinsame Angebot verändern kann, muss die endgültige Entscheidung häufig erst im eigenen Zug fallen.",
+    "humor": "Das System zielt nicht auf Komik; gelegentliche heitere Momente entstehen eher aus der Darstellung oder aus Kommentaren der Gruppe.",
+    "emotional_intensity": "Das Spiel erzeugt eher leise Befriedigung, Nachdenklichkeit und gelegentlichen Ärger über weggenommene Optionen als starke dramatische Ausschläge.",
+    "theme": "Die räumliche Zuordnung von Tieren, Pflanzen und Lebensräumen unterstützt das Wiesenthema nachvollziehbar. Dennoch bleibt die Erfahrung stärker ein Optimierungspuzzle als eine ausgeprägte Naturerzählung.",
+    "player_agency": "Die Qualität der eigenen Landschaft hängt deutlich von Auswahl, Positionierung und dem Offenhalten künftiger Möglichkeiten ab. Das wechselnde Angebot begrenzt die Kontrolle, ohne Entscheidungen bedeutungslos zu machen.",
+    "mistakes_and_recovery": "Ungünstige Platzierungen können Flächen dauerhaft einschränken und spätere Synergien erschweren. Einzelne Fehler sind meist nicht vernichtend, lassen sich aber wegen der persistenten Auslage nur begrenzt korrigieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "drafting_competition"
+    ],
+    "description": "Die Interaktion konzentriert sich auf den Zugriff auf gemeinsam verfügbare Natur- und Landschaftselemente. Man beobachtet, welche Optionen für andere besonders wertvoll sein könnten, und entscheidet gelegentlich früher als geplant, um nicht leer auszugehen. Da jede Person ihre eigene Wiese gestaltet, bleibt ein erheblicher Teil des Denkens solitär.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "optimization",
+      "tactical_adaptation",
+      "prioritization",
+      "timing",
+      "opportunism"
+    ],
+    "description": "Die Entscheidungen drehen sich um die Auswahl eines verfügbaren Elements, seinen besten Platz und die Frage, ob man sofort punktet oder Raum für stärkere spätere Verknüpfungen bewahrt. Mit wachsender Wiese müssen mehr Nachbarschaften und mögliche Folgezüge gleichzeitig berücksichtigt werden.",
+    "interesting_dilemmas": "Häufig konkurriert die lokal punktstärkste Platzierung mit einer weniger lukrativen Position, die bessere Anschlussflächen offenhält. Ebenso muss man abwägen, ob man ein seltenes passendes Element sofort nimmt oder eine andere, aktuell effizientere Gelegenheit nutzt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein schlecht genutzter Platz oder eine blockierte Anschlusskante bleibt meist bis zum Ende bestehen und kann mehrere spätere Wertungen schwächen. Die Partie bietet jedoch gewöhnlich noch alternative Kombinationen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "shared_supply"
+    ],
+    "description": "Man kennt die aktuell verfügbaren Optionen, aber nicht zuverlässig, welche Elemente als Nächstes erscheinen oder welche davon bis zum eigenen Zugriff liegen bleiben. Die eigene Landschaft ist offen und kontrollierbar, während die Versorgung taktische Unsicherheit erzeugt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau einer artenreichen Wiese mit Pflanzen, Tieren und passenden Lebensräumen",
+    "integration_level": "supported",
+    "description": "Die räumlichen Anforderungen und Beziehungen der Naturmotive vermitteln plausibel, dass Arten von bestimmten Umgebungen und Nachbarschaften profitieren. Das Thema erklärt viele Platzierungsziele, bleibt aber einer klaren abstrakten Optimierungslogik untergeordnet.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man prüft freie Bereiche der eigenen Wiese, vergleicht die verbleibenden Optionen und beobachtet, ob ein Mitspieler ein begehrtes Element auswählt. Vieles lässt sich vorausdenken, doch Änderungen im Angebot können vorbereitete Züge entwerten.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "curiosity",
+      "delight"
+    ],
+    "description": "Die stärksten Momente entstehen durch elegante Mehrfachwertungen und eine sichtbar zusammenwachsende Landschaft. Frust bleibt meist kleinräumig und richtet sich gegen verpasste Optionen oder eine frühere Platzierung, die sich später als ungeschickt erweist."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "table_talk"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Niedliche oder unerwartete Naturkonstellationen können Anlass für Kommentare geben, werden aber nicht systematisch als Pointe erzeugt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt zeigt sich hauptsächlich darin, dass mehrere Personen dieselbe offenliegende Option benötigen. Bewusstes Wegnehmen ist möglich, steht aber gegenüber der Optimierung der eigenen Wiese meist im Hintergrund.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Folge kurzer Auswahl- und Platzierungsentscheidungen. Anfangs sind Züge meist zügig, später kann das Abgleichen mehrerer räumlicher Bedingungen den Rhythmus verlangsamen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit bleibt meist überschaubar, weil man die eigene Auslage parallel analysieren kann. Grüblerische Personen können den Ablauf bremsen, insbesondere wenn viele ähnlich gute Platzierungen verglichen werden.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegende Zuglogik ist leichter zu erfassen als die langfristigen Folgen räumlicher Entscheidungen. Meisterschaft zeigt sich im Offenhalten flexibler Anschlussmöglichkeiten und im Erkennen von Platzierungen mit Mehrfachnutzen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Wiese bietet noch viel Raum, weshalb man erste Schwerpunkte setzt und flexible Strukturen anlegt, ohne bereits alle späteren Bedürfnisse zu kennen.",
+    "midgame": "Synergien werden deutlicher, das gemeinsame Angebot gewinnt an Bedeutung und jede Platzierung muss stärker mit vorhandenen Beziehungen abgestimmt werden.",
+    "endgame": "Freie Flächen und passende Optionen werden knapper; letzte Züge dienen häufig dazu, offene Bedingungen zu vervollständigen oder verbliebene Lücken möglichst effizient zu nutzen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "low",
+    "description": "Wechselnde Reihenfolgen und Kombinationen im Angebot führen zu unterschiedlichen Landschaften und taktischen Prioritäten. Der grundlegende Ablauf und die Art des räumlichen Optimierens bleiben jedoch von Partie zu Partie ähnlich."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Landschaften",
+      "why_it_may_bother_some_players": "Wer starke Wechselwirkungen oder Eingriffe in fremde Spielbereiche erwartet, kann die Konkurrenz um das gemeinsame Angebot als zu indirekt empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Vergleichsmöglichkeiten",
+      "why_it_may_bother_some_players": "Später können mehrere Wertungsbeziehungen und Anschlussfolgen gleichzeitig geprüft werden, was bei gründlichen Personen zu längeren Zügen führt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit vom wechselnden Angebot",
+      "why_it_may_bother_some_players": "Eine gewünschte Art von Element kann spät oder gar nicht passend verfügbar werden, sodass langfristige Vorhaben nicht vollständig planbar sind.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Auswahl-und-Platzierungsrhythmus",
+      "why_it_may_bother_some_players": "Wer starke Phasenwechsel oder dramatische Systembrüche sucht, kann den gleichmäßigen Puzzleablauf als repetitiv erleben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne persönliche Landschaften als räumliche Optimierungspuzzles aufbauen",
+      "ruhige Konkurrenz um ein gemeinsames Angebot mögen",
+      "Freude an Platzierungen haben, die mehrere Bedingungen gleichzeitig erfüllen",
+      "einen groben Plan verfolgen, ihn aber an wechselnde Optionen anpassen möchten",
+      "Naturthemen mit nachvollziehbaren mechanischen Bezügen schätzen",
+      "während fremder Züge gerne an der eigenen Auslage weiterdenken"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Angriffe auf fremde Spielbereiche erwarten",
+      "ein vollständig planbares Puzzle ohne wechselndes Angebot bevorzugen",
+      "bei räumlichen Optimierungsspielen schnell ins Grübeln geraten",
+      "Verhandlungen, Bluff oder intensive Tischgespräche als Kern des Spiels wünschen",
+      "eine dramatische Geschichte oder starke emotionale Wendungen suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "tactical",
+      "methodical",
+      "peaceful",
+      "reactive",
+      "multiplayer_solitaire",
+      "controlled",
+      "quiet"
+    ],
+    "similar_experience_tags": [
+      "spatial_tableau_puzzle",
+      "nature_themed_optimization",
+      "market_driven_tile_laying",
+      "low_conflict_drafting",
+      "personal_landscape_builder"
+    ],
+    "primary_experience_family": "Räumliches Tableau- und Landschaftspuzzle",
+    "secondary_experience_families": [
+      "Taktisches Drafting",
+      "Naturbezogene Set- und Nachbarschaftsoptimierung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Wuselige Wiesen ist ein ruhiges, naturbezogenes Aufbau- und Platzierungspuzzle. Man wählt Elemente aus einem wechselnden gemeinsamen Angebot und ordnet Tiere, Pflanzen und Lebensräume in der eigenen Wiese so an, dass Nachbarschaften und Wertungsbedingungen möglichst effizient zusammenspielen. Der Kernreiz liegt in Platzierungen mit Mehrfachnutzen und im Offenhalten künftiger Anschlussmöglichkeiten. Interaktion entsteht hauptsächlich durch Konkurrenz um verfügbare Optionen; direkte Angriffe fehlen, weshalb sich das Spiel trotz gemeinsamer Auswahl teilweise solitär anfühlt. Eine grobe Planung ist sinnvoll, muss aber wegen neuer Angebote und gegnerischer Auswahl regelmäßig angepasst werden. Zufall beeinflusst die verfügbaren Möglichkeiten, während die konkrete Gestaltung deutlich in eigener Hand bleibt. Passend ist es für Menschen, die friedliche räumliche Optimierung, Naturthemen und taktische Anpassung mögen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag persönliche Tableaus",
+      "mag ruhige indirekte Konkurrenz",
+      "mag taktische Anpassung",
+      "mag Naturthemen",
+      "mag Platzierungen mit Mehrfachnutzen"
+    ],
+    "preference_mismatch_signals": [
+      "möchte starke direkte Interaktion",
+      "mag keine wechselnden Marktangebote",
+      "möchte intensive Kommunikation",
+      "mag keine räumlichen Puzzles",
+      "sucht dramatische Geschichten",
+      "möchte möglichst wenig Grübelpotenzial"
+    ],
+    "comparison_keywords": [
+      "spatial_optimization",
+      "tableau_building",
+      "nature_theme",
+      "shared_market",
+      "indirect_competition",
+      "tactical_adaptation",
+      "low_confrontation",
+      "personal_puzzle",
+      "placement_synergies",
+      "multiplayer_solitaire"
+    ],
+    "embedding_text": "Wuselige Wiesen bietet ein ruhiges räumliches Aufbaupuzzle, bei dem eine persönliche Wiesenlandschaft aus Natur- und Lebensraumelementen entsteht. Im Zentrum stehen Auswahl und Platzierung: Ein Element soll aktuelle Wertungsbeziehungen verbessern, mehrere Synergien zugleich auslösen und dennoch brauchbare Anschlussflächen für spätere Züge erhalten. Mit wachsender Landschaft wird das Puzzle enger, weil frühere Entscheidungen den verfügbaren Raum und die Qualität künftiger Kombinationen bestimmen. Die Interaktion ist überwiegend indirekt. Alle konkurrieren um ein wechselndes gemeinsames Angebot, können begehrte Optionen wegnehmen und sollten deshalb die Bedürfnisse der anderen zumindest grob beobachten; fremde Landschaften werden jedoch nicht direkt angegriffen. Langfristige Planung und taktische Anpassung sind ungefähr gleich wichtig. Man kann räumliche Schwerpunkte vorbereiten, muss aber auf neu erscheinende Elemente und veränderte Verfügbarkeit reagieren. Zufall erzeugt Variabilität und verhindert vollständige Planbarkeit, während die konkrete Platzierung hohe eigene Kontrolle bietet. Kommunikation ist nebensächlich, und während fremder Züge lässt sich meist an der eigenen Auslage weiterdenken. Das Naturthema unterstützt die Nachbarschafts- und Lebensraumlogik, erzeugt aber eher ein anschauliches Optimierungspuzzle als eine Geschichte. Typische Emotionen sind Befriedigung über elegante Mehrfachwertungen, Vorfreude auf passende Elemente und leichter Frust über blockierte Pläne. Mögliche Reibungspunkte sind der solitäre Charakter persönlicher Auslagen, Grübelpotenzial im späteren Verlauf und die Abhängigkeit vom Angebot. Besonders passend ist das Spiel für Menschen, die friedliche Konkurrenz, räumliche Effizienz und taktisch flexible Naturspiele mögen."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Für die angegebene BGG-ID und den englischen Titel lagen nur begrenzt verifizierbare Detailinformationen zum exakten Regelablauf vor.",
+      "Die genaue Form des gemeinsamen Angebots sowie die verwendeten physischen Spielelemente konnten nicht zuverlässig bestätigt werden.",
+      "Einzelne Einschätzungen zu Interaktion, Zufall, Dramaturgie und Wiederspielbarkeit beruhen daher auf dem bekannten Grundkonzept und sollten anhand des offiziellen Regelwerks geprüft werden."
+    ]
+  }
+}

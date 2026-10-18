@@ -1,0 +1,126 @@
+{
+  "id": 406652,
+  "name": "Compile: Main 1",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 20,
+  "maxPlaytime": 30,
+  "complexity": 2.4,
+  "rating": 7.77,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag asymmetrische Kartenspiele",
+    "mag Combo- und Synergieplanung",
+    "mag Tempo- und Timingentscheidungen",
+    "mag kurze, folgenreiche Züge",
+    "mag hohe Matchup-Variabilität"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkten Eingriffe in eigene Pläne",
+    "bevorzugt vollständig deterministische Duelle",
+    "mag keine abstrakte Symbolsprache",
+    "möchte langfristige Pläne ungestört verfolgen",
+    "mag keine harten Timingfehler",
+    "sucht stark erzählerisches Spiel"
+  ],
+  "comparison_keywords": [
+    "asymmetric_card_duel",
+    "high_interaction",
+    "lane_control",
+    "combo_driven",
+    "tactical",
+    "reactive",
+    "tempo",
+    "hand_management",
+    "shared_board",
+    "low_downtime",
+    "variable_matchups",
+    "hidden_hand"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem asymmetrischen Kartenduell kombiniert jeder Spieler drei Protokolle zu einem eigenen Deck und spielt Karten in die zugehörigen Befehlszeilen. Kartenwerte, Soforteffekte und das Verschieben oder Umdrehen bereits gespielter Karten verändern fortlaufend die Kräfteverhältnisse. Der Reiz liegt im taktischen Ausnutzen ungewöhnlicher Protokollfähigkeiten und im richtigen Zeitpunkt, eine kontrollierte Zeile zu kompilieren.",
+    "core_hook": "Drei frei kombinierte Protokolle bilden eine asymmetrische Maschine, deren Karten nicht nur Stärke liefern, sondern die gemeinsame Auslage ständig umprogrammieren.",
+    "player_mindset": "Welche Zeile kann ich jetzt unter Kontrolle bringen, welche gegnerische Antwort muss ich einkalkulieren, und sollte ich sofort kompilieren oder erst eine stärkere Kartenkombination vorbereiten?"
+  },
+  "compact_summary": "Compile: Main 1 ist ein hochinteraktives Kartenduell, in dem beide Seiten mit drei frei kombinierten Protokollen um drei gemeinsame Befehlszeilen kämpfen. Karten liefern Stärke und verändern zugleich durch Verschieben, Umdrehen oder andere Effekte die gesamte Auslage. Ziel ist es, Zeilen im richtigen Moment zu kontrollieren und zu kompilieren, statt nur möglichst viele Punkte aufzubauen. Das Spielgefühl ist konzentriert, konfrontativ und stark taktisch: Langfristige Synergien geben Orientierung, doch gegnerische Züge und die aktuelle Hand verlangen häufige Anpassung. Kartenziehen und verborgene Hände erzeugen Unsicherheit, während Positionierung, Timing und Protokollkenntnis hohe Kontrolle ermöglichen. Besonders passend ist es für Spieler, die asymmetrische Matchups, Kombos, Tempoentscheidungen und direkte Gegenmaßnahmen mögen; weniger passend für Freunde solitären Engine Buildings oder vollständig deterministischer Duelle.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "enge Kartenduelle mögen, in denen fast jeder Zug die gegnerischen Optionen verändert",
+      "gerne ungewöhnliche Fähigkeiten kombinieren und mehrstufige Effektketten entdecken",
+      "taktische Anpassung und Tempoentscheidungen einem starren Langzeitplan vorziehen",
+      "asymmetrische Matchups und das Erlernen verschiedener Fraktionen oder Module reizvoll finden",
+      "mit begrenzter Handinformation Wahrscheinlichkeiten und mögliche Gegenkarten einschätzen möchten",
+      "konzentrierte Konkurrenz ohne Verhandlung oder umfangreiche Tischkommunikation suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine eigene Engine aufbauen möchten",
+      "vollständig deterministische und offen berechenbare Duelle bevorzugen",
+      "direkte Eingriffe in vorbereitete Kartenkombinationen frustrierend finden",
+      "ungern mehrere Kartenwerte, Zustände und Effektfolgen gleichzeitig überblicken",
+      "vor allem erzählerische Rollen, konkrete Figuren und emergente Geschichten suchen",
+      "Fehler mit nur kurzfristigen oder leicht rückgängig zu machenden Folgen bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrstufige Wechselwirkungen in einer veränderlichen Auslage",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Karten können Werte, Positionen und Zustände anderer Karten verändern. Wer jede mögliche Antwort vollständig durchrechnen möchte, kann den ansonsten schnellen Wechsel deutlich verlangsamen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Hohe Bedeutung von Timing und Effektreihenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine übersehene Interaktion oder vorschnelle Kompilierungsentscheidung kann mehrere vorbereitete Karten entwerten und einen schwer aufzuholenden Tempovorteil abgeben."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Unbekannte gegnerische Hand und variable Kartenreihenfolge",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Auch bei guter Kenntnis der Protokolle lässt sich nicht sicher bestimmen, ob der Gegner die passende Gegenkarte besitzt. Spieler mit Wunsch nach vollständig berechenbaren Duellen können dies als störend empfinden."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Stärke und Zugänglichkeit verschiedener Protokollkombinationen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die große Zahl asymmetrischer Kombinationen kann Matchups hervorbringen, die unterschiedlich intuitiv oder anspruchsvoll wirken. Erfahrung mit den Protokollen beeinflusst die wahrgenommene Fairness deutlich."
+    },
+    {
+      "type": "other",
+      "aspect": "Abstrakte Symbolik und wechselnde Kartenzustände",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die thematisch passende Programmlogik verlangt, dass beide Seiten Kartenorientierung, Zeilenzugehörigkeit und aktive Effekte korrekt lesen. Bis die Symbolsprache sitzt, kann die Auslage weniger unmittelbar erfassbar sein."
+    }
+  ]
+}

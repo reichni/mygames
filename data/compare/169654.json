@@ -1,0 +1,126 @@
+{
+  "id": 169654,
+  "name": "Deep Sea Adventure",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2014,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.19,
+  "rating": 6.86,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 7,
+    "thematic_integration": 8,
+    "narrative_emergence": 7,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag Push-your-Luck",
+    "mag hohe indirekte Interaktion",
+    "mag taktische Anpassung",
+    "mag dramatische Würfelmomente",
+    "mag systemerzeugte Komik",
+    "mag kurze Züge und geringe Downtime",
+    "mag gemeinsame Ressourcen mit konkurrierenden Interessen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Würfeleinfluss",
+    "möchte hohe individuelle Kontrolle",
+    "mag keinen vollständigen Beuteverlust",
+    "möchte langfristige strategische Entwicklung",
+    "mag keine gruppenabhängigen Spiele",
+    "möchte nicht durch fremde Risikobereitschaft geschädigt werden"
+  ],
+  "comparison_keywords": [
+    "push_your_luck",
+    "shared_oxygen",
+    "high_interaction",
+    "indirect_conflict",
+    "dice_movement",
+    "hidden_values",
+    "tactical",
+    "race",
+    "swingy",
+    "group_dependent",
+    "low_downtime",
+    "system_generated_comedy"
+  ],
+  "short_profile": {
+    "elevator_description": "Alle tauchen entlang derselben Strecke nach Schätzen und müssen rechtzeitig zum gemeinsamen U-Boot zurückkehren. Mitgenommene Schätze verlangsamen die Bewegung und lassen den gemeinsam genutzten Sauerstoff schneller schwinden, sodass persönliche Gier die gesamte Gruppe gefährdet. Das Ergebnis ist ein knappes, schadenfrohes Push-your-Luck-Rennen mit einfachen Entscheidungen, aber überraschend viel gegenseitigem Druck.",
+    "core_hook": "Jeder geborgene Schatz macht seinen Besitzer langsamer und leert zugleich den gemeinsamen Sauerstoffvorrat schneller.",
+    "player_mindset": "Wie tief kann ich tauchen und wie viele Schätze kann ich tragen, ohne dass der Sauerstoff vor meiner Rückkehr aufgebraucht ist – und wie sehr werden die anderen unsere gemeinsame Reserve belasten?"
+  },
+  "compact_summary": "Deep Sea Adventure ist ein kompaktes Push-your-Luck-Rennen, in dem alle entlang derselben Tauchroute Schätze bergen und zum U-Boot zurückkehren müssen. Jeder getragene Schatz reduziert die eigene Bewegung und beschleunigt den Verbrauch des gemeinsamen Sauerstoffs. Der Kernreiz liegt im Umkehrzeitpunkt: Tieferes Tauchen verspricht wertvollere Beute, doch Würfel, verdeckte Schatzwerte und die Gier der anderen machen den Rückweg unsicher. Die Interaktion ist hoch, obwohl direkte Angriffe selten sind, weil jede Last die Überlebenschance aller verändert. Züge sind kurz, die Spannung steigt stark an und Fehlschläge erzeugen häufig Schadenfreude oder gemeinsames Gelächter. Planung bleibt grob; taktische Anpassung und Risikobereitschaft dominieren. Passend ist es für Gruppen, die Unsicherheit, indirekten Konflikt und dramatische Katastrophen mögen, weniger für Spieler mit hohem Kontrollbedürfnis.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck mit sichtbarem, gemeinsamem Risiko mögen",
+      "über knappe Würfelwürfe, kollektive Gier und spektakuläres Scheitern lachen können",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "gerne beobachten, wie fremde Entscheidungen die eigene Risikorechnung verändern",
+      "hohe Unsicherheit akzeptieren, solange sie dramatische Tischmomente erzeugt",
+      "indirekte Interaktion ohne gezielte Angriffe mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "Ergebnisse möglichst stark durch langfristige Strategie kontrollieren möchten",
+      "starken Würfeleinfluss als unfair empfinden",
+      "nicht möchten, dass fremde Risikobereitschaft den eigenen Erfolg gefährdet",
+      "bei vollständigem Verlust zuvor gesammelter Beute schnell frustriert sind",
+      "eine große Vielfalt an Aktionen, Kombinationen oder Entwicklungswegen erwarten",
+      "ein ruhiges Optimierungsspiel ohne Schadenfreude und Gruppendruck suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Hoher Einfluss einzelner Bewegungswürfe",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Auch ein vernünftig eingeschätzter Rückweg kann durch mehrere niedrige Würfe scheitern, während riskanteres Spiel belohnt werden kann."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Gemeinsamer Sauerstoff wird von fremden Entscheidungen bestimmt",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die eigene Beute kann verloren gehen, weil andere mehr Schätze tragen oder später umkehren als erwartet. Wer individuelle Kontrolle erwartet, kann dies als unfair empfinden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Scheitern kostet die gesamte Beute eines Tauchgangs",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein einziger zu optimistischer Richtungs- oder Aufnahmeentscheid kann mehrere zuvor erfolgreiche Züge entwerten."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst schmale Aktions- und Entscheidungsstruktur",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer langfristige Entwicklung oder viele strategische Wege sucht, kann die wiederkehrende Folge aus Würfeln, Aufnehmen und Umkehren als zu gleichförmig erleben."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Wirkung hängt von gemeinsamer Risikobereitschaft und Tischreaktionen ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sehr vorsichtige oder stille Gruppen können Spannung und Komik reduzieren, während extrem chaotische Gruppen planbare Entscheidungen fast bedeutungslos erscheinen lassen."
+    }
+  ]
+}

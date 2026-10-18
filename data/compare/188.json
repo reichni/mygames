@@ -1,0 +1,133 @@
+{
+  "id": 188,
+  "name": "Go & Go Bang",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": -2200,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 180,
+  "complexity": 3.92,
+  "rating": 7.66,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 10,
+    "tactical_adaptation": 10,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 0,
+    "group_dependency": 2,
+    "downtime": 4,
+    "parallel_play": 1,
+    "humor": 0,
+    "emotional_intensity": 7,
+    "thematic_integration": 0,
+    "narrative_emergence": 3,
+    "player_agency": 10,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag vollständige Information",
+    "mag direkte positionale Interaktion",
+    "mag räumliche Strategie",
+    "mag langfristige Planung und taktische Berechnung",
+    "mag hohe Spielerautonomie",
+    "mag deterministische Spiele",
+    "mag Systeme mit langfristiger Meisterschaft"
+  ],
+  "preference_mismatch_signals": [
+    "möchte starken Zufall",
+    "mag keine harten Fehlerfolgen",
+    "möchte eine ausgeprägte Geschichte oder Rolle",
+    "möchte viel Kommunikation am Tisch",
+    "möchte lange Denkpausen vermeiden",
+    "bevorzugt starke Aufholmechanismen"
+  ],
+  "comparison_keywords": [
+    "abstract",
+    "perfect_information",
+    "deterministic",
+    "spatial",
+    "area_control",
+    "encirclement",
+    "high_interaction",
+    "strategic",
+    "tactical",
+    "high_agency",
+    "unforgiving",
+    "positional_conflict",
+    "pattern_recognition"
+  ],
+  "short_profile": {
+    "elevator_description": "In Go setzen die Spieler abwechselnd Steine auf ein Liniengitter, um Gebiet zu umschliessen, gegnerische Gruppen ihrer Freiheiten zu berauben und die eigenen Formationen lebensfähig zu halten. Aus einer einzigen Setzregel entsteht ein aussergewöhnlich weiter Entscheidungsraum, in dem lokale Kämpfe und die globale Verteilung von Einfluss ständig gegeneinander abgewogen werden. Das Spiel wirkt ruhig und abstrakt, kann aber durch Invasionen, Opfer und knappe Kämpfe äusserst angespannt werden.",
+    "core_hook": "Jeder gesetzte Stein ist dauerhaft gebunden und kann zugleich Gebiet beanspruchen, Gruppen verbinden, Gegner bedrohen oder als bewusstes Opfer den Wert des gesamten Bretts verändern.",
+    "player_mindset": "Welche lokalen Kämpfe sind wirklich wichtig, welche Gruppen können leben, und wo bringt mir der nächste Stein auf dem gesamten Brett den grössten Wert?"
+  },
+  "compact_summary": "Go ist ein deterministisches abstraktes Gebietsspiel, in dem abwechselnd Steine auf ein gemeinsames Gitter gesetzt werden. Spieler verbinden Gruppen, sichern deren Lebensfähigkeit, schneiden gegnerische Formationen und wägen lokale Kämpfe gegen den Wert von Einfluss und Gebiet auf dem gesamten Brett ab. Die Interaktion ist maximal: Jeder Zug verändert den gemeinsamen Raum und kann Antworten erzwingen, obwohl keinerlei Verhandlung oder verbale Kommunikation nötig ist. Zufall fehlt vollständig; Unsicherheit entsteht aus der enormen Berechnungstiefe und den Absichten des Gegners. Das Spiel verbindet langfristige strategische Orientierung mit präziser taktischer Anpassung und kann durch bedrohte Gruppen sowie irreversible Fehler sehr angespannt wirken. Es passt besonders zu Spielern, die räumliche Muster, vollständige Information, hohe Eigenverantwortung und langfristiges Lernen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Spiele mit vollständiger Information und hoher Eigenverantwortung mögen",
+      "Freude an räumlicher Mustererkennung und tiefer Variantenberechnung haben",
+      "direkte Interaktion ohne Zufall oder Take-that suchen",
+      "langfristige Strategie und präzise taktische Anpassung gleichermassen schätzen",
+      "bereit sind, ein schlichtes Regelsystem über viele Partien hinweg zu studieren",
+      "Opfer, Initiative und globale Zugwertvergleiche interessant finden"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke thematische oder erzählerische Einbettung benötigen",
+      "schwere und langfristig wirksame Fehler frustrierend finden",
+      "Zufall als Ausgleich oder Quelle dramatischer Wendungen wünschen",
+      "lange Denkpausen möglichst vermeiden möchten",
+      "soziale Kommunikation, Verhandlung oder Humor als zentralen Spielreiz suchen",
+      "bei deutlichen Erfahrungsunterschieden keine Vorgaberegeln verwenden möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler können ganze Gruppen kosten",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein einzelnes taktisches Übersehen kann einen grossen Teil der Stellung irreversibel verschlechtern und frühere Arbeit entwerten."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Nahezu jeder Zug bietet viele plausible Alternativen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ohne Zeitdisziplin können komplexe Stellungen zu langen Denkpausen und einem stockenden Rhythmus führen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Keine systemische Aufholhilfe",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein klarer Rückstand lässt sich meist nur durch überlegeneres späteres Spiel oder gegnerische Fehler ausgleichen."
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Hoher Anteil an räumlicher Berechnung und Mustererkennung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer erzählerische, soziale oder zufallsgetriebene Dynamik sucht, kann die konzentrierte Analyse als trocken empfinden."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Spielstärkeunterschiede sind deutlich spürbar",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ohne angemessene Vorgabe kann die erfahrenere Seite die Partie sehr kontrolliert dominieren, sodass die schwächere Seite wenig Erfolgserlebnisse hat."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Vollständig abstrakte Präsentation",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die Spannung entsteht aus Positionen und Entscheidungen, nicht aus Rollen, Figuren oder einer erzählten Welt."
+    }
+  ]
+}

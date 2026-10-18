@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die Weisse Burg – Die Tee-Zeremonie",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Die Weisse Burg um einen Teegarten, Geishas und Teezeremonien als neuen Aktions- und Wertungsraum. Man setzt weiterhin Würfel mit möglichst hoher Effizienz ein, kann nun aber Geishas durch den Garten bewegen, Ressourcen sammeln und sie zu Zeremonien entsenden. Das Grundgefühl bleibt eng, kombinatorisch und planungsintensiv, erhält jedoch zusätzliche Wege für Kettenzüge und langfristige Positionierung.",
+    "core_hook": "Der Teegarten verwandelt Geisha-Bewegungen in eine räumliche Ressourcenroute, deren Zielpunkte neue Teezeremonien und Wertungsmöglichkeiten eröffnen.",
+    "player_mindset": "Wie verknüpfe ich Würfeleinsatz, Geisha-Bewegung, Gartenbelohnungen und Teezeremonien so, dass aus meinen knappen Aktionen eine möglichst lange und wertvolle Kette entsteht?",
+    "one_paragraph_summary": "Die Tee-Zeremonie erweitert das bereits kompakte Optimierungsspiel von Die Weisse Burg um einen zusätzlichen Bereich, ohne dessen Kern zu ersetzen. Der Teegarten verlangt räumliche und zeitliche Planung: Geishas bewegen sich entlang von Wegen, nehmen unterwegs Vorteile mit und können schliesslich an Teezeremonien teilnehmen. Dadurch entstehen weitere Ressourcenverflechtungen, Aktionsketten und Wertungsentscheidungen. Die Interaktion bleibt überwiegend indirekt und entsteht durch Konkurrenz um Würfel, Aktionsgelegenheiten und attraktive Positionen. Gegenüber dem Grundspiel wächst der Entscheidungsraum; wer dessen enge Effizienzaufgabe schätzt, erhält mehr strategische Optionen, während Spieler mit Neigung zur Analyseparalyse noch stärker gefordert werden."
+  },
+  "core_experience": {
+    "what_you_do": "Zusätzlich zum Würfeleinsatz und den miteinander verzahnten Aktionen des Grundspiels bewegt man Geishas durch einen Teegarten. Dabei plant man Routen, erhält Belohnungen an Wegpunkten und bringt Figuren zu Teezeremonien, um neue Vorteile und Wertungsmöglichkeiten zu erschliessen. Entscheidend ist, diese Abläufe in die bestehende Ressourcenökonomie und in möglichst effiziente Aktionsketten einzubauen.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Noch dichter verzahnte Aktionsökonomie",
+        "explanation": "Der neue Bereich schafft zusätzliche Möglichkeiten, aus einem Würfeleinsatz mehrere Folgewirkungen zu gewinnen. Der Reiz liegt darin, Ressourcen, Bewegungen und ausgelöste Aktionen ohne Leerlauf miteinander zu verbinden."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Routenplanung im Teegarten",
+        "explanation": "Geishas bewegen sich nicht nur abstrakt auf einer Leiste, sondern entlang von Wegen mit Zwischenbelohnungen und Zielpunkten. Die gewählte Route beeinflusst, welche Ressourcen verfügbar werden und wann eine Teezeremonie erreichbar ist."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Neue langfristige Wertungspfade",
+        "explanation": "Teezeremonien und Geisha-Positionen erweitern die Frage, worauf man seine knappen Aktionen und Ressourcen über die Partie hinweg ausrichtet."
+      },
+      {
+        "type": "combo_building",
+        "label": "Erweiterte Kettenzüge",
+        "explanation": "Gute Vorbereitung erlaubt es, Bewegungen, Belohnungen und bestehende Burgaktionen in befriedigende Aktionsfolgen zu überführen."
+      }
+    ],
+    "distinctive_traits": [
+      "Ein räumlicher Gartenpfad ergänzt die ansonsten stark aktions- und ressourcenorientierte Optimierung des Grundspiels.",
+      "Geishas dienen zugleich als bewegliche Ressourcensammlerinnen und als Zugang zu Teezeremonien.",
+      "Die Erweiterung vergrössert den Lösungsraum, ohne den knappen Würfeleinsatz als zentrales Nadelöhr aufzugeben.",
+      "Neue Optionen konkurrieren mit den etablierten Strategien um dieselben begrenzten Aktionen und Ressourcen.",
+      "Das Thema der Teezeremonie wird vor allem durch Bewegung, Vorbereitung und Teilnahme mechanisch gestützt, bleibt aber einer Eurogame-Optimierungslogik untergeordnet."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Erweiterung bleibt bei der für das Grundspiel typischen indirekten Konkurrenz. Andere können begehrte Würfel, Aktionsgelegenheiten oder vorteilhafte Positionen vorwegnehmen; der eigene Spielbereich wird jedoch nicht direkt zerstört.",
+    "tension": "Die geringe Zahl verfügbarer Aktionen und die Notwendigkeit, mehrere Systeme rechtzeitig aufeinander abzustimmen, erzeugen konstanten Effizienzdruck. Der zusätzliche Gartenpfad verschärft die Frage, welche Gelegenheit zuerst genutzt werden muss.",
+    "confrontation": "Konflikt zeigt sich hauptsächlich als Konkurrenz und Blockierung. Direkte Angriffe, Diebstahl oder destruktive Eingriffe stehen nicht im Mittelpunkt.",
+    "planning_vs_reacting": "Erfolgreiches Spiel verlangt langfristige Vorbereitung von Ressourcen, Figurenpositionen und Wertungswegen. Gleichzeitig können Würfelangebot und gegnerische Entscheidungen die optimale Reihenfolge verändern, sodass ein guter Plan flexibel bleiben muss.",
+    "uncertainty_and_luck": "Die Würfel erzeugen ein wechselndes Aktionsangebot, doch ihre Nutzung ist stark entscheidungsgetrieben und durch mehrere Optionen abfederbar. Der Zufall fordert Anpassung, bestimmt das Ergebnis aber weniger als die Qualität der Aktionsketten.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche bestehen typischerweise aus Kommentaren zu starken Zügen oder knappen Gelegenheiten, nicht aus Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Eigene Möglichkeiten lassen sich teilweise während fremder Züge prüfen, doch gegnerische Würfelwahl und ausgelöste Ketten können die Lage verändern. Lange Kombinationszüge und der grössere Entscheidungsraum können die wahrgenommene Wartezeit erhöhen.",
+    "humor": "Das Spiel erzeugt kaum systematischen Humor. Gelegentliche Schadenfreude über eine weggeschnappte Gelegenheit ist gruppenabhängig und nicht Teil der eigentlichen Identität.",
+    "emotional_intensity": "Die stärksten Reaktionen entstehen aus gelungenen Ketten, knapp verpassten Aktionsfenstern und der Erkenntnis, eine Ressource oder Bewegung falsch getaktet zu haben. Die Intensität bleibt eher konzentriert als dramatisch.",
+    "theme": "Teegarten, Geisha-Bewegung und Zeremonien bilden einen nachvollziehbaren thematischen Ablauf. Dennoch werden diese Elemente primär als Ressourcen-, Bewegungs- und Wertungsstruktur erlebt, nicht als ausgeprägte Rollensimulation.",
+    "player_agency": "Trotz variabler Würfelwerte bestehen meist mehrere sinnvolle Wege, und sorgfältige Vorbereitung wird deutlich belohnt. Die Erweiterung erhöht die Zahl der Handlungsoptionen und damit das Gefühl, den eigenen Aufbau aktiv zu gestalten.",
+    "mistakes_and_recovery": "Fehler bei Timing, Ressourcenplanung oder Routenwahl können wegen der knappen Gesamtzahl an Aktionen lange nachwirken. Eine taktische Umleitung ist möglich, doch verlorene Effizienz lässt sich nur begrenzt zurückholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Mitspieler beeinflussen vor allem, welche Würfel und Aktionsfenster noch verfügbar sind und wie dringend bestimmte Schritte werden. Der Teegarten fügt weitere umkämpfte Gelegenheiten und Positionsfragen hinzu, ohne das Spiel in direkte Konfrontation zu verwandeln. Man sollte fremde Pläne beobachten, um nicht von einer wichtigen Option abgeschnitten oder im Timing überholt zu werden.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Jeder Würfeleinsatz wird danach bewertet, welchen unmittelbaren Ertrag er liefert, welche Folgeschritte er vorbereitet und ob er eine gegnerische Gelegenheit offenlässt. Mit dem Teegarten kommen Routenwahl, Geisha-Positionierung und der richtige Zeitpunkt für Teezeremonien hinzu. Dadurch steigt nicht nur die Zahl der Optionen, sondern auch die Zahl der Abhängigkeiten zwischen ihnen.",
+    "interesting_dilemmas": "Man wägt ab, ob eine Geisha früh bewegt werden soll, um unterwegs Ressourcen zu sichern, oder ob zunächst die übrige Ökonomie vorbereitet werden muss. Ebenso konkurrieren kurzfristig starke Burgaktionen mit Investitionen in Teezeremonien, deren Nutzen erst später vollständig sichtbar wird. Häufig ist eine weniger ertragreiche Aktion jetzt sinnvoll, weil die ideale Option bis zum nächsten Zug verschwinden könnte.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine schlecht gewählte Reihenfolge kann Ressourcen unbrauchbar machen, eine Kette verkürzen oder den Zugang zu einer Zeremonie verzögern. Wegen der knappen Aktionen bleibt wenig Raum, einen ineffizienten Zug vollständig zu kompensieren.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Würfel bestimmen, welche Werte und damit welche Kosten- oder Ertragslagen verfügbar sind. Gegnerische Auswahl verändert dieses Angebot weiter. Die Unsicherheit ist offen sichtbar und lädt eher zu taktischer Neubewertung als zu blindem Risiko ein.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Höfisches Leben im japanischen Himeji mit Teegarten, Geishas und formellen Teezeremonien.",
+    "integration_level": "supported",
+    "description": "Die Bewegung durch den Garten, das Sammeln entlang des Weges und die Teilnahme an Zeremonien ergeben einen thematisch nachvollziehbaren Ablauf. Die Entscheidungen werden jedoch überwiegend als Optimierung von Ressourcen, Positionen und Wertungen wahrgenommen; das Thema erklärt die Mechanismen, dominiert aber nicht das Erleben.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "contemplative",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Würfel genommen werden, welche Aktionsorte sich verändern und ob ein Mitspieler eine relevante Garten- oder Zeremonienoption beansprucht. Gleichzeitig rechnet man eigene Ketten vor, muss sie nach fremden Zügen aber häufig neu ordnen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "pride",
+      "rivalry"
+    ],
+    "description": "Das emotionale Zentrum ist die Befriedigung, aus wenigen Aktionen eine lange, sauber vorbereitete Wirkungskette zu bauen. Druck entsteht, wenn eine benötigte Gelegenheit bedroht ist; Frust und Reue folgen eher aus eigener Fehlplanung oder knappem Timing als aus aggressiven Angriffen."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [],
+    "description": "Humor wird weder durch das System noch durch das Thema regelmässig erzeugt. Lockeres Tischgespräch kann die Partie aufheitern, ist aber nicht spielprägend.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt ist indirekt: Man nimmt einander wertvolle Würfel und Aktionsgelegenheiten weg, erhöht Kosten oder zwingt andere zu einer weniger effizienten Reihenfolge. Die Erweiterung schafft zusätzliche Rennen um Positionierung und Zeremonien, ohne direkte Zerstörung einzuführen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie bleibt in wenige, bedeutungsvolle Züge verdichtet. Einzelne Aktionen können mehrere Effekte auslösen und dadurch dynamisch wirken, während die Auswahl des auslösenden Würfels wegen der vielen Konsequenzen ins Stocken geraten kann. Matcha erweitert die Kombinationsmöglichkeiten und macht den Ablauf reichhaltiger, aber auch rechenintensiver.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Bei zügigen Spielern bleibt man durch Beobachtung des gemeinsamen Angebots beteiligt. Grübler können jedoch lange Ketten vollständig durchrechnen, und die zusätzlichen Gartenoptionen erhöhen die Zahl der zu vergleichenden Varianten. Vorausplanung hilft, ist wegen gegnerischer Eingriffe aber nicht immer endgültig.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die neuen Abläufe sind als Erweiterung des bekannten Systems grundsätzlich nachvollziehbar; anspruchsvoll ist weniger das isolierte Verständnis als die Bewertung ihrer Wechselwirkungen mit allen bestehenden Aktions- und Ressourcenketten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man fest, wie stark Geishas und Teegarten in den eigenen Aufbau eingebunden werden und welche Ressourcenketten dafür vorbereitet werden müssen. Frühe Positionierung kann spätere Optionen deutlich verbessern.",
+    "midgame": "Die Systeme greifen zunehmend ineinander. Gartenbewegungen liefern Ressourcen für andere Aktionen, während Burgaktionen weitere Bewegungen oder Zeremonien vorbereiten; Konkurrenz um passende Würfel verschärft das Timing.",
+    "endgame": "Die letzten Züge werden zu einer engen Abrechnung offener Ziele: Geishas sollen relevante Positionen oder Zeremonien erreichen, vorbereitete Ressourcen müssen noch umgesetzt und Wertungslinien abgeschlossen werden. Nicht vollendete Pläne fallen deutlich ins Gewicht.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Erweiterung vergrössert die Zahl sinnvoller Schwerpunkte und Verknüpfungen mit dem Grundspiel. Wechselnde Würfel, Aufbauvarianten und gegnerische Prioritäten verändern, welche Gartenrouten und Zeremonien attraktiv sind. Die Varianz entsteht stärker aus Systemkombinationen als aus erzählerischem Inhalt."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Noch grösserer kombinatorischer Entscheidungsraum",
+      "why_it_may_bother_some_players": "Zusätzliche Routen, Belohnungen und Folgewirkungen machen es schwieriger, die effizienteste Zugfolge zu erkennen, besonders wenn alle Alternativen vollständig durchgerechnet werden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlerhaftes Timing wirkt über mehrere Systeme hinweg",
+      "why_it_may_bother_some_players": "Eine fehlende Ressource oder verspätete Geisha-Bewegung kann nicht nur einen einzelnen Zug schwächen, sondern eine ganze geplante Kette oder Zeremonie verhindern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Denkphasen vor komplexen Kettenzügen",
+      "why_it_may_bother_some_players": "Da fremde Entscheidungen den eigenen Plan verändern können, lässt sich nicht alles vorab berechnen; gründliche Spieler beginnen ihre Analyse daher teilweise erst im eigenen Zug.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Thema bleibt der Optimierungsaufgabe untergeordnet",
+      "why_it_may_bother_some_players": "Wer eine lebendige Simulation höfischer Teezeremonien erwartet, erlebt die neuen Elemente vor allem als räumlich erweiterte Ressourcen- und Wertungsmatrix.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung nach ineffizienten frühen Zügen",
+      "why_it_may_bother_some_players": "Die knappe Aktionszahl und langfristige Vorbereitung machen es schwer, verlorene Effizienz später vollständig aufzuholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erhöhte Systemdichte gegenüber dem Grundspiel",
+      "why_it_may_bother_some_players": "Wer gerade die kompakte Geschlossenheit des Grundspiels schätzt, kann den zusätzlichen Garten als unnötige Verbreiterung des Entscheidungsraums empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das enge Würfel- und Aktionspuzzle des Grundspiels mögen und mehr Verzweigungen wünschen",
+      "gerne mehrere Ressourcen- und Aktionsketten über wenige Züge hinweg vorbereiten",
+      "Freude an räumlicher Routenplanung innerhalb eines Eurogames haben",
+      "indirekte Konkurrenz und das Beobachten gemeinsamer Aktionsangebote schätzen",
+      "hohe Entscheidungskontrolle trotz wechselnder Würfelangebote mögen",
+      "aus kleinen Effizienzgewinnen und gelungenen Kombinationszügen Befriedigung ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "das Grundspiel bereits als ausreichend komplex oder zu grübellastig empfinden",
+      "kurze, intuitive Entscheidungen statt kombinatorischer Optimierung bevorzugen",
+      "starke direkte Konfrontation oder Verhandlungen erwarten",
+      "eine ausgeprägte narrative oder rollenspielartige Umsetzung der Teezeremonie suchen",
+      "Fehler leicht korrigieren und nach Rückstand schnell wieder aufholen möchten",
+      "während fremder Züge möglichst keine längeren Denkpausen erleben wollen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "methodical",
+      "puzzle_like",
+      "high_agency",
+      "reactive",
+      "spatial",
+      "unforgiving",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "action_chain_optimization",
+      "high_interaction_euro",
+      "spatial_resource_puzzle",
+      "tactical_dice_selection"
+    ],
+    "primary_experience_family": "Verzahntes Eurogame-Optimierungspuzzle",
+    "secondary_experience_families": [
+      "Räumliche Routenplanung",
+      "Taktische Würfelauswahl",
+      "Aktionsketten und Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Tee-Zeremonie ist eine modulare Erweiterung für Die Weisse Burg, die einen Teegarten, Geisha-Bewegungen und Teezeremonien in das bestehende Würfel- und Aktionspuzzle einfügt. Geishas werden entlang von Gartenwegen bewegt, sammeln Zwischenbelohnungen und erreichen Zeremonien, die neue Vorteile und Wertungspfade eröffnen. Der Kernreiz bleibt die Optimierung weniger Aktionen zu langen, ressourceneffizienten Ketten; hinzu kommen räumliche Routenplanung und weitere langfristige Abhängigkeiten. Die Interaktion ist mittelstark und überwiegend indirekt, da Würfel, Aktionsgelegenheiten und Positionen umkämpft sind. Zufall verändert das offene Angebot, lässt aber viel Kontrolle. Das Spielgefühl ist konzentriert, methodisch und angespannt. Besonders passend ist die Erweiterung für Spieler, die das Grundspiel mögen, mehr strategische Vielfalt wünschen und einen nochmals grösseren kombinatorischen Entscheidungsraum nicht scheuen.",
+    "preference_match_signals": [
+      "mag verzahnte Aktionsketten",
+      "mag langfristige Ressourcenplanung",
+      "mag räumliche Routenplanung",
+      "mag indirekte Konkurrenz",
+      "mag hohe Entscheidungskontrolle",
+      "mag taktische Anpassung an offene Würfelangebote",
+      "mag anspruchsvolle Eurogame-Optimierung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Analyseparalyse",
+      "möchte Fehler leicht korrigieren können",
+      "bevorzugt direkte Konfrontation",
+      "sucht stark narratives Spiel",
+      "möchte sehr kurze Denkphasen",
+      "bevorzugt die kompaktere Systemdichte des Grundspiels"
+    ],
+    "comparison_keywords": [
+      "expansion",
+      "tea_garden",
+      "geisha_movement",
+      "tea_ceremony",
+      "route_planning",
+      "dice_selection",
+      "action_chains",
+      "resource_optimization",
+      "indirect_interaction",
+      "high_agency",
+      "analysis_paralysis",
+      "strategic_euro",
+      "tactical_adaptation"
+    ],
+    "embedding_text": "Die Tee-Zeremonie erweitert Die Weisse Burg um einen Teegarten, Geishas und Teezeremonien. Spieler setzen weiterhin Würfel ein, verwalten knappe Ressourcen und versuchen, aus wenigen Aktionen möglichst lange Wirkungsketten zu erzeugen. Neu ist die räumliche Planung von Geisha-Routen: Figuren bewegen sich entlang von Gartenwegen, erhalten Zwischenbelohnungen und erreichen Zeremonien, die zusätzliche Vorteile und Wertungsmöglichkeiten eröffnen. Dadurch wächst der Entscheidungsraum, ohne dass das enge Effizienzpuzzle des Grundspiels verschwindet. Zentrale Fragen betreffen die Reihenfolge von Aktionen, die Vorbereitung benötigter Ressourcen, den richtigen Zeitpunkt einer Bewegung und die Abwägung zwischen sofortigem Ertrag und langfristiger Zeremonienwertung. Interaktion entsteht indirekt durch Konkurrenz um Würfel, Aktionsgelegenheiten und attraktive Positionen; direkte Angriffe oder Verhandlungen spielen kaum eine Rolle. Das wechselnde Würfelangebot erzeugt taktische Unsicherheit, lässt aber ein hohes Mass an Kontrolle und Vorausplanung zu. Die Atmosphäre ist konzentriert, methodisch und angespannt, mit Befriedigung durch elegante Kombinationszüge und Frust über knapp verpasste Zeitfenster. Das Thema wird durch Gartenbewegung und Zeremonieteilnahme nachvollziehbar unterstützt, bleibt jedoch einer abstrakten Ressourcenoptimierung untergeordnet. Die Erweiterung passt zu Spielern, die komplexe Eurogame-Verzahnung, räumliche Routenplanung und hohe strategische Dichte mögen. Sie kann Spieler stören, die Analyseparalyse, harte Timingfehler, begrenzte Aufholmöglichkeiten oder zusätzliche Komplexität gegenüber dem bereits kompakten Grundspiel vermeiden möchten."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Blockierungs- und Positionskonflikte kann je nach Einbindung der Erweiterungsmodule und Gruppenspielweise variieren.",
+      "Die Bewertung von Downtime und Analyseparalyse hängt stark davon ab, wie vertraut die Gruppe mit dem Grundspiel und seinen Aktionsketten ist.",
+      "Die langfristige strategische Balance zwischen Teezeremonien und den etablierten Wegen des Grundspiels kann sich mit wachsender Spielerfahrung anders darstellen."
+    ]
+  }
+}

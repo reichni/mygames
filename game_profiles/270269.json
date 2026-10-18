@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Ninja Academy",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ninja Academy ist eine Folge kurzer Geschicklichkeits-, Schätz- und Bluffprüfungen, in denen man Ninjafiguren wirft, stapelt, schnippt oder möglichst unauffällig manipuliert. Die Aufgaben wechseln schnell und beziehen meist nur einen Teil der Gruppe aktiv ein, während die übrigen auf den Ausgang wetten. Der Reiz liegt weniger in langfristiger Strategie als in überraschenden Kunststücken, spektakulärem Scheitern und der Schadenfreude am Tisch.",
+    "core_hook": "Wer gerade nicht selbst zur Ninja-Prüfung antritt, bleibt durch eine Wette auf den erwarteten Sieger am Ausgang beteiligt.",
+    "player_mindset": "Wie löse ich diese ungewöhnliche Geschicklichkeitsaufgabe unter Druck, und wem traue ich bei der nächsten Prüfung den Erfolg zu?",
+    "one_paragraph_summary": "Das Spiel reiht sehr kurze, wechselnde Prüfungen aneinander, die Fingerfertigkeit, räumliches Einschätzen, Selbstbeherrschung und gelegentlich Bluff verlangen. Weil die Aufgaben unterschiedliche Talente ansprechen, kann dieselbe Person in einer Disziplin souverän und in der nächsten völlig hilflos wirken. Zuschauer beobachten genau, kommentieren und wetten auf die Beteiligten, sodass auch Duelle eine gewisse Gruppenbeteiligung erzeugen. Planung spielt kaum eine Rolle; entscheidend sind unmittelbare Ausführung, Menschenkenntnis und der Umgang mit physischer Varianz. Das Ergebnis ist lebhaft, albern und stark davon abhängig, ob die Gruppe sichtbares Scheitern und kleine Schadenfreude genießt."
+  },
+  "core_experience": {
+    "what_you_do": "Man deckt nacheinander Prüfungen auf und führt die jeweils beschriebene Mini-Herausforderung mit Ninjafiguren und weiteren Spielelementen aus. Je nach Aufgabe wirft, schnippt, balanciert, stapelt oder ertastet man Material, tritt direkt gegen andere an oder versucht eine Leistung einzuschätzen beziehungsweise vorzutäuschen. Nicht beteiligte Personen setzen auf den vermuteten Sieger und verfolgen die Ausführung.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Abwechslungsreiche Geschicklichkeitsprüfungen",
+        "explanation": "Die Aufgaben verlangen immer neue Formen von Zielgenauigkeit, Balance, Dosierung und räumlichem Einschätzen; Erfolg fühlt sich unmittelbar körperlich verdient an."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsames Zuschauen und Wetten",
+        "explanation": "Auch wenn nur einzelne Personen eine Prüfung ausführen, beurteilt der Rest deren Chancen und fiebert aufgrund eigener Wetten mit."
+      },
+      {
+        "type": "humor",
+        "label": "Komik durch sichtbares Scheitern",
+        "explanation": "Umfallende Stapel, missglückte Würfe und übertriebene Konzentration erzeugen regelmäßig spontane Lacher."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Ständig wechselnde Anforderungen",
+        "explanation": "Jede neue Prüfung verlangt eine andere Herangehensweise; eine übergreifende Strategie wird durch schnelle Anpassung an die aktuelle Aufgabe ersetzt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Partie besteht nicht aus Varianten derselben Kernaktion, sondern aus deutlich unterschiedlichen physischen und sozialen Mikroprüfungen.",
+      "Die Wetten verwandeln passive Zuschauer in interessierte Beobachter, ohne ihnen direkten Einfluss auf die laufende Prüfung zu geben.",
+      "Erfolg hängt je nach Aufgabe von sehr verschiedenen Fähigkeiten ab, sodass sich keine einzelne Geschicklichkeit durchgehend als überlegen erweist.",
+      "Die Ninja-Thematik liefert einen spielerischen Rahmen für Prüfungen, bleibt mechanisch aber überwiegend Kulisse."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 4,
+    "planning": 1,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 8,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 5,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Prüfungen sind häufig direkte Wettbewerbe, und die übrigen Personen bewerten durch ihre Wetten sichtbar die Fähigkeiten der Beteiligten. Mechanische Eingriffe in fremde Leistungen sind begrenzt, doch Beobachtung, Rivalität und Reaktionen prägen den Tisch.",
+    "tension": "Kurze Versuche, fragile Konstruktionen und knappe Duelle erzeugen punktuelle Spannung. Besonders das letzte Schnippen, Werfen oder Platzieren kann eine Prüfung abrupt entscheiden.",
+    "confrontation": "Man tritt offen gegeneinander an und vergleicht Leistungen, greift aber normalerweise weder dauerhaft fremden Besitz noch langfristige Pläne an. Die Konfrontation bleibt kurz, spielerisch und auf einzelne Prüfungen begrenzt.",
+    "planning_vs_reacting": "Langfristige Planung ist nahezu bedeutungslos. Man muss die aktuelle Aufgabe rasch verstehen, eine passende Technik wählen und sich unmittelbar auf Material, Gegner und vorherige Versuche einstellen.",
+    "uncertainty_and_luck": "Welche Prüfung erscheint und welche Fähigkeiten sie verlangt, ist nicht langfristig planbar. Physische Ausführung bietet Kontrolle, enthält aber erhebliche Streuung durch Abpraller, Balance und kleine motorische Abweichungen; dadurch können auch geübte Personen überraschend scheitern.",
+    "communication": "Regelnotwendige Verhandlungen gibt es kaum, doch Kommentare, Anfeuern, Neckereien und Reaktionen gehören typischerweise zum Erlebnis. Einzelne Bluff- oder Einschätzungsaufgaben machen soziale Wahrnehmung zusätzlich relevant.",
+    "downtime_and_parallel_play": "Während einer Prüfung handeln oft nur wenige Personen, und parallele Planung ist kaum möglich. Die kurzen Aufgaben, das Zuschauen und die Wetten halten die wahrgenommene Wartezeit meist moderat, sofern die Gruppe aktiv mitfiebert.",
+    "humor": "Komik entsteht systemisch aus absurden körperlichen Anforderungen, missglückten Versuchen und dem Kontrast zwischen konzentrierter Pose und plötzlichem Scheitern. Wie stark dies trägt, hängt deutlich von der Bereitschaft der Gruppe zu sichtbarer Schadenfreude ab.",
+    "emotional_intensity": "Die einzelnen Prüfungen erzeugen kurze Spitzen aus Nervosität, Triumph, Erleichterung und Frust. Da die Konsequenzen begrenzt bleiben und bald eine neue Aufgabe folgt, verfliegen Rückschläge meist schnell.",
+    "theme": "Die Prüfungen lassen sich locker als Ninja-Ausbildung lesen, und das Material unterstützt diese Vorstellung. Die konkreten Aktionen folgen jedoch vor allem den Bedürfnissen eines Geschicklichkeits-Partyspiels und würden auch mit einem anderen Prüfungsthema funktionieren.",
+    "player_agency": "Technik, Ruhe und Einschätzung beeinflussen den Erfolg spürbar, sodass gelungene Aktionen verdient wirken. Gleichzeitig begrenzen wechselnde Aufgabentypen, physische Varianz und einzelne unberechenbare Materialreaktionen die Kontrolle.",
+    "mistakes_and_recovery": "Ein Fehlgriff kann eine einzelne Prüfung sofort kosten, wirkt aber selten lange nach. Da viele kurze Wertungsgelegenheiten folgen und unterschiedliche Fähigkeiten gefragt sind, bleibt eine Aufholjagd grundsätzlich möglich."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "direct_conflict",
+      "racing",
+      "indirect_competition",
+      "bluffing"
+    ],
+    "description": "Die Interaktion entsteht durch direkte Duelle, vergleichbare Einzelleistungen, gelegentliche Bluffelemente und Wetten der Zuschauer. Andere Personen verändern den eigenen Versuch meist nicht unmittelbar, beeinflussen aber den Druck, die Erfolgserwartung und die Wertung. Das Spiel lebt davon, dass die Gruppe Leistungen beobachtet und emotional kommentiert.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "risk_management",
+      "timing",
+      "psychological_reading",
+      "tactical_adaptation"
+    ],
+    "description": "Der Entscheidungsraum ist lokal und praktisch: Man wählt Winkel, Kraft, Reihenfolge, Tempo oder eine glaubwürdige Darstellung und setzt dies sofort um. Bei Wetten beurteilt man die aktuelle Aufgabe, erkennbare Fertigkeiten und bisherige Leistungen der Beteiligten.",
+    "interesting_dilemmas": "Viele Prüfungen stellen Sicherheit gegen Ehrgeiz: vorsichtig stabilisieren oder schnell abschließen, kontrolliert zielen oder mit mehr Kraft Reichweite gewinnen, eine glaubwürdige Leistung vortäuschen oder ein höheres Risiko eingehen. Bei Wetten muss man zwischen offensichtlicher Geschicklichkeit und aufgabenspezifischen Überraschungen abwägen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein motorischer Fehler kann den aktuellen Versuch unmittelbar beenden, beschädigt aber keine langfristige Engine oder Position. Die Folgen bleiben meist auf die betreffende Prüfung und deren Punkte beschränkt.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "hidden_information",
+      "variable_setup"
+    ],
+    "description": "Die Reihenfolge der Prüfungen, die Leistung anderer und bei einzelnen Aufgaben verdeckte Absichten oder Ergebnisse sind unsicher. Hinzu kommt nicht als klassische Zufallsquelle, aber als starke praktische Varianz die schwer exakt reproduzierbare physische Ausführung.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Angehende Ninjas absolvieren eine Reihe ungewöhnlicher Prüfungen, um ihre Geschicklichkeit und Würdigkeit zu beweisen.",
+    "integration_level": "decorative",
+    "description": "Figuren, Begriffe und Prüfungsrahmen vermitteln eine leichte Ninja-Akademie-Fantasie. Werfen, Stapeln und Schnippen passen allgemein zu einer körperlichen Ausbildung, bilden aber keine spezifische Ninja-Erzählung oder zusammenhängende Entwicklung ab.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "humorous",
+      "energetic",
+      "competitive",
+      "playful",
+      "tense"
+    ],
+    "what_happens_between_turns": "Man beobachtet die laufende Prüfung, bewertet die Chancen der Beteiligten, verfolgt die eigene Wette und reagiert auf gelungene oder misslungene Aktionen. Bei einer zurückhaltenden Gruppe kann diese Phase dagegen zu bloßem Warten werden, weil es kaum strategische Vorausplanung gibt.",
+    "communication_style": [
+      "table_talk",
+      "social_reading",
+      "bluffing"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "tension",
+      "excitement",
+      "surprise"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "anticipation",
+      "relief",
+      "rivalry"
+    ],
+    "description": "Die emotionale Kurve besteht aus vielen kurzen Spitzen: konzentrierte Erwartung vor einem Versuch, spontane Freude über ein Kunststück und Gelächter oder Frust beim Scheitern. Wetten verstärken das Mitfiebern, während die geringe Dauerwirkung einzelner Niederlagen die Rivalität meist leicht hält."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Die Aufgaben bringen Erwachsene dazu, kleine Figuren mit übertriebener Ernsthaftigkeit zu balancieren, zu werfen oder zu schnippen. Unvorhersehbare Fehlschläge und Reaktionen der Gruppe liefern mehr Humor als geschriebene Witze.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "bluffing"
+    ],
+    "description": "Konflikt zeigt sich als unmittelbarer Leistungsvergleich und gelegentlich als Täuschung, nicht als Zerstörung langfristig aufgebauter Positionen. Niederlagen sind öffentlich und können neckisch kommentiert werden, bleiben mechanisch aber eng begrenzt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Das Spiel springt zügig von einer abgeschlossenen Mini-Prüfung zur nächsten. Erklärungen und Aufbau der jeweiligen Aufgabe unterbrechen den Rhythmus kurz, danach folgt meist eine schnelle Ausführung mit sofort erkennbarem Ergebnis.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da häufig nur ausgewählte Personen aktiv handeln, entstehen formale Wartephasen. Wetten und der hohe Schauwert vieler Prüfungen fangen diese ab; wiederholtes Vorbereiten, Regellesen oder eine wenig reaktive Gruppe können den Ablauf dennoch stockender wirken lassen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die einzelnen Aufgaben sind meist rasch verstanden, doch ihre physische Beherrschung lässt sich nicht aus Regelkenntnis ableiten. Wiederholung kann Technik und Kenntnis bestimmter Prüfungen verbessern, ohne einen komplexen strategischen Lernpfad zu erzeugen.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Prüfungen etablieren sofort den wechselhaften Rhythmus und zeigen, welche Personen bei welchen Arten von Geschicklichkeit stark sind.",
+    "midgame": "Wetten werden informierter, weil die Gruppe Fähigkeiten und Nervosität besser einschätzen kann. Gleichzeitig verhindern wechselnde Aufgabentypen, dass sich eine einzige klare Rangordnung zuverlässig durchsetzt.",
+    "endgame": "Späte Prüfungen erhalten durch den Punktestand mehr Gewicht, ohne dass sich die grundlegende Struktur verändert. Der Abschluss wirkt eher wie die letzte einer Reihe von Herausforderungen als wie ein systemisch aufgebautes Finale.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "very_high",
+    "description": "Die Vielzahl unterschiedlicher Prüfungen und ihre wechselnde Reihenfolge sorgen zunächst für deutliche Abwechslung. Langfristig beruht die Variabilität stärker auf wechselnden Gegnern, Tagesform und spektakulären Ausführungen als auf neuen Strategien. Wiederholte Aufgaben können an Überraschung verlieren und geübten Personen einen Vorteil geben."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von einer spielfreudigen, schadenfrohen Gruppe",
+      "why_it_may_bother_some_players": "Wenn die Gruppe Versuche still verfolgt oder sichtbares Scheitern unangenehm findet, verlieren Wetten, Kommentare und viele komische Momente deutlich an Wirkung.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Nicht alle sind bei jeder Prüfung aktiv",
+      "why_it_may_bother_some_players": "Wer Zuschauen und Wetten nicht als Beteiligung empfindet, wartet regelmäßig auf die nächste eigene Aufgabe.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Physische Varianz kann gute Ansätze zunichtemachen",
+      "why_it_may_bother_some_players": "Kleine Abweichungen, Abpraller oder instabile Stapel können Ergebnisse stark verändern und sich für kontrollorientierte Personen willkürlich anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche motorische Fähigkeiten und Übung",
+      "why_it_may_bother_some_players": "Erfahrene oder besonders geschickte Personen können bei bekannten Prüfungen klare Vorteile haben, während manche körperlichen Aufgaben einzelnen Personen grundsätzlich weniger liegen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Begrenzte Überraschung nach häufiger Wiederholung",
+      "why_it_may_bother_some_players": "Obwohl die Prüfungen vielfältig sind, werden ihre Lösungen und typischen Schwierigkeiten mit der Zeit bekannt; strategische Entwicklung ersetzt diesen Neuheitseffekt kaum.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, wechselnde Geschicklichkeitsaufgaben statt langfristiger Strategie mögen",
+      "gerne bei den Versuchen anderer mitfiebern und auf deren Erfolg wetten",
+      "über sichtbares Scheitern und unerwartete physische Ergebnisse lachen können",
+      "direkten, aber folgenarmen Wettbewerb bevorzugen",
+      "sich auf unterschiedliche motorische und soziale Herausforderungen spontan einstellen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Pläne, Aufbau und strategische Entwicklung erwarten",
+      "Geschicklichkeit als Grundlage für Sieg oder Niederlage nicht mögen",
+      "beim Spielen ungern beobachtet werden oder öffentlich scheitern",
+      "während fremder Aktionen nicht zuschauen möchten",
+      "hohe Kontrolle und reproduzierbare Ergebnisse bevorzugen",
+      "eine stark mit den Mechanismen verwobene Themenwelt suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "social",
+      "funny",
+      "group_dependent",
+      "reactive",
+      "low_agency",
+      "highly_variable",
+      "race_like",
+      "dexterity_focused"
+    ],
+    "similar_experience_tags": [
+      "social_dexterity_challenges",
+      "competitive_minigame_collection",
+      "spectator_betting_game",
+      "physical_party_game"
+    ],
+    "primary_experience_family": "Kompetitives Geschicklichkeits-Partyspiel",
+    "secondary_experience_families": [
+      "Mini-Spiel-Sammlung",
+      "Soziales Wettspiel",
+      "Leichter Bluff- und Einschätzungswettbewerb"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ninja Academy ist eine Sammlung kurzer Ninja-Prüfungen, bei denen Figuren geworfen, geschnippt, gestapelt, balanciert oder in einzelnen Aufgaben bluffend eingesetzt werden. Meist treten nur ausgewählte Personen aktiv an; die übrigen wetten auf den erwarteten Sieger und verfolgen die Ausführung. Dadurch entsteht hohe soziale Beteiligung, obwohl mechanische Eingriffe in fremde Versuche begrenzt sind. Das Spielgefühl ist lebhaft, albern und von kurzen Spannungsspitzen geprägt. Langfristige Planung fehlt fast vollständig: Entscheidend sind spontane Anpassung, räumliches Einschätzen, motorische Kontrolle und gelegentliche Menschenkenntnis. Physische Varianz kann Ergebnisse deutlich beeinflussen. Besonders passend ist es für Gruppen, die sichtbares Scheitern, Schadenfreude und wechselnde Geschicklichkeitsaufgaben mögen; weniger passend für kontrollorientierte Strategiefans oder Personen, die ungern vor anderen auftreten.",
+    "preference_match_signals": [
+      "mag Geschicklichkeitsspiele",
+      "mag kurze wechselnde Herausforderungen",
+      "mag humorvolle Gruppenmomente",
+      "mag direkten folgenarmen Wettbewerb",
+      "mag Zuschauen und Mitfiebern",
+      "mag taktische Improvisation",
+      "mag Wetten auf Mitspieler"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine motorischen Prüfungen",
+      "möchte langfristig planen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte nicht öffentlich scheitern",
+      "möchte während fremder Aktionen wenig warten",
+      "bevorzugt hohe Ergebniskontrolle",
+      "sucht starke thematische Immersion"
+    ],
+    "comparison_keywords": [
+      "dexterity",
+      "minigames",
+      "social",
+      "betting",
+      "spectator_involvement",
+      "humor",
+      "physical_variance",
+      "tactical",
+      "direct_competition",
+      "group_dependent",
+      "low_planning",
+      "party_game"
+    ],
+    "embedding_text": "Ninja Academy ist ein kompetitives Geschicklichkeits-Partyspiel aus vielen kurzen, wechselnden Prüfungen. Die Beteiligten werfen, schnippen, balancieren oder stapeln Ninjafiguren, lösen räumliche Aufgaben und müssen gelegentlich bluffen oder Leistungen einschätzen. Jede Prüfung verlangt eine unmittelbar passende Technik; langfristige Planung, Aufbau und Ressourcenmanagement spielen praktisch keine Rolle. Häufig treten nur einzelne Personen oder ein Paar aktiv an. Der Rest bleibt durch Wetten auf den erwarteten Sieger, genaue Beobachtung und spontane Kommentare beteiligt. Interaktion entsteht daher vor allem durch direkten Leistungsvergleich, soziale Einschätzung, Rivalität und gemeinsames Mitfiebern, weniger durch Angriffe oder Eingriffe in fremde Spielbereiche. Das Spielgefühl ist lebhaft, albern und episodisch. Fragile Konstruktionen und schwer exakt dosierbare Bewegungen erzeugen kurze Spannungsspitzen, überraschende Erfolge, sichtbares Scheitern und Schadenfreude. Geschick und Ruhe geben spürbare Kontrolle, doch Abpraller, Balancefehler, wechselnde Aufgabentypen und Tagesform sorgen für erhebliche Unsicherheit. Die Ninja-Akademie rahmt die Prüfungen charmant, ist mechanisch aber weitgehend austauschbar. Reibung entsteht, wenn Personen Geschicklichkeit ungern als Siegkriterium akzeptieren, sich beim öffentlichen Scheitern unwohl fühlen oder Zuschauen nicht als Beteiligung erleben. Wiederholung kann bekannte Aufgaben berechenbarer machen und geübte Personen begünstigen. Besonders passend ist das Spiel für kommunikative Gruppen, die kurze physische Herausforderungen, folgenarmen Wettbewerb, Wetten und komische Missgeschicke mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Gewichtung von Bluff- und verdeckten Informationsaufgaben hängt von der verwendeten Auswahl und Reihenfolge der Prüfungen ab.",
+      "Downtime und Humor variieren besonders stark mit Gruppengröße, Kommentierfreude und Bereitschaft zum Zuschauen."
+    ]
+  }
+}

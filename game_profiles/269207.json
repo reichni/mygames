@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die Tavernen im Tiefen Thal",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man entwickelt eine eigene Taverne, indem man Gäste anwirbt, Personal und Ausstattung verbessert und Runde für Runde ein Kartendeck ausspielt. Karten werden nacheinander aufgedeckt und füllen passende Plätze der Taverne, wodurch Deckbau, Würfelwahl und ein kontrolliertes Push-your-Luck ineinandergreifen. Das Spiel fühlt sich überwiegend konstruktiv und optimierend an, mit einem kleinen gemeinsamen Wettlauf um Würfel und verfügbare Karten.",
+    "core_hook": "Das eigene Deck entfaltet sich direkt auf einer ausbaubaren Taverne, wobei jedes weitere Aufdecken zwischen einer stärkeren Runde und dem Risiko eines unpassenden Gastes abwägt.",
+    "player_mindset": "Wie gestalte ich mein Deck und meine Taverne so, dass die aufgedeckten Karten zuverlässig starke Kombinationen erzeugen, und welchen Würfel brauche ich, bevor ihn jemand anderes nimmt?",
+    "one_paragraph_summary": "Die Tavernen im Tiefen Thal verbindet Deckbau, Würfeldrafting und den Ausbau eines persönlichen Spielbereichs zu einem zugänglichen Optimierungsspiel. In jeder Runde deckt man Karten auf, bis die verfügbaren Plätze der eigenen Taverne belegt sind, wählt Würfel für passende Aktionen und investiert Bier und Geld in neue Gäste, Personal oder dauerhafte Verbesserungen. Der Reiz liegt in der Verzahnung dieser Systeme: Ein Ausbau verändert nicht nur Erträge, sondern häufig auch die Zusammensetzung und Zuverlässigkeit des Decks. Die Interaktion bleibt meist indirekt und konzentriert sich auf die Auswahl gemeinsamer Würfel und Kartenangebote. Zufall prägt einzelne Runden deutlich, lässt sich aber durch Deckpflege, zusätzliche Würfel und Ausbauten zunehmend beeinflussen."
+  },
+  "core_experience": {
+    "what_you_do": "Man deckt Karten aus dem eigenen Deck auf und ordnet sie den passenden Bereichen der Taverne zu, bis keine weiteren Gäste mehr Platz finden. Danach werden Würfel geworfen, verteilt und aus einem gemeinsamen Angebot gewählt. Mit den eingesetzten Würfeln erzeugt man vor allem Bier und Geld, um wertvollere Gäste anzuwerben, Personal zu engagieren und Bereiche der Taverne dauerhaft aufzuwerten. Dabei versucht man, das Deck effizienter zu machen, Aktionswerte zu treffen und die begrenzten Runden möglichst ertragreich zu nutzen.",
+    "central_appeal": [
+      {
+        "type": "engine_building",
+        "label": "Eine Taverne als wachsendes Produktionssystem",
+        "explanation": "Ausbauten, Personal und Gäste greifen zunehmend ineinander. Die persönliche Auslage wird leistungsfähiger und bietet im Verlauf mehr Möglichkeiten, Würfel in Erträge umzuwandeln."
+      },
+      {
+        "type": "combo_building",
+        "label": "Deck und Tavernenplan verzahnen",
+        "explanation": "Karten sind nicht nur Ressourcenlieferanten, sondern belegen konkrete Plätze der Taverne. Gute Deckpflege erhöht deshalb zugleich die Stärke und die Zuverlässigkeit der aufgedeckten Kombinationen."
+      },
+      {
+        "type": "optimization",
+        "label": "Würfel möglichst effizient einsetzen",
+        "explanation": "Aus den verfügbaren Würfelwerten muss man eine Kombination bilden, die aktuelle Kaufziele erreicht und möglichst wenig Ertrag verschenkt."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kontrolliertes Weiterziehen",
+        "explanation": "Beim Aufdecken hofft man auf zusätzliches Personal und starke Gäste, riskiert aber, dass ein weiterer Gast den letzten freien Tisch belegt und die Runde früher als gewünscht beendet."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Deck wird nicht als klassische Kartenhand gespielt, sondern bildet beim Aufdecken sichtbar den Betrieb der eigenen Taverne ab.",
+      "Der Ausbau eines Tavernenbereichs verbessert häufig nicht nur eine Aktion, sondern tauscht zugleich eine schwächere Karte gegen eine stärkere aus und verändert damit das Deck.",
+      "Gäste und Personal konkurrieren um unterschiedliche Plätze, sodass die Zusammensetzung des Decks bestimmt, wie lange und produktiv eine Aufdeckphase wird.",
+      "Das Würfeldrafting erzeugt einen kleinen interaktiven Engpass innerhalb eines ansonsten stark persönlichen Optimierungspuzzles.",
+      "Mehrere zuschaltbare Module verändern die Entscheidungsdichte und strategische Ausrichtung, ohne den grundlegenden Ablauf zu ersetzen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 6,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 8,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die meisten Entscheidungen betreffen die eigene Taverne. Relevant werden die anderen vor allem beim Würfeldrafting und durch Konkurrenz um offen verfügbare Karten; direkte Eingriffe in fremde Auslagen gibt es kaum.",
+    "tension": "Spannung entsteht beim Aufdecken des Decks, beim Hoffen auf passende Würfelwerte und durch die Frage, ob ein benötigter Würfel aus dem gemeinsamen Angebot verfügbar bleibt. Sie ist eher punktuell als konfrontativ.",
+    "confrontation": "Man kann anderen einen attraktiven Würfel oder eine Karte wegnehmen, greift ihre Taverne aber nicht direkt an. Die Konkurrenz bleibt überwiegend sachlich und indirekt.",
+    "planning_vs_reacting": "Langfristig plant man Deckzusammensetzung, Ausbauten und Wertungswege. Kurzfristig muss man jedoch mit der tatsächlich aufgedeckten Auslage, den Würfelwürfen und den von anderen gewählten Würfeln arbeiten.",
+    "uncertainty_and_luck": "Kartenreihenfolge und Würfelergebnisse können die Stärke einer Runde merklich verändern. Zusätzliche Würfel, flexible Einsatzmöglichkeiten, Deckverbesserungen und gezielte Käufe geben jedoch mehrere Wege, ungünstige Ergebnisse abzufedern.",
+    "communication": "Verbale Abstimmung ist mechanisch kaum nötig. Gespräche sind meist beiläufig; die entscheidende Interaktion erfolgt über sichtbare Auswahlentscheidungen.",
+    "downtime_and_parallel_play": "Viele Phasen lassen sich gleichzeitig abwickeln, insbesondere das Aufdecken und die Planung der eigenen Würfeleinsätze. Kurze Wartezeiten entstehen beim geordneten Würfeldrafting und bei Spielern, die zahlreiche Einsatzkombinationen durchrechnen.",
+    "humor": "Das Spiel erzeugt gelegentlich leichte Schadenfreude oder Kommentare über eine überfüllte Taverne, ist aber weder sprachlich noch systemisch auf Komik ausgerichtet.",
+    "emotional_intensity": "Gelungene Aufdeckfolgen und exakt passende Würfel vermitteln Befriedigung; schlechte Ziehfolgen können frustrieren. Die emotionale Ausschlagsbreite bleibt meist moderat.",
+    "theme": "Gäste füllen Tische, Personal unterstützt den Betrieb, Bier lockt neue Gäste an und Geld verbessert die Taverne. Diese Zuordnungen sind anschaulich, doch das eigentliche Denken bleibt häufig mathematische Effizienz und Deckoptimierung.",
+    "player_agency": "Die eigene Kauf- und Ausbauplanung beeinflusst deutlich, wie zuverlässig spätere Runden funktionieren. Zufall setzt Rahmenbedingungen, nimmt den Spielern aber selten sämtliche sinnvollen Optionen.",
+    "mistakes_and_recovery": "Unpassende Kartenkäufe oder schlecht abgestimmte Ausbauten verwässern das Deck über mehrere Runden. Eine Korrektur ist möglich, kostet aber knappe Kaufgelegenheiten; ein früher Rückstand wird nicht automatisch ausgeglichen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "drafting_competition",
+      "resource_competition",
+      "indirect_competition",
+      "racing"
+    ],
+    "description": "Die zentrale Berührung entsteht beim Draften der Würfel: Man beobachtet, welche Werte andere benötigen könnten, und muss einen wichtigen Würfel gegebenenfalls früher sichern. Auch das offene Kartenangebot kann Konkurrenz erzeugen. Da jede Person ihre eigene Taverne entwickelt und fremde Systeme nicht beschädigen kann, bleibt die Interaktion begrenzt und überwiegend indirekt.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "engine_building",
+      "combo_building",
+      "resource_management",
+      "hand_management",
+      "action_efficiency",
+      "prioritization",
+      "risk_management",
+      "tactical_adaptation"
+    ],
+    "description": "Man entscheidet, welche Karten das Deck verbessern, welche Tavernenbereiche zuerst ausgebaut werden und wie Würfelwerte auf Aktionen verteilt werden. Dabei müssen kurzfristige Kaufziele mit langfristiger Deckqualität und Wertung verbunden werden. Die Module erweitern diesen Raum um zusätzliche Ressourcen, Gästeeffekte und Spezialisierungen.",
+    "interesting_dilemmas": "Häufig steht man vor der Wahl, sofort einen starken Gast zu kaufen oder zunächst Personal und Ausbauten zu finanzieren, die spätere Runden zuverlässiger machen. Ebenso konkurrieren Geld- und Bierproduktion um Würfel, während ein Ausbau zwar teuer ist, aber zugleich eine schwache Karte aus dem Deck entfernen kann. Beim Würfeldrafting muss man zwischen dem perfekten eigenen Wert und dem Wegnehmen eines knappen Werts abwägen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Einzelne ineffiziente Würfeleinsätze sind meist verkraftbar. Wiederholte Käufe, die das Deck mit zu vielen Gästen oder schlecht passenden Karten belasten, können jedoch die Aufdeckphasen dauerhaft schwächen und sind nur langsam zu korrigieren.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge des eigenen Decks bestimmt, welche Gäste und Mitarbeiter in einer Runde erscheinen und wann die Tische voll sind. Würfelwürfe begrenzen die verfügbaren Aktionswerte, während Mitspieler aus dem gemeinsamen Angebot Werte entfernen können. Offene Kartenangebote und modulabhängige Setups sorgen zusätzlich für wechselnde Möglichkeiten.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Betrieb einer mittelalterlich anmutenden Taverne, die Gäste mit Bier versorgt, Personal beschäftigt und ihre Räume verbessert.",
+    "integration_level": "supported",
+    "description": "Die persönliche Auslage stellt funktional eine Taverne dar: Gäste besetzen Tische, Personal arbeitet an passenden Stationen, Bier dient der Anwerbung neuer Gäste und Geld finanziert Verbesserungen. Das macht Abläufe intuitiv und erzeugt ein stimmiges Betriebsgefühl. Viele Entscheidungen werden dennoch primär über Zahlenwerte, Deckdichte und Effizienz getroffen, weshalb das Thema die Optimierung unterstützt, aber nicht vollständig bestimmt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "methodical",
+      "opportunistic",
+      "competitive",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Da grosse Teile rundenweise und parallel ablaufen, prüft man die eigene Kartenauslage, plant mögliche Würfeleinsätze und beobachtet, welche Würfelwerte oder Karten andere wahrscheinlich beanspruchen. Nur bei längeren Optimierungsüberlegungen einzelner Personen sinkt die Beteiligung.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "surprise",
+      "frustration",
+      "regret",
+      "delight"
+    ],
+    "description": "Das Spiel belohnt vor allem mit dem befriedigenden Gefühl, wenn ein verbessertes Deck viele passende Karten hervorbringt und die Würfel exakt für einen Ausbau oder wertvollen Gast reichen. Spannung und Überraschung konzentrieren sich auf Aufdeckfolgen und Würfel. Frust entsteht eher aus einer unglücklichen Runde oder einer selbst verursachten Deckschwäche als aus Angriffen anderer."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction"
+    ],
+    "description": "Komische Momente können entstehen, wenn die Taverne unerwartet früh mit Gästen überfüllt ist oder ein dringend benötigter Würfel weggeschnappt wird. Humor ist jedoch kein tragender Bestandteil des Systems.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt beschränkt sich hauptsächlich darauf, begehrte Würfelwerte oder Karten vor anderen zu nehmen und effizienter auf die Wertung hinzuarbeiten. Es gibt keine Zerstörung, Angriffe oder Übernahme fremder Bereiche.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Eine Runde folgt einem klaren Rhythmus aus Kartenaufdecken, Würfelwurf und -auswahl, Würfeleinsatz sowie Käufen und Ausbauten. Die wiederkehrende Struktur wird schnell flüssig, während die wachsende Taverne zunehmend komplexere Einsatzkombinationen eröffnet. Module erhöhen die Entscheidungsdichte und können den ansonsten zügigen Ablauf verlangsamen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Aufdecken und grosse Teile der Planung können parallel erfolgen. Beim Würfeldrafting wartet man kurz auf die vorherigen Entscheidungen, und die Kaufphase kann stocken, wenn jemand mehrere Ressourcenpfade oder modulare Effekte durchrechnet. Insgesamt bleibt die wahrgenommene Wartezeit meist gering.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der Grundablauf ist geradlinig, doch gutes Spiel verlangt ein Verständnis dafür, wie Kartenverteilung, freie Plätze, Ausbauten und Würfelwahrscheinlichkeiten zusammenwirken. Die Module erhöhen weniger die grundsätzliche Regelhürde als die Zahl langfristiger Wechselwirkungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist die Taverne begrenzt und das Deck wenig zuverlässig. Man legt fest, ob frühe Investitionen eher in Personal, Gäste oder dauerhafte Ausbauten fliessen.",
+    "midgame": "Die ersten Verbesserungen greifen ineinander, Aufdeckphasen werden ergiebiger und unterschiedliche Entwicklungsrichtungen werden sichtbar. Der Wettbewerb um passende Würfel und Karten gewinnt an Bedeutung.",
+    "endgame": "Die letzten Runden erzeugen oft die grössten Erträge und zwingen zur Entscheidung zwischen weiteren Ausbauten und unmittelbaren Wertungskäufen. Da das Ende fest vorgegeben ist, muss die Engine rechtzeitig in Punkte umgewandelt werden.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Die zuschaltbaren Module, wechselnde Kartenangebote, unterschiedliche Deckverläufe und mehrere Ausbauprioritäten schaffen beträchtliche Abwechslung. Der grundlegende Rundenrhythmus und die zentrale Umwandlung von Würfeln in Bier, Geld und Verbesserungen bleiben jedoch konstant. Die Variation entsteht stärker aus Systemkombinationen und Zufallsreihenfolgen als aus der Persönlichkeit der Gruppe."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Starker Fokus auf die eigene Taverne",
+      "why_it_may_bother_some_players": "Wer laufend in fremde Pläne eingreifen oder auf direkte Angriffe reagieren möchte, findet ausser Würfel- und Kartenkonkurrenz nur wenig Berührung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Schwankende Kartenfolgen und Würfelwerte",
+      "why_it_may_bother_some_players": "Auch ein sinnvoll gebautes Deck kann in einer entscheidenden Runde ungünstig erscheinen, und fehlende Würfelwerte können geplante Käufe verhindern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele mögliche Würfelzuordnungen und Kaufketten",
+      "why_it_may_bother_some_players": "Mit ausgebauter Taverne und mehreren Modulen können Spieler lange prüfen, welche Kombination den höchsten Ertrag oder die beste Folgewirkung bietet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Frühe Effizienzvorteile wirken über mehrere Runden",
+      "why_it_may_bother_some_players": "Eine besser abgestimmte Taverne produziert später meist noch stärker, während das Spiel nur begrenzte direkte Aufholmechanismen bietet.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rundenablauf",
+      "why_it_may_bother_some_players": "Trotz wachsender Möglichkeiten wiederholt sich die Abfolge aus Aufdecken, Würfelwahl, Einsetzen und Kaufen sehr regelmässig.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne ein persönliches Produktionssystem schrittweise verbessern",
+      "Deckbau mit räumlicher Auslage und Würfeleinsatz kombinieren möchten",
+      "Freude an Effizienzpuzzles und befriedigenden Kombinationszügen haben",
+      "moderaten Zufall akzeptieren, wenn er durch langfristige Entscheidungen beeinflussbar ist",
+      "indirekte Konkurrenz einem aggressiven Konflikt vorziehen",
+      "variable Komplexität durch zuschaltbare Module schätzen",
+      "gerne langfristig planen und zugleich auf Karten- und Würfelergebnisse reagieren"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder konfrontative Eingriffe erwarten",
+      "Karten- und Würfelzufall auch in kontrollierbarer Form störend finden",
+      "eine ausgeprägte Geschichte oder intensive Rollenverkörperung suchen",
+      "wiederkehrende Optimierungsabläufe schnell als monoton empfinden",
+      "deutlich sichtbare Aufholmechanismen nach einem schwachen Start benötigen",
+      "offene Rechen- und Effizienzpuzzles ungern bearbeiten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "engine_builder",
+      "combo_driven",
+      "optimization_heavy",
+      "methodical",
+      "reactive",
+      "multiplayer_solitaire",
+      "high_agency",
+      "low_downtime",
+      "puzzle_like",
+      "strategic",
+      "opportunistic"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "deck_building_optimization",
+      "dice_drafting_puzzle",
+      "low_conflict_euro",
+      "modular_tableau_builder"
+    ],
+    "primary_experience_family": "Deckbau- und Engine-Building-Euro",
+    "secondary_experience_families": [
+      "Würfeldrafting",
+      "Tableau-Ausbau",
+      "Ressourcenoptimierung",
+      "kontrolliertes Push-your-Luck"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Tavernen im Tiefen Thal ist ein überwiegend persönliches Optimierungsspiel, in dem man ein Kartendeck auf die Plätze einer ausbaubaren Taverne aufdeckt, Würfel aus einem gemeinsamen Angebot wählt und damit Bier, Geld und Verbesserungen erzeugt. Der Kernreiz liegt in der engen Verzahnung von Deckpflege, Engine Building und Würfelzuordnung: Ausbauten stärken Aktionen und verbessern häufig zugleich die Deckqualität. Interaktion entsteht hauptsächlich durch Konkurrenz um Würfelwerte und offene Karten, nicht durch direkte Angriffe. Kartenreihenfolge und Würfel sorgen für merkliche Unsicherheit, lassen sich aber zunehmend kontrollieren. Das Spiel wirkt methodisch, konstruktiv und befriedigend, mit punktueller Spannung beim Aufdecken. Es passt besonders zu Spielern, die Kombinations- und Effizienzpuzzles, moderate Zufallsanpassung und geringe Konfrontation mögen.",
+    "preference_match_signals": [
+      "mag Engine Building",
+      "mag Deckbau und Kombinationszüge",
+      "mag Ressourcenoptimierung",
+      "mag taktische Anpassung an moderaten Zufall",
+      "mag indirekte Konkurrenz",
+      "mag paralleles Spielen",
+      "mag variable Komplexität durch Module"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine würfel- oder kartenbasierte Unsicherheit",
+      "sucht starke direkte Spielerinteraktion",
+      "möchte intensive thematische Immersion",
+      "mag keine persönlichen Effizienzpuzzles",
+      "benötigt starke Aufholmechanismen",
+      "empfindet wiederkehrende Rundenstrukturen als monoton"
+    ],
+    "comparison_keywords": [
+      "deck_building",
+      "engine_building",
+      "dice_drafting",
+      "tableau_building",
+      "optimization",
+      "push_your_luck",
+      "low_conflict",
+      "indirect_interaction",
+      "parallel_play",
+      "modular",
+      "resource_conversion",
+      "moderate_luck"
+    ],
+    "embedding_text": "Die Tavernen im Tiefen Thal verbindet Deckbau, Würfeldrafting und den Ausbau eines persönlichen Tableaus. Karten aus dem eigenen Deck werden nacheinander aufgedeckt und besetzen passende Plätze der Taverne; Gäste füllen Tische, während Personal zusätzliche Funktionen aktiviert. Danach wählt man Würfel aus einem gemeinsamen Angebot und setzt sie ein, um Bier, Geld und weitere Vorteile zu erzeugen. Bier wirbt neue Gäste an, Geld finanziert Personal und dauerhafte Ausbauten. Der zentrale Reiz liegt darin, Deckzusammensetzung und Tavernenplan gemeinsam zu optimieren: Verbesserungen erhöhen Erträge und ersetzen häufig schwächere Karten, wodurch spätere Runden zuverlässiger werden. Die Interaktion ist begrenzt und indirekt. Man konkurriert um Würfelwerte und offene Karten, kann fremde Engines aber nicht angreifen. Kartenreihenfolge und Würfelwürfe erzeugen moderate Unsicherheit sowie punktuelle Push-your-Luck-Spannung beim Aufdecken. Gute Deckpflege, flexible Würfeleinsätze und zusätzliche Würfel vermitteln dennoch hohe Kontrolle. Viele Abläufe erfolgen parallel, weshalb die Wartezeit meist gering bleibt; mit mehreren Modulen können komplexe Einsatzkombinationen jedoch Analyseparalyse fördern. Das Thema unterstützt die Mechanismen anschaulich, während das eigentliche Denken vor allem von Effizienz, Ressourcenpfaden und Timing geprägt ist. Typische Emotionen sind Vorfreude, Befriedigung über starke Kombinationen und gelegentlicher Frust über ungünstige Ziehfolgen. Geeignet ist das Spiel für Fans konstruktiver Engine-Puzzles, moderaten Zufalls und geringer Konfrontation; weniger für Gruppen, die direkte Interaktion, starke Aufholmechanismen oder narrative Immersion suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Intensität einzelner Reibungspunkte und die strategische Vielfalt hängen davon ab, welche der modularen Erweiterungen des Grundspiels verwendet werden."
+    ]
+  }
+}

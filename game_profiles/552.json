@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Bus",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Bus bauen die Spieler gemeinsam ein wachsendes Verkehrsnetz auf, erweitern die Stadt und versuchen, Fahrgäste mit den eigenen Buslinien zu ihren gewünschten Zielen zu bringen. Aktionen werden über ein enges Worker-Placement-System gewählt, in dem Reihenfolge, Knappheit und die begrenzte Gesamtzahl eigener Einsätze jede Entscheidung verschärfen. Das Ergebnis ist ein konfrontatives, vorausplanungsintensives Wirtschaftsspiel, dessen scheinbar gemeinsames Netz ständig für Blockaden, Umleitungen und opportunistische Punktgewinne sorgt.",
+    "core_hook": "Ein gemeinsam verändertes Stadt- und Liniennetz trifft auf dauerhaft begrenzte Aktionsmarker und die Möglichkeit, die Zeit anzuhalten, sodass Planung zugleich räumlich, zeitlich und destruktiv wird.",
+    "player_mindset": "Welche Aktionen muss ich jetzt sichern, wie werden Linien und Fahrgastziele bis zur Auswertung verändert, und kann ein Zeitstopp die Pläne der anderen stärker beschädigen als meine eigenen?",
+    "one_paragraph_summary": "Bus ist ein scharf interaktives Netzwerk- und Aktionsplanungsspiel, in dem man Linien ausbaut, Buskapazität erhöht, neue Gebäude platziert, Fahrgäste ins Spiel bringt und sie zu passenden Zielen transportiert. Da viele dieser Elemente auf einem gemeinsamen Plan liegen, kann fast jede Entwicklung fremde Routen verbessern oder entwerten. Die Aktionswahl verlangt langfristige Haushaltung mit unwiederbringlich eingesetzten Markern, während die spätere Ausführung taktische Anpassung und genaue Beobachtung der Reihenfolge erfordert. Besonders prägend ist der Zeitstopp: Er kann die erwartete Veränderung der Zieltypen verhindern und damit vorbereitete Transporte sabotieren. Das Spiel fühlt sich methodisch, eng und konfrontativ an; Zufall spielt kaum eine Rolle, doch gegnerische Entscheidungen erzeugen erhebliche Unsicherheit."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt dauerhaft begrenzte Aktionsmarker auf verschiedene Aktionsfelder und führt diese anschließend in einer festen Reihenfolge aus. Dabei erweitert man die eigene Buslinie auf einem gemeinsamen Stadtplan, erhöht die Transportkapazität, platziert Gebäude und Fahrgäste, beeinflusst die zeitliche Entwicklung der Stadt und transportiert erreichbare Fahrgäste zu den aktuell gewünschten Zieltypen. Punkte entstehen durch erfolgreiche Transporte, doch die dafür nötige Infrastruktur wird fortlaufend auch von den Gegnern verändert.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Knappes Aktionsbudget über die gesamte Partie",
+        "explanation": "Eingesetzte Aktionsmarker kehren nicht zurück. Man muss daher nicht nur den aktuellen Zug optimieren, sondern entscheiden, wann eine Aktion den Verbrauch eines Teils des gesamten persönlichen Handlungsspielraums rechtfertigt."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Gemeinsames, umkämpftes Verkehrsnetz",
+        "explanation": "Linienführung, Gebäude und Fahrgäste bilden ein räumliches System, in dem Anschlüsse, Überschneidungen und blockierte Strecken darüber entscheiden, wer Transporte ausführen kann."
+      },
+      {
+        "type": "timing",
+        "label": "Manipulation des Zeitablaufs",
+        "explanation": "Die wechselnden Zielwünsche der Fahrgäste machen den Zeitpunkt einer Auswertung entscheidend. Ein Zeitstopp kann vorbereitete Pläne gezielt entwerten, kostet den auslösenden Spieler aber selbst Punkte."
+      },
+      {
+        "type": "interaction",
+        "label": "Indirekte Angriffe durch Infrastruktur",
+        "explanation": "Statt gegnerische Besitzstände direkt zu zerstören, verändert man das gemeinsame System so, dass fremde Linien schlechter funktionieren, wichtige Räume verschwinden oder Fahrgäste anders genutzt werden."
+      },
+      {
+        "type": "action_efficiency",
+        "label": "Mehrstufige Effizienzplanung",
+        "explanation": "Ein erfolgreicher Transport verlangt passende Linien, Kapazität, Fahrgäste, Gebäude und richtiges Timing. Gute Züge verbinden mehrere Vorbereitungen, ohne zu viele knappe Aktionen zu verbrauchen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die persönlichen Aktionsmarker sind ein Verbrauchsgut für die gesamte Partie und kein jede Runde erneuerter Arbeitervorrat.",
+      "Die Stadt ist ein gemeinsames System: Gebäude und Fahrgäste können absichtlich so platziert werden, dass sie eigene Chancen schaffen und gegnerische Routen zugleich verschlechtern.",
+      "Die Aktionsfelder werden in einer festen Reihenfolge abgewickelt, wodurch die Wahl eines Feldes zugleich eine Entscheidung über den Zeitpunkt seiner Wirkung ist.",
+      "Das Anhalten der Zeit verhindert den erwarteten Wechsel der Fahrgastziele und wirkt wie ein regelkonformer Sabotageakt gegen langfristige Planung.",
+      "Punkte entstehen aus Transporten, doch nahezu jede Voraussetzung dafür kann von anderen Spielern vor der Auswertung verändert werden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 4,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Aktionsplätze, Linienräume, Gebäude, Fahrgäste und Transportgelegenheiten sind umkämpft. Andere Spieler verändern fortlaufend genau das System, auf dem die eigenen Pläne beruhen.",
+    "tension": "Spannung entsteht aus dem unwiederbringlichen Verbrauch von Aktionsmarkern, der Reihenfolge der Aktionsausführung und der Gefahr, dass ein Zeitstopp oder eine räumliche Veränderung vorbereitete Transporte zunichtemacht.",
+    "confrontation": "Der Konflikt ist überwiegend strukturell statt militärisch: Man blockiert Strecken, besetzt Aktionspositionen, platziert Ziele ungünstig und manipuliert den Zeitpunkt der Auswertung. Diese Eingriffe können sehr gezielt und schmerzhaft sein.",
+    "planning_vs_reacting": "Langfristige Planung ist zentral, weil Linien und Kapazitäten aufgebaut und Aktionsmarker über die Partie verteilt werden müssen. Gleichzeitig erzwingen gegnerische Platzierungen und die Aktionsreihenfolge häufig kurzfristige Umplanungen.",
+    "uncertainty_and_luck": "Das System ist nahezu deterministisch. Unsicherheit entsteht vor allem aus gegnerischen Aktionswahlen, Platzierungen und Zeitstopps, nicht aus Würfeln oder Kartenziehen.",
+    "communication": "Verbale Verhandlung ist regelmechanisch kaum nötig. Tischgespräche können Drohungen, Hinweise oder Beschwerden begleiten, doch die entscheidende Kommunikation erfolgt über Positionen und Aktionswahl.",
+    "downtime_and_parallel_play": "Die Aktionswahl kann zügig sein, doch räumlich komplexe Züge und die feste Abwicklung mehrerer Aktionsfelder können Wartezeit erzeugen. Vorausplanung ist nur begrenzt parallel möglich, weil frühere Aktionen den Plan deutlich verändern.",
+    "humor": "Humor ist kein tragendes Element. Gelegentliche Komik entsteht eher aus besonders gemeinen Zeitstopps, misslungenen Pendlerplänen oder der Schadenfreude am Zusammenbruch einer sorgfältigen Route.",
+    "emotional_intensity": "Gelungene Kettenzüge erzeugen Befriedigung, während Blockaden und Zeitmanipulation deutliche Frustration oder Schadenfreude auslösen können. Die Härte bleibt meist analytisch, ist aber keineswegs emotionslos.",
+    "theme": "Linienbau, Kapazität, Stadtentwicklung und wechselnde Zielwünsche ergeben ein nachvollziehbares Verkehrssystem. Die abstrakte Aktionsökonomie und die extreme Wirkung des Zeitstopps bleiben jedoch deutlich spielmechanisch.",
+    "player_agency": "Fast alle Ergebnisse lassen sich auf Entscheidungen der Spieler zurückführen. Die hohe Kontrolle bedeutet allerdings nicht, dass Pläne sicher sind, weil Gegner dieselben gemeinsamen Strukturen gezielt verändern können.",
+    "mistakes_and_recovery": "Schlecht geführte Linien, verschwendete Aktionsmarker oder falsch getimte Investitionen wirken lange nach. Da Ressourcen dauerhaft verbraucht werden und kaum externe Aufholhilfen existieren, ist eine vollständige Erholung oft schwierig."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion durchdringt nahezu jede Ebene. Spieler konkurrieren um Aktionspositionen, knappe Räume im Straßennetz und profitable Fahrgäste. Gebäude und Fahrgäste werden auf einem gemeinsamen Plan platziert und können dadurch fremde Linien fördern oder gezielt entwerten. Der Zeitstopp erlaubt einen besonders direkten Eingriff in die erwartete Auswertung. Obwohl keine klassischen Angriffe stattfinden, können Entscheidungen sehr gezielt gegen einzelne Pläne gerichtet sein.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden drei Ebenen: die langfristige Verteilung eines endlichen Aktionsvorrats, die räumliche Entwicklung des Verkehrsnetzes und das Timing innerhalb der festen Aktionsreihenfolge. Man bewertet nicht nur den unmittelbaren Ertrag, sondern auch, welche Infrastruktur man anderen zugänglich macht und welche Gegenmaßnahmen vor der Transportphase noch möglich sind.",
+    "interesting_dilemmas": "Soll man früh viele Marker einsetzen, um Initiative und Aufbau zu sichern, oder Handlungsspielraum für spätere Runden bewahren? Ist eine Linie mit hohem Eigenwert noch sinnvoll, wenn sie auch einem Gegner Anschlüsse eröffnet? Lohnt sich ein punktkostender Zeitstopp, um mehrere fremde Transporte zu verhindern? Häufig muss man zwischen eigener Entwicklung und der Verhinderung eines gegnerischen Großzugs wählen.",
+    "mistake_impact": "severe",
+    "mistake_description": "Ein verbrauchter Aktionsmarker, eine ungünstige Linienführung oder ein falsch eingeschätzter Zeitwechsel lässt sich nur schwer korrigieren. Frühe Fehler können die später verfügbaren Optionen dauerhaft verengen, ohne dass das Spiel automatische Ausgleichsmechanismen anbietet.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Regeln selbst liefern nur wenig Zufall. Unvorhersehbarkeit entsteht daraus, welche Aktionsfelder andere besetzen, wie sie das gemeinsame Netz verändern und ob jemand die Zeit anhält. Weil Aktionen in einer festen Reihenfolge ausgeführt werden, können spätere Absichten durch frühere Eingriffe überholt werden.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Betrieb konkurrierender Buslinien in einer wachsenden Stadt, deren Einwohner im Tagesverlauf unterschiedliche Ziele aufsuchen",
+    "integration_level": "supported",
+    "description": "Das gemeinsame Straßennetz, die Erweiterung von Linien, begrenzte Buskapazität und der Transport von Fahrgästen zu wechselnden Zieltypen vermitteln Stadtverkehr plausibel. Auch die gegenseitige Abhängigkeit von Stadtentwicklung und Linienführung trägt das Thema. Die dauerhaft verbrauchten Aktionsmarker und insbesondere das buchstäbliche Anhalten der Zeit sind jedoch bewusst abstrakte, spielerische Konstruktionen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "strategic",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Aktionspositionen besetzt werden, prüft neue Linienverbindungen und Gebäudeplatzierungen und berechnet laufend neu, welche Fahrgäste bei der Transportphase erreichbar sein werden. Besonders wichtig ist die Frage, ob ein Gegner einen Zeitstopp vorbereitet oder eine Schlüsselstelle des Netzes verändert.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "pressure",
+      "regret",
+      "rivalry"
+    ],
+    "secondary": [
+      "cleverness",
+      "frustration",
+      "schadenfreude",
+      "anticipation",
+      "triumph"
+    ],
+    "description": "Die Partie erzeugt vor allem konzentrierten Druck: Jeder Marker und jede räumliche Festlegung kann dauerhaft zählen. Ein exakt vorbereiteter Transport vermittelt starke Befriedigung, während ein Zeitstopp oder eine unerwartete Blockade leicht Reue und Frustration auslöst. Schadenfreude ist möglich, wenn ein gegnerischer Plan durch einen kleinen Eingriff vollständig kippt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System zielt nicht auf Komik. Humor entsteht gelegentlich aus der absurden Vorstellung, die Zeit für den Nahverkehr anzuhalten, oder aus der Reaktion der Gruppe auf besonders wirkungsvolle Sabotage.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt entsteht durch die Konkurrenz um Aktionsfelder und Raum sowie durch die gezielte Veränderung gemeinsamer Infrastruktur. Spieler können profitable Verbindungen besetzen, Gebäude und Fahrgäste ungünstig platzieren oder mit einem Zeitstopp fremde Transportpläne vereiteln. Der Konflikt ist indirekt in der Form, aber häufig direkt in seiner Absicht und Wirkung.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Jede Runde beginnt mit einer angespannten Aktionsplanung und geht anschließend in die feste Abwicklung der gewählten Bereiche über. Dadurch entsteht ein methodischer Rhythmus aus Festlegen, Beobachten und Auflösen. Das Spiel bleibt geistig dicht, kann aber stocken, wenn Spieler zahlreiche räumliche und zeitliche Folgen vor dem Setzen eines Markers durchrechnen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Während fremder Entscheidungen bleibt Beobachtung wichtig, weil jede Platzierung die eigene Planung verändern kann. Dennoch können lange Berechnungen und die sequenzielle Ausführung der Aktionsfelder spürbare Wartezeiten erzeugen; parallele Planung ist wegen der hohen Zustandsabhängigkeit nur eingeschränkt zuverlässig.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur ist vergleichsweise klar, doch ihre Beherrschung verlangt ein Verständnis der Aktionsreihenfolge, räumlicher Engpässe, des langfristigen Markerbudgets und der indirekten Folgen jeder Stadtveränderung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Linienrichtungen, frühe Kapazitäten und die Verteilung des knappen Aktionsbudgets festgelegt. Entscheidungen wirken zunächst vorbereitend, können aber bereits dauerhafte räumliche Vorteile oder Sackgassen schaffen.",
+    "midgame": "Das Netz verdichtet sich, Überschneidungen nehmen zu und profitable Transporte werden konkreter. Gebäudeplatzierungen, Fahrgäste und Zeitmanipulation greifen nun stärker ineinander, sodass gegnerische Eingriffe häufiger ganze Aktionsketten verändern.",
+    "endgame": "Die verbleibenden Aktionsmarker und Transportgelegenheiten werden knapp. Spieler versuchen, vorbereitete Infrastruktur in Punkte umzusetzen oder entscheidende gegnerische Transporte zu verhindern; frühere Ineffizienzen werden nun besonders sichtbar.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "very_high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Die Variabilität stammt weniger aus wechselndem Material als aus dem gemeinsam erzeugten Netz, der Aktionskonkurrenz und den Reaktionen der Spieler. Unterschiedliche Linienführungen, Gebäudeverteilungen und Zeitstopps verändern die räumliche Ökonomie deutlich. Mit wachsender Erfahrung werden Blockaden und Gegenpläne gezielter, wodurch sich das Spielgefühl zwischen Gruppen merklich unterscheiden kann."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen früher Entscheidungen",
+      "why_it_may_bother_some_players": "Verbrauchte Aktionsmarker und ungünstige Linienführungen lassen sich kaum zurücknehmen; ein früher Fehlplan kann die Optionen für den Rest der Partie einschränken.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele verschachtelte räumliche und zeitliche Folgen",
+      "why_it_may_bother_some_players": "Vor einer Aktionswahl können Linien, Gebäude, Fahrgäste, Reihenfolge und mögliche Zeitstopps gleichzeitig relevant sein, was bei gründlichen Spielern lange Denkphasen begünstigt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezielte Entwertung gegnerischer Planung",
+      "why_it_may_bother_some_players": "Blockaden und Zeitstopps können sorgfältig vorbereitete Transporte verhindern, obwohl der Konflikt nicht als klassischer Angriff dargestellt wird.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Wenig systemische Unterstützung für Rückstände",
+      "why_it_may_bother_some_players": "Wer Aktionsökonomie und Netzaufbau früh schlechter organisiert, erhält kaum automatische Vorteile, um wieder aufzuschließen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Sequenzielle Abwicklung und rechenintensive Entscheidungen",
+      "why_it_may_bother_some_players": "Obwohl fremde Züge relevant bleiben, können einzelne Entscheidungen und die nacheinander ausgeführten Aktionsbereiche den Spielfluss verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Eingriffe können einzelne Konkurrenten unterschiedlich stark treffen",
+      "why_it_may_bother_some_players": "Ein Zeitstopp oder eine gezielte Platzierung kann im Endspiel darüber entscheiden, welcher führende Spieler einen Transport ausführen kann, auch wenn der Eingreifende selbst kaum noch gewinnt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Spiele mögen, deren Unsicherheit hauptsächlich aus gegnerischen Entscheidungen entsteht",
+      "gerne ein gemeinsames räumliches System lesen und gezielt verändern",
+      "langfristige Planung mit häufig notwendiger taktischer Anpassung verbinden möchten",
+      "harte Blockaden und indirekte Sabotage als legitimen Kern der Interaktion schätzen",
+      "knappe Aktionen über die gesamte Partie hinweg sorgfältig budgetieren möchten",
+      "auch während fremder Züge Linien, Reihenfolgen und Bedrohungen aufmerksam verfolgen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine eigene Engine oder Infrastruktur aufbauen möchten",
+      "die Entwertung langfristig vorbereiteter Züge durch Mitspieler frustrierend finden",
+      "frühe Fehler leicht korrigieren oder durch Aufholmechanismen ausgleichen möchten",
+      "bei räumlich verschachtelten Entscheidungen zu langen Grübelphasen neigen oder diese ungern abwarten",
+      "ein stark erzählerisches oder immersives Verkehrsthema erwarten",
+      "konfrontative Spiele nur dann mögen, wenn Angriffe offen und unmittelbar statt strukturell erfolgen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "spatial",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "unforgiving",
+      "controlled",
+      "optimization_heavy"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "tactical_network_building",
+      "spatial_action_selection",
+      "deterministic_shared_board_conflict",
+      "timing_driven_optimization"
+    ],
+    "primary_experience_family": "Konfrontatives Netzwerk- und Aktionsplanungsspiel",
+    "secondary_experience_families": [
+      "Worker-Placement mit dauerhaftem Aktionsbudget",
+      "Räumliches Optimierungsspiel",
+      "Deterministisches Timing- und Blockadespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Bus ist ein deterministisches, stark interaktives Netzwerkspiel mit Worker-Placement-artiger Aktionswahl. Spieler bauen eigene Buslinien auf einem gemeinsamen Stadtplan aus, erhöhen Kapazitäten, platzieren Gebäude und Fahrgäste und transportieren diese zu den jeweils gewünschten Zieltypen. Der Kernreiz liegt in der Verbindung aus räumlicher Planung, fester Aktionsreihenfolge und einem dauerhaft begrenzten Vorrat an Aktionsmarkern. Gegner können Strecken blockieren, gemeinsame Infrastruktur zu ihren Gunsten verändern und durch das Anhalten der Zeit erwartete Transporte vereiteln. Dadurch bleibt langfristige Planung wichtig, muss aber ständig angepasst werden. Zufall ist nahezu bedeutungslos; Unsicherheit entsteht aus den Mitspielern. Das Spiel passt zu Spielern, die harte indirekte Konfrontation, hohe Entscheidungsfolgen und genaue Gegnerbeobachtung mögen.",
+    "preference_match_signals": [
+      "mag hohe Spielerinteraktion",
+      "mag deterministische Strategiespiele",
+      "mag räumliche Netzwerkplanung",
+      "mag taktische Anpassung",
+      "mag knappe Aktionsökonomie",
+      "mag Blockaden und indirekte Konfrontation",
+      "mag hohe Entscheidungsfolgen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine gezielte Sabotage",
+      "möchte frühe Fehler leicht korrigieren können",
+      "mag keine geringe Aufholchance",
+      "möchte weitgehend ungestört eigene Pläne verfolgen",
+      "möchte wenig Risiko für Analyseparalyse",
+      "erwartet starke narrative Immersion"
+    ],
+    "comparison_keywords": [
+      "network_building",
+      "worker_placement",
+      "high_interaction",
+      "blocking",
+      "spatial",
+      "deterministic",
+      "action_economy",
+      "timing",
+      "shared_board",
+      "time_manipulation",
+      "unforgiving",
+      "tactical_adaptation"
+    ],
+    "embedding_text": "Bus ist ein deterministisches, konfrontatives Netzwerk- und Aktionsplanungsspiel. Die Spieler erweitern eigene Buslinien auf einem gemeinsamen Stadtplan, erhöhen ihre Transportkapazität, platzieren Gebäude und Fahrgäste und versuchen, erreichbare Personen zu den aktuell gewünschten Zieltypen zu bringen. Jede Runde werden Aktionsmarker eingesetzt, die nach ihrer Verwendung dauerhaft verbraucht bleiben. Dadurch ist jede Aktion zugleich eine Entscheidung über das gesamte verbleibende Handlungspotenzial. Die feste Reihenfolge der Aktionsbereiche macht Timing zentral: Ein Plan kann zwischen Linienbau und Transport durch gegnerische Platzierungen verändert werden. Besonders charakteristisch ist das Anhalten der Zeit. Dadurch wechseln die Zielwünsche der Fahrgäste nicht wie erwartet, was vorbereitete Transporte gezielt vereiteln kann, den auslösenden Spieler aber selbst Punkte kostet. Interaktion entsteht durch Konkurrenz um Aktionspositionen, räumliche Blockaden, gemeinsam genutzte Stadtentwicklung und die Entwertung fremder Routen. Zufall spielt nahezu keine Rolle; Unsicherheit stammt aus gegnerischen Entscheidungen. Das Spiel fühlt sich analytisch, eng, methodisch und häufig schadenfroh an. Langfristiger Netzaufbau und Markerhaushalt sind wichtig, doch taktische Anpassung bleibt unvermeidlich. Frühe Fehler können dauerhaft schaden, Aufholchancen sind begrenzt und komplexe Folgewirkungen begünstigen Analyseparalyse. Es passt besonders zu Spielern, die hohe Kontrolle, harte indirekte Konfrontation, räumliche Optimierung und genaue Gegnerbeobachtung mögen, weniger zu Gruppen, die geschützten Aufbau oder großzügige Fehlerkorrektur bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und das Kingmaking-Potenzial hängen deutlich von Gruppengröße, Erfahrung und Denktempo ab.",
+      "Die thematische Integration kann unterschiedlich bewertet werden, weil das Verkehrsnetz plausibel funktioniert, der Zeitstopp jedoch bewusst abstrakt und spielerisch ist."
+    ]
+  }
+}

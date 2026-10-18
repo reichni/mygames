@@ -1,0 +1,133 @@
+{
+  "id": 440540,
+  "name": "Take Time",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Cooperative"
+  ],
+  "year": 2025,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.75,
+  "rating": 7.73,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 0,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 6,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag kooperative Logikpuzzles",
+    "mag eingeschränkte Kommunikation",
+    "mag gemeinsame strategische Planung",
+    "mag Deduktion aus fremden Handlungen",
+    "mag hohe Spielerabhängigkeit",
+    "mag spannende gemeinsame Auflösungen",
+    "mag abstrakte Zahlenaufgaben"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Zahlenpuzzles",
+    "möchte jederzeit frei kommunizieren",
+    "mag keine gruppenabhängigen Spiele",
+    "möchte starke thematische Immersion",
+    "mag keine spät sichtbaren Fehler",
+    "möchte keine dominante gemeinsame Planungsphase"
+  ],
+  "comparison_keywords": [
+    "cooperative",
+    "logic_puzzle",
+    "numbers",
+    "restricted_communication",
+    "silent_coordination",
+    "hidden_cards",
+    "deduction",
+    "shared_planning",
+    "high_interaction",
+    "low_downtime",
+    "variable_constraints",
+    "tense_reveal",
+    "group_dependent"
+  ],
+  "short_profile": {
+    "elevator_description": "Take Time ist ein kooperatives Deduktionsspiel, in dem Zahlenkarten verdeckt um eine Uhr angeordnet werden, damit jeder Abschnitt die vorgegebene Bedingung erfüllt. Nach einer offenen Beratungsphase verstummt die Gruppe und muss den gemeinsam entworfenen Plan ohne weitere Abstimmung umsetzen. Der Reiz liegt im präzisen Vorausdenken, im Vertrauen auf ein gemeinsames Verständnis und in der angespannten Auflösung.",
+    "core_hook": "Die Gruppe darf ihren Plan ausführlich besprechen, muss ihn danach aber mit verdeckten Karten und ohne weitere Kommunikation gemeinsam ausführen.",
+    "player_mindset": "Welche Kartenverteilung und Reihenfolge könnte alle Bedingungen erfüllen, und wie formulieren wir einen Plan, den später jeder ohne Rückfragen korrekt interpretieren kann?"
+  },
+  "compact_summary": "Take Time ist ein kooperatives Zahlen- und Deduktionspuzzle, bei dem Karten verdeckt um eine Uhr platziert werden müssen, sodass deren Abschnitte die aktuellen Bedingungen erfüllen. Die Gruppe darf zunächst offen planen, muss die entscheidende Ausführung danach jedoch schweigend bewältigen. Dadurch sind klare Absprachen, ein gemeinsames Verständnis und das Lesen fremder Platzierungen wichtiger als bloßes Rechnen. Zufällige Kartenverteilungen und wechselnde Uhren verlangen taktische Anpassung, während die Entscheidungen insgesamt hohe Kontrolle bieten. Die Atmosphäre ist konzentriert, konfliktfrei und zunehmend angespannt; die gemeinsame Enthüllung liefert den emotionalen Höhepunkt. Besonders passend ist das Spiel für Gruppen, die kooperative Logikaufgaben, eingeschränkte Kommunikation und wiederholtes Lernen aus knappen Fehlschlägen mögen. Weniger passend ist es für Spieler, die starke Themenerzählung, spontane Gespräche während der Ausführung oder individuelle Unabhängigkeit suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Logik- und Zahlenpuzzles gemeinsam lösen möchten",
+      "Freude daran haben, einen robusten Plan für unvollständige Informationen zu entwickeln",
+      "eingeschränkte Kommunikation als spannende Herausforderung statt als Hindernis erleben",
+      "gerne aus den Handlungen anderer auf deren Absichten schließen",
+      "knappe gemeinsame Erfolge und sofort analysierbare Fehlschläge mögen",
+      "eine konzentrierte, weitgehend konfliktfreie Tischatmosphäre bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "mit Zahlenlogik und abstrakten Einschränkungspuzzles wenig anfangen können",
+      "während der gesamten Partie frei kommunizieren und Entscheidungen korrigieren möchten",
+      "kooperative Spiele mit starken Rollen, Geschichte oder thematischer Immersion suchen",
+      "es frustrierend finden, wenn ein einzelnes Missverständnis einen Versuch scheitern lässt",
+      "in offenen Gruppendiskussionen leicht von dominanten Stimmen übergangen werden",
+      "möglichst spontan spielen möchten, ohne längere gemeinsame Planungsphasen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Gemeinsame Planung vor der stillen Phase",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine besonders durchsetzungsstarke oder schnelle Person kann die Strategie vorgeben, sodass andere eher einen Plan ausführen als ihn gemeinsam entwickeln."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene Suche nach einem möglichst robusten Plan",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Gruppe kann versuchen, vorab jede mögliche Kartenverteilung abzudecken und dadurch die Beratungsphase stark verlängern."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Spät sichtbare Fehlinterpretationen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine einzelne missverstandene Absprache kann erst bei der Enthüllung auffallen und einen ansonsten gelungenen Versuch vollständig scheitern lassen."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von gemeinsamer Denk- und Kommunikationskultur",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche Vorstellungen von Präzision, Risikobereitschaft oder Diskussionslänge können das Erlebnis stärker prägen als das Puzzle selbst."
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starker Fokus auf Zahlenlogik und Einschränkungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer kooperative Spiele vor allem wegen Geschichte, Rollen oder thematischer Entscheidungen spielt, kann die Aufgaben als zu abstrakt und rechnerisch empfinden."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Erinnern der vorher vereinbarten Konventionen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Während der stillen Phase müssen Absprachen und mögliche Bedeutungen von Platzierungen ohne Rückfrage präsent bleiben."
+    }
+  ]
+}

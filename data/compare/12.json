@@ -1,0 +1,128 @@
+{
+  "id": 12,
+  "name": "RA",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1999,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 45,
+  "maxPlaytime": 60,
+  "complexity": 2.3,
+  "rating": 7.72,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag offene Auktionen",
+    "mag hohe indirekte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag kalkuliertes Push-your-Luck",
+    "mag Set Collection mit mehreren Wertungshorizonten",
+    "mag knappe einmalige Ressourcen",
+    "mag geringe Downtime",
+    "mag Gegnerbeobachtung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Auktionen",
+    "mag keinen spürbaren Ziehzufall",
+    "möchte langfristige Pläne ohne Marktunsicherheit verfolgen",
+    "mag keine relativen Wertungen",
+    "sucht starke thematische Immersion",
+    "möchte gegnerische Ressourcen nicht ständig mitverfolgen"
+  ],
+  "comparison_keywords": [
+    "auction",
+    "open_information",
+    "set_collection",
+    "push_your_luck",
+    "timing",
+    "shared_market",
+    "high_interaction",
+    "resource_management",
+    "variable_round_end",
+    "opponent_reading",
+    "tactical",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "In drei Epochen zieht man Plättchen aus einem Beutel und legt sie in eine gemeinsame Auslage oder löst eine Auktion aus. Geboten wird mit offen ausliegenden Sonnensteinen, die jeweils nur einmal pro Epoche eingesetzt werden können. Der Reiz liegt darin, den Wert wechselnder Plättchenkombinationen einzuschätzen, die begrenzte Bietkraft der Konkurrenz zu lesen und nicht zu lange auf eine bessere Gelegenheit zu warten.",
+    "core_hook": "Jedes Gebot verbraucht einen offen bekannten Sonnenstein für die laufende Epoche, sodass Auktionen zugleich Wertprüfung, Timing-Duell und präzise lesbares Ressourcenmanagement sind.",
+    "player_mindset": "Wie wertvoll ist diese Auslage für mich und für die anderen, wer kann oder muss noch bieten, und riskiere ich beim Warten, dass die Epoche endet, bevor ich meine Sonnensteine sinnvoll einsetze?"
+  },
+  "compact_summary": "Ra ist ein interaktives Auktions- und Set-Collection-Spiel, in dem eine zufällig wachsende gemeinsame Auslage mit wenigen festen Sonnensteinen ersteigert wird. Alle Gebotswerte sind offen und pro Epoche nur einmal nutzbar, weshalb man gegnerische Reichweite, Bedürfnisse und verbleibende Chancen ständig beobachtet. Spannung entsteht durch das Ziehen aus dem Beutel: Neue Plättchen können das Los verbessern, Katastrophen hinzufügen oder die Epoche unerwartet beenden. Mehrere Wertungshorizonte verbinden kurzfristige Opportunität mit langfristiger Monumentplanung. Der Zufall prägt Angebote und Timing deutlich, doch die Entscheidungen über Auktionsaufruf, Gebot und Ressourcenverbrauch vermitteln hohe Kontrolle. Das Spiel passt besonders zu Spielern, die Auktionen, relative Bewertung, kalkuliertes Risiko und direkte Konkurrenz ohne aggressive Zerstörung mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Auktionen mögen, bei denen gegnerische Bietmöglichkeiten offen und präzise lesbar sind",
+      "gerne den relativen Wert eines Pakets für mehrere Spieler gleichzeitig einschätzen",
+      "Push-your-Luck-Spannung mit substanziellen taktischen Entscheidungen verbinden möchten",
+      "knappe Ressourcen über mehrere Gelegenheiten hinweg timen wollen",
+      "direkte Konkurrenz ohne zerstörerische Angriffe bevorzugen",
+      "sich flexibel an zufällig entstehende Märkte und ein unsicheres Rundenende anpassen",
+      "kompakte Regeln mit langfristig anspruchsvoller Gegnerbeobachtung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Auktionsmechanismen grundsätzlich nicht mögen",
+      "eine langfristige Strategie möglichst unabhängig von zufälligen Angeboten verfolgen möchten",
+      "variable Epochenenden und ungenutzte Aktionsressourcen als unfair empfinden",
+      "vor allem thematische Rollenverkörperung oder erzählerische Entwicklung suchen",
+      "ungern ständig die offenen Ressourcen und Sammlungen aller Mitspieler vergleichen",
+      "unterschiedliche und teils relative Wertungsbedingungen als unnötig mühsam empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Zufällige Plättchenfolge und variables Epochenende",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wertvolle Kategorien können ungleich erscheinen, und eine Epoche kann enden, bevor verbliebene Sonnensteine eingesetzt werden. Wer vollständige Planbarkeit erwartet, kann dies als unverhältnismässigen Kontrollverlust empfinden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Einmalige Gebotsressourcen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein schlecht eingesetzter hoher Sonnenstein lässt sich innerhalb derselben Epoche kaum korrigieren und kann mehrere spätere Chancen verschlechtern."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Einschätzung des verbleibenden Beutelinhalts",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Erfahrene Spieler können aus bereits gezogenen Plättchen bessere Wahrscheinlichkeitsurteile ableiten. Wer nicht mitzählen möchte, spielt stärker nach Gefühl."
+    },
+    {
+      "type": "other",
+      "aspect": "Mehrere unterschiedliche Wertungslogiken",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der Wert einer Auslage ist anfangs schwer zu erfassen, weil Kategorien sofort, pro Epoche, dauerhaft, relativ oder mit Strafen gewertet werden. Die Auktionen können dadurch für Neulinge zunächst undurchsichtig wirken."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Langfristige Monumentwertung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer dauerhafte Sammlungen früh vernachlässigt oder mehrfach ineffizient bietet, kann in der Schlusswertung einen Rückstand haben, der durch eine einzelne glückliche Auktion nicht leicht verschwindet."
+    }
+  ]
+}

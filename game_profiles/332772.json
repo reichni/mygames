@@ -1,0 +1,369 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Revive",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In einer wieder erwachenden Welt erkundet man verdeckte Gebiete, besiedelt Orte und entwickelt die eigene asymmetrische Zivilisation. Karten werden auf einem persönlichen Tableau ausgespielt, wobei ihre Position unterschiedliche Effekte aktiviert und Maschinen zusätzliche Kombinationen ermöglichen. Der Reiz liegt in verzahnten Aktionsketten und langfristigem Aufbau, während Konkurrenz um Raum, Mehrheiten und gemeinsame Fortschrittsleisten für indirekten Druck sorgt.",
+    "core_hook": "Das doppelseitige Ausspielen multifunktionaler Karten verbindet Tableau-Ausbau, Erkundung und asymmetrische Fähigkeiten zu immer stärkeren Aktionsketten.",
+    "player_mindset": "Wie verknüpfe ich Karten, Maschinen, Leistenfortschritte und räumliche Expansion so, dass eine Aktion mehrere Ziele zugleich voranbringt, ohne mir wichtige Optionen für den nächsten Zyklus zu verbauen?",
+    "one_paragraph_summary": "Revive ist ein auf Aufbau und Optimierung konzentriertes Eurogame, in dem man eine asymmetrische Zivilisation über Kartenaktionen, Maschinen, Fortschrittsleisten und Expansion entwickelt. Die ersten Zyklen dienen dem Aufbau einer persönlichen Aktionsökonomie; später entstehen zunehmend starke Kombinationen und räumliche Wettläufe. Interaktion erfolgt überwiegend indirekt durch knappe Bauplätze, Mehrheiten, gemeinsame Leisten und das Timing der Erkundung. Zufällige Karten- und Plättchenverteilungen verlangen Anpassung, lassen aber viel Kontrolle. Das Ergebnis ist ein methodisches, belohnendes und gelegentlich analyseanfälliges Spielgefühl mit deutlicher Steigerungskurve, aber wenig direkter Konfrontation."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Karten in obere oder untere Steckplätze des eigenen Tableaus, um unterschiedliche Ressourcen- und Aktionssymbole zu nutzen, aktiviert ausgebaute Maschinen, bewegt sich auf Fortschrittsleisten und expandiert über eine zunächst verdeckte Landschaft. Durch Erkundung werden neue Gebiete aufgedeckt; Gebäude und Bevölkerungsteile sichern Positionen, Boni und Mehrheiten. In Ruhephasen nimmt man Karten zurück, bereitet Maschinen erneut vor und plant den nächsten Aktionszyklus.",
+    "central_appeal": [
+      {
+        "type": "combo_building",
+        "label": "Verzahnte Aktionsketten",
+        "explanation": "Karten, Maschinen, Leistenboni und Ortsbelohnungen greifen ineinander. Besonders befriedigend sind Züge, in denen ein Effekt den nächsten auslöst und mehrere Entwicklungsziele gleichzeitig bedient."
+      },
+      {
+        "type": "engine_building",
+        "label": "Spürbar wachsende Zivilisation",
+        "explanation": "Neue Karten, Maschinen und freigeschaltete Fähigkeiten erweitern nicht nur die Erträge, sondern verändern auch, welche Aktionsfolgen überhaupt möglich sind."
+      },
+      {
+        "type": "optimization",
+        "label": "Multifunktionale Ressourcenplanung",
+        "explanation": "Fast jede Ressource kann in mehrere Entwicklungspfade fliessen. Der Kern besteht darin, kurzfristige Effizienz mit langfristigen Freischaltungen und Wertungszielen zu verbinden."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Expansion auf einer entstehenden Karte",
+        "explanation": "Erkundung und Besiedlung verlangen räumliches Timing: attraktive Orte, Verbindungen und Mehrheiten können durch andere besetzt oder weniger zugänglich werden."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Unterschiedliche Zivilisationslogik",
+        "explanation": "Fraktionen besitzen eigene Fähigkeiten und Entwicklungsbäume, die unterschiedliche Kombinationen und Prioritäten nahelegen, ohne den gemeinsamen Systemkern aufzugeben."
+      }
+    ],
+    "distinctive_traits": [
+      "Karten besitzen je nach Tableau-Seite unterschiedliche Funktionen, sodass Handmanagement zugleich Aktionswahl und langfristige Zyklusplanung ist.",
+      "Maschinen werden zwischen Kartenplätzen eingebaut und durch benachbarte Symbole aktiviert, wodurch die räumliche Anordnung des persönlichen Tableaus relevant wird.",
+      "Die Landschaft entsteht erst durch Erkundung und verbindet variable räumliche Chancen mit einem ansonsten stark kontrollierten Optimierungssystem.",
+      "Drei gemeinsame Fortschrittsleisten liefern Sofortboni und dauerhafte Freischaltungen, sodass das Timing eines Aufstiegs ebenso wichtig ist wie dessen Endwert.",
+      "Asymmetrische Fraktionen und persönliche Artefaktziele lenken die Entwicklung, ohne eine einzige vorgeschriebene Strategie vollständig festzulegen.",
+      "Die Ruhephase ist kein blosses Zurücksetzen, sondern ein bewusst zu terminierender Rhythmuswechsel, der Karten und Maschinen für neue Kombinationen verfügbar macht."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 6,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere beeinflussen die eigene Planung vor allem über die gemeinsam entstehende Karte, begehrte Bauplätze, regionale Mehrheiten, gemeinsame Fortschrittsleisten und das Tempo des Spielendes. Der persönliche Motor bleibt jedoch weitgehend unangreifbar.",
+    "tension": "Druck entsteht aus knappen Aktionsfenstern, dem Wettlauf um Positionen und der Frage, ob man noch eine Kombination ausführt oder frühzeitig ruht. Gegen Ende verschärfen Wertungsziele und das näher rückende Spielende die Priorisierung.",
+    "confrontation": "Konflikt ist meist positional und wirtschaftlich. Man nimmt einander Plätze, Mehrheiten oder Timingvorteile weg, zerstört aber keine gegnerischen Engines und greift andere kaum direkt an.",
+    "planning_vs_reacting": "Langfristige Planung ist wichtig, weil Maschinen, Kartenverbesserungen und Fraktionsfähigkeiten aufeinander aufbauen. Aufgedeckte Landschaften, verfügbare Karten und gegnerische Expansion verlangen dennoch regelmässige taktische Kurskorrekturen.",
+    "uncertainty_and_luck": "Variable Auslagen, verdeckte Landschaftsplättchen und die Reihenfolge verfügbarer Optionen schaffen Unsicherheit. Zufall bestimmt selten unmittelbar Erfolg oder Misserfolg; er verändert vielmehr, welche effizienten Wege sich anbieten.",
+    "communication": "Verbaler Austausch ist für das System kaum erforderlich. Gespräche bestehen meist aus Kommentaren zu Kombinationen, Konkurrenzsituationen oder dem Spieltempo, nicht aus Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Eigene Züge können wegen zahlreicher Ketteneffekte länger dauern. Vieles lässt sich vorausplanen, doch gegnerische Erkundung und Besiedlung können relevante Optionen verändern; während komplexer Kombinationszüge bleibt anderen oft nur Beobachtung.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik. Gelegentliche Freude oder Lacher entstehen eher aus besonders überzogenen Kombinationen oder Tischkommentaren.",
+    "emotional_intensity": "Die stärksten Reaktionen sind Befriedigung über effiziente Ketten, Druck bei knappen Positionen und Frust über verpasste Timingfenster. Das Spiel bleibt insgesamt eher konzentriert als dramatisch.",
+    "theme": "Erkundung, Wiederbesiedlung und technologische Entwicklung werden durch das Aufdecken der Welt, den Ausbau des Tableaus und die Fortschrittsleisten nachvollziehbar gestützt. Viele Ressourcenumwandlungen und Wertungen bleiben jedoch deutlich eurogame-abstrakt.",
+    "player_agency": "Die Vielzahl miteinander verknüpfter Wege und die geringe direkte Zerstörung geben ein starkes Gefühl eigener Verantwortung. Variable Angebote begrenzen die perfekte Planbarkeit, ohne Entscheidungen zu entwerten.",
+    "mistakes_and_recovery": "Schlecht abgestimmte Kartenzyklen, ineffiziente Maschinen oder verspätete Expansion kosten mehrere Folgeaktionen. Eine flexible Engine kann kleinere Fehler auffangen, doch ein deutlicher Entwicklungsrückstand ist wegen der kumulativen Vorteile schwer vollständig aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf gemeinsam genutzte Räume und Entwicklungsmöglichkeiten. Wer zuerst erkundet, baut oder eine relevante Leistenposition erreicht, verändert die Optionen der anderen. Da persönliche Karten- und Maschinenkombinationen geschützt sind, fühlt sich Revive trotz sichtbarer Konkurrenz häufig wie paralleler Aufbau mit punktuellen Berührungspunkten an.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Entscheidungen verbinden mehrere Ebenen: Welche Kartenseite wird genutzt, welche Maschine dadurch aktiviert, welche Ressource in Expansion oder Leistenfortschritt investiert und wann der aktuelle Zyklus beendet wird. Weil viele Boni ineinandergreifen, ist selten nur der unmittelbare Ertrag relevant.",
+    "interesting_dilemmas": "Man wägt frühe Investitionen gegen sofortige Expansion ab, entscheidet zwischen einem effizienten Einzelzug und dem Aufbau späterer Ketten und muss bestimmen, wann eine Ruhephase trotz noch möglicher Aktionen sinnvoll ist. Hinzu kommt die Frage, ob man den eigenen Entwicklungsplan verfolgt oder einen umkämpften Ort beziehungsweise eine Mehrheit rechtzeitig sichert.",
+    "mistake_impact": "high",
+    "mistake_description": "Frühe Fehlkäufe oder schlecht platzierte Maschinen können die Effizienz über mehrere Zyklen mindern. Auch ein verpasstes räumliches Fenster ist oft dauerhaft, obwohl alternative Wertungswege einen vollständigen Zusammenbruch meist verhindern.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die eigene Engine ist gut kontrollierbar, aber Kartenangebot, Landschaftsaufdeckung und gegnerische Besiedlung verändern den Wert geplanter Aktionen. Die Unsicherheit fordert Anpassung, ohne das Spiel in starke Ergebnisschwankungen zu treiben.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Zivilisationen verlassen nach einer langen Eiszeit ihre unterirdischen Zufluchtsorte, erkunden die wieder bewohnbare Oberfläche und bauen Gesellschaft, Technologie und Siedlungsnetz neu auf.",
+    "integration_level": "supported",
+    "description": "Das schrittweise Aufdecken der Landschaft und die Ausbreitung von Bevölkerung und Gebäuden vermitteln Wiederentdeckung und Besiedlung. Persönliche Technologien und Fraktionsfähigkeiten geben den Zivilisationen Profil. Die konkrete Aktionsökonomie bleibt allerdings stark symbolisch und optimierungsorientiert, sodass das Thema eher Orientierung und Atmosphäre liefert als eine durchgehend simulierte Welt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "methodical",
+      "opportunistic",
+      "competitive",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man plant mögliche Kartenfolgen, verfolgt neue Landschaftsplättchen und prüft, ob andere begehrte Orte oder Mehrheiten bedrohen. Bei langen gegnerischen Kombinationszügen kann die Aufmerksamkeit sinken, weil deren persönliche Engine nur begrenzt beeinflussbar ist.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "pressure",
+      "regret",
+      "pride",
+      "frustration"
+    ],
+    "description": "Revive belohnt vor allem mit dem Gefühl, ein komplexes System verstanden und mehrere Effekte elegant verbunden zu haben. Spannung entsteht, wenn ein geplanter Ort bedroht ist oder Ressourcen exakt für eine Kette reichen müssen. Verpasste Synergien und dauerhaft belegte Positionen können spürbaren, aber meist sachlichen Frust auslösen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens beiläufig durch Kommentare zu besonders langen Ketten oder unerwartet vereitelten Plänen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich als Wettlauf um wertvolle Positionen, regionale Mehrheiten und begrenzte Entwicklungsmöglichkeiten. Er ist relevant für das Timing, bleibt aber indirekt: Bereits aufgebaute persönliche Systeme werden nicht beschädigt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie beginnt mit kurzen, relativ überschaubaren Aktionen und entwickelt sich zu längeren Ketten mit zahlreichen Folgeeffekten. Ruhephasen strukturieren den persönlichen Rhythmus, während die gemeinsame Karte einen übergreifenden Wettlauf erzeugt. Der Spielfluss ist grundsätzlich geordnet, kann aber durch Optimierungsdenken und das Abwickeln komplexer Züge stocken.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Vorausplanung reduziert Wartezeit, solange die eigene nächste Aktion stabil bleibt. Später können umfangreiche Kombinationszüge und wiederholte Bonusauslösungen jedoch längere passive Phasen erzeugen, besonders wenn Spieler jeden möglichen Ertrag neu berechnen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die grundlegenden Aktionen sind strukturiert, doch Meisterschaft entsteht aus dem Verständnis ihrer Wechselwirkungen: Kartenseiten, Maschinenpositionen, Leistenboni, Fraktionsfähigkeiten und räumliches Timing müssen gemeinsam bewertet werden.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind Ressourcen knapp und die Aktionsmöglichkeiten noch begrenzt. Man legt die Richtung der eigenen Engine fest, erkundet erste Gebiete und versucht, frühe Freischaltungen sinnvoll zu kombinieren.",
+    "midgame": "Maschinen, zusätzliche Karten und Leistenfähigkeiten greifen zunehmend ineinander. Die Karte füllt sich, Mehrheiten werden sichtbar und die Konkurrenz um passende Orte gewinnt an Bedeutung.",
+    "endgame": "Starke Aktionsketten und Wertungsziele dominieren. Man versucht, begonnene Entwicklungswege abzuschliessen, letzte Mehrheiten zu sichern und den Endzeitpunkt so zu nutzen, dass die eigene Engine noch möglichst vollständig arbeitet.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Asymmetrische Fraktionen, variable Landschaften, Kartenangebote, Artefaktziele und unterschiedliche Kombinationen der Fortschrittswege verändern Prioritäten deutlich. Die grundlegende Schleife aus Karten ausspielen, Engine ausbauen und expandieren bleibt konstant, bietet aber viele strategische Verknüpfungen. Eine enthaltene Kampagnenstruktur führt zusätzliche Inhalte und Varianten schrittweise ein, ohne dass das Grundspiel davon abhängig ist."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele verschachtelte Optimierungsmöglichkeiten",
+      "why_it_may_bother_some_players": "Karten, Maschinen, Leistenboni und räumliche Optionen erzeugen zahlreiche Abhängigkeiten; gründliche Spieler können einzelne Züge lange durchrechnen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Kombinationszüge im späteren Verlauf",
+      "why_it_may_bother_some_players": "Wenn eine Engine mehrere Folgeeffekte auslöst, haben die anderen oft wenig zu tun und können den eigenen Zug wegen möglicher Veränderungen nicht immer vollständig vorab festlegen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Geschützte persönliche Engines",
+      "why_it_may_bother_some_players": "Ein grosser Teil der Denkarbeit findet auf dem eigenen Tableau statt; wer fortlaufende direkte Eingriffe oder Verhandlungen erwartet, kann die gemeinsame Karte als zu schwache Verbindung empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Entwicklungsentscheidungen",
+      "why_it_may_bother_some_players": "Eine unpassende Maschinenstruktur oder ineffiziente frühe Investition kann über mehrere Zyklen nachwirken und ist später nur begrenzt zu korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulative Vorteile einer gut laufenden Engine",
+      "why_it_may_bother_some_players": "Wer früh effizient freischaltet, erhält mehr Möglichkeiten für spätere Kombinationen; ein Rückstand lässt sich zwar über alternative Ziele mildern, aber selten vollständig umkehren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Abwicklung zahlreicher Boni und Freischaltungen",
+      "why_it_may_bother_some_players": "Spätere Züge können aus vielen kleinen Ressourcenbewegungen, Leistenfortschritten und Folgeeffekten bestehen, deren korrekte Reihenfolge Aufmerksamkeit verlangt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne persönliche Engines mit mehreren ineinandergreifenden Systemen aufbauen",
+      "Freude daran haben, aus Karten, Maschinen und Bonusketten möglichst effiziente Züge zu konstruieren",
+      "langfristige Entwicklungspläne mögen, aber auf variable Auslagen und räumliche Konkurrenz reagieren können",
+      "indirekte Interaktion über Blockieren, Mehrheiten und Rennen direkter Zerstörung vorziehen",
+      "asymmetrische Fraktionen und wechselnde strategische Ausgangslagen schätzen",
+      "eine deutliche Steigerung von knappen Anfangszügen zu mächtigen Kombinationen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "häufige direkte Angriffe, Verhandlungen oder starke soziale Dynamik erwarten",
+      "bei umfangreichen Optimierungsentscheidungen schnell in Grübeln geraten",
+      "während längerer gegnerischer Kombinationszüge möglichst wenig warten möchten",
+      "frühe Entscheidungen ohne längerfristige Konsequenzen bevorzugen",
+      "ein stark erzählerisches oder vollständig thematisch simuliertes Zivilisationsspiel suchen",
+      "Aufholmechanismen erwarten, die einen deutlichen Engine-Rückstand zuverlässig ausgleichen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "optimization_heavy",
+      "engine_builder",
+      "combo_driven",
+      "methodical",
+      "spatial",
+      "high_agency",
+      "reactive",
+      "highly_variable",
+      "puzzle_like"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "asymmetric_civilization_euro",
+      "spatial_optimization_game",
+      "combo_driven_euro",
+      "indirect_competition_euro"
+    ],
+    "primary_experience_family": "Strategisches Engine-Building-Eurogame",
+    "secondary_experience_families": [
+      "Räumliches Expansionsspiel",
+      "Asymmetrisches Zivilisationsspiel",
+      "Kombinationsorientiertes Optimierungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Revive ist ein strategisches Engine-Building-Eurogame über die Wiederbesiedlung einer auftauenden Welt. Man spielt multifunktionale Karten in verschiedene Tableauplätze, aktiviert angrenzende Maschinen, steigt auf Fortschrittsleisten auf und erkundet sowie besiedelt eine variable Landschaft. Der Kernreiz liegt in langfristig aufgebauten Aktionsketten, asymmetrischen Fraktionsfähigkeiten und der Verbindung persönlicher Optimierung mit räumlichem Timing. Interaktion ist mittelstark und überwiegend indirekt: Bauplätze, Mehrheiten, gemeinsame Leisten und das Spieltempo sind umkämpft, persönliche Engines bleiben geschützt. Zufall verändert Angebote und Landschaft, während die Entscheidungsgewalt hoch bleibt. Das Spiel fühlt sich methodisch, belohnend und zunehmend mächtig an, kann aber durch komplexe Kombinationszüge Analyseparalyse und Wartezeit erzeugen. Es passt besonders zu Spielern, die verzahnte Systeme, variable Strategien und Konkurrenz ohne direkte Zerstörung mögen.",
+    "preference_match_signals": [
+      "mag strategisches Engine Building",
+      "mag verzahnte Aktionskombinationen",
+      "mag hohe Entscheidungsfreiheit",
+      "mag asymmetrische Fraktionen",
+      "mag räumliche Expansion",
+      "mag indirekte Konkurrenz",
+      "mag variable Aufbauten",
+      "mag langfristige Planung mit taktischer Anpassung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine komplexe Optimierung",
+      "möchte sehr wenig Downtime",
+      "mag keine langfristigen Folgen früher Fehler",
+      "sucht direkte Konfrontation",
+      "sucht starke Verhandlung oder soziale Interaktion",
+      "möchte hohe Aufholchancen",
+      "sucht stark narratives Rollenerleben"
+    ],
+    "comparison_keywords": [
+      "engine_building",
+      "combo_building",
+      "asymmetry",
+      "spatial_expansion",
+      "indirect_interaction",
+      "optimization",
+      "hand_management",
+      "variable_map",
+      "progress_tracks",
+      "high_agency",
+      "long_term_planning",
+      "action_chaining",
+      "civilization_euro"
+    ],
+    "embedding_text": "Revive ist ein strategisches, asymmetrisches Engine-Building-Eurogame, in dem Zivilisationen eine nach langer Eiszeit wieder bewohnbare Welt erkunden und besiedeln. Die zentrale Aktivität besteht darin, multifunktionale Karten in obere oder untere Plätze des persönlichen Tableaus zu spielen. Die gewählte Seite bestimmt den Effekt, während benachbarte Maschinen zusätzliche Ressourcen und Aktionen auslösen können. Dadurch entstehen zunehmend starke Ketten aus Kartenaktionen, Maschinen, Fortschrittsleisten, Erkundung und Besiedlung. Entscheidungen betreffen langfristigen Engine-Ausbau, Hand- und Ressourcenmanagement, das Timing persönlicher Ruhephasen sowie die räumliche Konkurrenz um Orte und regionale Mehrheiten. Interaktion ist mittelstark, indirekt und überwiegend positional: Andere können Plätze besetzen, Mehrheiten bedrohen, gemeinsame Entwicklungsmöglichkeiten nutzen und das Spielende beschleunigen, greifen die persönliche Engine aber nicht direkt an. Variable Kartenangebote und verdeckte Landschaftsplättchen erzeugen taktische Unsicherheit; ihr Einfluss bleibt moderat, weil flexible Planung und effiziente Entscheidungen meist wichtiger sind als Glück. Kommunikation ist unwesentlich, die Atmosphäre analytisch, konzentriert und puzzleartig. Das Thema wird durch Erkundung, Expansion und technologische Entwicklung unterstützt, bleibt in vielen Ressourcenketten abstrakt. Typische Emotionen sind Befriedigung über elegante Kombinationen, Vorfreude auf Freischaltungen, Druck durch räumliche Rennen und Bedauern über verpasste Synergien. Reibung entsteht durch Analyseparalyse, längere spätere Kombinationszüge, kumulative Vorteile und begrenzte Aufholchancen. Das Spiel passt zu Vorlieben für hohe Agency, asymmetrische Entwicklung, variable Strategien und indirekte Konkurrenz."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Interaktion und Downtime variieren deutlich mit Gruppengrösse, Erfahrung und Grübelneigung.",
+      "Die strategische Vielfalt einzelner Fraktionen kann je nach verwendeten Kampagneninhalten und freigeschalteten Modulen unterschiedlich wahrgenommen werden."
+    ]
+  }
+}

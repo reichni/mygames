@@ -1,0 +1,126 @@
+{
+  "id": 260180,
+  "name": "Project L",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2020,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "2-3",
+  "minPlaytime": 20,
+  "maxPlaytime": 40,
+  "complexity": 1.56,
+  "rating": 7.44,
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 7,
+    "tactical_adaptation": 5,
+    "uncertainty": 3,
+    "luck_influence": 2,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 3,
+    "parallel_play": 7,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Puzzles",
+    "mag effizienten Engine-Aufbau",
+    "mag hohe Kontrolle",
+    "mag geringe direkte Konfrontation",
+    "mag paralleles Planen",
+    "mag kurze Optimierungszüge",
+    "mag abstrakte Spiele"
+  ],
+  "preference_mismatch_signals": [
+    "mag starke direkte Spielerinteraktion",
+    "sucht ein stark integriertes Thema",
+    "mag keine wiederkehrenden Optimierungsabläufe",
+    "möchte hohe soziale Gruppendynamik",
+    "mag keine räumlichen Aufgaben",
+    "erwartet starke Aufholmechanismen"
+  ],
+  "comparison_keywords": [
+    "polyomino",
+    "spatial_puzzle",
+    "engine_building",
+    "action_efficiency",
+    "low_interaction",
+    "shared_display",
+    "high_control",
+    "abstract",
+    "parallel_planning",
+    "master_action",
+    "tableau_race",
+    "low_luck"
+  ],
+  "short_profile": {
+    "elevator_description": "Man nimmt Puzzleplättchen, setzt unterschiedlich geformte Teile in deren Vertiefungen ein und erhält für abgeschlossene Aufgaben neue Teile sowie Siegpunkte. Der Reiz liegt darin, mit wenigen Aktionen eine wachsende Sammlung immer leistungsfähigerer Puzzleteile aufzubauen und mehrere Aufgaben durch eine effiziente Meisteraktion voranzutreiben. Das Spielgefühl ist ruhig, klar und befriedigend, aber überwiegend auf den eigenen Spielbereich konzentriert.",
+    "core_hook": "Jedes gelöste Puzzle erweitert den eigenen Vorrat an Polyomino-Teilen, sodass räumliches Puzzeln zugleich als kompakter Engine-Aufbau funktioniert.",
+    "player_mindset": "Welche Puzzlekombination lässt sich mit meinem aktuellen Teilevorrat am effizientesten lösen, und wie verteile ich meine Teile so, dass eine Meisteraktion möglichst viele Aufgaben gleichzeitig voranbringt?"
+  },
+  "compact_summary": "Project L ist ein kontrolliertes Polyomino-Puzzlespiel mit leichtem Engine Building. Man nimmt Aufgaben aus einer gemeinsamen Auslage, füllt ihre Vertiefungen mit eigenen geometrischen Teilen und erhält für Abschlüsse Punkte sowie zusätzliche Formen. Zentral sind die effiziente Entwicklung des Teilevorrats, die Auswahl passend kombinierbarer Aufgaben und das Vorbereiten einer Meisteraktion, die mehrere Puzzles zugleich voranbringt. Interaktion entsteht fast nur durch Konkurrenz um offene Aufgaben und das Endspieltempo; persönliche Spielbereiche bleiben unangreifbar. Zufall beeinflusst die Auslage, aber die eigenen Entscheidungen dominieren deutlich. Das Erlebnis ist ruhig, abstrakt, haptisch befriedigend und gut parallel planbar. Es passt besonders zu Spielern, die räumliche Optimierung, sichtbaren Fortschritt und geringe Konfrontation mögen, weniger zu Gruppen, die starke Kommunikation, Thema oder direkte Eingriffe suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "räumliche Aufgaben mit klaren, greifbaren Formen mögen",
+      "Freude an ruhiger Aktionsoptimierung und sichtbarem Engine-Aufbau haben",
+      "mehrere kleine Projekte gern für einen besonders effizienten Zug vorbereiten",
+      "hohe Kontrolle und geringe Zufallseinwirkung bevorzugen",
+      "während fremder Züge gern parallel am eigenen Plan arbeiten",
+      "indirekte Konkurrenz einer direkten Konfrontation vorziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Spielerinteraktion oder Angriffe erwarten",
+      "ein ausgeprägtes Thema und emergente Geschichten suchen",
+      "wiederkehrende Optimierungsabläufe schnell monoton finden",
+      "möchten, dass Kommunikation und Gruppendynamik den Verlauf wesentlich prägen",
+      "räumliches Vorstellungsvermögen und Polyomino-Puzzles nicht mögen",
+      "deutliche Aufholmechanismen gegen effizient aufgebaute Gegner wünschen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend unabhängige persönliche Puzzlebereiche",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer erwartet, dass Mitspieler den eigenen Plan regelmäßig verändern oder direkt aufeinander reagieren, findet die Konkurrenz um die gemeinsame Auslage möglicherweise zu schwach."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Ablauf aus Nehmen, Einsetzen und Abschließen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der elegante Kern verändert seinen Charakter im Verlauf kaum; wer starke Phasenwechsel oder ständig neue Mechanismen sucht, kann die Wiederholung deutlich wahrnehmen."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Nahezu abstrakte Präsentation",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Formen und Projekte liefern kaum Rollenidentifikation oder erzählerischen Zusammenhang, sodass thematisch motivierte Spieler wenig Anknüpfung finden."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Vergleich vieler räumlich möglicher Lösungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Optimierungsfreudige Spieler können mehrere Puzzlekombinationen und Aktionsfolgen lange durchrechnen, obwohl die Zugstruktur grundsätzlich schlank ist."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge verstärken den weiteren Aufbau",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer früh einen vielseitigeren Teilevorrat entwickelt, kann Aufgaben oft schneller abschließen; das System bietet nur begrenzte direkte Mittel, einen solchen Vorsprung einzuholen."
+    }
+  ]
+}

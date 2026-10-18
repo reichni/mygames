@@ -1,0 +1,367 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Terrorscape",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem asymmetrischen Versteckspiel versuchen Überlebende, aus einem Anwesen zu entkommen, während ein einzelner Killer sie anhand von Geräuschen und anderen Hinweisen aufspürt. Die Überlebenden koordinieren verdeckt ihre Bewegungen und riskieren bei wichtigen Aktionen Aufmerksamkeit; der Killer muss aus unvollständigen Informationen ein Suchgebiet ableiten. Das Spiel fühlt sich wie eine angespannte Katz-und-Maus-Jagd mit Teamabsprachen, Deduktion und plötzlichen Konfrontationen an.",
+    "core_hook": "Eine Sichtbarriere trennt beide Seiten, sodass der Killer die Überlebenden über Geräusche und Schlussfolgerungen jagt, während diese gemeinsam entscheiden, wann Heimlichkeit dem Fluchtfortschritt weichen muss.",
+    "player_mindset": "Wo vermutet die Gegenseite uns, welche Aktion verrät zu viel, und können wir dieses Informationsbild gezielt ausnutzen oder verfälschen?",
+    "one_paragraph_summary": "Terrorscape verbindet versteckte Bewegung mit stark unterschiedlichen Rollen. Die Überlebenden beraten sich, durchsuchen Räume, beschaffen Hilfsmittel und arbeiten an Fluchtwegen, müssen dabei aber Geräusche und ihre räumliche Nähe zum Killer berücksichtigen. Der Killer sieht ihre Positionen nicht und interpretiert stattdessen Hinweise, kontrolliert Wege und versucht, Verdachtsmomente in konkrete Begegnungen zu verwandeln. Spannung entsteht weniger aus langfristiger Optimierung als aus Informationsmanagement, Teamkoordination, Risikoabwägung und der Frage, ob die Gegenseite eine Finte durchschaut."
+  },
+  "core_experience": {
+    "what_you_do": "Als Überlebende bewegt man sich verdeckt durch Räume, sucht Gegenstände, koordiniert Fluchtvorbereitungen und wägt den Nutzen lauter Aktionen gegen das Risiko der Entdeckung ab. Als Killer bewegt man sich offen auf der eigenen Darstellung des Anwesens, nutzt Geräuschinformationen und Fähigkeiten, grenzt mögliche Aufenthaltsorte ein und versucht, Überlebende zu stellen und anzugreifen.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Jagd aus unvollständigen Informationen",
+        "explanation": "Der Killer rekonstruiert aus Geräuschen, Zeitabläufen und plausiblen Zielen, wo sich die Überlebenden befinden könnten; diese wiederum lesen seine Route und seine Verdachtslage."
+      },
+      {
+        "type": "cooperation",
+        "label": "Verdeckte Teamkoordination",
+        "explanation": "Die Überlebenden müssen Aufgaben, Wege und Risiken gemeinsam abstimmen, ohne dem Killer ihre Positionen preiszugeben."
+      },
+      {
+        "type": "risk_management",
+        "label": "Fortschritt gegen Heimlichkeit",
+        "explanation": "Viele nützliche Schritte zur Flucht erhöhen die Informationsspur. Wer zu vorsichtig bleibt, verliert Tempo; wer zu viel Lärm macht, zieht die Jagd an."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Grundverschiedene Rollen",
+        "explanation": "Die Überlebenden erleben ein kooperatives Flucht- und Versteckspiel, der Killer ein deduktives Such- und Kontrollspiel mit eigenen Fähigkeiten."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Finten und Erwartungsmanagement",
+        "explanation": "Beide Seiten versuchen, aus dem Verhalten der Gegenseite Absichten abzuleiten und deren Erwartungen durch Umwege, Köder oder überraschende Prioritäten auszunutzen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die physische Sichtbarriere macht die Informationsasymmetrie unmittelbar: Beide Seiten spielen auf getrennten Ansichten desselben Anwesens.",
+      "Geräusche sind nicht nur Atmosphäre, sondern eine zentrale Informationswährung, die Fortschritt ermöglicht und zugleich die Suche des Killers fokussiert.",
+      "Die Überlebenden handeln als beratendes Team, während der Killer allein deduziert; dadurch unterscheiden sich Kommunikation und Denkweise beider Seiten deutlich.",
+      "Die Jagd kann lange aus Vermutungen bestehen und dann abrupt in eine konkrete Begegnung mit hohem Druck umschlagen.",
+      "Unterschiedliche Charaktere und Killer verändern Fähigkeiten, Prioritäten und die Art, wie Informationen erzeugt oder ausgewertet werden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Bewegung und Aktion wird im Hinblick auf die Gegenseite gewählt. Geräusche, Suchrouten, Raumkontrolle und Fluchtfortschritt verändern fortlaufend die Entscheidungen des jeweils anderen Teams.",
+    "tension": "Die Positionen der Überlebenden bleiben dem Killer verborgen, doch jede verräterische Aktion kann das Suchgebiet verkleinern. Nähe wird häufig erst durch Hinweise oder eine Begegnung greifbar, was anhaltende Erwartung und plötzliche Spitzen erzeugt.",
+    "confrontation": "Die Grundstruktur ist klar antagonistisch, und gefundene Überlebende werden direkt bedroht. Ein grosser Teil der Partie besteht jedoch aus Verfolgung, Ausweichen und Informationskampf statt aus dauerhaftem offenem Angriff.",
+    "planning_vs_reacting": "Die Überlebenden können Aufgaben und Fluchtwege vorbereiten, der Killer kann Suchmuster und Engstellen planen. Neue Geräusche, Fähigkeiten und unerwartete Bewegungen erzwingen jedoch häufig kurzfristige Kurswechsel.",
+    "uncertainty_and_luck": "Die wichtigste Unsicherheit entsteht aus verborgenen Positionen und gegnerischen Entscheidungen. Karten und variable Effekte bringen zusätzlichen Zufall, doch Schlussfolgerungen, Timing und Risikomanagement bleiben meist entscheidender als reine Varianz.",
+    "communication": "Auf der Überlebendenseite ist gemeinsame Beratung ein Kern des Spiels. Der Killer kommuniziert weniger strategisch, ist aber ständig Gegenstand der Diskussion und psychologischen Interpretation.",
+    "downtime_and_parallel_play": "Die Seiten handeln in getrennten Phasen, doch gegnerische Züge sind wegen ihrer Informationswirkung relevant. Innerhalb des Überlebendenteams sind alle an der gemeinsamen Planung beteiligt; längere Beratungen können den Fluss dennoch bremsen.",
+    "humor": "Das System zielt primär auf Horror und Anspannung. Lachen entsteht eher aus knappen Fluchten, Fehlinterpretationen oder gruppeninternen Reaktionen als aus einem komischen Grundton.",
+    "emotional_intensity": "Beinahe-Entdeckungen, riskante Fluchtaktionen und plötzliche Angriffe erzeugen Angst, Erleichterung, Triumph und Frustration. Die Intensität hängt davon ab, wie stark sich die Gruppe auf das Katz-und-Maus-Spiel einlässt.",
+    "theme": "Versteckte Positionen, Geräusche, Suche, Fluchtvorbereitung und die unterschiedlichen Fähigkeiten bilden typische Slasher-Situationen mechanisch ab. Das Thema erklärt unmittelbar, warum Informationen ungleich verteilt sind und weshalb laute Fortschritte gefährlich werden.",
+    "player_agency": "Beide Seiten treffen folgenreiche Entscheidungen über Route, Timing, Fähigkeiten und Informationspreisgabe. Zufall kann Optionen und einzelne Wendungen beeinflussen, ersetzt aber nicht die zentrale Deduktions- und Koordinationsleistung.",
+    "mistakes_and_recovery": "Ein unbedachtes Geräusch, eine falsch gelesene Route oder schlechte räumliche Verteilung kann die Gegenseite stark begünstigen. Täuschung, Teamhilfe und neue Hinweise erlauben Erholung, doch wiederholte Fehler oder frühe Verluste können die Lage nachhaltig verschärfen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "cooperation",
+      "racing",
+      "information_exchange",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist zugleich kooperativ und antagonistisch. Überlebende stimmen ihre verdeckten Aktionen ab, während der Killer ihre Informationsspuren auswertet und räumlichen Druck aufbaut. Selbst ohne direkte Begegnung reagieren beide Seiten auf vermutete Positionen, Geräusche und Fortschrittsziele; die Gegenseite ist daher nie nur ein abstrakter Punktelieferant.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "deduction",
+      "psychological_reading",
+      "timing",
+      "information_management",
+      "cooperation",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen drehen sich um sichere und riskante Routen, den richtigen Zeitpunkt für verräterische Fortschrittsaktionen, die Verteilung des Teams und die Interpretation gegnerischer Absichten. Der Killer priorisiert Suchgebiete, kontrolliert wahrscheinliche Wege und entscheidet, wann ein Verdacht stark genug für eine konkrete Jagd ist.",
+    "interesting_dilemmas": "Die Überlebenden müssen Fortschritt erzeugen, obwohl genau dieser Fortschritt Hinweise liefern kann. Zusammenbleiben erleichtert Abstimmung und Unterstützung, kann aber mehrere Figuren zugleich gefährden; Aufteilen beschleunigt Aufgaben, erschwert jedoch Rettung und Koordination. Der Killer muss zwischen systematischer Suche, dem Schutz wahrscheinlicher Ziele und riskanten Abkürzungen wählen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler geben oft nicht nur Tempo ab, sondern wertvolle Information. Eine schlecht getimte Aktion kann den Killer in den richtigen Bereich lenken, während eine falsche Deduktion dem Überlebendenteam mehrere ungestörte Fortschrittsschritte verschafft.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Der Killer kennt die genauen Positionen und Pläne der Überlebenden nicht, während diese seine sichtbare Bewegung zwar verfolgen, aber Fähigkeiten und Prioritäten interpretieren müssen. Geräusche reduzieren die Unsicherheit, lösen sie jedoch nicht vollständig auf. Karten, Charakterkombinationen und variable Ausgangslagen verändern zusätzlich die verfügbaren Möglichkeiten.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine Gruppe von Überlebenden versucht, aus einem von einem Killer durchsuchten Anwesen zu entkommen.",
+    "integration_level": "integrated",
+    "description": "Die Slasher-Prämisse ist strukturell im Spiel verankert: Eine Seite versteckt sich, erzeugt bei der Fluchtvorbereitung Geräusche und versucht, den Verfolger fehlzuleiten; die andere Seite jagt anhand unvollständiger Hinweise. Begegnungen, Verfolgung und knappe Fluchten entstehen aus den Kernregeln statt nur aus Illustration oder Begleittext.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "focused",
+      "tactical",
+      "dramatic",
+      "collaborative",
+      "competitive",
+      "suspicious",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Die Überlebenden verfolgen die Route des Killers, aktualisieren ihre Einschätzung sicherer Räume und beraten über den nächsten gemeinsamen Schritt. Der Killer merkt sich Geräuschinformationen, prüft mögliche Bewegungswege und versucht, aus dem bisherigen Verhalten ein Muster abzuleiten. Dadurch bleiben gegnerische Züge meist relevant, auch wenn die Seiten phasenweise getrennt handeln.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anxiety",
+      "anticipation",
+      "pressure",
+      "relief"
+    ],
+    "secondary": [
+      "excitement",
+      "surprise",
+      "triumph",
+      "frustration",
+      "cleverness",
+      "camaraderie",
+      "hope"
+    ],
+    "description": "Das Spiel lebt von der Sorge, dass ein Geräusch oder eine Route zu viel verraten hat, und von der Befriedigung, die Gegenseite erfolgreich gelesen oder getäuscht zu haben. Knappes Entkommen erzeugt Erleichterung und Teamgefühl; eine präzise Jagd vermittelt dem Killer Triumph. Fehlinterpretationen können auf beiden Seiten deutlich frustrieren, wirken aber zugleich als Quelle dramatischer Wendungen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor ist ein Nebenprodukt von Fehlannahmen, übervorsichtigen Diskussionen oder spektakulär misslungenen Finten. Er steht nicht im Zentrum und kann in einer atmosphärisch spielenden Gruppe fast vollständig hinter der Spannung zurücktreten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "positional_pressure",
+      "racing",
+      "information_warfare"
+    ],
+    "description": "Der Killer bedroht und attackiert die Überlebenden direkt, doch der Konflikt wird überwiegend durch Jagd, Raumkontrolle und Informationsvorsprünge vorbereitet. Die Überlebenden bekämpfen den Killer nicht als gleichwertige Streitmacht, sondern gewinnen vor allem durch Ausweichen, Zusammenarbeit und rechtzeitige Flucht.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen beratenden Überlebendenphasen und fokussierten Suchzügen des Killers. Solange Hinweise vage bleiben, baut sich die Jagd methodisch auf; bei räumlicher Nähe oder einer Entdeckung beschleunigt sie sich deutlich. Der Fluss hängt stark davon ab, wie zügig das Team seine gemeinsamen Entscheidungen trifft.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Wartezeit bleibt meist überschaubar, weil die Überlebenden gemeinsam planen und der Killer gegnerische Aktionen als Hinweise auswertet. Ausführliche Teamdebatten oder ein lange grübelnder Killer können jedoch spürbare Pausen erzeugen, besonders wenn viele mögliche Positionen geprüft werden.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundidee von Verstecken, Geräuschen und Jagen ist leicht zu erfassen; Meisterschaft entsteht aus räumlicher Deduktion, dem Timing von Fähigkeiten, glaubwürdigen Finten und dem Verständnis der unterschiedlichen Rollen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sammeln die Überlebenden Informationen und Ressourcen, verteilen Aufgaben und versuchen, ohne klare Spur Fortschritt vorzubereiten. Der Killer baut zunächst ein Lagebild auf und prüft wahrscheinliche Ziele.",
+    "midgame": "Geräusche und erkennbare Fortschrittsmuster verdichten die Hinweise. Suchrouten werden gezielter, sichere Bereiche wechseln, und die Überlebenden müssen häufiger zwischen Planfortsetzung und Ausweichen entscheiden.",
+    "endgame": "Kurz vor einer Flucht oder nach erfolgreichen Angriffen werden Entscheidungen dringlicher und riskanter. Der Killer kann wahrscheinliche Ziele enger bewachen, während die Überlebenden oft gezwungen sind, Heimlichkeit zugunsten eines entscheidenden Fortschrittsschritts aufzugeben.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Unterschiedliche Killer und Überlebende verändern Fähigkeiten, Informationsmuster und Prioritäten. Noch stärker variiert das Spiel durch menschliches Verhalten: Suchgewohnheiten, Risikobereitschaft, Teamkoordination und die Glaubwürdigkeit von Finten führen zu anderen Jagdverläufen. Wiederholte Partien mit derselben Gruppe können allerdings erkennbare Verhaltensmuster entstehen lassen, die wiederum zum Gegenstand des psychologischen Spiels werden."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von engagierter Deduktion und Teamkoordination",
+      "why_it_may_bother_some_players": "Wenn der Killer ungern Schlussfolgerungen zieht oder das Überlebendenteam kaum gemeinsam plant, verliert die Jagd einen wesentlichen Teil ihrer Spannung.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Gemeinsame Entscheidungen der Überlebenden",
+      "why_it_may_bother_some_players": "Eine durchsetzungsstarke Person kann die Beratung dominieren und anderen Überlebenden das Gefühl eigener Entscheidungen nehmen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele plausible Aufenthaltsorte und Teamoptionen",
+      "why_it_may_bother_some_players": "Das Abwägen möglicher Routen kann auf beiden Seiten zu langen Diskussionen oder Deduktionspausen führen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Informationsfehler können die Jagd stark kippen",
+      "why_it_may_bother_some_players": "Ein verräterisches Geräusch oder eine falsche räumliche Annahme kann mehrere nachfolgende Züge prägen und lässt sich nicht immer schnell korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrung und Rollenverständnis beeinflussen die wahrgenommene Ausgewogenheit",
+      "why_it_may_bother_some_players": "Unterschiedliche Erfahrung mit Killer- und Überlebendenrollen kann eine Seite deutlich effizienter wirken lassen; einzelne Charakterkombinationen können zudem unterschiedlich anspruchsvoll zu kontern sein.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Zentrale Entscheidungen beruhen auf unvollständigen Informationen",
+      "why_it_may_bother_some_players": "Wer eindeutige Berechenbarkeit bevorzugt, kann korrekte Entscheidungen, die durch eine unerwartete gegnerische Route scheitern, als unbefriedigend empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "asymmetrische Rollen mit deutlich unterschiedlichen Denkaufgaben mögen",
+      "Freude an versteckter Bewegung, räumlicher Deduktion und psychologischem Lesen haben",
+      "als Team über Risiken, Wege und Prioritäten beraten möchten",
+      "Spannung aus unvollständigen Informationen statt aus reinem Würfelglück mögen",
+      "thematisch eingebettete Katz-und-Maus-Jagden und emergente Horrorgeschichten schätzen",
+      "bereit sind, Pläne nach neuen Hinweisen kurzfristig anzupassen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständige Information und weitgehend berechenbare Optimierung bevorzugen",
+      "ungern im Mittelpunkt einer allein verantwortlichen Gegenspielerrolle stehen",
+      "kooperative Diskussionen schnell als Alpha-Spieler-Problem erleben",
+      "starke direkte Bedrohung oder das Gejagtwerden unangenehm finden",
+      "lange Deduktionspausen und das Prüfen mehrerer möglicher Routen vermeiden möchten",
+      "von beiden Seiten symmetrische Handlungsmöglichkeiten erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "group_dependent",
+      "cooperative",
+      "confrontational",
+      "highly_variable",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_hidden_movement",
+      "one_vs_many_horror",
+      "deductive_cat_and_mouse",
+      "cooperative_escape_game",
+      "information_driven_pursuit"
+    ],
+    "primary_experience_family": "Asymmetrisches Versteck- und Jagdspiel",
+    "secondary_experience_families": [
+      "Kooperatives Fluchtspiel",
+      "Räumliches Deduktionsspiel",
+      "Thematisches Horrorspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Terrorscape ist ein asymmetrisches Katz-und-Maus-Spiel, in dem ein Killer eine Gruppe verdeckt agierender Überlebender durch ein Anwesen jagt. Die Überlebenden koordinieren Suche, Bewegung und Fluchtvorbereitung, müssen für Fortschritt aber häufig Geräusche oder andere verwertbare Hinweise erzeugen. Der Killer kombiniert diese Informationen mit räumlicher Deduktion, kontrolliert wahrscheinliche Wege und versucht, Verdacht in direkte Begegnungen umzusetzen. Die Interaktion ist sehr hoch, obwohl beide Seiten durch eine Sichtbarriere getrennt sind: Jede Aktion verändert das Informationsbild der Gegenseite. Das Spiel ist angespannt, thematisch eng verzahnt und stärker von psychologischem Lesen und taktischer Anpassung als von langfristig sicherer Planung geprägt. Zufall variiert Optionen, während Entscheidungen und gegnerisches Verhalten den Verlauf überwiegend bestimmen. Es passt besonders zu Gruppen, die Teamberatung, versteckte Bewegung und asymmetrische Rollen mögen.",
+    "preference_match_signals": [
+      "mag sehr hohe Spielerinteraktion",
+      "mag versteckte Bewegung und Deduktion",
+      "mag asymmetrische Rollen",
+      "mag kooperative Teamabsprachen",
+      "mag taktische Anpassung",
+      "mag thematische Spannung",
+      "mag emergente Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine unvollständigen Informationen",
+      "mag keine direkte Bedrohung",
+      "möchte keine gruppenabhängigen Spiele",
+      "mag keine gemeinsame Entscheidungsfindung",
+      "möchte vollständig planbare Optimierung",
+      "mag keine allein verantwortliche Gegenspielerrolle"
+    ],
+    "comparison_keywords": [
+      "asymmetric",
+      "hidden_movement",
+      "one_vs_many",
+      "deduction",
+      "cooperation",
+      "horror",
+      "high_interaction",
+      "cat_and_mouse",
+      "information_management",
+      "tactical",
+      "team_discussion",
+      "escape",
+      "pursuit"
+    ],
+    "embedding_text": "Terrorscape ist ein asymmetrisches Versteck-, Flucht- und Jagdspiel mit stark integrierter Slasher-Thematik. Eine Gruppe von Überlebenden bewegt sich verdeckt durch ein Anwesen, sucht Hilfsmittel, bereitet Fluchtwege vor und stimmt Risiken gemeinsam ab. Ein einzelner Killer kennt ihre Positionen nicht und muss aus Geräuschen, zeitlichen Abläufen, wahrscheinlichen Zielen und Bewegungsmustern ableiten, wo er suchen sollte. Der zentrale Konflikt besteht darin, dass wirksamer Fluchtfortschritt häufig Informationen erzeugt: Zu vorsichtiges Spiel kostet Tempo, laute oder vorhersehbare Aktionen ziehen den Killer an. Die Sichtbarriere und getrennten Ansichten desselben Ortes machen die asymmetrische Information physisch und spielerisch spürbar. Das Erlebnis ist hochinteraktiv, angespannt und reaktiv. Langfristige Aufgabenplanung ist möglich, wird aber regelmässig durch neue Hinweise, Suchrouten und Fähigkeiten verändert. Zufall durch Karten und variable Elemente sorgt für taktische Abweichungen, während Deduktion, Timing, Teamkoordination und psychologisches Lesen meist den grösseren Einfluss haben. Auf der Überlebendenseite prägen strategische Diskussion und Informationsaustausch den Tisch; dadurch besteht ein Risiko dominanter Mitspieler und längerer Beratungen. Fehler können hart sein, weil sie nicht nur Aktionen kosten, sondern dem Gegner verwertbare Informationen geben. Typische Emotionen sind Anspannung, Angst, Erleichterung, Triumph und Frustration. Das Spiel passt zu Gruppen, die versteckte Bewegung, asymmetrische Rollen, kooperative Planung und emergente Horrorgeschichten mögen, weniger zu Spielern, die vollständige Berechenbarkeit oder unabhängige Einzelentscheidungen bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Ausgewogenheit kann je nach gewähltem Killer, Überlebendenkombination, Erfahrung und Regelauslegung variieren.",
+      "Downtime und Analyseparalyse hängen stark davon ab, wie ausführlich das Überlebendenteam berät und wie systematisch der Killer mögliche Positionen prüft."
+    ]
+  }
+}

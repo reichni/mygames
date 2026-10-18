@@ -1,0 +1,126 @@
+{
+  "id": 239464,
+  "name": "Palm Island",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Cooperative"
+  ],
+  "year": 2018,
+  "minPlayers": 1,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "1-2",
+  "bestPlayersRaw": "1",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.75,
+  "rating": 7.05,
+  "experience_profile": {
+    "interaction": 2,
+    "tension": 5,
+    "confrontation": 1,
+    "planning": 8,
+    "tactical_adaptation": 4,
+    "uncertainty": 3,
+    "luck_influence": 1,
+    "communication": 1,
+    "group_dependency": 1,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag kontrollierte Solo-Puzzles",
+    "mag langfristige Ressourcenplanung",
+    "mag kompaktes Engine Building",
+    "mag geringe Zufallsabhängigkeit",
+    "mag hohe eigene Kontrolle",
+    "mag paralleles Spielen mit wenig Downtime",
+    "mag das Verbessern persönlicher Bestleistungen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine weitgehend solitären Mehrpersonenspiele",
+    "möchte direkte Konfrontation",
+    "möchte hohe Abwechslung durch Zufall",
+    "mag keine wiederholten Kartenzyklen",
+    "möchte starke thematische Erzählungen",
+    "mag keine Gedächtnisanforderungen bei der Sequenzplanung"
+  ],
+  "comparison_keywords": [
+    "solo_optimization",
+    "engine_building",
+    "resource_management",
+    "deterministic",
+    "high_agency",
+    "low_interaction",
+    "multiplayer_solitaire",
+    "handheld",
+    "sequence_planning",
+    "low_downtime",
+    "personal_score",
+    "memory_planning"
+  ],
+  "short_profile": {
+    "elevator_description": "Palm Island ist ein kompaktes Karten-Optimierungsspiel, bei dem ein festgehaltener Stapel wiederholt durchlaufen wird. Karten werden durch Bezahlen von Ressourcen gedreht oder gewendet, wodurch Gebäude verbessert und neue Erträge freigeschaltet werden. Der Reiz liegt in einer engen, weitgehend deterministischen Effizienzaufgabe: Aus wenigen Ressourcen soll über mehrere Durchläufe eine möglichst produktive Insel entstehen.",
+    "core_hook": "Der gesamte Spielzustand bleibt als geordneter Kartenstapel in einer Hand, wobei Drehen und Wenden zugleich Ausbau, Ressourcenverwaltung und Fortschrittsanzeige übernehmen.",
+    "player_mindset": "Welche Investition verbessert meine späteren Durchläufe am stärksten, ohne dass mir vorher die passenden Ressourcen verfallen oder wichtige Karten ungenutzt vorbeiziehen?"
+  },
+  "compact_summary": "Palm Island ist ein weitgehend deterministisches, handgehaltenes Ressourcen- und Engine-Building-Puzzle. Man arbeitet einen geordneten Kartenstapel wiederholt ab, speichert begrenzte Ressourcen und dreht oder wendet Karten, um stärkere Produktions- und Wertungszustände freizuschalten. Der Kernreiz liegt in langfristiger Effizienzplanung: Frühe Investitionen sollen sich über mehrere Durchläufe auszahlen, während gegen Ende direkte Punkte wichtiger werden. Zufall und direkte Konfrontation spielen kaum eine Rolle, weshalb sich Ergebnisse stark den eigenen Entscheidungen zurechnen lassen. Solo ist das Spiel ruhig und konzentriert; in kompetitiven oder kooperativen Varianten bleiben die persönlichen Stapel weitgehend getrennt und können parallel bearbeitet werden. Es passt besonders zu Spielern, die kontrollierte Optimierung, geringe Wartezeit und das Verbessern eigener Ergebnisse mögen, weniger zu Gruppen, die intensive Interaktion oder erzählerische Überraschungen suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "ein kontrolliertes Solo-Optimierungspuzzle mit kaum Zufall mögen",
+      "gerne knappe Ressourcen über mehrere bekannte Produktionszyklen vorausplanen",
+      "Freude daran haben, durch wiederholtes Spielen die eigene Leistung zu verbessern",
+      "Engine Building in stark verdichteter, portabler Form suchen",
+      "bei Mehrpersonenspielen paralleles Denken und geringe Wartezeit schätzen",
+      "kleine Timing- und Effizienzentscheidungen interessanter finden als dramatische Ereignisse"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder Konflikte mit anderen Spielern erwarten",
+      "überraschende Kartenkombinationen und hohe Zufallsvarianz bevorzugen",
+      "wiederholte Durchläufe derselben Kartenfolge als monoton empfinden",
+      "ungern Kartenreihenfolgen und zukünftige Kosten im Gedächtnis behalten",
+      "vor allem durch erzählerische Entwicklung und thematische Ereignisse motiviert werden",
+      "frühe Fehlentscheidungen leicht und durch deutliche Aufholmechanismen korrigieren möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Kartenpuzzles",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer von Mehrpersonenspielen gegenseitige Eingriffe, Konkurrenz um gemeinsame Elemente oder intensive Beobachtung erwartet, findet hier nur wenig davon."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederholtes Durchlaufen derselben Kartenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der bewusst zyklische Ablauf kann trotz wachsender Kartenstärke gleichförmig wirken, besonders wenn das Verbessern des eigenen Ergebnisses nicht motiviert."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Kommende Karten und Kosten im Stapel erinnern",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Effiziente Planung profitiert davon, die Reihenfolge und spätere Ressourcenbedarfe zu kennen; ohne diese Erinnerung können Entscheidungen unnötig blind wirken."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Ineffizienz wirkt über mehrere Durchläufe nach",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein verpasster Ausbau oder schlecht gespeicherte Ressourcen können spätere Produktionsketten verzögern, ohne dass Zufall oder starke Aufholmechanismen den Verlust ausgleichen."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Ressourcenrechnung trotz Inselaufbau-Thema",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Kartenentwicklung passt zum Aufbau einer Insel, erzeugt aber kaum Figuren, Ereignisse oder Geschichten; thematische Immersion bleibt begrenzt."
+    }
+  ]
+}

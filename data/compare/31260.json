@@ -1,0 +1,134 @@
+{
+  "id": 31260,
+  "name": "Agricola",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2007,
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "1-5",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 30,
+  "maxPlaytime": 150,
+  "complexity": 3.64,
+  "rating": 7.85,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 8,
+    "narrative_emergence": 5,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag langfristige strategische Planung",
+    "mag knappe Ressourcen und Effizienzoptimierung",
+    "mag indirekte, folgenreiche Spielerinteraktion",
+    "mag Engine-Aufbau mit sichtbarem Fortschritt",
+    "mag taktische Anpassung innerhalb eines Langzeitplans",
+    "mag hohe Entscheidungswirksamkeit",
+    "mag thematisch nachvollziehbare Wirtschaftssysteme"
+  ],
+  "preference_mismatch_signals": [
+    "möchte frühen Fehlern leicht entkommen können",
+    "mag keinen dauerhaften Versorgungsdruck",
+    "mag keine Blockade wichtiger Aktionen",
+    "möchte wenig Risiko für Analyseparalyse",
+    "sucht starke Verhandlung oder direkte Konfrontation",
+    "bevorzugt lockere oder humorvolle Spielatmosphäre"
+  ],
+  "comparison_keywords": [
+    "worker_placement",
+    "resource_scarcity",
+    "farm_building",
+    "food_pressure",
+    "action_blocking",
+    "strategic_planning",
+    "optimization",
+    "engine_building",
+    "high_agency",
+    "unforgiving",
+    "card_combos",
+    "indirect_interaction",
+    "tactical_adaptation"
+  ],
+  "short_profile": {
+    "elevator_description": "Man entwickelt einen zunächst kargen Bauernhof, setzt Familienmitglieder auf umkämpfte Aktionsfelder und versucht, Nahrung, Ausbau und vielfältige Landwirtschaft miteinander zu vereinbaren. Der zentrale Reiz liegt in der permanenten Knappheit: Fast alles wäre nützlich, doch Zeit, Arbeitskräfte und Rohstoffe reichen nie für alle Pläne. Das Spiel fühlt sich methodisch, angespannt und belohnend an, kann Fehler aber lange nachwirken lassen.",
+    "core_hook": "Jede Ernte zwingt dazu, die Ernährung der Familie gegen den langfristigen Ausbau eines möglichst vollständigen Bauernhofs abzuwägen.",
+    "player_mindset": "Welche dringende Lücke muss ich jetzt schließen, welches Aktionsfeld könnten mir die anderen wegnehmen, und wie verwandle ich meine begrenzten Familienaktionen in einen tragfähigen Hof?"
+  },
+  "compact_summary": "Agricola ist ein strategisches Aufbauspiel, in dem Familienmitglieder exklusive Aktionsfelder nutzen, um einen Bauernhof mit Wohnraum, Äckern, Weiden, Tieren und einer tragfähigen Nahrungswirtschaft zu entwickeln. Der Kernreiz liegt in harter Knappheit: Jede Aktion konkurriert mit mehreren dringenden Zielen, und wiederkehrende Ernten setzen feste Versorgungsfristen. Die Interaktion ist hoch, aber überwiegend indirekt, weil Mitspieler wichtige Felder blockieren und angesammelte Ressourcen vor einem nehmen können. Langfristige Planung wird stark belohnt, muss jedoch laufend an gegnerische Züge und verfügbare Optionen angepasst werden. Zufall beeinflusst vor allem Karten und Variabilität, während Entscheidungen das Ergebnis dominieren. Das Spiel passt zu Menschen, die anspruchsvolle Ressourcenoptimierung, sichtbaren Aufbau und spannungsreiche Aktionskonkurrenz mögen und mit dauerhaftem Druck sowie schwer korrigierbaren Fehlern umgehen können.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Aufbaupläne unter knappen Ressourcen entwickeln",
+      "Freude daran haben, aus wenigen Aktionen maximale Effizienz zu gewinnen",
+      "indirekte, aber folgenreiche Konkurrenz um exklusive Aktionsfelder mögen",
+      "bereit sind, gegnerische Prioritäten ständig zu beobachten und ihre Reihenfolge anzupassen",
+      "wirtschaftliche Systeme mit eng verzahnten Produktions- und Versorgungszwängen schätzen",
+      "sichtbaren Fortschritt vom leeren Tableau zum vollständig entwickelten Hof befriedigend finden",
+      "mit anspruchsvollen Kartenkombinationen und wiederholtem Optimieren experimentieren möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "einen entspannten Aufbau ohne wiederkehrenden Versorgungsdruck bevorzugen",
+      "frühe Fehler schnell und zuverlässig ausgleichen möchten",
+      "Blockieren zentraler Aktionen als besonders frustrierend empfinden",
+      "direkte Angriffe, Verhandlungen oder lebhafte soziale Interaktion als Hauptreiz suchen",
+      "lange Optimierungsphasen am Tisch vermeiden möchten",
+      "eine stark erzählerische oder überraschungsreiche Dramaturgie statt methodischer Effizienzplanung erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Fehler wirken über viele Runden nach",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Versäumtes Familienwachstum, schlechte Ernährungsvorbereitung oder ineffiziente Baufolgen kosten wiederholt Aktionen und lassen sich oft nur teilweise reparieren."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Optionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Aktionsfelder, Karten, Ressourcen und gegnerische Prioritäten erzeugen einen großen Entscheidungsbaum, der bei gründlichen Spielern zu langen Denkpausen führen kann."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Aufgebaute Aktionskapazität verstärkt frühe Vorteile",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer früher zusätzliche Familienmitglieder und eine stabile Wirtschaft besitzt, erhält mehr produktive Züge; zurückliegende Spieler bekommen nur begrenzte systemische Hilfe."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Kartenhände können ungleich passende Kombinationen bieten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ohne Drafting oder Auswahlverfahren können manche Karten deutlich besser zur geplanten Entwicklung passen als andere, was als ungleichmäßige Ausgangslage empfunden werden kann."
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Der Hofaufbau beginnt mit sehr begrenzten Möglichkeiten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die ersten Runden dienen häufig der Vorbereitung und Ressourcenbeschaffung; spektakuläre Kombinationen und sichtbare Produktivität entstehen erst später."
+    },
+    {
+      "type": "other",
+      "aspect": "Versorgungsdruck kann sich dauerhaft stressig anfühlen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die wiederkehrende Nahrungspflicht lässt wenig Raum für entspanntes Experimentieren und kann den Hofaufbau eher wie Krisenverwaltung als wie freie Entwicklung wirken lassen."
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Through the Desert",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man erweitert auf einem gemeinsamen Raster farbige Kamelkarawanen, indem man pro Zug zwei Kamele platziert. Dabei umschliesst man Gebiete, erreicht Wasserstellen und Oasen und konkurriert um Mehrheiten in den einzelnen Farben. Das Ergebnis ist ein ruhiges, abstraktes Positionsspiel, dessen freundliche Optik einen zunehmend engen und konfrontativen Raumkampf verbirgt.",
+    "core_hook": "Mit nur zwei Platzierungen pro Zug muss man zugleich eigene Gebiete schliessen, gegnerische Verbindungen abschneiden und mehrere farbgetrennte Mehrheitsrennen im Blick behalten.",
+    "player_mindset": "Welche Verbindung ist jetzt dringend, wo kann ich mit wenig Aufwand Raum beanspruchen, und welche gegnerische Karawane muss ich blockieren, bevor sich das Brett schliesst?",
+    "one_paragraph_summary": "Through the Desert ist ein zugängliches, weitgehend deterministisches Legespiel über räumliche Expansion und Einhegung. Die Regeln geben wenige, klare Optionen vor, doch jede Platzierung verändert Grenzen, Wege und Mehrheitsverhältnisse auf dem gemeinsamen Brett. Punkte entstehen aus mehreren Quellen, sodass man zwischen unmittelbaren Zielen, grossen umschlossenen Flächen und farbbezogenen Mehrheiten abwägt. Die Partie wirkt zunächst offen und explorativ, wird aber mit wachsendem Karawanennetz enger, taktischer und konfrontativer."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt in jedem Zug zwei Kamele an die eigenen Karawanen der jeweils passenden Farbe. So verlängert man Routen, erreicht punkteträchtige Orte, umschliesst freie Felder und versucht, in einzelnen Kamelfarben die grösste Karawane aufzubauen. Da alle Netze denselben Raum nutzen und nicht gekreuzt werden können, dienen Platzierungen zugleich dem eigenen Ausbau und der räumlichen Begrenzung anderer.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Gebiete formen und Wege sichern",
+        "explanation": "Der Kern liegt darin, mit wenigen Steinen Grenzen zu ziehen, Engstellen zu kontrollieren und möglichst grosse Flächen effizient zu umschliessen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf ein sich schliessendes Brett reagieren",
+        "explanation": "Fremde Platzierungen können geplante Wege versperren oder eine Einhegung bedrohen, weshalb Prioritäten häufig kurzfristig wechseln."
+      },
+      {
+        "type": "interaction",
+        "label": "Indirekter, aber scharfer Positionskampf",
+        "explanation": "Man entfernt keine gegnerischen Figuren, beeinflusst deren Möglichkeiten jedoch dauerhaft durch Blockaden, Grenzziehung und Konkurrenz um Ziele."
+      },
+      {
+        "type": "timing",
+        "label": "Dringlichkeit richtig einschätzen",
+        "explanation": "Jeder Zug bietet nur zwei Platzierungen; entscheidend ist, ob man jetzt eine Lücke schliesst, ein Ziel erreicht, eine Mehrheit stärkt oder einen Gegner abschneidet."
+      }
+    ],
+    "distinctive_traits": [
+      "Fünf getrennte Karawanennetze pro Person erzeugen mehrere gleichzeitig laufende räumliche Pläne.",
+      "Die friedliche Präsentation kontrastiert mit dauerhaftem Blockieren und Abschneiden auf dem gemeinsamen Brett.",
+      "Gebiete werden nicht durch vollständiges Ausfüllen, sondern durch möglichst sparsame Grenzziehung wertvoll.",
+      "Mehrere Wertungswege überlagern sich, ohne den klaren Platzierungskern zu verwässern.",
+      "Das Ende wird durch erschöpfte Kamelfarben ausgelöst, sodass Mehrheitsrennen zugleich die verbleibende Zeit beeinflussen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 1,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle Karawanen teilen sich dasselbe Raster. Blockaden, Engstellen, Oasen, Wasserstellen und Mehrheiten sorgen dafür, dass fast jede relevante Platzierung die Optionen anderer verändert.",
+    "tension": "Spannung entsteht aus offenen Lücken, bedrohten Verbindungen und der Frage, welche Kamelfarbe zuerst aufgebraucht wird. Besonders das rechtzeitige Schliessen eines Gebiets kann mehrere Züge lang dringlich sein.",
+    "confrontation": "Konflikt erfolgt ohne Angriffe oder Zerstörung, ist räumlich aber deutlich: Wege werden abgeschnitten, Flächen verkleinert und Ziele vor der Nase anderer besetzt.",
+    "planning_vs_reacting": "Grosse Einhegungen und Mehrheiten verlangen vorausschauenden Aufbau, doch gegnerische Züge können Engstellen dauerhaft schliessen. Gute Planung besteht daher aus robusten Absichten statt starren Zugfolgen.",
+    "uncertainty_and_luck": "Nach dem Aufbau gibt es praktisch keinen Zufall. Unsicherheit entsteht vor allem aus den Entscheidungen der Mitspieler und daraus, welche Front sie als dringend behandeln.",
+    "communication": "Verbale Absprachen sind mechanisch nicht erforderlich. Kommentare, Warnungen oder informelle Einflussversuche können vorkommen, doch das Spiel funktioniert primär über sichtbare Brettpositionen.",
+    "downtime_and_parallel_play": "Züge sind formal kurz, können bei engem Brett aber gründliches Prüfen vieler Anschlussfelder auslösen. Vorausplanung ist möglich, wird durch gegnerische Platzierungen jedoch regelmässig entwertet.",
+    "humor": "Humor ist kein systemischer Schwerpunkt; allenfalls entstehen leichte Momente durch die farbenfrohe Optik oder besonders dreiste Blockaden.",
+    "emotional_intensity": "Die Atmosphäre bleibt meist konzentriert, doch ein knappes Abschneiden, eine vollendete Einhegung oder eine überraschend verlorene Mehrheit kann spürbare Freude oder Frustration auslösen.",
+    "theme": "Karawanen, Oasen und Wasserstellen geben den räumlichen Regeln einen verständlichen Rahmen. Das Spielgefühl bleibt dennoch überwiegend abstrakt und vermittelt kaum eine erzählerische Reise durch die Wüste.",
+    "player_agency": "Da Zufall nach dem Aufbau kaum eingreift, lassen sich Erfolge und Fehlschläge stark auf Platzierung, Priorisierung und das Lesen der Gegner zurückführen.",
+    "mistakes_and_recovery": "Eine falsch gesetzte Grenze oder verpasste Engstelle ist meist dauerhaft. Andere Wertungswege erlauben begrenzte Umorientierung, doch grosse räumliche Verluste lassen sich selten vollständig reparieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig auf dem gemeinsamen Brett sichtbar und überwiegend indirekt. Man konkurriert um begrenzte Wege, punkteträchtige Orte und farbbezogene Mehrheiten; eine einzelne Platzierung kann eine gegnerische Route dauerhaft stoppen oder eine geplante Einhegung verhindern. Weil die Netze nicht gekreuzt werden können, wird Raum im Verlauf zu einer immer knapperen Ressource.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "timing",
+      "prioritization",
+      "threat_assessment",
+      "action_efficiency",
+      "long_term_planning",
+      "tempo_management"
+    ],
+    "description": "Jeder Zug ist auf zwei einfache Platzierungen reduziert, doch diese können auf fünf eigene Karawanen verteilt werden und mehrere Ziele zugleich verfolgen. Man bewertet Engstellen, Umfang und Sicherheit möglicher Gebiete, erreichbare Punkte, gegnerische Drohungen, Mehrheitsstände und das Tempo der Vorräte.",
+    "interesting_dilemmas": "Soll man eine fast geschlossene Fläche sofort sichern oder die knappen Platzierungen nutzen, um eine Oase zu erreichen, eine Mehrheit zu verteidigen oder einen Gegner abzuschneiden? Besonders reizvoll ist die Abwägung zwischen langen, punkteträchtigen Grenzen und kurzen, sicheren Abschlüssen.",
+    "mistake_impact": "high",
+    "mistake_description": "Platzierungen sind dauerhaft und können nicht zurückgenommen oder umgelegt werden. Wer eine Engstelle offen lässt, eine Karawane ungünstig verzweigt oder zu spät auf eine gegnerische Einhegung reagiert, verliert oft dauerhaft Raum und Tempo.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die Brettlage ist offen und berechenbar, aber die Prioritäten der Gegner bleiben unsicher. Der variable Aufbau verändert wertvolle Routen und Engstellen; zudem kann das Leeren eines gemeinsamen Farbvorrats das Ende früher herbeiführen als erwartet.",
+    "luck_function": [
+      "replay_variability",
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Karawanen ziehen durch eine Wüste, verbinden Oasen und sammeln Wasserstellen.",
+    "integration_level": "supported",
+    "description": "Die Ausbreitung zusammenhängender Kamelkarawanen und das Ansteuern von Oasen und Wasserstellen passen nachvollziehbar zum Wüstenthema. Einhegungen und farbbezogene Mehrheiten funktionieren jedoch vor allem als abstrakte Raum- und Wertungslogik; eine starke Rollenidentifikation entsteht nicht.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "contemplative",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Engstellen geschlossen werden, welche Gebiete kurz vor der Vollendung stehen und ob eine gegnerische Karawane eine Mehrheit oder ein Ziel bedroht. Eigene Züge lassen sich teilweise vorbereiten, müssen nach jeder relevanten Platzierung aber neu geprüft werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "regret",
+      "triumph",
+      "schadenfreude"
+    ],
+    "description": "Befriedigend sind elegante Grenzziehungen, doppelt wirksame Platzierungen und knapp vollendete Gebiete. Druck entsteht, wenn mehrere Fronten gleichzeitig Aufmerksamkeit verlangen. Dauerhafte Blockaden können Frust oder Reue auslösen, bleiben aber meist sachlicher als direkte Angriffe."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Das System zielt nicht auf Komik. Gelegentlich sorgen auffällige Kamelketten, Kommentare oder eine besonders freche Blockade für Lachen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "resource_denial",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt entsteht durch Raumkontrolle statt durch Angriffe. Man besetzt Anschlussfelder, schliesst Korridore, verkleinert gegnerische Gebiete und konkurriert um begrenzte Ziele sowie Mehrheiten. Die Folgen sind dauerhaft, obwohl keine Figuren entfernt werden.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Ablauf ist klar und rhythmisch: zwei Kamele setzen, Brettlage aktualisieren, weitergeben. Mit zunehmender Verdichtung wächst jedoch die Zahl taktischer Folgen jeder Platzierung, sodass das anfangs flotte Spiel in eine gründlichere Schlussphase übergehen kann.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Meist bleibt die Wartezeit überschaubar, weil ein Zug nur zwei Platzierungen umfasst und fremde Züge relevant sind. Grübler können den Fluss bremsen, da vor allem im Mittel- und Endspiel viele Grenzverläufe, Mehrheiten und Blockademöglichkeiten geprüft werden.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundregeln sind schnell erfassbar, während das Erkennen effizienter Einhegungen, kritischer Engstellen und des richtigen Tempos deutlich mehr Erfahrung verlangt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Startpositionen legen Einflusszonen fest, danach wachsen zunächst mehrere offene Karawanen in verschiedene Richtungen. Frühe Züge schaffen langfristige Zugänge und können spätere Gebiete vorbereiten.",
+    "midgame": "Karawanen treffen aufeinander, Korridore werden knapp und die Konkurrenz um Oasen, Wasserstellen und Mehrheiten wird sichtbar. Die Partie wechselt von Expansion zu Grenzziehung und Abwehr.",
+    "endgame": "Offene Lücken werden hastig geschlossen, Mehrheiten nachgerechnet und Farbvorräte gezielt geleert oder geschont. Das Ende ist planbar, kann aber durch das Tempo eines umkämpften Vorrats früher eintreten als einzelnen Spielern lieb ist.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Variable Zielverteilung, unterschiedliche Startpositionen und die wechselseitige Formung des Bretts erzeugen neue Engstellen und Gebietsformen. Der Regelkern bleibt konstant, doch die Balance zwischen Einhegungen, unmittelbaren Punkten, Mehrheiten und Blockaden verschiebt sich von Partie zu Partie."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Folgen trotz einfacher Zugstruktur",
+      "why_it_may_bother_some_players": "Auf einem dichten Brett können Spieler lange nach der optimalen Kombination aus zwei Platzierungen suchen und damit den ansonsten klaren Rhythmus bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen verpasster Engstellen",
+      "why_it_may_bother_some_players": "Eine einzige ungeschützte Lücke oder ungünstige Route kann ein grosses Gebiet kosten, ohne dass sich die Position später reparieren lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Ständiges räumliches Blockieren",
+      "why_it_may_bother_some_players": "Obwohl keine Figuren angegriffen werden, können gezielte Sperren und abgeschnittene Karawanen ähnlich persönlich wirken wie direkte Konflikte.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "why_it_may_bother_some_players": "Wer eine immersive Wüstenreise oder erzählerische Entwicklung erwartet, findet vor allem ein geometrisches Optimierungs- und Blockadespiel.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Schwer umkehrbare räumliche Nachteile",
+      "why_it_may_bother_some_players": "Verlorener Zugang zu grossen Brettbereichen oder mehrere verpasste Mehrheiten lassen sich durch spätere Züge nur begrenzt ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne auf einem gemeinsamen Brett Engstellen, Grenzen und gegnerische Absichten lesen",
+      "einfache Zugregeln mit anspruchsvollen räumlichen Folgen mögen",
+      "indirekte, aber dauerhaft wirksame Konfrontation schätzen",
+      "weitgehend ohne Zufall planen und Verantwortung für eigene Fehler übernehmen möchten",
+      "zwischen langfristiger Gebietsentwicklung und taktischer Blockade abwägen wollen",
+      "mehrere parallele Mehrheits- und Punkterennen im Blick behalten mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Spielbereich entwickeln möchten",
+      "dauerhafte Blockaden oder abgeschnittene Pläne stark frustrierend finden",
+      "ein erzählerisch dichtes oder immersives Wüstenthema erwarten",
+      "bei offenen, optimierbaren Brettlagen leicht zu langen Denkpausen neigen",
+      "starke Aufholmechanismen bevorzugen",
+      "soziale Verhandlung, Bluff oder viel verbale Kommunikation als Kernreiz suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "spatial",
+      "strategic",
+      "tactical",
+      "controlled",
+      "high_agency",
+      "methodical",
+      "confrontational",
+      "reactive",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "spatial_area_enclosure",
+      "abstract_route_building",
+      "high_interaction_euro",
+      "tactical_majority_competition",
+      "positional_blocking_game"
+    ],
+    "primary_experience_family": "Abstraktes räumliches Einhegungs- und Blockadespiel",
+    "secondary_experience_families": [
+      "Mehrheitenwettbewerb",
+      "Netzwerk- und Routenbau",
+      "Taktisches Gebietsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Through the Desert ist ein weitgehend deterministisches, räumliches Legespiel, in dem Spieler farbgetrennte Kamelkarawanen auf einem gemeinsamen Raster erweitern. Pro Zug werden nur zwei Kamele gesetzt, doch jede Platzierung kann Wege sichern, Oasen oder Wasserstellen erreichen, Gebiete schliessen, Mehrheiten stärken oder gegnerische Netze dauerhaft blockieren. Die Interaktion ist hoch, obwohl es keine Angriffe oder Zerstörung gibt: Raum, Engstellen und Ziele werden zunehmend knapp. Langfristige Einhegungspläne treffen auf starke taktische Anpassung, weil fremde Züge Grenzen sofort verändern. Das Spiel wirkt konzentriert, kontrolliert und abstrakt; Zufall spielt nach dem Aufbau kaum eine Rolle. Es passt besonders zu Spielern, die klare Regeln, hohe Eigenverantwortung, räumliche Optimierung und indirekte Konfrontation mögen.",
+    "preference_match_signals": [
+      "mag räumliche Planung",
+      "mag hohe indirekte Interaktion",
+      "mag taktische Anpassung",
+      "mag weitgehend deterministische Spiele",
+      "mag Blockieren und Gebietseinhegung",
+      "mag einfache Regeln mit hoher Entscheidungstiefe",
+      "mag Mehrheitenwettbewerbe"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine dauerhaften Blockaden",
+      "möchte starke Aufholmechanismen",
+      "mag keine abstrakten Spiele",
+      "möchte einen ungestörten eigenen Spielbereich",
+      "sucht viel Kommunikation oder Verhandlung",
+      "möchte Fehler leicht korrigieren können"
+    ],
+    "comparison_keywords": [
+      "spatial",
+      "area_enclosure",
+      "route_building",
+      "blocking",
+      "majority_competition",
+      "high_interaction",
+      "deterministic",
+      "tactical",
+      "strategic",
+      "shared_board",
+      "high_agency",
+      "abstract",
+      "positional_pressure"
+    ],
+    "embedding_text": "Through the Desert ist ein abstraktes räumliches Konkurrenzspiel über den Ausbau farbgetrennter Kamelkarawanen auf einem gemeinsamen Raster. In jedem Zug werden zwei Kamele an passende eigene Karawanen angelegt. Damit versucht man, Oasen und Wasserstellen zu erreichen, grosse freie Flächen mit möglichst wenigen Steinen einzuschliessen und Mehrheiten in den einzelnen Kamelfarben zu gewinnen. Die zentrale Entscheidung ist stets, welche Front sofort Aufmerksamkeit braucht: eine offene Lücke schliessen, einen wertvollen Korridor sichern, eine Mehrheit verteidigen oder einen Gegner dauerhaft abschneiden. Interaktion prägt fast jede Platzierung, obwohl es keine direkten Angriffe gibt. Karawanen können einander nicht kreuzen, weshalb Raum und Engstellen zunehmend knapp werden und Blockaden starke Folgen haben. Langfristige Gebietspläne sind wichtig, müssen aber laufend an gegnerische Züge angepasst werden. Nach dem variablen Aufbau spielt Zufall kaum eine Rolle; Unsicherheit entsteht vor allem aus den Prioritäten der Mitspieler und dem Zeitpunkt, zu dem ein Farbvorrat erschöpft wird. Das Spielgefühl ist konzentriert, methodisch, kontrolliert und zunehmend angespannt. Kommunikation ist optional, Beobachtung des Bretts dagegen zentral. Das Wüstenthema unterstützt die verständliche Vorstellung wachsender Karawanen, bleibt aber hinter dem geometrischen Positionsspiel zurück. Befriedigung entsteht durch elegante Einhegungen und doppelt wirksame Züge; Frust durch irreversible Blockaden, verpasste Engstellen und geringe Aufholmöglichkeiten. Passend ist es für Spieler, die hohe Eigenverantwortung, räumliche Optimierung und indirekte Konfrontation mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Wahrgenommene Downtime und Analyseparalyse hängen deutlich von der Grübelneigung der Gruppe ab.",
+      "Kingmaking- und Bash-the-Leader-Potenzial variieren mit der Besetzung und der Bereitschaft, gezielt in Mehrheitsrennen einzugreifen."
+    ]
+  }
+}

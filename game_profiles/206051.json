@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Insider",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Gruppe versucht durch Ja-Nein-Fragen einen geheimen Begriff zu erraten, während eine eingeweihte Person unauffällig in die richtige Richtung lenkt. Nach erfolgreicher Lösung kippt das Spiel von gemeinsamer Wortsuche in soziale Deduktion: Wer wusste zu viel, fragte zu gezielt oder hielt sich verdächtig zurück? Der Reiz liegt weniger im Begriff selbst als darin, hilfreiches Verhalten von geschickt getarnter Einflussnahme zu unterscheiden.",
+    "core_hook": "Eine Person muss der Gruppe beim Lösen helfen und zugleich verbergen, dass sie die Antwort von Anfang an kannte.",
+    "player_mindset": "Welche Frage bringt uns weiter, und wirkt das Verhalten der anderen wie ehrliches Raten oder wie absichtliche, dosierte Führung?",
+    "one_paragraph_summary": "Insider verbindet ein zeitlich gedrängtes Ja-Nein-Ratespiel mit einer kurzen, gesprächsintensiven Verdachtsphase. Der Insider kennt den gesuchten Begriff und möchte die Gruppe zur Lösung führen, darf dabei aber weder zu offensichtlich helfen noch so passiv bleiben, dass die Gruppe scheitert. Dadurch werden Fragen, Reaktionen und Gesprächsinitiative doppeldeutig. Das Spiel lebt stark von sozialer Wahrnehmung, glaubwürdigem Bluffen und der Bereitschaft der Gruppe, Verhalten zu diskutieren; die eigentliche Wortdeduktion ist vor allem die Bühne für dieses psychologische Versteckspiel."
+  },
+  "core_experience": {
+    "what_you_do": "Zunächst stellt die Gruppe unter Zeitdruck Ja-Nein-Fragen, um einen geheimen Begriff einzugrenzen. Der Insider kennt ihn und streut möglichst unauffällige Hinweise über scheinbar normale Fragen ein. Wird der Begriff gefunden, diskutieren und stimmen die Beteiligten darüber ab, wer die Gruppe gelenkt haben könnte, während der Insider sein Verhalten rechtfertigt und Verdacht umlenkt.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Verdächtiges Verhalten lesen",
+        "explanation": "Nicht nur der Inhalt einer Frage zählt, sondern auch ihr Zeitpunkt, ihre Präzision und die Frage, wer auffällig viel oder wenig zur Lösung beigetragen hat."
+      },
+      {
+        "type": "bluffing",
+        "label": "Dosierte Hilfe tarnen",
+        "explanation": "Der Insider muss genug Orientierung geben, damit der Begriff gefunden wird, seine Wissensspur aber hinter plausiblen Gedankensprüngen verbergen."
+      },
+      {
+        "type": "deduction",
+        "label": "Zweifache Deduktion",
+        "explanation": "Die Gruppe grenzt erst einen Begriff sachlich ein und rekonstruiert danach sozial, welche Beiträge auf Vorwissen hindeuten."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Deutung des Gesprächs",
+        "explanation": "Anschuldigungen, Verteidigungen und unterschiedliche Erinnerungen an den Rateverlauf bestimmen, ob der Insider enttarnt wird."
+      }
+    ],
+    "distinctive_traits": [
+      "Die kooperative Lösung des Begriffs ist zugleich das Beweismaterial für die anschließende Suche nach dem Verräter.",
+      "Der Insider steht vor einem ungewöhnlichen Balanceproblem: Zu wenig Hilfe gefährdet das gemeinsame Ziel, zu viel Hilfe verrät die eigene Rolle.",
+      "Auch ehrliche gute Fragen wirken im Rückblick verdächtig, wodurch Kompetenz und Vorwissen bewusst schwer auseinanderzuhalten sind.",
+      "Die kurze Ratephase erzeugt eine kompakte soziale Spur, die unmittelbar danach gemeinsam interpretiert und umgedeutet wird."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 2,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 10,
+    "group_dependency": 9,
+    "downtime": 1,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede relevante Information entsteht durch Fragen, Reaktionen, Anschuldigungen und Abstimmungen. Die Beiträge anderer verändern fortlaufend sowohl die Begriffssuche als auch das Verdachtsbild.",
+    "tension": "Zeitdruck prägt die Begriffssuche, während der Insider ständig abwägen muss, wie deutlich er lenken darf. Nach der Lösung verlagert sich die Spannung auf die Enttarnung.",
+    "confrontation": "Die Gruppe beschuldigt und verteidigt sich offen, doch die Konfrontation bleibt meist kurz und spielerisch. Es gibt keine langfristige Zerstörung eines persönlichen Spielbereichs.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Gute Beiträge entstehen aus dem bisherigen Frageverlauf, und der Insider muss seine Tarnung laufend an Tempo, Nähe zur Lösung und Verdachtslage anpassen.",
+    "uncertainty_and_luck": "Verdeckte Rollen und der unbekannte Begriff erzeugen hohe Unsicherheit. Die konkrete Begriffsauswahl kann die Schwierigkeit und den Einfluss des Insiders merklich verändern, entscheidet das Ergebnis aber nicht allein.",
+    "communication": "Sprechen ist das Spiel: Fragen, Tonfall, Initiative, Rechtfertigungen und Anschuldigungen liefern sowohl Fortschritt als auch soziale Indizien.",
+    "downtime_and_parallel_play": "Alle hören gleichzeitig zu, entwickeln Fragen und beobachten das Verhalten der Gruppe. Formale Wartezeit ist gering, auch wenn nicht jede Person gleich viel spricht.",
+    "humor": "Komik entsteht häufig aus absurden Frageserien, voreiligen Verdächtigungen und unglaubwürdigen Verteidigungen. Wie stark sie trägt, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Zeitdruck, der Moment der Lösung und die anschließende Beschuldigung erzeugen kurze, deutliche Spitzen aus Erleichterung, Misstrauen, Triumph und Schadenfreude.",
+    "theme": "Die Rolle eines verborgenen Wissenden wird mechanisch klar umgesetzt: Der Insider besitzt tatsächlich privilegierte Information und muss Einfluss tarnen. Darüber hinaus bleibt das Thema abstrakt und funktional.",
+    "player_agency": "Geschickte Fragen, glaubwürdige Zurückhaltung und genaue Beobachtung beeinflussen das Ergebnis stark. Begriffsschwierigkeit, Gruppendynamik und Fehlinterpretationen begrenzen die Kontrolle.",
+    "mistakes_and_recovery": "Eine zu präzise Frage kann den Insider dauerhaft markieren, während schlechte Fragen wertvolle Zeit kosten. In der Diskussion lassen sich Eindrücke noch umdeuten, aber auffällige Momente sind schwer vollständig zurückzunehmen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "cooperation",
+      "betrayal",
+      "voting",
+      "shared_incentives",
+      "information_exchange"
+    ],
+    "description": "Die Gruppe arbeitet zunächst sichtbar zusammen, obwohl der Insider ein abweichendes persönliches Ziel verfolgt. Jede Frage hilft bei der Lösung und kann zugleich ein Indiz für verborgenes Wissen sein. Nach der Lösung wird das gemeinsam geführte Gespräch zum Gegenstand von Anschuldigungen, Verteidigungen und Abstimmungen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "timing",
+      "information_management",
+      "tactical_adaptation",
+      "cooperation"
+    ],
+    "description": "Normale Ratende entscheiden, welche Kategorie oder Eigenschaft mit einer Frage am effizientesten geprüft wird und welche Beiträge verdächtig wirken. Der Insider entscheidet zusätzlich, wann eine lenkende Frage plausibel erscheint, wie viel Wissen er preisgeben darf und ob Zurückhaltung inzwischen selbst auffällig wird.",
+    "interesting_dilemmas": "Wer eine starke Idee hat, möchte sie für die gemeinsame Lösung nutzen, kann dadurch aber selbst wie der Insider wirken. Der Insider wiederum muss zwischen Gruppenerfolg und Tarnung balancieren: Ein sicherer Hinweis erhöht die Chance auf die Lösung, liefert der Gruppe jedoch belastendes Verhalten.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Unproduktive Fragen verbrauchen knappe Zeit; eine auffällig zielgenaue Intervention kann den Insider in der späteren Diskussion belasten. Einzelne Fehler sind nicht immer entscheidend, werden aber wegen der kurzen Informationsspur stark gewichtet.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "asymmetric_information",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Der Begriff ist den meisten verborgen, die Identität des Insiders ist unbekannt, und dessen scheinbar kooperative Beiträge haben eine zweite Bedeutung. Zusätzlich variiert stark, wie leicht ein Begriff durch Ja-Nein-Fragen einzugrenzen ist.",
+    "luck_function": [
+      "uncertainty_creation",
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine Gruppe sucht einen geheimen Begriff, während ein eingeweihter Insider sie verdeckt lenkt und seine Sonderkenntnis verbergen muss.",
+    "integration_level": "supported",
+    "description": "Die zentrale Rollenidee ist eng mit dem Ablauf verbunden: Wissen wird nicht nur verborgen, sondern muss aktiv und glaubwürdig dosiert eingesetzt werden. Die konkrete Rahmung bleibt jedoch schlank; das Erlebnis entsteht primär aus Kommunikation und Rolleninformation statt aus einer ausgearbeiteten Spielwelt.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "suspicious",
+      "conversational",
+      "playful",
+      "focused"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klassische Einzelzüge. Alle hören den Fragen und Antworten zu, suchen gedanklich nach dem Begriff, prüfen mögliche Anschlussfragen und beobachten, wer das Gespräch auffällig zielgerichtet beeinflusst.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "accusation",
+      "persuasion",
+      "social_reading",
+      "information_sharing",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "cleverness",
+      "pressure",
+      "surprise"
+    ],
+    "secondary": [
+      "laughter",
+      "relief",
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "uncertainty"
+    ],
+    "description": "Die Ratephase erzeugt konzentrierten Zeitdruck und kleine Erfolgsmomente beim Eingrenzen. Nach der Lösung werden dieselben Beiträge misstrauisch neu bewertet; gelungene Tarnung, falsche Anschuldigungen und plötzliche Entlarvungen sorgen für die stärksten emotionalen Ausschläge."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "social_misreads",
+      "unexpected_outcomes",
+      "schadenfreude",
+      "absurd_situations"
+    ],
+    "description": "Humor entsteht vor allem aus schrägen Gedankengängen, überraschend unpassenden Fragen und der nachträglichen Überinterpretation harmloser Beiträge. Das System schafft dafür gute Anlässe, doch eine sachliche Gruppe kann das Spiel auch weitgehend ernst führen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "bluffing",
+      "information_warfare",
+      "betrayal",
+      "voting"
+    ],
+    "description": "Der Konflikt ist sozial und informationsbasiert. Der Insider täuscht über sein Wissen, während die übrigen Beteiligten Verhalten rekonstruieren, Verdacht äußern und über die Identität abstimmen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in zwei klaren, schnellen Bewegungen: eine hektisch-fokussierte Kette von Ja-Nein-Fragen und eine offenere Diskussion über den Insider. Der Wechsel funktioniert als Perspektivwechsel, weil die gerade erlebte Kooperation sofort unter Verdacht gestellt wird.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Da Fragen und Beobachtung gemeinsam stattfinden, bleibt man fast durchgehend mental beteiligt. Zurückhaltende Personen können allerdings von schnell sprechenden Gruppenmitgliedern überlagert werden und dadurch weniger aktiv zum Zug kommen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Der Ablauf ist leicht zu erfassen; die eigentliche Meisterschaft liegt in effizienten Fragen, subtiler Einflussnahme, genauer Erinnerung und glaubwürdiger sozialer Darstellung.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten breiten Fragen schaffen Kategorien und geben dem Insider Gelegenheit, sich unauffällig in den allgemeinen Suchprozess einzufügen.",
+    "midgame": "Mit zunehmender Eingrenzung werden Fragen konkreter und riskanter. Der Insider muss stärker lenken, während die Gruppe bereits erste Verhaltensmuster registriert.",
+    "endgame": "Nach der Begriffslösung kippt die gemeinsame Erleichterung in Verdacht. Auffällige Fragen werden rekonstruiert, Personen verteidigen sich, und die Abstimmung liefert einen kurzen sozialen Höhepunkt.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Neue Begriffe verändern die Fragestruktur, doch der grundlegende Ablauf bleibt konstant. Die größte Varianz entsteht durch wechselnde Rollen, unterschiedliche Kommunikationsstile und die Frage, wie gut eine Gruppe frühere Verhaltensmuster voneinander trennen kann. In einer festen Runde können sich allerdings Metagaming und wiederkehrende Verdachtsmuster entwickeln."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächskultur und sozialer Beteiligung",
+      "why_it_may_bother_some_players": "Sehr stille Gruppen erzeugen wenig Material für die Deduktion, während besonders dominante Personen das Gespräch und die Verdachtsbildung übermäßig prägen können.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliche Anschuldigungen und Rechtfertigungen",
+      "why_it_may_bother_some_players": "Wer ungern blufft, spontan argumentiert oder das eigene Verhalten vor der Gruppe verteidigt, kann die Enttarnungsphase als unangenehm empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Schwankende Schwierigkeit durch Begriff und Rollenbesetzung",
+      "why_it_may_bother_some_players": "Manche Begriffe lassen sich sehr natürlich eingrenzen, andere benötigen auffällig starke Lenkung; außerdem hängt die Herausforderung deutlich vom Bluffvermögen des Insiders ab.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Rekonstruktion des Gesprächsverlaufs",
+      "why_it_may_bother_some_players": "Die spätere Deduktion verlangt, sich an Fragen, Reihenfolge und Initiative zu erinnern. Wer diese Details nicht verfolgt, muss stärker nach Bauchgefühl abstimmen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Zweiphasenstruktur",
+      "why_it_may_bother_some_players": "Trotz wechselnder Begriffe wiederholt sich der Kern aus Ja-Nein-Fragen und anschließender Verdachtsdiskussion sehr direkt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus Wortwahl, Timing und Gesprächsinitiative auf verborgenes Wissen schließen",
+      "Bluffen mögen, ohne lange Rollen oder komplexe Sonderfähigkeiten verwalten zu wollen",
+      "Freude an schnellen Ja-Nein-Fragen und gemeinsamer Begriffseingrenzung haben",
+      "soziale Deduktion mit wenig Leerlauf und unmittelbarer Diskussion bevorzugen",
+      "es reizvoll finden, gleichzeitig kooperativ zu helfen und persönliche Absichten zu verbergen",
+      "über falsche Verdächtigungen und unglaubwürdige Verteidigungen lachen können"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern im Mittelpunkt von Anschuldigungen oder Rechtfertigungen stehen",
+      "ein stilles, langfristig planbares Strategiespiel suchen",
+      "soziale Interpretation und Bluff als zu subjektiv empfinden",
+      "in schnell geführten Gruppengesprächen nur schwer zu Wort kommen",
+      "stark unterschiedliche Rundenschwierigkeit durch wechselnde Begriffe störend finden",
+      "von wiederholten Partien deutlich neue mechanische Systeme erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "bluff_heavy",
+      "deduction_focused",
+      "table_talk_heavy",
+      "group_dependent",
+      "reactive",
+      "low_downtime",
+      "suspicious",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "conversational_deduction",
+      "hidden_role_word_game",
+      "shared_incentive_game",
+      "fast_social_deduction"
+    ],
+    "primary_experience_family": "Soziale Deduktion und Bluff",
+    "secondary_experience_families": [
+      "Kooperatives Wortraten",
+      "Verdeckte Rollen",
+      "Gesprächsbasiertes Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Insider kombiniert gemeinsames Ja-Nein-Wortraten mit sozialer Deduktion. Eine eingeweihte Person kennt den Begriff und muss die Gruppe unter Zeitdruck zur Lösung führen, ohne durch zu präzise Fragen oder auffällige Initiative erkannt zu werden. Nach der Lösung wird der Gesprächsverlauf rekonstruiert und über den mutmaßlichen Insider abgestimmt. Das Erlebnis ist sehr interaktiv, kommunikativ und reaktiv; langfristige Planung ist kaum relevant, während Timing, Bluff, Beobachtung und glaubwürdige Rechtfertigungen zählen. Zufall wirkt vor allem über die unterschiedliche Eignung der Begriffe, die Ergebnisse hängen jedoch stark von sozialem Geschick und Gruppendynamik ab. Passend ist es für Gruppen, die schnelle Gespräche, Verdächtigungen und psychologisches Lesen mögen; zurückhaltende oder bluffaverse Personen können sich überlagert oder unter Druck gesetzt fühlen.",
+    "preference_match_signals": [
+      "mag soziale Deduktion",
+      "mag Bluffen und psychologisches Lesen",
+      "mag hohe verbale Interaktion",
+      "mag schnelle taktische Anpassung",
+      "mag kooperative Aufgaben mit verborgenem Verräter",
+      "mag wenig Downtime",
+      "mag Wort- und Begriffsratespiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine öffentlichen Anschuldigungen",
+      "mag keine stark gruppenabhängigen Spiele",
+      "möchte langfristig strategisch planen",
+      "mag keine subjektive Verhaltensdeutung",
+      "spricht ungern in schnellen Gruppendiskussionen",
+      "mag keine verdeckten Rollen"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "bluffing",
+      "hidden_role",
+      "word_guessing",
+      "yes_no_questions",
+      "high_interaction",
+      "table_talk",
+      "psychological_reading",
+      "shared_incentives",
+      "low_downtime",
+      "group_dependent",
+      "tactical"
+    ],
+    "embedding_text": "Insider ist ein kompaktes, gesprächsbasiertes Deduktionsspiel, in dem die Gruppe durch Ja-Nein-Fragen einen geheimen Begriff eingrenzt. Eine verdeckte Person kennt die Antwort und muss den Suchprozess so lenken, dass der Begriff rechtzeitig gefunden wird, ohne ihr Vorwissen zu verraten. Die zentrale Entscheidung des Insiders ist daher nicht, ob geholfen wird, sondern wann, wie präzise und wie plausibel. Die übrigen Beteiligten optimieren ihre Fragen und beobachten zugleich Initiative, Timing, ungewöhnliche Gedankensprünge und auffällige Zurückhaltung. Nach der Lösung wird die zuvor kooperative Unterhaltung als soziale Beweisspur neu interpretiert; Anschuldigungen, Verteidigungen und eine Abstimmung bilden den Höhepunkt. Das Spiel ist sehr interaktiv, reaktiv und nahezu ohne Downtime, bietet aber kaum langfristige Planung. Unsicherheit entsteht aus verdeckten Rollen, asymmetrischem Wissen, menschlichem Verhalten und der wechselnden Schwierigkeit der Begriffe. Humor ergibt sich häufig aus absurden Frageserien, Fehlverdächtigungen und unglaubwürdigen Erklärungen, bleibt jedoch gruppenabhängig. Die Rollenidee ist mechanisch klar unterstützt, ohne eine ausgearbeitete Erzählwelt zu erzeugen. Reibung entsteht durch sozialen Druck, dominante Gesprächsteilnehmer, subjektive Verhaltensdeutung und schwankende Begriffsschwierigkeit. Besonders passend ist Insider für Gruppen, die Bluff, psychologisches Lesen, schnelle Wortdeduktion und lebhafte Diskussionen mögen; weniger passend für Menschen, die öffentliche Beschuldigungen, spontane Rechtfertigungen oder stark gruppenabhängige Ergebnisse vermeiden möchten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Konfrontation, der Humor und die Dominanz einzelner Personen variieren stark mit der Gesprächskultur der Gruppe.",
+      "Die Schwierigkeit einzelner Runden hängt merklich vom gezogenen Begriff und vom Bluffvermögen der Person in der Insider-Rolle ab."
+    ]
+  }
+}

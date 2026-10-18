@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Auf die Nüsse!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kleinen Würfelspiel versucht man, mit wiederholten Würfen möglichst viele Nüsse zu sammeln, ohne den eigenen Zug durch ein schlechtes Ergebnis zu ruinieren. Nach jedem Wurf steht die einfache, aber zunehmend unangenehme Frage im Raum, ob man den bisherigen Ertrag sichert oder für mehr Punkte erneut würfelt. Das Erlebnis ist schnell, glücksbetont und vor allem von Schadenfreude sowie kurzen dramatischen Wendungen geprägt.",
+    "core_hook": "Jeder zusätzliche Wurf verspricht mehr Nüsse, kann aber den gesamten noch ungesicherten Ertrag des Zuges zunichtemachen.",
+    "player_mindset": "Ist der aktuelle Ertrag schon gut genug, oder rechtfertigt die Chance auf mehr Nüsse das Risiko, alles Ungesicherte zu verlieren?",
+    "one_paragraph_summary": "Auf die Nüsse! konzentriert sich auf eine unmittelbar verständliche Push-your-Luck-Entscheidung: würfeln, Ertrag aufbauen und rechtzeitig aufhören. Die Mitspieler greifen kaum direkt ein, beeinflussen aber über ihre Punktestände und erfolgreichen oder gescheiterten Risikoversuche, wie aggressiv man selbst spielen möchte. Langfristige Planung und komplexe Kombinationen treten hinter Wahrscheinlichkeitsgefühl, Risikobereitschaft und dem Lesen der aktuellen Rennsituation zurück. Der Reiz liegt weniger in Kontrolle als in der gemeinsam beobachteten Eskalation eines Zuges, wenn ein Spieler trotz wachsender Verlustgefahr weiterwürfelt."
+  },
+  "core_experience": {
+    "what_you_do": "Man würfelt wiederholt, sammelt dabei Nüsse beziehungsweise Punkte und entscheidet nach den jeweiligen Ergebnissen, ob man den aktuellen Ertrag sichert oder weiterwürfelt. Die zentrale Aufgabe besteht darin, den möglichen Zusatzgewinn gegen das Risiko eines Fehlschlags abzuwägen und die eigene Risikobereitschaft an den Spielstand anzupassen.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Rechtzeitig aufhören",
+        "explanation": "Der Kern jeder Runde ist die Entscheidung, einen bereits brauchbaren Ertrag zu sichern oder ihn durch einen weiteren Wurf aufs Spiel zu setzen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Risiko an den Spielstand anpassen",
+        "explanation": "Führende Spieler können vorsichtiger agieren, während ein Rückstand riskantere Versuche sinnvoll oder zumindest verlockend macht."
+      },
+      {
+        "type": "probability_management",
+        "label": "Würfelchancen einschätzen",
+        "explanation": "Die Entscheidungen bleiben überschaubar, erhalten aber durch wechselnde Würfelergebnisse und die wachsende Verlusthöhe eine klare Wahrscheinlichkeitskomponente."
+      },
+      {
+        "type": "racing",
+        "label": "Indirektes Wettrennen",
+        "explanation": "Die Punktestände der anderen setzen den Maßstab dafür, wie viel man sichern muss und wann ein konservativer Zug nicht mehr genügt."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Spiel verdichtet sich fast vollständig auf die emotionale Schwelle zwischen einem sicheren kleinen Gewinn und einem möglicherweise verlorenen großen Zug.",
+      "Die Spannung eines Zuges ist für alle leicht lesbar, sodass auch weitgehend passive Mitspieler am nächsten Wurf Anteil nehmen.",
+      "Interaktion entsteht überwiegend durch das Punkterennen und gegenseitiges Anstacheln, nicht durch Angriffe oder Blockaden.",
+      "Fehlschläge erzeugen kurze, deutliche Rückschläge, ohne ein komplexes strategisches Gebilde zu zerstören."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 7,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 5,
+    "uncertainty": 9,
+    "luck_influence": 9,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler verändern einander kaum direkt. Relevant sind vor allem das Wettrennen um Punkte, der dadurch entstehende Risikodruck und die sozialen Reaktionen auf gewagte Würfe.",
+    "tension": "Mit jedem erfolgreichen Wurf wächst sowohl der mögliche Ertrag als auch die Fallhöhe. Besonders spannend sind Züge, in denen ein Spieler einen bereits guten Gewinn mehrfach weiter riskiert.",
+    "confrontation": "Es gibt kaum direkte Gegnerschaft; Konkurrenz zeigt sich hauptsächlich im Punktestand und in der Notwendigkeit, auf starke Züge der anderen zu antworten.",
+    "planning_vs_reacting": "Langfristige Pläne spielen nur eine geringe Rolle. Man reagiert auf Würfelergebnisse und passt die eigene Risikobereitschaft an Führung, Rückstand und aktuellen Zugertrag an.",
+    "uncertainty_and_luck": "Würfel bestimmen stark, welche Erträge überhaupt möglich sind und ob ein riskanter Zug gelingt. Die Entscheidung zum Aufhören schafft Einfluss, kann die hohe Ergebnisvarianz aber nicht aufheben.",
+    "communication": "Verbale Kommunikation ist regeltechnisch nicht nötig. Typisch sind jedoch Anfeuern, Warnungen, Prahlen und schadenfrohe Kommentare, die das Erlebnis lebendiger machen.",
+    "downtime_and_parallel_play": "Es wird nacheinander gewürfelt, und sinnvolle parallele Planung ist kaum möglich. Fremde Züge bleiben dennoch beobachtenswert, weil ihr Risiko und Ausgang sofort verständlich sind.",
+    "humor": "Komik entsteht vor allem, wenn jemand einen sicheren Ertrag aus Gier erneut riskiert und spektakulär scheitert. Sie hängt teilweise davon ab, wie stark die Gruppe solche Momente kommentiert.",
+    "emotional_intensity": "Die Emotionen sind kurz und deutlich: Hoffnung vor dem Wurf, Erleichterung beim Sichern, Triumph bei einer Glücksserie und Frust oder Schadenfreude beim Verlust.",
+    "theme": "Das Sammeln von Nüssen liefert eine passende, leicht verspielte Rahmung für das Anhäufen von Punkten. Die eigentliche Erfahrung bleibt jedoch ein abstraktes Würfelrisiko und würde auch mit einem anderen Sammelthema funktionieren.",
+    "player_agency": "Die wichtigste kontrollierbare Entscheidung ist, wann man aufhört. Sie ist bedeutsam, doch der konkrete Erfolg und häufig auch die Höhe des Ertrags hängen stark von den Würfeln ab.",
+    "mistakes_and_recovery": "Übertriebene Gier kann einen guten Zug vernichten, ist aber selten ein strategischer Fehler mit langfristig komplexen Folgen. Hohe Varianz und riskanteres Spiel ermöglichen auch nach einem Rückstand eine Rückkehr."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "racing",
+      "indirect_competition"
+    ],
+    "description": "Die Spieler konkurrieren um den besten Gesamtertrag, ohne einander Ressourcen wegzunehmen oder Würfe unmittelbar zu manipulieren. Andere sind vor allem als Vergleichsmaßstab wichtig: Ein hoher gegnerischer Punktestand kann dazu zwingen, länger zu würfeln, als man es isoliert betrachtet tun würde. Sozial kann die Runde durch Anstacheln und Kommentare deutlich interaktiver wirken als das Regelsystem selbst.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "tactical_adaptation"
+    ],
+    "description": "Der Entscheidungsraum ist bewusst eng: Nach Würfelergebnissen bewertet man den aktuellen Gewinn, die Gefahr eines Fehlschlags und die relative Position im Rennen. Es gibt wenig langfristige Entwicklung, dafür wiederholt sich eine klare Entscheidung unter wechselnder Fallhöhe.",
+    "interesting_dilemmas": "Ein kleiner sicherer Gewinn kann zu wenig sein, um mit der Konkurrenz Schritt zu halten; ein weiterer Wurf kann den Zug deutlich verbessern, aber auch alles bislang Ungesicherte kosten. Je weiter ein Zug fortgeschritten ist, desto stärker kollidieren mathematische Vorsicht und emotionale Gier.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Unnötiges Weiterwürfeln kann einen wertvollen Zug vollständig entwerten. Wegen der kurzen Entscheidungskette und der hohen Varianz bleibt ein einzelner Fehlgriff jedoch meist auf diesen Zug begrenzt.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions"
+    ],
+    "description": "Die Würfel erzeugen hohe unmittelbare Unsicherheit und können vorsichtige wie aggressive Entscheidungen belohnen oder bestrafen. Zusätzlich ist nicht sicher, wie viel Risiko die Konkurrenz eingehen und welche Zielmarke dadurch entstehen wird.",
+    "luck_function": [
+      "calculated_risk",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "comeback_support",
+      "replay_variability",
+      "pure_variance"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eichhörnchen beziehungsweise Nüssesammler häufen einen Vorrat an und riskieren beim Weitersammeln den bislang erzielten Gewinn.",
+    "integration_level": "decorative",
+    "description": "Das Sammelmotiv erklärt anschaulich, warum Erträge anwachsen, trägt aber nur begrenzt zur Logik der Entscheidungen bei. Im Vordergrund steht ein abstrakter Push-your-Luck-Ablauf, nicht das Gefühl, eine ausgearbeitete Rolle zu verkörpern.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "playful",
+      "tense",
+      "competitive",
+      "opportunistic",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Man beobachtet, wie weit der aktive Spieler sein Glück strapaziert, vergleicht dessen möglichen Ertrag mit dem eigenen Stand und reagiert häufig mit Anfeuern, Warnungen oder Schadenfreude. Strategische Vorausplanung ist außerhalb des eigenen Zuges kaum nötig.",
+    "communication_style": [
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "greed",
+      "excitement"
+    ],
+    "secondary": [
+      "relief",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "hope"
+    ],
+    "description": "Das Spiel lebt von der emotionalen Eskalation innerhalb einzelner Züge. Ein wachsender Vorrat weckt Gier und Hoffnung, der nächste Wurf erzeugt Spannung, und das Ergebnis führt unmittelbar zu Erleichterung, Jubel oder einem kurzen frustrierenden Absturz."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht weniger aus Texten oder Thema als aus menschlicher Selbstüberschätzung: Jemand wird zum Aufhören gedrängt, würfelt trotzdem weiter und verliert den aufgebauten Ertrag. Eine kommentierfreudige Gruppe verstärkt diese Momente erheblich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Der Konflikt bleibt indirekt. Man versucht, die Punktleistung der anderen zu übertreffen, kann deren Vorrat oder Würfelergebnisse aber nicht direkt angreifen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Züge bestehen aus schnellen Würfen und kurzen Stopp-oder-Weiter-Entscheidungen. Dadurch ist der Ablauf grundsätzlich flüssig; längere Glücksserien können einen einzelnen Zug ausdehnen, bleiben wegen der steigenden Spannung aber meist gut verfolgbar.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da immer nur der aktive Spieler entscheidet und kaum vorauszuplanen ist, besteht formale Wartezeit. Sie wird dadurch gemildert, dass jeder Wurf öffentlich, leicht verständlich und potenziell entscheidend ist.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidung ist schnell verstanden. Erfahrung zeigt sich vor allem in disziplinierterem Risikomanagement und darin, die eigene Schwelle zum Aufhören an den Spielstand anzupassen; Würfelglück bleibt dennoch prägend.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn kann man Risiken relativ unbeschwert eingehen, weil die Punktabstände noch klein sind und kein klarer Zielwert der Konkurrenz besteht.",
+    "midgame": "Erfolgreiche Züge setzen sichtbare Marken und verändern, wie vorsichtig oder aggressiv die anderen spielen. Einzelne Glücksserien können die Rangfolge rasch verschieben.",
+    "endgame": "Gegen Ende werden Entscheidungen stärker vom Punktestand bestimmt: Führende sichern eher, während Zurückliegende auf größere, riskantere Züge angewiesen sein können.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Die Regeln und Entscheidungsmuster verändern sich kaum, doch Würfelfolgen erzeugen unterschiedliche Risikoverläufe und dramatische Spitzen. Langfristig hängt die Abwechslung stärker von der Freude am wiederholten Push-your-Luck-Moment und von der Tischreaktion der Gruppe als von neuem Inhalt oder vielfältigen Strategien ab."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Sehr hoher Einfluss der Würfelergebnisse",
+      "why_it_may_bother_some_players": "Gutes Risikomanagement verbessert Entscheidungen, verhindert aber nicht, dass Glücksserien oder Fehlschläge den Ausgang stark prägen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Kaum direkte mechanische Interaktion",
+      "why_it_may_bother_some_players": "Wer Gegner aktiv blockieren, angreifen oder manipulieren möchte, findet hauptsächlich ein paralleles Punkterennen mit sozialer Begleitung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederholung derselben Kernentscheidung",
+      "why_it_may_bother_some_players": "Das Spiel variiert vor allem die Würfelergebnisse und die Höhe des Risikos; neue strategische Ebenen oder stark unterschiedliche Wege entstehen kaum.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzter Einfluss jenseits des Aufhörzeitpunkts",
+      "why_it_may_bother_some_players": "Spieler können das Risiko wählen, aber weder die Würfelergebnisse noch den Aufbau komplexer Alternativpläne kontrollieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Serielle Einzelzüge",
+      "why_it_may_bother_some_players": "Während eines fremden Zuges gibt es keine eigene mechanische Aktion und kaum sinnvolle Vorausplanung, auch wenn das Zuschauen Spannung erzeugen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "einfache, wiederkehrende Push-your-Luck-Entscheidungen mögen",
+      "mit starkem Würfelglück und deutlichen Ergebnisschwankungen gut umgehen können",
+      "Freude daran haben, Mitspieler beim Überreizen ihres Glücks zu beobachten",
+      "kurze taktische Risikoabwägungen langfristiger Planung vorziehen",
+      "ein leichtes Wettrennen ohne direkte Angriffe suchen",
+      "Schadenfreude und kommentierende Tischgespräche als Teil des Erlebnisses mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "den Ausgang überwiegend durch langfristige Strategie bestimmen möchten",
+      "starken Zufall als unfair oder unbefriedigend empfinden",
+      "direkte Interaktion, Blockaden oder Angriffe erwarten",
+      "viel strategische Vielfalt und wechselnde Entscheidungstypen suchen",
+      "während fremder Züge selbst mechanisch beteiligt sein möchten",
+      "wiederholte Stopp-oder-Weiter-Entscheidungen schnell eintönig finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "swingy",
+      "tactical",
+      "opportunistic",
+      "race_like",
+      "funny",
+      "low_interaction",
+      "reactive",
+      "high_luck"
+    ],
+    "similar_experience_tags": [
+      "chaotic_push_your_luck",
+      "dice_risk_game",
+      "light_tactical_race",
+      "spectator_friendly_luck_game"
+    ],
+    "primary_experience_family": "Würfelbasiertes Push-your-Luck-Spiel",
+    "secondary_experience_families": [
+      "Leichtes Punkterennen",
+      "Risikomanagementspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Auf die Nüsse! ist ein kompaktes Würfel- und Push-your-Luck-Spiel, in dem man einen wachsenden Nussertrag aufbaut und nach jedem Ergebnis entscheidet, ob man sichert oder weiterwürfelt. Der Kernreiz ist die steigende Fallhöhe: Jeder zusätzliche Versuch kann mehr Punkte bringen, aber den ungesicherten Zug auch ruinieren. Mechanische Interaktion ist gering und besteht hauptsächlich aus einem Punkterennen; die Mitspieler beeinflussen jedoch, welches Risiko nötig erscheint, und verfolgen die Würfe oft mit Anfeuern oder Schadenfreude. Langfristige Planung spielt kaum eine Rolle, während Würfelglück, taktische Risikoanpassung und der richtige Aufhörzeitpunkt dominieren. Geeignet ist es besonders für Spieler, die starke Varianz, einfache Entscheidungen und kurze dramatische Glücksserien mögen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag würfelbasiertes Risikomanagement",
+      "mag kurze taktische Entscheidungen",
+      "mag starke Ergebnisschwankungen",
+      "mag Schadenfreude und Tischkommentare",
+      "mag indirekte Wettrennen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte langfristig planen",
+      "sucht direkte Spielerinteraktion",
+      "möchte hohe strategische Vielfalt",
+      "mag keine wiederholten Kernabläufe",
+      "möchte außerhalb des eigenen Zuges mechanisch beteiligt sein"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "dice",
+      "risk_management",
+      "high_luck",
+      "swingy",
+      "low_interaction",
+      "racing",
+      "schadenfreude",
+      "tactical",
+      "stop_or_continue"
+    ],
+    "embedding_text": "Auf die Nüsse! konzentriert sich auf würfelbasiertes Push-your-Luck: Man baut innerhalb eines Zuges einen Nussertrag auf und entscheidet nach den Ergebnissen wiederholt, ob man ihn sichert oder für einen möglichen Zusatzgewinn erneut riskiert. Die zentrale Überlegung ist nicht langfristiger Aufbau, sondern der richtige Aufhörzeitpunkt unter wachsender Fallhöhe. Der Punktestand verändert diese Schwelle: Wer führt, kann vorsichtiger sichern; wer zurückliegt, wird eher zu riskanten Versuchen gedrängt. Direkte Eingriffe, Blockaden oder Angriffe fehlen weitgehend, sodass die mechanische Interaktion niedrig bleibt. Dennoch sind fremde Züge gut beobachtbar, weil jeder Wurf sofort verständlich ist und eine Glücksserie jederzeit kippen kann. Tischgespräche bestehen typischerweise aus Anfeuern, Warnungen, Prahlen und Schadenfreude. Würfelglück prägt Ergebnisse stark; Spieler kontrollieren vor allem, wie lange sie sich der Varianz aussetzen. Dadurch entstehen Spannung, Hoffnung, Gier, Erleichterung und kurze Frustmomente, aber wenig strategische Tiefe oder langfristige Planung. Das Nüssesammelthema rahmt den Ablauf freundlich, bleibt jedoch überwiegend austauschbar. Reibungspunkte sind die hohe Zufallsabhängigkeit, die wiederholte Stopp-oder-Weiter-Entscheidung, geringe direkte Interaktion und serielle Züge ohne eigene Reaktionsmöglichkeiten. Das Spiel passt zu Gruppen, die einfache Risikoduelle gegen die Würfel, starke Schwankungen und gemeinsam kommentierte Fehlschläge mögen, weniger zu Spielern mit Wunsch nach Kontrolle, komplexen Strategien oder konfrontativer Interaktion."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Ausgestaltung einzelner Würfelsymbole und Wertungsdetails wurde bewusst nicht beschrieben, da sie ohne editionsspezifisches Regelwerk nicht sicher genug verifiziert werden konnte.",
+      "Der deutsche Sammlungstitel kann sich auf eine lokalisierte Ausgabe mit geringfügig abweichender Präsentation oder Regelredaktion beziehen."
+    ]
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "MLEM – Die Astrokatzen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle schicken ihre Katzen gemeinsam in einer Rakete ins All, während ein wechselnder Kommandant würfelt und passende Würfel für den weiteren Flug einsetzt. Nach jeder Etappe entscheidet jede Person, ob ihre Katze auf einem Himmelskörper aussteigt oder für höhere Belohnungen und ein wachsendes Absturzrisiko an Bord bleibt. Der Reiz liegt im gemeinsamen Mitfiebern, im Einschätzen von Wahrscheinlichkeiten und in der oft komischen Schadenfreude, wenn eine überambitionierte Mission scheitert.",
+    "core_hook": "Alle sitzen in derselben riskanten Rakete, doch jede Person entscheidet selbst, wann ihre Katze aussteigt und ihre Punkte sichert.",
+    "player_mindset": "Wie wahrscheinlich erreicht die Rakete noch ein lohnenderes Ziel, wann sollte ich meine Katze retten, und wie nutze ich ihre Fähigkeit am besten?",
+    "one_paragraph_summary": "MLEM ist ein zugängliches Push-your-Luck-Rennspiel mit gemeinsamem Würfelergebnis und individuellen Ausstiegsentscheidungen. Der Kommandant steuert die Rakete durch die Auswahl passender Würfel, aber alle an Bord teilen Erfolg und Absturzrisiko. Dadurch bleiben auch Personen ohne aktive Würfelrolle aufmerksam: Sie verfolgen die verbleibenden Würfel, hoffen auf passende Ergebnisse und wägen sichere Punkte gegen attraktivere Ziele ab. Katzenfähigkeiten, unterschiedliche Zielbedingungen und wechselnde Missionsverläufe geben dem leichten Wahrscheinlichkeitsmanagement etwas taktische Kontur, ohne den erheblichen Einfluss der Würfel zu verdecken."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt eine Katze in die gemeinsame Rakete, würfelt als Kommandant einen Würfelpool und verwendet Würfel mit passenden Werten, um die Rakete etappenweise voranzubringen. An erreichten Ausstiegspunkten entscheidet jede Person an Bord, ob sie ihre Katze auf einem Mond oder Planeten platziert und damit absichert oder auf höhere Belohnungen weiterfliegt. Individuelle Katzenfähigkeiten verändern Würfel, Ausstiegsoptionen oder Wertungschancen und beeinflussen, welche Risiken sich lohnen.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Gemeinsam immer weiterfliegen",
+        "explanation": "Jede zusätzliche Etappe verspricht bessere Ziele, erhöht aber die Gefahr, dass alle verbliebenen Katzen ohne Ertrag abstürzen."
+      },
+      {
+        "type": "probability_management",
+        "label": "Lesbare Würfelrisiken",
+        "explanation": "Die benötigten Werte und der schrumpfende Würfelpool machen das Risiko grob einschätzbar, ohne den Ausgang kontrollierbar zu machen."
+      },
+      {
+        "type": "timing",
+        "label": "Der richtige Ausstieg",
+        "explanation": "Die wichtigste persönliche Entscheidung ist, wann man sichere Punkte nimmt und wann man auf ein wertvolleres Ziel spekuliert."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Geteiltes Mitfiebern",
+        "explanation": "Mehrere Katzen teilen dieselbe Rakete, sodass Würfe kollektive Hoffnung, Jubel und Schadenfreude erzeugen, obwohl jede Person für sich punktet."
+      }
+    ],
+    "distinctive_traits": [
+      "Der aktive Kommandant trifft Würfelentscheidungen, deren Folgen alle noch mitfliegenden Katzen gemeinsam tragen.",
+      "Der Ausstieg ist individuell: Aus derselben Risikolage können vorsichtige und wagemutige Personen unterschiedliche Konsequenzen ziehen.",
+      "Der Würfelpool wird während eines Fluges kleiner, wodurch sich das Gefühl einer zunehmend fragilen Mission ergibt.",
+      "Asymmetrische Katzenfähigkeiten geben einem ansonsten einfachen Push-your-Luck-Ablauf situative taktische Ziele.",
+      "Die räumliche Reise zu immer weiter entfernten Himmelskörpern macht steigende Belohnung und Gefahr unmittelbar sichtbar."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 4,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 6,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Mitspielenden greifen einander selten direkt an, beeinflussen sich aber durch den gemeinsam genutzten Flug, die Entscheidungen des Kommandanten und die Konkurrenz um attraktive Zielplätze. Wer weiterfliegt, bindet sein Schicksal an dieselben Würfe wie die übrige Besatzung.",
+    "tension": "Mit jeder Etappe sinkt der verfügbare Würfelpool, während wertvollere Ziele näher rücken. Das erzeugt einen klaren Spannungsbogen aus Hoffnung, Risikobereitschaft und der jederzeit möglichen Katastrophe.",
+    "confrontation": "Die Konkurrenz bleibt überwiegend indirekt. Zielplätze und Mehrheiten können umkämpft sein, doch der prägende Konflikt besteht eher im Wettrennen und in gemeinsam getragenen Risiken als in gezielten Angriffen.",
+    "planning_vs_reacting": "Katzenwahl und bevorzugte Ziele erlauben begrenzte Vorausplanung, der konkrete Flug wird jedoch von Würfen und den Entscheidungen der anderen bestimmt. Erfolgreiches Spiel verlangt vor allem, Wahrscheinlichkeiten und Ausstiegszeitpunkt laufend neu zu bewerten.",
+    "uncertainty_and_luck": "Würfel bestimmen stark, wie weit eine Rakete kommt und ob eine ambitionierte Besatzung abstürzt. Würfelauswahl, Fähigkeiten und freiwilliger Ausstieg bieten Einfluss, können schlechte Ergebnisse aber nicht zuverlässig neutralisieren.",
+    "communication": "Absprachen sind nicht erforderlich, doch die gemeinsame Rakete lädt zu Zurufen, Risikokommentaren und gegenseitigem Anstacheln ein. Verbale Überredung kann Entscheidungen färben, ist aber kein formaler Verhandlungsmechanismus.",
+    "downtime_and_parallel_play": "Auch außerhalb der Kommandantenrolle verfolgt man jeden Wurf, prüft die eigene Ausstiegsentscheidung und fiebert mit der Rakete mit. Entscheidungen sind meist kurz; nur die Würfelauswahl des Kommandanten erfolgt nacheinander.",
+    "humor": "Komik entsteht aus dem verspielten Katzenthema, übermütigen Weiterflugentscheidungen und spektakulär misslungenen Missionen. Wie stark darüber gelacht wird, hängt merklich von der Tischrunde ab.",
+    "emotional_intensity": "Die kurzen Risikosequenzen erzeugen wiederholt Hoffnung, Jubel, Erleichterung und Schadenfreude. Ein Absturz kann frustrieren, bleibt durch die episodische Struktur aber meist ein vorübergehender Rückschlag.",
+    "theme": "Der schrumpfende Würfelpool vermittelt Treibstoff- und Missionsdruck, und das Aussteigen auf zunehmend entfernten Himmelskörpern passt zur Weltraumreise. Die Katzen sorgen vor allem für Charme; die Mechanik bildet eher eine riskante Expedition als spezifisch eine Katzenraumfahrt ab.",
+    "player_agency": "Die Wahl der Katze, die Würfelnutzung als Kommandant und vor allem der freiwillige Ausstieg sind bedeutsam. Dennoch kann ein einzelner schlechter Wurf gute Entscheidungen entwerten, und Passagiere haben weniger Kontrolle über die Flugführung.",
+    "mistakes_and_recovery": "Zu langes Mitfliegen oder eine schlecht genutzte Fähigkeit kann eine Katze kosten, doch einzelne Missionen sind relativ kurz und spätere Starts eröffnen neue Chancen. Rückstände bleiben durch schwankende Missionserträge und riskantere Aufholversuche grundsätzlich aufholbar."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "shared_incentives",
+      "majority_competition"
+    ],
+    "description": "Die zentrale Interaktion entsteht aus einer ungewöhnlichen Mischung gemeinsamer und gegensätzlicher Interessen. Solange mehrere Katzen an Bord sind, hoffen alle auf einen erfolgreichen Flug; zugleich konkurrieren sie um wertvolle Ziele und Wertungspositionen. Der Kommandant kontrolliert die Würfelauswahl für die gesamte Besatzung, während jede Person ihren Ausstieg selbst bestimmt. Das erzeugt Aufmerksamkeit und Tischgespräche, aber wenig gezielte Aggression.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "tactical_adaptation",
+      "opportunism",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen sind überschaubar, aber emotional wirksam: Welche Katze startet, welche passenden Würfel werden eingesetzt, wann wird eine Fähigkeit genutzt und an welchem Punkt steigt man aus? Dabei vergleicht man den sicheren Ertrag eines nahen Ziels mit der Chance auf wertvollere, aber zunehmend unwahrscheinliche Ziele.",
+    "interesting_dilemmas": "Frühes Aussteigen schützt die Katze, kann aber geringe Punkte oder ungünstige Wertungspositionen bedeuten. Weiterzufliegen eröffnet bessere Ziele und kann Konkurrenten übertreffen, setzt jedoch den gesamten bisherigen Missionsertrag aufs Spiel. Als Kommandant muss man zudem entscheiden, welche Würfel jetzt verbraucht werden und welche Werte für spätere Etappen erhalten bleiben sollen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein unnötig riskanter Weiterflug kann eine Katze vollständig aus der Mission nehmen, während schlechte Würfelnutzung die gesamte Besatzung gefährdet. Wegen der hohen Varianz lässt sich jedoch nicht jede schlechte Folge eindeutig einer Fehlentscheidung zuschreiben.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Der Flugverlauf wird primär durch Würfel bestimmt. Zusätzlich ist unsicher, welche Würfel der jeweilige Kommandant auswählt, wann andere Katzen aussteigen und welche Zielplätze später noch attraktiv oder verfügbar sind. Die Wahrscheinlichkeiten sind sichtbar genug für informierte Risiken, aber nicht für verlässliche Prognosen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Katzen leiten eine Raumfahrtagentur und schicken Astronautenkatzen auf riskante Missionen zu Monden, Planeten und in die Tiefen des Alls.",
+    "integration_level": "supported",
+    "description": "Die fortschreitende Rakete, der schwindende Würfelpool und das Landen auf weiter entfernten Zielen vermitteln eine leicht verständliche Weltraumexpedition. Fähigkeiten geben den Katzen individuelle Rollen, doch viele Entscheidungen bleiben abstraktes Würfel- und Risikomanagement. Das Thema unterstützt den Ablauf deutlich, ohne jede Regel narrativ zu begründen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "playful",
+      "energetic",
+      "competitive",
+      "opportunistic",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Man beobachtet die Würfe des Kommandanten, zählt verbleibende Chancen, kommentiert riskante Entscheidungen und entscheidet an Haltepunkten über den eigenen Ausstieg. Da ein Wurf mehrere Personen betrifft, bleiben die meisten auch ohne aktive Rolle emotional beteiligt.",
+    "communication_style": [
+      "table_talk",
+      "persuasion"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "excitement",
+      "hope",
+      "relief"
+    ],
+    "secondary": [
+      "laughter",
+      "schadenfreude",
+      "frustration",
+      "regret",
+      "triumph",
+      "surprise"
+    ],
+    "description": "Das Spiel lebt vom Moment vor dem Wurf und von der Frage, wer rechtzeitig ausgestiegen ist. Erfolgreiche riskante Flüge erzeugen Triumph und Erleichterung; Abstürze führen zu kurzem Frust, Gelächter oder Schadenfreude. Die Emotionen sind deutlich, aber meist leicht und episodisch statt dauerhaft konfrontativ."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "theme",
+      "unexpected_outcomes",
+      "schadenfreude",
+      "player_interaction",
+      "absurd_situations"
+    ],
+    "description": "Astronautenkatzen und übermütige Abstürze schaffen eine verspielte Grundlage. Der stärkere Humor entsteht am Tisch, wenn jemand trotz offensichtlicher Gefahr weiterfliegt, andere mitzieht und unmittelbar scheitert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "majority_fighting",
+      "positional_pressure"
+    ],
+    "description": "Konflikt zeigt sich vor allem im Rennen um wertvolle Himmelskörper und in Wertungskonkurrenz auf bestimmten Zielen. Direkte Angriffe, Zerstörung oder Diebstahl fehlen; selbst konkurrierende Katzen können zeitweise vom selben erfolgreichen Flug profitieren.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus kurzen, klaren Missionsbögen: starten, würfeln, Würfel einsetzen, aussteigen oder weiterfliegen und gegebenenfalls abstürzen. Die wiederholte Entscheidung zwischen Sicherheit und Risiko hält den Ablauf lebendig, während Fähigkeiten punktuell zusätzliche Prüfung verlangen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Entscheidungen liegen häufig beim Kommandanten, doch alle Mitfliegenden sind von jedem Wurf betroffen und treffen regelmäßig kurze Ausstiegsentscheidungen. Dadurch fühlt sich die Wartezeit meist gering an; nur längeres Abwägen bei der Würfelauswahl kann den Rhythmus kurz bremsen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Der Grundablauf ist schnell erfassbar. Meisterschaft liegt weniger in komplexen Kombinationen als im Einschätzen wechselnder Würfelwahrscheinlichkeiten, im Timing der Katzenfähigkeiten und in der Bereitschaft, je nach Punktestand unterschiedlich viel Risiko zu tragen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Missionen dienen dazu, Katzenfähigkeiten und erreichbare Ziele einzuschätzen; Risiken wirken noch relativ frei von langfristigem Druck.",
+    "midgame": "Besetzte Ziele und unterschiedliche Punktestände machen die Wahl der nächsten Katze sowie den Ausstiegszeitpunkt gezielter. Erfolgreiche und gescheiterte Flüge beginnen, erkennbare Positionen zu formen.",
+    "endgame": "Mit weniger verfügbaren Katzen und klarerem Rückstand steigt der Anreiz zu riskanten Missionen. Der letzte Flug kann bedeutend sein, bleibt aber ebenso anfällig für einen abrupten Würfelfehlschlag.",
+    "tension_curve": "spiky",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Unterschiedliche Katzenfähigkeiten, Zielwertungen und Würfelverläufe verändern die taktischen Chancen jeder Mission. Der grundlegende Ablauf bleibt bewusst konstant, doch vorsichtige und risikofreudige Gruppen erzeugen deutlich andere Spannungs- und Ausstiegsmuster. Die Varianz kommt stärker aus dem System und den Personen als aus einer großen Zahl grundverschiedener Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Würfel können ganze Missionen abrupt beenden",
+      "why_it_may_bother_some_players": "Auch eine vernünftige Risikoeinschätzung schützt nicht vor einem einzelnen unpassenden Wurf, wodurch Ergebnis und Punktabstände stark schwanken können.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Passagiere kontrollieren die Flugführung nur begrenzt",
+      "why_it_may_bother_some_players": "Wer nicht Kommandant ist, entscheidet hauptsächlich über Fähigkeit und Ausstieg, während eine andere Person die Würfel für die gemeinsame Rakete auswählt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Missionsablauf",
+      "why_it_may_bother_some_players": "Der Kernzyklus aus Würfeln, Einsetzen und Aussteigen verändert sich nur durch Fähigkeiten, Ziele und Ergebnisse; wer starke mechanische Entwicklung erwartet, kann ihn als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Ungleich verteilte Entscheidungsmacht",
+      "why_it_may_bother_some_players": "Die Kommandantenrolle bietet mehr taktische Kontrolle als das Mitfliegen, obwohl alle Katzen dieselben Konsequenzen tragen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Missionen und Partieende können antiklimaktisch ausfallen",
+      "why_it_may_bother_some_players": "Ein schlechter Wurf kann einen erwarteten Höhepunkt sofort beenden, sodass die Schlussphase je nach Verlauf eher komisch als befriedigend wirkt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck-Entscheidungen mit klar sichtbarer steigender Gefahr mögen",
+      "gemeinsam über Würfelwürfe jubeln und stöhnen möchten",
+      "leichte Wahrscheinlichkeitsabwägung statt langfristiger Strategie bevorzugen",
+      "auch bei Konkurrenz zeitweise ein gemeinsames Schicksal reizvoll finden",
+      "taktische Katzenfähigkeiten in einem zugänglichen Grundsystem mögen",
+      "mit deutlichen Glücksschwankungen und gelegentlicher Schadenfreude entspannt umgehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Ergebnisse möglichst vollständig durch langfristige Planung kontrollieren möchten",
+      "starke Würfelschwankungen als unfair empfinden",
+      "außerhalb der aktiven Rolle jederzeit gleich viel Entscheidungsmacht erwarten",
+      "eine tiefgreifende strategische Entwicklung oder komplexe Kombinationen suchen",
+      "wiederholte Push-your-Luck-Abläufe schnell als gleichförmig erleben",
+      "abrupt gescheiterte Missionen eher frustrierend als unterhaltsam finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "tactical",
+      "reactive",
+      "swingy",
+      "social",
+      "low_downtime",
+      "story_generating",
+      "race_like",
+      "funny",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "shared_risk_push_your_luck",
+      "tactical_dice_race",
+      "communal_risk_management",
+      "light_probability_game",
+      "emergent_disaster_game"
+    ],
+    "primary_experience_family": "Gemeinsames Push-your-Luck mit individuellen Ausstiegsentscheidungen",
+    "secondary_experience_families": [
+      "Taktisches Würfelmanagement",
+      "Leichtes Renn- und Mehrheiten-Spiel",
+      "Soziales Mitfieber-Spiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "MLEM – Die Astrokatzen ist ein leichtes Push-your-Luck-Spiel, in dem mehrere Katzen dieselbe Rakete besteigen. Der wechselnde Kommandant würfelt und setzt passende Würfel ein, um weiter ins All vorzudringen; jede Person entscheidet selbst, wann ihre Katze aussteigt und Punkte sichert. Weiter entfernte Ziele sind attraktiver, doch der schrumpfende Würfelpool macht einen gemeinsamen Absturz zunehmend wahrscheinlich. Die Interaktion ist mittelstark und überwiegend indirekt: Alle an Bord teilen Würfe und Risiken, konkurrieren aber um Ziele und Wertungen. Katzenfähigkeiten schaffen taktische Anpassung, während langfristige Planung und vollständige Kontrolle begrenzt bleiben. Das Spiel fühlt sich gespannt, verspielt und oft komisch an, mit wenig wahrgenommener Wartezeit. Es passt besonders zu Gruppen, die Würfeldrama, kalkulierbares Risiko, gemeinsames Mitfiebern und deutliche Glücksschwankungen mögen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag Würfelspannung",
+      "mag taktische Anpassung",
+      "mag gemeinsames Mitfiebern",
+      "mag kurze Risikodilemmata",
+      "mag leichte soziale Interaktion",
+      "mag emergente Missgeschicke"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "möchte hohe langfristige Planbarkeit",
+      "möchte vollständige Kontrolle über eigene Ergebnisse",
+      "sucht strategische Tiefe und komplexe Kombinationen",
+      "mag keine wiederkehrenden Spielabläufe",
+      "mag keine abrupten Rückschläge"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "dice",
+      "shared_risk",
+      "individual_exit",
+      "tactical",
+      "swingy",
+      "low_downtime",
+      "probability_management",
+      "racing",
+      "communal_tension",
+      "light_interaction",
+      "cat_theme"
+    ],
+    "embedding_text": "MLEM – Die Astrokatzen ist ein zugängliches Push-your-Luck- und Würfelspiel über gemeinsame Raumflüge mit individuellen Ausstiegsentscheidungen. Mehrere Katzen sitzen in derselben Rakete. Ein wechselnder Kommandant würfelt einen Pool und setzt Würfel mit passenden Werten ein, um die Rakete etappenweise zu Monden und Planeten zu bewegen. Der Würfelpool schrumpft während des Fluges, sodass wertvollere Ziele mit wachsendem Absturzrisiko verbunden sind. Jede Person entscheidet selbst, wann ihre Katze landet und den Ertrag sichert oder für eine bessere Belohnung weiterfliegt. Katzenfähigkeiten verändern situativ Würfel, Timing oder Wertung und schaffen leichte taktische Unterschiede. Die Interaktion ist überwiegend indirekt, aber ständig spürbar: Alle an Bord teilen Erfolg und Scheitern, der Kommandant beeinflusst die gesamte Besatzung, und attraktive Ziele sowie Mehrheiten erzeugen Konkurrenz. Während fremder Züge beobachtet man Würfe, schätzt verbleibende Chancen ein und fiebert mit, weshalb wenig Downtime entsteht. Planung bleibt kurzfristig; taktische Anpassung, Wahrscheinlichkeitsgefühl und Risikobereitschaft dominieren. Würfel haben starken Einfluss und können vernünftige Entscheidungen abrupt entwerten. Das Weltraumthema unterstützt den steigenden Missionsdruck, während die Katzen vor allem verspielten Charme liefern. Typische Emotionen sind Spannung, Hoffnung, Erleichterung, Jubel, Frust und Schadenfreude. Passend ist das Spiel für Gruppen, die gemeinsames Würfeldrama und leichte Risikodilemmata mögen; weniger passend für Personen, die hohe Kontrolle, langfristige Strategie oder geringe Varianz erwarten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Mehrheitenkonkurrenz, Kingmaking und Comeback-Möglichkeiten kann je nach verwendeten Zielseiten beziehungsweise Varianten und Gruppendynamik schwanken.",
+      "Humor und wahrgenommene soziale Interaktion hängen deutlich davon ab, wie stark die Gruppe Würfe und Risikowahlen kommentiert."
+    ]
+  }
+}

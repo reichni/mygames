@@ -1,0 +1,133 @@
+{
+  "id": 367396,
+  "name": "Resistance Avalon Big Box (EN)",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 5,
+  "maxPlayers": 10,
+  "recommendedPlayersRaw": "6-10",
+  "bestPlayersRaw": "7-8",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 2.18,
+  "rating": 7.99,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 9,
+    "luck_influence": 2,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 1,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 9,
+    "thematic_integration": 6,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag soziale Deduktion",
+    "mag Bluffen und verdeckte Loyalitäten",
+    "mag sehr hohe Spielerinteraktion",
+    "mag intensive Tischgespräche",
+    "mag asymmetrische Information",
+    "mag taktische Anpassung",
+    "mag variable Rollenkonstellationen",
+    "mag geringe passive Wartezeit"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Lügen oder Anschuldigungen",
+    "möchte logisch eindeutige Deduktion",
+    "mag keine hohe Gruppenabhängigkeit",
+    "bevorzugt ruhiges paralleles Optimieren",
+    "mag keinen sozialen Druck",
+    "möchte gleichmäßig verteilten Rolleneinfluss"
+  ],
+  "comparison_keywords": [
+    "social_deduction",
+    "hidden_roles",
+    "bluffing",
+    "voting",
+    "asymmetric_information",
+    "team_selection",
+    "betrayal",
+    "high_interaction",
+    "table_talk",
+    "group_dependent",
+    "low_downtime",
+    "variable_roles"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Gruppe entsendet wiederholt Teams auf Missionen, während loyale Diener Arthurs und verborgene Schergen Mordreds gemeinsam diskutieren und abstimmen. Die Guten versuchen aus Abstimmungen, Missionsergebnissen und Aussagen verlässliche Schlüsse zu ziehen; die Bösen manipulieren diese Deutung, ohne ihre Zugehörigkeit preiszugeben. Das Erlebnis ist kommunikativ, misstrauisch und stark davon geprägt, wie überzeugend die Beteiligten argumentieren und täuschen.",
+    "core_hook": "Die Bösen kennen einander, während besondere Rollen ungleich verteiltes Wissen schaffen und jede öffentliche Aussage zugleich Information, Täuschung und mögliches Indiz ist.",
+    "player_mindset": "Wer weiß vermutlich was, welche Abstimmung passt zu welcher Loyalität, und wie kann ich meine eigene Rolle glaubwürdig vertreten, ohne zu viel preiszugeben?"
+  },
+  "compact_summary": "Avalon: Big Box ist ein stark kommunikatives Social-Deduction-Spiel um geheime Loyalitäten. Die Gruppe schlägt Missionsteams vor, diskutiert, stimmt öffentlich ab und wertet geheime Erfolge oder Sabotagen aus. Gute Spieler rekonstruieren aus Abstimmungsmustern, Ergebnissen und Verhalten ein Vertrauensbild; böse Spieler manipulieren diese Deutung und wählen sorgfältig, wann sie sabotieren. Besondere Rollen verteilen Wissen asymmetrisch, wobei Merlin helfen muss, ohne sich für die mögliche Schlussidentifikation zu verraten. Zufall prägt vor allem Rollenverteilung und Aufbau, während Bluff, Deduktion und Gruppendynamik den Verlauf bestimmen. Das Spiel ist angespannt, konfrontativ und fast ohne passive Wartezeit, aber extrem abhängig von Gesprächskultur und sozialem Komfort. Es passt zu Gruppen, die Anschuldigungen, Täuschung und mehrdeutige Indizien als Kern des Vergnügens verstehen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus Abstimmungen, Aussagen und sozialen Reaktionen widersprüchliche Indizien zusammensetzen",
+      "Bluffen und glaubwürdiges Lügen als spielerische Herausforderung mögen",
+      "Freude an lebhaften Anschuldigungen, Überzeugungsarbeit und wechselnden Vertrauensbündnissen haben",
+      "auch außerhalb formaler Züge ständig beobachten und mitdiskutieren möchten",
+      "asymmetrisches Wissen und Rollen mit unterschiedlichen Informationspflichten reizvoll finden",
+      "variable Rollenkonstellationen erkunden und ihre Kommunikationsstrategie daran anpassen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern lügen, beschuldigen oder sich öffentlich rechtfertigen",
+      "Deduktion nur dann befriedigend finden, wenn Informationen logisch eindeutige Lösungen erlauben",
+      "ein ruhiges, weitgehend unabhängiges Optimierungsspiel bevorzugen",
+      "stark gruppenabhängige Erlebnisse oder dominante Gesprächsdynamiken vermeiden möchten",
+      "persönlichen Verdacht und spielerischen Verrat schwer von realer sozialer Bewertung trennen",
+      "in jeder Partie eine Rolle mit gleich viel Information und Einfluss erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Gesprächskultur und Engagement",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Zurückhaltende, desinteressierte oder sehr unterschiedlich erfahrene Gruppen können die Deduktion verflachen oder einzelne Personen sozial überfordern."
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Wortstarke Personen können die öffentliche Deutung kontrollieren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wenn die Gruppe Lautstärke mit Glaubwürdigkeit verwechselt, erhalten leisere Spieler weniger Einfluss und Diskussionen können einseitig werden."
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Lügen, Anschuldigungen und öffentliche Rechtfertigung sind unvermeidlich",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Täuschung unangenehm findet oder spielerischen Verdacht persönlich nimmt, kann die zentrale Dynamik als belastend erleben."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt trotz öffentlicher Daten grundsätzlich mehrdeutig",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gute Argumente führen nicht immer zu Gewissheit, weil loyales Fehlverhalten und bewusst unauffälliges böses Spiel dieselben Spuren erzeugen können."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Rollenauswahl und Erfahrungsgefälle beeinflussen die Balance",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die vielen Module sind nicht beliebig austauschbar; ungeeignete Kombinationen oder sehr ungleich verteilte Erfahrung können eine Seite begünstigen."
+    },
+    {
+      "type": "other",
+      "aspect": "Einzelne Rollen besitzen unterschiedlich viel Information und Einfluss",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer eine einfache loyale Rolle erhält, kann sich gegenüber zentralen Informationsrollen weniger besonders oder strategisch eingeschränkt fühlen."
+    }
+  ]
+}

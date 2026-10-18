@@ -1,0 +1,125 @@
+{
+  "id": 223770,
+  "name": "Startups",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2017,
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.58,
+  "rating": 7.18,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag hohe indirekte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag verdeckte Informationen",
+    "mag Mehrheitenwettbewerb",
+    "mag psychologisches Lesen",
+    "mag kurze Züge und geringe Downtime",
+    "mag Risiko- und Wahrscheinlichkeitsabwägung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen merklichen Kartenzufall",
+    "möchte vollständig offene Informationen",
+    "mag keine strafenden Schlussabrechnungen",
+    "sucht langfristigen Engine-Aufbau",
+    "sucht starke thematische Immersion",
+    "möchte möglichst wenig direkte Konkurrenz um begrenzte Karten"
+  ],
+  "comparison_keywords": [
+    "majority_competition",
+    "hidden_information",
+    "hand_management",
+    "card_drafting",
+    "psychological_reading",
+    "indirect_conflict",
+    "tactical",
+    "opportunistic",
+    "market_incentives",
+    "low_downtime",
+    "set_collection",
+    "risk_management"
+  ],
+  "short_profile": {
+    "elevator_description": "Man sammelt Anteile an sechs Unternehmen, indem man Karten aus der Hand ausspielt, Karten nachzieht und gelegentlich offen ausliegende Karten samt darauf angesammelter Münzen übernimmt. Wer am Ende die Mehrheit an einem Unternehmen hält, erhält Zahlungen von allen anderen Anteilseignern dieses Unternehmens. Der Reiz liegt im Lesen gegnerischer Interessen, im gezielten Zurückhalten von Informationen und in der Frage, wann eine wertvolle Karte den Preis ihrer Aufnahme rechtfertigt.",
+    "core_hook": "Offen ausliegende Anteile werden durch übersprungene Münzen immer attraktiver, während jede eigene Mehrheit zugleich verrät, welche Unternehmen man künftig nicht mehr aus dieser Auslage nehmen darf.",
+    "player_mindset": "Welche Unternehmen verfolgen die anderen wirklich, welche Mehrheiten kann ich noch drehen, und wann lohnt es sich, meine Absichten durch das Ausspielen einer Karte offenzulegen?"
+  },
+  "compact_summary": "Startups ist ein taktisches Kartenspiel über Unternehmensanteile und Mehrheiten. Man spielt pro Zug einen Anteil offen aus und zieht anschließend entweder verdeckt oder aus einer offenen Auslage, deren übersprungene Karten Münzen ansammeln. Sichtbare Mehrheiten verleihen Anti-Monopoly-Marker, sperren aber zugleich den Zugriff auf entsprechende Auslagenkarten. Da Handkarten erst am Ende zählen, bleibt die tatsächliche Mehrheitenlage unsicher. Der Kernreiz liegt im Lesen gegnerischer Interessen, im Timing eigener Offenlegungen und im Abwägen zwischen wertvollen Münzen, passenden Anteilen und riskanten Minderheitspositionen. Die Interaktion ist hoch, aber indirekt; Kommunikation ist optional. Zufällige Nachzüge beeinflussen die Partie merklich, während Beobachtung und Wahrscheinlichkeitsdenken Kontrolle zurückgeben. Passend ist es für Spieler, die kurze Züge, psychologische Information und scharfe Schlussabrechnungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus wenigen sichtbaren Hinweisen auf verdeckte Absichten schließen",
+      "knappe Mehrheiten und indirekte Konkurrenz mögen",
+      "taktische Anpassung wichtiger finden als einen unveränderten Langzeitplan",
+      "mit Wahrscheinlichkeiten und begrenzter Information arbeiten möchten",
+      "kurze Züge mit hoher Beobachtungsrelevanz schätzen",
+      "Freude an riskanten Schlussabrechnungen und überraschenden Mehrheitswechseln haben"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständige Planbarkeit und offene Informationen bevorzugen",
+      "ungünstige Kartenzüge als besonders unfair empfinden",
+      "verlorene Mehrheiten mit direkten finanziellen Strafen frustrierend finden",
+      "ein stark erzählerisches oder immersives Wirtschaftsthema erwarten",
+      "lieber langfristige Engines aufbauen als gegnerische Positionen lesen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von verdeckten Kartenzügen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer keine passende offene Karte nehmen kann oder will, zieht blind; mehrere ungünstige Anteile können die strategischen Möglichkeiten einschränken und bei der Wertung teuer werden."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrheiten bleiben bis zur Schlussabrechnung unsicher",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sichtbar gute Positionen können durch gegnerische Handkarten überraschend kippen, was Spieler mit starkem Bedürfnis nach vollständiger Berechenbarkeit frustrieren kann."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Verlorene Minderheitsbeteiligungen verursachen Zahlungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine falsch eingeschätzte Mehrheit kostet nicht nur eine Gewinnchance; mehrere eigene Anteile können die Niederlage finanziell verstärken."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Umsetzung des Wirtschaftsthemas",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer ein ausgeprägtes Gefühl von Unternehmensführung oder Marktgeschehen erwartet, findet vor allem ein abstraktes Karten- und Mehrheitengeflecht."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche Kartenhäufigkeiten der Unternehmen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Unternehmen besitzen verschieden große Kartensätze; wer diese Verteilung nicht berücksichtigt, kann Mehrheiten und Wahrscheinlichkeiten deutlich schlechter einschätzen."
+    }
+  ]
+}

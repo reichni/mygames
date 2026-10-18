@@ -1,0 +1,338 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Kreuzweise",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kooperativen Wortassoziationsspiel liegt ein Raster aus Begriffen aus, und jede Person kennt heimlich eine Koordinate aus Zeile und Spalte. Dafür nennt sie einen einzigen Hinweis, der beide zugehörigen Begriffe verbindet; die Gruppe muss daraus die richtige Rasterposition ableiten. Der Reiz liegt in knappen, überraschenden Verbindungen und darin, die Denkweise der Mitspielenden schnell zu erfassen.",
+    "core_hook": "Ein einzelner Hinweis muss genau die Schnittstelle zweier Begriffe treffen, ohne die Gruppe versehentlich zu einer anderen Koordinate zu führen.",
+    "player_mindset": "Welche gemeinsame Assoziation verbindet meine beiden Begriffe eindeutig genug, und welche Rasterposition wird die Gruppe bei meinem Hinweis vermutlich wählen?",
+    "one_paragraph_summary": "Kreuzweise ist ein kooperatives Assoziationsspiel mit simultaner Hinweisfindung und gemeinsamer Deutung. Die Herausforderung besteht weniger in umfangreicher Deduktion als in semantischer Präzision: Ein Hinweis soll zwei Begriffe zugleich abdecken und sich von allen konkurrierenden Kombinationen im Raster abheben. Dadurch entstehen kurze Phasen konzentrierten Nachdenkens, gefolgt von lebhaften Diskussionen, Aha-Momenten und gelegentlichen komischen Fehlinterpretationen. Zufall bestimmt die Begriffskombinationen, doch die Qualität der Hinweise und das gegenseitige Verständnis entscheiden wesentlich über den Erfolg."
+  },
+  "core_experience": {
+    "what_you_do": "Alle betrachten dasselbe Raster aus Zeilen- und Spaltenbegriffen. Wer eine geheime Koordinate erhält, sucht einen einzelnen Hinweis, der die beiden Begriffe an dieser Kreuzung verbindet. Anschließend diskutiert die Gruppe, welche Kombination gemeint sein könnte, ordnet den Hinweis einer Position zu und versucht gemeinsam, möglichst viele Koordinaten korrekt zu identifizieren.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Prägnante Wortverbindungen finden",
+        "explanation": "Aus zwei oft nur lose verwandten Begriffen muss eine verständliche gemeinsame Assoziation entstehen."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Deuten",
+        "explanation": "Die Gruppe wägt mögliche Bedeutungen ab und versucht, sich auf die wahrscheinlichste Rasterposition zu einigen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Denkweisen einschätzen",
+        "explanation": "Gute Lösungen hängen davon ab, welche Assoziationen die konkrete Gruppe teilt und wie einzelne Personen Hinweise typischerweise formulieren."
+      },
+      {
+        "type": "information_management",
+        "label": "Eindeutigkeit im Raster prüfen",
+        "explanation": "Ein Hinweis muss nicht nur zu den Zielbegriffen passen, sondern darf möglichst keine überzeugendere falsche Kreuzung nahelegen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Koordinatenraster macht jede Wortassoziation zu einer räumlich klar begrenzten Zuordnungsaufgabe.",
+      "Alle Hinweisgebenden können gleichzeitig nachdenken, wodurch kreative Wortsuche und gemeinsames Raten in raschem Wechsel stehen.",
+      "Ein guter Hinweis verbindet zwei Begriffe nicht bloß irgendwie, sondern grenzt ihre Kreuzung gegen zahlreiche konkurrierende Paare ab.",
+      "Die Kooperation beruht auf gemeinsamem Sprach- und Erfahrungswissen, ohne dass eine komplexe Informationslogik verwaltet werden muss.",
+      "Fehlversuche offenbaren unmittelbar unterschiedliche Assoziationswege und erzeugen dadurch Gesprächsstoff und häufig Humor."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 0,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Hinweise erhalten ihren Sinn erst durch die Assoziationen der Gruppe. Gemeinsames Interpretieren, Abwägen und Einigen prägt die Partie deutlich, obwohl keinerlei gegnerische Interaktion besteht.",
+    "tension": "Zeitdruck und die Gefahr, einen plausiblen Hinweis falsch zuzuordnen, erzeugen moderaten Druck. Die Spannung bleibt meist leicht und punktuell statt dramatisch.",
+    "confrontation": "Alle verfolgen dasselbe Ziel; unterschiedliche Deutungen führen zu Diskussionen, aber nicht zu spielmechanischer Gegnerschaft.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Man reagiert auf die aktuelle Begriffskombination, prüft mögliche Fehlzuordnungen und passt die eigene Hinweisidee an das sichtbare Raster an.",
+    "uncertainty_and_luck": "Zufällig kombinierte Begriffe können sehr naheliegende oder ausgesprochen sperrige Aufgaben erzeugen. Das Ergebnis hängt dennoch stark von der gewählten Formulierung und dem gemeinsamen Assoziationsraum ab.",
+    "communication": "Verbaler Austausch ist zentral, vor allem beim Interpretieren und Diskutieren der Hinweise. Während der Hinweisfindung gelten dagegen klare Grenzen, damit keine zusätzlichen Informationen verraten werden.",
+    "downtime_and_parallel_play": "Mehrere Personen können gleichzeitig Hinweise entwickeln, und beim Raten sind alle beteiligt. Wartezeit entsteht vor allem, wenn jemand lange nach einer brauchbaren Verbindung sucht oder eine Diskussion festhängt.",
+    "humor": "Komik entsteht aus unerwarteten Wortverbindungen, weit hergeholten Erklärungen und dem Kontrast zwischen beabsichtigter und tatsächlich verstandener Bedeutung.",
+    "emotional_intensity": "Treffer erzeugen schnelle Aha-Momente und Zufriedenheit, Fehlzuordnungen eher leichtes Bedauern oder Gelächter. Die emotionale Fallhöhe bleibt überschaubar.",
+    "theme": "Es gibt keine ausgeprägte fiktionale Rolle oder thematische Simulation; das Raster dient als funktionaler Rahmen für Wortassoziationen.",
+    "player_agency": "Die Auswahl und Präzision des Hinweises sowie die gemeinsame Interpretation bestimmen den Erfolg deutlich. Schwierige oder kulturell unpassende Begriffspaare können den Handlungsspielraum jedoch einschränken.",
+    "mistakes_and_recovery": "Ein missverständlicher Hinweis kostet eine Wertungsmöglichkeit, ruiniert aber normalerweise nicht die gesamte Partie. Da die Aufgaben weitgehend einzeln bewertet werden, kann die Gruppe anschließend wieder erfolgreich sein."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist kooperativ und sprachlich. Hinweisgebende versuchen, genau genug zu kommunizieren, während die übrige Gruppe Bedeutungen vergleicht und eine gemeinsame Zuordnung trifft. Entscheidend ist nicht das Durchsetzen gegen andere, sondern das Herstellen eines geteilten Verständnisses.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "information_management",
+      "psychological_reading",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Die zentrale Entscheidung ist die Wahl eines einzelnen, möglichst eindeutigen Hinweises. Dafür prüft man semantische Gemeinsamkeiten, mögliche Alternativdeutungen im Raster und das wahrscheinliche Vorwissen der Gruppe. Beim Raten werden mehrere plausible Koordinaten gegeneinander abgewogen.",
+    "interesting_dilemmas": "Ein naheliegender Hinweis ist leicht verständlich, kann aber zu vielen Rasterpositionen passen; ein spezifischer Hinweis grenzt besser ein, könnte jedoch nur für die hinweisgebende Person logisch wirken. Beim Raten muss die Gruppe entscheiden, ob sie einer starken ersten Assoziation folgt oder eine weniger offensichtliche Verbindung bevorzugt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein zu allgemeiner oder kulturell voraussetzungsreicher Hinweis kann eine Koordinate dauerhaft kosten. Der Schaden bleibt meist lokal, doch unter Zeitdruck können Fehlinterpretationen weitere wertvolle Zeit binden.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "variable_setup"
+    ],
+    "description": "Die ausliegenden Begriffe und geheimen Koordinaten wechseln, und die beabsichtigte Assoziation bleibt bis zur Auflösung verborgen. Die größte Unsicherheit ist menschlich-semantisch: Derselbe Hinweis kann für verschiedene Personen völlig unterschiedliche Verbindungen nahelegen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abstrakte Wortassoziationen in einem Koordinatenraster",
+    "integration_level": "decorative",
+    "description": "Das Spiel besitzt kaum ein erzählerisches Thema. Das Kreuzungsraster ist keine Simulation, sondern eine klare visuelle Struktur, die zwei Begriffe zu einer Hinweisaufgabe verbindet.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "focused",
+      "collaborative",
+      "conversational",
+      "playful"
+    ],
+    "what_happens_between_turns": "Während andere Hinweise formulieren, sucht man häufig selbst simultan nach einer Verbindung. Bei der Auflösung hören alle zu, prüfen das Raster, äußern Assoziationen und diskutieren die wahrscheinlichste Koordinate.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "restricted_communication",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "cleverness",
+      "curiosity",
+      "satisfaction",
+      "anticipation"
+    ],
+    "secondary": [
+      "laughter",
+      "surprise",
+      "frustration",
+      "camaraderie",
+      "delight"
+    ],
+    "description": "Gelungene Hinweise erzeugen das Gefühl, eine elegante Verbindung gefunden oder die Denkweise einer anderen Person genau getroffen zu haben. Missverständnisse führen je nach Gruppe zu leichter Frustration, häufiger aber zu Überraschung und Gelächter über die auseinanderliegenden Gedankengänge."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Das System liefert ungewöhnliche Begriffspaare, doch der eigentliche Humor entsteht aus den kreativen Hinweisen und den falschen, rückblickend nachvollziehbaren Interpretationen der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen vorgesehenen Konflikt zwischen den Spielenden. Meinungsverschiedenheiten betreffen lediglich die gemeinsame Interpretation eines Hinweises.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zügig zwischen simultaner Hinweisfindung und kurzen gemeinsamen Zuordnungsdiskussionen. Der Zeitdruck hält den Ablauf in Bewegung, kann aber bei besonders schwierigen Begriffspaaren zu kurzen Denkpausen führen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da Hinweisfindung parallel erfolgt und alle beim Raten mitdenken, gibt es wenig passive Wartezeit. Einzelne Personen können den Rhythmus bremsen, wenn sie sich an einer schwierigen Kombination festbeißen oder die Gruppe lange über mehrere plausible Felder diskutiert.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundidee ist unmittelbar verständlich; besser zu werden bedeutet vor allem, Hinweise auf Eindeutigkeit zu prüfen, den Wortschatz der Gruppe einzuschätzen und weder zu breit noch zu privat zu assoziieren.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Hinweise etablieren den gemeinsamen Assoziationsstil und zeigen, wie wörtlich oder frei die Gruppe denkt.",
+    "midgame": "Mit wachsendem Verständnis für die Denkweisen der anderen werden Zuordnungen oft flüssiger, während schwierige Begriffspaare weiterhin überraschende Umwege erzwingen.",
+    "endgame": "Der Zeitdruck und die verbleibenden ungelösten Koordinaten können zu hektischeren Entscheidungen führen; die abschließende Auswertung wirkt eher wie eine Bilanz vieler kleiner Erfolge und Fehlschläge als wie ein großer Höhepunkt.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Wechselnde Begriffe und Koordinaten erzeugen zahlreiche neue Assoziationsaufgaben, obwohl der grundlegende Ablauf konstant bleibt. Besonders stark verändert sich das Erlebnis mit dem Wortschatz, kulturellen Hintergrund, Insiderwissen und Kommunikationsstil der Gruppe."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von gemeinsamem Sprach- und Erfahrungswissen",
+      "why_it_may_bother_some_players": "Stark unterschiedliche Wortschätze, kulturelle Bezüge oder Assoziationsstile können Hinweise unverständlich machen, obwohl sie für die gebende Person eindeutig wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Einfluss besonders durchsetzungsstarker Ratender",
+      "why_it_may_bother_some_players": "Wenn eine Person Diskussionen schnell auf ihre erste Deutung festlegt, kommen leisere Alternativen möglicherweise nicht ausreichend zur Geltung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Kernablauf",
+      "why_it_may_bother_some_players": "Wer mechanische Entwicklung oder wechselnde Spielphasen erwartet, kann die wiederholte Folge aus Hinweisbildung und Zuordnung als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Ungleich schwierige Begriffskombinationen",
+      "why_it_may_bother_some_players": "Manche Kreuzungen bieten sofort eine klare Verbindung, andere verlangen sehr entfernte Assoziationen; dadurch fühlen sich einzelne Aufgaben unterschiedlich fair oder befriedigend an.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Sichtbare Bewertung kreativer Hinweise",
+      "why_it_may_bother_some_players": "Zurückhaltende Personen können sich unter Druck gesetzt fühlen, spontan einen cleveren Hinweis zu liefern, dessen Missverständlichkeit anschließend offen diskutiert wird.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kreative Verbindungen zwischen scheinbar unverbundenen Begriffen finden",
+      "kooperative Wortspiele mit lebhafter gemeinsamer Interpretation mögen",
+      "Freude daran haben, die Assoziationsmuster ihrer Mitspielenden kennenzulernen",
+      "kurze, wiederholte Aha-Momente einer langfristigen Strategie vorziehen",
+      "simultanes Nachdenken und geringe passive Wartezeit schätzen",
+      "Missverständnisse eher als unterhaltsamen Teil des Spiels denn als persönliches Scheitern betrachten"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige strategische Entwicklung oder komplexe Kombinationsketten suchen",
+      "Wortassoziationen und sprachliche Kreativität unangenehm finden",
+      "möglichst unabhängig vom Kommunikationsstil der Gruppe spielen möchten",
+      "ungleiche Aufgabenschwierigkeit als unfair empfinden",
+      "unter Zeitdruck ungern spontan Hinweise formulieren",
+      "eine starke thematische Rolle oder entstehende Geschichte erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "social",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "reactive",
+      "playful",
+      "high_agency",
+      "abstract",
+      "table_talk_heavy"
+    ],
+    "similar_experience_tags": [
+      "cooperative_word_association",
+      "shared_meaning_puzzle",
+      "creative_clue_giving",
+      "conversational_party_game",
+      "real_time_cooperative_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives Wortassoziationsspiel",
+    "secondary_experience_families": [
+      "Kommunikationsspiel",
+      "Kreatives Deduktionsspiel",
+      "Echtzeitnahes Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Kreuzweise ist ein kooperatives Wortassoziationsspiel, in dem ein Raster aus Zeilen- und Spaltenbegriffen die möglichen Zielkoordinaten bildet. Für eine geheime Kreuzung nennt man einen einzelnen Hinweis, der beide zugehörigen Begriffe verbinden soll; die Gruppe diskutiert anschließend, welches Feld gemeint ist. Der Kernreiz liegt in kreativer semantischer Verdichtung und darin, einen Hinweis gegen plausible Fehlzuordnungen im gesamten Raster abzusichern. Die Interaktion ist hoch, aber vollständig kooperativ, mit viel gemeinsamer Interpretation und wenig passiver Wartezeit durch simultane Hinweisfindung. Zufällige Begriffspaare sorgen für wechselnde Schwierigkeit, während Erfolg vor allem von Sprachgefühl und gemeinsamem Erfahrungshorizont abhängt. Das Spiel passt besonders zu Gruppen, die schnelle Aha-Momente, Wortwitz und kommunikative Zusammenarbeit mögen, weniger zu Personen, die langfristige Strategie oder gruppenunabhängige Planbarkeit suchen.",
+    "preference_match_signals": [
+      "mag kooperative Wortspiele",
+      "mag kreative Assoziationen",
+      "mag gemeinsame Interpretation",
+      "mag simultanes Nachdenken",
+      "mag geringe Downtime",
+      "mag schnelle Aha-Momente",
+      "mag gruppenabhängige Kommunikation"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Wortassoziationsspiele",
+      "sucht langfristige Strategie",
+      "möchte wenig verbale Kommunikation",
+      "mag keine zeitlich gedrängten Entscheidungen",
+      "möchte gruppenunabhängige Herausforderungen",
+      "erwartet starke thematische Immersion"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "word_association",
+      "creative_clues",
+      "grid_deduction",
+      "shared_interpretation",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "communication",
+      "semantic_puzzle",
+      "real_time_pressure"
+    ],
+    "embedding_text": "Kreuzweise ist ein kooperatives Wortassoziationsspiel, bei dem Zeilen- und Spaltenbegriffe ein Raster möglicher Koordinaten bilden. Wer eine geheime Koordinate erhält, formuliert einen einzelnen Hinweis, der beide Begriffe an dieser Kreuzung zugleich verbindet. Die Gruppe interpretiert den Hinweis, vergleicht plausible Felder und einigt sich auf eine Zuordnung. Die wichtigste Entscheidung besteht darin, eine Assoziation zu finden, die verständlich, knapp und im Kontext des gesamten Rasters möglichst eindeutig ist. Ein naheliegender Hinweis kann zu allgemein sein, während eine originelle Verbindung am gemeinsamen Erfahrungshorizont vorbeigehen kann. Das Spiel ist stark interaktiv, kommunikativ und vollständig kooperativ; Konflikt entsteht höchstens als Meinungsverschiedenheit über Bedeutungen. Simultane Hinweisfindung hält die Downtime niedrig, und Zeitdruck erzeugt moderates Tempo und Spannung. Zufällige Begriffskombinationen schaffen hohe Abwechslung und unterschiedlich schwierige Aufgaben, bestimmen das Ergebnis aber weniger als Sprachgefühl, Kreativität und gegenseitiges Verständnis. Typische Emotionen sind Neugier, cleveres Vergnügen, Zufriedenheit über präzise Treffer sowie Gelächter über unerwartete Fehlinterpretationen. Das abstrakte Thema trägt kaum zur Immersion bei. Reibung entsteht durch gruppenabhängige Assoziationen, ungleich schwere Begriffspaare, mögliche Dominanz einzelner Ratender und einen bewusst wiederholenden Kernablauf. Besonders passend ist es für Gruppen, die kooperative Wortspiele, schnelle Aha-Momente, gemeinsames Deuten und geringe Wartezeit mögen; weniger passend für langfristige Strategen oder Personen, die spontane sprachliche Kreativität unter Druck vermeiden."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke des Zeitdrucks und damit die Spannung kann je nach verwendeter Regelvariante oder Gruppenumgang mit dem Timer variieren.",
+      "Humor und soziale Dynamik hängen besonders stark vom gemeinsamen Sprach- und Erfahrungshintergrund der Gruppe ab."
+    ]
+  }
+}

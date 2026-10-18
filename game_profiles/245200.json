@@ -1,0 +1,347 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Heckmeck Deluxe",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man würfelt wiederholt, legt jeweils alle Würfel einer gewählten Zahl oder Wurmsymbole beiseite und entscheidet ständig, ob man aufhört oder einen Fehlwurf riskiert. Erfolgreiche Ergebnisse bringen offen ausliegende oder von Mitspielern gestohlene Bratwurmportionen; die Deluxe-Zusätze erweitern dieses Grundgerüst um Sonderfiguren und zusätzliche Effekte. Das Erlebnis ist schnell, schadenfroh und von gut sichtbaren Wahrscheinlichkeitswetten geprägt.",
+    "core_hook": "Jeder weitere Wurf kann eine wertvolle Portion oder einen Diebstahl ermöglichen, aber ein einziges unbrauchbares Ergebnis lässt den gesamten Zug scheitern.",
+    "player_mindset": "Welche Würfelgruppe sichere ich jetzt, wie wahrscheinlich ist ein brauchbarer Folgewurf, und lohnt sich das Risiko für eine bestimmte Portion oder einen Diebstahl?",
+    "one_paragraph_summary": "Heckmeck Deluxe ist ein zugbasiertes Push-your-Luck-Spiel, in dem man Würfelgruppen sammelt, ohne denselben Wert zweimal wählen zu dürfen. Dadurch schrumpft mit jeder Entscheidung die Zahl der brauchbaren Ergebnisse, während der Wunsch nach einer höheren Portion oder einem gezielten Diebstahl wächst. Die Deluxe-Elemente geben bestimmten Portionen zusätzliche Funktionen und schaffen mehr taktische Anreize als das schlichte Grundspiel, ohne dessen glücksbetonten Kern zu verdrängen. Fremde Züge sind leicht zu verfolgen und können durch spektakuläres Scheitern oder das Wegnehmen einer Portion unterhaltsam sein, dennoch bleibt die aktive Entscheidung überwiegend beim würfelnden Spieler."
+  },
+  "core_experience": {
+    "what_you_do": "Im eigenen Zug würfelt man alle verfügbaren Würfel, wählt genau einen noch nicht verwendeten Symbolwert und legt sämtliche Würfel dieses Werts beiseite. Danach hört man auf oder würfelt mit dem Rest weiter. Nur ein gültiges Ergebnis mit mindestens einem Wurm erlaubt es, eine passende Portion aus der Auslage oder die offen liegende oberste Portion eines Mitspielers zu nehmen; ein Fehlwurf kann zudem bereits gesicherte Beute kosten. Die Deluxe-Sonderfiguren verändern einzelne Belohnungen, Risiken und Zugriffsmöglichkeiten.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Immer enger werdende Risikowette",
+        "explanation": "Jede gesicherte Würfelgruppe erhöht zwar die Summe, sperrt aber zugleich einen weiteren Wert für spätere Würfe. Das macht die Entscheidung zum Aufhören zunehmend dringlich."
+      },
+      {
+        "type": "probability_management",
+        "label": "Überschaubare Wahrscheinlichkeitsabwägung",
+        "explanation": "Man kann anhand der verbleibenden Würfel und noch erlaubten Symbole grob einschätzen, wie gefährlich der nächste Wurf ist, ohne das Ergebnis kontrollieren zu können."
+      },
+      {
+        "type": "interaction",
+        "label": "Offene Beute und gezielte Diebstähle",
+        "explanation": "Die oberste Portion jedes Mitspielers ist angreifbar. Dadurch werden bestimmte Zielwerte plötzlich besonders attraktiv und erfolgreiche Diebstähle emotional aufgeladen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Taktische Deluxe-Effekte",
+        "explanation": "Die Sonderfiguren schaffen situative Vorteile und zusätzliche Ziele, sodass nicht immer nur die höchste unmittelbar erreichbare Portion zählt."
+      }
+    ],
+    "distinctive_traits": [
+      "Gewählte Würfelwerte sind für den restlichen Zug gesperrt, wodurch die Erfolgschance sichtbar mit jedem Wurf sinkt.",
+      "Würmer sind zugleich notwendiges Gültigkeitssymbol und hoher Zahlenwert, was ihre Auswahl zu einer zentralen Timingfrage macht.",
+      "Exakte Ergebnisse können die offen liegende oberste Portion eines Mitspielers stehlen und verwandeln eine Solowette in direkte Konkurrenz.",
+      "Fehlwürfe bestrafen nicht nur den aktuellen Zug, sondern können bereits gewonnene Portionen kosten und die gemeinsame Auslage verschlechtern.",
+      "Die Deluxe-Sonderfiguren ergänzen das zugängliche Würfelspiel um wechselnde taktische Privilegien, ohne es in ein planbares Strategiespiel zu verwandeln."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 8,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Auslage, das Verschwinden hoher Portionen und vor allem das Stehlen offen liegender Portionen beeinflussen die Zielwerte. Die eigentliche Würfelentscheidung trifft man jedoch allein, weshalb die Interaktion deutlich, aber nicht dauerhaft wechselseitig ist.",
+    "tension": "Mit jedem gesicherten Wert werden weitere Würfelergebnisse unbrauchbar. Die Spannung entsteht unmittelbar aus der Frage, ob man einen akzeptablen Ertrag nimmt oder für eine bessere Portion beziehungsweise einen Diebstahl weiterwürfelt.",
+    "confrontation": "Portionen können gezielt gestohlen werden, und ein erfolgreicher Zugriff trifft den Besitzer direkt. Es gibt jedoch keine Verhandlung, keine freie Angriffswahl und nur begrenzte Möglichkeiten, einen bestimmten Gegner dauerhaft zu verfolgen.",
+    "planning_vs_reacting": "Langfristige Planung bleibt begrenzt, weil Würfelergebnisse und verfügbare Portionen schnell wechseln. Wichtig sind kurzfristige Entscheidungen über Würfelgruppen, Zielwerte, Sonderfiguren und den richtigen Moment zum Stoppen.",
+    "uncertainty_and_luck": "Würfel bestimmen stark, welche Optionen überhaupt entstehen und ob ein riskanter Zug gelingt. Die Wahl der gesicherten Werte und das freiwillige Aufhören erlauben Risikosteuerung, verhindern aber weder Pechserien noch starke Glücksmomente.",
+    "communication": "Regelrelevante Kommunikation ist kaum nötig. Kommentare, Anfeuern und Schadenfreude begleiten die Würfe häufig, sind aber sozialer Zusatz statt mechanische Voraussetzung.",
+    "downtime_and_parallel_play": "Es wird nacheinander gewürfelt, und fremde Züge lassen sich kaum parallel abwickeln. Da jeder Wurf schnell verständlich ist und eigene Portionen bedroht sein können, bleibt das Zuschauen meist involvierender als bei einem rein solitären Würfelzug.",
+    "humor": "Komik entsteht vor allem durch überzogene Risikobereitschaft, spektakuläre Fehlwürfe, unerwartete Diebstähle und die Reaktionen der Gruppe. Das System liefert Anlässe, die Stärke des Humors hängt aber vom Tisch ab.",
+    "emotional_intensity": "Die kurzen Risikobögen erzeugen Hoffnung, Gier, Erleichterung und Frust in rascher Folge. Verluste und Diebstähle können stechen, bleiben durch das leichte, glücksbetonte Format meist vorübergehend.",
+    "theme": "Das Bratwurmthema erklärt Begriffe und sorgt für einen verspielten Ton, bildet aber keine glaubhafte Handlung ab. Die Mechanismen funktionieren überwiegend als abstraktes Würfel- und Beutesystem.",
+    "player_agency": "Spieler entscheiden sinnvoll über Auswahl, Ziel und Risikogrenze, doch die Würfel haben erheblichen Einfluss auf Erfolg und Misserfolg. Gute Entscheidungen verbessern Chancen, garantieren aber wenig.",
+    "mistakes_and_recovery": "Zu gieriges Weiterwürfeln oder eine schlechte frühe Auswahl kann sofort eine Portion kosten. Da wertvolle Diebstähle und wechselnde Sondervorteile Rückstände verkürzen können, bleibt eine Aufholchance bestehen, ist aber stark vom Würfelglück abhängig."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "stealing",
+      "racing",
+      "indirect_competition",
+      "take_that"
+    ],
+    "description": "Alle konkurrieren um dieselbe Reihe von Portionen, deren Verfügbarkeit sich nach jedem Erfolg oder Fehlwurf verändert. Besonders relevant sind exakt passende Ergebnisse, mit denen die oberste Portion eines Mitspielers gestohlen wird. Die Sonderfiguren verstärken die Konkurrenz um bestimmte Portionen und Vorteile, während direkte Reaktionen außerhalb des eigenen Zuges fehlen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "timing",
+      "opportunism",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind lokal und gut lesbar: Welchen Wert sichert man, welche Symbole bleiben dadurch noch nutzbar, welche Portion ist erreichbar und wie viel Risiko rechtfertigt ihr Wert oder Sondernutzen? Die Deluxe-Effekte erweitern diese Abwägung, ohne einen tiefen langfristigen Aufbau zu erzeugen.",
+    "interesting_dilemmas": "Ein hoher Würfelwert bringt sofort Punkte, kann aber einen häufigen Wert für spätere Würfe sperren; Würmer sind wertvoll und zwingend nötig, doch ihr frühes Sichern kann andere Optionen unattraktiver machen. Oft muss man zwischen einem sicheren kleinen Gewinn und einem riskanten Versuch auf eine wertvolle Portion oder einen Diebstahl wählen.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Unnötiges Weiterwürfeln und ungünstig gewählte Würfelgruppen können einen ganzen Zug sowie eine bereits gewonnene Portion kosten. Einzelne Fehler sind spürbar, werden aber von der hohen Varianz überlagert und müssen nicht dauerhaft entscheidend sein.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Die Würfel erzeugen die dominante Unsicherheit. Zusätzlich verändern Mitspieler die gemeinsame Auslage, stehlen Portionen und nehmen Sonderfiguren in Anspruch, sodass ein zuvor attraktives Ziel bis zum eigenen Zug verschwinden kann.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Hühner sammeln und stehlen gegrillte Bratwurmportionen.",
+    "integration_level": "decorative",
+    "description": "Würmer als notwendige Symbole, Portionen als stapelbare Beute und das gegenseitige Wegschnappen passen spielerisch zur frechen Präsentation. Die Entscheidungen bilden jedoch keine tiefergehende thematische Tätigkeit ab; das Thema rahmt ein abstraktes Push-your-Luck-System.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "humorous",
+      "competitive",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, ob der aktive Spieler rechtzeitig stoppt, hofft auf seinen Fehlwurf, prüft die Bedrohung der eigenen obersten Portion und kommentiert riskante Entscheidungen. Eigene verbindliche Aktionen gibt es außerhalb des Zuges nicht.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "greed",
+      "excitement",
+      "frustration"
+    ],
+    "secondary": [
+      "relief",
+      "surprise",
+      "schadenfreude",
+      "triumph",
+      "regret",
+      "laughter"
+    ],
+    "description": "Jeder Zug bildet einen kurzen Spannungsbogen aus wachsender Gier und sinkender Erfolgschance. Ein rechtzeitiger Ausstieg erzeugt Erleichterung, ein gelungener Diebstahl Triumph und Schadenfreude, während ein Fehlwurf nach mehreren guten Würfen deutlich frustrieren kann."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Das Spiel erzeugt komische Momente durch selbstverschuldete Gier, plötzliche Fehlschläge und das freche Wegnehmen einer Portion. Eine lebhafte Gruppe verstärkt diese Momente deutlich; bei stiller, nüchterner Spielweise bleibt vor allem ein leichtes Würfelspiel.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "stealing",
+      "resource_denial",
+      "racing",
+      "take_that"
+    ],
+    "description": "Konflikt entsteht durch Konkurrenz um die gemeinsame Auslage und durch das Stehlen der jeweils offen liegenden obersten Portion. Angriffe sind an exakte Würfelergebnisse gebunden und daher opportunistisch statt frei planbar.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus klaren, wiederkehrenden Risikosequenzen: würfeln, eine Gruppe sichern, stoppen oder erneut würfeln. Die Deluxe-Effekte fügen taktische Ausnahmen hinzu, verändern aber nicht den grundsätzlich zügigen Rhythmus.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da immer nur eine Person würfelt, kann bei langen Glücksserien oder zögerlichem Abwägen Wartezeit entstehen. Die sichtbaren Würfe, mögliche Fehlwürfe und die Bedrohung eigener Portionen halten die übrigen Spieler jedoch häufig aufmerksam.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Der Grundablauf ist schnell erfassbar; Können zeigt sich vor allem in Wahrscheinlichkeitsgefühl, Risikodisziplin und dem Erkennen situativer Zielwerte. Die Sonderfiguren erhöhen die taktische Vielfalt stärker als die strategische Tiefe.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind viele Portionen verfügbar, die Stapel der Spieler noch leer und sichere kleinere Gewinne oft attraktiv. Die Sonderfiguren geben früh zusätzliche Ziele vor.",
+    "midgame": "Mit wachsenden Stapeln werden Diebstähle relevanter, und die Auslage verändert sich durch Erfolge und Fehlwürfe. Zielwerte hängen zunehmend davon ab, was bei den Mitspielern offen liegt.",
+    "endgame": "Wenn die Auslage ausdünnt, steigt der Druck, noch wertvolle Portionen zu sichern oder gegnerische Stapel anzugreifen. Das Ende kann durch einen letzten Erfolg oder Fehlwurf relativ plötzlich eintreten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Die Würfelergebnisse, wechselnden Besitzverhältnisse und Deluxe-Sonderfiguren sorgen für unterschiedliche taktische Situationen. Die grundlegende Entscheidungsschleife bleibt jedoch konstant, sodass die Abwechslung eher aus Varianz und Interaktion als aus grundverschiedenen Strategien entsteht."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss einzelner Würfelserien",
+      "why_it_may_bother_some_players": "Gute Risikowahl kann durch einen Fehlwurf zunichtegemacht werden, während sehr glückliche Serien hohe Portionen oder Diebstähle ermöglichen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Verlust offen liegender Portionen durch Diebstahl",
+      "why_it_may_bother_some_players": "Eine bereits gewonnene Portion kann ohne eigene Reaktionsmöglichkeit an einen Mitspieler gehen, wenn dieser exakt ihren Wert erreicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Würfel- und Stopp-Schleife",
+      "why_it_may_bother_some_players": "Trotz der Deluxe-Effekte wiederholt sich der Kernablauf in jedem Zug und bietet nur begrenzte langfristige Entwicklung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Serielle Einzelzüge",
+      "why_it_may_bother_some_players": "Fremde Züge bieten keine eigenen Aktionen und können sich bei langen Würfelserien oder langsamem Abwägen ziehen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Kontrolle trotz Risikomanagement",
+      "why_it_may_bother_some_players": "Die Wahl des richtigen Risikos verbessert nur Wahrscheinlichkeiten; sie schützt nicht zuverlässig vor Verlusten oder glücklichen Gegenzügen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, klar erkennbare Push-your-Luck-Entscheidungen mögen",
+      "Wahrscheinlichkeiten lieber intuitiv abwägen als langfristige Pläne ausarbeiten",
+      "über spektakuläre Fehlwürfe und schadenfrohe Diebstähle lachen können",
+      "direkte Konkurrenz akzeptieren, ohne ein dauerhaft konfrontatives Spiel zu suchen",
+      "ein zugängliches Würfelspiel mit etwas mehr taktischer Würze als im schlichten Grundsystem mögen",
+      "starke Ergebnisvarianz als Quelle von Spannung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Würfelglück nur mit umfangreichen Kontrollmöglichkeiten akzeptieren",
+      "bereits gewonnene Dinge ungern an Mitspieler verlieren",
+      "einen langfristigen Aufbau oder vielfältige strategische Wege erwarten",
+      "während fremder Züge eigene Reaktionsmöglichkeiten benötigen",
+      "wiederkehrende Push-your-Luck-Abläufe schnell monoton finden",
+      "Frust über selbst gewählte Risiken und plötzliche Fehlwürfe vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "tactical",
+      "opportunistic",
+      "swingy",
+      "reactive",
+      "funny",
+      "competitive",
+      "take_that",
+      "dice_driven",
+      "accessible"
+    ],
+    "similar_experience_tags": [
+      "chaotic_push_your_luck",
+      "interactive_dice_game",
+      "tactical_risk_management",
+      "light_take_that",
+      "shared_supply_race"
+    ],
+    "primary_experience_family": "Push-your-Luck-Würfelspiel",
+    "secondary_experience_families": [
+      "Taktisches Risikomanagement",
+      "Leichtes Take-that-Spiel",
+      "Konkurrenz um gemeinsame Beute"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Heckmeck Deluxe ist ein glücksbetontes Push-your-Luck-Würfelspiel. Im eigenen Zug sichert man jeweils alle Würfel eines noch nicht verwendeten Werts und entscheidet, ob man den aktuellen Ertrag nimmt oder mit weniger Würfeln weitermacht. Ein Fehlwurf kann den gesamten Zug und bereits gewonnene Beute kosten. Exakte Ergebnisse erlauben das Stehlen offen liegender Portionen; Deluxe-Sonderfiguren schaffen zusätzliche taktische Ziele und Privilegien. Die Interaktion ist mittelstark und überwiegend opportunistisch: Man konkurriert um eine gemeinsame Auslage und bedroht gegnerische Stapel, greift aber nicht frei an. Planung bleibt kurzfristig, während Würfelglück, Risikodisziplin und Anpassung dominieren. Das Spiel passt zu Gruppen, die sichtbare Wahrscheinlichkeitswetten, Schadenfreude und schnelle Spannungsbögen mögen, weniger zu Spielern mit hohem Kontrollbedürfnis oder Wunsch nach langfristigem Aufbau.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag Würfelspiele mit Risikomanagement",
+      "mag taktische Anpassung",
+      "mag opportunistische Spielerinteraktion",
+      "mag leichte direkte Konkurrenz",
+      "mag schadenfrohe und überraschende Momente",
+      "akzeptiert starke Ergebnisvarianz"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "mag keinen Verlust bereits gewonnener Beute",
+      "möchte langfristige strategische Planung",
+      "mag kein Take-that",
+      "möchte Aktionen außerhalb des eigenen Zuges",
+      "findet wiederkehrende Würfelabläufe monoton"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "dice",
+      "risk_management",
+      "medium_interaction",
+      "stealing",
+      "shared_supply",
+      "take_that",
+      "tactical",
+      "swingy",
+      "schadenfreude",
+      "short_term_planning",
+      "special_powers"
+    ],
+    "embedding_text": "Heckmeck Deluxe ist ein zugbasiertes Push-your-Luck-Würfelspiel über das Sammeln und Stehlen von Bratwurmportionen. Der aktive Spieler würfelt, wählt alle Würfel eines noch nicht verwendeten Symbolwerts und entscheidet anschließend zwischen Aufhören und erneutem Würfeln. Jede Wahl erhöht die Summe, sperrt aber diesen Wert für den restlichen Zug; dadurch werden brauchbare Folgewürfe immer seltener. Mindestens ein Wurm ist für einen gültigen Abschluss nötig. Ein Fehlwurf kann den gesamten Ertrag des Zuges und bereits gesicherte Beute kosten. Die zentrale Entscheidung ist eine gut sichtbare Wahrscheinlichkeitswette: sicheren kleinen Gewinn nehmen oder für eine höhere Portion, einen Sondervorteil oder einen exakten Diebstahl weiterwürfeln. Die Deluxe-Sonderfiguren erweitern das einfache Grundsystem um situative Privilegien und zusätzliche taktische Ziele, ohne den starken Glückseinfluss zu beseitigen. Interaktion entsteht durch die gemeinsame Auslage, das Wegnehmen begehrter Portionen und das Stehlen der offen liegenden obersten Portion eines Mitspielers. Fremde Züge bieten keine eigenen Aktionen, bleiben durch drohende Diebstähle, Fehlwürfe und Schadenfreude aber oft unterhaltsam. Das Spielgefühl ist leicht, angespannt, opportunistisch und swingy; langfristige Planung spielt kaum eine Rolle. Das Bratwurmthema ist verspielt, aber überwiegend dekorativ. Typische Emotionen sind Gier, Hoffnung, Erleichterung, Triumph, Frust und Lachen. Passend ist es für Spieler, die Würfelvarianz, Risikodisziplin und leichte direkte Konkurrenz mögen; weniger passend für hohes Kontrollbedürfnis, Abneigung gegen Take-that oder den Wunsch nach strategischem Aufbau."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Zusammenstellung und Detailwirkung einzelner Deluxe-Sonderfiguren wurde bewusst nicht auf Komponentenebene beschrieben; bewertet wurde ihre gemeinsame Auswirkung auf das Spielerlebnis.",
+      "Die wahrgenommene Downtime und der Humor hängen deutlich von Zugtempo und Tischkultur ab."
+    ]
+  }
+}

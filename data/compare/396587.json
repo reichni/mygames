@@ -1,0 +1,127 @@
+{
+  "id": 396587,
+  "name": "Colossal Cat in the Box",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 40,
+  "complexity": 2.2,
+  "rating": 7.74,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag taktische Stichspiele",
+    "mag hohe indirekte Interaktion",
+    "mag flexible Handverwaltung",
+    "mag Wahrscheinlichkeitsabwägung",
+    "mag räumliche Zusatzentscheidungen",
+    "mag steigende Spannung",
+    "mag hohe Spielerautonomie"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine folgenreichen frühen Fehler",
+    "mag keine verdeckte Karteninformation",
+    "möchte ein traditionelles Stichspiel",
+    "mag keine abrupt endenden Runden",
+    "möchte wenig Zustandsanalyse",
+    "sucht starke thematische Immersion"
+  ],
+  "comparison_keywords": [
+    "trick_taking",
+    "color_declaration",
+    "prediction",
+    "shared_matrix",
+    "blocking",
+    "hidden_information",
+    "spatial_scoring",
+    "paradox_risk",
+    "tactical",
+    "high_interaction",
+    "hand_management",
+    "probability_management",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "Ein kompetitives Stichspiel, in dem die Farbe einer ausgespielten Karte erst beim Ausspielen festgelegt wird. Dabei beansprucht man den entsprechenden Wert auf einer gemeinsamen Matrix, sagt die eigene Stichzahl voraus und versucht, eine zusammenhängende Markierungsgruppe aufzubauen. Die ungewöhnlich flexible Handhabung der Farben erzeugt ein taktisches, interaktives Spiel voller Wahrscheinlichkeitsabwägungen und drohender Paradoxa.",
+    "core_hook": "Karten besitzen zunächst keine feste Farbe, doch jede erklärte Kartenidentität wird auf einer gemeinsamen Matrix exklusiv belegt und schränkt damit alle späteren Möglichkeiten ein.",
+    "player_mindset": "Welche Farbe kann ich dieser Zahl jetzt glaubwürdig und regelkonform geben, wie sichere ich meine Stichprognose, und welche Identitäten bleiben mir später noch offen, ohne ein Paradox auszulösen?"
+  },
+  "compact_summary": "Colossal Cat in the Box ist ein kompetitives Stichspiel, in dem Zahlenkarten erst beim Ausspielen eine Farbe erhalten. Jede erklärte Kombination aus Farbe und Wert wird auf einer gemeinsamen Matrix exklusiv markiert; dadurch verändern fremde Züge unmittelbar die eigenen späteren Möglichkeiten. Man prognostiziert die Zahl der gewonnenen Stiche, versucht eigene Marker räumlich zu verbinden und muss zugleich verhindern, dass eine Restkarte keine legale Identität mehr besitzt und ein Paradox auslöst. Das Spiel ist hoch interaktiv, analytisch und zunehmend angespannt, aber nur mäßig konfrontativ. Kartenverteilung und verdeckte Hände erzeugen Unsicherheit, während flexible Farbwahl viel Entscheidungskontrolle bietet. Es passt besonders zu Spielern, die anspruchsvolle Stichspiele, taktische Anpassung, Wahrscheinlichkeitsabwägung und gemeinsam veränderte Aktionsräume mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "klassische Stichspiele mögen, aber ungewöhnlich flexible Kartenidentitäten erkunden möchten",
+      "gerne aus öffentlichen Zügen auf verdeckte Hände und verbleibende Optionen schließen",
+      "taktische Anpassung und Wahrscheinlichkeitsabwägung stärker schätzen als starre Langzeitpläne",
+      "Freude an gemeinsamen Spielräumen haben, in denen jeder Zug die Möglichkeiten aller verändert",
+      "mehrere gekoppelte Ziele wie Stichprognose, Handkontrolle und räumliche Wertung gleichzeitig optimieren möchten",
+      "Spannung aus knappen, potenziell folgenreichen Entscheidungen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein leicht intuitives oder weitgehend traditionelles Stichspiel erwarten",
+      "irreversible Fehler und plötzlich ausgelöste Rundenenden frustrierend finden",
+      "während eines Stichspiels möglichst wenig rechnen oder den gemeinsamen Zustand analysieren möchten",
+      "starke thematische Immersion oder fortlaufendes Erzählen suchen",
+      "eine vollständig planbare Partie ohne verdeckte Karteninformation bevorzugen",
+      "räumliche Zusatzwertungen in Stichspielen als unnötige Belastung empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Irreversible Farb- und Matrixentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine früh unbedacht erklärte Farbe kann erst viel später als Ursache einer unspielbaren Restkarte oder verfehlten Prognose sichtbar werden."
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Mehrere gekoppelte Wertungsziele",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Stichprognose, gewonnene Stiche, Markergruppe und Paradoxfolgen sind anfangs schwer gleichzeitig einzuschätzen, sodass gute Züge weniger intuitiv wirken können."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl miteinander verknüpfter Folgen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jede mögliche Farbidentität, Stichfolge und räumliche Wertung vollständig durchrechnen möchte, kann den ansonsten flotten Stichrhythmus bremsen."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Ungleich günstige Kartenverteilungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Bestimmte Zahlenkombinationen lassen sich leichter kontrollieren oder räumlich verwerten als andere, auch wenn flexible Farben den Einfluss des Austeilens deutlich abfedern."
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Rundenende durch Paradox",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine Runde kann enden, bevor alle ihre geplanten Karten ausspielen, wodurch Prognosen und Wertungen plötzlich kippen."
+    }
+  ]
+}

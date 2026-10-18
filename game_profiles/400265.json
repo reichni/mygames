@@ -1,0 +1,312 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Ab ins Beet",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Legespiel baut man mit Karten ein eigenes Beet auf und versucht, passende Pflanzen räumlich günstig anzuordnen. Der Reiz liegt darin, aus begrenzten Platzierungsmöglichkeiten möglichst wertvolle Muster zu formen und dabei auf wechselnde Vorgaben zu reagieren. Das Spielgefühl ist ruhig, zugänglich und überwiegend puzzelartig.",
+    "core_hook": "Ein kleines Kartenraster wird zum räumlichen Optimierungspuzzle, in dem jede neue Pflanze zugleich Chancen schafft und künftige Platzierungen einschränkt.",
+    "player_mindset": "Wo passt diese Karte so in mein Beet, dass sie aktuelle Wertungen erfüllt, mehrere Zusammenhänge vorbereitet und mir später noch genügend Spielraum lässt?",
+    "one_paragraph_summary": "Ab ins Beet ist ein leichtes, räumliches Optimierungsspiel, bei dem die Beteiligten ihre eigenen Auslagen entwickeln und Pflanzen nach Wertungsbedingungen anordnen. Die wichtigsten Entscheidungen betreffen Positionierung, Priorisierung und das Abwägen zwischen sofortigen Punkten und flexiblen Anschlussmöglichkeiten. Konkurrenz entsteht vor allem indirekt über verfügbare Karten oder Ziele; direkte Eingriffe in fremde Beete stehen nicht im Mittelpunkt. Dadurch wirkt eine Partie eher konzentriert als konfrontativ und eignet sich besonders für Menschen, die kurze, überschaubare Legerätsel mit freundlichem Thema mögen."
+  },
+  "core_experience": {
+    "what_you_do": "Man wählt oder erhält Pflanzenkarten, legt sie in die eigene wachsende Auslage und versucht, durch Nachbarschaften, Gruppen oder andere räumliche Wertungsvorgaben ein möglichst ertragreiches Beet zu gestalten. Dabei muss jede Platzierung sowohl den aktuellen Nutzen als auch die verbleibenden Anschlussmöglichkeiten berücksichtigen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliches Beetpuzzle",
+        "explanation": "Der Kern besteht darin, Pflanzen so anzuordnen, dass mehrere Wertungsbeziehungen gleichzeitig entstehen, ohne die eigene Auslage frühzeitig unflexibel zu machen."
+      },
+      {
+        "type": "optimization",
+        "label": "Kompakte Mehrfachwertung",
+        "explanation": "Interessant sind Platzierungen, die nicht nur eine einzelne Bedingung erfüllen, sondern mehrere Ziele oder Nachbarschaften miteinander verbinden."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassen an das verfügbare Material",
+        "explanation": "Da nicht jede gewünschte Pflanze im passenden Moment verfügbar ist, muss man den ursprünglichen Plan regelmäßig an die konkrete Auswahl anpassen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Gartenthema übersetzt abstrakte Nachbarschafts- und Gruppierungsaufgaben in ein leicht lesbares Beet.",
+      "Die eigene Auslage bleibt überschaubar, dennoch verändert jede Platzierung den Wert und die Nutzbarkeit mehrerer späterer Positionen.",
+      "Die Konkurrenz ist vorwiegend indirekt: Andere beeinflussen die eigene Planung eher durch Auswahl und Verfügbarkeit als durch Zerstörung.",
+      "Der Schwerpunkt liegt auf einem zugänglichen räumlichen Puzzle statt auf langfristigem Engine-Aufbau oder direktem Konflikt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 6,
+    "tactical_adaptation": 6,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 4,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Beteiligten arbeiten hauptsächlich an eigenen Beeten. Relevante Berührungspunkte entstehen durch Konkurrenz um verfügbare Karten oder Wertungsmöglichkeiten, nicht durch direkte Angriffe.",
+    "tension": "Spannung entsteht vor allem aus knapper werdendem Platz und der Frage, ob die benötigten Pflanzen rechtzeitig verfügbar werden. Sie bleibt eher leise und puzzelorientiert.",
+    "confrontation": "Fremde Auslagen werden normalerweise nicht unmittelbar beschädigt. Selbst das Wegnehmen einer begehrten Option wirkt eher wie Konkurrenz als wie ein Angriff.",
+    "planning_vs_reacting": "Ein grober räumlicher Plan ist hilfreich, doch die konkrete Kartenauswahl verlangt laufende Anpassung. Erfolgreiches Spiel verbindet vorbereitete Anschlussstellen mit der Bereitschaft, alternative Muster zu nutzen.",
+    "uncertainty_and_luck": "Unsicherheit kommt aus der wechselnden Verfügbarkeit von Karten und aus den Entscheidungen der anderen. Zufall beeinflusst die Optionen, lässt aber gewöhnlich noch sinnvolle Platzierungsentscheidungen zu.",
+    "communication": "Verbale Abstimmung ist für das Spiel nicht erforderlich. Gespräche sind Begleitung, nicht Teil des Entscheidungssystems.",
+    "downtime_and_parallel_play": "Da die eigene Auslage gut vorausgeplant werden kann, bleibt die wahrgenommene Wartezeit gering. Fremde Entscheidungen können die Auswahl verändern, verlangen aber meist keine dauernde Aufmerksamkeit.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Kommentare über unpraktische Beete oder verpasste Pflanzen sind weitgehend gruppenabhängig.",
+    "emotional_intensity": "Typisch sind ruhige Zufriedenheit über elegante Platzierungen und milde Frustration über blockierte Felder oder fehlende Pflanzen; starke emotionale Ausschläge sind selten.",
+    "theme": "Pflanzen und Beetgestaltung machen die räumliche Aufgabe anschaulich, das Geschehen bleibt jedoch im Kern ein abstraktes Anordnungs- und Wertungspuzzle.",
+    "player_agency": "Die Qualität der eigenen Auslage hängt deutlich von Platzierungs- und Priorisierungsentscheidungen ab. Begrenzte Verfügbarkeit schränkt ein, nimmt den Beteiligten aber nicht die Kontrolle über ihr Beet.",
+    "mistakes_and_recovery": "Ungünstige frühe Platzierungen können mehrere spätere Optionen blockieren und sind schwer vollständig zu korrigieren. Da die Wertung mehrere Wege zulässt, bleibt eine taktische Neuorientierung häufig möglich."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "drafting_competition"
+    ],
+    "description": "Die Interaktion konzentriert sich auf die gemeinsame Verfügbarkeit von Pflanzen oder anderen Auswahloptionen. Man kann beobachten, was andere benötigen, und ihnen eine passende Karte vorwegnehmen, doch die eigene Auslage bleibt geschützt. Wer fremde Beete ignoriert, verliert etwas taktische Information, kann das Spiel aber weiterhin sinnvoll spielen.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "optimization",
+      "tactical_adaptation",
+      "prioritization",
+      "timing"
+    ],
+    "description": "Die Entscheidungen drehen sich darum, welche Pflanze man nimmt, wo sie den größten unmittelbaren und zukünftigen Nutzen erzeugt und welche Wertungsrichtung man priorisiert. Die Zahl der Optionen bleibt meist überschaubar, ihre räumlichen Folgewirkungen können jedoch mehrere Züge betreffen.",
+    "interesting_dilemmas": "Häufig muss man zwischen einer sofort punkteträchtigen Platzierung und einer weniger lukrativen Position wählen, die das Beet für spätere Karten offenhält. Ebenso kann eine vielseitig nutzbare Pflanze attraktiver sein als eine Karte, die nur ein einzelnes Ziel stark bedient.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Eine schlecht gewählte Position kann wertvolle Nachbarschaften verhindern oder unbrauchbare Lücken erzeugen. Solche Fehler kosten spürbar Effizienz, führen aber normalerweise nicht allein zum vollständigen Verlust der Partie.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "shared_supply"
+    ],
+    "description": "Nicht alle späteren Pflanzen und Auswahlmöglichkeiten sind sicher vorhersehbar. Zusätzlich können andere Beteiligte begehrte Optionen nehmen, weshalb ein Plan mit mehreren brauchbaren Anschlüssen robuster ist als die Abhängigkeit von einer einzigen Karte.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Anlegen und Bepflanzen eines eigenen Beets",
+    "integration_level": "supported",
+    "description": "Das Wachsen einer räumlichen Pflanzenauslage passt nachvollziehbar zum Gartenthema und erleichtert das Verständnis von Nachbarschaften. Die Wertungslogik bleibt dennoch deutlich als abstraktes Puzzle erkennbar und erzeugt kaum eine erzählerische Gartensimulation.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man prüft mögliche Positionen im eigenen Beet, vergleicht offene Wertungswege und beobachtet gelegentlich, ob eine gewünschte Pflanze von jemand anderem genommen wird. Ein großer Teil dieser Planung kann parallel erfolgen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn eine Platzierung mehrere Bedingungen elegant verbindet oder eine vorbereitete Lücke genau gefüllt werden kann. Misslungene Anordnungen erzeugen eher stilles Bedauern als offenen Ärger."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk"
+    ],
+    "description": "Humor ist kein tragender Bestandteil des Systems und entsteht hauptsächlich durch Kommentare der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "resource_denial",
+      "racing"
+    ],
+    "description": "Konflikt zeigt sich vor allem darin, dass mehrere Personen dieselbe verfügbare Pflanze oder Wertungsoption gebrauchen könnten. Es gibt wenig Anlass für persönliche Angriffe oder Vergeltung.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Folge kurzer Auswahl- und Platzierungsentscheidungen. Mit wachsendem Beet nimmt die Bedeutung jeder Position zu, ohne dass der Ablauf grundsätzlich komplizierter wird.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit ist meist gering, weil man während fremder Züge die eigene Auslage prüfen und mehrere Platzierungen vorbereiten kann. Nur bei gründlichem Durchrechnen ähnlicher Optionen kann sich der Rhythmus verlangsamen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundaufgabe ist schnell verständlich; bessere Ergebnisse verlangen vor allem räumliche Voraussicht, flexible Planung und ein Gespür dafür, welche Wertungswege sich sinnvoll kombinieren lassen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man die räumliche Grundlage und hält möglichst viele Wertungsrichtungen offen. Einzelne Platzierungen wirken noch wenig zwingend, können aber die spätere Struktur vorgeben.",
+    "midgame": "Das Beet entwickelt erkennbare Schwerpunkte, und die Entscheidung zwischen Spezialisierung und flexiblen Anschlüssen wird wichtiger. Konkurrenz um passende Karten ist nun besser einschätzbar.",
+    "endgame": "Freie Positionen und sinnvolle Anschlüsse werden knapp, sodass jede neue Karte stärker darüber entscheidet, welche Muster noch vollendet werden können. Der Abschluss fühlt sich eher wie das Fertigstellen eines Puzzles als wie ein dramatischer Showdown an.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "low",
+    "strategic_variety": "medium",
+    "group_variability": "low",
+    "description": "Wechselnde Kartenfolgen und unterschiedliche räumliche Entwicklungen sorgen für neue Detailprobleme. Das grundlegende Erlebnis bleibt jedoch konstant: Pflanzen auswählen, Muster bilden und die eigene Auslage effizient verdichten."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Starker Fokus auf die eigene Auslage",
+      "why_it_may_bother_some_players": "Wer von einem gemeinsamen Beetthema viel gegenseitige Einflussnahme erwartet, kann die überwiegend getrennten Puzzles als zu solitär empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Abstrakte räumliche Optimierung dominiert das Thema",
+      "why_it_may_bother_some_players": "Die Pflanzenkulisse trägt die Lesbarkeit, doch Entscheidungen fühlen sich häufiger nach Musterwertung als nach tatsächlicher Gartenplanung an.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Platzierungen können spätere Optionen verengen",
+      "why_it_may_bother_some_players": "Wer eine Karte ungeschickt positioniert, kann die entstehende Lücke oder blockierte Nachbarschaft oft nicht vollständig reparieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere ähnlich plausible Platzierungen",
+      "why_it_may_bother_some_players": "Gründliche Optimierer können kleine Punktunterschiede lange durchrechnen und dadurch den ansonsten flüssigen Ablauf bremsen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kompakte räumliche Legerätsel lösen",
+      "Freude daran haben, mehrere Wertungsbedingungen mit einer Platzierung zu verbinden",
+      "ruhige Konkurrenz ohne direkte Angriffe bevorzugen",
+      "einen groben Plan entwickeln und ihn an wechselnde Karten anpassen möchten",
+      "während fremder Züge gern parallel an der eigenen Auslage weiterdenken"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder konfrontative Züge erwarten",
+      "ein Gartenspiel mit ausgeprägter Simulation oder emergenten Geschichten suchen",
+      "weitgehend getrennte persönliche Auslagen als zu solitär empfinden",
+      "räumliche Optimierung und Musterwertungen wenig reizvoll finden",
+      "Fehlplatzierungen jederzeit problemlos korrigieren möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "tactical",
+      "methodical",
+      "peaceful",
+      "low_interaction",
+      "multiplayer_solitaire",
+      "low_downtime",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "spatial_tableau_puzzle",
+      "low_interaction_optimization",
+      "tactical_pattern_building",
+      "personal_tableau_builder"
+    ],
+    "primary_experience_family": "Räumliches Tableau- und Musterpuzzle",
+    "secondary_experience_families": [
+      "Leichtes Optimierungsspiel",
+      "Indirektes Auswahlspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ab ins Beet ist ein ruhiges räumliches Optimierungsspiel, in dem Pflanzenkarten in einer persönlichen Auslage so angeordnet werden, dass Nachbarschaften, Gruppen oder andere Wertungsmuster entstehen. Der Kernreiz liegt in Platzierungen, die sofort Punkte bringen und zugleich flexible Anschlüsse für spätere Karten offenhalten. Die Interaktion ist gering und überwiegend indirekt: Andere können begehrte Optionen aus einer gemeinsamen Auswahl nehmen, greifen aber kaum in das eigene Beet ein. Planung und taktische Anpassung halten sich ungefähr die Waage, weil eine Grundstruktur hilfreich ist, die konkrete Verfügbarkeit jedoch Improvisation verlangt. Zufall variiert die Optionen, während die Platzierungsentscheidungen ein deutliches Kontrollgefühl erhalten. Das Spiel passt besonders zu Menschen, die kompakte, friedliche Legerätsel und paralleles Nachdenken mögen.",
+    "preference_match_signals": [
+      "mag räumliche Legerätsel",
+      "mag Musterbildung und Optimierung",
+      "mag geringe direkte Konfrontation",
+      "mag taktische Anpassung",
+      "mag persönliche Auslagen",
+      "mag paralleles Planen",
+      "mag überschaubare Entscheidungsräume"
+    ],
+    "preference_mismatch_signals": [
+      "möchte starke direkte Spielerinteraktion",
+      "mag keine weitgehend getrennten Auslagen",
+      "sucht ausgeprägte thematische Simulation",
+      "mag keine räumlichen Wertungspuzzles",
+      "möchte Fehlplatzierungen leicht korrigieren können"
+    ],
+    "comparison_keywords": [
+      "spatial_puzzle",
+      "pattern_building",
+      "personal_tableau",
+      "optimization",
+      "low_interaction",
+      "indirect_competition",
+      "tactical_adaptation",
+      "parallel_planning",
+      "low_downtime",
+      "garden_theme"
+    ],
+    "embedding_text": "Ab ins Beet ist ein kompaktes räumliches Optimierungs- und Musterbildungsspiel mit persönlicher Pflanzenauslage. Die Beteiligten wählen Pflanzenkarten und ordnen sie so an, dass Nachbarschaften, Gruppen oder andere räumliche Wertungsbedingungen möglichst effizient erfüllt werden. Jede Platzierung hat eine doppelte Funktion: Sie soll aktuell Ertrag bringen und zugleich brauchbare Anschlussstellen für spätere Karten erhalten. Der Entscheidungsraum verbindet mittelfristige Strukturplanung mit taktischer Anpassung an wechselnde Verfügbarkeit. Unsicherheit entsteht durch Kartennachschub, eine gemeinsame Auswahl und die Entscheidungen der anderen; der Zufall verändert die Optionen, dominiert aber nicht die Qualität der eigenen Auslage. Interaktion bleibt niedrig und indirekt. Begehrte Pflanzen können vorweggenommen werden, direkte Angriffe oder Eingriffe in fremde Beete spielen jedoch kaum eine Rolle. Dadurch wirkt das Spiel ruhig, konzentriert, friedlich und deutlich puzzelartig. Während fremder Züge lässt sich meist sinnvoll am eigenen Beet weiterplanen, sodass wenig wahrgenommene Wartezeit entsteht. Das Gartenthema unterstützt die räumliche Logik, bleibt aber eher anschauliche Rahmung als Simulation oder Erzählmotor. Typische Emotionen sind Zufriedenheit über elegante Mehrfachwertungen, Vorfreude auf passende Anschlusskarten und mildes Bedauern über blockierte Felder. Reibung entsteht für Spieler, die starke Interaktion, thematische Geschichten oder leicht korrigierbare Fehlentscheidungen erwarten. Besonders passend ist das Spiel für Freunde persönlicher Tableaus, räumlicher Legerätsel, überschaubarer Optimierung und konfliktarmer Konkurrenz."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Die konkrete Regelfassung und die exakten Wertungsbedingungen der deutschen Ausgabe konnten nicht verlässlich abgeglichen werden.",
+      "Der Zusammenhang zwischen dem deutschen Sammlungstitel „Ab ins Beet“ und dem englischen BGG-Titel „Mooncake Master“ ist ungewöhnlich und könnte auf eine stark rethematisierte Lokalisierung oder eine fehlerhafte Titelzuordnung hindeuten.",
+      "Detailbewertungen zu Kartenwahl, gemeinsamer Auslage, Interaktionsformen und Dramaturgie beruhen daher auf begrenzter Informationssicherheit."
+    ]
+  }
+}

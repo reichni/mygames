@@ -1,0 +1,338 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Jungo",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Jungo ist ein schnelles Ablegespiel, in dem man einzelne Karten oder zusammenhängende Gruppen gleichwertiger Karten aus der eigenen, nicht umsortierbaren Hand ausspielt. Wer überboten wird, muss entscheiden, ob die verdrängten Karten abgeworfen oder an einer gewählten Stelle in die Hand aufgenommen werden. Der Reiz liegt darin, die starre Kartenreihenfolge durch kluges Aufnehmen zu verbessern, günstige Kombinationen vorzubereiten und im richtigen Moment mehrere Karten auf einmal loszuwerden.",
+    "core_hook": "Die Hand darf nicht sortiert werden, doch geschlagene Karten können gezielt wieder eingefügt werden und dadurch erst die starken zusammenhängenden Gruppen späterer Züge erzeugen.",
+    "player_mindset": "Welche Karten kann ich jetzt abgeben, welche verdrängte Gruppe lohnt sich als Baustein für meine Hand, und wie verhindere ich, dass andere ihre vorbereiteten Kombinationen ausspielen?",
+    "one_paragraph_summary": "Jungo verbindet ein leicht zugängliches Climbing-Spiel mit räumlichem Handmanagement: Karten bleiben in ihrer ausgeteilten Reihenfolge, und nur benachbarte gleiche Werte bilden gemeinsam spielbare Gruppen. Ein Zug kann deshalb zugleich Ablegen, Angriff und Umbau der eigenen Hand sein. Die offenen Auslagen und die Entscheidungen der Mitspieler erzeugen taktische Unsicherheit, während der Kartennachzug und die ursprüngliche Handordnung für Glück sorgen. Partien verlaufen flott, konfrontativ und oft überraschend; ein gut vorbereiteter Mehrfachzug kann die Lage abrupt drehen."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt eine einzelne Karte oder eine zusammenhängende Gruppe identischer Werte aus der eigenen Hand, um die aktuelle Auslage zu überbieten. Geschlagene Karten werden entweder entfernt oder in unveränderter Reihenfolge an einer frei gewählten Position in die eigene Hand gesteckt. Dadurch versucht man, gleiche Werte nebeneinanderzubringen, größere Gruppen vorzubereiten und schließlich die gesamte Hand abzulegen.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Starre Hand als formbares Puzzle",
+        "explanation": "Da die Karten nicht beliebig sortiert werden dürfen, ist ihre Nachbarschaft entscheidend. Jede Aufnahme kann die Handstruktur verbessern, aber zugleich die Zahl der noch abzulegenden Karten erhöhen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Ständiges Reagieren auf die Auslage",
+        "explanation": "Welche Karten verfügbar werden und welche Kombination gerade überboten werden muss, ändert sich laufend. Langfristige Absichten müssen deshalb mit kurzfristigen Gelegenheiten verbunden werden."
+      },
+      {
+        "type": "timing",
+        "label": "Kombinationen im richtigen Moment zünden",
+        "explanation": "Eine vorbereitete Gruppe ist nur wertvoll, wenn sie legal und möglichst schwer zu schlagen ausgespielt werden kann. Zu frühes Offenlegen kann anderen helfen, zu langes Warten kann die Gelegenheit kosten."
+      },
+      {
+        "type": "racing",
+        "label": "Direktes Wettrennen um die leere Hand",
+        "explanation": "Jeder erfolgreiche Mehrfachzug verkürzt den eigenen Weg zum Sieg sichtbar und erhöht zugleich den Druck auf alle anderen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die unveränderliche Reihenfolge der Hand macht Kartenpositionen ebenso wichtig wie Kartenwerte.",
+      "Das Aufnehmen geschlagener Karten ist nicht nur eine Strafe, sondern ein gezieltes Werkzeug zum Aufbau künftiger Gruppen.",
+      "Mehrere identische Karten dürfen nur gemeinsam gespielt werden, wenn sie unmittelbar nebeneinanderliegen.",
+      "Der Fortschritt ist nicht linear: Eine größere Hand kann strukturell stärker sein als eine kleinere.",
+      "Kurze Züge erzeugen ein wechselhaftes Rennen, in dem vorbereitete Kombinationen plötzlich große Teile einer Hand entfernen können."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 4,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die aktuelle Auslage wird gemeinsam umkämpft, und jeder Zug verändert, was die nächste Person spielen oder aufnehmen kann. Besonders wichtig ist, welche Gruppen andere vermutlich vorbereitet haben und wie nah sie an einer leeren Hand sind.",
+    "tension": "Sichtbar schrumpfende Hände, drohende Mehrfachkombinationen und die Frage, ob eine Auslage noch überboten werden kann, erzeugen ein beständiges Wettrenngefühl mit kurzen Spannungsspitzen.",
+    "confrontation": "Man greift keine persönlichen Spielbereiche an, kann aber gegnerische Auslagen schlagen, günstige Karten wegwerfen und den Zugzwang verschärfen. Die Gegnerschaft ist klar, bleibt jedoch überwiegend systemisch.",
+    "planning_vs_reacting": "Die eigene Handstruktur erlaubt einige Züge Vorausplanung, doch neue Auslagen und gezogene Karten verlangen häufige Anpassung. Erfolgreiches Spiel verbindet vorbereitete Gruppen mit opportunistischem Timing.",
+    "uncertainty_and_luck": "Die anfängliche Kartenreihenfolge und weitere Kartenziehungen beeinflussen die verfügbaren Kombinationen deutlich. Entscheidungen über Aufnahme, Einfügeposition und Ausspielzeitpunkt geben dennoch erheblichen Einfluss auf die Entwicklung der Hand.",
+    "communication": "Verbaler Austausch ist für das Spiel nicht erforderlich. Kommentare, Sticheleien und Reaktionen auf überraschende Kombinationen können die Atmosphäre beleben, tragen aber nicht die Mechanik.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und man kann die eigene Hand zwischen den Zügen prüfen. Da fremde Züge die Auslage verändern, bleibt vollständige Vorausplanung begrenzt, doch die Wartezeit ist normalerweise gering.",
+    "humor": "Komik entsteht vor allem durch unerwartet große Kombinationen, missglückte Hoffnungen und die Schadenfreude, wenn eine scheinbar gute Auslage sofort geschlagen wird. Sie hängt stärker von der Gruppe als vom abstrakten System ab.",
+    "emotional_intensity": "Das Spiel erzeugt kleine Triumphe beim Ablegen großer Gruppen, Frust über unpassende Karten und plötzliche Hoffnung durch einen günstigen Umbau. Die kurzen, sichtbaren Wendungen halten die Emotionen lebendig, ohne dramatische Rollenbindung.",
+    "theme": "Jungo ist im Kern ein abstraktes Kartenspiel. Gestaltung und Titel geben ihm Charakter, erklären aber die Entscheidungen kaum und erzeugen kein ausgeprägtes Rollen- oder Erzählgefühl.",
+    "player_agency": "Obwohl die Kartenverteilung wichtig ist, bestimmen Einfügepositionen, die Entscheidung zwischen Aufnehmen und Abwerfen sowie das Timing der Gruppen maßgeblich, wie gut sich eine Hand entwickelt.",
+    "mistakes_and_recovery": "Eine schlechte Einfügeposition oder ein vorschnell ausgespielter Wert kann mehrere spätere Züge schwächen. Durch neue Karten, gegnerische Auslagen und starke Mehrfachzüge bleiben Rückkehrmöglichkeiten jedoch häufig bestehen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "take_that",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um eine gemeinsame Folge von Auslagen: Wer überbietet, bestimmt die neue Hürde und entscheidet über das Schicksal der geschlagenen Karten. Dadurch beeinflusst jeder Zug unmittelbar die Optionen der nächsten Person. Die Interaktion ist deutlich, aber meist nicht verhandelnd oder persönlich; sie entsteht aus Überbieten, Tempo und dem gezielten Entzug nützlicher Karten.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "tactical_adaptation",
+      "timing",
+      "opportunism",
+      "risk_management",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Auswahl einer legalen Überbietung, den Wert einer sofortigen Handverkleinerung und die langfristige Struktur der Kartenreihe. Beim Aufnehmen muss man abwägen, ob zusätzliche Karten durch eine günstige Einfügeposition später eine größere Gruppe ermöglichen. Ebenso wichtig ist, starke Gruppen nicht an einer leicht zu schlagenden Stelle zu verschwenden.",
+    "interesting_dilemmas": "Soll man geschlagene Karten abwerfen und die Hand sofort klein halten, oder sie aufnehmen, um gleiche Werte zusammenzuführen? Spielt man eine wertvolle Gruppe jetzt zur Tempogewinnung, oder bewahrt man sie für eine spätere, schwerer zu beantwortende Auslage? Häufig steht kurzfristiges Ablegen gegen den Aufbau einer effizienteren Handstruktur.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ungünstig eingefügte Karten können passende Werte dauerhaft trennen, und ein schlecht getimter Mehrfachzug kann eine wichtige Antwortmöglichkeit verbrauchen. Solche Fehler kosten Tempo, entscheiden die Partie aber selten allein.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "hidden_information"
+    ],
+    "description": "Die eigene Hand ist bekannt, die genaue Struktur gegnerischer Hände jedoch nicht vollständig einschätzbar. Zufällige Kartenverteilung und Nachzug bestimmen, welche Gruppen überhaupt entstehen können, während gegnerische Entscheidungen die aktuelle Auslage und verfügbare Aufnahmen laufend verändern.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "comeback_support"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstraktes, leicht dschungelartig präsentiertes Kartenrennen",
+    "integration_level": "decorative",
+    "description": "Die spielerischen Vorgänge drehen sich um Zahlenwerte, Kartenreihenfolge und das Überbieten von Gruppen. Eine thematische Handlung oder nachvollziehbare Rolle entsteht daraus kaum; die Präsentation rahmt ein abstraktes System.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man beobachtet die neue Auslage, prüft mögliche Antworten in der eigenen Kartenreihe und achtet darauf, wie schnell die Hände der anderen schrumpfen. Da Züge kurz sind und die Lage sich unmittelbar ändern kann, bleibt man meist aufmerksam.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "rivalry"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "schadenfreude",
+      "hope",
+      "triumph"
+    ],
+    "description": "Befriedigend ist vor allem, wenn eine bewusst aufgebaute Kartenfolge in einem großen Ablegezug aufgeht. Spannung entsteht durch knappe Hände und unbekannte gegnerische Antworten; überraschende Überbietungen können Zuversicht rasch in Frust oder Schadenfreude verwandeln."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das System ist nicht auf Witze ausgelegt, produziert aber gelegentlich komische Wendungen, etwa wenn eine vermeintlich sichere Kombination sofort überboten wird oder eine aufgenommene Gruppe unerwartet perfekt in die Hand passt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "take_that",
+      "resource_denial"
+    ],
+    "description": "Konflikt entsteht durch das Überbieten gegnerischer Gruppen und durch Entscheidungen, Karten aus dem Umlauf zu entfernen, die anderen helfen könnten. Es gibt keine Zerstörung aufgebauter Spielbereiche, doch das gemeinsame Rennen und die wechselnde Auslage erzeugen spürbaren Konkurrenzdruck.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus kurzen, klaren Zügen und schnellen Wechseln der Auslage. Kleine Entscheidungen folgen dicht aufeinander; nur das Abwägen einer komplizierten Einfügeposition oder mehrerer möglicher Gruppen kann den Rhythmus kurz bremsen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeiten sind meist gering. Während fremder Züge kann man die eigene Handstruktur analysieren, muss die endgültige Entscheidung aber oft an die neu entstandene Auslage anpassen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundidee ist schnell erfassbar, doch gutes Spiel verlangt ein Gefühl für Kartenpositionen, Tempo und den langfristigen Wert einer scheinbar nachteiligen Aufnahme.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn erkundet man die zufällig entstandene Handstruktur, identifiziert mögliche Gruppen und versucht, erste Karten abzulegen oder günstige Nachbarschaften herzustellen.",
+    "midgame": "Die Hände werden ungleichmäßiger: Manche Spieler bauen größere Gruppen auf, andere reduzieren konsequent ihre Kartenanzahl. Das Beobachten gegnerischer Fortschritte und das Timing eigener Kombinationen gewinnen an Bedeutung.",
+    "endgame": "Sobald eine Hand sehr klein wird, steigt der Druck deutlich. Einzelne Mehrfachzüge können das Rennen abrupt beenden oder einen zurückliegenden Spieler überraschend wieder heranbringen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Die Regeln und Karteneffekte bleiben konstant, doch zufällige Handreihenfolgen und wechselnde Auslagen erzeugen jedes Mal andere Positionspuzzles. Die strategische Grundrichtung bleibt ähnlich, während konkrete Kombinationen, Risiken und Tempowechsel stark variieren."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss der anfänglichen Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Manche Hände bieten früh natürliche Gruppen oder günstige Werte, während andere zunächst mehr Umbau benötigen. Wer gleichmäßige Ausgangslagen erwartet, kann dies als unfair empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Begrenzte Vorhersagbarkeit gegnerischer Antworten",
+      "why_it_may_bother_some_players": "Eine sorgfältig vorbereitete Auslage kann unerwartet geschlagen werden, weil die genaue Struktur fremder Hände nicht bekannt ist.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Entfernen oder Überbieten nützlicher Karten",
+      "why_it_may_bother_some_players": "Obwohl die Eingriffe kurz und abstrakt bleiben, können sie sich persönlich anfühlen, wenn ein führender Spieler wiederholt ausgebremst wird.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Spielerlebnis",
+      "why_it_may_bother_some_players": "Wer Entscheidungen aus einer Rolle oder Geschichte heraus verstehen möchte, findet hier hauptsächlich Zahlen, Reihenfolgen und Kombinationslogik.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Ungewohnte Disziplin beim Halten der Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Das Verbot, die Hand zu sortieren, widerspricht eingeübten Kartenspielgewohnheiten und kann anfangs zu versehentlichen Regelverstößen führen.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte, interaktive Kartenspiele mit kurzen taktischen Entscheidungen mögen",
+      "Freude daran haben, eine starre Kartenreihenfolge als räumliches Handpuzzle zu optimieren",
+      "gerne zwischen sofortigem Fortschritt und dem Aufbau stärkerer späterer Kombinationen abwägen",
+      "ein wechselhaftes Wettrennen mit realistischen Aufholmöglichkeiten schätzen",
+      "Zufall als Anlass zur Improvisation statt als grundsätzliches Problem betrachten",
+      "während fremder Züge die Auslage und den Fortschritt der Konkurrenz beobachten möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig planbare oder nahezu deterministische Kartenspiele bevorzugen",
+      "eine starke thematische Einbettung oder erzählerische Entwicklung erwarten",
+      "zufällige Unterschiede in der anfänglichen Handstruktur als unfair empfinden",
+      "ungern von gegnerischen Überbietungen und Kartenentzug abhängig sind",
+      "vor allem langfristige, mehrstufige Strategien statt taktischer Anpassung suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "race_like",
+      "low_downtime",
+      "high_agency",
+      "abstract",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "tactical_climbing_game",
+      "hand_order_puzzle",
+      "interactive_shedding_game",
+      "tactical_race"
+    ],
+    "primary_experience_family": "Taktisches Ablege- und Climbing-Spiel",
+    "secondary_experience_families": [
+      "Handmanagement-Puzzle",
+      "Interaktives Kartenrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Jungo ist ein taktisches Ablegespiel, bei dem die Karten in der Hand nicht umsortiert werden dürfen. Man überbietet die aktuelle Auslage mit einzelnen Karten oder zusammenhängenden Gruppen gleicher Werte und entscheidet bei geschlagenen Karten zwischen Abwerfen und gezieltem Einfügen in die eigene Hand. Dadurch wird eine scheinbare Strafe zum Werkzeug für spätere Kombinationen. Das Spiel ist deutlich interaktiv: Fremde Züge verändern die Hürde, verfügbare Karten und das Tempo des Rennens. Planung betrifft vor allem die Handstruktur und das Timing vorbereiteter Gruppen, wird aber regelmäßig durch Kartenziehen und gegnerische Aktionen durchkreuzt. Die Atmosphäre ist flott, kompetitiv und opportunistisch, mit wenig Wartezeit und gelegentlicher Schadenfreude. Es passt besonders zu Spielern, die kompakte Climbing-Spiele, taktische Improvisation und ungewöhnliches Handmanagement mögen.",
+    "preference_match_signals": [
+      "mag taktische Kartenspiele",
+      "mag direkte Konkurrenz um eine gemeinsame Auslage",
+      "mag ungewöhnliches Handmanagement",
+      "mag kurze Züge und wenig Downtime",
+      "mag taktische Anpassung",
+      "mag Wettrennen mit Aufholmöglichkeiten",
+      "akzeptiert moderaten Zufall"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen spürbaren Kartenzufall",
+      "möchte langfristig und verlässlich vorausplanen",
+      "mag keine gegnerischen Überbietungen",
+      "sucht starke thematische Einbettung",
+      "bevorzugt komplexe strategische Entwicklung",
+      "möchte die eigene Kartenhand frei sortieren"
+    ],
+    "comparison_keywords": [
+      "climbing",
+      "shedding",
+      "hand_management",
+      "fixed_hand_order",
+      "tactical",
+      "reactive",
+      "high_interaction",
+      "racing",
+      "card_combinations",
+      "low_downtime",
+      "moderate_luck",
+      "comeback_potential"
+    ],
+    "embedding_text": "Jungo ist ein kompaktes, interaktives Ablege- und Climbing-Spiel mit einer ungewöhnlichen Einschränkung: Die Kartenhand darf nicht umsortiert werden. Spielbar sind einzelne Karten oder unmittelbar benachbarte Gruppen gleicher Werte, die eine bestehende Auslage überbieten. Geschlagene Karten können entfernt oder in unveränderter Reihenfolge an einer gewählten Stelle in die eigene Hand eingefügt werden. Diese Entscheidung bildet den Kern des Spiels, weil eine größere Hand kurzfristig nachteilig wirkt, durch neue Nachbarschaften aber starke spätere Mehrfachzüge ermöglichen kann. Man denkt vor allem über Kartenpositionen, Tempo, Einfügepunkte und das Timing vorbereiteter Gruppen nach. Die Interaktion ist hoch, da jeder Zug die gemeinsame Auslage und damit die Optionen der nächsten Person verändert; zusätzlich beobachtet man schrumpfende gegnerische Hände und versucht, drohende Abschlüsse zu verhindern. Zufällige Kartenverteilung, Nachzug und unbekannte gegnerische Handstrukturen erzeugen deutliche Unsicherheit, während kluges Handmanagement ein hohes Maß an Kontrolle bewahrt. Das Spielgefühl ist flott, taktisch, kompetitiv und opportunistisch, mit wenig Downtime und einer zum Ende steigenden Spannung. Humor entsteht gelegentlich durch überraschende Überbietungen und Schadenfreude, ist aber gruppenabhängig. Das Thema bleibt dekorativ und die Erfahrung weitgehend abstrakt. Reibung kann durch ungleich günstige Ausgangshände, gegnerischen Kartenentzug und das ungewohnte Sortierverbot entstehen. Jungo passt zu Spielern, die kurze interaktive Kartenspiele, improvisiertes Kombinationsspiel und wechselhafte Rennen mit guten Aufholmöglichkeiten mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Take-that- und Kartenentzugsentscheidungen kann je nach Regelauslegung und konkreter Ausgabe variieren.",
+      "Die Bewertung von Kingmaking, Bash-the-Leader und Gruppendynamik ist wegen der noch begrenzten Breite dokumentierter Langzeiterfahrungen weniger sicher.",
+      "Einzelne Detailregeln zu Nachzug und Behandlung geschlagener Auslagen können editionsabhängig formuliert sein, ohne den beschriebenen Erfahrungskern wesentlich zu verändern."
+    ]
+  }
+}

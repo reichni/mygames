@@ -1,0 +1,333 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Quarto",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell setzt man Figuren auf ein gemeinsames Raster und versucht, vier Figuren mit mindestens einem gemeinsamen Merkmal in eine Reihe zu bringen. Der entscheidende Kniff: Man wählt nicht die eigene Figur, sondern übergibt dem Gegenüber die Figur für dessen nächsten Zug. Dadurch wird jede Übergabe zu einer taktischen Prüfung zwischen Angriff, Absicherung und dem Vermeiden sofortiger Vorlagen.",
+    "core_hook": "Man bestimmt die Figur des Gegners, aber der Gegner entscheidet, wo sie eingesetzt wird.",
+    "player_mindset": "Welche Figur kann ich übergeben, ohne einen unmittelbaren Sieg zu ermöglichen, und auf welchem Feld kann ich zugleich mehrere künftige Drohungen vorbereiten?",
+    "one_paragraph_summary": "Quarto ist ein informationsoffenes abstraktes Setzspiel, dessen Spannung aus der geteilten Kontrolle über jeden Zug entsteht. Eine Person wählt die Figur, die andere deren Position; danach wechseln die Rollen. Weil jede Figur mehrere binäre Merkmale besitzt, können Reihen auf unterschiedliche Weise vollendet werden, und gefährliche Überschneidungen sind leicht zu übersehen. Zufall spielt keine Rolle, doch die Entscheidungen des Gegenübers erzeugen hohe taktische Unsicherheit. Das Spiel belohnt Mustererkennung, Vorausberechnung und besonders das Erzeugen von Situationen, in denen mehrere Figuren oder Felder zum Sieg führen."
+  },
+  "core_experience": {
+    "what_you_do": "Du setzt die vom Gegenüber gewählte Figur auf ein freies Feld, prüfst Reihen auf gemeinsame Merkmale und wählst anschließend eine noch verfügbare Figur für den nächsten gegnerischen Zug. Dabei versuchst du, unmittelbare Gefahren abzuwehren und zugleich Drohungen aufzubauen, die sich nicht mehr mit einer sicheren Figurenübergabe beantworten lassen.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Mehrdimensionale Mustererkennung",
+        "explanation": "Jede Reihe muss gleichzeitig auf mehrere mögliche Gemeinsamkeiten geprüft werden, sodass räumliche Anordnung und Merkmalslogik eng zusammenwirken."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Geteilte Kontrolle über den Zug",
+        "explanation": "Da Figur und Zielposition von verschiedenen Personen bestimmt werden, muss man nach jeder Übergabe neu bewerten, welche Chancen und Gefahren tatsächlich bestehen."
+      },
+      {
+        "type": "timing",
+        "label": "Drohungen im richtigen Moment",
+        "explanation": "Starke Züge schaffen nicht nur eine einzelne Gewinnmöglichkeit, sondern mehrere überlappende Drohungen, sobald der Vorrat sicherer Figuren knapp wird."
+      },
+      {
+        "type": "information_management",
+        "label": "Vollständig offene, aber schwer überschaubare Information",
+        "explanation": "Nichts ist verborgen; die Herausforderung liegt darin, alle relevanten Merkmale, Reihen und verbleibenden Figuren korrekt zu erfassen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Figur für einen Zug wird vom Gegner gewählt, wodurch weder Figurenwahl noch Platzierung allein kontrolliert werden.",
+      "Eine Reihe kann über verschiedene binäre Merkmale gewinnen, weshalb dieselbe Stellung mehrere unsichtbar wirkende Drohungen enthalten kann.",
+      "Der schrumpfende Figurenvorrat verändert fortlaufend, welche Übergaben noch sicher sind.",
+      "Angriff und Verteidigung sind eng gekoppelt: Eine defensive Platzierung kann zugleich eine spätere Zwangslage vorbereiten.",
+      "Das Spiel erzeugt ohne Zufall Unsicherheit allein durch kombinatorische Tiefe und gegnerische Entscheidungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 0,
+    "narrative_emergence": 1,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Entscheidung verändert unmittelbar die Möglichkeiten des Gegenübers. Besonders die Figurenübergabe ist direkte Interaktion: Man muss eine Option finden, die dem Gegner möglichst wenig nützt, obwohl dieser die Platzierung kontrolliert.",
+    "tension": "Mit wachsender Brettdichte entstehen immer mehr potenzielle Reihen, während sichere Figuren seltener werden. Häufig entscheidet ein einziges übersehenes Merkmal sofort die Partie.",
+    "confrontation": "Das Spiel ist ein klares taktisches Duell mit gegensätzlichen Zielen, enthält aber keine thematischen Angriffe oder Zerstörung. Konfrontation äußert sich als Zwang, Blockade und das Stellen kombinatorischer Fallen.",
+    "planning_vs_reacting": "Mehrzügige Vorbereitung ist wertvoll, besonders beim Aufbau überlappender Drohungen. Dennoch kann der Gegner durch Figurenwahl und Platzierung Pläne verändern, weshalb laufende Neuberechnung wichtiger ist als ein starrer Langzeitplan.",
+    "uncertainty_and_luck": "Es gibt keinen Zufall und keine verborgenen Informationen. Unsicherheit entsteht ausschließlich daraus, welchen legalen Zug der Gegner wählt und ob man alle Folgen der offenen Stellung korrekt berechnet.",
+    "communication": "Verbale Kommunikation ist für das System praktisch bedeutungslos. Die Auseinandersetzung findet über Figurenwahl, Platzierung und das Lesen taktischer Absichten statt.",
+    "downtime_and_parallel_play": "Während der Gegner nachdenkt, kann man die Stellung analysieren, muss aber dessen endgültige Platzierung beziehungsweise Figurenwahl abwarten. Bei gründlichen Spielern können einzelne Züge merklich dauern, obwohl man mental beteiligt bleibt.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliches Lachen entsteht eher aus einem überraschenden Übersehen oder einer offensichtlich fatalen Übergabe und bleibt gruppenabhängig.",
+    "emotional_intensity": "Die offene Information macht Fehler besonders greifbar: Ein übersehenes Merkmal kann abrupt Frustration auslösen, während eine vorbereitete Doppeldrohung starke Befriedigung vermittelt.",
+    "theme": "Quarto ist ein reines abstraktes Form- und Merkmalsduell ohne erzählerische Rolle oder thematische Erklärung seiner Abläufe.",
+    "player_agency": "Das Ergebnis wird nahezu vollständig durch Entscheidungen bestimmt. Die geteilte Kontrolle begrenzt zwar, welche Figur man selbst setzt, doch jede Übergabe und Platzierung ist bewusst gewählt.",
+    "mistakes_and_recovery": "Eine Figur zu übergeben, die sofort eine Reihe vollendet, ist meist endgültig. Frühere positionelle Ungenauigkeiten können noch korrigierbar sein, doch gegen präzises Spiel führen sie oft zu späteren Zwangslagen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "blocking",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig in den Kernzug eingebaut: Der Gegner bestimmt, welche Figur du platzieren musst, während du deren Position bestimmst und anschließend seine Figur auswählst. Jede Entscheidung ist daher zugleich eigene Entwicklung, Einschränkung gegnerischer Optionen und potenzielle Vorlage. Das gemeinsame Brett lässt keine voneinander getrennten Spielbereiche entstehen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "threat_assessment",
+      "information_management",
+      "long_term_planning",
+      "prioritization"
+    ],
+    "description": "Bei der Platzierung muss man unmittelbare Gewinnfelder, gegnerische Drohungen und künftige Schnittpunkte mehrerer Reihen berücksichtigen. Bei der anschließenden Übergabe wird geprüft, welche Merkmale der verbleibenden Figuren gefährlich sind und ob eine Figur dem Gegner eine direkte oder vorbereitende Gewinnchance eröffnet.",
+    "interesting_dilemmas": "Eine Platzierung kann eine aktuelle Gefahr blockieren, zugleich aber eine andere Merkmalsreihe öffnen. Ebenso ist eine momentan sichere Figur nicht unbedingt langfristig harmlos: Sie kann dem Gegner erlauben, eine Stellung aufzubauen, in der später keine sichere Übergabe mehr existiert.",
+    "mistake_impact": "severe",
+    "mistake_description": "Das Übersehen einer vollendbaren Reihe oder eines gemeinsamen Merkmals kann die Partie unmittelbar beenden. Weniger offensichtliche Fehler schaffen Zwangslagen, aus denen gegen präzises Gegenspiel kaum noch ein Ausweg besteht.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions"
+    ],
+    "description": "Alle Figuren, Merkmale und Felder sind offen sichtbar. Ungewiss bleibt nur, welche der verfügbaren Platzierungen und Übergaben der Gegner wählt; die praktische Unsicherheit wird durch die Vielzahl miteinander verknüpfter Folgen verstärkt.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Abstrakte Anordnung geometrischer Figuren nach gemeinsamen binären Merkmalen",
+    "integration_level": "decorative",
+    "description": "Es gibt keine dargestellte Welt oder Rolle. Formen und Merkmale sind funktionale Informationsträger; das Spielerlebnis entsteht aus Logik, Raum und gegnerischem Druck.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "contemplative",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Reihen die gegnerische Platzierung verändert, kontrolliert alle Merkmalsachsen und bewertet bereits, welche Figuren danach noch gefahrlos übergeben werden können. Die mentale Beteiligung bleibt hoch, auch wenn formal nur eine Person handelt.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "satisfaction"
+    ],
+    "secondary": [
+      "anticipation",
+      "surprise",
+      "regret",
+      "triumph",
+      "frustration"
+    ],
+    "description": "Typisch ist konzentrierter Druck: Man sucht nach einer sicheren Übergabe und fürchtet zugleich, ein gemeinsames Merkmal übersehen zu haben. Gelungene Zwangslagen vermitteln starke taktische Befriedigung; abrupte Niederlagen erzeugen oft unmittelbares Bedauern, weil der entscheidende Fehler offen nachvollziehbar ist."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er kann entstehen, wenn eine vermeintlich sichere Figur einen sofortigen Sieg ermöglicht oder beide Seiten eine offensichtliche Reihe erst spät bemerken.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "positional_pressure"
+    ],
+    "description": "Der Konflikt ist abstrakt und vollständig positionell. Man blockiert Gewinnlinien, beschränkt sichere Figurenübergaben und versucht, den Gegner in eine Lage zu zwingen, in der jede verfügbare Figur eine gefährliche Möglichkeit eröffnet.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist formal sehr klar: platzieren, mögliche Reihe prüfen, Figur übergeben. Diese Schlichtheit erzeugt einen direkten Rhythmus, der jedoch durch zunehmende Brettkomplexität und längere Berechnungen im späteren Verlauf gebremst werden kann.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Es gibt keine simultanen Aktionen, doch der gegnerische Zug ist für die eigene Analyse unmittelbar relevant. Wartezeit fühlt sich meist wie Beobachtungs- und Rechenzeit an; bei stark grübelnden Personen kann der Wechsel dennoch stocken.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundidee ist schnell erfassbar, während das zuverlässige Erkennen mehrerer Merkmalsdrohungen, sicherer Übergaben und erzwungener Sequenzen erhebliche Übung verlangt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn gibt es viele sichere Felder und Figuren. Entscheidungen wirken offen, legen aber bereits fest, welche Reihen sich später kreuzen und welche Merkmalskombinationen gefährlich werden.",
+    "midgame": "Mit dichterem Brett entstehen konkrete Drohungen und Blockaden. Die Auswahl wirklich sicherer Figuren schrumpft, und Platzierungen müssen mehrere Reihen gleichzeitig berücksichtigen.",
+    "endgame": "Das Ende wird häufig zu einer Folge erzwungener oder stark eingeschränkter Entscheidungen. Eine Doppeldrohung, eine fehlende sichere Figur oder ein einzelnes übersehenes Merkmal kann die Partie unmittelbar abschließen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Es gibt keinen wechselnden Inhalt und keine variable Ausgangslage im üblichen Sinn. Die Vielzahl möglicher Platzierungen, Figurenfolgen und Merkmalsüberschneidungen erzeugt dennoch sehr unterschiedliche taktische Stellungen. Langfristige Wiederspielbarkeit beruht auf Systemtiefe, Musterlernen und der Anpassung an den Stil des Gegenübers."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl gleichzeitig zu prüfender Merkmale und Reihen",
+      "why_it_may_bother_some_players": "Gründliche Spieler können besonders im späteren Verlauf lange nach einer sicheren Platzierung oder Figurenübergabe suchen, wodurch der ansonsten klare Rhythmus stockt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ein übersehenes Merkmal kann sofort verlieren",
+      "why_it_may_bother_some_players": "Die Partie kann durch einen einzigen Wahrnehmungsfehler enden, selbst wenn die vorherige Stellung ausgeglichen wirkte.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Vollständig abstrakte Präsentation und Logik",
+      "why_it_may_bother_some_players": "Wer Motivation aus Rollen, Atmosphäre oder erzählerischen Zusammenhängen zieht, findet hier ausschließlich geometrische und kombinatorische Bedeutung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrungsunterschiede sind deutlich spürbar",
+      "why_it_may_bother_some_players": "Geübte Personen erkennen sichere Figuren und mehrzügige Drohungen zuverlässiger, sodass ungleich erfahrene Begegnungen einseitig wirken können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Erzwungene taktische Nachteile lassen sich schwer umkehren",
+      "why_it_may_bother_some_players": "Sobald eine Seite mehrere gekoppelte Drohungen aufgebaut hat, kann die andere trotz fehlerfreier Folgezüge keine sichere Antwort mehr besitzen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "vollständig offene Duelle ohne Zufall mögen",
+      "gerne räumliche Muster und mehrere Merkmale gleichzeitig analysieren",
+      "Freude an taktischen Fallen und erzwungenen Zugfolgen haben",
+      "direkte Interaktion ohne Angriffs- oder Zerstörungsmechanismen suchen",
+      "einfache Grundregeln mit langfristig wachsender Meisterschaft schätzen",
+      "während gegnerischer Züge aufmerksam weiterrechnen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "Thema, Rollen oder emergente Geschichten als wichtigen Teil des Erlebnisses benötigen",
+      "abrupte Niederlagen durch einen einzelnen übersehenen Zusammenhang frustrierend finden",
+      "ungern mehrere offene Informationsachsen gleichzeitig prüfen",
+      "bei abstrakten Duellen schnell in lange Grübelphasen geraten",
+      "Zufall oder Aufholmechanismen als Ausgleich für Erfahrungsunterschiede bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "confrontational",
+      "controlled",
+      "abstract",
+      "puzzle_like",
+      "high_agency",
+      "deterministic",
+      "reactive",
+      "spatial",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "deterministic_abstract",
+      "tactical_alignment_game",
+      "shared_control_duel",
+      "pattern_recognition_duel"
+    ],
+    "primary_experience_family": "Abstraktes taktisches Duell",
+    "secondary_experience_families": [
+      "Räumliches Mustererkennungsspiel",
+      "Deterministisches Setzspiel",
+      "Geteilte-Zugkontrolle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Quarto ist ein vollständig offenes abstraktes Duell auf einem gemeinsamen Raster. Man platziert die Figur, die der Gegner ausgewählt hat, und übergibt anschließend selbst eine Figur für dessen nächsten Zug. Ziel ist eine Reihe aus Figuren mit mindestens einem gemeinsamen Merkmal. Der Kernreiz liegt in der geteilten Zugkontrolle: Jede Platzierung muss Gefahren blockieren und neue Drohungen vorbereiten, während jede Übergabe dem Gegner möglichst keine Gewinnfigur geben darf. Das Spiel ist sehr interaktiv, deterministisch und taktisch angespannt; Zufall, Verhandlung und Thema spielen keine Rolle. Langfristige Vorbereitung ist wichtig, doch laufende Neuberechnung dominiert. Es passt besonders zu Spielern, die räumliche Mustererkennung, offene Information, hohe Eigenverantwortung und harte Konsequenzen für übersehene Details mögen.",
+    "preference_match_signals": [
+      "mag deterministische Spiele ohne Zufall",
+      "mag direkte taktische Interaktion",
+      "mag räumliche Mustererkennung",
+      "mag vollständig offene Information",
+      "mag hohe Spielerautonomie",
+      "mag abstrakte Duelle",
+      "mag einfache Regeln mit hoher Meisterschaftstiefe"
+    ],
+    "preference_mismatch_signals": [
+      "braucht ein starkes Thema",
+      "mag keine harten Konsequenzen für einzelne Fehler",
+      "möchte geringes Grübelpotenzial",
+      "bevorzugt Aufholmechanismen",
+      "mag keine konfrontativen Duelle",
+      "möchte erzählerische Entwicklung"
+    ],
+    "comparison_keywords": [
+      "abstract",
+      "deterministic",
+      "spatial_duel",
+      "pattern_recognition",
+      "shared_control",
+      "perfect_information",
+      "high_interaction",
+      "tactical",
+      "positional_pressure",
+      "zero_luck",
+      "unforgiving",
+      "threat_creation"
+    ],
+    "embedding_text": "Quarto ist ein deterministisches abstraktes Duell, in dem geometrische Figuren auf einem gemeinsamen Raster angeordnet werden. Eine Reihe gewinnt, wenn ihre Figuren mindestens ein binäres Merkmal teilen, etwa Form, Farbe, Höhe oder Füllung. Der besondere Kern besteht in geteilter Zugkontrolle: Der Gegner wählt die Figur, die man einsetzen muss, während man selbst deren Position bestimmt und danach die nächste gegnerische Figur auswählt. Dadurch ist jede Entscheidung hochgradig interaktiv. Man prüft gleichzeitig unmittelbare Gewinnfelder, Blockaden, Schnittpunkte mehrerer Reihen und die Merkmale der verbleibenden Figuren. Gute Züge erzeugen überlappende Drohungen oder Situationen, in denen keine sichere Figur mehr übergeben werden kann. Es gibt weder Zufall noch verborgene Information; Unsicherheit entsteht aus gegnerischen Entscheidungen und der Schwierigkeit, alle offenen Konsequenzen zu berechnen. Das Spielgefühl ist konzentriert, angespannt, konfrontativ und puzzleartig. Langfristige Vorbereitung zählt, doch taktische Anpassung und fortlaufende Mustererkennung dominieren. Kommunikation ist unwichtig, und während gegnerischer Züge analysiert man aktiv weiter. Einzelne übersehene Merkmale können sofort zur Niederlage führen, Aufholmöglichkeiten sind nach einer erzwungenen Zwangslage begrenzt, und gründliche Spieler können ins Grübeln geraten. Thema und Erzählung fehlen praktisch vollständig. Besonders passend ist Quarto für Spieler, die offene abstrakte Duelle, räumliche Logik, hohe Eigenverantwortung, direkte Positionskämpfe und einfache Regeln mit großer Meisterschaftstiefe mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Einige Regelausgaben unterscheiden sich darin, ob neben Reihen auch bestimmte quadratische Anordnungen als Gewinnbedingung gelten; das Profil orientiert sich an der verbreiteten Grundregel mit horizontalen, vertikalen und diagonalen Viererreihen."
+    ]
+  }
+}

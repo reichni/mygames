@@ -1,0 +1,332 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Der Kartograph",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man zeichnet Landschaftsformen aus aufgedeckten Karten in ein persönliches Raster und versucht, wechselnde königliche Wertungsziele möglichst effizient zu erfüllen. Der Reiz liegt darin, dieselbe Vorgabe wie alle anderen räumlich klüger zu nutzen und zugleich für spätere Jahreszeiten vorzuplanen. Das Spiel fühlt sich überwiegend ruhig und puzzelig an, wird durch Hinterhalte und knapper werdenden Platz aber zunehmend angespannt.",
+    "core_hook": "Vier offen bekannte Wertungsziele wechseln saisonal in ihrer Bedeutung, sodass jede eingezeichnete Form zugleich aktuelle Punkte bringen und die Möglichkeiten späterer Runden vorbereiten soll.",
+    "player_mindset": "Wie platziere ich die aktuelle Form so, dass sie mehrere Wertungsziele verbindet, problematische Lücken vermeidet und mir für kommende Jahreszeiten genügend flexible Flächen lässt?",
+    "one_paragraph_summary": "Der Kartograph ist ein räumliches Flip-and-Write, in dem alle dieselben Erkundungskarten verarbeiten, aber daraus sehr unterschiedliche Landkarten entwickeln. Man wählt, soweit die Karte es erlaubt, Geländeart, Form und Ausrichtung und wägt kurzfristige Wertung gegen langfristige Anschlussmöglichkeiten ab. Die vier Wertungskarten sind von Beginn an bekannt, werden jedoch in wechselnden Paaren gewertet; dadurch verändert sich die Priorität im Verlauf. Direkte Interaktion entsteht vor allem bei Hinterhalten, wenn andere eine Monsterform in die eigene Karte einzeichnen. Abseits davon arbeitet jeder weitgehend am eigenen Puzzle, kann aber die Entscheidungen und Ergebnisse der anderen gut vergleichen."
+  },
+  "core_experience": {
+    "what_you_do": "Für jede aufgedeckte Erkundungskarte zeichnet man eine vorgegebene Polyominoform in das eigene Raster, wählt gegebenenfalls zwischen Geländearten oder Formen und versucht, Berge, Ruinen und bereits belegte Felder sinnvoll einzubeziehen. In jeder Jahreszeit werden zwei der vier offen ausliegenden Wertungsziele abgerechnet. Hinterhalte unterbrechen die Optimierung, weil Mitspieler Monsterflächen ungünstig auf der eigenen Karte platzieren und dadurch unbebaute Nachbarfelder zu Minuspunkten machen können.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliches Einpassen",
+        "explanation": "Jede Form muss so gedreht und platziert werden, dass sie vorhandene Flächen ergänzt, Lücken vermeidet und möglichst mehrere Wertungsbedingungen unterstützt."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrfachnutzung jeder Eintragung",
+        "explanation": "Starke Züge erfüllen nicht nur das aktuelle Ziel, sondern schaffen zugleich Verbindungen, Randlagen oder Geländegruppen für spätere Wertungen."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Planung über vier Jahreszeiten",
+        "explanation": "Alle Wertungsziele sind früh sichtbar, doch ihre zeitlich wechselnde Relevanz zwingt dazu, unmittelbare Punkte gegen langfristige Kartenentwicklung abzuwägen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an Kartenfolge und Hinterhalte",
+        "explanation": "Die aufgedeckten Formen und Geländearten sind nicht planbar; Monster können zudem vorbereitete Bereiche stören und verlangen räumliche Schadensbegrenzung."
+      }
+    ],
+    "distinctive_traits": [
+      "Dieselben aufgedeckten Karten erzeugen individuelle Puzzles, weil jede Landkarte durch frühere Platzierungen andere Zwänge und Chancen entwickelt.",
+      "Die vier Wertungsziele bleiben sichtbar, werden aber saisonal in wechselnden Paaren aktiviert; dadurch verschiebt sich der Wert derselben Geländeformation im Verlauf.",
+      "Hinterhalte lassen Mitspieler Monster in fremde Karten einzeichnen und setzen einen kurzen, gezielten interaktiven Störimpuls in ein sonst weitgehend paralleles Optimierungsspiel.",
+      "Berge, Ruinen und die Begrenzung des Rasters machen leere Fläche nicht neutral: Position und Form verbleibender Lücken werden zunehmend entscheidend.",
+      "Das Zeichnen erzeugt eine sichtbare, persönliche Karte, ohne dass kreative Zeichenkunst für den spielerischen Erfolg erforderlich ist."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast alle Eintragungen erfolgen auf dem eigenen Blatt. Relevante direkte Interaktion entsteht durch Hinterhalte, bei denen ein anderer Spieler die Monsterform platziert; ansonsten besteht die Konkurrenz vor allem aus dem Vergleich, wer dieselben Vorgaben besser nutzt.",
+    "tension": "Mit fortschreitender Partie wird freier Platz knapp, ungünstige Lücken werden schwerer zu füllen und die noch benötigten Geländearten oder Formen erscheinen möglicherweise nicht rechtzeitig. Monster und das saisonale Zeitlimit erhöhen den Druck punktuell.",
+    "confrontation": "Hinterhalte erlauben gezielte Behinderung, bleiben aber seltene Episoden und zerstören keine bereits eingezeichneten Flächen. Der überwiegende Teil der Partie ist nicht konfrontativ.",
+    "planning_vs_reacting": "Die offen bekannten Wertungsziele ermöglichen eine langfristige Grundplanung. Die konkrete Kartenfolge, Ruinenvorgaben und Hinterhalte verlangen jedoch laufend taktische Anpassung; gute Planung besteht deshalb eher aus flexiblen Strukturen als aus einer festen Zugfolge.",
+    "uncertainty_and_luck": "Unsicherheit entsteht hauptsächlich durch die Reihenfolge der Erkundungs- und Hinterhaltkarten. Sie beeinflusst, welche Formen und Geländearten rechtzeitig verfügbar sind, doch Wahlmöglichkeiten bei vielen Karten und die freie Platzierung geben erheblichen Gestaltungsspielraum.",
+    "communication": "Verbaler Austausch ist für das System kaum nötig. Gespräche entstehen eher durch Vergleiche, Kommentare zu schwierigen Formen oder Reaktionen auf besonders unangenehm platzierte Monster.",
+    "downtime_and_parallel_play": "Alle bearbeiten dieselbe aufgedeckte Karte gleichzeitig. Wartezeit entsteht fast nur, wenn einzelne Personen lange über Drehung und Position nachdenken oder wenn Hinterhalte nacheinander in fremde Blätter eingetragen werden.",
+    "humor": "Das Spiel erzeugt nur gelegentlich Komik, meist durch schadenfrohe Monsterplatzierungen, missglückte Kartenformen oder Kommentare zu den entstehenden Landkarten. Humor ist kein tragender Bestandteil.",
+    "emotional_intensity": "Die Grundstimmung ist konzentriert und ruhig. Emotionale Spitzen entstehen durch passende Karten im richtigen Moment, ärgerliche Hinterhalte, knapp geschlossene Flächen und die abschließende Wertung.",
+    "theme": "Das Erkunden und Kartieren wird durch das schrittweise Füllen einer Landschaft nachvollziehbar getragen. Geländearten, Berge, Ruinen und Monster besitzen mechanische Bedeutung, dennoch bleibt das Erlebnis primär ein abstraktes Polyomino-Puzzle statt einer ausgeprägten Rollenerfahrung.",
+    "player_agency": "Die Kartenfolge setzt die verfügbaren Bausteine, aber Ausrichtung, Position und häufig auch Geländeart oder Form liegen in der eigenen Hand. Ergebnisse wirken daher überwiegend als Folge der eigenen räumlichen Entscheidungen.",
+    "mistakes_and_recovery": "Schlecht geformte Lücken und früh verbaute Schlüsselbereiche können mehrere spätere Karten entwerten und lassen sich nicht rückgängig machen. Neue Wertungsphasen und flexible Karten bieten begrenzte Erholung, ein strukturell misslungenes Raster bleibt jedoch belastend."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "take_that",
+      "indirect_competition"
+    ],
+    "description": "Die meiste Zeit lösen alle parallel ein persönliches räumliches Puzzle mit identischem Input. Bei einem Hinterhalt gibt man das Blatt weiter, und ein Mitspieler entscheidet, wo die Monsterform möglichst störend eingezeichnet wird. Dieser Eingriff ist konkret und kann Punkte kosten, prägt aber nur einen kleinen Teil der Partie; Ressourcen, Flächen und Aktionen werden ansonsten nicht gemeinsam umkämpft.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "optimization",
+      "long_term_planning",
+      "tactical_adaptation",
+      "prioritization",
+      "risk_management"
+    ],
+    "description": "Man entscheidet vor allem über Position, Drehung und Spiegelung einer Form sowie gegebenenfalls über Geländeart oder alternative Form. Dabei gilt es, aktuelle Wertung, spätere Zielkombinationen, Bergbelohnungen, Ruinenzwänge, Monstergefahr und die Qualität verbleibender Leerflächen gleichzeitig zu berücksichtigen.",
+    "interesting_dilemmas": "Eine sofort punkteträchtige Platzierung kann den Raum für ein später erneut gewertetes Ziel ruinieren. Große Formen sind effizient, erzeugen aber leicht schwer füllbare Taschen; kleine Formen sind flexibel, nutzen die knappe Saisonzeit jedoch weniger gut. Auch die Frage, ob man Monster rasch umschließt oder zunächst wertvollere Geländeformationen ausbaut, erzeugt wiederkehrende Zielkonflikte.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein einzelnes schlecht platziertes Feld ist selten verheerend, doch ungünstige Kanten und Ein-Feld-Lücken summieren sich. Da nichts radiert oder verschoben wird, können frühe räumliche Fehler spätere Optionen dauerhaft einschränken.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "opponent_actions"
+    ],
+    "description": "Die Wertungskarten des Aufbaus sind offen und erlauben klare Zielplanung, während Reihenfolge und Zeitpunkt der Erkundungs- und Hinterhaltkarten unbekannt bleiben. Man weiß daher, welche Strukturen wertvoll sind, aber nicht zuverlässig, welche Geländearten und Formen noch rechtzeitig erscheinen. Bei Monstern kommt die Entscheidung eines Mitspielers als zusätzliche Unsicherheit hinzu.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Kartierung eines neu erschlossenen Grenzlandes mit Wäldern, Dörfern, Feldern, Gewässern, Bergen, Ruinen und feindlichen Monstern",
+    "integration_level": "supported",
+    "description": "Das Einzeichnen von Gelände vermittelt unmittelbar das Erstellen einer Landkarte, und die Landschaft wächst sichtbar über die Jahreszeiten. Ruinen bestimmen Erkundungsorte, Berge belohnen vollständige Umschließung und Monster machen angrenzendes Niemandsland gefährlich. Die Wertungsdekrete bleiben jedoch deutlich als abstrakte Musteraufgaben erkennbar, sodass das Thema das Puzzle stützt, aber nicht vollständig bestimmt.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge gibt es kaum: Nach dem Aufdecken denken und zeichnen alle gleichzeitig. Man prüft die Wertungsziele, dreht die Form gedanklich und beobachtet höchstens beiläufig, wie andere dieselbe Vorgabe lösen. Bei Hinterhalten richtet sich die Aufmerksamkeit kurz auf das fremde Blatt und die möglichst unangenehme Monsterplatzierung.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "regret",
+      "schadenfreude"
+    ],
+    "description": "Befriedigung entsteht, wenn eine Form mehrere Ziele zugleich bedient oder eine schwierige Lücke exakt schließt. Druck und Vorfreude wachsen, wenn eine Saison ihrem Ende entgegengeht und bestimmte Geländearten noch fehlen. Monsterplatzierungen erzeugen kurze Momente von Ärger oder Schadenfreude, während dauerhaft verbaute Flächen häufig bedauernd auf frühere Entscheidungen zurückführen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Komische Momente entstehen vor allem, wenn ein Mitspieler ein Monster besonders boshaft platziert oder eine scheinbar harmlose Form eine grotesk unpraktische Lücke hinterlässt. Ohne entsprechendes Tischgespräch bleibt das Spiel überwiegend sachlich.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "take_that"
+    ],
+    "description": "Der einzige ausgeprägte Konflikt liegt in den Hinterhalten: Ein anderer Spieler wählt die Position der Monsterform und versucht typischerweise, wertvolle Flächen zu blockieren oder viele offene Nachbarfelder zu erzeugen. Der Schaden ist lokal und Teil eines ansonsten persönlichen Puzzles.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Ablauf besitzt einen klaren Rhythmus aus Karte aufdecken, Optionen prüfen und gleichzeitig einzeichnen. Anfangs gehen Entscheidungen meist zügig, später verlangsamt sich das Tempo, weil weniger Platz verfügbar ist und jede Form mehr Folgewirkungen hat. Saisonwertungen setzen regelmäßige Zäsuren und verschieben anschließend die Prioritäten.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Durch simultanes Spielen ist die wahrgenommene Wartezeit sehr gering. Verzögerungen entstehen, wenn jemand eine komplexe Platzierung lange analysiert oder bei einem Hinterhalt mehrere Blätter nacheinander bearbeitet werden; auch dann bleibt der Ablauf meist übersichtlich.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundhandlung ist schnell verständlich, doch räumliche Meisterschaft verlangt, mehrere Wertungsziele über verschiedene Zeithorizonte zu verbinden und dabei zukünftige Formen nicht durch schlechte Lückenbildung auszuschließen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Das leere Raster bietet viel Freiheit. Man legt erste Geländeanker an, richtet sich nach den früh relevanten Wertungen und versucht, die Karte nicht vorschnell in unflexible Bereiche zu zerschneiden.",
+    "midgame": "Die Landschaftsgruppen nehmen Gestalt an, frühere Entscheidungen beginnen sich gegenseitig zu verstärken oder zu behindern, und neue Wertungspaare verändern die Prioritäten. Hinterhalte können vorbereitete Räume besetzen und erzwingen lokale Reparaturarbeit.",
+    "endgame": "Der verbleibende Platz wird zum Engpass. Kleine Lücken, offene Monsterkanten und die letzte Wertung bestimmen, welche Formen noch sinnvoll unterzubringen sind; die Schlussphase ist meist enger und rechenintensiver als der Beginn.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Unterschiedliche Kombinationen der Wertungskarten verändern, welche Geländeformen und räumlichen Beziehungen gefragt sind. Die Reihenfolge der Erkundungen und Hinterhalte sorgt dafür, dass selbst dieselbe Zielkombination anders gelöst werden muss. Das Grundsystem bleibt konstant und die Gruppe beeinflusst das Erlebnis nur begrenzt, abgesehen von der Schärfe der Monsterplatzierungen."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend getrennte persönliche Landkarten",
+      "why_it_may_bother_some_players": "Außer bei Hinterhalten beeinflussen die Entscheidungen anderer weder die eigenen verfügbaren Aktionen noch den persönlichen Plan; wer dauernde Wechselwirkung erwartet, kann das gemeinsame Spiel als paralleles Solitär empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Fremdplatzierte Monster",
+      "why_it_may_bother_some_players": "Ein Mitspieler darf gezielt eine ungünstige Form in die eigene sorgfältig geplante Karte zeichnen. Obwohl der Eingriff begrenzt ist, kann er sich in einem sonst kontrollierten Puzzle unverhältnismäßig störend anfühlen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumlich ähnliche Platzierungsoptionen",
+      "why_it_may_bother_some_players": "Späte Karten können zahlreiche Drehungen und Positionen erlauben, deren Auswirkungen auf mehrere Wertungen schwer vollständig zu vergleichen sind. Grübler können dadurch den sonst flüssigen Simultanablauf bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen ungünstiger Lücken",
+      "why_it_may_bother_some_players": "Einmal eingezeichnete Felder bleiben bestehen. Früh erzeugte schmale Taschen oder schlecht gesetzte Grenzen können erst viel später als kaum reparierbare Einschränkung sichtbar werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der Reihenfolge der Erkundungskarten",
+      "why_it_may_bother_some_players": "Eine benötigte Geländeart oder passende Form kann spät oder gar nicht im gewünschten Zeitfenster erscheinen. Da alle denselben Input erhalten, ist der Zufall vergleichsweise symmetrisch, kann individuelle Pläne aber dennoch unterschiedlich gut bedienen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Polyominoformen räumlich optimieren und schwierige Lücken vermeiden",
+      "mehrere offen bekannte Wertungsziele in einem gemeinsamen Plan verbinden möchten",
+      "taktische Anpassung an zufällig aufgedeckte Vorgaben mögen",
+      "gleichzeitiges Spielen mit sehr wenig Wartezeit schätzen",
+      "ein überwiegend ruhiges, persönliches Puzzle mit kleinen interaktiven Störmomenten suchen",
+      "Freude daran haben, am Ende eine sichtbar gewachsene individuelle Karte zu betrachten"
+    ],
+    "less_suitable_for_players_who": [
+      "ständige direkte Interaktion oder Konkurrenz um einen gemeinsamen Spielraum erwarten",
+      "gezielte Eingriffe in den eigenen Spielbereich grundsätzlich frustrierend finden",
+      "räumliche Polyomino-Puzzles und das Abwägen vieler ähnlicher Platzierungen nicht mögen",
+      "Fehler unkompliziert korrigieren oder einen verbauten Plan leicht neu ausrichten möchten",
+      "eine stark erzählerische oder immersive Kartographenrolle suchen",
+      "vollständig planbare Aufgaben ohne zufällige Kartenreihenfolge bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "multiplayer_solitaire",
+      "high_agency",
+      "methodical"
+    ],
+    "similar_experience_tags": [
+      "spatial_flip_and_write",
+      "parallel_optimization_puzzle",
+      "polyomino_puzzle",
+      "variable_scoring_puzzle",
+      "low_interaction_strategy"
+    ],
+    "primary_experience_family": "Räumliches Flip-and-Write-Optimierungsspiel",
+    "secondary_experience_families": [
+      "Polyomino-Puzzle",
+      "Paralleles Wertungszielspiel",
+      "Taktisches Kartenzeichnen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Der Kartograph ist ein räumliches Flip-and-Write, bei dem alle dieselben aufgedeckten Geländeformen in ein persönliches Raster einzeichnen. Der Kernreiz liegt darin, jede Platzierung für mehrere offen bekannte Wertungsziele nutzbar zu machen, ohne unfüllbare Lücken zu erzeugen. Da jeweils andere Zielpaare pro Jahreszeit punkten, verbindet das Spiel langfristige Planung mit laufender taktischer Anpassung an die Kartenfolge. Die Interaktion ist gering: Meist optimiert jeder parallel, nur Hinterhalte erlauben anderen, störende Monster in die eigene Karte zu setzen. Das Spiel wirkt ruhig, konzentriert und zunehmend eng, bietet hohe Entscheidungskontrolle bei moderatem Kartenzufall und fast keine Wartezeit. Es passt besonders zu Spielern, die Polyomino-Puzzles, variable Wertungsbedingungen und persönliche Optimierung mögen, aber keine dauernde direkte Konkurrenz benötigen.",
+    "preference_match_signals": [
+      "mag räumliche Polyomino-Puzzles",
+      "mag variable Wertungsziele",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag paralleles Spielen",
+      "möchte wenig Downtime",
+      "mag persönliche Optimierung",
+      "mag überwiegend hohe Entscheidungskontrolle"
+    ],
+    "preference_mismatch_signals": [
+      "möchte hohe direkte Spielerinteraktion",
+      "mag kein Multiplayer-Solitär",
+      "mag keine Eingriffe in den eigenen Spielbereich",
+      "mag keine räumlichen Optimierungsaufgaben",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starke narrative Immersion"
+    ],
+    "comparison_keywords": [
+      "flip_and_write",
+      "polyomino",
+      "spatial_puzzle",
+      "variable_scoring",
+      "parallel_play",
+      "low_interaction",
+      "low_downtime",
+      "optimization",
+      "tactical_adaptation",
+      "long_term_planning",
+      "shared_input",
+      "monster_ambush",
+      "high_agency"
+    ],
+    "embedding_text": "Der Kartograph ist ein räumliches Flip-and-Write, in dem alle dieselben Erkundungskarten sehen und die gezeigten Polyominoformen in persönliche Raster einzeichnen. Zentrale Entscheidungen betreffen Position, Drehung, Spiegelung sowie häufig die Wahl von Geländeart oder Form. Vier offen bekannte Wertungsziele werden über die Jahreszeiten in wechselnden Paaren abgerechnet. Dadurch soll jede Eintragung aktuelle Punkte liefern, spätere Zielkombinationen vorbereiten und zugleich flexible Restflächen bewahren. Der Kartenstapel erzeugt moderate Unsicherheit: Benötigte Geländearten und Formen erscheinen nicht zuverlässig zum gewünschten Zeitpunkt, doch die freie Platzierung vermittelt hohe Kontrolle. Die Interaktion ist niedrig und das Spiel hat eine deutliche Multiplayer-Solitär-Tendenz. Eine Ausnahme bilden Hinterhalte, bei denen Mitspieler Monsterformen gezielt ungünstig in fremde Karten einzeichnen; diese lokalen Take-that-Momente können offene Nachbarfelder bestrafen und vorbereitete Räume blockieren. Fast alle Entscheidungen erfolgen gleichzeitig, weshalb die Downtime gering bleibt, obwohl gründliche räumliche Analyse den Ablauf bremsen kann. Das Spielgefühl ist ruhig, fokussiert, puzzelig und im Verlauf zunehmend angespannt, weil Platz knapp wird und früh erzeugte Lücken dauerhaft bleiben. Das Kartographiethema unterstützt das sichtbare Entstehen einer Landschaft, bleibt aber hinter dem abstrakten Optimierungspuzzle zurück. Typische Emotionen sind Befriedigung über Mehrfachwertungen, Druck vor Saisonenden, Bedauern über verbaute Flächen und gelegentliche Schadenfreude bei Monstern. Besonders passend ist es für Spieler, die Polyomino-Puzzles, variable Wertungsbedingungen, paralleles Spielen und taktisch flexible Langzeitplanung mögen; weniger passend für Gruppen, die dauernde Interaktion, starke Erzählung oder leicht korrigierbare Fehler suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

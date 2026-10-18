@@ -1,0 +1,125 @@
+{
+  "id": 434654,
+  "name": "Toy Battle",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2025,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.49,
+  "rating": 7.84,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag räumliche Positionskämpfe",
+    "mag kurze und relevante Züge",
+    "mag offene Bedrohungen und Gegenbedrohungen",
+    "mag variable Schlachtfelder",
+    "akzeptiert moderaten Ziehzufall"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "möchte einen ungestörten eigenen Aufbau",
+    "mag keinen Zufall in taktischen Duellen",
+    "möchte Fehler leicht korrigieren können",
+    "sucht starke Kommunikation oder Verhandlung",
+    "sucht ausgeprägtes narratives Erleben"
+  ],
+  "comparison_keywords": [
+    "spatial_duel",
+    "high_interaction",
+    "area_control",
+    "majority_competition",
+    "route_building",
+    "tactical",
+    "reactive",
+    "unit_abilities",
+    "dual_victory_conditions",
+    "low_downtime",
+    "moderate_luck",
+    "variable_battlefields"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Duell setzt man Spielzeugtruppen mit unterschiedlichen Fähigkeiten auf ein verzweigtes Schlachtfeld, um das gegnerische Hauptquartier zu erreichen oder genügend Medaillen zu sammeln. Jeder Einsatz verändert Mehrheiten, Wege und mögliche Folgezüge, sodass einfache Regeln einen scharf taktischen Positionskampf erzeugen. Die Partie fühlt sich schnell, konfrontativ und von kleinen Tempovorteilen geprägt an.",
+    "core_hook": "Jede neue Figur muss an die eigene Stellungskette anschließen, wodurch Mehrheitenkampf und Wegbau zu einem einzigen taktischen Problem verschmelzen.",
+    "player_mindset": "Wo kann ich meine Verbindungslinie ausbauen, ohne dem Gegner einen entscheidenden Durchbruch oder eine wertvolle Mehrheit zu überlassen?"
+  },
+  "compact_summary": "Toy Battle ist ein hochinteraktives taktisches Duell, in dem Spielzeugtruppen entlang einer eigenen verbundenen Stellungslinie eingesetzt werden. Jede Figur bringt Stärke und eine besondere Fähigkeit ein; Ziel ist ein Durchbruch zum gegnerischen Hauptquartier oder der Gewinn über Medaillenfelder. Der Kernreiz liegt im räumlichen Abwägen von Mehrheiten, Anschlusswegen, Timing und konkurrierenden Bedrohungen. Die offene Brettlage vermittelt hohe Kontrolle, während gezogene Truppen und gegnerische Züge laufende Improvisation verlangen. Kommunikation spielt kaum eine Rolle, Aufmerksamkeit während fremder Züge dagegen sehr. Das Spiel wirkt konzentriert, konfrontativ und zügig, bestraft übersehene Wege aber deutlich. Es passt besonders zu Spielern, die kompakte Positionskämpfe, direkte Gegenwehr und wechselnde Schlachtfelder mögen, ohne ein vollständig deterministisches abstraktes Spiel zu verlangen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte taktische Duelle auf einem vollständig gemeinsamen Spielfeld mögen",
+      "gerne räumliche Verbindungen, Engstellen und lokale Mehrheiten gegeneinander abwägen",
+      "kurze Züge mit hoher Positionsrelevanz bevorzugen",
+      "auf gegnerische Drohungen reagieren und zugleich eigene Gegenbedrohungen aufbauen möchten",
+      "moderaten Ziehzufall als Anstoß zur Improvisation akzeptieren",
+      "durch wechselnde Schlachtfelder unterschiedliche taktische Probleme erkunden möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ihren eigenen Aufbau möglichst ohne gegnerische Eingriffe verfolgen möchten",
+      "ein vollständig deterministisches abstraktes Duell suchen",
+      "direkten Positionsverlust und Blockaden frustrierend finden",
+      "vor allem erzählerische Immersion oder soziale Kommunikation erwarten",
+      "Fehler gern über einen langen Zeitraum wieder ausgleichen möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Gezogene Truppen begrenzen die aktuellen Optionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ein vollständig berechenbares abstraktes Duell erwartet, kann es als störend empfinden, wenn eine benötigte Stärke oder Fähigkeit nicht rechtzeitig verfügbar ist."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Übersehene Wege und Tempoverluste werden deutlich bestraft",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die kompakte Front lässt manchmal nur wenig Zeit, einen geöffneten Durchbruch oder eine falsch priorisierte Verteidigung zu korrigieren."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Fortschritt entsteht durch unmittelbaren Positionskampf",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Spieler, die ihren eigenen Bereich ungestört entwickeln möchten, finden hier kaum Rückzugsmöglichkeiten vor gegnerischem Druck."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere räumliche Folgen müssen gleichzeitig geprüft werden",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Bei engen Stellungen kann die Kombination aus Mehrheiten, Verbindungen, Fähigkeiten und zwei Siegbedingungen zu längeren Denkpausen führen."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Schlachtfelder und Truppenfähigkeiten verlangen Erfahrung in der Bewertung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Unterschiedliche Kartenlagen können zunächst ungleich wirken, wenn Engstellen, Sonderregeln oder der situative Wert einzelner Truppen noch nicht verstanden werden."
+    }
+  ]
+}

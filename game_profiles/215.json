@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Tichu",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Tichu ist ein partnerschaftliches Climbing-Spiel, in dem man Einzelkarten und Kombinationen ausspielt, überbietet und versucht, die eigene Hand vor den Gegnern zu leeren. Der Reiz liegt weniger im blossen Ablegen als im Lesen des Kartenflusses, im indirekten Zusammenspiel mit dem Partner und in riskanten Ansagen auf den eigenen Erfolg. Partien fühlen sich kompetitiv, taktisch und zunehmend psychologisch an.",
+    "core_hook": "Ein präzises Partnerspiel verbindet das Überbieten von Kartenkombinationen mit wortloser Kooperation, asymmetrischen Sonderkarten und riskanten Tichu-Ansagen.",
+    "player_mindset": "Welche hohen Karten und Kombinationen sind noch im Umlauf, wie kann ich meinem Partner die Führung zuspielen, und ist meine Hand stark genug für eine riskante Ansage?",
+    "one_paragraph_summary": "Tichu ist ein stark interaktives Team-Kartenspiel, dessen einfache Grundidee durch Kombinationen, Bomben, vier Sonderkarten und die Wertung beträchtliche Tiefe erhält. Man verwaltet nicht nur die eigene Hand, sondern beobachtet genau, wer welche Farben und Kartenhöhen nicht mehr bedienen kann, wann ein Gegner die Kontrolle über einen Stich gewinnen könnte und welche Absicht hinter dem Spiel des Partners steckt. Glück bestimmt die Ausgangshand, doch Kartentausch, Timing, Gedächtnis und Kooperation geben erfahrenen Teams viel Einfluss. Spannung entsteht besonders durch knappe Ausstiege, überraschende Bomben und Tichu-Ansagen, die eine Runde deutlich aufwerten oder bestrafen."
+  },
+  "core_experience": {
+    "what_you_do": "Man tauscht zu Beginn Karten mit allen anderen aus, spielt danach reihum Einzelkarten oder zulässige Kombinationen und muss die aktuell ausliegende Kombination in gleicher Form überbieten oder passen. Wer einen Stich übernimmt, eröffnet die nächste Folge und bestimmt damit deren Form. Im Team versucht man, mindestens einen Partner früh aussteigen zu lassen, wertvolle Karten zu sichern und durch Tichu-Ansagen zusätzliche Punkte zu gewinnen.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Handstruktur gezielt auflösen",
+        "explanation": "Gute Züge hängen davon ab, ob man Paare, Folgen und Full Houses bewahrt oder aufbricht und wie man problematische Einzelkarten rechtzeitig loswird."
+      },
+      {
+        "type": "cooperation",
+        "label": "Wortlose Partnerschaft",
+        "explanation": "Direkte Absprachen über Karten sind nicht vorgesehen; Kooperation entsteht durch Kartentausch, bewusstes Passen, das Überlassen von Stichen und das Deuten gespielter Kombinationen."
+      },
+      {
+        "type": "timing",
+        "label": "Kontrolle im richtigen Moment",
+        "explanation": "Hohe Karten und Bomben sind besonders wertvoll, wenn sie die Führung übernehmen, einen Partner schützen oder einen gegnerischen Ausstieg verhindern."
+      },
+      {
+        "type": "risk_management",
+        "label": "Tichu-Ansagen als kalkuliertes Risiko",
+        "explanation": "Die Ansage, als Erster auszusteigen, erhöht den Einsatz einer Hand und zwingt das Team, Kartenstärke, Sitzordnung und Unterstützung realistisch einzuschätzen."
+      },
+      {
+        "type": "information_management",
+        "label": "Kartenfluss lesen",
+        "explanation": "Aus Pässen, bereits gespielten Kombinationen und dem anfänglichen Tausch leitet man ab, welche Gefahren und Ausstiegsmöglichkeiten noch bestehen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die feste Partnerschaft erzeugt intensive Kooperation, obwohl konkrete Karteninformationen nicht offen besprochen werden.",
+      "Vier Sonderkarten verändern Führung, Wertung und Timing auf jeweils eigene Weise, ohne den Kern des Climbing-Spiels zu verdrängen.",
+      "Bomben dürfen den normalen Zugfluss durchbrechen und halten selbst scheinbar sichere Ausstiege unter Vorbehalt.",
+      "Tichu- und Grand-Tichu-Ansagen machen die Einschätzung der eigenen Hand zu einer sichtbaren Wette mit erheblicher Punktwirkung.",
+      "Der Kartentausch mit Partner und Gegnern liefert zugleich Unterstützung, Störung und belastbare Teilinformationen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 1,
+    "parallel_play": 4,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 1,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede ausgespielte Kombination verändert unmittelbar, wer noch mitgehen kann, wer die Führung erhält und ob Partner oder Gegner aussteigen. Passen, Überbieten, Bomben und der Kartentausch sind ständig auf andere Personen bezogen.",
+    "tension": "Ansagen, knappe Hände, wertvolle Punktekarten und die Möglichkeit einer Bombe sorgen dafür, dass selbst ein scheinbar kontrollierter Stich unsicher bleibt. Besonders die letzten Karten einer Hand erzeugen hohen Druck.",
+    "confrontation": "Die Teams blockieren Ausstiege, zwingen einander zum Verbrauch hoher Karten und kämpfen um wertvolle Stiche. Die Gegnerschaft ist deutlich, aber überwiegend kartentaktisch statt persönlich oder destruktiv.",
+    "planning_vs_reacting": "Die anfängliche Handstruktur erlaubt einen groben Plan für Kombinationen und Ausstieg, doch neue Informationen, gegnerische Eröffnungen und das Verhalten des Partners verlangen fast fortlaufende Anpassung.",
+    "uncertainty_and_luck": "Die zufällige Handverteilung beeinflusst Chancen und Ansagen spürbar. Der Kartentausch, das Lesen gespielter Karten und die vielen Timing-Entscheidungen begrenzen den Zufall, beseitigen ihn aber nicht.",
+    "communication": "Geselliges Tischgespräch ist möglich, konkrete Kartenabsprachen würden jedoch den Kern der verdeckten Partnerschaft unterlaufen. Die wichtigste Kommunikation erfolgt indirekt über Tausch, Spielzüge und Pässe.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und jeder fremde Zug kann die eigene Option verändern. Vorausplanung ist möglich, aber nur begrenzt parallel, weil man den Kartenfluss aufmerksam verfolgen sollte.",
+    "humor": "Komik entsteht gelegentlich aus missverstandenen Partnersignalen, überraschenden Bomben oder spektakulär gescheiterten Ansagen. Sie ist ein Nebenprodukt der Gruppe und nicht der eigentliche Systemzweck.",
+    "emotional_intensity": "Erfolgreiche Ansagen, Rettungszüge des Partners und unerwartete Unterbrechungen erzeugen Triumph, Erleichterung oder deutlichen Frust. Die Teamstruktur verstärkt sowohl gemeinsame Erfolge als auch das Bedauern über Fehler.",
+    "theme": "Die chinesisch anmutende Gestaltung und Benennung geben Atmosphäre, doch das Erlebnis bleibt im Kern abstraktes Kartenmanagement. Die Mechanismen bilden keine ausgeprägte thematische Handlung ab.",
+    "player_agency": "Trotz zufälliger Hände entscheiden Kartentausch, Kombinationserhalt, Führungskontrolle, Passen und Kooperation häufig über den Ausgang. Über mehrere Hände setzt sich Können deutlich durch.",
+    "mistakes_and_recovery": "Eine zu frühe hohe Karte, ein falsch aufgebrochenes Set oder ein missverstandenes Partnersignal kann eine Hand dauerhaft kippen. Über die Gesamtpartie sind Rückschläge durch spätere Hände und erfolgreiche Ansagen jedoch aufholbar."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "blocking",
+      "cooperation",
+      "racing",
+      "indirect_competition",
+      "information_exchange",
+      "positional_pressure"
+    ],
+    "description": "Interaktion ist der Kern jeder Hand: Man überbietet Gegner, lässt dem Partner bewusst die Führung, blockiert drohende Ausstiege und entscheidet, wann man passt oder eine Bombe einsetzt. Der Kartentausch schafft schon vor dem ersten Stich wechselseitige Abhängigkeiten und Hinweise. Selbst ohne verbale Verhandlung ist das Spiel sozial lesbar, weil fast jeder Zug eine Botschaft oder Konsequenz für beide Teams besitzt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "information_management",
+      "cooperation",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen drehen sich um die Struktur der eigenen Hand, die Kontrolle über die nächste Eröffnung und die vermuteten Restkarten aller Beteiligten. Man wägt ab, ob eine Kombination jetzt effizient ist, ob man dem Partner Raum geben sollte und welche Reserve gegen einen gegnerischen Ausstieg nötig bleibt.",
+    "interesting_dilemmas": "Eine starke Kombination kann sofort einen Stich sichern, später aber als einzige Möglichkeit fehlen, die Führung zurückzugewinnen. Ebenso kann das Überbieten eines Gegners den Partner unbeabsichtigt blockieren. Bei einer Ansage verschiebt sich die Priorität zusätzlich: Der angesagte Spieler muss unterstützt werden, ohne den Gegnern zu viel Kontrolle oder Punkte zu überlassen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler sind oft nicht rückgängig zu machen, weil ausgespielte Karten und aufgebrochene Kombinationen verloren sind. Besonders falsches Timing bei Sonderkarten, Bomben oder der Unterstützung einer Ansage kann eine ganze Hand entscheiden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information"
+    ],
+    "description": "Die eigene Hand ist bekannt, die Verteilung der übrigen Karten jedoch nur teilweise aus dem Tausch und dem bisherigen Spiel ableitbar. Pässe liefern Hinweise, können aber mehrere Ursachen haben. Bomben und Sonderkarten machen die tatsächliche Kontrolle eines Stichs zusätzlich unsicher.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstraktes chinesisch gerahmtes Kartenspiel mit benannten Sonderkarten",
+    "integration_level": "decorative",
+    "description": "Bezeichnungen und Gestaltung verleihen dem Spiel eine erkennbare kulturelle Rahmung, doch die zentralen Entscheidungen ergeben sich aus Kartenrang, Kombinationen und Teamtaktik. Eine thematische Rolle oder fortlaufende Handlung entsteht kaum.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten und Kombinationen verschwinden, wer passt, wie viele Karten jeder noch hält und ob Partner oder Gegner auf einen Ausstieg hinarbeiten. Da Bomben ausserhalb der normalen Reihenfolge gespielt werden können und jeder Zug die Lage verändert, bleibt man fast ständig aufmerksam.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "rivalry",
+      "triumph"
+    ],
+    "secondary": [
+      "anticipation",
+      "relief",
+      "frustration",
+      "regret",
+      "surprise",
+      "camaraderie"
+    ],
+    "description": "Tichu erzeugt den Druck, die eigene Hand sauber zu Ende zu spielen und zugleich die Absichten des Partners richtig zu lesen. Gelungene Übergaben und erfolgreiche Ansagen fühlen sich wie gemeinsame taktische Leistungen an; eine übersehene Bombe oder ein falsches Überbieten kann dagegen sofortiges Bedauern auslösen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht vor allem durch die Reaktionen der Gruppe auf riskante Ansagen, misslungene Partnerschaft und überraschende Wendungen. Das Regelsystem selbst zielt stärker auf Spannung und taktische Befriedigung als auf Komik.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "information_warfare"
+    ],
+    "description": "Die Teams kämpfen um Führung und Ausstiegsreihenfolge. Gegner werden durch passende Eröffnungen, hohe Überbietungen und zurückgehaltene Bomben unter Druck gesetzt; zugleich muss man vermeiden, den eigenen Partner zu behindern. Konflikt ist direkt spürbar, bleibt aber innerhalb des Kartenwettstreits.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Hände verlaufen in schnellen, klaren Spielimpulsen: Kombination legen, überbieten oder passen. Der Rhythmus beschleunigt sich häufig, wenn mehrere Personen passen, kann aber bei komplexen Händen oder kritischen Endphasen kurz stocken. Bomben schaffen plötzliche Unterbrechungen und dramatische Kontrollwechsel.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Formale Wartezeit ist gering, und fremde Züge sind unmittelbar relevant. Wer Karten mitzählt und Partnersignale deutet, ist auch ausserhalb des eigenen Zuges aktiv eingebunden.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundfolge des Überbietens ist schnell verständlich, doch die zulässigen Kombinationen, Sonderkarten und Wertungsfolgen benötigen Eingewöhnung. Meisterschaft entsteht vor allem aus Kartenlesen, Timing und eingespielter Partnerschaft, nicht aus zusätzlicher Regelkenntnis.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Kartentausch und mögliche Ansagen setzen sofort Prioritäten. Die ersten Ausspiele dienen oft dazu, Handstruktur zu verbessern, Informationen zu sammeln oder einem Teammitglied Kontrolle zu verschaffen.",
+    "midgame": "Mit jeder gespielten hohen Karte werden Restverteilungen besser lesbar. Teams kämpfen um Führung, bewahren Antworten auf drohende Ausstiege und passen ihre Unterstützung an.",
+    "endgame": "Wenige Restkarten machen Absichten sichtbar und jeden Führungswechsel entscheidend. Bomben, Sonderkarten und die genaue Sitzreihenfolge können einen sicher geglaubten Ausstieg noch verhindern oder ermöglichen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Das Kartenset und die Regeln bleiben konstant, doch wechselnde Handstrukturen, Tauschentscheidungen, Ansagen und Partnersituationen erzeugen sehr unterschiedliche taktische Probleme. Mit wachsender Erfahrung verändert sich das Spiel deutlich, weil Kartengedächtnis, Konventionen und das Lesen des Partners wichtiger werden."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von einer eingespielten und ähnlich erfahrenen Runde",
+      "why_it_may_bother_some_players": "Starke Unterschiede bei Kartenkenntnis und Partnerspiel können eine Seite deutlich benachteiligen und die taktische Feinheit überdecken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Vorteil durch Kartenzählen und Erinnern gespielter Kombinationen",
+      "why_it_may_bother_some_players": "Wer den Kartenfluss nicht verfolgen möchte oder kann, übersieht häufiger Bombengefahren, Restkarten und sichere Ausstiegslinien.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Irreversible Timing- und Partnerschaftsfehler",
+      "why_it_may_bother_some_players": "Ein unpassendes Überbieten oder das Aufbrechen einer wichtigen Kombination lässt sich innerhalb derselben Hand oft nicht mehr korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Ungleich starke Ausgangshände",
+      "why_it_may_bother_some_players": "Einzelne Hände können durch die Verteilung klar bessere Ansage- oder Ausstiegschancen bieten, auch wenn Können und mehrere Runden den Effekt abfedern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Sonderfälle bei Kombinationen und Spezialkarten",
+      "why_it_may_bother_some_players": "Die vier Sonderkarten, Bomben und einzelne Kombinationsregeln erzeugen anfangs mehr Rückfragen, als die einfache Grundidee erwarten lässt.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne feste Partnerschaften mit indirekter, wortloser Kooperation spielen",
+      "den Kartenfluss aufmerksam verfolgen und aus Pässen Informationen ableiten",
+      "taktische Anpassung mit längerfristigem Handmanagement verbinden möchten",
+      "riskante Ansagen und dadurch erhöhte emotionale Einsätze mögen",
+      "Freude an wiederholtem Spielen und wachsender gemeinsamer Meisterschaft haben",
+      "direkte Konkurrenz ohne destruktive Angriffe auf einen persönlichen Spielbereich schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein weitgehend solitäres oder entspanntes Kartenspiel suchen",
+      "ungern Verantwortung für einen Teampartner tragen",
+      "Kartenzählen und das Erinnern bereits gespielter Karten vermeiden möchten",
+      "ungleiche Ausgangshände grundsätzlich als unfair empfinden",
+      "irreversible Fehler und missverstandene Partnersignale stark frustrierend finden",
+      "ein ausgeprägtes Thema oder erzählerisches Rollengefühl erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "group_dependent",
+      "unforgiving",
+      "race_like",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "partnership_climbing_game",
+      "tactical_hand_management",
+      "silent_team_coordination",
+      "high_interaction_card_game",
+      "risk_reward_racing"
+    ],
+    "primary_experience_family": "Partnerschaftliches Climbing- und Handmanagement-Spiel",
+    "secondary_experience_families": [
+      "Taktisches Teamspiel",
+      "Informations- und Timing-Spiel",
+      "Risiko-Ansagespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Tichu ist ein partnerschaftliches Climbing-Spiel, in dem Karten einzeln oder als Kombinationen überboten werden, bis die Beteiligten ihre Hände geleert haben. Der Kernreiz liegt in der Verbindung aus Handmanagement, Kartenlesen und wortloser Teamkoordination: Man passt bewusst, überlässt Führung, blockiert Gegner und deutet die Züge des Partners. Tichu-Ansagen setzen zusätzliche Punkte auf den eigenen frühen Ausstieg und erhöhen Risiko und Spannung. Zufällige Hände beeinflussen die Ausgangslage, doch Kartentausch, Timing, Gedächtnis und taktische Anpassung schaffen hohe Entscheidungswirksamkeit. Die Züge sind schnell und fremde Aktionen ständig relevant. Besonders passend ist das Spiel für Gruppen, die wiederholt zusammenspielen, kompetitive Partnerschaft, knappe Endphasen und wachsende Meisterschaft mögen.",
+    "preference_match_signals": [
+      "mag hohe Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag partnerschaftliche Kooperation",
+      "mag anspruchsvolles Handmanagement",
+      "mag Kartenlesen und Gedächtnis",
+      "mag riskante Ansagen",
+      "mag geringe Downtime",
+      "mag Spiele mit wachsender Meisterschaft"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Teamabhängigkeit",
+      "mag keinen Einfluss zufälliger Kartenverteilung",
+      "möchte gespielte Karten nicht verfolgen",
+      "mag keine harten Timingfehler",
+      "sucht starke thematische Immersion",
+      "bevorzugt weitgehend solitäre Optimierung"
+    ],
+    "comparison_keywords": [
+      "climbing",
+      "partnership",
+      "hand_management",
+      "high_interaction",
+      "silent_cooperation",
+      "card_counting",
+      "timing",
+      "risk_reward",
+      "tactical",
+      "low_downtime",
+      "bombs",
+      "racing"
+    ],
+    "embedding_text": "Tichu ist ein hochinteraktives Partnerschafts-Kartenspiel, in dem Einzelkarten und festgelegte Kombinationen überboten werden. Ziel jeder Hand ist nicht nur das schnelle Ablegen, sondern die richtige Ausstiegsreihenfolge für das eigene Team und der Gewinn wertvoller Karten. Die zentralen Entscheidungen betreffen Handstruktur, Führungskontrolle, Timing hoher Karten, bewusstes Passen und die Frage, ob eine Tichu-Ansage das Risiko wert ist. Kooperation erfolgt weitgehend indirekt: Der anfängliche Kartentausch, ausgespielte Kombinationen und das Überlassen eines Stichs vermitteln Absichten, ohne konkrete Karten offen abzusprechen. Gegner werden blockiert, zu hohen Ausspielen gezwungen oder durch zurückgehaltene Bomben überrascht. Zufällige Hände schaffen unterschiedliche Ausgangslagen, doch Kartentausch, Kartengedächtnis, Wahrscheinlichkeitsabschätzung und taktische Anpassung geben erfahrenen Teams hohe Kontrolle über mehrere Hände. Das Spielgefühl ist fokussiert, kompetitiv und angespannt; besonders die letzten Karten und riskanten Ansagen erzeugen Triumph, Erleichterung, Frust oder gemeinsames Bedauern. Fremde Züge sind ständig relevant, weshalb kaum wahrgenommene Downtime entsteht. Das chinesisch gerahmte Thema bleibt dekorativ und erzeugt wenig Rollengefühl. Reibung entsteht durch irreversible Fehler, die Gedächtnislast und Leistungsunterschiede zwischen Partnern. Tichu passt zu Spielern, die wiederholtes Lernen, wortlose Teamkoordination, Kartenlesen und knappe taktische Endphasen mögen, weniger zu Gruppen, die solitäre Planung, starke thematische Immersion oder geringe Verantwortung gegenüber einem Partner bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humor und wahrgenommene Gruppendynamik hängen stark von der konkreten Runde ab.",
+      "Der Einfluss der Kartenverteilung wird je nach Erfahrungsniveau und betrachteter Zahl von Händen unterschiedlich wahrgenommen."
+    ]
+  }
+}

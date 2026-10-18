@@ -1,0 +1,127 @@
+{
+  "id": 7854,
+  "name": "YINSH",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2003,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 60,
+  "complexity": 2.62,
+  "rating": 7.7,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 9,
+    "tactical_adaptation": 9,
+    "uncertainty": 4,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 0,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 10,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag deterministische Spiele ohne Zufall",
+    "mag räumliche Mustererkennung",
+    "mag direkte Spielerinteraktion",
+    "mag langfristige Planung und taktische Anpassung",
+    "mag vollständige Information",
+    "mag knappe Regeln mit hoher strategischer Tiefe",
+    "mag konfrontative Duelle"
+  ],
+  "preference_mismatch_signals": [
+    "möchte ein starkes Thema oder eine Geschichte",
+    "mag keine folgenreichen eigenen Fehler",
+    "möchte wenig Variantenberechnung",
+    "mag keine abstrakten räumlichen Aufgaben",
+    "sucht soziale Kommunikation oder Verhandlung",
+    "wünscht Zufall als Ausgleich unterschiedlicher Spielstärke"
+  ],
+  "comparison_keywords": [
+    "abstract_strategy",
+    "perfect_information",
+    "deterministic",
+    "spatial_duel",
+    "marker_flipping",
+    "line_building",
+    "positional_conflict",
+    "high_interaction",
+    "high_agency",
+    "tactical_adaptation",
+    "long_term_planning",
+    "double_threats",
+    "self_balancing_progress"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell bewegt man Ringe über ein hexagonales Raster; übersprungene Marker werden dabei auf ihre andere Farbe gedreht. Ziel ist es, wiederholt Reihen aus fünf eigenen Markern zu bilden und dafür eigene Ringe vom Brett zu nehmen. Der Reiz liegt in der ungewöhnlichen Verbindung aus räumlicher Vorausplanung, taktischen Kettenreaktionen und einem Fortschritt, der zugleich die eigene Bewegungsfreiheit verringert.",
+    "core_hook": "Jeder erzielte Teilerfolg entfernt einen eigenen Ring und schwächt damit zugleich die künftigen Handlungsmöglichkeiten.",
+    "player_mindset": "Welche Ringbewegung verändert das Farbmuster zu meinen Gunsten, ohne dem Gegner durch dieselben Drehungen eine stärkere Reihe oder einen taktischen Gegenschlag zu eröffnen?"
+  },
+  "compact_summary": "YINSH ist ein deterministisches abstraktes Duell auf einem gemeinsamen hexagonalen Raster. Man bewegt Ringe über Markerketten, wendet dabei übersprungene Marker und versucht, Reihen aus fünf eigenen Markern zu bilden. Jeder Zug verändert zugleich Linien, Farben, Bewegungswege und die Position eines Rings, weshalb räumliche Planung und taktische Neubewertung eng verbunden sind. Die Interaktion ist sehr hoch, obwohl weder gesprochen noch mit Sondereffekten angegriffen wird: Beide Seiten formen dasselbe Brett und können gegnerische Chancen direkt umkehren. Zufall und verdeckte Informationen fehlen vollständig. Besonders ist, dass eine gewertete Reihe zwar dem Sieg näherbringt, aber das Entfernen eines eigenen Rings verlangt und damit die künftige Flexibilität senkt. Geeignet ist es vor allem für Spieler, die anspruchsvolle, kontrollierte und konfrontative Denksportduelle mit hoher Eigenverantwortung mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Duelle mit vollständiger Information mögen",
+      "gerne räumliche Muster, Linien und mehrzügige Drohungen analysieren",
+      "eine enge Verbindung aus langfristiger Positionierung und taktischer Anpassung suchen",
+      "direkte Interaktion ohne Zufall, Verhandlung oder Sondereffekte bevorzugen",
+      "Freude daran haben, ein knappes Regelsystem über viele Partien zunehmend besser zu verstehen",
+      "mit folgenreichen eigenen Fehlern und einem starken Leistungsgefälle umgehen können"
+    ],
+    "less_suitable_for_players_who": [
+      "Thema, Rollen oder erzählerische Ereignisse als zentrale Motivation benötigen",
+      "Zufall oder verdeckte Informationen als Ausgleich unterschiedlicher Spielstärke wünschen",
+      "lange Denkpausen bei offenen, berechenbaren Stellungen vermeiden möchten",
+      "räumliche Linienmuster und abstrakte Vorausberechnung anstrengend finden",
+      "Fehler lieber schnell und ohne dauerhafte Folgen korrigieren möchten",
+      "soziale Kommunikation, Humor oder Verhandlung am Tisch suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele schwer vergleichbare Ringbewegungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Da ein Zug mehrere Marker wenden, Reihen verändern und den Ring neu positionieren kann, können gründliche Spieler lange Varianten berechnen und den Spielfluss bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Taktische Überseher werden deutlich bestraft",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine übersehene Linie oder Doppelbedrohung kann einen dauerhaften Wertungsnachteil erzeugen, ohne dass Zufall oder verdeckte Informationen als Erklärung dienen."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Nahezu vollständig abstraktes Spielgeschehen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Motivation aus Rollen, Weltaufbau oder erzählerischen Ereignissen zieht, findet hier fast ausschließlich geometrische und taktische Bedeutung."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Ein klarer taktischer Rückstand ist schwer aufzuholen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die selbstschwächende Wertung bremst den Führenden zwar, doch gegen präzises Spiel lassen sich verlorene Tempi und zugelassene Drohungsstrukturen oft nur begrenzt reparieren."
+    },
+    {
+      "type": "other",
+      "aspect": "Hohe Anforderungen an räumliche Mustererkennung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Diagonale Linien, Farbwechsel und künftige Ringwege müssen gleichzeitig erfasst werden; wer solche abstrakten Brettmuster schwer liest, kann sich dauerhaft orientierungslos fühlen."
+    }
+  ]
+}

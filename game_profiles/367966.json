@@ -1,0 +1,362 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Endeavor: Die Tiefsee",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man leitet ein Forschungsinstitut, verbessert dessen Fähigkeiten und entsendet U-Boote in eine gemeinsam erschlossene Tiefsee. Dort bewegt man sich zwischen modularen Meereszonen, sammelt Forschung, betreibt Naturschutz und veröffentlicht Entdeckungen. Der Reiz liegt in effizienten Aktionsketten auf einem zunehmend umkämpften gemeinsamen Plan, wobei die Partie kompetitiv, kooperativ oder allein gespielt werden kann.",
+    "core_hook": "Die gemeinsam entdeckte Tiefsee wird zugleich zum räumlichen Aktionsnetz, in dem jede Bewegung neue Möglichkeiten eröffnet und die Präsenz anderer Institute den Wert der eigenen Forschung verändert.",
+    "player_mindset": "Welche Institutsfähigkeit muss ich jetzt ausbauen, und wie verbinde ich Bewegung, Forschung, Naturschutz und Veröffentlichung zu einer effizienten Aktionsfolge, bevor andere die attraktivsten Positionen und Mehrheiten besetzen?",
+    "one_paragraph_summary": "Endeavor: Die Tiefsee verbindet den schrittweisen Ausbau eines Forschungsinstituts mit einem modular entstehenden gemeinsamen Spielplan. Die eigenen Plättchen bestimmen, welche Aktionen verfügbar sind und wie leistungsfähig sie ausfallen; zugleich verlangen Bewegung, Mehrheiten, begrenzte Einsatzorte und gemeinsame Forschungsleisten ständige Aufmerksamkeit für die Konkurrenz. Zufall prägt vor allem Aufbau und Entdeckung, während die eigentliche Partie stark durch Planung, Timing und Anpassung bestimmt wird. Das Thema wird durch Erkundung, Forschung und Naturschutz nachvollziehbar getragen, bleibt aber in seiner Ausführung überwiegend ein klar strukturiertes Optimierungs- und Positionsspiel."
+  },
+  "core_experience": {
+    "what_you_do": "Zu Beginn jeder Runde entwickelt man die vier Fähigkeiten des eigenen Instituts weiter, rekrutiert neue Spezialisten und aktiviert anschließend verfügbare Aktionsplättchen. Damit setzt und bewegt man U-Boote, erforscht Meereszonen, beteiligt sich an Naturschutzprojekten und veröffentlicht Forschungsergebnisse. Diese Aktionen liefern Fortschritt, neue Plättchen, Mehrheiten und Wertungsmöglichkeiten; entscheidend ist, die begrenzten Aktivierungen in einer sinnvollen Reihenfolge zu verketten und die eigene Präsenz auf dem gemeinsam wachsenden Tiefseeplan gezielt auszubauen.",
+    "central_appeal": [
+      {
+        "type": "engine_building",
+        "label": "Wachsendes Forschungsinstitut",
+        "explanation": "Verbesserte Institutsleisten und neu rekrutierte Spezialisten erweitern die Zahl und Stärke der möglichen Aktionen. Der Ausbau ist unmittelbar spürbar, weil spätere Runden deutlich längere und wirkungsvollere Aktionsfolgen erlauben."
+      },
+      {
+        "type": "optimization",
+        "label": "Effiziente Aktionsketten",
+        "explanation": "Jede Aktivierung ist begrenzt und ihre Reihenfolge wichtig. Gute Züge verbinden räumliche Positionierung, Leistenfortschritt, Plättchengewinn und Wertung so, dass eine Aktion die nächste vorbereitet."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Erkundung als Aktionsnetz",
+        "explanation": "Die modular entstehende Tiefsee ist kein bloßer Hintergrund: Reichweite, Zugänge und die Verteilung eigener U-Boote bestimmen, welche Forschungs- und Naturschutzaktionen erreichbar sind."
+      },
+      {
+        "type": "interaction",
+        "label": "Konkurrenz auf gemeinsamem Terrain",
+        "explanation": "Andere Institute besetzen Einsatzorte, konkurrieren um Mehrheiten und beeinflussen den Wert gemeinsamer Forschungsbereiche. Man muss ihre Präsenz und wahrscheinlichen nächsten Schritte fortlaufend berücksichtigen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Planung unter wechselnden Bedingungen",
+        "explanation": "Neu entdeckte Zonen und gegnerische Aktionen verändern die besten Wege. Langfristiger Institutsaufbau bleibt wichtig, doch die konkrete Aktionsfolge muss häufig an den aktuellen Spielplan angepasst werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Spielplan wird während der Partie entdeckt und bildet zugleich ein verzweigtes Netz erreichbarer Aktionen.",
+      "Die vier Institutsleisten steuern unterschiedliche Aspekte der eigenen Handlungsfähigkeit und machen Fortschritt unmittelbar funktional statt nur punkteträchtig.",
+      "Eigene Aktionsplättchen sind zugleich Personal, Aktionsquelle und Teil einer Engine, deren Kapazität von Runde zu Runde wächst.",
+      "Interaktion entsteht überwiegend durch Positionierung, Mehrheiten und Timing statt durch Angriffe oder Zerstörung.",
+      "Szenarien verändern Ziele, Aufbau und Wertungsanreize und erlauben kompetitive sowie kooperative Ausrichtungen innerhalb desselben Grundsystems."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 4,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle operieren auf derselben Karte und konkurrieren um wertvolle Positionen, Mehrheiten, Plättchen und günstige Zeitfenster. Die Interaktion ist deutlich, aber meist indirekt: Man verdrängt oder zerstört nichts, sondern macht Optionen knapper oder weniger attraktiv.",
+    "tension": "Druck entsteht aus begrenzten Aktivierungen, dem Wettlauf um Mehrheiten und der Frage, ob eine geplante Aktionskette nach fremden Zügen noch funktioniert. Die Spannung ist eher analytisch als dramatisch-chaotisch.",
+    "confrontation": "Konkurrenz ist ständig spürbar, bleibt jedoch überwiegend friedlich. Blockieren, Überbieten und das Wegnehmen günstiger Gelegenheiten ersetzen direkte Angriffe.",
+    "planning_vs_reacting": "Der Ausbau des Instituts verlangt mehrere Runden vorausreichende Entscheidungen, besonders bei Leisten und Spezialisten. Auf dem modularen Plan muss man zugleich taktisch reagieren, weil Entdeckungen und gegnerische Positionierung Reichweiten, Mehrheiten und Prioritäten verändern.",
+    "uncertainty_and_luck": "Variable Szenarien, modular aufgedeckte Zonen und die Entscheidungen der Konkurrenz verhindern vollständige Berechenbarkeit. Zufall setzt vor allem Rahmenbedingungen; Ergebnisse werden stärker durch Aktionsökonomie und Positionierung als durch einzelne Glücksmomente bestimmt.",
+    "communication": "Im kompetitiven Spiel ist verbale Kommunikation nicht erforderlich; Beobachtung des Spielplans genügt. Kooperative Szenarien erhöhen den Abstimmungsbedarf deutlich, ohne das System zu einem kommunikationszentrierten Spiel zu machen.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man die eigene Reihenfolge vorbereiten, muss sie aber wegen Veränderungen auf dem gemeinsamen Plan überprüfen. Längere Aktionsketten und gründliche Optimierung können Wartezeit erzeugen; vollständig parallel lässt sich wegen der engen Verzahnung nicht planen.",
+    "humor": "Das System zielt auf konzentrierte Forschung und Optimierung, nicht auf Komik. Humor entsteht höchstens beiläufig aus Tischgesprächen oder unerwartet vereitelten Plänen.",
+    "emotional_intensity": "Erfolgreiche Ketten und knapp gewonnene Mehrheiten erzeugen Befriedigung und Spannung, während blockierte Wege oder ein schlecht getakteter Ausbau frustrieren können. Die Emotionen bleiben meist kontrolliert und analytisch.",
+    "theme": "Erkundung, Forschung, Veröffentlichung und Naturschutz passen nachvollziehbar zu den Aktionen und zur schrittweisen Enthüllung der Tiefsee. Viele Entscheidungen werden dennoch über abstrakte Leisten, Symbole und Effizienz bewertet, sodass das Thema stark unterstützt, aber nicht vollständig simuliert wird.",
+    "player_agency": "Die meisten Fortschritte gehen klar auf eigene Ausbau-, Timing- und Positionsentscheidungen zurück. Variable Entdeckungen verlangen Anpassung, nehmen den Spielern aber selten die Möglichkeit, sinnvoll zu handeln.",
+    "mistakes_and_recovery": "Ein unausgewogener Leistenaufbau oder ineffizient eingesetzte Spezialisten wirken über mehrere Runden nach. Taktische Alternativen bleiben meist vorhanden, doch ein früher Effizienzverlust ist gegen präzise Konkurrenz schwer vollständig aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "cooperation"
+    ],
+    "description": "Die gemeinsame Tiefseekarte zwingt dazu, Reichweiten, U-Boot-Positionen und Mehrheiten aller Institute zu beobachten. Konkurrenz zeigt sich im Besetzen begrenzter Felder, im Wettlauf um Forschungsfortschritt und im Timing von Veröffentlichungen oder Naturschutz. Es gibt kaum aggressive Eingriffe in fremde Engines; stattdessen verändert jeder Zug die relative Attraktivität und Erreichbarkeit der verbleibenden Optionen. In kooperativen Szenarien werden dieselben räumlichen und ökonomischen Zwänge zu einem gemeinsamen Koordinationsproblem.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "logistics",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Man entscheidet sowohl über die langfristige Architektur des Instituts als auch über die genaue Reihenfolge jeder Aktivierung. Leistenfortschritt, Spezialistenwahl, räumliche Reichweite und aktuelle Mehrheiten greifen ineinander. Eine starke Aktion ist nicht nur punkteträchtig, sondern verbessert idealerweise die Voraussetzungen für weitere Aktionen oder sichert einen knappen Wettbewerb.",
+    "interesting_dilemmas": "Häufig muss man zwischen dauerhaftem Ausbau und sofortigem Ertrag wählen: Rekrutiert man einen Spezialisten, der die Engine später stärkt, oder nutzt man die aktuelle Gelegenheit auf dem Plan? Ebenso konkurrieren breite Präsenz und gezielte Mehrheiten, persönliche Wertung und gemeinsame Forschungsfortschritte sowie frühe Sicherung und spätere Effizienz miteinander.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei der Entwicklung der Institutsleisten können die Zahl oder Stärke späterer Aktionen begrenzen. Auch eine ungünstige Reihenfolge kann eine ganze Runde schwächen, weil Spezialisten und Positionen nicht rechtzeitig verfügbar werden. Einzelne taktische Fehler sind meist kompensierbar, strukturelle Ausbaufehler deutlich weniger.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die Szenarioauswahl und der modulare Aufbau verändern Geografie, Ziele und Wertungsanreize. Während der Partie ist vor allem unsicher, welche Positionen und Mehrheiten die Konkurrenz beansprucht und welche neu erschlossenen Bereiche den eigenen Plan begünstigen. Die Unsicherheit ist überwiegend strukturell und interaktiv, nicht von häufigen Zufallsproben geprägt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Wissenschaftliche Erforschung und Schutz der Tiefsee durch konkurrierende oder zusammenarbeitende Forschungsinstitute",
+    "integration_level": "supported",
+    "description": "Das schrittweise Aufdecken von Meereszonen vermittelt Erkundung, während Forschung, Naturschutz und Veröffentlichung als unterschiedliche Wege wissenschaftlicher Arbeit erscheinen. Die wachsenden Institutsfähigkeiten erklären plausibel, warum später mehr und stärkere Expeditionen möglich sind. Gleichzeitig werden viele Vorgänge über abstrakte Fortschrittsleisten, Mehrheiten und Aktionssymbole abgewickelt, weshalb das Erlebnis eher thematisch gerahmte Strategie als Simulation ist.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "contemplative",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Felder besetzt, welche Mehrheiten verändert und welche Forschungsbereiche vorangetrieben werden. Gleichzeitig plant man die Reihenfolge der eigenen Spezialisten neu, weil ein fremder Zug einen Zugang, Bonus oder Wertungsschritt weniger attraktiv machen kann. In kooperativen Szenarien kommt die Abstimmung über Aufgaben und räumliche Zuständigkeiten hinzu.",
+    "communication_style": [
+      "minimal",
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "rivalry",
+      "curiosity"
+    ],
+    "description": "Das Spiel belohnt das Gefühl, eine knappe Aktionsökonomie sauber organisiert und mehrere Effekte miteinander verbunden zu haben. Spannung entsteht, wenn eine Mehrheit oder ein Zugang bis zum nächsten Zug offenbleibt. Fehlendes Timing erzeugt eher analytischen Ärger und Reue als persönliche Konfrontation; die Entdeckung neuer Zonen bringt eine moderate Portion Neugier."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein systematischer Bestandteil des Erlebnisses. Gelegentliche komische Momente entstehen aus Tischreaktionen, knapp vereitelten Plänen oder ironischen Kommentaren zur Konkurrenz um wissenschaftliche Leistungen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt ist ein Wettbewerb um Raum, Mehrheiten, Fortschritt und Timing. Man kann anderen günstige Positionen oder Plättchen vorenthalten, greift ihre aufgebauten Fähigkeiten jedoch nicht direkt an. Dadurch bleibt die Konkurrenz spürbar, ohne destruktiv oder persönlich aggressiv zu werden.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden beginnen mit einer kompakten Ausbauphase und gehen dann in abwechselnde Aktivierungen über. Anfangs sind die Züge kurz, später ermöglichen mehr Spezialisten längere und stärker verzahnte Ketten. Der Ablauf bleibt strukturiert, kann aber ins Stocken geraten, wenn jemand zahlreiche räumliche und ökonomische Folgen gegeneinander abwägt.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Einzelne Aktivierungen sind meist überschaubar, doch spätere Runden und optimierende Spieler können längere Denkpausen erzeugen. Da fremde Züge Mehrheiten, Zugänge und verfügbare Chancen verändern, bleibt Beobachtung sinnvoll; die eigene Planung kann dennoch nicht vollständig vorab abgeschlossen werden.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur aus Ausbau und Aktivierung ist klar, doch gutes Spiel verlangt ein Verständnis dafür, wie Leisten, Spezialisten, Reichweite, Mehrheiten und Szenarioziele ineinandergreifen. Die Herausforderung liegt stärker in der Beherrschung des Systems als in Regelsonderfällen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Entscheidungen legen die Entwicklungsrichtung des Instituts fest, während die Tiefsee noch wenig erschlossen und die Aktionskapazität knapp ist. Positionierung und frühe Leistenfortschritte wirken zunächst vorbereitend, können aber spätere Reichweite stark beeinflussen.",
+    "midgame": "Mit mehr Spezialisten und geöffneten Zonen verzweigt sich der Entscheidungsraum. Mehrheiten werden sichtbar umkämpft, Aktionsketten werden länger und die Frage nach Spezialisierung oder breiter Präsenz gewinnt an Gewicht.",
+    "endgame": "Die letzten Aktivierungen konzentrieren sich auf Wertungsziele, Veröffentlichungen, knappe Mehrheiten und das Ausschöpfen der aufgebauten Engine. Der Abschluss ist häufig ein kalkulierter Effizienzlauf, dessen Ausgang durch einzelne Positionswechsel noch beeinflusst werden kann.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Szenarien verändern Aufbau, Ziele und teils die Art des Wettbewerbs; der modulare Tiefseeplan schafft wechselnde räumliche Bedingungen. Unterschiedliche Spezialisten, Wertungsanreize und gegnerische Schwerpunkte fördern verschiedene Entwicklungswege. Die Grundschleife aus Institutsausbau und Aktionsoptimierung bleibt dabei klar erkennbar."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Verzweigte Aktionsfolgen in späteren Runden",
+      "why_it_may_bother_some_players": "Mit wachsender Engine müssen Reichweite, Mehrheiten, Leistenboni und die Reihenfolge mehrerer Spezialisten gleichzeitig bewertet werden. Stark optimierende Spieler können den ansonsten flüssigen Wechsel deutlich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Institutsentwicklung",
+      "why_it_may_bother_some_players": "Wer zentrale Fähigkeiten zu spät entwickelt oder Spezialisten schlecht kombiniert, verfügt später über weniger wirksame Aktionsketten. Diese strukturellen Nachteile lassen sich nur begrenzt korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulativer Effizienzvorsprung",
+      "why_it_may_bother_some_players": "Ein gut entwickeltes Institut erzeugt mehr und stärkere Aktionen. Rückstände bleiben zwar spielbar, doch gegen präzise Konkurrenz fehlen oft starke Aufholmechanismen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Darstellung wissenschaftlicher Arbeit",
+      "why_it_may_bother_some_players": "Erkundung und Naturschutz sind mechanisch plausibel eingebunden, werden aber vor allem über Leisten, Symbole und Mehrheiten abgewickelt. Wer eine stark erzählerische oder simulationsnahe Tiefseeerfahrung erwartet, kann Distanz zum Thema empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene Koordination in kooperativen Szenarien",
+      "why_it_may_bother_some_players": "Da viele Informationen offenliegen und Aktionen effizient abgestimmt werden können, kann eine dominante Person die gemeinsame Planung an sich ziehen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne eine Aktionsengine aufbauen, deren Wachstum unmittelbar mehr Handlungsmöglichkeiten erzeugt",
+      "Freude daran haben, mehrere Aktionen in einer präzisen Reihenfolge miteinander zu verketten",
+      "interaktive Strategiespiele ohne direkte Angriffe oder Zerstörung bevorzugen",
+      "räumliche Positionierung, Reichweite und Mehrheiten aufmerksam gegeneinander abwägen",
+      "langfristige Entwicklung mit regelmäßiger taktischer Anpassung verbinden möchten",
+      "variable Szenarien und modulare Spielpläne als Quelle strategischer Abwechslung mögen",
+      "ein wissenschaftliches Thema schätzen, auch wenn das Spiel klar eurogameartig und abstrakt bleibt"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark erzählerische oder simulationsnahe Tiefseeexpedition erwarten",
+      "lange Optimierungsüberlegungen und verzweigte Aktionsketten ungern abwarten",
+      "frühe Entwicklungsentscheidungen ohne langfristige Konsequenzen bevorzugen",
+      "starke Aufholmechanismen für zurückliegende Spieler wünschen",
+      "entweder nahezu solitäres Optimieren oder sehr direkte, aggressive Konfrontation suchen",
+      "in kooperativen Spielen offene Gruppenplanung wegen möglicher Dominanz einzelner Personen meiden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "engine_builder",
+      "spatial",
+      "highly_interactive",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "thematic",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "spatial_engine_builder",
+      "tactical_majority_game",
+      "action_efficiency_puzzle",
+      "scenario_driven_strategy"
+    ],
+    "primary_experience_family": "Interaktives Eurogame mit Engine-Ausbau und räumlicher Aktionsoptimierung",
+    "secondary_experience_families": [
+      "Mehrheiten- und Positionsspiel",
+      "Szenariobasiertes Strategiespiel",
+      "Kooperatives Effizienzpuzzle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Endeavor: Die Tiefsee ist ein interaktives Eurogame über den Ausbau eines Forschungsinstituts und die Erkundung eines modular entstehenden Meeresplans. Spieler verbessern vier Fähigkeiten, rekrutieren Spezialisten und aktivieren sie, um U-Boote zu bewegen, zu forschen, Naturschutz zu betreiben und Ergebnisse zu veröffentlichen. Der Kernreiz liegt in effizienten Aktionsketten und der Verbindung von langfristigem Engine-Aufbau mit räumlicher Anpassung. Konkurrenz entsteht durch begrenzte Positionen, Mehrheiten, gemeinsame Forschungsbereiche und Timing, nicht durch direkte Angriffe. Zufall beeinflusst vor allem Aufbau und Entdeckung; Entscheidungen bleiben stark kontrollierbar. Das Spiel wirkt konzentriert, methodisch und zunehmend spannungsvoll. Es passt besonders zu Spielern, die verzahnte Optimierung, variable Szenarien und deutliche Interaktion ohne destruktiven Konflikt mögen.",
+    "preference_match_signals": [
+      "mag verzahnten Engine-Aufbau",
+      "mag räumliche Positionierung und Mehrheiten",
+      "mag hohe Spielerinteraktion ohne direkte Angriffe",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag effiziente Aktionsketten",
+      "mag variable Szenarien und modulare Spielpläne",
+      "mag hohe Entscheidungskontrolle"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr geringe Interaktion",
+      "mag keine langfristigen Folgen früher Fehler",
+      "möchte starke Aufholmechanismen",
+      "mag keine Optimierungsphasen mit Analyseparalyse-Risiko",
+      "sucht direkte aggressive Konfrontation",
+      "erwartet stark erzählerische Tiefseeabenteuer"
+    ],
+    "comparison_keywords": [
+      "engine_building",
+      "action_efficiency",
+      "spatial",
+      "majority_competition",
+      "shared_board",
+      "high_interaction_euro",
+      "modular_map",
+      "scenario_variability",
+      "tactical_adaptation",
+      "long_term_planning",
+      "low_luck",
+      "non_destructive_conflict"
+    ],
+    "embedding_text": "Endeavor: Die Tiefsee verbindet den Ausbau eines Forschungsinstituts mit der Erkundung eines modular entstehenden gemeinsamen Meeresplans. Spieler entwickeln vier Institutsfähigkeiten, rekrutieren Spezialisten und aktivieren deren Plättchen, um U-Boote einzusetzen und zu bewegen, Meereszonen zu erforschen, Naturschutz zu betreiben und Ergebnisse zu veröffentlichen. Die zentrale Herausforderung ist eine knappe Aktionsökonomie: Reihenfolge, Reichweite und Leistenfortschritt müssen so kombiniert werden, dass eine Aktivierung weitere Möglichkeiten vorbereitet. Langfristige Planung bestimmt die Leistungsfähigkeit der eigenen Engine, während neu erschlossene Zonen und gegnerische Positionen laufende taktische Anpassung verlangen. Interaktion entsteht durch begrenzte Einsatzorte, Mehrheiten, gemeinsame Forschungsbereiche, Rennen und räumlichen Druck; direkte Angriffe oder Zerstörung fehlen. Zufall variiert vor allem Szenario und Kartengeografie, während der Ausgang überwiegend von Entscheidungen abhängt. Das Spielgefühl ist analytisch, methodisch, fokussiert und zunehmend angespannt. Erfolgreiche Aktionsketten erzeugen Befriedigung und das Gefühl cleverer Effizienz, während frühe Ausbaufehler langfristig schmerzen können. Das Forschungsthema wird durch Erkundung, Veröffentlichung und Naturschutz plausibel unterstützt, bleibt aber über Leisten und Symbole eurogameartig abstrahiert. Spätere Runden können bei gründlichen Optimierern Analyseparalyse und Wartezeit erzeugen; Aufholchancen sind begrenzt. Besonders passend ist das Spiel für Menschen, die interaktive Engine-Builder, räumliche Mehrheiten, hohe Kontrolle und variable Szenarien mögen, aber keine aggressive Konfrontation benötigen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Ausprägung von Kommunikation, Alpha-Spieler-Risiko und Gruppendynamik variiert deutlich zwischen kompetitiven und kooperativen Szenarien.",
+      "Downtime und Analyseparalyse hängen stark von der Optimierungsneigung der Gruppe und der Vertrautheit mit den Aktionsverknüpfungen ab."
+    ]
+  }
+}

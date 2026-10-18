@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Emberleaf",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Emberleaf führt man eine Gemeinschaft tierischer Waldwesen, erkundet neue Gebiete, sammelt Ressourcen, errichtet Gebäude und räumt gefährliche Zonen auf. Aktionen entstehen durch Karten, deren Position in einem Raster bestimmt, welche Fähigkeiten verfügbar sind und wie stark sie ausfallen. Der Reiz liegt in der räumlichen Optimierung dieses Kartenrasters und im richtigen Timing auf einem umkämpften gemeinsamen Spielplan.",
+    "core_hook": "Das eigene Aktionsdeck wird zu einem verschiebbaren Kartenraster, in dem Platzierung und Nachbarschaften bestimmen, welche Aktionen man ausführt und wie effizient sie werden.",
+    "player_mindset": "Wie ordne und verschiebe ich meine Karten, damit ihre Symbole und Nachbarschaften jetzt starke Aktionen ermöglichen, ohne meine nächsten Züge zu verbauen?",
+    "one_paragraph_summary": "Emberleaf verbindet Kartenmanagement, Rasteroptimierung und Aufbau mit einem gemeinsamen Waldplan, auf dem sich die Gemeinschaften ausbreiten und um attraktive Möglichkeiten konkurrieren. Man entwickelt ein persönliches Aktionssystem, muss dessen räumliche Anordnung aber laufend an Ressourcenbedarf, Bauvorhaben und die Veränderungen auf dem Hauptplan anpassen. Die Interaktion ist überwiegend indirekt: Andere nehmen Orte, Mehrheiten und Gelegenheiten in Anspruch, statt den eigenen Aufbau direkt zu zerstören. Dadurch wirkt die Partie strategisch und puzzleartig, bleibt aber taktisch genug, dass starre Vorausplanung selten vollständig aufgeht."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt Bewohnerkarten in ein persönliches Raster, nutzt die dadurch aktivierten Aktionen, sammelt und verarbeitet Ressourcen, erkundet beziehungsweise säubert Bereiche des gemeinsamen Waldes und errichtet Gebäude. Dabei verbessert man sein Kartensystem und versucht, räumliche Synergien im eigenen Raster mit den wechselnden Chancen auf dem gemeinsamen Plan zu verbinden.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliches Kartenpuzzle",
+        "explanation": "Karten sind nicht nur Aktionsoptionen, sondern Bausteine eines Rasters. Ihre Position und Nachbarschaft beeinflussen, welche Symbole und Effekte gemeinsam nutzbar werden."
+      },
+      {
+        "type": "combo_building",
+        "label": "Verkettete Kartenfähigkeiten",
+        "explanation": "Geschickte Anordnungen lassen mehrere Fähigkeiten ineinandergreifen und machen aus einzelnen Karten zunehmend ergiebige Aktionsfolgen."
+      },
+      {
+        "type": "optimization",
+        "label": "Effiziente Zugplanung",
+        "explanation": "Jeder Zug verlangt eine Abwägung zwischen unmittelbarem Ertrag, Ressourcenökonomie und der zukünftigen Form des eigenen Aktionsrasters."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an den gemeinsamen Wald",
+        "explanation": "Verfügbare Orte und Mehrheiten verändern sich durch die Mitspieler, sodass der persönliche Plan regelmäßig an neue Gelegenheiten angepasst werden muss."
+      }
+    ],
+    "distinctive_traits": [
+      "Das persönliche Kartenraster fungiert zugleich als Aktionsauswahl, Kombinationsraum und langfristig zu entwickelndes System.",
+      "Neue Karten erweitern nicht bloß ein Deck, sondern verändern durch ihre räumliche Einordnung die Leistungsfähigkeit benachbarter Karten.",
+      "Der eigene Optimierungsraum ist eng mit einem gemeinsamen Waldplan verbunden, auf dem Timing und Konkurrenz die besten Vorhaben beeinflussen.",
+      "Interaktion entsteht vor allem durch räumliche Konkurrenz und Mehrheiten, ohne dass der persönliche Aufbau typischerweise direkt demontiert wird."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Der persönliche Kartenmotor bleibt weitgehend geschützt, doch auf dem gemeinsamen Waldplan konkurriert man um Positionen, Mehrheiten und günstige Gelegenheiten. Fremde Züge können das Timing eigener Vorhaben deutlich verändern.",
+    "tension": "Spannung entsteht aus knappen Aktionsfenstern, räumlicher Konkurrenz und der Frage, ob man eine gute Gelegenheit sofort nutzt oder zunächst das eigene Raster verbessert.",
+    "confrontation": "Die Konkurrenz ist spürbar, aber meist strukturell statt aggressiv. Man kann Pläne durch Besetzen und Mehrheiten erschweren, greift den persönlichen Aufbau jedoch nicht primär direkt an.",
+    "planning_vs_reacting": "Der Aufbau des Kartenrasters belohnt langfristige Planung, während Veränderungen auf dem gemeinsamen Plan und neue Kartenangebote taktische Anpassung verlangen. Gute Spielzüge verbinden beide Ebenen.",
+    "uncertainty_and_luck": "Unsicherheit kommt vor allem aus Kartenverfügbarkeit und gegnerischen Entscheidungen. Zufall verändert die angebotenen Möglichkeiten, bestimmt das Ergebnis aber weniger stark als die Qualität der eigenen Planung.",
+    "communication": "Verbale Absprachen sind für das System kaum erforderlich. Tischgespräche können die Konkurrenz begleiten, sind aber kein tragender Mechanismus.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man das eigene Raster und mögliche Folgezüge prüfen. Da gegnerische Aktionen den gemeinsamen Plan verändern können, muss die endgültige Entscheidung häufig dennoch erst im eigenen Zug getroffen werden.",
+    "humor": "Die freundliche Tierwelt kann gelegentlich charmante Momente erzeugen, doch Humor ist weder mechanisch noch sozial ein wesentlicher Bestandteil.",
+    "emotional_intensity": "Gelungene Kombinationen erzeugen Befriedigung, während verpasste Orte oder ein ungünstig aufgebautes Raster Frust auslösen können. Die Intensität bleibt meist kontrolliert und analytisch.",
+    "theme": "Erkundung, Wiederaufbau und das Säubern des Waldes werden durch die Aktionen nachvollziehbar unterstützt. Das zentrale Rasterpuzzle bleibt jedoch deutlich als abstrakte Optimierungsstruktur erkennbar.",
+    "player_agency": "Die meisten Fortschritte beruhen auf Kartenanordnung, Priorisierung und Timing. Zufall setzt Rahmenbedingungen, nimmt den Spielern aber selten die Verantwortung für ihre Entscheidungen.",
+    "mistakes_and_recovery": "Ungünstige Kartenpositionen und ineffiziente frühe Investitionen können mehrere spätere Züge belasten. Korrekturen sind möglich, kosten jedoch Tempo; ein deutlicher Rückstand lässt sich nicht immer leicht aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "area_control",
+      "majority_competition",
+      "resource_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler entwickeln eigene Kartenraster, treffen aber auf einem gemeinsamen Waldplan aufeinander. Dort beeinflussen Besetzung, Mehrheiten und die Nutzung begrenzter Möglichkeiten, welche Vorhaben noch attraktiv oder überhaupt erreichbar sind. Die Interaktion verlangt Beobachtung, bleibt jedoch überwiegend indirekt und zerstört selten bereits aufgebaute persönliche Strukturen.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "optimization",
+      "combo_building",
+      "resource_management",
+      "timing",
+      "action_efficiency",
+      "prioritization"
+    ],
+    "description": "Entscheidungen verbinden drei Ebenen: die aktuelle Aktion, die räumliche Entwicklung des Kartenrasters und die Positionierung auf dem gemeinsamen Plan. Eine kurzfristig starke Karte kann langfristig schlecht liegen, während ein vorbereitender Zug später deutlich effizientere Kombinationen ermöglicht.",
+    "interesting_dilemmas": "Häufig muss man entscheiden, ob man eine umkämpfte Gelegenheit sofort nutzt, Ressourcen für ein größeres Bauvorhaben spart oder zunächst das eigene Raster verbessert. Auch die Kartenplatzierung stellt unmittelbare Aktionsstärke gegen zukünftige Nachbarschaften und Flexibilität.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlerhafte Prioritäten oder schlecht platzierte Karten können die Effizienz über mehrere Züge senken. Da Umbau und Korrektur Zeit kosten, bleiben frühe Entscheidungen spürbar, ohne die Partie zwingend vollständig zu entscheiden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die eigene Entwicklung ist grundsätzlich planbar, doch verfügbare Karten und die Aktionen der Mitspieler verändern den Wert einzelner Optionen. Besonders auf dem gemeinsamen Plan können begehrte Gelegenheiten verschwinden, bevor man sie nutzt.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation",
+      "uncertainty_creation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Tierische Gemeinschaften erkunden einen gefährdeten Wald, beseitigen Bedrohungen und bauen dort eine neue Heimat auf.",
+    "integration_level": "supported",
+    "description": "Ressourcensuche, Erkundung, Säuberung und Bau ergeben thematisch ein stimmiges Bild des Wiederaufbaus. Die Kartenfähigkeiten und das persönliche Raster vermitteln die Organisation einer Gemeinschaft, funktionieren aber vor allem als sichtbares Optimierungspuzzle.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt Veränderungen auf dem Waldplan, prüft gegnerische Mehrheiten und plant mögliche Kartenplatzierungen oder Aktionsketten. Ein Teil der Optimierung lässt sich vorausdenken, muss nach relevanten gegnerischen Zügen aber neu bewertet werden.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "rivalry",
+      "delight"
+    ],
+    "description": "Das Spiel belohnt das Gefühl, ein räumliches Problem elegant gelöst und mehrere Effekte effizient verbunden zu haben. Druck entsteht, wenn eine vorbereitete Gelegenheit auf dem gemeinsamen Plan bedroht ist; Frust ist eher Folge eigener Ineffizienz oder verpassten Timings als spektakulärer Zufallsschläge."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "player_interaction"
+    ],
+    "description": "Die Tierfiguren und gelegentliche Tischkommentare können eine leichte, charmante Stimmung erzeugen. Das eigentliche System ist jedoch ernsthaft auf Planung und Optimierung ausgerichtet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "area_control",
+      "majority_fighting",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Konflikt zeigt sich in der Konkurrenz um Räume, Mehrheiten und begrenzte Möglichkeiten. Er ist relevant für das Timing, bleibt aber meist indirekt; der persönliche Kartenaufbau wird nicht zum primären Angriffsziel.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Züge folgen einem grundsätzlich klaren Aktionsrhythmus, können durch die Prüfung von Kartenpositionen, Symbolen und Folgeeffekten aber ins Stocken geraten. Mit wachsendem Raster werden Kombinationen befriedigender, zugleich steigt die Zahl der zu vergleichenden Möglichkeiten.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Vorausplanung ist möglich und hält die Beteiligung während fremder Züge aufrecht. Bei gründlichen Optimierern oder stark veränderten Brettlagen kann die Wartezeit dennoch merklich werden, weil Kartenanordnung und Aktionsreihenfolge neu berechnet werden.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundlogik der Aktionen ist leichter zu erfassen als ihre effiziente Nutzung. Meisterschaft entsteht durch räumliche Vorausplanung, gutes Timing und das Erkennen von Kombinationen über mehrere Züge.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man die Richtung des persönlichen Kartenrasters fest, erschließt erste Ressourcenwege und positioniert sich im Wald. Frühe Entscheidungen wirken vorbereitend, können aber die spätere Effizienz stark prägen.",
+    "midgame": "Das Raster gewinnt an Leistungsfähigkeit, Bauvorhaben werden konkreter und die Konkurrenz auf dem gemeinsamen Plan nimmt zu. Planung und taktische Reaktion greifen hier am stärksten ineinander.",
+    "endgame": "Die letzten Züge drehen sich um das Ausschöpfen vorbereiteter Kombinationen, das Abschließen wertvoller Vorhaben und die Sicherung relevanter Mehrheiten. Effizienzverluste werden nun besonders sichtbar.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Karten, variable Ausgangslagen und die Entwicklung des gemeinsamen Plans verändern verfügbare Kombinationen und Prioritäten. Die räumliche Natur des persönlichen Rasters sorgt dafür, dass selbst ähnliche Kartenbestände nicht automatisch zu identischen Aktionssystemen führen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumlich und zeitlich verknüpfte Optionen",
+      "why_it_may_bother_some_players": "Kartenposition, Nachbarschaften, Ressourcenbedarf und Veränderungen auf dem Hauptplan können gemeinsam lange Vergleichsrechnungen auslösen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Großer persönlicher Optimierungsraum",
+      "why_it_may_bother_some_players": "Obwohl der gemeinsame Wald Konkurrenz erzeugt, findet ein wesentlicher Teil des Denkens im eigenen Kartenraster statt und kann sich für Fans direkter Interaktion solitär anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen ungünstiger Kartenplatzierung",
+      "why_it_may_bother_some_players": "Ein ineffizient aufgebautes Raster lässt sich nicht immer ohne Tempoverlust korrigieren, sodass frühe Fehlentscheidungen lange nachwirken können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge können sich verfestigen",
+      "why_it_may_bother_some_players": "Wer sein Aktionssystem früh deutlich effizienter entwickelt, kann Vorteile über mehrere Runden nutzen; gezielte Aufholmechanismen stehen nicht im Mittelpunkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Mehrere Symbole, Nachbarschaften und Effekte im Blick behalten",
+      "why_it_may_bother_some_players": "Das wachsende Kartenraster verlangt sorgfältiges Prüfen von Aktivierungen und Kombinationen, was den Spielfluss für manche Gruppen verlangsamen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "räumliche Optimierung und Kartenkombinationen als zentrales Denkproblem mögen",
+      "gerne ein persönliches Aktionssystem über mehrere Züge entwickeln",
+      "langfristige Planung mit taktischer Anpassung verbinden möchten",
+      "indirekte Konkurrenz und Mehrheiten spannender finden als direkte Angriffe",
+      "Freude daran haben, aus begrenzten Aktionen möglichst effiziente Ketten zu bilden",
+      "während fremder Züge gerne mögliche Kombinationen vorausplanen"
+    ],
+    "less_suitable_for_players_who": [
+      "vor allem Verhandlungen, Bluff oder direkte Konfrontation suchen",
+      "bei umfangreichen Optimierungsentscheidungen schnell ungeduldig werden",
+      "Fehlentscheidungen ohne längerfristige Folgen korrigieren möchten",
+      "ein stark erzählerisches oder rollenspielartiges Walderlebnis erwarten",
+      "möglichst wenig Zeit mit dem Prüfen von Symbolen und Kartenanordnungen verbringen möchten",
+      "starke Aufholmechanismen bei frühem Rückstand bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "combo_driven",
+      "spatial",
+      "puzzle_like",
+      "methodical",
+      "reactive",
+      "high_agency",
+      "indirect_interaction"
+    ],
+    "similar_experience_tags": [
+      "spatial_engine_builder",
+      "tableau_optimization_puzzle",
+      "indirect_area_competition",
+      "card_grid_combo_game",
+      "high_agency_euro"
+    ],
+    "primary_experience_family": "Räumliches Karten- und Tableau-Optimierungsspiel",
+    "secondary_experience_families": [
+      "Engine Building",
+      "Mehrheiten- und Gebietskonkurrenz",
+      "Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Emberleaf ist ein strategisches Aufbauspiel, in dem Karten in einem persönlichen Raster zugleich Aktionen, Nachbarschaften und künftige Kombinationen definieren. Man sammelt Ressourcen, erkundet und säubert einen gemeinsamen Wald, errichtet Gebäude und entwickelt das eigene Aktionssystem. Der Kernreiz liegt in der räumlichen Optimierung: Eine kurzfristig starke Platzierung kann spätere Möglichkeiten einschränken, während gute Vorbereitung effiziente Aktionsketten ermöglicht. Die Interaktion ist mittelstark und überwiegend indirekt; Konkurrenz um Positionen, Mehrheiten und begrenzte Gelegenheiten verlangt Aufmerksamkeit, ohne den persönlichen Aufbau ständig anzugreifen. Zufall liefert wechselnde Optionen, doch Entscheidungen dominieren. Das Spiel passt besonders zu Menschen, die anspruchsvolle Kombinationspuzzles, langfristigen Aufbau und taktische Anpassung mögen, kann aber bei gründlichen Optimierern zu längeren Denkpausen führen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag Kartenkombinationen",
+      "mag langfristigen Engine-Aufbau",
+      "mag taktische Anpassung",
+      "mag indirekte Konkurrenz",
+      "mag hohe Entscheidungskontrolle",
+      "mag Ressourcenmanagement"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Analyseparalyse",
+      "sucht starke direkte Konfrontation",
+      "sucht intensive Verhandlungen",
+      "möchte ein stark erzählerisches Erlebnis",
+      "mag keine langfristigen Fehlerfolgen",
+      "bevorzugt starke Aufholmechanismen"
+    ],
+    "comparison_keywords": [
+      "card_grid",
+      "spatial_optimization",
+      "combo_building",
+      "engine_building",
+      "resource_management",
+      "shared_board",
+      "area_majority",
+      "indirect_interaction",
+      "tactical_adaptation",
+      "high_agency",
+      "analysis_paralysis"
+    ],
+    "embedding_text": "Emberleaf verbindet ein persönliches Kartenraster mit Aufbau und Konkurrenz auf einem gemeinsamen Waldplan. Karten liefern nicht nur Aktionen, sondern werden räumlich angeordnet; Position, Symbole und Nachbarschaften bestimmen, welche Fähigkeiten verfügbar sind und wie effizient sie kombiniert werden können. Spieler sammeln und verarbeiten Ressourcen, erkunden oder säubern Waldgebiete, errichten Gebäude und entwickeln ihr Aktionssystem über mehrere Züge. Die wichtigsten Entscheidungen betreffen Kartenplatzierung, Aktionsreihenfolge, Ressourcenprioritäten und das Timing umkämpfter Vorhaben. Langfristige Planung ist wichtig, doch gegnerische Positionierung, Mehrheiten und wechselnde Kartenangebote erzwingen taktische Anpassung. Interaktion ist mittelstark und überwiegend indirekt: Andere können attraktive Räume oder Gelegenheiten beanspruchen, greifen das persönliche Raster aber selten direkt an. Zufall schafft Variabilität und neue Probleme, während das Kontrollgefühl hoch bleibt. Die Atmosphäre ist konzentriert, methodisch und puzzleartig; Kommunikation spielt nur eine geringe Rolle. Gelungene Kombinationen erzeugen Befriedigung und das Gefühl cleverer Effizienz, während ungünstige frühe Platzierungen länger nachwirken können. Das Waldthema unterstützt Erkundung, Säuberung und Wiederaufbau, bleibt gegenüber dem abstrakten Optimierungskern jedoch sekundär. Mögliche Reibungspunkte sind Analyseparalyse, Symbolprüfung, ein teilweise solitäres Tableaugefühl und begrenzte Aufholmöglichkeiten. Besonders passend ist das Spiel für Fans räumlicher Kartenpuzzles, Engine Building, Ressourcenmanagement und indirekter Konkurrenz."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die Bewertung einzelner Interaktionsformen und des Kingmaking-Potenzials kann je nach endgültiger Regelfassung und konkreter Besetzung variieren.",
+      "Die genaue Stärke von Aufholmöglichkeiten und langfristigen Fehlerfolgen ist ohne breite Langzeiterfahrung nur eingeschränkt sicher einzuordnen.",
+      "Die wahrgenommene Downtime hängt stark davon ab, wie schnell die Gruppe räumliche Kartenkombinationen analysiert."
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": 15158,
+  "name": "Carcassonne: Drache & Fee",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2005,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 60,
+  "maxPlaytime": 60,
+  "complexity": 1.99,
+  "rating": 6.83,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 5,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 7,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag räumliches Risikomanagement",
+    "mag dramatische Wendungen",
+    "mag spielerische Schadenfreude",
+    "mag kurzfristige Allianzen",
+    "mag emergente Geschichten"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Zerstörung eigener Positionen",
+    "mag keinen starken Einfluss zufällig gezogener Elemente",
+    "möchte langfristige Pläne stabil verfolgen",
+    "mag kein Bash-the-Leader",
+    "mag keine gruppenabhängige Konfliktdynamik",
+    "bevorzugt ruhiges Carcassonne"
+  ],
+  "comparison_keywords": [
+    "tile_laying",
+    "dragon_movement",
+    "direct_conflict",
+    "take_that",
+    "spatial_threat",
+    "fairy_protection",
+    "tactical",
+    "reactive",
+    "political",
+    "swingy",
+    "group_dependent",
+    "fantasy",
+    "high_interaction"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um einen Drachen, der über die Landschaft zieht und Gefolgsleute vom Spielfeld entfernt, sowie eine Fee, die einzelne Figuren schützt und belohnt. Neue Plättchen lösen Bewegungen, Schutzentscheidungen und zusätzliche Wertungsmöglichkeiten aus. Das vertraute Legespiel wird dadurch konfrontativer, unberechenbarer und stärker von kurzfristiger Schadensbegrenzung geprägt.",
+    "core_hook": "Ein gemeinsam bewegter Drache kann bereits investierte Gefolgsleute verschlingen, während die Fee Schutz bietet und dadurch neue taktische Ziele schafft.",
+    "player_mindset": "Wo kann der Drache als Nächstes auftauchen, welche Figuren sind gefährdet, und wie lenke ich ihn so, dass meine eigenen Investitionen überleben und die Konkurrenz möglichst viel verliert?"
+  },
+  "compact_summary": "Drache & Fee macht Carcassonne wesentlich konfrontativer und unberechenbarer. Neben dem üblichen Landschaftsbau schützt man wichtige Gefolgsleute mit der Fee, nutzt Zaubergänge für flexible Einsätze und entfernt Figuren durch Prinzessinnen oder den gemeinsam bewegten Drachen. Der zentrale Reiz liegt in der räumlichen Gefahreneinschätzung: Ein Drachenplättchen löst eine kurze politische Sequenz aus, in der mehrere Personen seine Route bestimmen und dabei Bündnisse, Vergeltung oder Angriffe auf die Führung verfolgen können. Der Plättchenzug erzeugt deutliche Unsicherheit, doch Platzierung, Schutz und Bewegungsentscheidungen lassen relevante Kontrolle. Das Spielgefühl ist taktisch, dramatisch, schadenfroh und stark gruppenabhängig. Es passt zu Spielern, die direkte Eingriffe und überraschende Wendungen mögen, weniger zu Gruppen, die ruhigen Aufbau, stabile Langfristplanung oder konfliktarme Konkurrenz bevorzugen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Carcassonne deutlich konfrontativer und ereignisreicher erleben möchten",
+      "gerne ständig beobachten, welche gegnerischen Figuren räumlich verwundbar sind",
+      "taktische Improvisation und dramatische Wendungen stärker mögen als vollständige Planbarkeit",
+      "direkte Eingriffe in fremde Positionen und spielerische Schadenfreude vertragen",
+      "kurzfristige Bündnisse, Vergeltung und politische Tischgespräche reizvoll finden",
+      "aus abstraktem Landschaftsbau gern kleine Fantasy-Geschichten entstehen sehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Carcassonne vor allem wegen seiner ruhigen und indirekten Konkurrenz mögen",
+      "den Verlust langfristig eingesetzter Figuren als besonders frustrierend empfinden",
+      "möglichst ungestört einen stabilen Plan verfolgen möchten",
+      "starke Auswirkungen zufällig gezogener Sonderplättchen ablehnen",
+      "Bash-the-Leader, Kingmaking oder persönliche Vergeltung vermeiden möchten",
+      "Fantasy-Elemente im ansonsten bodenständigen Landschaftsthema unpassend finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Bereits eingesetzte Gefolgsleute können gezielt entfernt werden",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Der Verlust einer lange vorbereiteten Figur kann sich persönlicher und härter anfühlen als die indirekte Konkurrenz des Grundspiels."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Sonderplättchen erscheinen in zufälliger Reihenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein günstig oder ungünstig gezogener Drache, Vulkan oder Zaubergang kann die taktische Lage stark verändern und langfristige Planung entwerten."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Drachenbewegungen können gezielt entscheidende Figuren treffen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt unter Umständen erheblichen Einfluss darauf, welche führende Person wichtige Mehrheiten verliert."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Die Gruppe kann den Drachen gegen die Führung lenken",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine erkennbare Führung kann wiederholt zum bevorzugten Ziel werden, auch wenn nicht jede einzelne Bewegung für alle Beteiligten optimal ist."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Konfliktniveau und politische Dynamik hängen von der Tischkultur ab",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Vergeltung, Absprachen und Schadenfreude können die Partie beleben, in empfindlichen Gruppen aber als unfair oder persönlich wahrgenommen werden."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler bei Reichweite und Schutz können ganze Investitionen vernichten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein einzelner übersehener Drachenweg kann eine wertvolle Figur und damit eine langfristig aufgebaute Mehrheit kosten."
+    }
+  ]
+}

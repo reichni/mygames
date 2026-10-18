@@ -1,0 +1,390 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dune: Imperium – Uprising",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man entsendet Agenten auf umkämpfte Aktionsfelder, spielt dieselben Karten später für ihren Aufdeckeffekt aus und baut dabei sein Deck gezielt weiter. Ressourcen, Fraktionsbeziehungen und militärische Stärke müssen so verzahnt werden, dass daraus Siegpunkte und entscheidende Konflikterfolge entstehen. Das Spiel fühlt sich angespannt, interaktiv und taktisch an, lässt aber zugleich Raum für langfristige Deck- und Ressourcenplanung.",
+    "core_hook": "Jede Hand zwingt zur Abwägung, welche Karten als Agentenaktionen dienen und welche für Kaufkraft, Kampfstärke oder Kombos zurückgehalten werden, während Spione blockierte Felder öffnen und Sandwürmer Konflikte dramatisch vervielfachen können.",
+    "player_mindset": "Welche Aktionsfelder und Konfliktbelohnungen brauchen die anderen, wie teile ich meine Hand zwischen Agenteneinsatz und Aufdecken auf, und wann lohnt sich ein riskanter Vorstoß mit Spionen, Intrigen oder Sandwürmern?",
+    "one_paragraph_summary": "Dune: Imperium – Uprising verbindet Deckbuilding mit einem stark umkämpften Aktionsbrett und wiederkehrenden militärischen Konflikten. Karten bestimmen sowohl erreichbare Einsatzfelder als auch die Stärke der späteren Aufdeckphase, wodurch fast jeder Zug Opportunitätskosten erzeugt. Spione erlauben Informationsgewinn und das Infiltrieren besetzter Felder, während Sandwürmer Konfliktbelohnungen verdoppeln und dadurch explosive Wendepunkte schaffen. Trotz langfristiger Entwicklung bleibt die Partie reaktiv: Gegnerische Platzierungen, wechselnde Konflikte, ein variabler Kartenmarkt und verdeckte Intrigen verändern laufend den Wert der eigenen Pläne."
+  },
+  "core_experience": {
+    "what_you_do": "In jeder Runde zieht man eine Hand aus dem eigenen Deck und nutzt Karten entweder, um Agenten auf passende Brettfelder zu schicken, oder später für ihre Aufdecksymbole und -effekte. Agenten beschaffen Ressourcen, Truppen, Einfluss bei Fraktionen, Spione und weitere Vorteile; besetzte Felder können normalerweise blockieren, lassen sich aber teils durch Spione infiltrieren. Anschließend werden verbleibende Karten aufgedeckt, um neue Karten zu erwerben und Kampfstärke zu erzeugen. Im Konflikt werden eingesetzte Truppen und besondere Einheiten verglichen, wobei Sandwürmer Belohnungen vervielfachen können. Der Sieg entsteht aus einer Mischung aus Fraktionsallianzen, Konflikten, Karten- und Intrigeneffekten sowie effizientem Timing.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Doppelnutzung jeder Kartenhand",
+        "explanation": "Eine Karte kann meist entweder den Zugang zu einer Agentenaktion ermöglichen oder später ihren Aufdeckeffekt liefern. Gute Züge entstehen daraus, die Hand nicht nur Karte für Karte, sondern als zusammenhängenden Ablauf zu lesen."
+      },
+      {
+        "type": "interaction",
+        "label": "Konkurrenz um Felder, Fraktionen und Konflikte",
+        "explanation": "Andere Spieler verändern unmittelbar, welche Aktionen verfügbar sind, wie teuer ein Konfliktsieg wird und ob eine Fraktionsallianz gehalten werden kann. Spione mildern Blockaden, beseitigen den Positionskampf aber nicht."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf wechselnde Gelegenheiten",
+        "explanation": "Konfliktkarten, Marktangebote, gegnerische Einsätze und Intrigen verschieben Prioritäten laufend. Langfristige Pläne funktionieren am besten, wenn sie mehrere taktische Wege offenhalten."
+      },
+      {
+        "type": "risk_management",
+        "label": "Eskalation militärischer Einsätze",
+        "explanation": "Truppen und Sandwürmer müssen verdeckt beziehungsweise schrittweise in Konflikte investiert werden, ohne sicher zu wissen, wie stark die Konkurrenz noch nachlegen kann. Besonders verdoppelte Belohnungen machen Überinvestition und Bluff gleichermaßen relevant."
+      },
+      {
+        "type": "engine_building",
+        "label": "Gezielte Entwicklung des Kartendecks",
+        "explanation": "Neue Karten verbessern Zugänge, Fraktionssynergien, Ressourcenflüsse und Aufdeckkombinationen. Die Engine bleibt jedoch eng an Brettposition und Timing gebunden und läuft selten ungestört ab."
+      }
+    ],
+    "distinctive_traits": [
+      "Karten sind zugleich Aktionszugang und späterer Aufdeckwert, sodass jeder Agenteneinsatz die verbleibende Kauf- und Kampfkraft verändert.",
+      "Spione dienen nicht nur als Ressource, sondern ermöglichen Informationsgewinn und das Infiltrieren bereits besetzter Aktionsfelder; Blockaden werden dadurch durchlässiger, aber taktisch komplexer.",
+      "Sandwürmer können Konfliktbelohnungen verdoppeln und machen einzelne Kämpfe zu potenziell spielentscheidenden, weithin sichtbaren Eskalationen.",
+      "Fraktionsleisten sind zugleich Vorteilsquelle, Siegpunktrennen und Schauplatz wechselnder Allianzen.",
+      "Der Kartenmarkt bietet langfristige Entwicklung, doch die kurze Siegpunktstrecke zwingt dazu, Deckverbesserung rechtzeitig in konkrete Punkte umzusetzen.",
+      "Ein optionaler Teammodus verändert das Erlebnis grundlegend durch gemeinsame Planung und besondere Anführerrollen, ist aber nicht der Standardkern des kompetitiven Spiels."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 9,
+    "confrontation": 7,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 5,
+    "downtime": 4,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Aktionsfelder werden besetzt, Konflikte gemeinsam bestritten und Fraktionsallianzen können den Besitzer wechseln. Spione verhindern zwar manche vollständige Blockade, erhöhen aber zugleich die Bedeutung gegnerischer Positionen und Absichten.",
+    "tension": "Fast jede Runde enthält mehrere Rennen zugleich: um ein wichtiges Feld, eine Allianz, eine begehrte Marktkarte und die aktuelle Konfliktbelohnung. Verdeckte Intrigen und spät eingesetzte Truppen halten Ergebnisse bis zur Auflösung offen.",
+    "confrontation": "Der Konflikt ist offen kompetitiv und Ressourcen können durch Blockieren oder das Übernehmen von Allianzen indirekt entzogen werden. Eigene Engines werden jedoch selten direkt zerstört, weshalb die Konfrontation meist positional und militärisch statt persönlich destruktiv wirkt.",
+    "planning_vs_reacting": "Deckzusammensetzung, Fraktionsschwerpunkte und Ressourcenketten belohnen mehrzügige Planung. Die konkrete Reihenfolge muss dennoch häufig an besetzte Felder, neue Marktkarten, den aktuellen Konflikt und gegnerische Drohungen angepasst werden.",
+    "uncertainty_and_luck": "Kartenziehen, Marktwechsel, Konfliktreihenfolge und Intrigen erzeugen relevante Varianz; die stärkste Unsicherheit kommt jedoch oft von den Entscheidungen und verdeckten Möglichkeiten der Gegner. Zufall setzt Rahmenbedingungen, entscheidet aber selten ohne vorherige Ressourcen- und Positionsentscheidungen allein.",
+    "communication": "Verbale Kommunikation ist für die Regeln kaum nötig. Drohungen, Kommentare und informelle Absprachen können auftreten, doch die wesentliche Interaktion läuft über sichtbare Platzierungen, militärische Gebote und das Lesen gegnerischer Möglichkeiten.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man die eigene Hand planen, muss aber häufig nach jeder Platzierung neu bewerten. Konfliktentscheidungen und komplexe Kartenkombinationen können Züge verlängern; vollständiges Parallelspiel ist wegen des sich verändernden Bretts nur begrenzt möglich.",
+    "humor": "Das System zielt auf politischen und militärischen Druck, nicht auf Komik. Gelegentliche Schadenfreude über einen überbotenen Konflikt ist gruppenabhängig und kein tragender Bestandteil.",
+    "emotional_intensity": "Knapp gewonnene Konflikte, gestohlene Allianzen, überraschende Intrigen und verdoppelte Wurmbelohnungen erzeugen starke Triumph-, Frust- und Erleichterungsmomente.",
+    "theme": "Fraktionsbeziehungen, knappe Ressourcen, Spionage, politische Positionierung und der Kampf um Arrakis werden durch die zentralen Systeme abgebildet. Die abstrakte Umwandlung von Ressourcen und Siegpunkten bleibt sichtbar, doch viele Entscheidungen fühlen sich thematisch plausibel an.",
+    "player_agency": "Mehrere Wege zu Punkten, flexible Kartennutzung und Spionageoptionen geben viel Kontrolle. Schlechte Ziehfolgen oder ein unpassender Markt können einschränken, lassen sich aber durch Deckpflege, Reserven und alternative Aktionswege teilweise auffangen.",
+    "mistakes_and_recovery": "Verschwendete Ressourcen, ein schlecht gebautes Deck oder eine zu frühe militärische Überinvestition können mehrere Runden nachwirken. Große Konfliktbelohnungen und Intrigen ermöglichen Aufholbewegungen, doch ein effizienter Führender bleibt schwer einzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "drafting_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Interaktion entsteht auf mehreren Ebenen gleichzeitig. Agenten konkurrieren um Aktionsfelder, wobei Spione gezielte Infiltration erlauben; Fraktionsleisten bilden Rennen um Einfluss und Allianzen; der Kartenmarkt belohnt rechtzeitiges Zugreifen; und jeder Konflikt ist ein offenes Kräftemessen mit teilweise verdecktem Nachlegepotenzial. Man greift selten direkt das Deck oder den Vorrat eines Gegners an, kann dessen Pläne aber durch Timing, Blockaden und militärische Eskalation erheblich verteuern.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "combo_building",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen verbinden Handmanagement, Aktionsreihenfolge, Ressourcenlogistik und Gegnerbeobachtung. Man muss bestimmen, welche Karten als Agentenzugang geopfert werden, welche Aufdeckkombinationen erhalten bleiben, wann ein Spion eingesetzt oder zurückgerufen wird und wie viele Truppen ein Konflikt tatsächlich rechtfertigt. Gleichzeitig darf der Deckbau nicht zum Selbstzweck werden, weil Punkte und Allianzen oft schneller entscheiden als eine spät vollendete Engine.",
+    "interesting_dilemmas": "Ein begehrtes Feld früh zu nehmen schützt vor Blockade, verrät aber den eigenen Plan und kann eine starke Karte ihrer Aufdeckfunktion berauben. Truppen im aktuellen Konflikt erhöhen die Siegchance, fehlen jedoch später; Sandwürmer versprechen enorme Belohnungen, machen das eigene Ziel aber sichtbar. Einfluss bei einer Fraktion kann eine Allianz sichern, während dieselbe Aktion möglicherweise eine dringendere Ressourcen- oder Kartenentwicklung verzögert.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlechte Kartenkäufe verdünnen das Deck dauerhaft, fehlende Ressourcenketten können ganze Aktionsfolgen verhindern und übermäßiger Kampfeinsatz schwächt spätere Runden. Einzelne taktische Fehler sind nicht immer endgültig, doch mehrere ineffiziente Züge lassen sich auf der kurzen Punktestrecke schwer kompensieren.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die eigene Kartenhand begrenzt Zugänge und Kombos, der Markt verändert die verfügbaren Deckoptionen und Intrigen verbergen Kampfstärke oder überraschende Punkte. Noch wichtiger ist die Unsicherheit darüber, welche Felder Gegner priorisieren, wie viele Truppen sie nachlegen und ob sie über passende Intrigen verfügen. Viele Informationen sind sichtbar, aber nie vollständig genug für sichere Berechnung.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Politischer, wirtschaftlicher und militärischer Machtkampf um Arrakis im Dune-Universum, mit Fraktionsallianzen, Spionage, Spice, Truppen und Sandwürmern.",
+    "integration_level": "integrated",
+    "description": "Die Mechanismen erzeugen einen Machtkampf, in dem Ressourcenknappheit, wechselnde Fraktionsnähe, Informationsvorteile und militärische Drohungen ineinandergreifen. Spione beobachten und infiltrieren, Sandwürmer verändern den Wert von Konflikten drastisch, und Allianzen sind umkämpfte politische Positionen. Einige Karten- und Siegpunktumwandlungen bleiben eurotypisch abstrakt, doch das Gesamtverhalten am Tisch passt deutlich zum Thema.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "opportunistic",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Aktionsfelder verschwinden, welche Fraktionsallianz bedroht ist, wie viel Kampfkraft noch plausibel nachkommen kann und ob der eigene geplante Kartenablauf angepasst werden muss. Gleichzeitig lassen sich Kaufoptionen und Aufdeckkombinationen vorberechnen. Da fast jede gegnerische Platzierung die Prioritäten verändern kann, bleibt Beobachtung wichtiger als bloßes Warten.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "strategic_discussion"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "pressure",
+      "satisfaction",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "relief",
+      "frustration",
+      "surprise",
+      "regret",
+      "cleverness",
+      "uncertainty",
+      "accomplishment"
+    ],
+    "description": "Die Partie lebt von Erwartungsdruck: Reicht die Kampfstärke, bleibt das Feld frei, hält die Allianz, und besitzt jemand eine passende Intrige? Effiziente Kartenfolgen vermitteln cleveres Beherrschen des Systems, während knappe Konflikte starke Triumph- oder Frustmomente erzeugen. Sandwürmer verstärken diese Ausschläge, weil ein einziger Sieg mehrere Belohnungen liefern kann."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens aus Tischreaktionen auf überraschende Intrigen, überzogene Konflikte oder vereitelte Pläne. Das Spiel selbst bleibt überwiegend ernst und angespannt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt ist strukturell zentral, aber meist nicht als direkte Zerstörung gestaltet. Spieler blockieren Aktionsfelder, konkurrieren um Fraktionsmehrheiten und investieren Truppen in gemeinsame Schlachten. Spione machen Blockaden weniger absolut, während Sandwürmer den Einsatz und die Folgen einzelner Kämpfe deutlich erhöhen.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Eine Runde beginnt oft mit dem Lesen der Hand und einem groben Aktionsplan, wird dann durch abwechselnde Agenteneinsätze zunehmend enger und endet in Aufdeck-, Kampf- und Belohnungsentscheidungen. Der Wechsel zwischen Platzierung, Deckauswertung und Konflikt gibt einen klaren Rhythmus, kann aber bei komplexen Händen oder entscheidenden Kämpfen ins Stocken geraten.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Ein einzelner Agentenzug ist häufig kurz, doch das Abwägen von Kartenfolgen, Spionageoptionen und Konflikteinsatz kann dauern. Fremde Züge bleiben relevant, weil sie Felder schließen, Infiltrationsmöglichkeiten verändern und militärische Drohungen offenlegen. Vorausplanung reduziert Wartegefühl, ist aber wegen der hohen Reaktivität nie vollständig.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundschleife aus Agenteneinsatz, Aufdecken und Konflikt ist klar strukturiert. Meisterschaft entsteht weniger aus Regelkenntnis als aus Kartenbewertung, Tempo, Ressourcenplanung, Gegnerlesen und dem Erkennen, wann ein Konflikt oder eine Allianz den Einsatz wirklich wert ist.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Ressourcenwege, erste Fraktionspositionen und die Richtung des Decks aufgebaut. Frühe Platzierungen sind bereits umkämpft, doch militärische Einsätze werden oft gegen spätere Möglichkeiten abgewogen.",
+    "midgame": "Decksynergien und Fraktionsrennen werden sichtbar, Spionagenetze erweitern die taktischen Optionen und Konfliktbelohnungen gewinnen an Bedeutung. Spieler beginnen, konkrete Punktpfade und gegnerische Bedrohungen gegeneinander abzuwägen.",
+    "endgame": "Die letzten Punkte können aus Allianzwechseln, hoch dotierten Konflikten, Intrigen oder Kartenkombinationen kommen. Sandwürmer und verdeckte Effekte machen Schlussrunden besonders explosiv; das Erreichen der Endbedingung kann die Partie schneller beenden, als langfristig orientierte Pläne erwarten lassen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Anführer, wechselnde Kartenangebote, Konfliktreihenfolgen, Intrigen und variable Brettoptionen verändern Prioritäten von Partie zu Partie. Strategien können Fraktionen, militärische Dominanz, Deckkombinationen, Spionage oder Ressourcenökonomie unterschiedlich gewichten, müssen aber stets auf die Konkurrenz reagieren. Verschiedene Gruppen verändern besonders die Aggressivität der Konflikte und den Wert sichtbarer Drohungen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Verzweigte Karten- und Aktionsfolgen",
+      "why_it_may_bother_some_players": "Die Doppelnutzung der Karten, Spionageoptionen und wechselnden Konfliktlagen können zu langen Berechnungen führen, besonders wenn mehrere ähnlich plausible Züge bestehen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen ineffizienter Kartenkäufe und Ressourcenplanung",
+      "why_it_may_bother_some_players": "Ein verdünntes Deck oder eine fehlende Ressourcenverbindung kann wiederholt schwache Hände erzeugen, während die begrenzte Punktestrecke wenig Zeit zur Reparatur lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Verdeckte Intrigen und stark belohnte Konflikte",
+      "why_it_may_bother_some_players": "Eine passende Intrige oder ein verdoppelter Wurmsieg kann einen großen Punktausschlag erzeugen, obwohl der Effekt meist durch vorherige Investitionen vorbereitet wurde.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "blocking",
+      "aspect": "Konkurrenz um zentrale Aktionsfelder",
+      "why_it_may_bother_some_players": "Wer einen eng geplanten Zug verfolgt, kann durch gegnerische Platzierungen zu deutlich schwächeren Alternativen gezwungen werden. Spione bieten Gegenmittel, beseitigen den Druck aber nicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge sind schwer vollständig aufzuholen",
+      "why_it_may_bother_some_players": "Große Konflikte ermöglichen Wendungen, doch ein Spieler mit gutem Deck, stabilen Ressourcen und mehreren Punktquellen kann seinen Vorsprung häufig absichern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Hohe Bedeutung von Kartenkenntnis und Bedrohungseinschätzung",
+      "why_it_may_bother_some_players": "Erfahrene Spieler bewerten Markt-, Intrigen- und Konfliktmöglichkeiten präziser und können dadurch gegenüber Neulingen einen spürbaren Vorteil besitzen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Deckbuilding mögen, das eng mit einem gemeinsamen und umkämpften Brett verzahnt ist",
+      "gerne ständig beobachten, welche Felder, Allianzen und Konflikte andere Spieler anstreben",
+      "langfristige Entwicklung mit häufiger taktischer Improvisation verbinden möchten",
+      "Freude an knappen militärischen Geboten und kalkuliertem Überinvestieren haben",
+      "mehrere konkurrierende Punktpfade und starke Opportunitätskosten schätzen",
+      "thematische Eurogames mit politischem und militärischem Druck mögen",
+      "verdeckte Überraschungen akzeptieren, solange strategische Vorbereitung wichtig bleibt"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine persönliche Engine aufbauen möchten",
+      "Blockaden und verlorene Konflikte als besonders frustrierend empfinden",
+      "verdeckte Intrigen oder große Belohnungssprünge grundsätzlich ablehnen",
+      "kurze, intuitiv offensichtliche Züge ohne umfangreiche Abwägung bevorzugen",
+      "Fehler schnell und ohne langfristige Folgen korrigieren möchten",
+      "ein stark erzählerisches Abenteuer statt eines kompetitiven Strategiesystems erwarten",
+      "während fremder Züge möglichst wenig neu bewerten möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "engine_builder",
+      "thematic",
+      "high_agency",
+      "opportunistic",
+      "highly_variable",
+      "unforgiving",
+      "optimization_heavy"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "deckbuilding_worker_placement",
+      "tactical_conflict_euro",
+      "resource_conversion_race",
+      "political_faction_competition"
+    ],
+    "primary_experience_family": "Interaktives strategisches Eurogame mit Deckbuilding und Aktionsplatzierung",
+    "secondary_experience_families": [
+      "Taktisches Konfliktspiel",
+      "Engine- und Kombobau",
+      "Fraktions- und Einflussrennen",
+      "Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dune: Imperium – Uprising verbindet Deckbuilding, Aktionsplatzierung und militärische Konflikte. Karten werden entweder für Agentenaktionen oder später für Kaufkraft, Kampfstärke und Kombos genutzt, wodurch jede Hand anspruchsvolle Opportunitätskosten erzeugt. Aktionsfelder, Fraktionsallianzen, Marktangebote und Konfliktbelohnungen sind umkämpft; Spione erlauben Informationsgewinn und das Infiltrieren besetzter Felder, während Sandwürmer Konfliktbelohnungen verdoppeln können. Das Spiel ist stark interaktiv, angespannt und reaktiv, ohne primär auf direkte Zerstörung zu setzen. Langfristiger Deck- und Ressourcenaufbau zählt, muss aber ständig an Gegner, Konflikte und verdeckte Intrigen angepasst werden. Zufall erzeugt Varianz und Überraschungen, während Entscheidungen insgesamt hohe Kontrolle bieten. Es passt besonders zu Spielern, die verzahnte Systeme, Gegnerbeobachtung, taktische Kurswechsel und dramatische Konflikteskalation mögen.",
+    "preference_match_signals": [
+      "mag hohe indirekte und positionale Interaktion",
+      "mag Deckbuilding mit gemeinsamem Aktionsbrett",
+      "mag langfristige Planung und taktische Anpassung zugleich",
+      "mag Ressourcenoptimierung mit starken Opportunitätskosten",
+      "mag knappe Konflikte und kalkuliertes Risiko",
+      "mag thematisch integrierte Eurogames",
+      "mag hohe Variabilität und mehrere Punktpfade"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Blockaden oder umkämpften Aktionsfelder",
+      "mag keine verdeckten Überraschungseffekte",
+      "möchte eine ungestörte persönliche Engine aufbauen",
+      "mag keine langfristig spürbaren Fehlentscheidungen",
+      "möchte sehr kurze und offensichtliche Züge",
+      "mag keine militärische Konkurrenz",
+      "erwartet stark geführtes narratives Erzählen"
+    ],
+    "comparison_keywords": [
+      "deckbuilding",
+      "worker_placement",
+      "high_interaction",
+      "tactical",
+      "strategic",
+      "conflict",
+      "faction_influence",
+      "resource_management",
+      "blocking",
+      "spies",
+      "hidden_information",
+      "engine_building",
+      "high_agency",
+      "thematic",
+      "reactive"
+    ],
+    "embedding_text": "Dune: Imperium – Uprising ist ein interaktives Strategiespiel, das Deckbuilding mit einem umkämpften Aktionsbrett und wiederkehrenden militärischen Konflikten verbindet. Jede Kartenhand stellt ein Optimierungsproblem dar: Karten ermöglichen entweder Agenteneinsätze auf bestimmten Feldern oder liefern beim späteren Aufdecken Kaufkraft, Kampfstärke und Kombos. Spieler beschaffen Ressourcen, bauen ihr Deck aus, steigen auf Fraktionsleisten, sichern Allianzen und entscheiden, wie viele Truppen ein Konflikt wert ist. Spione liefern Informationen und erlauben das Infiltrieren besetzter Felder, wodurch Blockaden weniger absolut, aber taktisch anspruchsvoller werden. Sandwürmer können Konfliktbelohnungen verdoppeln und erzeugen sichtbare, dramatische Eskalationen. Interaktion entsteht durch Feldblockaden, Konkurrenz um Markt und Fraktionen, Positionsdruck und militärische Gebote; direkte Zerstörung persönlicher Engines bleibt gering. Langfristige Deck- und Ressourcenplanung ist wichtig, doch gegnerische Züge, wechselnde Konflikte, variable Marktangebote und verdeckte Intrigen verlangen häufige Anpassung. Zufall beeinflusst Hände und Gelegenheiten, während effiziente Planung und Timing insgesamt hohe Handlungsfreiheit vermitteln. Die Atmosphäre ist konzentriert, kompetitiv und angespannt, mit Triumph, Frust und Erleichterung bei knappen Konflikten. Reibung entsteht durch Analyseparalyse, harte Folgen schlechter Kartenkäufe, Blockaden und gelegentliche Intrigen- oder Belohnungssprünge. Das Spiel passt zu Spielern, die verzahnte Euro-Systeme, Gegnerbeobachtung, taktische Flexibilität, thematische Machtkämpfe und riskante Konflikteskalation mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Wahrnehmung von Sandwürmern und Intrigen schwankt zwischen erwünschter dramatischer Zuspitzung und zu starkem Belohnungssprung.",
+      "Downtime und Analyseparalyse hängen deutlich von Kartenkenntnis und Entscheidungstempo der Gruppe ab.",
+      "Der optionale Teammodus kann Kommunikation, Kooperation und Gruppendynamik stark verändern; die Bewertung konzentriert sich auf das reguläre kompetitive Spiel."
+    ]
+  }
+}

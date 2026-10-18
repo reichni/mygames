@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Wizard Deluxe",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Wizard ist ein Stichspiel, in dem man vor jeder Runde exakt vorhersagt, wie viele Stiche man erzielen wird. Mit wachsender Kartenhand steigen Informationsmenge und Planungsraum, während Trumpfwechsel sowie Zauberer und Narren sichere Hierarchien gezielt durchbrechen. Der Reiz liegt nicht im Sammeln möglichst vieler Stiche, sondern darin, die eigene Ansage trotz gegnerischer Eingriffe punktgenau zu erfüllen.",
+    "core_hook": "Jeder zusätzliche oder fehlende Stich kann die eigene Prognose ruinieren, sodass Gewinnen und absichtliches Verlieren von Stichen gleichermassen wichtig sind.",
+    "player_mindset": "Welche Karten ergeben realistische Stiche, wann setze ich meine Extreme ein, und wie verhindere ich sowohl zu wenige als auch zu viele Erfolge?",
+    "one_paragraph_summary": "Wizard verbindet klassisches Stichspiel mit einer verbindlichen Vorhersage: Vor jeder Runde schätzt man die genaue Zahl eigener Stiche und wird vor allem für Präzision belohnt. Dadurch verändern sich die Ziele während eines Durchgangs; zunächst sucht man Chancen, später muss man womöglich gefährliche Gewinner loswerden oder anderen unerwünschte Stiche zuschieben. Zauberer, Narren, wechselnder Trumpf und unvollständige Information erzeugen taktische Wendungen, ohne die Bedeutung von Kartenlesen und Timing aufzuheben. Das Spiel wirkt konzentriert, kompetitiv und gelegentlich schadenfroh, wobei Erfahrung im Einschätzen von Kartenverteilungen einen deutlichen Vorteil bringt."
+  },
+  "core_experience": {
+    "what_you_do": "Zu Beginn jeder Runde erhält man eine wachsende Kartenhand, ein möglicher Trumpf wird bestimmt und jeder sagt die erwartete eigene Stichzahl an. Anschliessend spielt man Stiche unter Beachtung der Bedienpflicht, nutzt Zauberer als höchste und Narren als niedrigste Sonderkarten und versucht, am Rundenende exakt auf der Ansage zu landen. Währenddessen verfolgt man ausgespielte Farben, Sonderkarten, gegnerische Ansagen und die Frage, wer noch Stiche braucht oder vermeiden muss.",
+    "central_appeal": [
+      {
+        "type": "probability_management",
+        "label": "Exakte Stichprognose",
+        "explanation": "Die Kartenhand muss nicht nur als stark oder schwach bewertet werden; entscheidend ist, wie viele Stiche sie unter Trumpf, Sitzposition und erwarteter Konkurrenz tatsächlich liefern kann."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Zielwechsel innerhalb der Runde",
+        "explanation": "Nach jedem gewonnenen oder verlorenen Stich verändert sich, ob man weitere Stiche sucht, vermeiden oder gezielt an andere Spieler abgeben möchte."
+      },
+      {
+        "type": "timing",
+        "label": "Einsatz extremer Karten",
+        "explanation": "Zauberer und Narren bieten starke Kontrolle, sind aber knapp. Ihr Wert hängt davon ab, ob sie früh Sicherheit schaffen oder später eine kritische Situation lösen."
+      },
+      {
+        "type": "information_management",
+        "label": "Karten und Absichten lesen",
+        "explanation": "Aus gespielten Farben, Ansagen und bereits verbrauchten Sonderkarten leitet man ab, welche Karten noch gefährlich oder sicher sind."
+      }
+    ],
+    "distinctive_traits": [
+      "Die optimale Stichzahl ist individuell festgelegt; ein zusätzlicher gewonnener Stich kann ebenso schädlich sein wie ein verlorener.",
+      "Die Kartenhand wächst von Runde zu Runde, wodurch sich kurze, schwer kalkulierbare Durchgänge allmählich zu informationsreicheren Stichduellen entwickeln.",
+      "Zauberer und Narren durchbrechen die normale Rangordnung und schaffen sowohl sichere Stiche als auch kontrollierte Möglichkeiten zum Unterbieten.",
+      "Die Ansagen machen gegnerische Ziele teilweise sichtbar, sodass jeder Stich zugleich Karten- und Positionsinformation liefert.",
+      "Die Summe der Ansagen kann je nach Runde mit der verfügbaren Stichzahl übereinstimmen oder davon abweichen; dadurch variiert, wie stark die Ziele zwangsläufig kollidieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 2,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede ausgespielte Karte verändert, wer einen Stich erhält und welche Optionen später verbleiben. Besonders gegen Rundenende können Spieler anderen gezielt einen unerwünschten Stich aufzwingen oder einen benötigten Stich wegnehmen.",
+    "tension": "Spannung entsteht aus der exakten Ansage: Selbst nach mehreren gelungenen Stichen bleibt offen, ob die letzten Karten die Prognose bestätigen oder um genau einen Stich verfehlen lassen.",
+    "confrontation": "Die Gegnerschaft ist deutlich, aber überwiegend strukturell statt persönlich. Man vereitelt Ansagen durch Stichführung und Timing, ohne Kartenbestände direkt anzugreifen oder dauerhaft zu zerstören.",
+    "planning_vs_reacting": "Die Ansage verlangt eine Vorausplanung für die gesamte Hand, doch der konkrete Weg hängt stark von Ausspiel, Trumpfverteilung und gegnerischen Entscheidungen ab. Gute Spieler verfolgen einen Plan, halten aber mehrere Wege zur Zielzahl offen.",
+    "uncertainty_and_luck": "Die zufällige Hand und der Trumpf beeinflussen die Ausgangslage erheblich. Über viele Runden werden Kartenstärken teilweise ausgeglichen, doch einzelne Ansagen können durch ungünstige Verteilung oder schwer vorhersehbare Sonderkarten scheitern.",
+    "communication": "Verbale Kommunikation ist spielerisch kaum erforderlich; die relevanten Informationen liegen in Ansagen und Karten. Kommentare, Sticheleien und Reaktionen können die Atmosphäre beleben, sind aber nicht Teil der Entscheidungsstruktur.",
+    "downtime_and_parallel_play": "Die einzelnen Karten werden meist zügig gespielt, und fremde Züge sind unmittelbar relevant. Vorausplanung ist nur begrenzt parallel möglich, weil jede Karte die Lage verändert, dennoch bleibt die Wartezeit gering.",
+    "humor": "Komik entsteht vor allem durch spektakulär misslungene Ansagen, unerwartete Zauberer und das Zuschieben eines unerwünschten letzten Stichs. Sie ist eher soziale Schadenfreude als eingebauter Themenhumor.",
+    "emotional_intensity": "Knapp erfüllte Prognosen erzeugen Erleichterung und Triumph, während ein einziger überzähliger Stich überproportional frustrieren kann. Die Intensität steigt häufig mit den letzten Karten einer Runde.",
+    "theme": "Die Fantasybegriffe geben den Sonderkarten Charakter, doch das Spielgefühl bleibt das eines weitgehend abstrakten Stichspiels. Mechanische Funktionen sind wichtiger als eine glaubhafte Zaubererrolle.",
+    "player_agency": "Ansage, Kartenreihenfolge, Farbmanagement und Timing bieten spürbare Kontrolle. Diese wird durch zufällige Hände und die Abhängigkeit von gegnerischen Ausspielen begrenzt, aber geschicktes Spiel wirkt sich über die Partie klar aus.",
+    "mistakes_and_recovery": "Eine falsche Ansage oder ein schlecht getimter Stich kann die gesamte Runde kippen und eine deutliche Punktedifferenz erzeugen. Spätere Runden bieten Aufholmöglichkeiten, doch wiederholte Fehlprognosen sind schwer zu kompensieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "take_that"
+    ],
+    "description": "Die Interaktion erfolgt vollständig über die gemeinsam gespielten Stiche. Spieler konkurrieren nicht einfach um möglichst viele Erfolge, sondern verfolgen unterschiedliche Zielzahlen; dadurch kann dieselbe Karte einem Gegner einen benötigten Stich verwehren oder ihm einen schädlichen Stich aufzwingen. Ansagen machen die Interessen lesbar, während die Kartenhand verborgen bleibt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "probability_assessment",
+      "tactical_adaptation",
+      "timing",
+      "hand_management",
+      "information_management",
+      "risk_management",
+      "threat_assessment"
+    ],
+    "description": "Die wichtigste Entscheidung fällt bereits bei der Ansage: Man bewertet sichere Gewinner, mögliche Trumpfstiche, riskante hohe Karten und kontrollierbare Verlierer. Im Ausspiel geht es darum, Farben zu öffnen oder zurückzuhalten, Sonderkarten passend zu timen und die eigene Zielzahl gegen wechselnde gegnerische Interessen abzusichern.",
+    "interesting_dilemmas": "Soll man einen scheinbar sicheren Stich früh nehmen, bevor er blockiert wird, oder die starke Karte für später bewahren? Ist es besser, eine gefährlich hohe Karte jetzt abzuwerfen oder damit einen benötigten Stich zu erzwingen? Wer seine Ansage bereits erfüllt hat, muss zudem entscheiden, wie er verbleibende Gewinner entsorgt, ohne anderen genau die gewünschten Stiche zu schenken.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei der Ansage sind oft nicht mehr vollständig korrigierbar. Auch ein einzelner unnötig gewonnener Stich kann den Rundenbonus kosten; dennoch begrenzt die Rundenstruktur den Schaden und eröffnet später neue Chancen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "player_order"
+    ],
+    "description": "Die eigene Hand ist bekannt, die Verteilung der übrigen Farben und Sonderkarten jedoch nicht. Ansagen liefern Hinweise auf gegnerische Stärke, bleiben aber unvollständig und können Fehleinschätzungen enthalten. Wechselnder Trumpf und die jeweilige Ausspielposition verändern den Wert derselben Karten deutlich.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Fantasy-Zauberer und magische Sonderfiguren als Rahmung eines Stichspiels",
+    "integration_level": "decorative",
+    "description": "Zauberer sind mechanisch die höchsten und Narren die niedrigsten Karten, was begrifflich verständlich ist. Darüber hinaus entstehen weder eine fortlaufende Handlung noch Entscheidungen, die eine konkrete magische Rolle simulieren; Farben und Figuren funktionieren primär als abstrakte Kartenwerte.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tense",
+      "competitive",
+      "tactical",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt jeden Stich, aktualisiert vermutete Kartenverteilungen und prüft, welche Spieler ihre Ansage noch erreichen können. Besonders gegen Rundenende wird beobachtet, wem ein Stich nützt oder schadet; längere passive Phasen gibt es kaum.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "frustration",
+      "relief"
+    ],
+    "secondary": [
+      "cleverness",
+      "surprise",
+      "schadenfreude",
+      "regret",
+      "triumph",
+      "rivalry"
+    ],
+    "description": "Die emotionale Spitze liegt häufig im letzten oder vorletzten Stich, wenn eine Ansage exakt aufgeht oder knapp scheitert. Gelungene Prognosen vermitteln Kontrolle und Cleverness; ein unerwünschter Zusatzstich erzeugt Frust, Schadenfreude und oft lebhafte Reaktionen am Tisch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Regelsystem ist nicht auf Komik ausgerichtet. Humor entsteht situativ, wenn selbstbewusste Ansagen spektakulär scheitern, ein Narr einen Plan rettet oder jemand einen unvermeidbaren Stich zugeschoben bekommt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "positional_pressure",
+      "racing",
+      "take_that"
+    ],
+    "description": "Konflikt entsteht durch die Kontrolle der Stiche und durch gegensätzliche Zielzahlen. Gezieltes Vereiteln ist möglich, besonders wenn Ansagen und Restkarten die Absichten offenlegen, bleibt aber an die eigene Hand und die Bedienpflicht gebunden.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus klar abgegrenzten Runden mit wachsender Hand. Ansage, schnelle Kartenfolgen und unmittelbare Auswertung erzeugen einen gut lesbaren Rhythmus; spätere Runden werden überlegter, weil mehr Karten und Informationen berücksichtigt werden müssen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Pro Zug wird nur eine Karte gespielt, und jede fremde Karte ist für die eigene Planung relevant. Verzögerungen entstehen vor allem bei schwierigen Ansagen oder in späten, informationsreichen Stichen, bleiben normalerweise aber kurz.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, doch zuverlässige Ansagen erfordern Erfahrung mit Wahrscheinlichkeiten, Sitzposition, Trumpfkontrolle, Kartenlesen und dem Verhalten der jeweiligen Gruppe.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Runden haben kleine Hände und wirken pointiert, volatil und teilweise schwer kalkulierbar. Einzelne Sonderkarten oder die Ausspielposition können das Ergebnis stark bestimmen.",
+    "midgame": "Mit mehr Karten werden Ansagen fundierter und das Verfolgen ausgespielter Farben wichtiger. Spieler können ihre Hände zunehmend strukturieren und gegnerische Ziele gezielter beeinflussen.",
+    "endgame": "Die grossen Hände liefern mehr Information und Kontrolle, verlangen aber längere Planung. Gleichzeitig erhöhen die angesammelten Punkte den Druck, und einzelne verfehlte Ansagen können den Ausgang noch deutlich verschieben.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Das Kartenset und die Regeln bleiben konstant, doch Hände, Trumpf, Sitzposition, Ansagen und Spielstile erzeugen immer neue Stichlagen. Die strategischen Grundprinzipien ändern sich wenig; die taktische Aufgabe und die Lesbarkeit der Mitspieler variieren dagegen stark."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Ungleich starke Kartenhände und volatile kurze Runden",
+      "why_it_may_bother_some_players": "Einzelne Hände können sehr leicht oder kaum zuverlässig einzuschätzen sein; besonders in kleinen Runden haben wenige Karten und Sonderkarten überproportionalen Einfluss.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Deutliche Strafe für eine um einen Stich verfehlte Ansage",
+      "why_it_may_bother_some_players": "Ein kleiner Prognose- oder Timingfehler kann den Bonus der gesamten Runde kosten und gegenüber einer exakten Ansage eine grosse Punktelücke erzeugen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Begrenzte Berechenbarkeit gegnerischer Karten",
+      "why_it_may_bother_some_players": "Auch sorgfältiges Kartenlesen kann nicht vollständig verhindern, dass eine unbekannte Sonderkarte oder ungewöhnliche Farbverteilung den Plan durchkreuzt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend dekorative Fantasy-Rahmung",
+      "why_it_may_bother_some_players": "Wer eine ausgeprägte Rollenidentität oder erzählerische Entwicklung erwartet, findet hauptsächlich ein abstraktes Stich- und Prognosesystem.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Einfluss bereits zurückliegender Spieler auf fremde Ansagen",
+      "why_it_may_bother_some_players": "In einzelnen Schlusslagen kann eine Kartenentscheidung bestimmen, welcher von zwei Konkurrenten seine Ansage erfüllt, auch wenn der Ausspielende selbst kaum noch profitiert.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "klassische Stichspiele mögen, aber ein individuelles Prognoseziel statt bloss möglichst vieler Stiche suchen",
+      "gerne Kartenverteilungen, Ansagen und gegnerische Absichten beobachten",
+      "Freude an taktischer Anpassung und präzisem Timing haben",
+      "Spannung aus knappen, punktgenauen Zielen mögen",
+      "mit moderatem Kartenglück umgehen können und Können über mehrere Runden wirksam sehen möchten",
+      "auch das absichtliche Verlieren eines Stichs als interessante Aufgabe empfinden"
+    ],
+    "less_suitable_for_players_who": [
+      "verdeckte Karteninformation und wechselnde Handstärke als unfair empfinden",
+      "eine starke thematische Einbettung oder fortlaufende Geschichte erwarten",
+      "harte Punktestrafen für knapp verfehlte Ziele frustrierend finden",
+      "Stichspielkonventionen und das fortlaufende Merken ausgespielter Karten nicht mögen",
+      "möglichst solitär planen möchten, ohne dass andere ihre Ziele gezielt stören",
+      "vor allem langfristigen Aufbau statt wiederholter taktischer Einzelrunden suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "competitive",
+      "opportunistic",
+      "serious",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "predictive_trick_taking",
+      "tactical_card_play",
+      "exact_bid_game",
+      "high_interaction_card_game",
+      "information_tracking_game"
+    ],
+    "primary_experience_family": "Prognosebasiertes Stichspiel",
+    "secondary_experience_families": [
+      "Taktisches Kartenspiel",
+      "Wahrscheinlichkeits- und Informationsspiel",
+      "Kompetitives Präzisionsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Wizard ist ein kompetitives Stichspiel, bei dem vor jeder Runde die exakte Zahl eigener Stiche angesagt wird. Entscheidend ist daher nicht maximale Kartenstärke, sondern die Fähigkeit, genau genug zu gewinnen und danach weitere Stiche zu vermeiden. Wechselnder Trumpf, Bedienpflicht sowie Zauberer und Narren erzeugen taktische Brüche und verlangen laufende Anpassung. Die Interaktion ist hoch: Ansagen legen Ziele offen, und jede ausgespielte Karte kann einem Gegner einen benötigten Stich nehmen oder einen unerwünschten aufzwingen. Zufällige Hände beeinflussen einzelne Runden deutlich, während Kartenlesen, Timing und Prognose über die Partie viel Kontrolle vermitteln. Das Spiel passt zu Menschen, die klassische Stichlogik, Wahrscheinlichkeitsabschätzung und knappe Zielerfüllung mögen; weniger zu Gruppen, die starke Thematik, vollständige Planbarkeit oder milde Fehlerfolgen suchen.",
+    "preference_match_signals": [
+      "mag taktische Stichspiele",
+      "mag hohe indirekte Spielerinteraktion",
+      "mag Wahrscheinlichkeitsabschätzung",
+      "mag Informationsverfolgung",
+      "mag präzise Zielerfüllung",
+      "mag geringe Downtime",
+      "mag wechselnde Ziele zwischen Gewinnen und Verlieren"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Kartenzufall",
+      "mag keine harten Strafen für knapp verfehlte Ziele",
+      "sucht starke thematische Immersion",
+      "mag keine verdeckte Information",
+      "möchte langfristigen Aufbau statt taktischer Runden",
+      "mag keine Stichspiele"
+    ],
+    "comparison_keywords": [
+      "trick_taking",
+      "exact_bidding",
+      "prediction",
+      "high_interaction",
+      "tactical",
+      "card_counting",
+      "hidden_information",
+      "variable_trump",
+      "special_cards",
+      "low_downtime",
+      "precision_scoring",
+      "reactive"
+    ],
+    "embedding_text": "Wizard ist ein prognosebasiertes Stichspiel, in dem jeder vor einer Runde exakt ansagt, wie viele Stiche die eigene Hand erzielen wird. Der Kern besteht nicht darin, möglichst viele Stiche zu gewinnen, sondern die persönliche Zielzahl punktgenau zu treffen. Spieler bewerten Trumpf, hohe Karten, kontrollierbare Verlierer, Sitzposition sowie Zauberer und Narren, die die normale Rangordnung durchbrechen. Während der Runde verfolgen sie ausgespielte Farben und Sonderkarten, lesen gegnerische Ansagen und passen ihren Plan nach jedem Stich an. Wer sein Ziel bereits erreicht hat, versucht weitere Gewinner loszuwerden; wer zurückliegt, muss Chancen erzwingen. Dadurch ist die Interaktion hoch, obwohl kaum gesprochen werden muss: Gegner können benötigte Stiche wegnehmen oder unerwünschte zuschieben. Zufällige Hände und verborgene Karten erzeugen relevante Unsicherheit, doch Timing, Kartenlesen und realistische Prognosen vermitteln über mehrere Runden deutliche Kontrolle. Die Züge sind kurz, fremde Karten bleiben ständig relevant und die Downtime ist gering. Spannung konzentriert sich oft auf die letzten Karten, wenn ein einziger Stich über exakte Erfüllung oder deutlichen Punktverlust entscheidet. Typische Emotionen sind Anspannung, Erleichterung, Frust, Triumph und situative Schadenfreude. Die Fantasy-Rahmung ist überwiegend dekorativ; das Erlebnis bleibt abstrakt und kompetitiv. Reibung entsteht durch volatile kurze Runden, harte Strafen für knappe Fehleinschätzungen und den Erfahrungsvorteil geübter Stichspieler. Besonders passend ist es für Spieler, die Wahrscheinlichkeiten, Informationsverfolgung, taktische Anpassung und präzise Ziele mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Der Zusatz „Deluxe“ kann je nach Sammlung oder regionaler Ausgabe eine konkrete Ausstattung bezeichnen; da keine Edition angegeben ist, bezieht sich das Profil auf das Grundspiel Wizard mit BGG-ID 1465.",
+      "Einzelne Detailregeln zur Ansagereihenfolge oder Trumpfbestimmung können zwischen Ausgaben leicht variieren, ohne das beschriebene Kernerlebnis wesentlich zu verändern."
+    ]
+  }
+}

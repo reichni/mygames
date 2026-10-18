@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sherlock Holmes Beratender Detektiv: Die Baker-Street-Spezialeinheit",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Als Baker-Street-Spezialeinheit untersucht man gemeinsam zehn Kriminalfälle im viktorianischen London, verfolgt frei gewählte Spuren, liest Berichte und gleicht Aussagen mit Karten, Zeitungen und Verzeichnissen ab. Der Reiz liegt weniger in einzelnen Rätseln als im eigenständigen Rekonstruieren eines Falls aus verstreuten, teils irrelevanten Informationen. Das Erlebnis ist ruhig, textintensiv und diskussionsgetrieben, kann aber durch falsche Fährten und den Effizienzdruck des Vergleichs mit Holmes angespannt werden.",
+    "core_hook": "Die Gruppe entscheidet selbst, welchen Spuren sie folgt, und muss aus umfangreichen Textfragmenten eine belastbare Falltheorie bilden, bevor weitere Nachforschungen unnötige Umwege verursachen.",
+    "player_mindset": "Welche Aussage ist belastbar, welche Verbindung haben wir übersehen, und wissen wir bereits genug, um den Fall zu lösen, ohne noch mehr Spuren zu verfolgen?",
+    "one_paragraph_summary": "Die Baker-Street-Spezialeinheit ist ein kooperatives Ermittlungs- und Lesespiel mit weitgehend offenem Untersuchungsverlauf. Die Gruppe wählt Orte und Kontaktpersonen, liest die zugehörigen Texte und führt gemeinsam Buch über Namen, Zeiten, Motive und Widersprüche. Zufall spielt praktisch keine Rolle; Unsicherheit entsteht aus unvollständigen Informationen, falschen Fährten und der eigenen Interpretation. Die Fälle sind stärker miteinander verbunden als in vielen früheren Teilen der Reihe und entwickeln die jungen Ermittler sowie ihr Umfeld über mehrere Fälle weiter. Das Spiel belohnt genaue Lektüre, Querverbindungen und disziplinierte Hypothesenbildung, kann aber durch viel Vorlesen, dominante Diskussionspartner und die oft übermenschlich effiziente Holmes-Wertung Reibung erzeugen."
+  },
+  "core_experience": {
+    "what_you_do": "Man liest die Einleitung eines Falls, untersucht frei gewählte Adressen und Informanten, konsultiert Stadtplan, Verzeichnisse und Zeitungen, notiert Indizien und diskutiert fortlaufend mögliche Zusammenhänge. Sobald die Gruppe ihre Theorie für ausreichend hält, beantwortet sie Fragen zum Hauptfall und zu Nebenfragen; anschließend werden Auflösung und Holmes' Vorgehen verglichen.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Offene Fallrekonstruktion",
+        "explanation": "Die Lösung wird nicht über eine lineare Rätselkette erreicht, sondern durch das Zusammenführen verstreuter Aussagen, Zeitangaben, Motive und Ortsbezüge."
+      },
+      {
+        "type": "information_management",
+        "label": "Relevanz aus Textmengen filtern",
+        "explanation": "Die Gruppe muss entscheiden, welche Details Beweise, Hinweise, Ablenkungen oder bloße Atmosphäre sind und welche Spur weitere Aufmerksamkeit verdient."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Theoriebilden",
+        "explanation": "Der Kern der Zusammenarbeit besteht darin, Beobachtungen auszutauschen, Interpretationen zu prüfen und sich auf den richtigen Zeitpunkt zum Abschluss der Ermittlungen zu einigen."
+      },
+      {
+        "type": "storytelling",
+        "label": "Fortlaufende Ermittlergeschichte",
+        "explanation": "Die Fälle bilden nicht nur einzelne Kriminalgeschichten, sondern entwickeln die Baker-Street-Spezialeinheit und wiederkehrende Zusammenhänge über die Kampagne hinweg."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Ermittlungsroute ist weitgehend selbst gewählt; dadurch fühlt sich ein Fall eher wie Recherche als wie eine vorgegebene Rätselsequenz an.",
+      "Die Baker-Street-Spezialeinheit steht selbst im Mittelpunkt und erhält über die Fälle hinweg mehr persönliche Entwicklung als die meist distanzierteren Ermittlerrollen früherer Boxen.",
+      "Mehrere Fälle sind narrativ miteinander verknüpft, sodass frühere Ereignisse und Figuren später zusätzliche Bedeutung erhalten können.",
+      "Der Zeit- und Effizienzdruck entsteht nicht durch eine laufende Uhr, sondern durch die Zahl verfolgter Spuren und den abschließenden Vergleich mit Holmes.",
+      "Zeitungen und Nachschlagewerke machen Querverweise über den unmittelbaren Falltext hinaus zu einem wesentlichen Teil der Ermittlungsarbeit."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 0,
+    "planning": 5,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 0,
+    "communication": 9,
+    "group_dependency": 8,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 2,
+    "emotional_intensity": 6,
+    "thematic_integration": 9,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 2,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist vollständig kooperativ und überwiegend verbal. Andere Spieler verändern nicht die Spielwelt als Gegner, beeinflussen aber durch ihre Beobachtungen, Hypothesen und Prioritäten fast jede Entscheidung der Gruppe.",
+    "tension": "Spannung entsteht aus der Frage, ob die Beweislage bereits genügt, ob eine scheinbar plausible Theorie auf einer Fehlinterpretation beruht und ob eine weitere Spur Erkenntnis oder nur Effizienzverlust bringt.",
+    "confrontation": "Das System enthält keine gegnerischen Angriffe oder Konkurrenz. Meinungsverschiedenheiten können in der Diskussion auftreten, sind aber kein formaler Konfliktmechanismus.",
+    "planning_vs_reacting": "Die Gruppe kann eine Ermittlungsstrategie entwerfen und Spuren priorisieren, muss sie jedoch nach fast jedem neuen Textabschnitt anpassen. Langfristige Planung bleibt begrenzt, weil die Relevanz vieler Orte erst durch neue Informationen sichtbar wird.",
+    "uncertainty_and_luck": "Es gibt praktisch keinen Zufall. Unsicherheit entsteht durch verdeckte Fallinformationen, mehrdeutige Aussagen, unbekannte Relevanz und die Möglichkeit, wichtige Querverbindungen nicht zu erkennen.",
+    "communication": "Vorlesen, Zusammenfassen, Nachfragen, Widersprechen und gemeinsames Abwägen sind der eigentliche Spielfluss. Ohne aktive Diskussion reduziert sich das Erlebnis stark.",
+    "downtime_and_parallel_play": "Meist hören alle demselben Text zu und diskutieren gemeinsam, sodass formale Wartezeit gering bleibt. Längere Vorlesepassagen oder ausgedehnte Monologe einzelner Personen können sich dennoch passiv anfühlen; parallele Recherche ist möglich, aber nicht der Normalmodus.",
+    "humor": "Gelegentliche pointierte Dialoge oder Gruppenkommentare können für Leichtigkeit sorgen, doch Humor ist weder strukturell wichtig noch ein verlässlicher Bestandteil der Fälle.",
+    "emotional_intensity": "Erkenntnismomente, überraschende Enthüllungen und das Risiko einer verfrühten Anklage erzeugen deutliche Reaktionen. Die Intensität bleibt meist intellektuell und narrativ statt hektisch.",
+    "theme": "Freie Ortswahl, Befragungen, Archivarbeit, Zeitungsrecherche und das Zusammensetzen widersprüchlicher Aussagen bilden detektivische Arbeit überzeugend ab. Die Texte und fortlaufenden Figuren tragen das viktorianische Milieu.",
+    "player_agency": "Die Gruppe bestimmt selbst, welche Spuren sie verfolgt und wann sie den Fall abschließt. Die vorab geschriebenen Inhalte sind fest, doch der Weg durch sie und die daraus gebildete Theorie liegen deutlich bei den Spielern.",
+    "mistakes_and_recovery": "Unnötige Spuren verschlechtern vor allem die Wertung, liefern aber oft weiterhin Kontext. Eine übersehene Kernverbindung oder ein zu früher Abschluss kann schwerer wiegen; zusätzliche Recherche erlaubt häufig noch eine Korrektur, solange der Fall nicht beendet wurde."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Gruppe teilt sämtliche Ziele und Informationen, interpretiert diese aber nicht automatisch gleich. Interaktion entsteht durch das gegenseitige Ergänzen von Erinnerungen, das Verteidigen oder Verwerfen von Theorien und die gemeinsame Entscheidung über den nächsten Ermittlungsort. Das Spiel profitiert davon, wenn mehrere Personen aktiv argumentieren, ohne die Diskussion zu monopolisieren.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "prioritization",
+      "cooperation",
+      "risk_management",
+      "timing"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Auswahl der nächsten Spur, die Bewertung der Glaubwürdigkeit und Relevanz neuer Informationen sowie den Zeitpunkt, an dem die Gruppe ihre Theorie für ausreichend hält. Viele Optionen sind formal zugänglich, aber nur ein kleiner Teil ist für den aktuellen Fall produktiv.",
+    "interesting_dilemmas": "Soll man eine vielversprechende Theorie mit einer weiteren Spur absichern oder das Risiko eingehen, bereits jetzt zu antworten? Ist ein Widerspruch ein entscheidender Hinweis, eine Lüge, ein Missverständnis oder nur ein Detail ohne Bedeutung? Nebenfragen und atmosphärische Spuren können zusätzliche Punkte oder Verständnis liefern, kosten aber Effizienz.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Eine falsche Spur kostet meist nur Effizienz und Zeit, während eine voreilige Schlussfolgerung oder ein übersehener Zusammenhang mehrere Antworten beeinträchtigen kann. Da die Gruppe vor dem Abschluss weiter recherchieren darf, sind viele Irrwege korrigierbar.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "asymmetric_information"
+    ],
+    "description": "Alle relevanten Fakten sind im vorbereiteten Fallmaterial verborgen und werden nur durch gezielte Recherche zugänglich. Die Gruppe weiß weder, welche Adressen ergiebig sind, noch ob ein gelesener Hinweis zentral, ergänzend oder irreführend ist. Die Asymmetrie besteht zwischen dem wissenden Fallsystem und den ermittelnden Spielern, nicht zwischen den Mitspielern.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Junge Straßenkinder und Nachwuchsermittler unterstützen Sherlock Holmes bei miteinander verknüpften Kriminalfällen im viktorianischen London.",
+    "integration_level": "integrated",
+    "description": "Die zentralen Handlungen sind unmittelbar detektivisch: Orte aufsuchen, Personen befragen, Zeitungen und Verzeichnisse prüfen, Alibis vergleichen und aus fragmentarischen Aussagen eine Falltheorie entwickeln. Die freie Recherche erzeugt glaubwürdig das Gefühl, selbst eine Untersuchung zu führen. Die fortlaufende Entwicklung der Baker-Street-Spezialeinheit verstärkt die persönliche Bindung an die Kampagne.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "collaborative",
+      "conversational",
+      "immersive",
+      "suspicious",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge treten kaum in den Vordergrund. Während jemand liest oder nachschlägt, hören die anderen zu, markieren Namen, prüfen frühere Notizen, suchen Orte und diskutieren mögliche Verbindungen. Passivität entsteht vor allem dann, wenn eine Person dauerhaft liest und zugleich alle Schlussfolgerungen vorgibt.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "table_talk"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "uncertainty",
+      "anticipation"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "regret",
+      "accomplishment",
+      "tension"
+    ],
+    "description": "Das Spiel lebt von Neugier und dem befriedigenden Moment, in dem getrennte Details plötzlich ein stimmiges Bild ergeben. Falsche Fährten können produktive Zweifel, aber auch Frustration auslösen. Die Auflösung erzeugt je nach eigener Theorie Triumph, Überraschung oder das Bedauern, einen im Nachhinein sichtbaren Hinweis übersehen zu haben."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "table_talk",
+      "player_interaction",
+      "theme"
+    ],
+    "description": "Humor entsteht eher aus Kommentaren der Gruppe, einzelnen Figurenmomenten oder selbstbewusst falschen Theorien als aus einem auf Komik ausgelegten System.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen mechanischen Konflikt zwischen den Spielern. Unterschiedliche Interpretationen werden argumentativ ausgehandelt, dienen aber einem vollständig gemeinsamen Ziel.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf wechselt zwischen konzentriertem Lesen, Nachschlagen und offenen Diskussionsphasen. Ergiebige Spuren können eine schnelle Kette neuer Ideen auslösen; Sackgassen oder unübersichtliche Notizen führen dagegen zu längeren Phasen des Rekapitulierens. Das Tempo wird fast vollständig von der Gruppe bestimmt.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Da Entscheidungen gemeinsam getroffen und Texte gemeinsam ausgewertet werden, bleibt die Gruppe meist beteiligt. Wer ungern längere Passagen hört oder sich in lebhaften Diskussionen schwer einbringt, kann dennoch merkliche passive Phasen erleben. Aufgaben wie Vorlesen, Kartensuche und Notieren lassen sich verteilen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Verfahrensregeln sind leicht zu erfassen; anspruchsvoll ist die Ermittlungsdisziplin. Gute Gruppen lernen, präzise Notizen zu führen, Hypothesen von Fakten zu trennen, Zeitangaben zu prüfen und nicht jede denkbare Spur aus bloßer Vollständigkeit zu verfolgen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die Einleitung etabliert Verbrechen, Beteiligte und erste Ansatzpunkte. Zu Beginn herrscht breite Neugier, weil viele Spuren plausibel wirken und die Gruppe ihre erste Ermittlungsrichtung festlegen muss.",
+    "midgame": "Mit wachsender Informationsmenge verdichten sich Motive und Zeitlinien, zugleich nehmen Widersprüche und mögliche Sackgassen zu. Die Diskussion verschiebt sich von offenem Erkunden zu gezieltem Prüfen konkurrierender Theorien.",
+    "endgame": "Die Gruppe muss entscheiden, ob ihre Beweislage für die Abschlussfragen reicht. Auf die Antworten folgen Auflösung und Holmes-Vergleich, die Erkenntnisse bestätigen, Lücken offenlegen oder eine scheinbar sichere Theorie umdeuten können.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "low",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Ein ungelöster Fall kann über unterschiedliche Spuren erschlossen werden, und verschiedene Gruppen entwickeln andere Theorien oder übersehen andere Details. Nach Kenntnis der Lösung verlieren die Fälle jedoch den Großteil ihrer deduktiven Spannung; echte Wiederholbarkeit ist daher gering. Der wesentliche Umfang entsteht aus den zehn eigenständigen, teilweise verbundenen Fällen."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Diskussionskultur und Aufmerksamkeit",
+      "why_it_may_bother_some_players": "Zurückhaltende Personen können untergehen, während unkonzentrierte oder wenig gesprächige Gruppen zentrale Hinweise schlechter gemeinsam verarbeiten.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Eine Person kann Spurwahl und Interpretation dominieren",
+      "why_it_may_bother_some_players": "Da alle Informationen offen geteilt werden und Entscheidungen gemeinsam fallen, kann ein selbstsicherer Ermittler anderen einen großen Teil der eigenen Deduktionsarbeit abnehmen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Hoher Anteil an Lesen, Notieren und Textinterpretation",
+      "why_it_may_bother_some_players": "Wer vor allem dynamische Aktionen, räumliche Taktik oder starke Systemkombinationen erwartet, kann die Recherche als zu statisch empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Holmes-Vergleich belohnt extreme Effizienz",
+      "why_it_may_bother_some_players": "Die Referenzlösung kann mit sehr wenigen Spuren auskommen und dadurch gründliche, thematisch befriedigende Ermittlungen trotz richtiger Schlussfolgerungen schwach erscheinen lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Viele Namen, Zeiten und Querverbindungen müssen organisiert werden",
+      "why_it_may_bother_some_players": "Ohne sorgfältige Notizen können wichtige Details verloren gehen; das Mitschreiben kann wiederum den erzählerischen Fluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Fälle sind nach Kenntnis der Lösung kaum erneut deduktiv spielbar",
+      "why_it_may_bother_some_players": "Der zentrale Reiz beruht auf unbekannten Informationen und lässt sich mit demselben Fall nur begrenzt wiederherstellen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne längere Texte aufmerksam lesen und kleine Widersprüche oder Querverweise entdecken",
+      "kooperative Diskussionen und gemeinsames Theoriebilden als eigentlichen Kern eines Spiels mögen",
+      "Deduktion ohne Würfelglück oder zufällige Lösungselemente bevorzugen",
+      "Freude an frei gewählter Recherche statt linear vorgegebenen Rätselketten haben",
+      "atmosphärische Kriminalgeschichten und wiederkehrende Figuren über mehrere Fälle hinweg schätzen",
+      "bereit sind, Namen, Zeiten und Hypothesen sorgfältig zu notieren"
+    ],
+    "less_suitable_for_players_who": [
+      "wenig lesen oder längeren Vorlesepassagen nicht aufmerksam folgen möchten",
+      "ein stark aktionsorientiertes Spiel mit häufigen mechanischen Zügen suchen",
+      "in kooperativen Spielen ungern ausführlich diskutieren",
+      "sich durch dominante Mitspieler schnell aus der Entscheidungsfindung gedrängt fühlen",
+      "hohe Wiederholbarkeit bereits gelöster Szenarien erwarten",
+      "den Vergleich mit einer extrem effizienten Referenzlösung als frustrierend empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "deduction_focused",
+      "thematic",
+      "story_generating",
+      "puzzle_like",
+      "table_talk_heavy",
+      "group_dependent",
+      "high_agency",
+      "analytical",
+      "low_luck",
+      "text_heavy"
+    ],
+    "similar_experience_tags": [
+      "collaborative_deduction",
+      "open_world_investigation",
+      "narrative_case_solving",
+      "information_synthesis_puzzle",
+      "discussion_driven_cooperation"
+    ],
+    "primary_experience_family": "Kooperatives narratives Ermittlungs- und Deduktionsspiel",
+    "secondary_experience_families": [
+      "Textbasiertes Informationspuzzle",
+      "Kampagnenartige Kriminalfallserie",
+      "Offene Recherche-Simulation"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ein kooperatives, textbasiertes Ermittlungsspiel, in dem die Gruppe als Baker-Street-Spezialeinheit frei Spuren in London verfolgt, Berichte liest und Informationen aus Karte, Zeitungen und Verzeichnissen verknüpft. Der Kernreiz ist das gemeinsame Rekonstruieren eines Falls aus Aussagen, Zeitlinien, Motiven und scheinbar nebensächlichen Details. Zufall fehlt praktisch vollständig; Unsicherheit entsteht durch verborgene Informationen, falsche Fährten und eigene Fehlinterpretationen. Kommunikation und sorgfältige Notizen sind zentral, während mechanische Einzelzüge kaum Bedeutung haben. Die verbundenen Fälle und wiederkehrenden Figuren erzeugen eine stärkere fortlaufende Geschichte. Das Spiel passt zu Gruppen, die konzentriertes Lesen, offene Deduktion und ausführliche Diskussion mögen. Weniger passend ist es bei Abneigung gegen Textmengen, einmalig lösbare Inhalte, dominante Kooperationspartner oder den strengen Effizienzvergleich mit Holmes.",
+    "preference_match_signals": [
+      "mag kooperative Deduktion",
+      "mag offene Ermittlungswege",
+      "mag textbasierte Kriminalgeschichten",
+      "mag intensive Gruppendiskussion",
+      "mag Spiele ohne nennenswerten Zufall",
+      "mag Informationsmanagement und Querverweise",
+      "mag fortlaufende Figurenentwicklung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine langen Lesepassagen",
+      "möchte hohe Wiederholbarkeit einzelner Szenarien",
+      "mag keine stark gruppenabhängigen Spiele",
+      "möchte häufige mechanische Aktionen",
+      "mag keine dominanten Spieler in Kooperationen",
+      "möchte keine ausführlichen Notizen führen",
+      "mag keinen Effizienzdruck bei narrativer Erkundung"
+    ],
+    "comparison_keywords": [
+      "cooperative_deduction",
+      "investigation",
+      "open_research",
+      "text_heavy",
+      "low_luck",
+      "high_communication",
+      "information_synthesis",
+      "narrative_campaign",
+      "victorian_mystery",
+      "group_dependent",
+      "one_shot_cases",
+      "high_agency"
+    ],
+    "embedding_text": "Sherlock Holmes Beratender Detektiv: Die Baker-Street-Spezialeinheit ist ein kooperatives, textintensives Ermittlungs- und Deduktionsspiel. Die Gruppe untersucht zehn teilweise miteinander verbundene Kriminalfälle, wählt frei Adressen und Kontaktpersonen, liest Berichte und kombiniert diese mit Stadtplan, Zeitungen und Verzeichnissen. Zentrale Entscheidungen sind, welche Spur relevant erscheint, wie Aussagen und Zeitangaben zusammenpassen und wann genügend Wissen für die Abschlussfragen vorhanden ist. Weitere Recherche kann eine Theorie absichern, kostet im Vergleich mit Holmes aber Effizienz. Zufall spielt praktisch keine Rolle; Unsicherheit entsteht aus verborgenen Informationen, mehrdeutigen Aussagen, falschen Fährten und eigenen Interpretationsfehlern. Das Spielgefühl ist konzentriert, analytisch, immersiv und stark gesprächsorientiert. Vorlesen, Notieren, Erinnern und gemeinsames Prüfen konkurrierender Hypothesen ersetzen klassische Aktionszüge. Die freie Spurwahl vermittelt hohe Handlungsfreiheit, obwohl alle Texte und Lösungen fest vorbereitet sind. Wiederkehrende Figuren und fallübergreifende Zusammenhänge erzeugen eine fortlaufende Geschichte um die Baker-Street-Spezialeinheit. Typische Emotionen sind Neugier, Zweifel, Befriedigung bei gelungenen Querverbindungen, Überraschung und gelegentliche Frustration über übersehene Hinweise. Reibung entsteht durch große Textmengen, geringe Wiederspielbarkeit gelöster Fälle, mögliche Dominanz einzelner Diskussionspartner und eine Holmes-Wertung, die gründliche Erkundung bestrafen kann. Besonders passend ist das Spiel für Gruppen, die kooperative Fallanalyse, sorgfältige Notizen, offene Recherche und Kriminalgeschichten ohne Zufall mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Fairness einzelner Hinweise und die Stärke des fallübergreifenden Zusammenhangs können je nach Fall und Gruppe unterschiedlich bewertet werden.",
+      "Downtime und Analyseparalyse hängen stark davon ab, wie Vorlesen, Notizen und Diskussionsanteile innerhalb der Gruppe verteilt werden."
+    ]
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Jaipur",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Jaipur sammeln und verkaufen die Spieler Warenkarten, tauschen mehrere Karten mit einem offenen Markt und konkurrieren um zunehmend weniger wertvolle Verkaufsplättchen. Der Reiz liegt im Timing: Früh verkaufen sichert hohe Werte, längeres Sammeln ermöglicht jedoch lukrative Mengenboni. Das Spiel fühlt sich zügig, taktisch und wie ein ständiges Abwägen zwischen Tempo, Risiko und Marktbeobachtung an.",
+    "core_hook": "Jeder grosse Markttausch kann dem Gegner eine wertvolle Auslage hinterlassen, während frühes Verkaufen gegen die Aussicht auf stärkere Mengenboni abgewogen werden muss.",
+    "player_mindset": "Soll ich jetzt verkaufen, weiter auf ein grösseres Set hoffen oder den Markt so verändern, dass mein Gegner möglichst wenig davon profitiert?",
+    "one_paragraph_summary": "Jaipur ist ein fokussiertes Handelsduell, in dem Waren aus einer gemeinsamen Auslage genommen, mit Handkarten und Kamelen getauscht und in Sets verkauft werden. Wertvolle Waren sind knapp und dürfen erst ab einer Mindestmenge verkauft werden; zugleich sinkt der Erlös einer Warenart mit jedem Verkauf. Dadurch beobachtet man ständig, was der Gegner sammelt, welche Karten im Markt liegen und wann ein grosser Tausch zu riskant wird. Kartennachzug und verdeckte Bonuswerte bringen Unsicherheit, doch Handmanagement, Timing und das Lesen gegnerischer Absichten bestimmen den Verlauf deutlich."
+  },
+  "core_experience": {
+    "what_you_do": "Man nimmt einzelne Waren, sammelt alle Kamele aus der offenen Auslage oder tauscht mehrere eigene Karten und Kamele gegen mehrere Marktkarten. Gesammelte Waren werden in Sets verkauft, wobei frühe Verkäufe wertvollere Warenplättchen sichern und grössere Sets zusätzliche, verdeckt bewertete Boni bringen. Über mehrere Runden versucht man, den Markt effizienter zu nutzen und bessere Verkaufszeitpunkte zu wählen als der Gegner.",
+    "central_appeal": [
+      {
+        "type": "timing",
+        "label": "Verkauf im richtigen Moment",
+        "explanation": "Wer früh verkauft, erhält die wertvollsten Warenplättchen; wer wartet, kann grössere Sets und stärkere Mengenboni erzielen. Fast jeder Verkauf ist daher ein Abwägen zwischen sicherem Wert und möglichem Mehrertrag."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Taktische Marktreaktion",
+        "explanation": "Die offene Auslage verändert sich laufend. Gute Züge hängen davon ab, welche Waren gerade verfügbar sind, was nachgefüllt werden könnte und welche Karten der Gegner vermutlich benötigt."
+      },
+      {
+        "type": "hand_management",
+        "label": "Knappes Handmanagement",
+        "explanation": "Das Handkartenlimit zwingt dazu, Waren rechtzeitig zu verkaufen und Tauschzüge sorgfältig zu strukturieren. Kamele schaffen Flexibilität, zählen aber nicht als Warenhand und können beim Rundenende selbst entscheidend sein."
+      },
+      {
+        "type": "risk_management",
+        "label": "Risiko grosser Tauschzüge",
+        "explanation": "Mehrkartentausch kann einen starken Warengewinn ermöglichen, verändert aber den Markt massiv und kann dem Gegner eine ideale Auswahl oder einen günstigen Kamelzug eröffnen."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Markt ist zugleich Ressourcenquelle und indirekter Kommunikationskanal: Was man nimmt oder liegen lässt, verrät Interessen und verändert die Optionen des Gegners.",
+      "Kamele fungieren als flexible Tauschwährung, liegen ausserhalb des Handkartenlimits und bilden zugleich eine eigene Mehrheitswertung am Rundenende.",
+      "Sinkende Warenwerte erzeugen ein klares Wettrennen, ohne direkte Angriffe oder zerstörerische Effekte zu benötigen.",
+      "Verdeckte Mengenboni belohnen grosse Sets, machen deren genauen Mehrwert aber erst nach dem Verkauf sichtbar.",
+      "Das Spiel verbindet sehr einfache Zugoptionen mit überraschend folgenreichen Entscheidungen darüber, welche Marktposition man dem Gegner überlässt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Beide Spieler greifen auf denselben Markt und dieselben abnehmenden Warenstapel zu. Man blockiert selten ausdrücklich, beeinflusst aber mit fast jedem Zug, welche Chancen der Gegner erhält.",
+    "tension": "Spannung entsteht durch sinkende Verkaufserlöse, knappe hochwertige Waren, das Handkartenlimit und die Frage, ob man ein Set sofort verkauft oder auf eine grössere Menge wartet.",
+    "confrontation": "Die Konkurrenz ist deutlich, bleibt aber indirekt. Es gibt weder Angriffe noch Diebstahl; Druck entsteht durch Wegnehmen, Tempo und das bewusste Gestalten der Marktauslage.",
+    "planning_vs_reacting": "Kurze Pläne über mehrere Züge sind sinnvoll, etwa für ein grosses Set oder einen vorbereiteten Tausch. Der wechselnde Markt und gegnerische Zugriffe verlangen jedoch häufiger taktische Anpassung als starres langfristiges Vorgehen.",
+    "uncertainty_and_luck": "Neue Marktkarten werden zufällig nachgezogen, und die Werte der Mengenboni sind bis zum Verkauf verdeckt. Das kann knappe Runden beeinflussen, wird aber durch offene Informationen, flexible Tauschmöglichkeiten und wiederholte Entscheidungen begrenzt.",
+    "communication": "Verbale Kommunikation ist spielmechanisch nahezu bedeutungslos. Die wesentliche Verständigung erfolgt indirekt über gesammelte Waren, Verkäufe und Marktmanipulation.",
+    "downtime_and_parallel_play": "Die Züge sind kurz, und der gegnerische Zug sollte beobachtet werden, weil er den Markt unmittelbar verändert. Vorausplanung ist nur begrenzt parallel möglich, doch die Wartezeit bleibt sehr gering.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über einen ungünstig geöffneten Markt ist möglich, aber nicht prägend.",
+    "emotional_intensity": "Knappe Rennen um hochwertige Waren, riskante grosse Tauschaktionen und verdeckte Bonuswerte erzeugen merkliche Spannung und gelegentliche Überraschung, ohne dramatische Ausschläge zum Hauptmerkmal zu machen.",
+    "theme": "Das Nehmen, Tauschen und Verkaufen vermittelt einen nachvollziehbaren Markt- und Händlerrahmen. Die Mechanismen unterstützen das Thema, bilden Handel und Preisbildung aber stark abstrahiert ab.",
+    "player_agency": "Die meisten Ergebnisse lassen sich auf Timing, Handmanagement und Marktentscheidungen zurückführen. Zufällige Nachzüge können Chancen verschieben, nehmen den Spielern aber selten die Möglichkeit zu sinnvollen Alternativen.",
+    "mistakes_and_recovery": "Ein zu grosser Tausch, ein verspäteter Verkauf oder das Öffnen einer starken Auslage kann eine Runde deutlich kosten. Da eine Partie aus mehreren getrennt gewerteten Runden besteht, bleibt eine Erholung auf Partiebene realistisch."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht aus dem gemeinsamen Markt und den abnehmenden Verkaufswerten. Man nimmt begehrte Waren vor dem Gegner, verkauft früher, um höhere Plättchen zu sichern, und wägt bei jedem Tausch ab, welche Karten man in die Auslage zurückgibt. Besonders das Nehmen aller Kamele kann den Markt neu öffnen und dem Gegner einen starken Folgezug ermöglichen. Die Interaktion ist damit kontinuierlich, aber überwiegend indirekt und informationsreich statt aggressiv.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "timing",
+      "risk_management",
+      "hand_management",
+      "resource_management",
+      "tempo_management",
+      "opportunism",
+      "probability_assessment"
+    ],
+    "description": "Die Zugauswahl ist formal klein, doch die Konsequenzen hängen stark von Markt, Handlimit, gegnerischen Sammlungen und verbleibenden Warenwerten ab. Man entscheidet zwischen Einzelaufnahme, Kamelzug, Mehrkartentausch und Verkauf und muss dabei sowohl den unmittelbaren Ertrag als auch die entstehende Marktlage berücksichtigen.",
+    "interesting_dilemmas": "Zentrale Dilemmata sind frühes Verkaufen gegen grössere Mengenboni, das Sammeln wertvoller Waren gegen Handkartenknappheit, Kamele als flexible Tauschwährung gegen ihren möglichen Mehrheitswert sowie ein starker eigener Tausch gegen die Gefahr, dem Gegner eine noch bessere Auslage zu hinterlassen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler sind oft sofort ausnutzbar: Ein unbedachter Tausch kann dem Gegner mehrere passende Waren geben, und ein zu spätes Verkaufen verliert dauerhaft die wertvollsten Plättchen. Innerhalb einer Runde sind solche Tempoverluste schwer vollständig zu korrigieren.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "hidden_information",
+      "shared_supply"
+    ],
+    "description": "Die offene Auslage und die sichtbaren Warenstapel liefern viele verlässliche Informationen, während unbekannte Nachziehkarten, gegnerische Handkarten und verdeckte Bonuswerte die genaue Kalkulation begrenzen. Besonders nach einem grossen Tausch oder Kamelzug kann der zufällige Nachschub die Lage deutlich verändern.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Rivalisierende Händler auf dem Markt von Jaipur sammeln, tauschen und verkaufen Waren und nutzen Kamele als flexible Handelsressource.",
+    "integration_level": "supported",
+    "description": "Gemeinsamer Markt, Warentausch, sinkende Erlöse und Kamele als Tauschmittel ergeben ein verständliches Handelsgefühl. Die Entscheidungen wirken thematisch plausibel, bleiben jedoch ein kompaktes abstraktes Karten- und Timingduell ohne ausgeprägte wirtschaftliche Simulation.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tactical",
+      "competitive",
+      "tense",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Waren der Gegner nimmt oder verkauft, aktualisiert die Einschätzung seiner Hand und prüft, wie sich die veränderte Auslage auf den eigenen nächsten Zug auswirkt. Da jeder Zug den Markt verändern kann, bleibt man trotz fehlender Reaktionen aufmerksam.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "cleverness",
+      "rivalry"
+    ],
+    "secondary": [
+      "surprise",
+      "regret",
+      "relief",
+      "frustration",
+      "triumph"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Rivalität und Erwartung: Man hofft auf passende Nachzüge, fürchtet den Zugriff des Gegners und empfindet gut getimte Verkäufe oder elegante Tauschaktionen als befriedigend. Frust und Schadenfreude bleiben meist kleinräumig und entstehen aus verpassten Marktchancen statt aus direkten Angriffen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein systemischer Schwerpunkt. Er kann entstehen, wenn ein riskanter Kamelzug dem Gegner unerwartet eine perfekte Auslage öffnet oder ein vermeintlich starker Mengenbonus enttäuschend ausfällt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing",
+      "economic_pressure",
+      "positional_pressure"
+    ],
+    "description": "Der Konflikt besteht im Wettlauf um Waren und die wertvollsten Verkaufsplättchen. Spieler können begehrte Karten wegnehmen oder den Markt ungünstig hinterlassen, greifen aber weder den gegnerischen Bestand direkt an noch zerstören sie bereits erzielte Fortschritte.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, klaren Zügen mit häufigem Wechsel zwischen Marktaufnahme, Tausch und Verkauf. Entscheidungen bleiben meist überschaubar, können bei grossen Tauschaktionen aber kurzzeitig verzweigen. Das Rundenende nähert sich sichtbar über geleerte Warenstapel oder einen mit Kamelen gefüllten Markt.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Wartezeit ist minimal, weil Züge kurz sind und die Marktveränderung des Gegners unmittelbar für die eigene Planung relevant ist. Vollständig vorausplanen kann man selten, doch gerade das hält die Aufmerksamkeit hoch.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die wenigen Zugarten sind schnell verständlich; Meisterschaft entsteht aus Marktlesen, Tempo, Handlimitnutzung und der Einschätzung, wann ein Tausch mehr Wert schafft, als er dem Gegner eröffnet.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Warenrichtungen erkennbar, während Kamele und Handkarten für spätere Tauschaktionen aufgebaut werden. Frühe hochwertige Waren können bereits erheblichen Tempodruck erzeugen.",
+    "midgame": "Der Markt wird stärker umkämpft, Handlimits werden relevant und die Frage nach dem richtigen Verkaufszeitpunkt dominiert. Grosse Tauschaktionen können die Lage abrupt zugunsten eines Spielers verschieben.",
+    "endgame": "Wenn mehrere Warenstapel leer werden oder viele Kamele den Markt verstopfen, beschleunigt sich das Rennen. Letzte Verkäufe, der Kamelmehrheitsbonus und verdeckte Mengenboni können eine knapp wirkende Runde noch drehen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Der Inhalt und die grundlegenden Ziele bleiben konstant, doch Kartenreihenfolge, Marktentwicklung, Bonuswerte und gegnerische Prioritäten erzeugen wechselnde taktische Situationen. Die strategische Bandbreite ist nicht riesig; die Wiederholbarkeit beruht vor allem auf dem dichten Marktduell und der fortlaufenden Optimierung von Timing und Tauschentscheidungen."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Zufälliges Nachfüllen des Marktes",
+      "why_it_may_bother_some_players": "Nach einem Kamelzug oder grossen Tausch kann der Gegner durch günstige neue Karten unverhofft eine sehr starke Auslage erhalten, obwohl die vorherige Entscheidung vernünftig war.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Werte der Mengenboni",
+      "why_it_may_bother_some_players": "Zwei ähnlich gut gespielte Runden können durch unterschiedlich hohe Bonusplättchen entschieden werden, was Spielern mit Wunsch nach vollständig berechenbarer Wertung missfallen kann.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Sofort ausnutzbare Marktfehler",
+      "why_it_may_bother_some_players": "Ein einziger unbedachter Mehrkartentausch oder verspäteter Verkauf kann dem Gegner einen deutlichen Vorteil verschaffen, der innerhalb der laufenden Runde schwer aufzuholen ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Aktions- und Warenrahmen",
+      "why_it_may_bother_some_players": "Wer starke inhaltliche Abwechslung oder grundlegend verschiedene Strategien erwartet, kann die wiederkehrende Schleife aus Sammeln, Tauschen und Verkaufen als begrenzt empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Duelle mit ständig relevantem gemeinsamem Markt mögen",
+      "gerne den Gegner beobachten und aus sichtbaren Zügen auf dessen Hand schliessen",
+      "Timing-Dilemmata zwischen sicherem Ertrag und grösserem Bonus schätzen",
+      "taktische Anpassung und Handmanagement stärker mögen als langfristigen Engine-Aufbau",
+      "indirekte Konkurrenz ohne Angriffe oder Take-that bevorzugen",
+      "kurze, flüssige Züge und geringe Wartezeit schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig berechenbare Ergebnisse ohne zufälligen Kartennachzug oder verdeckte Bonuswerte möchten",
+      "eine breite Auswahl langfristig unterschiedlicher Strategien erwarten",
+      "stark thematische Rollenverkörperung oder emergente Geschichten suchen",
+      "direkte Konfrontation, Verhandlung oder intensive Kommunikation als Kern eines Duells wünschen",
+      "es frustrierend finden, wenn ein einzelner Marktfehler sofort vom Gegner ausgenutzt wird"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "race_like",
+      "controlled",
+      "low_downtime",
+      "high_agency",
+      "methodical",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "tactical_market_duel",
+      "shared_market_race",
+      "hand_management_duel",
+      "indirect_resource_competition",
+      "timing_driven_set_collection"
+    ],
+    "primary_experience_family": "Taktisches Markt- und Handmanagementduell",
+    "secondary_experience_families": [
+      "Set-Collection-Rennen",
+      "Timing- und Risikomanagement",
+      "Indirekter Ressourcenkonflikt"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Jaipur ist ein taktisches Handelsduell um einen gemeinsamen Kartenmarkt. Spieler nehmen Waren, sammeln Kamele als flexible Tauschwährung, tauschen mehrere Karten und verkaufen Sets. Frühzeitige Verkäufe sichern wertvolle Plättchen, während grössere Sets verdeckte Mengenboni bringen; daraus entsteht ein beständiges Timing- und Risikodilemma. Die Interaktion ist hoch, aber indirekt: Fast jeder Zug verändert die Optionen des Gegners, ohne dessen Bestand anzugreifen. Kurze Pläne sind möglich, doch zufälliger Marktnachschub und gegnerische Entscheidungen verlangen häufige Anpassung. Das Spiel bleibt zügig, konzentriert und weitgehend kontrollierbar, obwohl Nachziehglück und Bonuswerte knappe Runden beeinflussen können. Es passt besonders zu Spielern, die Marktbeobachtung, Handmanagement, Tempoentscheidungen und konfliktarme Konkurrenz mit sehr geringer Downtime mögen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag gemeinsame Märkte",
+      "mag indirekte Spielerinteraktion",
+      "mag Handmanagement",
+      "mag Timing- und Risikodilemmata",
+      "mag geringe Downtime",
+      "mag kompakte Duelle"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen zufälligen Marktnachschub",
+      "möchte vollständig offene Wertung",
+      "sucht langfristigen Engine-Aufbau",
+      "sucht starke thematische Immersion",
+      "mag keine sofort ausnutzbaren Fehler",
+      "sucht Verhandlung oder direkte Angriffe"
+    ],
+    "comparison_keywords": [
+      "market_duel",
+      "shared_market",
+      "hand_management",
+      "set_collection",
+      "timing",
+      "resource_competition",
+      "tactical",
+      "reactive",
+      "indirect_conflict",
+      "low_downtime",
+      "camels",
+      "declining_values"
+    ],
+    "embedding_text": "Jaipur ist ein fokussiertes Handelsduell, in dem Waren aus einer gemeinsamen offenen Auslage genommen, mit Handkarten und Kamelen getauscht und als Sets verkauft werden. Die zentralen Entscheidungen betreffen Timing, Handlimit und Marktgestaltung: Frühes Verkaufen sichert die wertvollsten Warenplättchen, längeres Sammeln ermöglicht grössere, verdeckt bewertete Mengenboni. Kamele liegen ausserhalb der Warenhand, dienen als flexible Tauschwährung und bringen am Rundenende einen Mehrheitsbonus. Die Interaktion ist hoch, aber indirekt. Spieler konkurrieren um dieselben Karten und sinkenden Verkaufswerte; jeder Mehrkartentausch verändert zugleich die Optionen des Gegners. Deshalb sind Marktbeobachtung, das Lesen gegnerischer Sammlungen und die Frage wichtig, welche Karten man zurück in die Auslage gibt. Das Spiel fühlt sich zügig, konzentriert, taktisch und leicht angespannt an. Langfristige Pläne bleiben kurz, weil zufälliger Kartennachschub und gegnerische Zugriffe häufige Anpassung verlangen. Zufall beeinflusst durch Nachziehkarten und verdeckte Bonuswerte besonders knappe Runden, während die vielen offenen Informationen und flexiblen Aktionen ein hohes Kontrollgefühl erhalten. Kommunikation ist unwichtig, Downtime sehr gering und das Thema des Handelns nachvollziehbar unterstützt, aber nicht immersiv simuliert. Typische Emotionen sind Erwartung, Rivalität, Befriedigung über gutes Timing und Bedauern nach einem Marktfehler. Reibung entsteht durch günstige Nachzüge, sofort ausnutzbare Fehlentscheidungen und begrenzte strategische Vielfalt. Passend für Spieler, die kompakte Duelle, Handmanagement, indirekte Konkurrenz und taktische Marktentscheidungen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

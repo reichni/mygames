@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Targi",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Targi setzt man abwechselnd Figuren auf den Rand eines Kartenrasters und erhält zusätzlich die Karten an den Kreuzungspunkten der eigenen Figuren. Man sammelt Waren, tauscht sie gegen Stammeskarten und baut eine punkteträchtige Auslage mit möglichen Reihenboni auf. Der Reiz liegt in der ungewöhnlich räumlichen Aktionswahl: Jeder Einsatz reserviert nicht nur etwas für einen selbst, sondern verändert zugleich die Möglichkeiten des Gegenübers.",
+    "core_hook": "Randfiguren bestimmen über ihre Schnittpunkte zusätzliche Aktionen im Inneren, sodass jede Platzierung zugleich Aktionsplanung, Blockade und räumliches Kalkül ist.",
+    "player_mindset": "Welche Randpositionen sichern mir die besten Kreuzungen, welche Optionen braucht mein Gegenüber, und in welcher Reihenfolge muss ich meine Aktionen ausführen, bevor sich Ressourcen oder Karten verändern?",
+    "one_paragraph_summary": "Targi verbindet Ressourcenmanagement und Tableau-Aufbau mit einem stark interaktiven Platzierungsrätsel. Die eigenen Figuren auf den Randkarten erzeugen Kreuzungspunkte im Zentrum, wodurch man mehrere Aktionen als zusammenhängendes geometrisches Paket plant. Weil gegenüberliegende Randfelder nicht besetzt werden dürfen und begehrte Karten nur einmal verfügbar sind, muss man den Gegner ständig lesen und kann dessen Pläne gezielt einengen. Zufällige Kartenauslagen sorgen für wechselnde Gelegenheiten, doch der Ausgang wird überwiegend durch Timing, Priorisierung und effiziente Ressourcennutzung bestimmt. Das Spiel wirkt konzentriert, angespannt und konfrontativ, ohne auf direkte Zerstörung zu setzen."
+  },
+  "core_experience": {
+    "what_you_do": "Man platziert nacheinander drei Targi-Figuren auf erlaubten Randkarten, markiert anschließend die beiden entstehenden Kreuzungspunkte im Kartenraster und führt die so gewählten Aktionen in selbst bestimmter Reihenfolge aus. Dabei beschafft und tauscht man Waren, erwirbt Stammeskarten und ordnet diese in einer persönlichen Auslage an, um Karteneffekte, Siegpunkte und Boni für passende Reihen zu nutzen. Gleichzeitig beobachtet man, welche Felder und Kreuzungen der Gegner benötigt, und entscheidet, wann Eigennutzen wichtiger ist als Blockieren.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Geometrische Aktionswahl",
+        "explanation": "Drei Randpositionen erzeugen zusätzliche Aktionen an ihren Schnittpunkten. Dadurch bewertet man nicht nur einzelne Felder, sondern räumliche Kombinationen und deren gegenseitige Abhängigkeiten."
+      },
+      {
+        "type": "interaction",
+        "label": "Enge Konkurrenz um Positionen",
+        "explanation": "Besetzte und gegenüberliegende Randfelder stehen dem Gegner nicht mehr offen. Fast jede Platzierung verändert daher unmittelbar dessen Aktionsraum."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappes Ressourcen- und Tauschmanagement",
+        "explanation": "Stammeskarten verlangen konkrete Warenkombinationen, während Gold und Siegpunkte besonders knapp sind. Gute Züge verbinden Beschaffung, Umwandlung und Kauf möglichst verlustarm."
+      },
+      {
+        "type": "timing",
+        "label": "Flexible Aktionsreihenfolge",
+        "explanation": "Nach der Platzierung darf man die eigenen Aktionen in frei gewählter Reihenfolge abhandeln. So lassen sich erst Ressourcen gewinnen, dann tauschen und schließlich Karten bezahlen oder Effekte kombinieren."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Tableau-Aufbau mit Reihenstruktur",
+        "explanation": "Stammeskarten liefern dauerhafte oder situative Vorteile und werden für zusätzliche Punkte nach Symbolmustern angeordnet. Kurzfristige Käufe müssen deshalb zur langfristigen Auslage passen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Randplatzierung wählt Aktionen indirekt: Erst die Linien zwischen den Figuren bestimmen, welche zentralen Karten zusätzlich erreichbar sind.",
+      "Das Verbot gegenüberliegender Figuren macht selbst defensive Platzierungen zu wirksamen Blockaden, ohne dass Karten oder Ressourcen direkt zerstört werden.",
+      "Die Aktionsauswahl und die Reihenfolge der Ausführung sind getrennt, wodurch innerhalb eines räumlich festgelegten Zugpakets kleine Ressourcenketten möglich werden.",
+      "Der neutrale Räuber wandert um den Rand, sperrt wechselnde Felder und löst wiederkehrende Abgaben aus, die den langfristigen Aufbau unter Zeitdruck setzen.",
+      "Die persönliche Kartenauslage verlangt früh strukturelle Entscheidungen, weil einmal belegte Positionen die später erreichbaren Reihenboni beeinflussen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler greifen einander nicht direkt an, konkurrieren aber in jeder Runde um dieselben Randfelder, Kreuzungen und offen ausliegenden Karten. Da eine Figur auch das gegenüberliegende Feld sperrt, kann eine einzige Platzierung mehrere gegnerische Pläne vereiteln.",
+    "tension": "Spannung entsteht durch die abwechselnde Platzierung, bei der begehrte Positionen jederzeit verschwinden können, sowie durch knappe Ressourcen und den vorrückenden Räuber. Besonders die letzte eigene Figur muss häufig aus einem bereits stark eingeschränkten Raum gewählt werden.",
+    "confrontation": "Die Konfrontation ist klar spürbar, bleibt aber überwiegend positional und wirtschaftlich. Man blockiert Felder, nimmt Karten weg und zwingt den Gegner zu schlechteren Kreuzungen, zerstört jedoch normalerweise nichts aus dessen Auslage.",
+    "planning_vs_reacting": "Der Aufbau der Stammesauslage und das Ansparen für teure Karten verlangen langfristige Planung. Die wechselnde Kartenauslage und gegnerische Platzierungen erzwingen zugleich häufige taktische Anpassungen, sodass starre Pläne selten unverändert funktionieren.",
+    "uncertainty_and_luck": "Neue Waren- und Stammeskarten erscheinen zufällig, und die Absichten des Gegners sind vor dessen Platzierung nicht sicher. Zufall bestimmt damit die verfügbaren Gelegenheiten, während die Auswahl und Nutzung dieser Gelegenheiten weitgehend in Spielerhand bleibt.",
+    "communication": "Verbale Kommunikation ist spielmechanisch nahezu bedeutungslos. Die Auseinandersetzung erfolgt über sichtbare Positionen, Ressourcen und das Lesen gegnerischer Prioritäten.",
+    "downtime_and_parallel_play": "Die Platzierungen wechseln sich schnell ab, und gegnerische Entscheidungen müssen aufmerksam verfolgt werden. Während der späteren Aktionsausführung kann etwas Wartezeit entstehen, doch sinnvolle Parallelplanung ist begrenzt, weil Karten ersetzt werden und die Reihenfolge gegnerischer Aktionen relevant sein kann.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über eine gelungene Blockade hängt von der Gruppe ab und ist kein tragendes Element.",
+    "emotional_intensity": "Gelungene Kreuzungen und exakt finanzierte Kartenkäufe erzeugen Befriedigung, während ein früh besetztes Schlüsselfeld oder eine erzwungene Abgabe deutlich frustrieren kann. Die Intensität bleibt konzentriert statt dramatisch-chaotisch.",
+    "theme": "Warenhandel, Stammesentwicklung und die Abgaben an den Räuber werden mechanisch nachvollziehbar dargestellt. Das Thema unterstützt die Abläufe, doch das dominante Erlebnis bleibt ein abstraktes geometrisches Optimierungsduell.",
+    "player_agency": "Es gibt fast immer mehrere sinnvolle Platzierungen, und die freie Reihenfolge der eigenen Aktionen eröffnet zusätzliche Kontrolle. Niederlagen lassen sich meist auf Priorisierung, Positionierung und Ressourceneffizienz zurückführen, auch wenn die Kartenauslage einzelne Pläne begünstigen kann.",
+    "mistakes_and_recovery": "Eine schlechte Platzierung kann mehrere Aktionen zugleich schwächen, und unpassend angeordnete Stammeskarten beeinträchtigen spätere Reihenboni dauerhaft. Aufholchancen bestehen durch starke Karteneffekte und gegnerische Fehler, doch ein effizient aufgebauter Vorsprung ist schwer einzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "racing"
+    ],
+    "description": "Targi ist ein enges Positionsduell. Jede Randfigur beansprucht ein Aktionsfeld, verbietet dem Gegner die gegenüberliegende Position und beeinflusst die erreichbaren Kreuzungen. Hinzu kommen Rennen um offen ausliegende Stammeskarten und knappe Ressourcen. Die Interaktion ist vollständig sichtbar und meist indirekt, aber so dauerhaft, dass eine rein solitäre Optimierung kaum möglich ist.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Man bewertet Randfelder zugleich nach ihrer eigenen Aktion, den erzeugten Kreuzungen, ihrer Blockadewirkung und der Wahrscheinlichkeit, dass der Gegner sie zuerst nimmt. Danach optimiert man die Reihenfolge der gewonnenen Aktionen, verwaltet Waren und Gold und entscheidet, welche Stammeskarten sowohl kurzfristig bezahlbar als auch langfristig passend sind.",
+    "interesting_dilemmas": "Häufig steht man vor der Wahl, eine starke eigene Kombination zu sichern oder zuerst ein für den Gegner entscheidendes Feld zu blockieren. Weitere Spannungen entstehen zwischen sofortigem Kartenkauf und Ressourcenvorrat, zwischen punkteträchtigen Reihenmustern und starken Karteneffekten sowie zwischen effizientem Aufbau und der Vorbereitung auf kommende Räuberabgaben.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler wirken oft mehrfach: Eine unbedachte Randfigur kann eine schwache Randaktion, schlechte Kreuzungen und eine offene Chance für den Gegner zugleich verursachen. Verschwendete knappe Ressourcen oder ungünstig platzierte Stammeskarten können den Aufbau über mehrere Runden belasten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die zentrale Unsicherheit liegt weniger in starken Zufallseffekten als in der Frage, welche Position der Gegner zuerst beansprucht und welche Karten nach dem Leeren eines Feldes nachrücken. Alle aktuellen Optionen und Ressourcen sind offen sichtbar, sodass Wahrscheinlichkeiten und gegnerische Interessen grundsätzlich abschätzbar bleiben.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Rivalisierende Tuareg-Stämme handeln mit Waren und erweitern ihren Stamm in der Wüste.",
+    "integration_level": "supported",
+    "description": "Waren werden gesammelt und gegen Stammeskarten eingetauscht, unterschiedliche Stammesbereiche bilden eine wachsende Auslage, und ein Räuber fordert regelmäßig Abgaben. Diese Elemente geben den Ressourcen- und Karteneffekten einen verständlichen Rahmen. Die geometrische Auswahl über Randlinien und Kreuzungen ist jedoch vor allem ein abstraktes Konstrukt und vermittelt nur begrenzt ein konkretes Leben oder Reisen in der Wüste.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt jede gegnerische Platzierung, berechnet neu entstehende und verlorene Kreuzungen und prüft, ob der eigene geplante Kartenkauf noch möglich ist. Während der Aktionsabwicklung beobachtet man Ressourcenänderungen und nachrückende Karten, weil sie die nächste Runde beeinflussen.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "regret",
+      "confidence",
+      "accomplishment"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Spannung: Man hofft, dass eine wichtige Position offen bleibt, und erlebt Befriedigung, wenn drei Randfiguren ein effizientes Aktionsnetz bilden. Blockaden können Frust oder stille Schadenfreude auslösen, während ein sauber vollendetes Tableau ein starkes Gefühl planvoller Leistung vermittelt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude"
+    ],
+    "description": "Humor entsteht höchstens beiläufig, wenn eine offensichtliche Absicht im letzten Moment blockiert wird. Das Spiel selbst ist ernst, abstrakt und nicht auf komische Situationen ausgelegt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt besteht aus dem Besetzen und Sperren von Aktionspositionen, dem Wegkaufen begehrter Karten und dem Wettlauf um effiziente Ressourcenketten. Er ist dauerhaft und gezielt, aber nicht destruktiv: Bereits erworbene Karten und Waren werden dem Gegner normalerweise nicht genommen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Eine Runde gliedert sich klar in die abwechselnde Platzierung, das Markieren der Kreuzungen und die nacheinander ausgeführten Aktionspakete. Die Platzierungsphase ist zugespitzt und reaktiv; die Ausführung wirkt eher wie das Auflösen eines zuvor konstruierten Ressourcenpuzzles. Der Rhythmus ist grundsätzlich flüssig, kann aber bei komplexen Kreuzungsoptionen oder Karteneffekten ins Grübeln geraten.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Zwischen einzelnen Platzierungen bleibt man stark beteiligt, weil jede gegnerische Figur den eigenen Plan verändert. Mehr Wartezeit entsteht, wenn der Gegner sein vollständiges Aktionspaket optimiert und mehrere Karten- oder Tauscheffekte abwickelt; vorausplanen lässt sich dann nur bedingt, da sich Auslage und Ressourcen verändern können.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich, doch das Beherrschen der räumlichen Wechselwirkungen, der Aktionsreihenfolge, der Kartenkenntnis und des gegnerischen Tempos verlangt viele Partien.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Ressourcenketten und die Struktur der persönlichen Auslage festgelegt. Frühe Kartenkäufe können eine strategische Richtung vorgeben, während die noch leeren Tableauplätze Flexibilität erlauben.",
+    "midgame": "Mit wachsenden Auslagen werden Karteneffekte und Reihenmuster wichtiger. Ressourcenengpässe, gezielte Blockaden und die wiederkehrenden Räuberabgaben erhöhen den Druck, mehrere Ziele in einem Aktionspaket zu verbinden.",
+    "endgame": "Wenn Auslagen fast vollständig sind oder der Räuber sein Ende erreicht, werden verbleibende Kartenplätze und Punkte besonders wertvoll. Das Rennen um passende Symbole und letzte effiziente Käufe verschärft sich, wobei ein bereits aufgebauter Effizienzvorsprung oft sichtbar bleibt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die wechselnde Verteilung und Reihenfolge der Waren- und Stammeskarten erzeugt andere Kreuzungswerte, Kaufgelegenheiten und taktische Engpässe. Verschiedene Karteneffekte und mögliche Reihenstrukturen unterstützen mehrere Aufbauwege. Das Grundgerüst aus Randplatzierung, Kreuzungen und Ressourcenökonomie bleibt jedoch von Partie zu Partie klar erkennbar."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrschichtige Folgen jeder Platzierung",
+      "why_it_may_bother_some_players": "Ein Randfeld muss nach eigener Aktion, Kreuzungen, Blockadewirkung, Aktionsreihenfolge und gegnerischen Antworten bewertet werden. Grübler können dadurch den ansonsten kompakten Rhythmus deutlich bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler können mehrere Runden nachwirken",
+      "why_it_may_bother_some_players": "Ungünstige frühe Kartenpositionen, verschwendetes Gold oder eine schwache Platzierungsrunde lassen sich nur begrenzt korrigieren und können einen erfahrenen Gegner dauerhaft in Führung bringen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge sind schwer aufzuholen",
+      "why_it_may_bother_some_players": "Wer bessere Karteneffekte und eine stabilere Ressourcenökonomie aufgebaut hat, kann daraus weitere Vorteile ziehen. Es gibt nur wenige systematische Hilfen für zurückliegende Spieler.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezieltes Blockieren ist unvermeidlich",
+      "why_it_may_bother_some_players": "Auch ohne direkte Angriffe werden wichtige Felder bewusst gesperrt und Karten vor dem Gegner gekauft. Wer Eingriffe in den eigenen Plan als unangenehm empfindet, kann das Duell als scharf erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Zentrum trotz stimmigem Handelsrahmen",
+      "why_it_may_bother_some_players": "Die Linien und Kreuzungspunkte sind mechanisch elegant, vermitteln aber kaum eine konkrete thematische Handlung. Spieler mit starkem Wunsch nach Immersion könnten das Thema als funktionale Kulisse wahrnehmen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Kartenauslage kann Gelegenheiten ungleich verteilen",
+      "why_it_may_bother_some_players": "Neu aufgedeckte Stammes- oder Warenkarten können einem Spieler besser in den aktuellen Aufbau passen. Der Einfluss bleibt begrenzt, kann in engen Partien aber spürbar sein.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne jeden gegnerischen Zug beobachten und ihre Planung laufend anpassen",
+      "räumliche Aktionswahl und kombinatorische Kreuzungspuzzles mögen",
+      "indirekte, aber gezielte Blockaden als reizvolle Interaktion empfinden",
+      "knappe Ressourcen effizient in Karten und Punkte umwandeln möchten",
+      "langfristigen Tableau-Aufbau mit taktischem Opportunismus verbinden wollen",
+      "hohe Kontrolle und geringe, aber relevante Zufallsvariabilität bevorzugen",
+      "Freude an einem konzentrierten, weitgehend kommunikationsfreien Duell haben"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Aufbauplan verfolgen möchten",
+      "gezieltes Blockieren oder Wegnehmen offener Optionen frustrierend finden",
+      "ein stark erzählerisches oder immersives Thema erwarten",
+      "bei vielen räumlich und wirtschaftlich verknüpften Optionen schnell ins Grübeln geraten",
+      "deutliche Aufholmechanismen und häufige Führungswechsel bevorzugen",
+      "soziale Kommunikation, Verhandlung oder Humor als zentralen Teil des Spielerlebnisses suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "spatial",
+      "methodical",
+      "reactive",
+      "controlled",
+      "high_agency",
+      "optimization_heavy",
+      "unforgiving",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "spatial_worker_placement_duel",
+      "high_interaction_euro",
+      "tactical_resource_conversion",
+      "positional_blocking_game",
+      "tableau_building_duel"
+    ],
+    "primary_experience_family": "Interaktives räumliches Euro-Duell",
+    "secondary_experience_families": [
+      "Ressourcenoptimierung",
+      "Tableau-Aufbau",
+      "Positional Blocking",
+      "Taktische Aktionswahl"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Targi ist ein konzentriertes Euro-Duell, in dem Randfiguren sowohl feste Aktionen als auch zusätzliche Aktionen an ihren Kreuzungspunkten im Kartenraster bestimmen. Spieler sammeln und tauschen Waren, kaufen Stammeskarten und bauen eine Auslage mit Effekten und Reihenboni auf. Der Kernreiz liegt in der räumlichen Mehrfachwirkung jeder Platzierung: Sie verbessert den eigenen Aktionsplan, sperrt Positionen und verändert die erreichbaren Kreuzungen des Gegners. Die Interaktion ist hoch, aber überwiegend indirekt und nicht destruktiv. Langfristige Tableau-Planung trifft auf starke taktische Anpassung an Kartenauslage und gegnerische Züge. Zufall schafft Gelegenheiten, dominiert das Ergebnis jedoch nicht. Passend ist das Spiel für Menschen, die kontrollierte Optimierung, genaue Gegnerbeobachtung und scharfes Blockieren mögen; weniger passend für Fans ungestörten Aufbaus oder starker thematischer Immersion.",
+    "preference_match_signals": [
+      "mag hohe indirekte Spielerinteraktion",
+      "mag räumliche Aktionswahl",
+      "mag taktische Anpassung",
+      "mag Ressourcenoptimierung",
+      "mag Tableau-Aufbau",
+      "mag gezieltes Blockieren",
+      "mag hohe Entscheidungskontrolle"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Blockaden durch Mitspieler",
+      "möchte ungestört langfristig planen",
+      "erwartet starke thematische Immersion",
+      "mag keine harten frühen Fehler",
+      "möchte hohe Aufholchancen",
+      "vermeidet analyseintensive Züge"
+    ],
+    "comparison_keywords": [
+      "spatial_action_selection",
+      "worker_placement",
+      "high_interaction",
+      "blocking",
+      "resource_management",
+      "tableau_building",
+      "tactical",
+      "strategic",
+      "high_agency",
+      "low_luck",
+      "opponent_reading",
+      "optimization"
+    ],
+    "embedding_text": "Targi ist ein stark interaktives, räumliches Euro-Duell über Ressourcenmanagement und Tableau-Aufbau. Die Spieler setzen abwechselnd Figuren auf Randkarten eines Rasters. Linien zwischen den eigenen Figuren erzeugen zusätzliche Aktionen an Kreuzungspunkten im Zentrum. Dadurch ist jede Platzierung ein mehrschichtiges Paket aus Eigennutzen, räumlicher Planung und Blockade: Besetzte sowie gegenüberliegende Randfelder stehen dem Gegner nicht zur Verfügung, und begehrte offene Karten können vor ihm genommen werden. Man sammelt Waren, tauscht sie, beschafft knappes Gold und kauft Stammeskarten, deren Effekte und Anordnung langfristige Punkte und Reihenboni liefern. Die freie Reihenfolge der gewählten Aktionen ermöglicht effiziente Ressourcenketten. Das Spiel verbindet langfristige Auslagenplanung mit hoher taktischer Anpassung an gegnerische Züge und wechselnde Kartenauslagen. Zufall bestimmt vor allem, welche Karten erscheinen; Entscheidungen haben deutlich mehr Gewicht als Glück. Kommunikation ist kaum nötig, doch die Aufmerksamkeit für den Gegner ist ständig hoch. Das Spielgefühl ist konzentriert, analytisch, angespannt und kontrolliert, mit Befriedigung durch elegante Kreuzungen und Frust durch gezielte Sperren. Das Thema des Warenhandels und Stammesaufbaus unterstützt die Mechanismen, bleibt gegenüber dem abstrakten Positionspuzzle zweitrangig. Reibung entsteht durch Grübelpotenzial, nachwirkende Fehler und begrenzte Aufholchancen. Besonders passend ist Targi für Spieler, die räumliche Aktionswahl, knappe Ressourcen, hohe Agency und konfrontatives Blockieren ohne direkte Zerstörung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte von Blockaden und das Analyseparalyse-Risiko variieren deutlich mit Erfahrung und Spielstil.",
+      "Der Einfluss der zufälligen Kartenauslage wird von Spielern unterschiedlich stark wahrgenommen, bleibt gegenüber den offenen Positionsentscheidungen jedoch typischerweise sekundär."
+    ]
+  }
+}

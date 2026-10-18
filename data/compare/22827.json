@@ -1,0 +1,150 @@
+{
+  "id": 22827,
+  "name": "StarCraft: The Board Game",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2007,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 180,
+  "maxPlaytime": 240,
+  "complexity": 3.86,
+  "rating": 7.36,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 4,
+    "group_dependency": 6,
+    "downtime": 7,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag strategische Mehrschrittplanung",
+    "mag taktische Anpassung",
+    "mag asymmetrische Fraktionen",
+    "mag Gebietskontrolle und militärische Konflikte",
+    "mag Technologie- und Produktionsentwicklung",
+    "mag verdeckte Aktionsplanung",
+    "mag emergente Konfliktgeschichten"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "möchte wenig Downtime",
+    "mag keine hart bestraften Planungsfehler",
+    "möchte vollständig berechenbare Kämpfe",
+    "mag kein Kingmaking",
+    "bevorzugt weitgehend ungestörten Aufbau",
+    "mag keine hohe Regeldichte"
+  ],
+  "comparison_keywords": [
+    "asymmetric_conflict",
+    "programmed_actions",
+    "area_control",
+    "technology_tree",
+    "unit_production",
+    "card_combat",
+    "high_interaction",
+    "direct_conflict",
+    "strategic_planning",
+    "tactical_adaptation",
+    "variable_map",
+    "hidden_orders",
+    "political_endgame",
+    "high_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Spieler führen asymmetrische Science-Fiction-Fraktionen, erschließen Planeten, gewinnen Ressourcen, erforschen Technologien und produzieren Einheiten für Kämpfe um Gebiete und Siegpunkte. Der besondere Reiz liegt im verdeckten Stapeln von Befehlen auf umkämpften Planeten: Früh programmierte Aktionen können durch später aufgelegte Befehle verzögert, blockiert oder taktisch ausgenutzt werden. Die Partie fühlt sich strategisch, konfrontativ und zunehmend angespannt an.",
+    "core_hook": "Verdeckt gestapelte Befehle verbinden langfristige Aufbauplanung mit einem interaktiven Programmierduell, in dem Reihenfolge, Timing und gegnerische Absichten entscheidend sind.",
+    "player_mindset": "Welche Gebiete und Technologien brauche ich langfristig, welche Befehle planen meine Gegner dort vermutlich, und in welcher Reihenfolge muss ich meine eigenen Aktionen programmieren, damit Aufbau, Bewegung und Angriff tatsächlich funktionieren?"
+  },
+  "compact_summary": "StarCraft: The Board Game ist ein asymmetrisches, stark konfrontatives Strategiespiel über Expansion, Ressourcen, Forschung, Produktion und planetare Eroberung. Sein Kern ist das verdeckte Stapeln von Befehlen auf Planeten: Später platzierte Befehle werden früher zugänglich, und gegnerische Befehle können das Timing eigener Aktionsketten verändern. Dadurch verbindet das Spiel langfristige Aufbauplanung mit hoher taktischer Anpassung und intensiver Gegnerbeobachtung. Kämpfe beruhen auf Einheitenzusammensetzung, Unterstützung und Kampfkarten; Zufall bleibt relevant, wird aber durch Vorbereitung und Deckentwicklung begrenzt. Die Atmosphäre ist analytisch, angespannt und aggressiv, mit möglichen politischen Absprachen und Kingmaking im Endspiel. Es passt besonders zu Spielern, die komplexe Aktionsplanung, asymmetrische Fraktionen und direkte Gebietskonflikte mögen und dabei harte Fehlerfolgen sowie merkliche Downtime akzeptieren.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "mehrstufige Aufbau- und Angriffspläne gerne präzise programmieren",
+      "direkte Gebietskonflikte und die Zerstörung gegnerischer Positionen als zentralen Reiz mögen",
+      "ständig beobachten möchten, welche Aktionen und Bedrohungen andere Spieler vorbereiten",
+      "langfristige Entwicklung mit häufig notwendiger taktischer Anpassung verbinden wollen",
+      "asymmetrische Fraktionen, spezialisierte Einheiten und technologische Gegenstrategien schätzen",
+      "mit verdeckter Information und kontrollierbarer Kartenunsicherheit umgehen mögen",
+      "Freude an schweren Konfliktspielen mit politischer Bedrohungsbewertung haben"
+    ],
+    "less_suitable_for_players_who": [
+      "den eigenen Aufbau möglichst ohne direkte Eingriffe anderer entwickeln möchten",
+      "lange Entscheidungs- und Auflösungsphasen während fremder Aktionen vermeiden wollen",
+      "Fehler in der Aktionsreihenfolge leicht und sofort korrigieren möchten",
+      "militärische Ergebnisse vollständig deterministisch erwarten",
+      "starke Angriffe auf Ressourcen und Produktionsfähigkeit frustrierend finden",
+      "Spiele mit möglichem Kingmaking oder gemeinsamer Eindämmung des Führenden ablehnen",
+      "eine kurze Lernkurve ohne viele Einheiten- und Kartenwechselwirkungen bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Komplexe, voneinander abhängige Befehlsplanung",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Jeder Befehl hängt von Ressourcen, Reihenfolge, gegnerischen Stapeln und möglichen Lageänderungen ab. Gründliche Spieler können deshalb lange über einzelne Platzierungen und Auflösungen nachdenken."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Ausführliche Auflösung fremder Aktionen und Kämpfe",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Produktion, Forschung und Gefechte können mehrere Einzelschritte enthalten. Nicht jede fremde Aktion betrifft die eigene Position unmittelbar, obwohl Beobachtung grundsätzlich wichtig bleibt."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler in der Befehlsreihenfolge wirken über mehrere Aktionen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein falsch programmierter Befehl kann zu spät kommen, seine Voraussetzung verlieren oder eine ganze Aktionskette entwerten. Solche Fehler sind oft schwer kurzfristig zu korrigieren."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Angriffe auf Wirtschaft und militärische Präsenz",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Verlorene Gebiete reduzieren nicht nur Punkte, sondern können Ressourcen, Position und künftige Handlungsfähigkeit beeinträchtigen. Wer den eigenen Aufbau ungern zerstört sieht, kann die Konflikte als belastend empfinden."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Territoriale und wirtschaftliche Rückstände können sich verstärken",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Schlüsselgebiete und Einheiten verliert, verfügt häufig zugleich über weniger Ressourcen für den Wiederaufbau. Gegnerische Bedrohungen oder politische Gegenmaßnahmen können helfen, garantieren aber keine Erholung."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Angriffe können den Sieger bestimmen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wenn mehrere Spieler kurz vor einer Siegbedingung stehen, kann die Wahl des Angriffsziels entscheidend sein. Ein zurückliegender Spieler besitzt dadurch mitunter großen Einfluss auf den Ausgang."
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Viele fraktions-, einheiten- und kartenspezifische Wechselwirkungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die strategische Einschätzung verlangt Kenntnis zahlreicher Fähigkeiten und Kampfdetails. In frühen Partien können übersehene Wechselwirkungen Pläne unerwartet entwerten."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Kampfkarten können knappe Gefechte drehen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gute Vorbereitung verbessert die Chancen, beseitigt aber die Unsicherheit der Kartenhand und des Nachziehens nicht. Wer militärische Ergebnisse vollständig berechenbar erwartet, kann einzelne Ausgänge als zu swingy empfinden."
+    }
+  ]
+}

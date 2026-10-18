@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Sleeping Queens",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man spielt Zahlen- und Figurenkarten aus, weckt schlafende Königinnen und sammelt deren Punkte. Könige bringen Königinnen ins eigene Reich, während Ritter sie stehlen und Zaubertränke sie wieder einschläfern können; passende Abwehrkarten verhindern solche Angriffe. Das Ergebnis ist ein leichtes, lebhaftes Kartenspiel aus Handmanagement, kleinen Rechenaufgaben und direktem Ärgern.",
+    "core_hook": "Wer seine Zahlenkarten durch einfache Additionsgleichungen geschickt ablegt, kommt schneller an die Figurenkarten, mit denen Königinnen geweckt, gestohlen, verteidigt oder wieder schlafen gelegt werden.",
+    "player_mindset": "Welche Karten kann ich effizient abwerfen, welche Figurenkarte sollte ich für Angriff oder Verteidigung behalten, und welche gegnerische Königin ist das lohnendste Ziel?",
+    "one_paragraph_summary": "Sleeping Queens verbindet ein einfaches Sammelrennen mit direkter Karteninteraktion. Die eigenen Möglichkeiten hängen stark von der Kartenhand ab, doch das Ablegen von Zahlenkarten als Paare oder Additionsgleichungen schafft ein kleines, zugängliches Optimierungsrätsel. Wertvolle Königinnen ziehen Angriffe an, passende Gegenkarten erzeugen kurze Triumph- und Schadenfreudemomente. Planung bleibt überschaubar und taktisch; Kartenziehen, Sonderfähigkeiten und gegnerische Eingriffe sorgen für deutliche Unsicherheit."
+  },
+  "core_experience": {
+    "what_you_do": "Im eigenen Zug spielt man meist genau eine Karte aus. Ein König weckt eine verdeckte Königin, ein Ritter stiehlt eine gegnerische Königin, ein Zaubertrank legt eine Königin wieder schlafen, und Zauberstäbe beziehungsweise Drachen können entsprechende Angriffe abwehren. Alternativ wirft man Zahlenkarten einzeln, als Paar oder als gültige Additionsgleichung ab, um die Hand zu erneuern und schneller an nützliche Figurenkarten zu gelangen. Ziel ist es, genügend Königinnen oder Königinnenpunkte zu sammeln.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Handkarten effizient erneuern",
+        "explanation": "Das Erkennen von Paaren und Additionsbeziehungen erlaubt es, mehrere schwache Zahlenkarten auf einmal loszuwerden und schneller neue Optionen zu ziehen."
+      },
+      {
+        "type": "interaction",
+        "label": "Königinnen angreifen und verteidigen",
+        "explanation": "Gesammelte Königinnen bleiben angreifbar. Ritter, Zaubertränke und ihre Gegenkarten erzeugen direkte, leicht verständliche Duelle."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit einer wechselhaften Hand improvisieren",
+        "explanation": "Langfristige Pläne sind begrenzt; meist entscheidet man, wie die aktuelle Hand am besten genutzt oder beschleunigt ausgetauscht wird."
+      },
+      {
+        "type": "racing",
+        "label": "Wettlauf um Königinnen und Punkte",
+        "explanation": "Jede geweckte oder gestohlene Königin bringt jemanden dem Spielende näher und macht den aktuellen Stand unmittelbar sichtbar."
+      }
+    ],
+    "distinctive_traits": [
+      "Einfache Additionsgleichungen sind kein separates Lernmodul, sondern beschleunigen unmittelbar das Handmanagement.",
+      "Die wertvollen Sammelobjekte sind zugleich sichtbare Angriffsziele, sodass Führung Aufmerksamkeit und Gegenwehr anzieht.",
+      "Angriffskarten besitzen klar zugeordnete Abwehrkarten, wodurch überraschende Konter ohne komplexe Reaktionsregeln entstehen.",
+      "Einzelne Königinnen verändern durch Sonderregeln die übliche Wertung oder Auslage und geben dem ansonsten einfachen Sammelrennen kleine taktische Ausnahmen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 5,
+    "confrontation": 6,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 7,
+    "luck_influence": 7,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Ritter und Zaubertränke greifen gezielt gegnerische Königinnen an, während Drachen und Zauberstäbe diese Angriffe kontern. Die Konkurrenz ist dadurch deutlich direkter als bei einem rein parallelen Sammelspiel.",
+    "tension": "Spannung entsteht vor allem, wenn jemand dem Sieg nahekommt, eine wertvolle Königin ungeschützt ausliegt oder eine Angriffskarte möglicherweise gekontert wird. Zwischen diesen Momenten bleibt das Spiel eher locker.",
+    "confrontation": "Königinnen können gezielt gestohlen oder aus der Auslage entfernt werden. Die Folgen sind spürbar, aber kurz und leicht verständlich; dauerhafte Zerstörung einer aufgebauten Engine gibt es nicht.",
+    "planning_vs_reacting": "Die aktuelle Hand und die sichtbaren Königinnen bestimmen die meisten Entscheidungen. Man kann Abwehrkarten zurückhalten und das Ablegen von Zahlenkarten optimieren, doch Kartennachschub und gegnerische Angriffe begrenzen langfristige Planung.",
+    "uncertainty_and_luck": "Verdeckte Königinnen, zufälliges Kartenziehen und gegnerische Figurenkarten erzeugen erhebliche Unsicherheit. Geschicktes Mehrkarten-Ablegen verbessert den Kartendurchsatz, beseitigt die Abhängigkeit vom Nachziehen aber nicht.",
+    "communication": "Verbale Absprachen sind regeltechnisch unwichtig. Kommentare, Zielansagen und Reaktionen auf Diebstähle beleben den Tisch, ohne ein strategisches Kommunikationsspiel zu bilden.",
+    "downtime_and_parallel_play": "Züge sind meist sehr kurz und die Auslage bleibt leicht lesbar. Vorausplanung ist nur begrenzt möglich, weil sich Handkarten erst im eigenen Zug ändern, doch die geringe Zuglänge hält Wartezeiten niedrig.",
+    "humor": "Komik entsteht durch die verspielten Königinnen, überraschende Konter und das wiederholte Stehlen oder Einschläfern begehrter Karten. Wie stark darüber gelacht wird, hängt deutlich von der Gruppe ab.",
+    "emotional_intensity": "Das Spiel erzeugt kleine Spitzen aus Vorfreude, Triumph, Frust und Schadenfreude. Die Einsätze bleiben überschaubar, können bei empfindlichen Spielern aber durch gezielte Angriffe stärker wirken.",
+    "theme": "Die Figurenkarten bilden eine verständliche Märchenlogik: Könige wecken Königinnen, Ritter entführen sie, Drachen schützen und Zaubertränke versetzen sie wieder in Schlaf. Das Thema trägt die Lesbarkeit der Aktionen, während Zahlenablage und Punktwerte abstrakter bleiben.",
+    "player_agency": "Die Wahl des Ziels, das Zurückhalten von Abwehrkarten und effiziente Zahlengleichungen sind bedeutsam. Gleichzeitig kann eine unpassende Kartenhand die Auswahl stark einschränken und das Ergebnis merklich beeinflussen.",
+    "mistakes_and_recovery": "Ineffizientes Ablegen oder das vorschnelle Ausspielen einer Abwehrkarte kostet Tempo, ist aber selten dauerhaft vernichtend. Angriffe auf Führende und starke Nachziehkarten ermöglichen häufig eine Rückkehr ins Rennen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "direct_conflict",
+      "stealing",
+      "take_that",
+      "racing",
+      "indirect_competition"
+    ],
+    "description": "Die Spieler konkurrieren um einen begrenzten Vorrat verdeckter Königinnen und greifen bereits gesammelte Königinnen direkt an. Zielwahl ist einfach, aber relevant: Hohe Punktwerte und eine erkennbare Führung machen bestimmte Spieler oder Karten besonders attraktiv. Abwehrkarten schaffen unmittelbare Gegenreaktionen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "hand_management",
+      "prioritization",
+      "timing",
+      "risk_management"
+    ],
+    "description": "Die Entscheidungen sind klein und konkret: eine Figurenkarte jetzt einsetzen oder für später behalten, das beste Angriffsziel wählen, eine wertvolle Königin wecken oder mehrere Zahlenkarten durch eine Gleichung abwerfen. Häufig ist die Hand stärker bestimmend als ein langfristiger Plan.",
+    "interesting_dilemmas": "Besonders relevant ist der Konflikt zwischen sofortigem Nutzen und Vorsorge: Eine Abwehrkarte belegt Handraum, kann aber eine wertvolle Königin retten; eine Angriffskarte kann sofort Punkte verschieben, wäre gegen einen später führenden Gegner jedoch womöglich stärker. Beim Zahlenablegen wägt man Kartendurchsatz gegen das Behalten potenziell nützlicher Kombinationen ab.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Schwache Zielwahl oder ineffizientes Ablegen kostet meist einzelne Züge. Da Hände klein und zufällig erneuert werden, sind solche Fehler selten irreversibel, können in einem knappen Rennen aber entscheidend sein.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Man kennt weder die Identität der schlafenden Königinnen noch die Figurenkarten auf fremden Händen. Dadurch bleiben Wert und Sicherheit des nächsten Zuges unsicher. Die offene Auslage zeigt zwar den Punktestand und mögliche Ziele, nicht aber die verfügbaren Angriffe oder Konter.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Verspielte Märchenwelt, in der Könige schlafende Königinnen wecken und magische Figuren um sie kämpfen.",
+    "integration_level": "supported",
+    "description": "Die Funktionen der Figurenkarten sind durch das Märchenthema intuitiv nachvollziehbar und erzeugen eine kleine Abfolge aus Wecken, Entführen, Beschützen und erneutem Einschläfern. Das zentrale Zahlenkartenmanagement und die Siegpunktwerte bleiben jedoch überwiegend abstrakte Spielstrukturen.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "playful",
+      "competitive",
+      "tactical",
+      "opportunistic",
+      "humorous"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Königinnen geweckt oder angegriffen werden, reagiert auf sichtbare Führungswechsel und überlegt mögliche Ziele für die eigene Figurenkarte. Da Züge kurz sind, bleibt wenig Zeit für längere Nebenaktivität.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "excitement",
+      "satisfaction",
+      "frustration"
+    ],
+    "secondary": [
+      "surprise",
+      "triumph",
+      "schadenfreude",
+      "relief",
+      "rivalry"
+    ],
+    "description": "Das Aufdecken einer Königin erzeugt Vorfreude und Überraschung, während erfolgreiche Gleichungen ein kleines Gefühl von Cleverness und Effizienz vermitteln. Diebstähle und Konter sorgen für kurze emotionale Ausschläge: Freude auf der einen, Frust auf der anderen Seite. Diese Momente sind häufiger verspielt als dramatisch."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "theme",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Die skurrilen Königinnen und die einfache Märchenlogik geben dem Spiel einen heiteren Grundton. Der eigentliche Tischhumor entsteht meist, wenn eine begehrte Königin wiederholt gestohlen, gerettet oder eingeschläfert wird.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "stealing",
+      "take_that",
+      "racing"
+    ],
+    "description": "Konflikt ist klar und persönlich: Man wählt einen Gegner und dessen Königin als Ziel. Die Angriffe sind leicht zu verstehen und können sofort Punkte verschieben, werden aber durch passende Gegenkarten begrenzt. Das Spiel lädt dazu ein, Führende anzugreifen, ohne daraus ein komplexes politisches System zu machen.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen Einzelaktionen: Karte spielen, Effekt ausführen, nachziehen. Zahlenkombinationen verursachen gelegentlich eine kurze Rechenpause, und Angriffe können durch eine einzelne Gegenkarte unterbrochen werden. Insgesamt bleibt der Rhythmus zügig und leicht nachvollziehbar.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Züge bestehen aus einer offensichtlichen oder schnell abgewogenen Aktion. Fremde Züge sind wegen möglicher Angriffe und neuer Königinnen relevant; längere Wartezeiten entstehen hauptsächlich, wenn jemand nach einer Additionskombination sucht.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundaktionen sind schnell verstanden. Besseres Spiel zeigt sich vor allem im Erkennen von Mehrkarten-Gleichungen, im Timing von Figurenkarten und in der Wahl des wirkungsvollsten Ziels, nicht in tiefen strategischen Schichten.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Königinnen aufgedeckt, und die zufällige Starthand bestimmt, wer sofort wecken oder zunächst Zahlenkarten austauschen kann.",
+    "midgame": "Mit mehreren sichtbaren Königinnen werden Zielwahl und Verteidigung wichtiger. Diebstähle und Einschläferungen verschieben den Punktestand, während Spieler ihre Hände durch Gleichungen beschleunigt erneuern.",
+    "endgame": "Sobald jemand nahe an der erforderlichen Zahl von Königinnen oder Punkten liegt, konzentrieren sich Angriffe stärker auf diese Person. Das Ende kann durch eine passende Figurenkarte plötzlich eintreten, ist durch den sichtbaren Stand aber meist absehbar.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "natural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Andere Kartenfolgen, verdeckte Königinnen und wechselnde Angriffsziele verändern den konkreten Verlauf deutlich. Die grundlegenden Entscheidungen bleiben jedoch von Partie zu Partie ähnlich: Hand erneuern, Königinnen wecken und günstige Angriffe oder Konter nutzen. Unterschiedliche Gruppen verändern vor allem die Härte der Zielwahl und den Umfang des Tischgesprächs."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starke Abhängigkeit von gezogenen Figurenkarten",
+      "why_it_may_bother_some_players": "Eine Hand voller Zahlenkarten kann deutlich weniger unmittelbaren Einfluss bieten als eine Folge aus Königen, Angriffen und passenden Abwehrkarten. Effizientes Ablegen mildert dies, gleicht es aber nicht vollständig aus.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Stehlen und Einschläfern gesammelter Königinnen",
+      "why_it_may_bother_some_players": "Wer ungern bereits erzielte Fortschritte verliert oder persönliche Zielwahl als unfair empfindet, kann die direkte Interaktion frustrierend finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Sichtbare Führung zieht Angriffe an",
+      "why_it_may_bother_some_players": "Spieler kurz vor dem Sieg werden naheliegenderweise bevorzugt angegriffen und können mehrere Rückschläge hintereinander erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Begrenzte Bandbreite an Zugarten",
+      "why_it_may_bother_some_players": "Trotz wechselnder Karten wiederholt sich der Ablauf aus Zahlen abwerfen, Königin wecken und Königin angreifen relativ schnell.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedlich starke Königinnen und Sonderwirkungen",
+      "why_it_may_bother_some_players": "Das zufällige Aufdecken besonders wertvoller oder nützlicher Königinnen kann sich stärker anfühlen als die vorausgehende Entscheidung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "ein leichtes Kartenspiel mit kurzen, klaren Zügen mögen",
+      "Freude an einfachen Additionsmustern und effizientem Handkartenabbau haben",
+      "direktes Stehlen und Kontern in spielerischer Form mögen",
+      "gern taktisch mit einer zufälligen Kartenhand improvisieren",
+      "sichtbare Wettrennen mit häufigen kleinen Führungswechseln mögen",
+      "ein zugängliches Spiel mit märchenhaftem Thema suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien mit hoher Kontrolle entwickeln möchten",
+      "gezielte Angriffe auf den eigenen Fortschritt frustrierend finden",
+      "starken Einfluss des Kartenziehens vermeiden möchten",
+      "tiefe oder über viele Partien stark wechselnde Entscheidungsräume erwarten",
+      "einfache Rechenaufgaben im Spiel nicht mögen",
+      "eine immersive Geschichte statt eines abstrakten Sammelrennens mit Märchenthema suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "confrontational",
+      "race_like",
+      "low_downtime",
+      "swingy",
+      "playful",
+      "hand_management",
+      "take_that"
+    ],
+    "similar_experience_tags": [
+      "light_take_that_card_game",
+      "tactical_set_collection_race",
+      "family_hand_management",
+      "interactive_card_race"
+    ],
+    "primary_experience_family": "Leichtes interaktives Handmanagement- und Sammelspiel",
+    "secondary_experience_families": [
+      "Taktisches Take-that-Kartenspiel",
+      "Zahlenbasiertes Familienspiel",
+      "Sammelrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Sleeping Queens ist ein leichtes, direkt interaktives Kartenspiel, in dem Könige verdeckte Königinnen wecken und Ritter oder Zaubertränke gegnerische Sammlungen angreifen. Drachen und Zauberstäbe kontern diese Eingriffe. Zahlenkarten werden einzeln, paarweise oder als gültige Additionsgleichung abgelegt; wer mehrere Karten zugleich loswird, erneuert seine Hand schneller und findet eher nützliche Figurenkarten. Das Spiel fühlt sich verspielt, taktisch und gelegentlich schadenfroh an. Langfristige Planung ist begrenzt, weil Kartenziehen, verdeckte Königinnen und gegnerische Angriffe den Verlauf stark beeinflussen. Züge sind kurz, Kommunikation ist optional und die sichtbare Führung zieht häufig Gegenangriffe an. Es passt besonders zu Spielern, die einfache Rechenmuster, schnelle Improvisation und mildes Take-that mögen, weniger zu Spielern mit hohem Kontrollbedürfnis.",
+    "preference_match_signals": [
+      "mag leichte direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Handmanagement",
+      "mag einfache Zahlenmuster",
+      "mag kurze Züge und wenig Downtime",
+      "mag spielerisches Take-that",
+      "mag sichtbare Sammelrennen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen deutlichen Kartenziehzufall",
+      "mag keine gezielten Angriffe",
+      "möchte langfristig planen",
+      "möchte hohe strategische Tiefe",
+      "mag keine einfachen Rechenaufgaben",
+      "möchte bereits erzielten Fortschritt nicht verlieren"
+    ],
+    "comparison_keywords": [
+      "hand_management",
+      "take_that",
+      "card_draw",
+      "addition",
+      "set_collection",
+      "tactical",
+      "interactive",
+      "race",
+      "low_downtime",
+      "family_card_game",
+      "counter_cards",
+      "swingy"
+    ],
+    "embedding_text": "Sleeping Queens ist ein leichtes, taktisches Kartenspiel über das Wecken und Sammeln verdeckter Königinnen. Könige bringen neue Königinnen in die eigene Auslage, Ritter stehlen gegnerische Königinnen und Zaubertränke schicken sie zurück in den Schlaf. Drachen und Zauberstäbe dienen als unmittelbare Gegenkarten. Neben diesen Figurenaktionen verwaltet man Zahlenkarten: Einzelkarten, Paare oder mehrere Karten, die eine korrekte Additionsgleichung bilden, können abgelegt werden. Das Erkennen solcher Beziehungen erhöht den Kartendurchsatz und damit die Chance auf wirkungsvolle Figurenkarten. Die Entscheidungen betreffen vor allem Timing, Zielwahl, das Zurückhalten von Abwehr und die effiziente Erneuerung der Hand. Interaktion ist deutlich und persönlich, weil sichtbare, wertvolle Königinnen gezielt angegriffen werden; Führende ziehen häufig mehrere Angriffe an. Der Verlauf bleibt durch Kartenziehen, verdeckte Königinnen und unbekannte gegnerische Hände nur begrenzt planbar. Züge sind kurz, Downtime und Analyseparalyse gering, Kommunikation ist optional. Das Märchenthema unterstützt die Funktionen der Figurenkarten, während Zahlenmanagement und Wertung abstrakt bleiben. Typische Emotionen sind Vorfreude beim Aufdecken, Zufriedenheit über eine gefundene Gleichung, Triumph beim Kontern sowie kurzer Frust oder Schadenfreude bei Diebstählen. Reibung entsteht für Spieler, die Zufall, Take-that, wiederholte Angriffe auf Führende oder einen begrenzten strategischen Horizont nicht mögen. Gut passt es zu Vorlieben für zugängliches Handmanagement, schnelle taktische Improvisation, einfache Rechenmuster und ein lebhaftes Sammelrennen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Einzelne Sonderwirkungen und die genaue Zusammensetzung der Königinnen können zwischen Auflagen geringfügig variieren.",
+      "Die empfundene Härte gezielter Angriffe hängt stark von Alter, Erfahrung und Umgangston der Gruppe ab."
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Arboretum",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man legt Baumkarten zu einem persönlichen Wegenetz aus und versucht, wertvolle auf- oder absteigende Pfade derselben Baumart zu bilden. Gleichzeitig muss man passende Karten auf der Hand zurückhalten, denn nur wer am Ende die Spielberechtigung für eine Baumart besitzt, darf deren Wege werten. Das Ergebnis ist ein ruhiges, elegantes und überraschend gehässiges Kartenspiel voller Handmanagement, Beobachtung und schmerzhafter Abwürfe.",
+    "core_hook": "Die Karten, die man für die Wertung auf der Hand behalten muss, fehlen beim Bau des eigenen Arboretums und können bis zuletzt sogar verhindern, dass ein scheinbar perfekter Weg überhaupt Punkte bringt.",
+    "player_mindset": "Welche Karte kann ich ausspielen oder abwerfen, ohne meine Wertungsrechte preiszugeben, einem Gegner zu helfen oder einen späteren Weg zu verbauen?",
+    "one_paragraph_summary": "Arboretum verbindet räumlichen Kartenbau mit einem engen Handmanagement-Duell um Wertungsrechte. In jedem Zug zieht man Karten, legt eine in das eigene Raster und wirft eine offen ab; dadurch entstehen ständig Informationen und Gelegenheiten für die Konkurrenz. Gute Wege allein reichen nicht: Für jede Baumart muss man am Ende genügend Handwert besitzen, um überhaupt punkten zu dürfen. Weil dieselben Karten als Bausteine, Wertungsschlüssel, Drohmittel und sichere Abwürfe dienen, fühlt sich fast jede Entscheidung knapp an. Der Zufall bestimmt das Kartenangebot, doch Beobachtung, Erinnerung, Timing und das bewusste Vorenthalten wichtiger Karten prägen das Ergebnis deutlich."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht Karten aus dem verdeckten Stapel oder aus offenen Ablagestapeln, legt pro Zug eine Baumkarte orthogonal an das eigene wachsende Raster und wirft anschließend eine Karte offen ab. Dabei baut man numerisch auf- oder absteigende Wege zwischen zwei Karten derselben Baumart, hält aber zugleich hohe oder taktisch wichtige Karten auf der Hand, um am Ende das Wertungsrecht für diese Art zu gewinnen.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Mehrfachnutzung jeder Karte",
+        "explanation": "Jede Karte kann Teil eines Weges, Voraussetzung für ein Wertungsrecht, zurückgehaltene Information oder riskanter Abwurf sein. Eine Verwendung schließt die anderen aus und erzeugt dauerhaft knappe Entscheidungen."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Kompakter räumlicher Wegebau",
+        "explanation": "Das eigene Raster muss so wachsen, dass Kartenwerte in gültiger Reihenfolge verbunden werden und Kreuzungen mehrere Baumarten unterstützen können, ohne künftige Anschlüsse zu blockieren."
+      },
+      {
+        "type": "information_management",
+        "label": "Verdeckter Kampf um Wertungsrechte",
+        "explanation": "Man schätzt anhand ausgespielter und abgeworfener Karten, wer bei einer Baumart die stärkste Resthand besitzt und ob sich der weitere Ausbau eines Weges überhaupt lohnt."
+      },
+      {
+        "type": "timing",
+        "label": "Schmerzhafte Abwurfentscheidungen",
+        "explanation": "Da jede Runde eine Karte offen abgegeben werden muss, sucht man ständig den Zeitpunkt, an dem eine nützliche Karte für andere möglichst ungefährlich geworden ist."
+      }
+    ],
+    "distinctive_traits": [
+      "Ein optisch friedlicher Kartenbau wird durch das Vorenthalten von Wertungsrechten zu einem scharf kompetitiven Informationsspiel.",
+      "Ein fertig gebauter Weg kann vollständig wertlos bleiben, wenn ein anderer Spieler die entscheidenden Handkarten derselben Baumart kontrolliert.",
+      "Die offenen Ablagestapel sind zugleich Kartenangebot und Informationsarchiv, sodass jeder Abwurf die Optionen der Konkurrenz verändert.",
+      "Das räumliche Puzzle und die verdeckte Handwertung konkurrieren um exakt dieselben Karten.",
+      "Sonderwirkungen der niedrigsten und höchsten Karten machen selbst scheinbar eindeutige Mehrheiten bei den Wertungsrechten angreifbar."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Es gibt keine Angriffe auf das ausgelegte Raster, doch Kartenentzug, offene Ablagen und der Wettbewerb um Wertungsrechte greifen tief in die Pläne der anderen ein. Wer ignoriert, welche Arten und Werte die Konkurrenz sammelt, kann viel Arbeit in nicht wertbare Wege investieren.",
+    "tension": "Die feste Handgröße und der obligatorische Abwurf erzeugen fast in jedem Zug Verlustdruck. Besonders gegen Ende wird angespannt abgewogen, welche Wertungsrechte noch erreichbar sind und welche Karte man der Konkurrenz keinesfalls zugänglich machen darf.",
+    "confrontation": "Die Konfrontation ist indirekt, aber deutlich: Man hortet Schlüsselwerte, nimmt begehrte Karten aus Ablagen und kann gegnerische Wege durch die eigene Resthand entwerten. Das fühlt sich scharf an, obwohl niemand Karten aus einem fremden Arboretum entfernt.",
+    "planning_vs_reacting": "Ein gutes Raster verlangt langfristige Vorstellungen über Wege, Kreuzungen und freie Anschlussstellen. Neue Ziehungen, gegnerische Ablagen und sichtbare Ausbauten erzwingen jedoch häufig eine Neubewertung, welche Baumarten noch lohnend sind.",
+    "uncertainty_and_luck": "Verdecktes Ziehen und unbekannte Hände schaffen relevante Unsicherheit. Der Zufall beeinflusst, welche Arten und Werte verfügbar werden, wird aber durch offene Ablagen, mehrere Verwendungsweisen der Karten und informierte Anpassung abgefedert.",
+    "communication": "Verbale Kommunikation ist spielmechanisch nahezu bedeutungslos. Die wesentliche Verständigung erfolgt über ausgelegte Karten, aufgenommene Ablagen und bewusst gewählte Abwürfe.",
+    "downtime_and_parallel_play": "Züge sind strukturell kurz, können wegen der folgenreichen Kartenwahl aber ins Grübeln geraten. Man kann am eigenen Raster vorausplanen, muss gegnerische Züge jedoch beobachten, weil jede gezogene oder abgeworfene Karte neue Informationen liefert.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über einen verweigerten Wertungsanspruch entsteht aus der Konkurrenz, bleibt aber nebensächlich.",
+    "emotional_intensity": "Die Intensität entsteht weniger aus Spektakel als aus stiller Anspannung, Reue und Genugtuung. Besonders prägend sind Abwürfe, die sich sofort falsch anfühlen, und die Schlusswertung, bei der ganze Wege ihre Wertbarkeit verlieren können.",
+    "theme": "Das wachsende Kartenraster vermittelt nachvollziehbar ein Arboretum mit verbundenen Baumwegen. Der zentrale Kampf um Handwerte und Wertungsrechte ist jedoch vor allem ein abstraktes Kartenspielkonstrukt und nur locker thematisch begründet.",
+    "player_agency": "Die Kartenverteilung setzt Grenzen, doch Platzierung, Auswahl der Zugquelle, Handhaltung und Abwurf liegen vollständig bei den Spielern. Gute Informationsnutzung und flexible Priorisierung haben großen Einfluss.",
+    "mistakes_and_recovery": "Ein schlecht platzierter Baum kann mehrere spätere Wege blockieren, und ein unbedachter Abwurf kann dauerhaft ein Wertungsrecht oder eine starke Karte verschenken. Da das Raster nicht umgebaut wird und die Karten knapp sind, lassen sich solche Fehler oft nur begrenzt reparieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "information_exchange",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um einen gemeinsamen, begrenzten Kartenbestand und beobachten, welche Baumarten andere auslegen, aufnehmen oder abwerfen. Interaktion entsteht vor allem durch das Wegnehmen offener Karten, das Zurückhalten hoher Werte und die Möglichkeit, einem Gegner das Wertungsrecht für einen bereits gebauten Weg streitig zu machen. Das eigene Raster bleibt unangreifbar, aber seine spätere Wertbarkeit hängt stark von fremden Händen ab.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "hand_management",
+      "information_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug verbindet drei eng gekoppelte Fragen: Wo erweitert eine Karte das Raster am produktivsten, welche Karten müssen für spätere Wertungsrechte auf der Hand bleiben und welche Karte kann gefahrlos offen abgelegt werden? Zusätzlich ist zu beurteilen, ob eine offene Karte den eigenen Plan rechtfertigt oder ob ein verdeckter Zug mehr Flexibilität verspricht.",
+    "interesting_dilemmas": "Hohe Karten sind wertvoll für das Wertungsrecht, können aber zugleich ideale Endpunkte eines Weges sein. Niedrige Karten eröffnen lange aufsteigende Pfade, können in der Hand jedoch gegnerische Höchstwerte neutralisieren. Wer zu viele Arten verfolgt, überlastet Hand und Raster; wer sich früh festlegt, wird durch ungünstige Ziehungen oder gegnerisches Horten verwundbar.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehlplatzierungen sind dauerhaft und können Anschlussräume schließen. Noch gravierender ist oft ein Abwurf, der einem Gegner einen Weg vervollständigt oder die eigene Chance auf ein Wertungsrecht offenlegt und schwächt.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Unbekannt sind die Reihenfolge des Nachziehstapels und die Karten auf fremden Händen. Aus offenen Rastern und Ablagen lässt sich zwar viel ableiten, doch bis zur Schlusswertung bleibt unsicher, wer eine Baumart tatsächlich werten darf. Die begrenzte Kartenverteilung macht Kartenzählen und Erinnerung nützlich, ohne vollständige Gewissheit zu ermöglichen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Gestaltung eines Arboretums aus verschiedenen Baumarten und nummerierten Wegen",
+    "integration_level": "supported",
+    "description": "Das orthogonal wachsende Raster und die Suche nach zusammenhängenden Wegen passen anschaulich zum Aufbau eines Arboretums. Numerische Reihenfolgen und insbesondere die Wertungsberechtigung durch zurückgehaltene Handkarten funktionieren jedoch primär als abstrakte Logik und nicht als glaubhafte Simulation.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "contemplative",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, aus welchem Ablagestapel andere ziehen, welche Baumarten sie ausbauen und welche Werte wieder offen verfügbar werden. Gleichzeitig prüft man mögliche Anschlüsse im eigenen Raster und aktualisiert Vermutungen über gegnerische Hände und Wertungsrechte.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "regret",
+      "cleverness",
+      "pressure"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "schadenfreude",
+      "relief",
+      "accomplishment"
+    ],
+    "description": "Das Spiel erzeugt stille, konzentrierte Spannung. Ein elegant verzweigter Weg vermittelt Befriedigung, während jeder Abwurf potenzielle Reue auslöst. Die Schlusswertung bringt häufig Erleichterung oder Frustration, weil erst dann endgültig sichtbar wird, welche angelegten Wege tatsächlich zählen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Allenfalls das demonstrative Zurückhalten einer entscheidenden Karte oder ein überraschend verweigertes Wertungsrecht sorgt für trockene Schadenfreude.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt wird über Kartenkontrolle ausgetragen. Spieler nehmen begehrte Karten, halten Schlüsselwerte zurück und zwingen andere zu der Frage, ob sich der Ausbau einer umkämpften Baumart noch lohnt. Das eigene Tableau wird nicht zerstört, kann aber durch verlorene Wertungsrechte faktisch entwertet werden.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus Ziehen, Auslegen und Abwerfen ist klar und wiederholt sich flüssig. Die Einfachheit der Zugstruktur steht im Kontrast zur hohen Tragweite jeder Karte, wodurch einzelne Züge bei knappen Händen deutlich langsamer werden können.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Meist bleibt die Wartezeit überschaubar und durch Beobachtung sinnvoll gefüllt. Grübler können den Ablauf jedoch bremsen, weil Platzierung, Handwertung und Abwurf gemeinsam geprüft werden müssen und fremde Züge die eigene Planung verändern.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Zugregeln sind kompakt, doch gutes Spiel verlangt räumliche Voraussicht, Kartenerinnerung, Einschätzung fremder Hände und ein Verständnis dafür, wann ein Weg zugunsten eines Wertungsrechts aufgegeben werden sollte.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden flexible Rasterstrukturen angelegt und erste Baumarten getestet, obwohl noch unklar ist, welche Karten ausreichend verfügbar sein werden. Frühe Platzierungen wirken harmlos, bestimmen aber den späteren Raum.",
+    "midgame": "Die Interessen der Spieler werden sichtbarer, offene Ablagen gewinnen an Bedeutung und mehrere Baumarten konkurrieren um begrenzte Handplätze. Nun entscheidet sich, welche Wege weiterverfolgt und welche still aufgegeben werden.",
+    "endgame": "Mit schrumpfendem Nachziehstapel steigt der Druck jedes Abwurfs. Spieler sichern Wertungsrechte, zählen sichtbare Werte und versuchen, letzte Wege zu schließen, bevor die Schlusswertung verborgene Handmehrheiten offenlegt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Der Kartenbestand und die Regeln bleiben konstant, doch Reihenfolge, offene Ablagen, räumliche Entwicklung und Konkurrenz um einzelne Baumarten erzeugen stark unterschiedliche Entscheidungslagen. Wiederholte Partien gewinnen durch bessere Kartenkenntnis und präzisere Einschätzung der Gegner, ohne auf wechselnde Module angewiesen zu sein."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere irreversible Funktionen jeder Karte",
+      "why_it_may_bother_some_players": "Da Auslegen, Zurückhalten und Abwerfen jeweils langfristige Folgen haben, können entscheidungsfreudige Spieler auf gründliche Abwägungen anderer warten müssen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Platzierungs- und Abwurffehler",
+      "why_it_may_bother_some_players": "Ein früh blockierter Anschluss oder eine verschenkte Schlüsselkarte lässt sich häufig nicht zurücknehmen und kann erst spät in seiner vollen Tragweite sichtbar werden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Wertungsrechte bleiben bis zum Ende unsicher",
+      "why_it_may_bother_some_players": "Ein sorgfältig gebauter Weg kann null Punkte bringen, wenn ein Gegner unbemerkt die stärkere Hand derselben Baumart gehalten hat.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit vom Kartenangebot",
+      "why_it_may_bother_some_players": "Ungünstige Ziehungen können geplante Wege ausbremsen oder dazu zwingen, wertvolle Handkarten aufzugeben, auch wenn offene Ablagen und flexible Planung den Einfluss begrenzen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Wertungslogik unter botanischer Oberfläche",
+      "why_it_may_bother_some_players": "Wer eine starke Rollen- oder Naturerfahrung erwartet, könnte den Kampf um Handwerte als mechanisch und thematisch wenig plausibel empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit dauerhaft folgenreichen Entscheidungen mögen",
+      "gerne räumliche Planung mit anspruchsvollem Handmanagement verbinden",
+      "offene Auslagen und gegnerische Spielbereiche aufmerksam lesen",
+      "indirekte, aber scharf spürbare Konkurrenz reizvoll finden",
+      "mit unvollständiger Information kalkulieren und Karten bewusst vorenthalten",
+      "elegante Regelsysteme mögen, deren Beherrschung deutlich anspruchsvoller als ihre Zugstruktur ist"
+    ],
+    "less_suitable_for_players_who": [
+      "ein friedliches Tableau ohne gegnerische Entwertung der eigenen Arbeit erwarten",
+      "es frustrierend finden, wenn ein fertig gebauter Weg wegen verdeckter Handkarten nicht zählt",
+      "irreversible Platzierungs- und Abwurffehler nur schwer akzeptieren",
+      "bei Kartenspielen möglichst wenig Zufall oder verdeckte Information möchten",
+      "starke thematische Immersion oder erzählerische Entwicklung suchen",
+      "lange Abwägungen bei kleinen, aber folgenreichen Entscheidungen vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "controlled",
+      "serious",
+      "abstract",
+      "high_agency",
+      "unforgiving",
+      "reactive",
+      "methodical",
+      "spatial"
+    ],
+    "similar_experience_tags": [
+      "interactive_hand_management",
+      "spatial_card_puzzle",
+      "hidden_majority_scoring",
+      "resource_denial_card_game",
+      "tactical_tableau_building"
+    ],
+    "primary_experience_family": "Interaktives Handmanagement mit räumlichem Tableau-Puzzle",
+    "secondary_experience_families": [
+      "Informationsspiel um verdeckte Wertungsrechte",
+      "Taktischer Kartenentzug",
+      "Abstrakter Wegebau"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Arboretum ist ein angespanntes Kartenlegespiel, in dem Spieler nummerierte Baumkarten zu auf- oder absteigenden Wegen im eigenen Raster verbinden. Der Kernreiz liegt im Konflikt zwischen Auslegen und Zurückhalten: Nur wer am Ende genügend Handwert einer Baumart besitzt, darf den entsprechenden Weg überhaupt werten. Offene Ablagestapel, begrenzte Karten und sichtbare gegnerische Raster erzeugen starke indirekte Interaktion, obwohl niemand fremde Auslagen angreift. Langfristige Raumplanung trifft auf taktische Anpassung an Ziehungen und Abwürfe. Zufall beeinflusst das Angebot, doch Beobachtung, Kartenerinnerung, Timing und flexible Prioritäten vermitteln hohe Kontrolle. Das Spiel passt besonders zu Spielern, die kompakte, elegante und eher ernste Kartenspiele mit schmerzhaften Entscheidungen, verdeckter Information und dauerhaft relevanten Fehlern mögen.",
+    "preference_match_signals": [
+      "mag anspruchsvolles Handmanagement",
+      "mag räumliche Kartenpuzzles",
+      "mag indirekte Spielerinteraktion",
+      "mag verdeckte Information",
+      "mag taktische Anpassung",
+      "mag irreversible Entscheidungen",
+      "beobachtet gerne gegnerische Pläne"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine entwerteten Aufbauten",
+      "mag keine verdeckten Wertungsrechte",
+      "möchte Fehler leicht korrigieren können",
+      "mag keinen relevanten Kartenziehzufall",
+      "sucht starke thematische Immersion",
+      "möchte möglichst kurze Entscheidungsphasen"
+    ],
+    "comparison_keywords": [
+      "hand_management",
+      "spatial_tableau",
+      "indirect_conflict",
+      "hidden_information",
+      "resource_denial",
+      "set_scoring",
+      "open_discard_piles",
+      "tactical_adaptation",
+      "high_agency",
+      "unforgiving",
+      "card_counting",
+      "route_building"
+    ],
+    "embedding_text": "Arboretum ist ein interaktives Handmanagement- und Kartenlegespiel, in dem nummerierte Baumkarten orthogonal zu einem persönlichen Raster ausgelegt werden. Ziel sind auf- oder absteigende Wege zwischen Karten derselben Baumart, doch ein guter Weg zählt nur, wenn man am Ende das Wertungsrecht für diese Art über passende Handwerte besitzt. Dadurch konkurriert jede Karte um mehrere Funktionen: Sie kann einen Weg verlängern, einen Endpunkt bilden, ein Wertungsrecht sichern, gegnerische Ansprüche blockieren oder als riskanter offener Abwurf dienen. Die Interaktion ist indirekt, aber stark. Spieler beobachten fremde Raster und Ablagen, nehmen begehrte Karten und halten Schlüsselwerte zurück, ohne gegnerische Tableaus direkt zu zerstören. Langfristige räumliche Planung wird laufend durch Kartenziehen, offene Angebote und gegnerische Entscheidungen verändert. Verdeckte Hände schaffen Unsicherheit; Zufall ist relevant, wird jedoch durch Informationsauswertung, Kartenerinnerung und flexible Priorisierung begrenzt. Die Atmosphäre ist ruhig, analytisch und zunehmend angespannt, mit wenig notwendiger Kommunikation. Typische Emotionen sind Befriedigung über elegante Wege, Druck beim Abwerfen, Reue nach irreversiblen Fehlern und Schadenfreude über verweigerte Wertungen. Das botanische Thema unterstützt den Wegebau, bleibt bei der abstrakten Wertungslogik jedoch Kulisse. Reibung entsteht durch Analyseparalyse, harte Fehlentscheidungen und die Möglichkeit, dass ein fertiger Weg wegen fremder Handkarten wertlos bleibt. Passend ist das Spiel für Menschen, die kompakte Regelsysteme, räumliche Optimierung, verdeckte Information und scharfe indirekte Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

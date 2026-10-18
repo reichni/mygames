@@ -1,0 +1,362 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne: Türme & Gauner",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um Türme, die schrittweise wachsen und gegnerische Gefolgsleute in zunehmender Entfernung gefangen nehmen können. Dadurch wird das vertraute Legen und Besetzen der Landschaft deutlich konfrontativer: Figuren sind nicht mehr nur durch Mehrheiten bedroht, sondern können aktiv vom Plan entfernt und später ausgetauscht oder freigekauft werden. Das Spielgefühl wird taktischer, aggressiver und stärker von gegenseitiger Abschreckung geprägt.",
+    "core_hook": "Wachsende Türme verwandeln die friedliche Landschaft in ein Netz aus Gefahrenzonen, in denen Gefolgsleute gefangen genommen und als Verhandlungsmasse eingesetzt werden.",
+    "player_mindset": "Wo kann ich einen Turm so ausbauen, dass ich eine wertvolle gegnerische Figur erreiche, ohne meinen eigenen Gefolgsleuten eine ebenso gefährliche Angriffsfläche zu bieten?",
+    "one_paragraph_summary": "Türme & Gauner verschiebt Carcassonne von indirekter Konkurrenz hin zu offenem Figurenentzug. Beim Anlegen passender Landschaftsplättchen entstehen Turmbauplätze; statt einen Gefolgsmann einzusetzen, kann man einen Turm erhöhen und damit eine gegnerische Figur innerhalb seiner horizontalen oder vertikalen Reichweite gefangen nehmen. Gefangene Figuren lassen sich austauschen oder gegen Punkte zurückkaufen, wodurch Angriffe neben ihrem unmittelbaren Nutzen auch politische und wirtschaftliche Folgen haben. Die Erweiterung belohnt sorgfältige Positionierung, Timing und das Beobachten gegnerischer Wertungsprojekte, erhöht aber zugleich die Härte von Rückschlägen und das Potenzial für gezielte Angriffe auf führende oder besonders exponierte Spieler."
+  },
+  "core_experience": {
+    "what_you_do": "Man legt weiterhin Landschaftsplättchen an und entwickelt Städte, Straßen, Klöster und Wiesen, berücksichtigt nun aber zusätzlich Turmbauplätze und geradlinige Angriffskorridore. Durch das Einsetzen von Turmteilen vergrößert man die Reichweite eines Turms und nimmt eine erreichbare gegnerische Figur gefangen. Gefangene Gefolgsleute werden später getauscht oder gegen Punkte ausgelöst, während ein eigener Gefolgsmann auf einem Turm dessen weiteres Wachstum dauerhaft stoppen kann.",
+    "central_appeal": [
+      {
+        "type": "direct_conflict",
+        "label": "Gezielter Figurenfang",
+        "explanation": "Wertvolle gegnerische Gefolgsleute können bewusst vom Spielplan entfernt werden, wodurch Angriffe unmittelbarer und persönlicher wirken als die üblichen Mehrheitskämpfe des Grundspiels."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Gefahrenzonen auf dem Spielplan",
+        "explanation": "Jede Turmstufe erweitert die orthogonale Reichweite, sodass Platzierung, Sichtlinien und die Exponiertheit eigener Figuren laufend neu bewertet werden müssen."
+      },
+      {
+        "type": "timing",
+        "label": "Abwägen zwischen Wachstum und Sicherung",
+        "explanation": "Ein Turm kann für größere Reichweite weitergebaut oder durch einen Gefolgsmann versiegelt werden; der richtige Zeitpunkt entscheidet darüber, ob er Waffe oder Risiko bleibt."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Gefangene als Druckmittel",
+        "explanation": "Gefangene Figuren schaffen Austausch- und Rückkaufentscheidungen, die Angriffe über den reinen Figurenverlust hinaus politisch aufladen."
+      }
+    ],
+    "distinctive_traits": [
+      "Türme wirken nicht nur lokal, sondern entlang gerader Linien über mehrere Landschaftsplättchen hinweg und verändern dadurch die räumliche Wahrnehmung des gesamten Plans.",
+      "Die Reichweite eines Turms wächst sichtbar mit jeder Etage, wodurch Bedrohungen schrittweise aufgebaut und von allen Spielern antizipiert werden können.",
+      "Ein Gefolgsmann auf der Turmspitze beendet das weitere Wachstum dauerhaft und macht aus einer Angriffsposition eine bewusste Sicherungsentscheidung.",
+      "Gefangene Figuren sind nicht zwingend dauerhaft verloren, sondern können durch gegenseitigen Austausch oder einen Punktepreis zurückkehren.",
+      "Die Erweiterung macht bereits eingesetzte Figuren verwundbar und erhöht damit die direkte Konfrontation erheblich stärker als viele andere Carcassonne-Module."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Türme erlauben gezielte Eingriffe in gegnerische Projekte, indem sie dort eingesetzte Figuren gefangen nehmen. Zusätzlich beeinflussen sichtbare Reichweiten, mögliche Gegenangriffe und der Umgang mit Gefangenen fast jede Platzierungsentscheidung.",
+    "tension": "Mit jeder neuen Turmetage wächst eine klar erkennbare Bedrohungszone. Besonders Figuren auf großen, noch unvollendeten Gebieten erzeugen Spannung, weil ein einziger passender Zug ihren Verlust ermöglichen kann.",
+    "confrontation": "Der Figurenfang ist ein direkter, klar zurechenbarer Angriff. Er kann langfristige Vorhaben beschädigen und wird häufig persönlicher wahrgenommen als bloßes Blockieren oder das Teilen einer Wertung.",
+    "planning_vs_reacting": "Langfristige Landschaftsplanung bleibt relevant, wird aber durch gezogene Plättchen, neue Turmreichweiten und gegnerische Ziele regelmäßig gestört. Erfolgreiches Spiel verlangt vor allem taktisches Reagieren und gutes Timing.",
+    "uncertainty_and_luck": "Der Plättchenzug bestimmt, welche Landschafts- und Turmoptionen verfügbar werden, doch die sichtbare Auslage und die Entscheidungen der Mitspieler sind mindestens ebenso wichtige Unsicherheitsquellen. Zufall eröffnet Angriffsgelegenheiten, führt sie aber nicht automatisch aus.",
+    "communication": "Regelnotwendige Kommunikation ist gering, doch Gefangenenaustausch, Rückkauf und die Drohung mit Angriffen fördern Absprachen, Warnungen und politische Kommentare. Wie stark dies genutzt wird, hängt deutlich von der Gruppe ab.",
+    "downtime_and_parallel_play": "Züge bleiben grundsätzlich kompakt, und fremde Aktionen sind wegen möglicher Angriffe auf eigene Figuren relevant. Vollständiges Vorausplanen ist jedoch schwierig, weil jedes gelegte Plättchen die räumliche Lage verändern kann.",
+    "humor": "Komik entsteht gelegentlich durch überraschende Gefangennahmen, überzogene Vergeltung oder Schadenfreude, ist aber kein systematischer Schwerpunkt und stark vom Umgangston der Gruppe abhängig.",
+    "emotional_intensity": "Der Verlust einer Figur aus einem wertvollen Projekt kann Frust oder Schadenfreude auslösen. Erfolgreiche Rettungen, Tauschgeschäfte und präzise Turmangriffe erzeugen entsprechend deutliche Erleichterung oder Triumph.",
+    "theme": "Wachsende Türme, größere Reichweite und gefangene Gefolgsleute bilden eine verständliche thematische Kette. Die abstrakten geraden Sichtlinien und der punktbasierte Rückkauf bleiben jedoch klar spielmechanisch.",
+    "player_agency": "Spieler entscheiden bewusst, wann sie Turmteile investieren, wen sie angreifen und ob sie einen Turm versiegeln. Der zufällige Plättchenzug begrenzt die Auswahl, lässt aber meist mehrere taktische Verwendungen zu.",
+    "mistakes_and_recovery": "Unvorsichtig exponierte Figuren können gefangen werden und ein großes Projekt schwächen. Rückkauf und Austausch bieten Erholung, kosten jedoch Punkte oder politische Zugeständnisse; manche Verluste bleiben daher lange spürbar."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "take_that",
+      "positional_pressure",
+      "negotiation",
+      "indirect_competition"
+    ],
+    "description": "Die Erweiterung macht die Position gegnerischer Gefolgsleute zu direkten Angriffszielen. Turmreichweiten erzeugen räumlichen Druck, Turmspitzen können weiteres Wachstum blockieren, und Gefangene führen zu Austausch- oder Rückkaufentscheidungen. Selbst ohne tatsächlichen Angriff beeinflusst die glaubhafte Drohung, einen Turm zu erhöhen, die Platzierung aller Beteiligten.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "threat_assessment",
+      "risk_management",
+      "political_positioning",
+      "opportunism",
+      "resource_management"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die räumliche Sicherheit eigener Figuren, die Auswahl lohnender Gefangener und den Zeitpunkt des Turmbaus. Turmteile sind begrenzt, und jede Etage kann sowohl eine sofortige Gefangennahme als auch eine langfristige Bedrohung erzeugen. Gleichzeitig muss man entscheiden, ob ein Turm weiter wachsen soll oder durch einen eigenen Gefolgsmann dauerhaft geschlossen wird.",
+    "interesting_dilemmas": "Ein hoher Turm erreicht wertvollere Ziele, bleibt aber auch für andere nutzbar, solange er nicht versiegelt ist. Ein Angriff kann einen starken Gegner bremsen, zugleich jedoch Vergeltung provozieren oder einem anderen Spieler indirekt helfen. Beim Rückkauf stellt sich die Frage, ob die Figur den Punkteverlust wirklich wert ist oder ob man mit reduziertem Vorrat weiterspielt.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer eine wichtige Figur in einer entstehenden Turmlinie ungeschützt lässt oder einen gefährlichen Turm zu lange offen hält, kann ein langfristig aufgebautes Projekt und zugleich Figurenflexibilität verlieren. Rückkauf mildert den Schaden, ist aber nicht kostenlos.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "negotiation",
+      "shared_supply"
+    ],
+    "description": "Die zufällige Reihenfolge der Landschaftsplättchen bestimmt, wann neue Turmbauplätze und passende Anschlussmöglichkeiten erscheinen. Noch wichtiger ist, welcher Spieler einen offenen Turm nutzt, welches Ziel er auswählt und ob Gefangene getauscht oder ausgelöst werden. Die Bedrohungen sind sichtbar, ihre tatsächliche Umsetzung bleibt jedoch unsicher.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "strategic_disruption"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Mittelalterliche Landschaft mit Wachtürmen, Gefangennahmen und Lösegeld",
+    "integration_level": "supported",
+    "description": "Das schrittweise Errichten eines Turms vergrößert plausibel seine Reichweite, und gefangene Gefolgsleute können ausgetauscht oder gegen Punkte freigekauft werden. Diese Abläufe vermitteln Belagerungs- und Lösegeldmotive, bleiben aber in ihrer geometrischen Reichweite und Punkteökonomie deutlich abstrahiert.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "tactical",
+      "competitive",
+      "opportunistic",
+      "political"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Türme wachsen können, ob eigene Figuren in geraden Linien erreichbar werden und welcher Gegner ein besonders wertvolles Ziel bietet. Häufig werden mögliche Angriffe kommentiert, Vergeltung angedroht oder Tauschmöglichkeiten für Gefangene ausgelotet.",
+    "communication_style": [
+      "table_talk",
+      "negotiation",
+      "persuasion",
+      "strategic_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "rivalry",
+      "pressure",
+      "frustration",
+      "triumph"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "anticipation",
+      "regret",
+      "relief",
+      "surprise"
+    ],
+    "description": "Die sichtbar wachsenden Reichweiten erzeugen Erwartungsdruck, während eine Gefangennahme oft einen klaren Gewinner und Verlierer des Moments schafft. Das kann befriedigende taktische Treffer, aber auch starken Frust über den Verlust einer lange gebundenen Figur auslösen. Austausch und Rückkauf bringen gelegentlich Erleichterung, ohne den ursprünglichen Angriff völlig folgenlos zu machen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Humor entsteht vor allem sozial, etwa durch dramatisierte Gefangennahmen, Lösegeldkommentare oder unerwartete Vergeltung. In einer sachlich spielenden Gruppe bleibt die Erweiterung eher angespannt als komisch.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "stealing",
+      "blocking",
+      "take_that",
+      "positional_pressure",
+      "negotiation_pressure",
+      "economic_pressure"
+    ],
+    "description": "Das zentrale neue Konfliktmittel ist die Gefangennahme gegnerischer Gefolgsleute durch Turmreichweite. Dadurch können laufende Projekte geschwächt, Figurenreserven verknappt und Punkte für Rückkäufe erzwungen werden. Offene Türme schaffen zudem Abschreckung und laden zu Vergeltung oder koordiniertem Vorgehen gegen exponierte Spieler ein.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Der vertraute Rhythmus aus Plättchenlegen, optionalem Figureneinsatz und Wertung bleibt erhalten, erhält aber zusätzliche Prüfschritte: Turmlinien müssen kontrolliert, mögliche Ziele verglichen und Gefangenenfolgen bedacht werden. Meist bleibt der Ablauf flüssig, kann bei mehreren hohen Türmen jedoch merklich analytischer werden.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Die formale Wartezeit ist meist gering, weil einzelne Züge kompakt bleiben. Fremde Züge verlangen Aufmerksamkeit, da sie eigene Figuren bedrohen oder neue Angriffslinien öffnen; Grübler können die Zielwahl und Reichweitenprüfung dennoch verlängern.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundidee der Turmreichweite ist leicht verständlich. Meisterschaft entsteht aus dem Lesen zukünftiger Sichtlinien, dem sparsamen Einsatz von Turmteilen, der Bewertung des Figurenwerts und dem politischen Timing von Angriffen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Turmbauplätze markieren potenzielle Gefahrenzonen, doch die Reichweiten sind zunächst kurz und viele Figuren noch nicht wertvoll genug, um einen Angriff zu rechtfertigen.",
+    "midgame": "Mit wachsenden Landschaftsstrukturen und höheren Türmen nehmen lohnende Ziele und Überschneidungen der Angriffslinien zu. Gefangennahmen, Sicherungen und mögliche Vergeltung prägen die taktische Lage.",
+    "endgame": "Gebundene Figuren werden besonders wertvoll, weil ihre Rückkehrmöglichkeiten schwinden und unvollendete Großprojekte auf dem Spiel stehen. Späte Gefangennahmen können Wertungen deutlich verschieben, während Rückkäufe unmittelbar Punkte kosten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die wechselnde Landschaft und Reihenfolge der Turmplättchen erzeugen jedes Mal andere Sichtlinien und Zielgelegenheiten. Noch stärker variiert das Erlebnis mit der Gruppe: Manche nutzen Türme selektiv als Abschreckung, andere führen eine Kette aus Angriffen und Vergeltung. Die grundlegende Turmlogik bleibt dabei konstant."
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezieltes Entfernen gegnerischer Gefolgsleute",
+      "why_it_may_bother_some_players": "Eine Figur aus einem lange aufgebauten oder punkteträchtigen Projekt zu verlieren, kann deutlich persönlicher und härter wirken als die indirekte Konkurrenz des Grundspiels.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Angriffe können primär dem Schaden eines Gegners dienen",
+      "why_it_may_bother_some_players": "Nicht jede Gefangennahme verbessert die eigene Position im gleichen Maß; Spieler, die destruktive Züge ablehnen, können solche Entscheidungen als unnötig aggressiv empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Sichtbare Führung lädt zu koordinierten Angriffen ein",
+      "why_it_may_bother_some_players": "Da wertvolle Figuren und große Projekte offen erkennbar sind, können mehrere Spieler ihre Turmangriffe auf denselben führenden Gegner konzentrieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Zielwahl kann den Ausgang zwischen anderen Spielern beeinflussen",
+      "why_it_may_bother_some_players": "Ein Spieler ohne eigene realistische Siegchance kann durch die Gefangennahme einer Schlüsselfigur bestimmen, welcher Konkurrent eine entscheidende Wertung erhält.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Exponierte Figuren bleiben über längere Zeit verwundbar",
+      "why_it_may_bother_some_players": "Eine übersehene Turmlinie kann nicht nur Punkte kosten, sondern auch den knappen Figurenvorrat reduzieren und weitere Optionen einschränken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Bedrohungen",
+      "why_it_may_bother_some_players": "Bei mehreren hohen Türmen müssen zahlreiche horizontale und vertikale Linien sowie der relative Wert möglicher Gefangener geprüft werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Carcassonne bewusst direkter und konfrontativer erleben möchten",
+      "gerne ständig beobachten, welche gegnerischen Figuren räumlich verwundbar sind",
+      "Freude an taktischem Timing, Abschreckung und Vergeltungsdrohungen haben",
+      "gezielte Eingriffe in gegnerische Pläne als spannenden Teil des Spiels mögen",
+      "mit sichtbaren Gefahrenzonen und orthogonalen Reichweiten gerne räumlich planen",
+      "gruppenabhängige Verhandlungen über Austausch und Rückkauf interessant finden"
+    ],
+    "less_suitable_for_players_who": [
+      "Carcassonne vor allem als ruhiges, indirektes Legespiel schätzen",
+      "das Entfernen eigener Figuren aus laufenden Projekten stark frustrierend finden",
+      "Take-that und persönliche Vergeltungsdynamiken vermeiden möchten",
+      "möglichst ungestört langfristige Landschaftsprojekte verfolgen wollen",
+      "Bash-the-Leader- oder Kingmaking-Situationen grundsätzlich ablehnen",
+      "zusätzliche Reichweitenprüfungen auf einem wachsenden Spielplan lästig finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "reactive",
+      "spatial",
+      "opportunistic",
+      "political",
+      "take_that",
+      "group_dependent",
+      "story_generating"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying_conflict",
+      "spatial_take_that",
+      "high_interaction_map_building",
+      "positional_threat_game",
+      "political_resource_denial"
+    ],
+    "primary_experience_family": "Konfrontatives taktisches Legespiel",
+    "secondary_experience_families": [
+      "Räumliches Bedrohungsmanagement",
+      "Take-that-Erweiterung",
+      "Politischer Figurenentzug"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Türme & Gauner macht Carcassonne durch wachsende Türme deutlich direkter. Beim Ausbau eines Turms kann eine gegnerische Figur innerhalb seiner horizontalen oder vertikalen Reichweite gefangen werden; Gefangene werden später ausgetauscht oder gegen Punkte zurückgekauft. Dadurch beobachtet man ständig Sichtlinien, wertvolle gegnerische Projekte und mögliche Vergeltung. Die Erweiterung bleibt vom zufälligen Plättchenzug geprägt, bietet bei Angriffsziel, Timing und Sicherung eines Turms aber hohe taktische Kontrolle. Das Spielgefühl ist angespannt, opportunistisch und gruppenabhängig, mit mehr Schadenfreude, Frust und politischem Tischgespräch als im Grundspiel. Es passt besonders zu Spielern, die räumliche Drohungen und direkte Eingriffe mögen, weniger zu Gruppen, die Carcassonne als friedliches Aufbauspiel bevorzugen.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag räumliche Bedrohungen",
+      "mag gezielte Angriffe",
+      "mag politisches Tischgespräch",
+      "mag opportunistisches Timing",
+      "mag sichtbare Abschreckung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag kein Take-that",
+      "möchte langfristige Pläne ungestört verfolgen",
+      "mag keine gruppenabhängigen Vergeltungsdynamiken",
+      "lehnt Bash-the-Leader ab",
+      "mag keine harten Figurenverluste"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "tower_range",
+      "meeple_capture",
+      "high_interaction",
+      "direct_conflict",
+      "spatial",
+      "tactical",
+      "take_that",
+      "ransom",
+      "retaliation",
+      "positional_pressure",
+      "group_dependent"
+    ],
+    "embedding_text": "Carcassonne: Türme & Gauner erweitert das Landschaftslegen um wachsende Türme, deren Höhe die horizontale und vertikale Reichweite bestimmt. Wer einen Turm erhöht, kann eine erreichbare gegnerische Figur gefangen nehmen. Dadurch werden Gefolgsleute auf Städten, Straßen, Klöstern und Wiesen zu direkten Zielen, und jede Platzierung muss zusätzlich auf gefährliche Sichtlinien geprüft werden. Gefangene Figuren können zwischen Spielern ausgetauscht oder gegen Punkte zurückgekauft werden; ein eigener Gefolgsmann auf einem Turm stoppt dessen weiteres Wachstum. Die zentralen Entscheidungen betreffen Angriffsziel, Timing, Einsatz begrenzter Turmteile, Sicherung offener Türme und den Wert einer Rückholung. Das Erlebnis ist hochinteraktiv, konfrontativ, räumlich und überwiegend taktisch. Zufällige Landschaftsplättchen schaffen Gelegenheiten und erzwingen Anpassung, während die eigentliche Gefangennahme eine bewusste Spielerentscheidung bleibt. Zwischen den Zügen beobachtet man Turmreichweiten, exponierte Figuren und mögliche Vergeltung; Tischgespräch kann Drohungen, Tausch und politische Überredung umfassen. Die mittelalterliche Idee von Wachtürmen, Gefangenen und Lösegeld wird nachvollziehbar unterstützt, bleibt aber abstrakt. Typische Emotionen sind Spannung, Triumph, Frust, Schadenfreude und Erleichterung. Reibung entsteht durch harte Figurenverluste, Take-that, Bash-the-Leader und mögliche Kingmaking-Entscheidungen. Die Erweiterung passt zu Spielern, die Carcassonne aggressiver, reaktiver und politischer möchten, nicht zu Gruppen, die ruhigen Aufbau und indirekte Konkurrenz bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Intensität von Verhandlungen, Vergeltung und Humor hängt stark von der jeweiligen Spielgruppe ab.",
+      "Kingmaking- und Bash-the-Leader-Potenzial variieren mit der konkreten Spielsituation und der Bereitschaft der Gruppe zu gezielten politischen Angriffen."
+    ]
+  }
+}

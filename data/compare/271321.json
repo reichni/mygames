@@ -1,0 +1,126 @@
+{
+  "id": 271321,
+  "name": "CABO - 2nd Edition",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2019,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 45,
+  "maxPlaytime": 45,
+  "complexity": 1.2,
+  "rating": 7.3,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 2,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag verdeckte Informationen",
+    "mag Gedächtniselemente",
+    "mag Risikomanagement und Timing",
+    "mag kurze Züge und wenig Downtime",
+    "mag punktuelle direkte Interaktion",
+    "mag spannende Enthüllungen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Gedächtnisaufgaben",
+    "mag keinen deutlichen Kartenzieh-Zufall",
+    "möchte langfristige strategische Planung",
+    "mag keine Manipulation der eigenen Auslage",
+    "sucht starke thematische Immersion",
+    "möchte hohe strategische Vielfalt"
+  ],
+  "comparison_keywords": [
+    "hidden_information",
+    "memory",
+    "low_score",
+    "card_swapping",
+    "timing",
+    "push_your_luck",
+    "tactical",
+    "reactive",
+    "moderate_interaction",
+    "take_that",
+    "low_downtime",
+    "uncertainty"
+  ],
+  "short_profile": {
+    "elevator_description": "In CABO versucht man, den Gesamtwert von vier überwiegend verdeckten eigenen Karten möglichst niedrig zu halten. Durch Ziehen, Tauschen, Ausspähen und gelegentliches Manipulieren fremder Karten verbessert man die eigene Auslage, muss sich deren Werte aber im Gedächtnis merken. Der Reiz liegt im knappen Zusammenspiel aus Erinnerung, Wahrscheinlichkeitsabwägung und dem riskanten Entschluss, CABO auszurufen.",
+    "core_hook": "Man optimiert eine verdeckte Kartenauslage, deren Werte man nur teilweise kennt und im Kopf behalten muss, und entscheidet selbst, wann man mit einem CABO-Ruf die Runde auf ein riskantes Ende zusteuert.",
+    "player_mindset": "Welche Werte liegen vermutlich in meiner Auslage, was wissen die anderen über ihre Karten, und ist meine Hand bereits niedrig genug, um CABO zu rufen, bevor jemand sie noch verbessert oder mich unterbietet?"
+  },
+  "compact_summary": "CABO ist ein taktisches Kartenspiel, in dem man die Summe einer überwiegend verdeckten eigenen Auslage senkt. Man zieht und tauscht Karten, nutzt gelegentliche Effekte zum Nachsehen, Spionieren oder Manipulieren und muss bekannte Werte im Gedächtnis behalten. Der Kernreiz ist die Verbindung aus Informationsverwaltung und Timing: Wer CABO ruft, wettet darauf, bereits die niedrigste Summe zu besitzen, und setzt die anderen unter unmittelbaren Enddruck. Die Interaktion ist mittelstark und besteht aus Beobachtung, Rennen, Informationsvorteilen und punktuellen direkten Tauschen. Zufälliges Ziehen und unbekannte Karten sorgen für deutliche Unsicherheit, während Erinnerung und Wahrscheinlichkeitsgefühl Kontrolle schaffen. Das Spiel passt besonders zu Spielern, die kurze taktische Entscheidungen, Enthüllungsspannung und moderate Schadenfreude mögen, weniger zu Fans vollständiger Planbarkeit oder stark integrierter Themen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit schnell verständlichen, aber nicht völlig trivialen Entscheidungen mögen",
+      "Freude daran haben, verdeckte Informationen im Gedächtnis zu verwalten",
+      "gerne Wahrscheinlichkeiten und den richtigen Zeitpunkt für ein riskantes Rundenende einschätzen",
+      "taktische Anpassung wichtiger finden als langfristigen Engine-Aufbau",
+      "punktuelle direkte Eingriffe vertragen, ohne ein dauerhaft konfrontatives Spiel zu suchen",
+      "Spannung aus Enthüllungen und knappen Fehleinschätzungen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "Gedächtnisleistung nicht als spielerische Entscheidungskompetenz erleben möchten",
+      "möglichst vollständige Information und langfristig planbare Strategien bevorzugen",
+      "deutlichen Kartenzieh-Zufall als unfair empfinden",
+      "eine stark integrierte Geschichte oder ausgeprägtes Rollengefühl suchen",
+      "vielschichtige strategische Entwicklung statt einer wiederholten taktischen Kernschleife erwarten",
+      "jede Manipulation des eigenen Spielbereichs frustrierend finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "memory_burden",
+      "aspect": "Eigene Kartenwerte müssen im Gedächtnis bleiben",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Gedächtnisaufgaben nicht mag oder Informationen ungern durch bloßes Vergessen verliert, kann den zentralen Reiz als willkürliche Belastung empfinden."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss der gezogenen und verdeckt erhaltenen Karten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gute Entscheidungen garantieren keine günstigen Tauschmöglichkeiten, und eine unerwartet niedrige gegnerische Auslage kann eine sorgfältige Einschätzung übertreffen."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Punktuelle Manipulation fremder Auslagen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ein direkter Tausch kann gespeichertes Wissen entwerten oder eine gute Position verschlechtern, obwohl solche Eingriffe nicht ständig auftreten."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Schleife aus Ziehen, Tauschen und Erinnern",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer starke strategische Entwicklung oder viele unterschiedliche Aktionsarten erwartet, kann die wiederkehrende Rundenstruktur als schmal empfinden."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstrakte Zahlenoptimierung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Bildwelt trägt wenig dazu bei, die Entscheidungen als konkrete thematische Handlung erlebbar zu machen."
+    }
+  ]
+}

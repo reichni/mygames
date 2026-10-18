@@ -1,0 +1,132 @@
+{
+  "id": 9220,
+  "name": "Saboteur",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2004,
+  "minPlayers": 3,
+  "maxPlayers": 10,
+  "recommendedPlayersRaw": "5-10",
+  "bestPlayersRaw": "7-8",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 1.32,
+  "rating": 6.54,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 6,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag verdeckte Teamrollen",
+    "mag direkte Spielerinteraktion",
+    "mag soziale Verdächtigungen und Bluff",
+    "mag taktische Anpassung",
+    "mag gemeinsames Kartenlegen mit Verrätern",
+    "mag spielerisches Take-that",
+    "mag kurze dramatische Wendungen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Einfluss der Kartenhand",
+    "mag keine gezielten Blockaden",
+    "möchte hohe langfristige Planbarkeit",
+    "mag keine gruppenabhängigen Spiele",
+    "bevorzugt logisch zwingende Deduktion",
+    "möchte wenig soziale Konfrontation"
+  ],
+  "comparison_keywords": [
+    "hidden_roles",
+    "team_sabotage",
+    "path_building",
+    "social_bluffing",
+    "high_interaction",
+    "take_that",
+    "shared_board",
+    "tactical",
+    "reactive",
+    "card_luck",
+    "group_dependent",
+    "low_downtime"
+  ],
+  "short_profile": {
+    "elevator_description": "Als Goldsucher legt man gemeinsam ein Wegenetz zu verdeckten Zielkarten, während heimliche Saboteure den Tunnelbau stören. Karten erweitern oder zerstören Wege, blockieren Werkzeuge und reparieren Mitspieler, sodass jede Aktion zugleich praktisch und verdächtig wirken kann. Das Spiel fühlt sich wie eine leichte Mischung aus kooperativem Kartenlegen, verdeckten Rollen und gegenseitigen Anschuldigungen an.",
+    "core_hook": "Ein scheinbar gemeinsames Wegenetz wird von unbekannten Verrätern manipuliert, sodass selbst ein unpassendes Tunnelstück als Indiz oder Ausrede dient.",
+    "player_mindset": "Hilft diese Karte dem Goldsucherteam wirklich, wer arbeitet gegen uns, und wie offen kann ich meine eigene Rolle zeigen, ohne zum Ziel von Blockadekarten zu werden?"
+  },
+  "compact_summary": "Saboteur ist ein leichtes Spiel mit verdeckten Teamrollen, in dem alle an einem gemeinsamen Tunnelsystem zu verdeckten Zielen bauen. Goldsucher wollen das Gold erreichen, während Saboteure Wege fehlleiten, Werkzeuge beschädigen und Fortschritt zerstören, ohne sich zu früh zu verraten. Der Kernreiz liegt in mehrdeutigen Aktionen: Ein schlechter Weg kann Sabotage oder schlicht eine unpassende Hand sein. Dadurch entstehen Anschuldigungen, Bluff, Reparaturentscheidungen und direkte Blockaden. Das Spiel ist stark interaktiv, taktisch und gruppenabhängig, aber nur begrenzt langfristig planbar. Kartenglück beeinflusst Handlungsmöglichkeiten und Rundenausgang deutlich. Es passt besonders zu Gruppen, die lockere soziale Deduktion, spielerisches Take-that und kurze, schwankende Spannungsbögen mögen, weniger zu Spielern, die harte Logik, hohe Kontrolle oder konfliktarmes Optimieren suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "leichte verdeckte Rollen mit direkter Auswirkung auf ein gemeinsames Spielfeld mögen",
+      "gerne aus mehrdeutigen Aktionen Verdacht ableiten und darüber diskutieren",
+      "spielerische Anschuldigungen, Bluff und Schadenfreude nicht persönlich nehmen",
+      "taktische Improvisation mit einer begrenzten Kartenhand mögen",
+      "kurze Spannungsbögen mit möglichen späten Wendungen schätzen",
+      "soziale Interaktion wichtiger finden als langfristige strategische Kontrolle"
+    ],
+    "less_suitable_for_players_who": [
+      "eine Rolle durch logisch eindeutige Hinweise statt durch weiche Indizien bestimmen möchten",
+      "starken Einfluss der Kartenhand als unfair empfinden",
+      "gezielte Blockaden des eigenen Handlungsspielraums frustrierend finden",
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "ungern bluffen, beschuldigen oder sich gegen Verdacht rechtfertigen",
+      "ein weitgehend gruppenunabhängiges Spielerlebnis bevorzugen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss der Kartenhand",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Unpassende Wegekarten oder fehlende Reparaturen können sinnvolle Beiträge verhindern und ehrliche Spieler ohne eigenes Verschulden verdächtig erscheinen lassen."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Werkzeugblockaden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wiederholte Angriffe können das zentrale Wegelegen einer Person zeitweise verhindern und sich trotz kurzer Runden persönlich anfühlen."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von lebhafter Tischkommunikation",
+      "severity": "major",
+      "why_it_may_bother_some_players": "In stillen Gruppen reduziert sich das Spiel stärker auf glücksabhängiges Kartenlegen, während sehr laute Gruppen vorschnelle Verdächtigungen dominieren lassen können."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrdeutige statt logisch zwingender Deduktion",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Rollen lassen sich häufig nur aus schwachen Indizien und Kartenwahrscheinlichkeiten ableiten; wer harte Deduktionsketten erwartet, kann die Anschuldigungen als beliebig empfinden."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Schwankende Rundendynamik durch Rollen und Kartenverteilung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Manche Runden bleiben bis zum Ende offen, andere kippen früh, wenn ein Team besonders passende Karten erhält oder Saboteure schnell eindeutig erkannt werden."
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Einfluss überzeugender oder lauter Mitspieler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer die Diskussion beherrscht, kann Blockaden und Reparaturen stark lenken, obwohl die vorgebrachten Verdachtsmomente nicht zwingend belastbar sind."
+    }
+  ]
+}

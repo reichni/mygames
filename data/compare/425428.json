@@ -1,0 +1,132 @@
+{
+  "id": 425428,
+  "name": "Survive the Island",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 45,
+  "maxPlaytime": 45,
+  "complexity": 1.47,
+  "rating": 7.44,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 4,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 6,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag räumliche Wettrennen",
+    "mag Take-that und Sabotage",
+    "mag emergente Geschichten",
+    "mag verdeckte Werte und psychologisches Lesen",
+    "mag humorvolle Schadenfreude"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "mag keinen starken Zufall",
+    "möchte langfristige Pläne verlässlich umsetzen",
+    "mag keine Angriffe auf eigene Figuren",
+    "möchte geringe Gruppenabhängigkeit",
+    "bevorzugt konfliktarme Optimierung"
+  ],
+  "comparison_keywords": [
+    "high_interaction",
+    "tactical",
+    "escape_race",
+    "take_that",
+    "shared_boats",
+    "hidden_values",
+    "spatial",
+    "sinking_island",
+    "creature_attacks",
+    "swingy",
+    "story_generating",
+    "group_dependent"
+  ],
+  "short_profile": {
+    "elevator_description": "Man versucht, die eigenen Abenteurer von einer zerfallenden Insel auf sichere Nachbarinseln zu bringen, während Gelände versinkt und Kreaturen die Fluchtwege bedrohen. Da die Figuren unterschiedlich wertvoll sind und ihre Werte verborgen bleiben, muss man retten, täuschen und gezielt gegnerische Pläne sabotieren. Das Ergebnis ist ein zugängliches, turbulentes Fluchtspiel mit viel Schadenfreude und deutlichen Zufallsspitzen.",
+    "core_hook": "Die Insel verschwindet Stück für Stück, während alle dieselben Boote und Kreaturen nutzen, um eigene wertvolle Figuren zu retten und gegnerische Fluchten zu vereiteln.",
+    "player_mindset": "Welche meiner Figuren muss ich jetzt retten, welchen gemeinsamen Fluchtweg kann ich ausnutzen, und wo richte ich mit einer Kreatur den grössten Schaden an, ohne mein wichtigstes Personal zu verraten?"
+  },
+  "compact_summary": "Survive The Island ist ein stark interaktives Fluchtspiel auf einer schrittweise versinkenden Insel. Spieler bewegen eigene Abenteurer und gemeinsam nutzbare Boote zu sicheren Nachbarinseln, während sie Gelände entfernen und Kreaturen gegen gegnerische Figuren oder Transportwege einsetzen. Verdeckte Figurenwerte machen Rettungsprioritäten und den tatsächlichen Punktestand schwer lesbar. Der Kernreiz liegt in räumlichem Timing, taktischer Improvisation, opportunistischen Zweckgemeinschaften und direkter Sabotage. Zufällige Effekte und gegnerische Eingriffe können Pläne deutlich umwerfen, weshalb Kontrolle nur mittelstark und langfristige Planung begrenzt ist. Die Atmosphäre ist angespannt, turbulent und oft humorvoll, besonders wenn die Gruppe Schadenfreude und Revanchen sportlich nimmt. Es passt zu Spielern, die konfrontative Wettrennen, emergente Katastrophengeschichten und überraschende Wendungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Spielerinteraktion und gezielte Sabotage als unterhaltsamen Kern mögen",
+      "gerne taktisch auf eine ständig veränderte gemeinsame Karte reagieren",
+      "Schadenfreude, spektakuläre Rückschläge und Revanchen sportlich nehmen",
+      "räumliche Wettrennen mit gemeinsam genutzten Transportwegen mögen",
+      "verdeckte Werte und das Lesen gegnerischer Prioritäten interessant finden",
+      "emergente Katastrophengeschichten höher gewichten als vollständige Planbarkeit"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "direkte Angriffe auf eigene Figuren oder Fortschritte frustrierend finden",
+      "starke Zufallsspitzen und abrupt scheiternde Pläne als unfair empfinden",
+      "konfliktarme Optimierung oder weitgehend solitäres Aufbauen bevorzugen",
+      "Schadenfreude und gruppenabhängige Vergeltungsdynamiken nicht mögen",
+      "von einem Strategiespiel hohe Berechenbarkeit und vollständige Kontrolle erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Angriffe auf Figuren und Boote",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wertvolle Figuren können durch bewusste gegnerische Aktionen verloren gehen, was sich persönlicher anfühlt als rein indirekte Konkurrenz."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Abrupte Wendungen durch Gelände und Kreaturen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein plausibler Rettungsplan kann durch zufällige Effekte oder ungünstige Bewegungsmöglichkeiten stark beschädigt werden."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Gemeinsamer Druck auf vermeintlich Führende",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sichtbar viele gerettete Figuren oder eine starke Position können koordinierte Angriffe auslösen, obwohl die verdeckten Werte den tatsächlichen Stand verschleiern."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Angriffe können den Ausgang zwischen anderen entscheiden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt mit Kreaturen oder Blockaden weiterhin Einfluss darauf, wessen wertvolle Figuren entkommen."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Absicherung langfristiger Pläne",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Mehrere Gegner und Zufallseffekte können dieselbe Route beeinflussen, sodass sorgfältige Planung keine verlässliche Sicherheit bietet."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Schadenfreude als Teil des Erlebnisses",
+      "severity": "major",
+      "why_it_may_bother_some_players": "In Gruppen, die direkte Angriffe persönlich nehmen oder Vergeltung eskalieren lassen, kann die spielerische Katastrophenkomik in echten Ärger umschlagen."
+    }
+  ]
+}

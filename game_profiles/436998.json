@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Survive The Island: Monster Pack",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Survive The Island um zusätzliche Kreaturen, die neue Gefahren und taktische Möglichkeiten in die Flucht von der sinkenden Insel bringen. Die Spieler versuchen weiterhin, ihre Abenteurer ans sichere Ufer zu bringen, während sie Kreaturen bewegen, um gegnerische Figuren zu bedrohen und eigene Wege freizuhalten. Das Spielgefühl bleibt konfrontativ, unberechenbar und von Schadenfreude geprägt, wird aber durch vielfältigere Bedrohungen noch turbulenter.",
+    "core_hook": "Neue Monster erweitern das gemeinsame Gefahrenfeld um zusätzliche Möglichkeiten, Gegner gezielt zu bedrängen und spektakuläre Rettungspläne scheitern zu lassen.",
+    "player_mindset": "Welche meiner Figuren kann ich noch retten, und wie setze ich die verfügbaren Monster so ein, dass sie vor allem den anderen schaden?",
+    "one_paragraph_summary": "Das Monster Pack ist keine eigenständige Erfahrung, sondern eine modulare Erweiterung für Survive The Island. Es verstärkt den Kern aus Fluchtplanung, räumlicher Gefahreneinschätzung und direkter Sabotage, indem weitere Kreaturen unterschiedliche Bedrohungen auf dem Wasser und rund um die zerfallende Insel erzeugen. Dadurch muss man häufiger improvisieren und die möglichen Monsterbewegungen der Mitspieler berücksichtigen. Der Reiz liegt weniger in langfristiger Optimierung als in riskanten Rettungsversuchen, überraschenden Verlusten und dem gezielten Vereiteln gegnerischer Pläne."
+  },
+  "core_experience": {
+    "what_you_do": "Man integriert zusätzliche Monster in das Grundspiel, bewegt eigene Abenteurer von der untergehenden Insel in Richtung Sicherheit und nutzt Kreaturen, um gegnerische Figuren oder Transportwege zu bedrohen. Dabei wägt man ab, welche Figuren noch zu retten sind, welche Route das geringste Risiko trägt und wo ein Monster den grössten taktischen Effekt erzielt.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisieren unter wachsender Gefahr",
+        "explanation": "Neue Monster verändern sichere Routen und zwingen dazu, Rettungspläne nach gegnerischen Zügen und neuen Bedrohungen laufend anzupassen."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Monster als Werkzeuge gegen Mitspieler",
+        "explanation": "Die Kreaturen sind nicht nur neutrale Hindernisse, sondern werden gezielt eingesetzt, um gegnerische Abenteurer zu gefährden und aussichtsreiche Fluchten zu vereiteln."
+      },
+      {
+        "type": "risk_management",
+        "label": "Abwägen zwischen Rettung und Risiko",
+        "explanation": "Man entscheidet fortlaufend, welche Figuren noch realistisch zu retten sind und wann ein riskanter Weg mehr verspricht als eine vorsichtige Route."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Spektakuläre Katastrophen",
+        "explanation": "Die Kombination aus sinkender Insel, beweglichen Gefahren und gegnerischen Eingriffen erzeugt überraschende Wendungen und erinnerungswürdige Verlustmomente."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung erhöht die Vielfalt der Kreaturen, ohne den konfrontativen Fluchtkern des Grundspiels zu ersetzen.",
+      "Monster fungieren zugleich als räumliche Hindernisse, taktische Waffen und Auslöser unerwarteter Wendungen.",
+      "Sicher geglaubte Routen werden durch zusätzliche Bedrohungsarten weniger verlässlich.",
+      "Der Mehrwert liegt vor allem in zusätzlicher Abwechslung und Chaos, nicht in einer grundsätzlich neuen strategischen Ebene."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 4,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 7,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Position und Bewegung der Monster wirken unmittelbar auf die Überlebenschancen aller Figuren. Spieler können Bedrohungen bewusst gegen aussichtsreiche gegnerische Abenteurer richten, sodass fremde Entscheidungen ständig relevant bleiben.",
+    "tension": "Jede zusätzliche Kreatur macht Fluchtrouten fragiler. Spannung entsteht aus der Frage, ob eine Figur rechtzeitig entkommt oder durch einen gegnerischen Monsterzug verloren geht.",
+    "confrontation": "Das gezielte Bedrohen und Ausschalten gegnerischer Figuren gehört zum vorgesehenen Spiel. Die Erweiterung verstärkt diese direkte Gegnerschaft, statt lediglich neutrale Umweltgefahren hinzuzufügen.",
+    "planning_vs_reacting": "Eine grobe Fluchtroute lässt sich planen, doch Monsterbewegungen, Inselzerfall und gegnerische Eingriffe machen langfristige Pläne unsicher. Erfolgreiches Spiel verlangt vor allem kurzfristige Neubewertung.",
+    "uncertainty_and_luck": "Zufällige und verdeckte Entwicklungen des Grundspiels verbinden sich mit schwer vorhersehbaren Monsterentscheidungen der Mitspieler. Die Erweiterung erhöht vor allem die Zahl möglicher Gefahrenlagen und damit den Anpassungsdruck.",
+    "communication": "Absprachen sind nicht zwingend, doch Drohungen, Bitten, kurzfristige Bündnisse und schadenfrohe Kommentare entstehen leicht. Wie stark dies ausfällt, hängt deutlich von der Gruppe ab.",
+    "downtime_and_parallel_play": "Züge sind meist überschaubar, und gegnerische Aktionen sollten beobachtet werden, weil sie die eigene Route unmittelbar verändern können. Vollständig parallel planen lässt sich wegen dieser hohen Reaktivität nur begrenzt.",
+    "humor": "Komik entsteht vor allem aus übertriebenen Katastrophen, überraschenden Monsterangriffen und Schadenfreude. Wer Figurenverluste persönlich nimmt, erlebt dieselben Momente eher als Frust.",
+    "emotional_intensity": "Knapp entkommene Figuren, gezielte Angriffe und plötzliche Verluste erzeugen starke Ausschläge zwischen Erleichterung, Triumph, Ärger und Schadenfreude.",
+    "theme": "Zusätzliche Monster passen unmittelbar zur Flucht vor einer zerfallenden, von Kreaturen umgebenen Insel. Ihre räumlichen Bedrohungen vermitteln das Thema durch konkrete Spielsituationen statt nur durch Benennung.",
+    "player_agency": "Spieler treffen bedeutsame Bewegungs- und Zielentscheidungen und können Monster gezielt einsetzen. Zufall und gegnerische Eingriffe verhindern jedoch vollständige Kontrolle.",
+    "mistakes_and_recovery": "Eine schlecht gewählte Route oder ungeschützte Figur kann rasch verloren gehen. Da mehrere Abenteurer getrennte Chancen bieten und auch führende Spieler angegriffen werden können, bleibt eine teilweise Erholung möglich."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "racing",
+      "take_that",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die zusätzlichen Monster verschärfen den Kampf um sichere Wasserwege und erlauben gezielte Angriffe auf gegnerische Abenteurer. Fast jede Kreaturenbewegung verändert die Risikolage mehrerer Spieler; dadurch sind Positionierung, Zielwahl und die Einschätzung gegnerischer Absichten zentral.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "timing",
+      "opportunism",
+      "threat_assessment",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen drehen sich um sichere und schnelle Fluchtrouten, die Priorisierung eigener Figuren sowie den wirkungsvollsten Einsatz beweglicher Gefahren. Da sich das Brett häufig verändert, zählt die aktuelle Lage stärker als ein langfristig festgelegter Plan.",
+    "interesting_dilemmas": "Man muss entscheiden, ob man eine wertvolle Figur aggressiv in Richtung Sicherheit bewegt, mehrere Figuren absichert oder eine Aktion nutzt, um mit einem Monster einen Gegner zu treffen. Ein Angriff kann kurzfristig befriedigend sein, während die eigene Rettung dadurch Zeit verliert.",
+    "mistake_impact": "high",
+    "mistake_description": "Wer eine Figur in Reichweite eines Monsters zurücklässt oder eine Fluchtroute falsch einschätzt, kann sie dauerhaft verlieren. Einzelne Fehler entscheiden jedoch nicht zwangsläufig die gesamte Partie, weil mehrere Figuren und wechselnde Ziele bestehen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "random_events",
+      "variable_setup",
+      "player_order"
+    ],
+    "description": "Die Erweiterung baut auf der bereits unsicheren Struktur des Grundspiels auf: Inselteile verschwinden, Gefahren werden aktiviert und Mitspieler lenken Kreaturen gegen attraktive Ziele. Zusätzliche Monster vergrössern den Raum möglicher Störungen und erschweren verlässliche Routenplanung.",
+    "luck_function": [
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abenteurer fliehen von einer sinkenden Insel, während verschiedene See- und Landmonster ihre Rettungswege bedrohen.",
+    "integration_level": "integrated",
+    "description": "Die Monster sind funktionale Gefahren auf dem gemeinsamen Spielplan: Sie versperren Wege, verfolgen oder vernichten Figuren und machen das Wasser zu einem riskanten Fluchtraum. Die Erweiterung vertieft damit unmittelbar das Katastrophen- und Kreaturenthema des Grundspiels.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "humorous",
+      "chaotic",
+      "tactical",
+      "dramatic",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche eigenen Figuren bedroht werden, welche Monster bewegt werden können und ob sich eine gegnerische Route für einen Angriff öffnet. Häufig wird kommentiert, verhandelt oder versucht, die Aufmerksamkeit auf ein anderes Ziel zu lenken.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "surprise",
+      "schadenfreude",
+      "frustration"
+    ],
+    "secondary": [
+      "relief",
+      "triumph",
+      "anticipation",
+      "regret",
+      "rivalry",
+      "panic"
+    ],
+    "description": "Das Monster Pack verstärkt die emotionale Achterbahnfahrt des Grundspiels. Eine Figur kann knapp entkommen, während eine andere durch einen gezielten Kreaturenzug verloren geht; entsprechend liegen Erleichterung, Schadenfreude und Frust eng beieinander."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Humor entsteht aus spektakulär scheiternden Fluchten, überzogenen Monstergefahren und den Reaktionen am Tisch. Er funktioniert am besten, wenn die Gruppe gezielte Angriffe und Figurenverluste spielerisch nimmt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "blocking",
+      "destruction",
+      "positional_pressure",
+      "racing",
+      "take_that"
+    ],
+    "description": "Monster werden bewusst gegen gegnerische Figuren eingesetzt und können Rettungswege blockieren oder Abenteurer aus dem Spiel nehmen. Diese Angriffe sind kein Randaspekt, sondern ein wesentlicher Teil der taktischen und emotionalen Dynamik.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Erweiterung erhält den zügigen Wechsel aus Figurenbewegung, Inselzerfall und Kreaturenaktionen, fügt aber weitere Bedrohungsoptionen hinzu. Züge bleiben meist fokussiert, können bei mehreren attraktiven Angriffszielen jedoch kurze Abwägungen auslösen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist meist gering bis moderat. Fremde Züge bleiben relevant, weil Monsterbewegungen eigene Figuren unmittelbar gefährden und geplante Routen verändern können.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die zusätzlichen Monster verlangen das Erlernen ihrer jeweiligen Funktionen; die eigentliche Meisterschaft liegt darin, Reichweiten, Zielprioritäten und mögliche Reaktionen der Mitspieler räumlich einzuschätzen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Fluchtrouten vorbereitet und die neuen Monster als potenzielle Gefahrenräume eingeschätzt. Noch bestehen mehrere Optionen, doch frühe Positionierung kann spätere Rettungen erleichtern oder erschweren.",
+    "midgame": "Mit dem Zerfall der Insel verdichten sich Figuren, Boote und Monster auf engerem Raum. Angriffe werden häufiger, sichere Wege verschwinden und taktische Umleitungen gewinnen an Bedeutung.",
+    "endgame": "Die letzten erreichbaren Figuren liefern ein zugespitztes Rennen gegen Monster und Mitspieler. Einzelne Kreaturenbewegungen können über Rettung oder Verlust entscheiden, auch wenn das endgültige Ergebnis durch verborgene Figurenwerte erst bei der Wertung vollständig sichtbar wird.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Das Pack erweitert vor allem die Kombinationen möglicher Kreaturen und Gefahrenlagen. Zusammen mit variablem Inselzerfall, gegnerischer Zielwahl und unterschiedlichen Tischdynamiken entstehen wechselnde Partien, auch wenn der grundlegende Flucht- und Sabotagebogen gleich bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Monsterangriffe auf gegnerische Figuren",
+      "why_it_may_bother_some_players": "Eine aussichtsreiche oder wertvolle Figur kann durch die bewusste Entscheidung eines Mitspielers verloren gehen, was für konfliktaverse Spieler persönlich oder willkürlich wirken kann.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Unvorhersehbare Gefahren und plötzliche Verluste",
+      "why_it_may_bother_some_players": "Gute Planung kann durch zufällige Entwicklungen oder eine unerwartete Monsteraktivierung stark entwertet werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Attraktive Ziele ziehen gemeinsame Angriffe an",
+      "why_it_may_bother_some_players": "Offensichtlich gut positionierte Spieler oder Figuren können wiederholt zum Ziel der Monsterbewegungen mehrerer Gegner werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Zielwahl kann den Ausgang zwischen anderen Spielern beeinflussen",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt unter Umständen weiterhin erheblichen Einfluss darauf, welche gegnerischen Figuren überleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erweiterung erhöht eher Chaos und Vielfalt als strategische Tiefe",
+      "why_it_may_bother_some_players": "Wer vom Zusatzmaterial eine grundlegend neue Planungsebene erwartet, erhält vor allem weitere Gefahren und taktische Überraschungen innerhalb des bekannten Systems.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Angriffe und gegenseitige Sabotage als unterhaltsamen Kern akzeptieren",
+      "gerne auf ständig wechselnde Gefahrenlagen reagieren",
+      "räumliche Fluchtplanung mit hohem Risiko mögen",
+      "über spektakuläre Verluste und Schadenfreude lachen können",
+      "mehr Kreaturenvielfalt und unvorhersehbare Situationen im Grundspiel wünschen",
+      "Spiele mögen, aus deren Mechanismen kleine Katastrophengeschichten entstehen"
+    ],
+    "less_suitable_for_players_who": [
+      "eigene Figuren ungern durch gezielte Angriffe anderer verlieren",
+      "einen langfristigen Plan möglichst ohne starke Zufallsstörungen verfolgen möchten",
+      "Take-that und Bash-the-Leader-Dynamiken frustrierend finden",
+      "vor allem kontrollierbare strategische Tiefe statt zusätzlicher Turbulenz suchen",
+      "bei Schadenfreude oder aggressiver Tischkommunikation wenig Freude haben"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "opportunistic",
+      "thematic",
+      "story_generating",
+      "swingy",
+      "funny",
+      "group_dependent",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "tactical_survival_race",
+      "take_that_adventure",
+      "spatial_escape_game",
+      "emergent_catastrophe_game",
+      "high_interaction_family_game"
+    ],
+    "primary_experience_family": "Konfrontatives taktisches Flucht- und Überlebensspiel",
+    "secondary_experience_families": [
+      "Räumliches Risikomanagement",
+      "Take-that-Abenteuerspiel",
+      "Emergentes Katastrophenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Survive The Island: Monster Pack ist eine modulare Erweiterung, die dem Grundspiel zusätzliche Kreaturen und damit vielfältigere Gefahren hinzufügt. Spieler bewegen weiterhin Abenteurer von einer zerfallenden Insel in Richtung Sicherheit, während sie Monster gezielt einsetzen, um gegnerische Fluchtrouten zu blockieren oder Figuren auszuschalten. Der Kern ist hochinteraktiv, konfrontativ und überwiegend taktisch: Langfristige Pläne bleiben möglich, müssen aber nach Inselzerfall, Zufallseffekten und gegnerischen Monsterbewegungen häufig angepasst werden. Die Erweiterung verstärkt Spannung, Schadenfreude und emergente Katastrophengeschichten stärker als strategische Tiefe. Sie passt zu Gruppen, die direkte Sabotage, riskante Rettungsversuche und überraschende Wendungen spielerisch nehmen, weniger zu Spielern mit starkem Kontrollbedürfnis oder Abneigung gegen Take-that.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag räumliches Risikomanagement",
+      "mag Take-that",
+      "mag emergente Geschichten",
+      "mag überraschende Wendungen",
+      "mag humorvolle Schadenfreude"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keinen starken Zufall",
+      "möchte langfristig verlässlich planen",
+      "mag kein Bash-the-Leader",
+      "mag keine gruppenabhängige Schadenfreude",
+      "sucht eine eigenständige Spielerfahrung"
+    ],
+    "comparison_keywords": [
+      "expansion",
+      "monsters",
+      "survival",
+      "escape",
+      "high_interaction",
+      "take_that",
+      "tactical",
+      "reactive",
+      "spatial",
+      "swingy",
+      "story_generating",
+      "risk_management",
+      "bash_the_leader"
+    ],
+    "embedding_text": "Survive The Island: Monster Pack erweitert das konfrontative Fluchtspiel um zusätzliche Kreaturen, die neue Gefahrenräume und taktische Angriffsmöglichkeiten schaffen. Die Spieler versuchen weiterhin, ihre Abenteurer von einer zerfallenden Insel ans sichere Ufer zu bringen. Dabei priorisieren sie Figuren, wählen riskante oder vorsichtige Routen und bewegen Monster so, dass gegnerische Abenteurer bedroht, blockiert oder ausgeschaltet werden. Die Interaktion ist sehr hoch: Fremde Züge verändern sichere Wege unmittelbar, und attraktive Ziele können gezielt angegriffen werden. Langfristige Planung ist nur begrenzt verlässlich; räumliche Einschätzung, Timing, Risikomanagement und taktische Anpassung dominieren. Zufälliger Inselzerfall, weitere Effekte des Grundspiels und schwer vorhersehbare Gegnerentscheidungen erzeugen deutliche Unsicherheit und dramatische Wendungen. Das Thema ist eng mit den Mechanismen verbunden, weil Monster als konkrete Bedrohungen auf dem gemeinsamen Fluchtraum wirken. Typische Emotionen sind Spannung, Erleichterung, Überraschung, Frust und Schadenfreude. Tischgespräche, Drohungen und kurzfristige Bündnisse können entstehen, sind aber gruppenabhängig. Die Erweiterung erhöht vor allem Kreaturenvielfalt, Chaos und emergente Katastrophengeschichten, nicht die langfristige strategische Tiefe. Reibung entsteht durch Take-that, mögliche Bash-the-Leader- und Kingmaking-Situationen sowie plötzliche Figurenverluste. Sie passt zu Spielern, die direkte Sabotage, taktische Improvisation und humorvoll aufgenommene Rückschläge mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Zusammensetzung und die individuellen Fähigkeiten aller im Monster Pack enthaltenen Kreaturen wurden bewusst nicht spezifiziert.",
+      "Einzelne Bewertungen zu Zufall, Dramaturgie und Kommunikation beziehen sich teilweise auf das erforderliche Grundspiel, da die Erweiterung nicht eigenständig spielbar ist.",
+      "Der konkrete Einfluss auf Balance und Spielfluss kann davon abhängen, welche Monster beziehungsweise Module gemeinsam verwendet werden."
+    ]
+  }
+}

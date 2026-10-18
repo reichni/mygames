@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dixit: Mirrors",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Dixit um ein eigenständiges Set surrealer Bildkarten, verändert aber nicht dessen Grundablauf. Eine Person gibt zu einer Bildkarte einen Hinweis, die anderen legen möglichst passende Täuschungskarten dazu und versuchen anschließend, das ursprüngliche Bild zu erkennen. Der Reiz liegt im kreativen Assoziieren und darin, Hinweise genau so mehrdeutig zu formulieren, dass sie weder für alle noch für niemanden lösbar sind.",
+    "core_hook": "Die detailreichen, farbintensiven Spiegel- und Perspektivmotive eröffnen neue Assoziationsräume für das soziale Deuten und gezielte Irreführen im Dixit-Grundsystem.",
+    "player_mindset": "Welche Assoziation verstehen einige Mitspieler, ohne dass der Hinweis für alle offensichtlich wird, und welches meiner Bilder kann glaubhaft als Antwort eines anderen durchgehen?",
+    "one_paragraph_summary": "Dixit: Mirrors ist eine reine Kartenerweiterung, deren Erlebnis vollständig auf dem Dixit-Grundsystem beruht. Die neuen Illustrationen liefern Material für Hinweise, Täuschungen und persönliche Deutungen; sie bringen keine neuen Regeln oder strategischen Ebenen mit. Das Spielgefühl bleibt kommunikativ, fantasievoll und stark gruppenabhängig: Wer die kulturellen Bezüge, Denkweisen und Assoziationsmuster der anderen einschätzen kann, formuliert wirksamere Hinweise und wählt überzeugendere Ablenkungen. Zufall bestimmt die verfügbare Bildhand, doch Erfolg hängt vor allem von Kreativität, sozialem Gespür und der Kalibrierung zwischen zu eindeutig und zu rätselhaft ab."
+  },
+  "core_experience": {
+    "what_you_do": "Man verwendet die neuen Bildkarten innerhalb von Dixit: Als aktive erzählende Person wählt man ein Bild und gibt dazu einen freien Hinweis; alle anderen wählen aus ihrer Hand ein Bild, das ebenfalls zu diesem Hinweis passen könnte. Nach dem Mischen und Aufdecken stimmen die Ratenden über das vermutete Original ab. Dabei versucht man sowohl fremde Assoziationen zu lesen als auch mit der eigenen Karte Stimmen auf eine falsche Spur zu lenken.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Offene Bildassoziation",
+        "explanation": "Die Illustrationen lassen sich über Motive, Stimmungen, Geschichten, Wortspiele oder persönliche Bezüge erschließen und geben dadurch sehr unterschiedliche Hinweise her."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Hinweise auf die Gruppe kalibrieren",
+        "explanation": "Ein guter Hinweis muss für einen Teil der Gruppe verständlich sein, darf aber nicht so eindeutig werden, dass alle das richtige Bild erkennen."
+      },
+      {
+        "type": "bluffing",
+        "label": "Visuelle Täuschung",
+        "explanation": "Die ratenden Personen wählen eigene Karten so aus, dass diese möglichst glaubwürdig zum gegebenen Hinweis passen und Stimmen vom Original abziehen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsames Deuten",
+        "explanation": "Überraschende Übereinstimmungen und völlig verschiedene Interpretationen derselben Bilder prägen die Gespräche und Reaktionen am Tisch."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verändert keine Abläufe, sondern erweitert ausschließlich den visuellen und assoziativen Wortschatz des Grundspiels.",
+      "Sébastien Telleschis farbintensive Bilder arbeiten häufig mit Spiegelungen, ungewöhnlichen Perspektiven und surrealen Übergängen, wodurch mehrere plausible Lesarten entstehen.",
+      "Die Karten funktionieren sowohl als Ausgangspunkt für Hinweise als auch als glaubhafte Täuschungsbilder, weil viele Motive mehrere Gegenstände, Stimmungen oder kleine Szenen verbinden.",
+      "Der tatsächliche Neuheitswert hängt stark davon ab, wie vertraut die Gruppe bereits mit ihren vorhandenen Dixit-Karten ist und ob Mirrors allein oder mit anderen Sets gemischt wird."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 6,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung richtet sich auf die Wahrnehmung der anderen: Hinweise müssen auf das Wissen der Gruppe zugeschnitten, Täuschungskarten gegen das vermutete Original gewählt und Abstimmungen anhand fremder Denkweisen getroffen werden. Die Interaktion ist indirekt und sozial, nicht aggressiv.",
+    "tension": "Spannung entsteht vor allem beim Aufdecken und Abstimmen: Die erzählende Person hofft auf eine geteilte, aber nicht universelle Deutung, während die anderen beobachten, ob ihre Täuschung Stimmen erhält. Der Druck bleibt meist leicht und spielerisch.",
+    "confrontation": "Man führt andere bewusst in die Irre und konkurriert um Stimmen, greift jedoch weder deren Spielbereich an noch zerstört man Fortschritt. Rivalität bleibt weich und punktuell.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Entscheidend ist, aus der aktuellen Kartenhand und dem gerade gehörten Hinweis spontan eine passende Idee zu entwickeln und die eigene Ausdrucksweise an bisherige Reaktionen der Gruppe anzupassen.",
+    "uncertainty_and_luck": "Die gezogenen Bildkarten begrenzen, welche Hinweise und Täuschungen verfügbar sind. Größere Unsicherheit entsteht jedoch durch subjektive Bilddeutung, verdeckte Kartenauswahl und die schwer vorhersehbaren Assoziationen der Mitspieler; Zufall beeinflusst die Möglichkeiten, entscheidet aber selten allein.",
+    "communication": "Freie Hinweise sind der mechanische Kern, und die anschließenden Reaktionen oder Erklärungen tragen wesentlich zum Erlebnis bei. Die formale Kommunikation kann knapp sein, ihr Bedeutungsgehalt ist jedoch hoch.",
+    "downtime_and_parallel_play": "Nach einem Hinweis suchen die Ratenden gleichzeitig nach einer passenden Karte und stimmen weitgehend gemeinsam ab. Nur die kreative Suche der erzählenden Person kann kurz warten lassen; das Betrachten und Interpretieren der Bilder hält die übrigen meist beteiligt.",
+    "humor": "Komik entsteht aus unerwarteten Hinweisen, absurden Bilddeutungen, misslungenen Täuschungen und dem späteren Vergleich der Gedankengänge. Wie häufig gelacht wird, hängt deutlich von Sprachwitz und Offenheit der Gruppe ab.",
+    "emotional_intensity": "Überraschung, Freude über eine treffende Verbindung und leichte Schadenfreude bei erfolgreicher Täuschung sind häufig, bleiben aber gewöhnlich weniger intensiv als in konfrontativen oder dramatischen Spielen.",
+    "theme": "Mirrors besitzt keine fortlaufende Handlung oder feste Rollenwelt. Die surrealen Illustrationen erzeugen Stimmungen und kleine imaginierte Geschichten, dienen mechanisch aber vor allem als mehrdeutige Kommunikationsflächen.",
+    "player_agency": "Die Wahl von Bild, Hinweis und Täuschung bietet viel Ausdrucksspielraum. Die Wirkung bleibt dennoch von der gezogenen Hand und davon abhängig, ob die Gruppe die beabsichtigte Assoziation teilt.",
+    "mistakes_and_recovery": "Ein zu offensichtlicher oder zu entfernter Hinweis kostet meist nur in einer einzelnen Runde Punkte. Es gibt wenig dauerhafte Bestrafung, und spätere Runden bieten regelmäßig neue Chancen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange"
+    ],
+    "description": "Die Spieler beeinflussen einander über Hinweise, Bildauswahl und Abstimmung. Man versucht, die Gedankenwelt der Gruppe zu treffen oder zu imitieren, statt Ressourcen zu blockieren oder direkt anzugreifen. Persönliche Bekanntheit kann helfen, ist aber kein vollständiger Informationsvorteil, weil die Bilder viele plausible Deutungen zulassen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "hand_management",
+      "opportunism"
+    ],
+    "description": "Die Entscheidungen sind offen und sprachlich-visuell statt rechnerisch. Als erzählende Person wählt man eine Karte und einen Hinweis mit passender Eindeutigkeit; als ratende Person sucht man eine möglichst überzeugende Täuschung und bewertet anschließend, welches Bild am ehesten den Denkweg des Hinweisgebers widerspiegelt.",
+    "interesting_dilemmas": "Der zentrale Zielkonflikt besteht darin, verständlich genug für einzelne Mitspieler zu sein, ohne die Lösung allen zu verraten. Bei der Täuschung muss man abwägen, ob eine offensichtlich passende Karte viele Stimmen anzieht oder gerade deshalb als Köder erkannt wird.",
+    "mistake_impact": "low",
+    "mistake_description": "Schlecht kalibrierte Hinweise oder unpassende Täuschungskarten wirken sich überwiegend auf die aktuelle Wertung aus. Da jede Runde neue Rollen, Karten und Assoziationen bringt, verfestigen sich Fehler selten.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "asymmetric_information"
+    ],
+    "description": "Die Kartenhand ist zufällig, die eingereichten Bilder bleiben bis zur Aufdeckung verborgen, und nur die erzählende Person kennt das Original. Selbst bei sichtbaren Bildern bleibt unsicher, welche subjektive Verbindung hinter dem Hinweis steckt und wie die anderen abstimmen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Surreale, farbintensive Bildwelten mit Spiegelungen, Perspektivwechseln und traumartigen Szenen",
+    "integration_level": "supported",
+    "description": "Die Bildsprache von Mirrors unterstützt das Assoziieren unmittelbar, weil Motive und Perspektiven bewusst mehrere Interpretationen zulassen. Es gibt jedoch keine feste erzählerische Prämisse, die durch Regeln simuliert würde; die Karten liefern vielmehr offene Impulse für von den Spielern erzeugte Bedeutungen.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "playful",
+      "conversational",
+      "creative_expression",
+      "focused"
+    ],
+    "what_happens_between_turns": "Alle betrachten den Hinweis und ihre Karten, suchen gleichzeitig nach visuellen oder sprachlichen Verbindungen und beobachten später die Abstimmung. Nach der Auflösung werden ungewöhnliche Gedankengänge häufig spontan erklärt oder kommentiert.",
+    "communication_style": [
+      "table_talk",
+      "creative_expression",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "surprise",
+      "cleverness",
+      "delight"
+    ],
+    "secondary": [
+      "laughter",
+      "satisfaction",
+      "anticipation",
+      "schadenfreude",
+      "frustration"
+    ],
+    "description": "Das Spiel erzeugt Neugier auf fremde Assoziationen und kleine Aha-Momente, wenn ein Hinweis plötzlich verständlich wird. Erfolgreiche Täuschungen fühlen sich clever an; völlig verfehlte Deutungen können komisch, gelegentlich aber auch frustrierend wirken."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "creative_expression",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Die Illustrationen sind nicht primär als Gags angelegt. Humor entsteht vor allem aus überraschenden Hinweisen, unterschiedlichen Interpretationen und der Erkenntnis, wie weit die Gedankengänge der Beteiligten auseinanderlagen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "bluffing"
+    ],
+    "description": "Die Konkurrenz besteht darin, andere mit einer passenden Bildkarte zu täuschen und selbst das Original zu erkennen. Es gibt keine Angriffe, Zerstörung oder dauerhafte Behinderung.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden folgen einem klaren Rhythmus aus Hinweis, gleichzeitiger Kartenauswahl, Aufdeckung, Abstimmung und kurzer Auswertung. Die kreative Offenheit kann einzelne Denkpausen erzeugen, ansonsten bleibt der Ablauf flüssig und gemeinschaftlich.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die längste mögliche Pause entsteht, wenn die erzählende Person lange nach Karte und Hinweis sucht. Die übrigen Phasen laufen weitgehend gleichzeitig ab, und das Betrachten der Bilder sowie das Miträtseln halten alle beteiligt.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Abläufe sind leicht zugänglich; die eigentliche Meisterschaft liegt nicht in Regelkenntnis, sondern in kreativer Flexibilität, Gruppenkenntnis und der feinen Dosierung von Eindeutigkeit.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Hinweise dienen oft dazu, die Bildsprache des Sets und die aktuelle Assoziationsweise der Gruppe abzutasten.",
+    "midgame": "Mit zunehmender Kenntnis der Denkweisen werden Hinweise gezielter, Täuschungen bewusster und wiederkehrende Bezüge oder Insider können entstehen.",
+    "endgame": "Die letzte Phase unterscheidet sich strukturell wenig vom übrigen Spiel; ein enger Punktestand kann die Abstimmungen spannender machen, ohne die kreative Grundaktivität zu verändern.",
+    "tension_curve": "variable",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die Karten selbst bleiben gleich, können aber je nach Hinweis, Handkontext und Gruppe völlig anders gelesen werden. Das Mischen mit anderen Dixit-Sets erhöht die visuelle Vielfalt zusätzlich. Systemisch entstehen keine neuen Abläufe; die langfristige Abwechslung kommt fast vollständig aus Sprache, Bildkombinationen und wechselnden Mitspielern."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Kreativität und Assoziationsstil der Gruppe",
+      "why_it_may_bother_some_players": "Sehr zurückhaltende Gruppen oder stark unterschiedliche kulturelle Bezugssysteme können zu flachen Hinweisen, häufigen Fehldeutungen oder einem unausgewogenen Erlebnis führen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Keine neuen Regeln gegenüber dem Dixit-Grundspiel",
+      "why_it_may_bother_some_players": "Wer von einer Erweiterung neue Mechanismen oder zusätzliche strategische Tiefe erwartet, erhält ausschließlich neue Illustrationen und damit vor allem inhaltische Abwechslung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Subjektive und teilweise persönliche Hinweise",
+      "why_it_may_bother_some_players": "Insiderwissen oder sehr private Assoziationen können einzelne Personen ausschließen und Hinweise für Außenstehende praktisch unlösbar machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene kreative Suche ohne eindeutige beste Lösung",
+      "why_it_may_bother_some_players": "Wer sich unter kreativem Erwartungsdruck unwohl fühlt, kann lange nach einem Hinweis oder einer passenden Täuschungskarte suchen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche Stärke der verfügbaren Bildkarten",
+      "why_it_may_bother_some_players": "Je nach Hinweis kann eine zufällig gehaltene Karte außergewöhnlich gut oder kaum passend sein, sodass nicht jede Runde gleich viel Einfluss bietet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Bilder frei interpretieren und ungewöhnliche sprachliche Verbindungen herstellen",
+      "Freude daran haben, die Denkweise ihrer Mitspieler einzuschätzen",
+      "soziale Interaktion ohne aggressive Konfrontation mögen",
+      "Bluff und Täuschung in leichter, spielerischer Form schätzen",
+      "Dixit vor allem durch neue Bildwelten und Assoziationen auffrischen möchten",
+      "Spiele mögen, deren erinnerungswürdige Momente aus Gesprächen und Missverständnissen entstehen"
+    ],
+    "less_suitable_for_players_who": [
+      "von einer Erweiterung neue Regeln oder deutlich veränderte Abläufe erwarten",
+      "offene kreative Aufgaben und subjektive Wertungen unangenehm finden",
+      "lieber langfristig planen oder rechnerisch optimieren",
+      "stark gruppenabhängige Spiele vermeiden möchten",
+      "Insiderhinweise oder kulturell ungleich verteiltes Wissen als störend empfinden",
+      "ein klar ausgearbeitetes Thema mit festen Rollen und fortlaufender Handlung suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "creative",
+      "bluff_heavy",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "reactive",
+      "playful",
+      "story_generating"
+    ],
+    "similar_experience_tags": [
+      "creative_association_game",
+      "social_image_interpretation",
+      "light_social_bluffing",
+      "conversational_party_game"
+    ],
+    "primary_experience_family": "Kreatives Assoziations- und Kommunikationsspiel",
+    "secondary_experience_families": [
+      "Soziales Bluffspiel",
+      "Bildinterpretationsspiel",
+      "Leichtes Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dixit: Mirrors ist eine reine Bildkartenerweiterung für Dixit und übernimmt dessen Ablauf unverändert. Eine Person verbindet eine gewählte Illustration mit einem freien Hinweis; die anderen reichen passende Täuschungsbilder ein und versuchen anschließend, das Original zu erkennen. Der Kernreiz liegt in der Balance zwischen Verständlichkeit und Mehrdeutigkeit sowie im Lesen der Assoziationsmuster der Gruppe. Die Interaktion ist hoch, aber kaum konfrontativ: Man blufft, deutet und stimmt ab, ohne fremden Fortschritt anzugreifen. Planung ist kurzfristig, während Kreativität, psychologisches Gespür und Anpassung an die aktuelle Kartenhand dominieren. Zufälliges Kartenziehen beeinflusst die Möglichkeiten, doch subjektive Deutung erzeugt die größere Unsicherheit. Besonders passend ist das Set für Gruppen, die offene Bildwelten, spielerische Täuschung und Gespräche über überraschende Gedankengänge mögen.",
+    "preference_match_signals": [
+      "mag kreative Bildassoziation",
+      "mag hohe soziale Interaktion",
+      "mag leichtes Bluffen",
+      "mag psychologisches Lesen",
+      "mag paralleles Spielen",
+      "mag gruppenerzeugten Humor",
+      "mag emergente kleine Geschichten"
+    ],
+    "preference_mismatch_signals": [
+      "erwartet neue Erweiterungsregeln",
+      "mag keine offenen kreativen Aufgaben",
+      "möchte langfristig strategisch planen",
+      "mag keine stark gruppenabhängigen Spiele",
+      "bevorzugt objektiv überprüfbare Lösungen",
+      "mag keine Insiderhinweise"
+    ],
+    "comparison_keywords": [
+      "creative_association",
+      "image_interpretation",
+      "social_bluffing",
+      "high_interaction",
+      "group_dependent",
+      "simultaneous",
+      "low_confrontation",
+      "subjective_clues",
+      "psychological_reading",
+      "low_downtime",
+      "surreal_art"
+    ],
+    "embedding_text": "Dixit: Mirrors erweitert Dixit ausschließlich um neue surreal illustrierte Bildkarten und führt keine zusätzlichen Regeln ein. Im Grundsystem wählt die erzählende Person eine Karte und gibt einen freien Hinweis, der für einige, aber möglichst nicht für alle verständlich sein soll. Die übrigen Personen reichen gleichzeitig eigene Bilder als Täuschungen ein und stimmen nach dem Aufdecken darüber ab, welches Motiv ursprünglich gemeint war. Zentrale Entscheidungen betreffen kreative Assoziation, die Dosierung von Eindeutigkeit, psychologisches Lesen und die Wahl einer glaubhaften Ablenkung aus der aktuellen Hand. Die Interaktion ist hoch und sozial, aber wenig konfrontativ; niemand zerstört Fortschritt, stattdessen entstehen Konkurrenz und Spannung durch Bluff, verdeckte Auswahl und subjektive Deutung. Zufälliges Kartenziehen begrenzt die verfügbaren Möglichkeiten, während die schwer vorhersehbaren Gedankengänge der Gruppe die größere Unsicherheit erzeugen. Die meisten Phasen laufen parallel, sodass wenig Wartezeit entsteht. Mirrors arbeitet mit farbintensiven, detailreichen Motiven, Spiegelungen und Perspektivwechseln, die mehrere Lesarten und kleine imaginierte Geschichten begünstigen, ohne eine feste Themenwelt zu simulieren. Typische Emotionen sind Neugier, Überraschung, Freude über treffende Verbindungen und leichte Schadenfreude bei erfolgreicher Täuschung. Das Erlebnis hängt stark von Kreativität, kulturellen Bezügen und Offenheit der Gruppe ab; Insiderhinweise können einzelne Personen ausschließen. Geeignet ist die Erweiterung für Menschen, die Bildinterpretation, spielerisches Bluffen und Gespräche über unterschiedliche Assoziationen mögen, nicht für Gruppen, die neue Mechanismen, langfristige Planung oder objektiv lösbare Aufgaben erwarten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Wirkung einzelner Illustrationen und die Häufigkeit humorvoller oder erzählerischer Momente sind stark subjektiv und gruppenabhängig.",
+      "Das Profil bewertet das Erlebnis der Mirrors-Karten im unveränderten Dixit-Grundsystem, da die Erweiterung nicht eigenständig spielbar ist."
+    ]
+  }
+}

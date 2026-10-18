@@ -1,0 +1,329 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Piazza",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Piazza ist ein abstraktes Legespiel, in dem ein gemeinsames Muster aus farbigen Plättchen entsteht und passende Konstellationen gewertet werden. Der Reiz liegt darin, mit jedem Zug die eigene Wertung vorzubereiten, ohne den anderen allzu ergiebige Vorlagen zu liefern. Die Partie wirkt ruhig und zugänglich, verlangt aber genaue Beobachtung des gemeinsam veränderten Spielfelds.",
+    "core_hook": "Jedes gelegte Plättchen verändert zugleich die eigenen Wertungsmöglichkeiten und die Vorlagen, die alle anderen nutzen können.",
+    "player_mindset": "Welche Platzierung bringt mir jetzt Punkte, eröffnet spätere Anschlüsse und hilft den anderen möglichst wenig?",
+    "one_paragraph_summary": "Piazza konzentriert sich auf räumliche Musterbildung und opportunistische Wertung auf einer gemeinsam aufgebauten Auslage. Die Interaktion entsteht überwiegend indirekt: Alle greifen auf dieselbe Struktur zu, besetzen wertvolle Positionen und verändern mit ihren Zügen die Möglichkeiten der Konkurrenz. Dadurch verbindet das Spiel überschaubare Einzelzüge mit taktischer Vorausplanung. Zufällige Verfügbarkeit begrenzt die vollständige Planbarkeit, während gute Entscheidungen vor allem aus Mustererkennung, Timing und der Einschätzung gegnerischer Chancen entstehen. Das Thema bleibt gegenüber dem abstrakten Legesystem im Hintergrund."
+  },
+  "core_experience": {
+    "what_you_do": "Man legt Plättchen in eine gemeinsame Auslage, sucht nach punkteträchtigen Farb- und Anordnungsmustern und entscheidet, ob ein Zug sofort werten, eine spätere Kombination vorbereiten oder gegnerische Möglichkeiten begrenzen soll.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Muster erkennen",
+        "explanation": "Der Kern besteht darin, Anschlüsse und Wertungskonstellationen auf einer wachsenden gemeinsamen Struktur schnell zu erkennen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf ein veränderliches Spielfeld reagieren",
+        "explanation": "Fremde Züge und die jeweils verfügbaren Plättchen verändern fortlaufend, welche Platzierungen attraktiv oder überhaupt möglich sind."
+      },
+      {
+        "type": "timing",
+        "label": "Wertungen richtig abpassen",
+        "explanation": "Man wägt unmittelbaren Ertrag gegen vorbereitete Chancen und das Risiko ab, dass andere eine offene Gelegenheit zuerst nutzen."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrfachnutzen aus Platzierungen ziehen",
+        "explanation": "Besonders befriedigend sind Züge, die mehrere räumliche Ziele verbinden oder eine Position zugleich werten und weiterentwickeln."
+      }
+    ],
+    "distinctive_traits": [
+      "Die gemeinsame Auslage macht aus einem grundsätzlich abstrakten Musterpuzzle einen fortlaufenden Wettbewerb um Anschlüsse und Wertungsfenster.",
+      "Einzelne Züge sind leicht zu erfassen, ihre Nebenwirkungen auf spätere Platzierungen können jedoch deutlich weiter reichen.",
+      "Interaktion erfolgt vor allem durch das Verändern und Besetzen räumlicher Möglichkeiten statt durch Angriffe oder Verhandlungen.",
+      "Das Spiel belohnt den Blick auf gegnerische Chancen, ohne eine stark konfrontative Atmosphäre zu erzwingen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle verändern dieselbe räumliche Struktur. Eine Platzierung kann einen begehrten Anschluss besetzen, eine Wertung vorwegnehmen oder der Konkurrenz unbeabsichtigt eine Vorlage schaffen.",
+    "tension": "Spannung entsteht vor allem durch offene Wertungsgelegenheiten und die Frage, ob eine vorbereitete Konstellation bis zum nächsten eigenen Zug bestehen bleibt.",
+    "confrontation": "Behinderung ist möglich und mitunter sinnvoll, bleibt aber überwiegend indirekt. Das Spiel verlangt normalerweise keine persönlichen Angriffe oder aggressiven Verhandlungen.",
+    "planning_vs_reacting": "Mehrzügige Vorhaben sind möglich, doch die gemeinsame Auslage verändert sich ständig. Erfolgreiches Spiel verbindet kurze Planungshorizonte mit hoher Bereitschaft, auf neue Anschlüsse umzuschwenken.",
+    "uncertainty_and_luck": "Die Verfügbarkeit von Plättchen erzeugt taktische Unsicherheit, während gegnerische Entscheidungen vorbereitete Pläne zusätzlich verändern. Zufall gibt Optionen vor, entscheidet aber nicht allein über deren Nutzung.",
+    "communication": "Verbale Abstimmung ist spielmechanisch kaum erforderlich. Gespräche bleiben meist beiläufig oder kommentieren besonders günstige beziehungsweise vereitelte Platzierungen.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man mögliche Anschlüsse prüfen, muss den endgültigen Plan aber oft nach jeder Platzierung neu bewerten. Bei gründlichen Grüblern können die räumlichen Optionen dennoch Wartezeit erzeugen.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über eine knapp besetzte Position hängt von der Gruppe ab.",
+    "emotional_intensity": "Die Partie erzeugt eher konzentrierte Befriedigung, leichten Druck und punktuelle Frustration als große dramatische Ausschläge.",
+    "theme": "Die Piazza liefert einen visuellen Rahmen für das gemeinsame Legen, doch die Entscheidungen werden primär als abstrakte Farb- und Musteroptimierung erlebt.",
+    "player_agency": "Die Qualität der Platzierung, das Timing und die Beobachtung der gemeinsamen Auslage haben spürbaren Einfluss. Zufällige Verfügbarkeit schränkt die Auswahl ein, nimmt den Spielern aber nicht die zentrale Entscheidung.",
+    "mistakes_and_recovery": "Übersehene Anschlüsse können der Konkurrenz sofort helfen oder eigene Chancen dauerhaft verschlechtern. Einzelne Fehler sind relevant, führen aber nicht zwangsläufig zu einem uneinholbaren Rückstand."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler konkurrieren auf einer gemeinsamen Auslage um günstige Positionen und Wertungsgelegenheiten. Man greift nicht direkt in persönliche Bestände ein, beeinflusst aber mit fast jeder Platzierung die Optionen aller Beteiligten. Wer nur das eigene Muster betrachtet, übersieht häufig, welchen Anschluss ein Zug für die Konkurrenz öffnet.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "timing",
+      "optimization",
+      "opportunism",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen drehen sich um die beste Position für ein verfügbares Plättchen, den relativen Wert sofortiger und vorbereitender Züge sowie die Frage, welche offenen Chancen für andere besonders gefährlich sind.",
+    "interesting_dilemmas": "Ein punkteträchtiger Sofortzug kann eine noch stärkere spätere Kombination aufgeben oder einen idealen Anschluss für die Konkurrenz erzeugen. Umgekehrt kostet defensives Blockieren häufig eigenen Ertrag.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein räumliches Detail zu übersehen kann Punkte kosten und zugleich eine gegnerische Wertung ermöglichen. Da die Auslage weiterwächst und neue Chancen entstehen, bleiben viele Fehler jedoch begrenzt korrigierbar.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Unsicherheit entsteht aus der wechselnden Verfügbarkeit von Plättchen und daraus, dass andere Spieler die gemeinsame Struktur vor dem nächsten eigenen Zug verändern. Die aktuelle Lage ist gut lesbar, ihre weitere Entwicklung aber nur begrenzt kontrollierbar.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Gestaltung einer gemeinsamen italienischen Piazza als farbiges räumliches Muster",
+    "integration_level": "decorative",
+    "description": "Das gemeinsame Entstehen eines Platzes passt visuell zum Legen in eine zentrale Auslage. Die Wertungslogik wird jedoch vor allem als abstraktes Muster- und Farbspiel wahrgenommen und vermittelt nur wenig konkrete städtebauliche Rolle.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Anschlüsse neu entstehen oder verschwinden, aktualisiert die eigene bevorzugte Platzierung und prüft, ob ein Mitspieler eine besonders wertvolle Gelegenheit vorbereitet.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "rivalry"
+    ],
+    "description": "Gelungene Mehrfachanschlüsse und das rechtzeitige Erkennen einer Wertung erzeugen ruhige Befriedigung. Spannung und Frustration treten auf, wenn eine vorbereitete Position kurz vor dem eigenen Zug besetzt oder für einen anderen Spieler nutzbar wird."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens aus Tischreaktionen auf knapp vereitelte Pläne oder unerwartet großzügige Vorlagen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt liegt im Wettlauf um räumliche Chancen und im Besetzen wichtiger Positionen. Defensive Züge können andere bremsen, doch Zerstörung, Diebstahl und starkes Take-that fehlen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als Folge kompakter Platzierungsentscheidungen. Das Spielfeld bleibt grundsätzlich lesbar, wächst aber zu einem zunehmend verzweigten Muster, in dem die Bewertung mehrerer ähnlicher Optionen Zeit beanspruchen kann.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Fremde Züge sind relevant und meist schnell nachvollziehbar. Vorausplanung ist möglich, aber nicht vollständig parallel, weil jede Platzierung die beste eigene Option verändern kann; längere Pausen entstehen vor allem bei stark optimierenden Spielern.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundidee ist leichter zu verstehen als konsequent gut zu spielen. Meisterschaft zeigt sich in schneller Mustererkennung, dem Abschätzen von Nebenwirkungen und dem Timing von Wertungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist die Auslage offen und übersichtlich; Platzierungen schaffen Grundlagen, ohne dass viele Anschlüsse gleichzeitig bewertet werden müssen.",
+    "midgame": "Mit der wachsenden Struktur nehmen Überschneidungen und Konkurrenz um attraktive Positionen zu. Taktische Umplanung wird wichtiger.",
+    "endgame": "Gegen Ende gewinnen unmittelbare Punkte und das Verhindern letzter effizienter Züge an Gewicht, während langfristige Vorbereitungen an Wert verlieren.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Wechselnde Plättchenfolgen und die Entscheidungen der Mitspieler erzeugen unterschiedliche räumliche Strukturen. Die taktischen Situationen variieren deutlich, auch wenn die grundlegende Aufgabe der Musteroptimierung von Partie zu Partie ähnlich bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielerlebnis",
+      "why_it_may_bother_some_players": "Wer aus dem Piazza-Thema konkrete städtebauliche Entscheidungen oder eine erzählerische Entwicklung erwartet, findet vor allem ein Farb- und Musterpuzzle.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Optionen",
+      "why_it_may_bother_some_players": "Mit zunehmender Auslage können gründliche Spieler viele ähnliche Platzierungen vergleichen und dadurch den ansonsten flüssigen Ablauf bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von verfügbaren Plättchen",
+      "why_it_may_bother_some_players": "Nicht jede gewünschte Fortsetzung steht rechtzeitig zur Verfügung, sodass vorbereitete Muster durch die Verfügbarkeit ausgebremst werden können.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Fokus auf Musterwertung",
+      "why_it_may_bother_some_players": "Wer starke strategische Rollenwechsel oder eine ausgeprägte Dramaturgie sucht, kann die wiederkehrende Abwägung ähnlicher Platzierungsfragen als gleichförmig empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Muster und effiziente Anschlüsse erkennen",
+      "indirekte Konkurrenz auf einer gemeinsam veränderten Auslage mögen",
+      "kurze taktische Entscheidungen mit gelegentlicher Vorausplanung verbinden möchten",
+      "während fremder Züge aufmerksam beobachten, wie sich ihre Optionen verändern",
+      "abstrakte Spiele mit überschaubarem Zufall und spürbarer eigener Kontrolle schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark erzählerische oder rollenbasierte Umsetzung des Themas erwarten",
+      "möglichst ungestört an einem persönlichen Tableau bauen möchten",
+      "jede zufällige Einschränkung der verfügbaren Optionen ablehnen",
+      "bei Legespielen keine räumlichen Varianten vergleichen möchten",
+      "direkte Angriffe, Verhandlungen oder intensive soziale Dynamik als Hauptreiz suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "spatial",
+      "abstract",
+      "opportunistic",
+      "reactive",
+      "controlled",
+      "puzzle_like",
+      "low_downtime",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying",
+      "shared_board_puzzle",
+      "spatial_optimization",
+      "indirect_positional_competition",
+      "pattern_building_game"
+    ],
+    "primary_experience_family": "Taktisches abstraktes Legespiel",
+    "secondary_experience_families": [
+      "Räumliches Optimierungsspiel",
+      "Indirektes Konkurrenzspiel",
+      "Gemeinsames Musterpuzzle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Piazza ist ein abstraktes Legespiel um eine gemeinsam wachsende Auslage. Spieler platzieren farbige Plättchen, bilden wertvolle Konstellationen und entscheiden zwischen sofortigem Ertrag, vorbereiteten Anschlüssen und defensivem Besetzen wichtiger Positionen. Die Interaktion ist mittelstark und überwiegend indirekt: Fast jeder Zug verändert die Optionen aller, ohne persönliche Bereiche anzugreifen. Das Spiel fühlt sich ruhig, fokussiert und taktisch an. Mehrzügige Planung ist möglich, bleibt aber wegen fremder Platzierungen und wechselnder Plättchenverfügbarkeit unsicher; flexible Mustererkennung ist wichtiger als ein starrer Langzeitplan. Zufall sorgt für Variation, während die Platzierungsentscheidungen ein deutliches Kontrollgefühl erhalten. Besonders passend ist es für Spieler, die räumliche Optimierung, gemeinsame Spielfelder und beobachtungsintensive Konkurrenz mögen, aber weder starke Erzählung noch Verhandlung benötigen.",
+    "preference_match_signals": [
+      "mag räumliche Mustererkennung",
+      "mag taktische Anpassung",
+      "mag indirekte Spielerinteraktion",
+      "mag gemeinsame Spielfelder",
+      "mag abstrakte Optimierung",
+      "mag überschaubaren Zufall",
+      "mag aufmerksames Beobachten fremder Züge"
+    ],
+    "preference_mismatch_signals": [
+      "sucht starke thematische Immersion",
+      "mag keine räumlichen Optimierungspuzzles",
+      "möchte vollständig langfristig planen",
+      "sucht direkte Konfrontation",
+      "sucht Verhandlung oder intensive Kommunikation",
+      "mag keine zufällig eingeschränkte Auswahl"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "spatial",
+      "pattern_building",
+      "shared_board",
+      "indirect_competition",
+      "blocking",
+      "tactical",
+      "optimization",
+      "reactive",
+      "abstract",
+      "high_agency",
+      "low_communication"
+    ],
+    "embedding_text": "Piazza ist ein abstraktes, taktisches Legespiel, bei dem alle an einer gemeinsamen räumlichen Struktur bauen. Die zentrale Aufgabe besteht darin, farbige Plättchen so zu platzieren, dass wertvolle Muster und Anschlüsse entstehen. Jede Entscheidung wägt unmittelbare Punkte, die Vorbereitung späterer Kombinationen und die Nebenwirkungen für andere Spieler gegeneinander ab. Interaktion entsteht nicht durch Angriffe oder Verhandlungen, sondern durch Positionskonkurrenz, Blockieren und das fortlaufende Verändern gemeinsamer Möglichkeiten. Deshalb bleibt die Beobachtung fremder Züge wichtig: Eine attraktive Stelle kann verschwinden, während an anderer Stelle ein neuer Anschluss entsteht. Langfristige Planung ist begrenzt möglich, doch taktische Anpassung und opportunistische Mustererkennung dominieren. Wechselnde Plättchenverfügbarkeit erzeugt Unsicherheit und Variation, ohne die Bedeutung guter Platzierungsentscheidungen zu verdrängen. Das Spielgefühl ist ruhig, analytisch, fokussiert und moderat angespannt. Befriedigung entsteht durch effiziente Mehrfachnutzung und rechtzeitig erkannte Wertungen; Frustration kann auftreten, wenn andere eine vorbereitete Position besetzen. Kommunikation, Humor und erzählerische Entwicklung spielen kaum eine Rolle. Das Piazza-Thema rahmt das gemeinsame Legen, bleibt mechanisch jedoch weitgehend dekorativ. Mögliche Reibungspunkte sind Grübelphasen bei wachsender Auslage, die abstrakte Präsentation und eine gewisse Wiederholung ähnlicher Optimierungsfragen. Das Spiel passt zu Vorlieben für räumliche Puzzles, indirekte Konkurrenz, hohe eigene Kontrolle und taktische Flexibilität."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Die Analyse beruht auf begrenzter verlässlicher Detailkenntnis zu BGG-ID 397228; einzelne Regel- und Wertungsdetails konnten nicht anhand eines offiziellen Regelwerks verifiziert werden.",
+      "Die genaue Zufallsquelle und die konkrete Form der Plättchenverfügbarkeit sind unsicher.",
+      "Die Stärke von Blockierung, Downtime, Comeback-Möglichkeiten und strategischer Tiefe kann je nach tatsächlicher Regelstruktur abweichen.",
+      "Die thematische Einordnung und die Beschreibung der gemeinsamen Auslage sollten bei Verfügbarkeit offizieller Regeln überprüft werden."
+    ]
+  }
+}

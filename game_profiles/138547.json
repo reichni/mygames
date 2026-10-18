@@ -1,0 +1,341 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dixit: Odyssey",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Dixit um neue, surreal illustrierte Bildkarten, zu denen reihum mehrdeutige Hinweise gegeben werden. Die übrigen Personen wählen passende Bilder aus, anschließend versucht die Gruppe, das Bild der hinweisgebenden Person zu erkennen. Der Reiz liegt im Austarieren zwischen Verständlichkeit und Verschleierung sowie darin, Assoziationen und Denkweisen der Mitspielenden zu lesen.",
+    "core_hook": "Ein Hinweis ist nur dann besonders erfolgreich, wenn ihn einige Personen verstehen, aber nicht alle.",
+    "player_mindset": "Welche Assoziation verbindet mein Bild mit dieser Gruppe so eindeutig, dass manche sie erkennen, ohne dass die Lösung für alle offensichtlich wird?",
+    "one_paragraph_summary": "Dixit: Odyssey erweitert das Grundspiel vor allem um neue Bildwelten und damit um frisches Material für Hinweise, Täuschbilder und persönliche Assoziationen; für die Nutzung als reine Erweiterung gelten die Regeln des jeweiligen Dixit-Grundspiels. Das Erlebnis ist kommunikativ, fantasievoll und stark gruppenabhängig: Man formuliert Hinweise, interpretiert Bilder und überlegt, welche Denkwege die anderen wahrscheinlich nehmen. Zufall bestimmt die Kartenhand, doch der entscheidende Spielraum liegt in der Wahl und Dosierung des Hinweises. Die Konkurrenz bleibt meist sanft, kann durch gelungene Täuschungen und wiederkehrende Insiderbezüge aber überraschend psychologisch werden."
+  },
+  "core_experience": {
+    "what_you_do": "Man betrachtet die eigenen Bildkarten, wählt als aktive Person eine davon und nennt dazu einen Hinweis, der ein Wort, Satz, Zitat, Geräusch oder eine andere Assoziation sein kann. Die übrigen Personen legen verdeckt ein eigenes Bild aus, das ebenfalls zum Hinweis passen könnte. Nach dem Mischen werden alle Bilder betrachtet und die nicht aktive Gruppe stimmt darüber ab, welches Bild ursprünglich gemeint war; zugleich versucht jeder, mit dem eigenen Täuschbild Stimmen anzuziehen.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Mehrdeutige Hinweise erfinden",
+        "explanation": "Die offenen Illustrationen erlauben poetische, sachliche, popkulturelle oder persönliche Hinweise. Entscheidend ist nicht bloß Originalität, sondern eine zur Gruppe passende Dosierung."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Assoziationen der Gruppe lesen",
+        "explanation": "Man schätzt ein, welche Bezüge bestimmte Personen erkennen und welche Bilder sie als plausible Täuschung auswählen werden."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Deutung von Bildern",
+        "explanation": "Aufdeckungen und Abstimmungen erzeugen Gespräche darüber, warum ein Hinweis oder Bild überzeugend wirkte und wie unterschiedlich dieselbe Illustration gelesen wurde."
+      },
+      {
+        "type": "information_management",
+        "label": "Hinweise präzise dosieren",
+        "explanation": "Die aktive Person muss genug Information geben, um nicht völlig unverständlich zu bleiben, darf die Lösung aber auch nicht für die gesamte Gruppe offensichtlich machen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die surrealen Bilder enthalten viele mögliche Motive und Stimmungen, sodass dieselbe Karte je nach Hinweis völlig anders gelesen werden kann.",
+      "Der Wert eines Hinweises hängt nicht von objektiver Eindeutigkeit ab, sondern davon, wie selektiv er innerhalb der konkreten Gruppe verstanden wird.",
+      "Auch ohne aktive Hinweisrolle bleibt man kreativ beteiligt, weil das eigene Bild als möglichst glaubwürdige falsche Antwort dienen soll.",
+      "Die Erweiterung verändert das Grundsystem kaum; ihr wesentlicher Beitrag ist ein neuer Assoziationsraum, der vertraute Partien wieder weniger vorhersehbar macht.",
+      "Sprachliche Gewandtheit kann helfen, doch auch Geräusche, Titel, Erinnerungen und knappe Begriffe funktionieren, sofern die Gruppe sie einordnen kann."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 3,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung richtet sich auf die Wahrnehmung anderer: Hinweise sollen selektiv verstanden werden, Täuschbilder sollen fremde Stimmen gewinnen und Abstimmungen verlangen psychologisches Einschätzen. Es gibt jedoch kaum direkte Eingriffe in fremde Spielbereiche.",
+    "tension": "Spannung entsteht vor allem beim Aufdecken und Abstimmen: War der Hinweis zu offensichtlich, zu privat oder genau richtig, und zieht das eigene Täuschbild Stimmen an? Der Druck bleibt meist leicht und sozial statt konfrontativ.",
+    "confrontation": "Die Personen konkurrieren um Punkte und führen einander mit Bildern in die Irre, greifen sich aber nicht direkt an. Schadenfreude ist möglich, ohne dass das Spiel gewöhnlich aggressiv wirkt.",
+    "planning_vs_reacting": "Langfristige Planung spielt nur eine kleine Rolle. Wichtiger sind die aktuelle Kartenhand, der eben genannte Hinweis, die Zusammensetzung der Gruppe und die spontane Einschätzung, welches Bild jetzt überzeugend wirkt.",
+    "uncertainty_and_luck": "Die gezogenen Bildkarten begrenzen die verfügbaren Möglichkeiten, doch die größere Unsicherheit entsteht aus subjektiven Deutungen und den Entscheidungen der anderen. Gute Gruppenkenntnis erhöht die Kontrolle, beseitigt Überraschungen aber nicht.",
+    "communication": "Hinweise und die anschließenden Reaktionen bilden den Kern des Erlebnisses. Während der geheimen Auswahl und Abstimmung sollte zusätzliche Einflussnahme begrenzt bleiben, doch nach der Auflösung entstehen oft lebhafte Erklärungen und Kommentare.",
+    "downtime_and_parallel_play": "Nach einem Hinweis suchen alle gleichzeitig nach einem passenden Täuschbild und stimmen weitgehend gleichzeitig ab. Nur das Erfinden eines Hinweises kann gelegentlich dauern; ansonsten bleiben alle durch Interpretation und Beobachtung beteiligt.",
+    "humor": "Komik entsteht aus unerwarteten Bild-Hinweis-Kombinationen, überzeugenden Fehlinterpretationen und persönlichen Assoziationen. Wie häufig gelacht wird, hängt stark vom Stil und der Vertrautheit der Gruppe ab.",
+    "emotional_intensity": "Überraschung, Freude über einen verstandenen Bezug und leichte Schadenfreude bei erfolgreichen Täuschbildern sind häufig. Die Konsequenzen einzelner Fehler sind gering, weshalb Frust meist begrenzt bleibt.",
+    "theme": "Es gibt kein fortlaufendes Thema oder eine simulierte Rolle. Die Illustrationen schaffen eine märchenhafte, surreale Atmosphäre und regen kleine gedankliche Geschichten an, sind aber primär das Material des Assoziationssystems.",
+    "player_agency": "Die Kartenhand ist zufällig, doch Hinweiswahl, Formulierung, Täuschbild und Abstimmung bieten bedeutende Entscheidungen. Erfolg hängt allerdings auch davon ab, ob die Gruppe persönliche oder ungewöhnliche Gedankengänge nachvollzieht.",
+    "mistakes_and_recovery": "Ein zu leichter oder zu schwerer Hinweis kostet gewöhnlich nur in der aktuellen Runde. Da jede Runde eine neue Situation schafft und Wertungsabstände nicht völlig stabil sind, bleibt Aufholen realistisch."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist psychologisch und interpretativ. Die hinweisgebende Person möchte nur einen Teil der Gruppe zur richtigen Karte führen, während alle anderen mit eigenen Bildern falsche Fährten legen. Dadurch beeinflussen Gruppenwissen, Insiderbezüge und die Fähigkeit, fremde Assoziationen vorherzusehen, nahezu jede Entscheidung.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "hand_management",
+      "tactical_adaptation",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind kompakt, aber offen: Welche Karte bietet einen Hinweis mit passender Mehrdeutigkeit, wie formuliert man ihn für genau diese Gruppe, welches eigene Bild imitiert den Hinweis am glaubwürdigsten und welche ausgelegte Karte entspricht wahrscheinlich der Denkweise der aktiven Person?",
+    "interesting_dilemmas": "Ein allgemeiner Hinweis ist leicht zugänglich, kann aber von allen gelöst werden; ein privater oder abstrakter Bezug kann einzelne Personen erreichen, riskiert jedoch völliges Unverständnis. Als ratende Person muss man zudem zwischen der naheliegendsten Illustration und dem vermuteten persönlichen Gedankengang des Hinweisgebers unterscheiden.",
+    "mistake_impact": "low",
+    "mistake_description": "Unpassende Hinweise oder schlechte Täuschbilder wirken meist nur auf eine Runde. Wiederholt zu offensichtliche oder zu obskure Hinweise können sich summieren, sperren aber keine langfristigen Optionen.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "asymmetric_information"
+    ],
+    "description": "Man kennt die fremden Hände, eingereichten Karten und Stimmen nicht. Selbst nach dem Aufdecken bleibt ungewiss, welche Illustration absichtlich gewählt wurde und welche persönlichen Assoziationen die anderen mit dem Hinweis verbinden.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Surreale, märchenhafte und symbolische Bildwelten ohne durchgehende Handlung",
+    "integration_level": "supported",
+    "description": "Die Illustrationen sind nicht bloß Dekoration, weil ihre Details und Stimmungen unmittelbar die Hinweise, Täuschungen und Interpretationen erzeugen. Dennoch verkörpert man keine feste Rolle und simuliert keine zusammenhängende Welt; das Bildmaterial trägt Atmosphäre und Assoziationsspiel statt eines narrativen Themas.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "playful",
+      "conversational",
+      "creative_expression",
+      "focused"
+    ],
+    "what_happens_between_turns": "Alle betrachten den Hinweis, prüfen gleichzeitig ihre Karten auf passende Motive, beobachten später die Auslage und versuchen, die Absicht der aktiven Person zu rekonstruieren. Nach der Wertung werden Fehlinterpretationen und überraschende Bezüge häufig kurz erklärt oder kommentiert.",
+    "communication_style": [
+      "table_talk",
+      "creative_expression",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "surprise",
+      "cleverness",
+      "delight"
+    ],
+    "secondary": [
+      "laughter",
+      "satisfaction",
+      "anticipation",
+      "schadenfreude",
+      "frustration"
+    ],
+    "description": "Das Spiel erzeugt Neugier auf fremde Deutungen und Vorfreude auf die Auflösung. Besonders befriedigend sind Hinweise, die genau die gewünschte Teilgruppe erreichen, sowie Täuschbilder, die glaubwürdig genug sind, Stimmen zu erhalten. Unverständliche Insiderhinweise oder wiederholtes Vorbeiraten können leicht frustrieren."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads",
+      "absurd_situations"
+    ],
+    "description": "Humor entsteht weniger aus festen Witzen als aus schrägen Assoziationen, überraschend passenden Täuschbildern und der Erkenntnis, wie anders andere Personen denselben Hinweis verstanden haben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "bluffing"
+    ],
+    "description": "Die Konkurrenz besteht hauptsächlich darin, andere mit einem plausiblen Bild von der richtigen Lösung abzulenken. Es gibt keine Zerstörung, keinen Ressourcenentzug und gewöhnlich keinen Anlass, gezielt eine führende Person anzugreifen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden folgen einem klaren Rhythmus aus Hinweis, gleichzeitiger Bildwahl, Aufdecken, Abstimmen und kurzer Auswertung. Der Ablauf ist meist flüssig, weil viele Entscheidungen parallel stattfinden und jede Auflösung einen kleinen sozialen Höhepunkt bildet.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit entsteht hauptsächlich, wenn die aktive Person lange nach einem Hinweis sucht oder jemand zwischen mehreren Täuschbildern schwankt. Ansonsten denken und handeln alle gleichzeitig; auch die Auslage anderer bleibt unmittelbar relevant.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Der Ablauf ist schnell verstanden, doch das Gespür für die richtige Hinweisbreite und für gruppenspezifische Assoziationen entwickelt sich erst durch gemeinsame Partien. Vertrautheit kann die Qualität steigern, aber auch zu Insiderwissen und wiederkehrenden Denkmustern führen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Runden dienen oft dazu, Bildsprache und Hinweisstil der Gruppe einzuschätzen. Frühe Hinweise können vorsichtiger oder experimenteller ausfallen.",
+    "midgame": "Mit wachsendem Verständnis für die Gruppe werden Hinweise gezielter, Täuschbilder raffinierter und frühere Assoziationen zu zusätzlichem Kontext. Punktestände können die Risikobereitschaft leicht beeinflussen.",
+    "endgame": "Gegen Ende steigt die Aufmerksamkeit für den Punktestand, doch die einzelnen Runden bleiben strukturell ähnlich. Ein besonders gut dosierter Hinweis oder ein erfolgreiches Täuschbild kann noch Bewegung erzeugen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Die zusätzlichen Illustrationen schaffen zahlreiche neue Hinweis- und Täuschmöglichkeiten, und dieselbe Karte kann mit anderen Gruppen oder in anderem Kontext völlig neue Bedeutungen annehmen. Das Regelsystem selbst bleibt weitgehend konstant; langfristige Frische entsteht vor allem aus wechselnden Kartenkombinationen, Personen und kulturellen Bezugspunkten."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamen Bezugspunkten",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche kulturelle Kenntnisse oder eine geringe Vertrautheit können dazu führen, dass Hinweise regelmäßig an Teilen der Gruppe vorbeigehen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Subjektive statt eindeutig ableitbare Lösungen",
+      "why_it_may_bother_some_players": "Wer klare Logik und objektiv überprüfbare Hinweise erwartet, kann die persönlichen Gedankensprünge als willkürlich empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Vorteile durch Vertrautheit und Insiderwissen",
+      "why_it_may_bother_some_players": "Eng vertraute Personen können Hinweise gezielt füreinander formulieren, während neue Gruppenmitglieder bestimmte Bezüge kaum erkennen können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rundenablauf",
+      "why_it_may_bother_some_players": "Die Bilder und Assoziationen wechseln stark, doch die mechanische Folge aus Hinweis, Auswahl und Abstimmung bleibt nahezu unverändert.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erweiterungscharakter",
+      "why_it_may_bother_some_players": "Als Erweiterung liefert diese Ausgabe primär zusätzliche Bildkarten; wer neue strategische Systeme oder deutlich veränderte Regeln erwartet, erhält nur begrenzte mechanische Neuerungen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrdeutige Bilder interpretieren und eigene Assoziationen formulieren",
+      "Freude daran haben, die Denkweise konkreter Mitspielender einzuschätzen",
+      "soziale Konkurrenz ohne direkte Angriffe bevorzugen",
+      "kreative Hinweise, Wortspiele, Zitate oder persönliche Bezüge einsetzen möchten",
+      "gleichzeitige Entscheidungen und geringe Wartezeiten schätzen",
+      "ein vertrautes Dixit-System vor allem durch neue Bildwelten erweitern möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "objektiv ableitbare Lösungen und eindeutige Hinweise erwarten",
+      "sich bei kreativer Selbstdarstellung oder persönlichen Assoziationen unwohl fühlen",
+      "starke strategische Entwicklung über viele Runden suchen",
+      "gruppenabhängige Vorteile durch Insiderwissen als unfair empfinden",
+      "von einer Erweiterung vor allem neue Mechanismen statt zusätzlicher Karten erwarten",
+      "mit surrealen, offen interpretierbaren Illustrationen wenig anfangen können"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "playful",
+      "creative",
+      "reactive",
+      "highly_variable",
+      "psychological_reading"
+    ],
+    "similar_experience_tags": [
+      "creative_association_game",
+      "social_image_interpretation",
+      "light_psychological_bluffing",
+      "conversational_party_game",
+      "group_dependent_clue_game"
+    ],
+    "primary_experience_family": "Kreatives Assoziations- und Interpretationsspiel",
+    "secondary_experience_families": [
+      "Soziales Bluffspiel",
+      "Kommunikatives Partyspiel",
+      "Psychologisches Hinweis- und Ratespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dixit: Odyssey erweitert Dixit um surreal illustrierte Karten und damit um neue Assoziationsräume, ohne das Grundsystem wesentlich zu verändern. Eine Person gibt zu einem eigenen Bild einen mehrdeutigen Hinweis; die anderen legen passende Täuschbilder aus und stimmen anschließend über das vermutete Original ab. Der Kernreiz besteht darin, einen Hinweis so zu dosieren, dass ihn einige, aber nicht alle verstehen, sowie die Denkweise der Gruppe zu lesen. Das Spiel ist stark interaktiv, kommunikativ und gruppenabhängig, aber kaum konfrontativ. Karten ziehen erzeugt etwas Zufall, wichtiger sind verdeckte Entscheidungen und subjektive Deutungen. Die meisten Aktionen laufen parallel, weshalb wenig Wartezeit entsteht. Es passt besonders zu Menschen, die kreative Hinweise, offene Bildinterpretation und sanfte psychologische Täuschung mögen.",
+    "preference_match_signals": [
+      "mag kreative Assoziationen",
+      "mag soziale Bildinterpretation",
+      "mag psychologisches Einschätzen",
+      "mag sanftes Bluffen",
+      "mag hohe Interaktion ohne direkte Angriffe",
+      "mag paralleles Spielen",
+      "mag gruppenabhängige Erlebnisse"
+    ],
+    "preference_mismatch_signals": [
+      "möchte objektiv ableitbare Lösungen",
+      "mag keine subjektiven Hinweise",
+      "sucht langfristige strategische Planung",
+      "mag keine Vorteile durch Insiderwissen",
+      "erwartet von Erweiterungen neue Mechanismen",
+      "mag keine kreative Selbstdarstellung"
+    ],
+    "comparison_keywords": [
+      "creative_association",
+      "image_interpretation",
+      "social",
+      "group_dependent",
+      "psychological_reading",
+      "bluffing",
+      "simultaneous",
+      "low_downtime",
+      "subjective_clues",
+      "surreal_art",
+      "light_competition",
+      "expansion_content"
+    ],
+    "embedding_text": "Dixit: Odyssey ist als Erweiterung vor allem ein neuer Satz surrealer, detailreicher Bildkarten für das Dixit-System. Eine aktive Person wählt ein Bild und formuliert einen Hinweis, der weder für alle offensichtlich noch für alle unverständlich sein sollte. Die übrigen Personen suchen gleichzeitig ein eigenes Bild aus, das zum Hinweis passt und als glaubwürdige falsche Lösung Stimmen gewinnen kann. Danach werden die Bilder gemischt, gemeinsam betrachtet und geheim bewertet. Zentrale Entscheidungen betreffen die Mehrdeutigkeit des Hinweises, die Auswahl eines überzeugenden Täuschbildes und das Lesen der persönlichen Assoziationen des Hinweisgebers. Die Interaktion ist hoch, aber sanft: Es gibt psychologische Täuschung und indirekte Konkurrenz, jedoch keine Angriffe oder Zerstörung. Unsicherheit entsteht aus verdeckten Karten, simultanen Entscheidungen und subjektiven Deutungen; der Kartenzufall beeinflusst die Möglichkeiten, dominiert das Ergebnis aber nicht. Das Spielgefühl ist kreativ, sozial, neugierig und häufig humorvoll. Auflösungen erzeugen Überraschung, Freude über geteilte Gedankengänge und gelegentliche Schadenfreude über erfolgreiche Fehlleitungen. Die Bildwelt trägt eine märchenhaft-surrealistische Atmosphäre, bildet jedoch keine zusammenhängende Rolle oder Handlung. Fast alle wählen und denken parallel, sodass wenig Downtime entsteht. Das Erlebnis hängt stark von kulturellen Bezugspunkten, Vertrautheit und Kommunikationsstil der Gruppe ab. Insiderwissen kann einzelne Personen bevorzugen, während logisch orientierte Spieler die subjektiven Lösungen als willkürlich empfinden können. Geeignet ist die Erweiterung für Gruppen, die offene Bildinterpretation, kreative Hinweise und leichtes Bluffen mögen und vor allem mehr Karten statt neuer Mechanismen suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Bezeichnung und Einordnung von Dixit: Odyssey variiert je nach Datenbank und Ausgabe zwischen eigenständig spielbarer Dixit-Version und Erweiterung; dieses Profil folgt dem angegebenen BGG-Kontext als Expansion und bewertet primär die zusätzlichen Karten im bestehenden Dixit-System.",
+      "Einzelne Wertungs- und Ablaufdetails können davon abhängen, mit welcher Dixit-Grundausgabe die Karten kombiniert werden."
+    ]
+  }
+}

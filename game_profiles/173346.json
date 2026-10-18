@@ -1,0 +1,360 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "7 Wonders Duel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zwei rivalisierende Zivilisationen wählen abwechselnd Karten aus einer teilweise verdeckten Auslage, bauen Ressourcen, Wissenschaft, Militär und Weltwunder auf und öffnen dabei ständig neue Optionen für die Gegenseite. Der Reiz liegt weniger im isolierten Aufbau als im Timing: Fast jede genommene Karte verändert, worauf der Gegner anschließend zugreifen kann. Die Partie fühlt sich konzentriert, taktisch und zunehmend angespannt an.",
+    "core_hook": "Jede Kartenwahl entwickelt die eigene Zivilisation und legt zugleich fest, welche Möglichkeiten man dem Gegner als Nächstes freigibt.",
+    "player_mindset": "Welche Karte brauche ich selbst, welche darf mein Gegner keinesfalls bekommen, und wie kann ich die Auslage so öffnen, dass der nächste Zugriff zu meinen Gunsten ausfällt?",
+    "one_paragraph_summary": "7 Wonders Duel verbindet Ressourcenaufbau und Kartensynergien mit einem stark interaktiven Auswahlpuzzle. Man baut eine wirtschaftliche Grundlage, sammelt Siegpunkte und verfolgt wissenschaftliche oder militärische Fortschritte, die eine Partie auch vorzeitig entscheiden können. Weil Karten überlappend ausliegen und erst nach dem Entfernen ihrer Abdeckungen verfügbar werden, ist jede Wahl zugleich Aufbau, Blockade und Vorausberechnung. Zufällige Kartenauswahl und verdeckte Karten verhindern vollständige Planbarkeit, doch geschicktes Timing, Ressourcenmanagement und das Lesen gegnerischer Prioritäten geben den Entscheidungen erhebliches Gewicht."
+  },
+  "core_experience": {
+    "what_you_do": "Man nimmt reihum eine zugängliche Karte aus einer strukturierten Auslage und baut sie, verkauft sie oder nutzt sie für den Bau eines Weltwunders. Dabei entwickelt man Produktion, Handel, Siegpunkte, Wissenschaft und Militär, beobachtet die gegnerische Wirtschaft und versucht, wichtige Karten zu sichern oder vorzuenthalten. Zusätzlich plant man Kettenbauten, kontrolliert Kosten und nutzt Weltwunder, um das Zugriffstempo auf die Auslage zu verändern.",
+    "central_appeal": [
+      {
+        "type": "timing",
+        "label": "Kontrolle des Kartenzugriffs",
+        "explanation": "Entscheidend ist nicht nur, welche Karte man nimmt, sondern welche Karten dadurch aufgedeckt oder zugänglich werden und wer anschließend zugreifen darf."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Ständiges Reagieren auf die Auslage",
+        "explanation": "Verdeckte Karten, gegnerische Entscheidungen und wechselnde Kosten zwingen dazu, Pläne regelmäßig anzupassen."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappe und gegnerabhängige Wirtschaft",
+        "explanation": "Die eigene Produktion bestimmt Bauoptionen, während fehlende Ressourcen über einen Markt bezogen werden, dessen Preise durch die gegnerische Produktion steigen."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Mehrere miteinander verflochtene Siegpfade",
+        "explanation": "Punkteaufbau, Wissenschaft und Militär müssen gleichzeitig bewertet werden, weil vernachlässigte Bereiche dem Gegner einen sofortigen Sieg ermöglichen können."
+      },
+      {
+        "type": "interaction",
+        "label": "Aufbau als Positionskampf",
+        "explanation": "Kartenentzug, Marktpreise, militärischer Druck und die gemeinsame Auslage sorgen dafür, dass nahezu jede Entscheidung vom gegnerischen Zustand abhängt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die überlappende Kartenauslage macht das Freilegen neuer Karten zu einem taktischen Zugriffs- und Tempopuzzle.",
+      "Militär und Wissenschaft sind nicht nur Wertungsbereiche, sondern glaubwürdige Sofortsiegdrohungen, die den Gegner zu Gegenmaßnahmen zwingen.",
+      "Die Kosten fehlender Ressourcen hängen von der gegnerischen Produktion ab, sodass wirtschaftlicher Aufbau zugleich indirekten Druck erzeugt.",
+      "Weltwunder können zusätzliche Züge gewähren und dadurch die scheinbar feste Zugfolge sowie den Zugriff auf Schlüsselkarten gezielt verändern.",
+      "Der eigene Aufbau bleibt kompakt, ist aber durch Kartenentzug und offene Informationen eng mit den Plänen des Gegners verzahnt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Auslage, das Vorenthalten wichtiger Karten, militärischer Druck und gegnerabhängige Rohstoffpreise verbinden fast jede Entscheidung mit dem Zustand des Gegners. Direkte Zerstörung ist selten, doch der Positionskampf ist konstant.",
+    "tension": "Spannung entsteht aus knappen Zugriffen, drohenden Sofortsiegen und der Frage, welche verdeckte Karte durch eine Wahl aufgedeckt wird. Besonders Wissenschaftssymbole und ein weit vorgedrungener Militärmarker können jeden Zug dringlich machen.",
+    "confrontation": "Der Konflikt ist klar und persönlich, äußert sich aber überwiegend durch Kartenentzug, wirtschaftlichen Druck und das Erzwingen defensiver Züge statt durch häufige direkte Angriffe.",
+    "planning_vs_reacting": "Eine wirtschaftliche Grundlage, Kettenbauten und Wunder verlangen Vorausplanung. Die wechselnde Auslage und gegnerische Drohungen machen starre Strategien jedoch riskant, sodass langfristige Ziele laufend taktisch angepasst werden müssen.",
+    "uncertainty_and_luck": "Die Kartensätze einer Partie sind nicht vollständig identisch, und manche Karten liegen zunächst verdeckt. Das beeinflusst Chancen und Zugriffsketten, entscheidet die Partie aber meist nicht allein; Timing und Risikobewertung bleiben zentral.",
+    "communication": "Verbale Kommunikation ist spielmechanisch kaum relevant. Die Auseinandersetzung findet vor allem über sichtbare Karten, Drohungen und Entscheidungen statt.",
+    "downtime_and_parallel_play": "Die Züge sind meist kurz, und gegnerische Entscheidungen müssen aufmerksam verfolgt werden, weil sie die Auslage unmittelbar verändern. Sinnvolles paralleles Planen ist begrenzt, aber die Wartezeit bleibt gering.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über eine blockierte Karte ist gruppenabhängig und kein tragender Teil des Erlebnisses.",
+    "emotional_intensity": "Knapp verpasste Karten, überraschend freigelegte Optionen und unmittelbare Siegbedrohungen erzeugen spürbaren Druck, Triumph und Frustration, ohne dass das Spiel sozial laut sein muss.",
+    "theme": "Ressourcenproduktion, Handel, Wissenschaft, Militär und Weltwunder bilden den Aufbau rivalisierender Zivilisationen nachvollziehbar ab. Viele Entscheidungen bleiben dennoch deutlich als abstraktes Karten- und Zugriffspuzzle erkennbar.",
+    "player_agency": "Die meisten Züge bieten relevante Abwägungen zwischen eigenem Nutzen, Blockade und zukünftiger Kartenfolge. Zufällige Auslageelemente begrenzen perfekte Kontrolle, lassen aber viel Raum für bewusstes Timing.",
+    "mistakes_and_recovery": "Eine falsch freigelegte Schlüsselkarte oder eine ignorierte Sofortsiegdrohung kann unmittelbar entscheidend sein. Wirtschaftliche Fehlentwicklungen wirken länger nach; Aufholchancen bestehen, sind gegen einen sauber ausgebauten Vorteil aber begrenzt."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "drafting_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Beide Seiten greifen auf dieselbe Kartenstruktur zu und verändern sie mit jedem Zug. Man nimmt Karten nicht nur wegen ihres eigenen Werts, sondern auch, um Symbole, Ressourcen oder Kettenbauten zu verwehren. Militär und Wissenschaft erzeugen konkrete Drohungen, während die gegnerische Rohstoffproduktion die eigenen Marktpreise beeinflusst. Dadurch ist der Aufbau stark interaktiv, obwohl nur wenige Effekte den gegnerischen Spielbereich direkt beschädigen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug verlangt eine Bewertung des unmittelbaren Kartenwerts, der eigenen Wirtschaft, gegnerischer Bedürfnisse und der dadurch geöffneten Karten. Weltwunder erweitern den Entscheidungsraum, weil sie Karten als Baukosten aufnehmen und teilweise zusätzliche Züge oder starke Einmaleffekte liefern. Die drei Siegpfade machen es notwendig, zwischen Ausbau, Wertung, Angriff und Verteidigung zu priorisieren.",
+    "interesting_dilemmas": "Häufig steht man vor der Wahl, eine starke Karte für sich zu nehmen, eine gegnerische Schlüsselkarte zu blockieren oder eine weniger attraktive Karte zu wählen, um die Zugriffskette günstig zu verändern. Ebenso kann ein Weltwunder sofort Tempo erzeugen, doch die dafür geopferte Karte und der Zeitpunkt entscheiden darüber, ob der Effekt wirklich trägt.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler beim Freilegen von Karten oder beim Einschätzen einer Wissenschafts- beziehungsweise Militärdrohung können kaum rückgängig gemacht werden. Auch eine unausgewogene Rohstoffbasis kann über mehrere Zeitalter hohe Kosten verursachen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Ein Teil der Karten ist zunächst verdeckt, und nicht alle Karten eines Zeitalters kommen in jeder Partie zum Einsatz. Man kann die sichtbare Auslage berechnen, muss bei verdeckten Karten aber Wahrscheinlichkeiten und Risiken akzeptieren. Die Entscheidungen des Gegners sind die wichtigere dynamische Unsicherheitsquelle.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Rivalität zweier antiker Zivilisationen über Wirtschaft, Bauwerke, Wissenschaft, Militär und Weltwunder",
+    "integration_level": "supported",
+    "description": "Die verschiedenen Kartenarten und Siegbedingungen vermitteln unterschiedliche Aspekte zivilisatorischer Entwicklung, und wirtschaftliche Abhängigkeiten sind mechanisch nachvollziehbar. Der militärische Wettstreit und wissenschaftliche Durchbruch erzeugen thematisch passende Bedrohungen. Das zentrale Freilegungs- und Auswahlpuzzle bleibt jedoch eine abstrakte Konstruktion und erzählt nur begrenzt konkrete historische Geschichten.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karte der Gegner nimmt, welche neuen Karten dadurch zugänglich werden und ob sich Wissenschafts-, Militär- oder Ressourcenprioritäten verändern. Da der nächste eigene Zug direkt von dieser Wahl abhängt, bleibt man fast durchgehend aufmerksam.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "triumph",
+      "frustration",
+      "surprise",
+      "regret",
+      "relief"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Rivalität: Man freut sich über eine geschickt vorbereitete Zugriffskette oder einen erzwungenen Defensivzug und ärgert sich über eine versehentlich freigelegte Schlüsselkarte. Verdeckte Karten sorgen für Überraschung, während Sofortsiegdrohungen Druck und Erleichterung verstärken."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens beiläufig, etwa wenn eine dringend benötigte Karte knapp entzogen oder eine unerwartet ungünstige Karte aufgedeckt wird. Das Grundgefühl bleibt ernst und analytisch.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt besteht vor allem darin, Karten und Symbole vorzuenthalten, den Gegner durch Militär zu bedrohen und seine Rohstoffproduktion gegen ihn zu verwenden. Einzelne Effekte können Ressourcen oder Geld beeinträchtigen, doch klassisches Take-that ist nicht der Kern. Der Druck ist dauerhaft, weil beide Seiten dieselben knappen Optionen bewerten.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen alternierenden Zügen, deren Bedeutung aus der gemeinsamen Auslage entsteht. Frühe Entscheidungen bauen die Wirtschaft auf, später verdichten sich Drohungen und Wertungsfragen. Das Tempo ist grundsätzlich flüssig, kann aber stocken, wenn mehrere Zugriffsketten, Wunderoptionen und gegnerische Antworten durchgerechnet werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist gering, und der gegnerische Zug verändert unmittelbar die eigene Auswahl. Längere Denkpausen können auftreten, bleiben aber wegen des engen Duellcharakters meist involvierend.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist überschaubar, doch gutes Spiel verlangt Erfahrung mit Kartenverteilung, Kettenbauten, Wunder-Timing, Zugriffskontrolle und der Bewertung von Sofortsiegdrohungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn stehen Rohstoffproduktion, günstige Ketten und die Vorbereitung von Weltwundern im Vordergrund. Bereits hier kann die Kartenfolge spätere wirtschaftliche Möglichkeiten stark prägen.",
+    "midgame": "Im zweiten Zeitalter werden Spezialisierungen deutlicher, Kosten steigen und Wissenschaft sowie Militär entwickeln sich häufiger zu ernsthaften Drohungen. Weltwunder können die Zugfolge entscheidend verschieben.",
+    "endgame": "Das letzte Zeitalter verdichtet Punktewertung und Sofortsieggefahr. Manche Züge dienen nur noch dazu, eine Niederlage zu verhindern, während andere eine vorbereitete Strategie abschließen oder durch eine letzte Zugriffskette entscheiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Wechselnde Kartenauslagen, nicht verwendete Karten, unterschiedliche Weltwunder und die Entscheidungen des Gegners erzeugen neue Zugriffsketten. Wirtschaft, Punkte, Wissenschaft und Militär erlauben verschiedene Schwerpunkte, wobei erfolgreiche Partien meist opportunistisches Wechseln statt starrer Spezialisierung verlangen. Mit demselben Gegenüber können sich wiederkehrende Lesarten und Gegenstrategien entwickeln."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler beim Öffnen der Kartenauslage",
+      "why_it_may_bother_some_players": "Eine einzige unbedachte Wahl kann dem Gegner eine Schlüsselkarte oder sogar den entscheidenden Sofortsiegzug zugänglich machen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Verdeckte Karten in der Auslage",
+      "why_it_may_bother_some_players": "Eine neu aufgedeckte Karte kann genau dem Spieler helfen, der als Nächstes zugreifen darf, obwohl ihr Inhalt zuvor nicht berechenbar war.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Berechnung mehrerer Zugriffsketten",
+      "why_it_may_bother_some_players": "Wer jede mögliche Kartenfolge, Wunderaktivierung und gegnerische Antwort prüfen möchte, kann das ansonsten schnelle Wechselspiel deutlich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulative wirtschaftliche Vorteile",
+      "why_it_may_bother_some_players": "Eine bessere Rohstoffbasis und kostenlose Kettenbauten können sich über mehrere Zeitalter verstärken, während der zurückliegende Spieler zusätzlich auf akute Drohungen reagieren muss.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Permanentes Blockieren und Verwehren",
+      "why_it_may_bother_some_players": "Der optimale Zug besteht häufig darin, dem Gegenüber etwas Wichtiges wegzunehmen oder es zu einem defensiven Zug zu zwingen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne jeden gegnerischen Zug beobachten und daraus den eigenen Plan ableiten",
+      "Aufbau mit ständigem Kartenentzug und Positionsdruck verbinden möchten",
+      "taktische Zugriffspuzzles und vorausschauendes Timing mögen",
+      "mehrere Siegpfade gleichzeitig überwachen und glaubwürdige Drohungen aufbauen möchten",
+      "mit moderater Unsicherheit leben können, solange Entscheidungen den Ausschlag geben",
+      "kurze, konzentrierte Züge mit hoher Entscheidungsdichte bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine eigene Engine aufbauen möchten",
+      "das gezielte Vorenthalten wichtiger Karten als frustrierend empfinden",
+      "verdeckte Informationen in einem ansonsten berechenbaren Strategiespiel ablehnen",
+      "Fehler leicht korrigieren und regelmäßig aus deutlichem Rückstand zurückkommen möchten",
+      "vor allem erzählerische Immersion oder kommunikative Gruppendynamik suchen",
+      "bei jeder Entscheidung zu vollständiger Vorausberechnung neigen und dadurch unter Zeitdruck geraten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "confrontational",
+      "controlled",
+      "high_agency",
+      "reactive",
+      "race_like",
+      "low_downtime",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "high_interaction_euro",
+      "tactical_card_duel",
+      "shared_display_drafting",
+      "multi_path_race",
+      "resource_denial_duel"
+    ],
+    "primary_experience_family": "Taktisches Karten- und Zugriffspuzzle im direkten Duell",
+    "secondary_experience_families": [
+      "Interaktiver Zivilisationsaufbau",
+      "Ressourcenmanagement mit mehreren Siegpfaden",
+      "Tempo- und Blockadespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "7 Wonders Duel ist ein konzentriertes Aufbauduell, in dem beide Seiten Karten aus einer teilweise verdeckten, überlappenden Auslage wählen. Jede Karte stärkt die eigene Wirtschaft, Wertung, Wissenschaft oder Militärposition, kann aber zugleich neue Optionen für den Gegner freilegen. Der Kernreiz liegt im Timing, im Vorenthalten wichtiger Karten und in der Kontrolle der Zugriffskette. Militärische und wissenschaftliche Sofortsiege erzeugen dauerhaften Druck neben der normalen Punktewertung. Planung ist wichtig, besonders bei Ressourcen, Kettenbauten und Weltwundern, muss aber wegen verdeckter Karten und gegnerischer Züge laufend angepasst werden. Die Interaktion ist hoch, die Kommunikation gering und die Wartezeit kurz. Das Spiel passt zu Spielern, die taktische Duelle, knappe Ressourcen und folgenreiche Entscheidungen mögen.",
+    "preference_match_signals": [
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag vorausschauendes Timing",
+      "mag Ressourcenmanagement",
+      "mag mehrere Siegpfade",
+      "mag kurze Züge mit hoher Entscheidungsdichte",
+      "mag Kartenentzug und Blockieren"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine konfrontative Kartenverweigerung",
+      "möchte ungestört eine eigene Engine aufbauen",
+      "mag keine verdeckten Zufallselemente",
+      "möchte hohe Aufholchancen",
+      "mag keine folgenreichen frühen Fehler",
+      "sucht starke Kommunikation oder Verhandlung",
+      "sucht ausgeprägtes narratives Erleben"
+    ],
+    "comparison_keywords": [
+      "card_duel",
+      "high_interaction",
+      "shared_display",
+      "blocking",
+      "resource_management",
+      "tactical",
+      "strategic",
+      "tempo_control",
+      "multiple_victory_paths",
+      "instant_win_threats",
+      "low_downtime",
+      "moderate_uncertainty"
+    ],
+    "embedding_text": "7 Wonders Duel ist ein taktisch-strategisches Kartenduell über den Aufbau rivalisierender antiker Zivilisationen. Beide Seiten wählen abwechselnd Karten aus einer überlappenden, teilweise verdeckten Auslage. Karten liefern Ressourcen, Handel, Siegpunkte, Wissenschaft, Militär oder Zugang zu Kettenbauten; alternativ werden sie verkauft oder für Weltwunder verwendet. Die zentrale Entscheidung betrifft nicht nur den unmittelbaren Nutzen einer Karte, sondern auch die dadurch freigelegten Optionen und den nächsten Zugriff des Gegners. Interaktion entsteht durch Kartenentzug, Blockieren, gemeinsame Knappheit, gegnerabhängige Rohstoffpreise und den Druck militärischer oder wissenschaftlicher Sofortsiege. Langfristige Wirtschaftsplanung und Wunder-Timing treffen auf häufige taktische Anpassung. Verdeckte Karten und wechselnde Kartensätze erzeugen moderate Unsicherheit, während die Entscheidungen insgesamt hohe Kontrolle vermitteln. Kommunikation ist kaum nötig; die Partie wirkt fokussiert, analytisch, konfrontativ und zunehmend angespannt. Kurze Züge und die unmittelbare Veränderung der Auslage halten beide Seiten beteiligt. Typische Emotionen sind Antizipation, cleveres Ausmanövrieren, Druck, Triumph, Frustration und Erleichterung. Das Zivilisationsthema unterstützt die Systeme, bleibt aber hinter dem abstrakten Zugriffspuzzle zurück. Reibung entsteht durch harte Fehler, begrenzte Aufholchancen, zufällig günstig aufgedeckte Karten und mögliche Grübelphasen. Besonders passend ist das Spiel für Menschen, die interaktive Aufbauspiele, Timing, Ressourcenmanagement, Blockaden und mehrere gleichzeitig zu überwachende Siegpfade mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke verdeckter Kartenzufälle variiert mit Erfahrung und Risikobereitschaft.",
+      "Analyseparalyse und empfundene Härte hängen deutlich davon ab, wie gründlich beide Seiten Zugriffsketten vorausberechnen."
+    ]
+  }
+}

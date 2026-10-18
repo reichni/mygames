@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Ra",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In drei Epochen zieht man Plättchen aus einem Beutel und legt sie in eine gemeinsame Auslage oder löst eine Auktion aus. Geboten wird mit offen ausliegenden Sonnensteinen, die jeweils nur einmal pro Epoche eingesetzt werden können. Der Reiz liegt darin, den Wert wechselnder Plättchenkombinationen einzuschätzen, die begrenzte Bietkraft der Konkurrenz zu lesen und nicht zu lange auf eine bessere Gelegenheit zu warten.",
+    "core_hook": "Jedes Gebot verbraucht einen offen bekannten Sonnenstein für die laufende Epoche, sodass Auktionen zugleich Wertprüfung, Timing-Duell und präzise lesbares Ressourcenmanagement sind.",
+    "player_mindset": "Wie wertvoll ist diese Auslage für mich und für die anderen, wer kann oder muss noch bieten, und riskiere ich beim Warten, dass die Epoche endet, bevor ich meine Sonnensteine sinnvoll einsetze?",
+    "one_paragraph_summary": "Ra verdichtet Auktionen, Set-Wertung und Push-your-Luck zu einem konzentrierten Spiel um Timing. Die gemeinsame Auslage wächst unberechenbar, während Ra-Plättchen die Epoche schrittweise ihrem Ende näherbringen. Weil alle Sonnenwerte offenliegen und jeder Stein nur einmal eingesetzt werden kann, sind gegnerische Möglichkeiten ungewöhnlich gut lesbar; dennoch bleiben Motive und künftige Plättchen unsicher. Manche Sammlungen zählen sofort, andere über mehrere Epochen oder nur relativ zur Konkurrenz. Dadurch wechseln kurzfristige Schnäppchen, langfristige Investitionen und defensive Gebote einander ab. Das Ergebnis ist interaktiv, angespannt und gelegentlich schadenfroh, ohne auf direkte Angriffe angewiesen zu sein."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht Plättchen in eine gemeinsame Auslage oder ruft freiwillig Ra und startet damit eine Auktion. Reihum bietet jeder höchstens einen seiner offen sichtbaren Sonnensteine; wer gewinnt, nimmt die gesamte Auslage und tauscht seinen gebotenen Stein gegen den Sonnenstein in der Mitte. Über drei Epochen sammelt man unterschiedlich wertende Plättchen, vermeidet Katastrophen und entscheidet ständig, ob eine aktuelle Auslage den Verbrauch eines knappen Gebots rechtfertigt.",
+    "central_appeal": [
+      {
+        "type": "timing",
+        "label": "Auktionen im richtigen Moment auslösen",
+        "explanation": "Eine Auslage kann noch wertvoller werden, aber jedes weitere Ziehen kann eine Katastrophe bringen oder durch ein Ra-Plättchen das Epochenende beschleunigen. Gute Zeitpunkte hängen ebenso von den eigenen Bedürfnissen wie von den verbliebenen Sonnensteinen der Konkurrenz ab."
+      },
+      {
+        "type": "risk_management",
+        "label": "Warten unter wachsendem Endrisiko",
+        "explanation": "Wer auf bessere Auslagen spekuliert, riskiert ungenutzte Sonnensteine, falls die Epoche durch gezogene Ra-Plättchen endet. Das erzeugt Druck, ohne dass Würfel oder komplizierte Ereignisse nötig sind."
+      },
+      {
+        "type": "information_management",
+        "label": "Offene Bietmacht lesen",
+        "explanation": "Alle verfügbaren Sonnenwerte sind sichtbar. Man kann daher genau erkennen, wer einen überbieten könnte, muss aber einschätzen, wie stark die Auslage zu den jeweiligen Sammlungen passt."
+      },
+      {
+        "type": "set_collection",
+        "label": "Wertungslogiken gegeneinander abwägen",
+        "explanation": "Kurzfristig verfallende Plättchen, dauerhafte Monumente, Mehrheiten und Strafrisiken machen den Wert derselben Auslage für jeden Spieler unterschiedlich."
+      },
+      {
+        "type": "push_your_luck",
+        "label": "Die gemeinsame Auslage weiter anwachsen lassen",
+        "explanation": "Jedes gezogene Plättchen kann das Los attraktiver machen, eine Katastrophe hinzufügen oder die verbleibende Zeit verkürzen. Der Einsatz betrifft dabei den ganzen Tisch, nicht nur den aktiven Spieler."
+      }
+    ],
+    "distinctive_traits": [
+      "Gebote werden nicht frei gewählt, sondern mit wenigen festen, offen sichtbaren Sonnenwerten abgegeben; dadurch ist die Bietordnung berechenbar, der subjektive Wert einer Auslage aber nicht.",
+      "Der Gewinner einer Auktion übernimmt den Sonnenstein aus der Tischmitte für eine spätere Auktion, sodass heutige Gebote zugleich die künftige Bietposition verändern.",
+      "Das zufällige Ziehen aus dem Beutel baut eine gemeinsame Auslage auf und fungiert gleichzeitig als ungewisser Epochen-Timer.",
+      "Mehrere Wertungshorizonte überlagern sich: Manche Plättchen verschwinden nach einer Epoche, Monumente bleiben, und einzelne Kategorien belohnen Mehrheiten oder bestrafen das Fehlen.",
+      "Auch ein scheinbar schwaches Los kann attraktiv sein, wenn nur noch wenige Gegner bieten können oder man einen besseren Sonnenstein für die Zukunft erhält."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Auslage ist gemeinsam umkämpft, und ihr Wert hängt von den Sammlungen sowie den verbliebenen Sonnensteinen aller Beteiligten ab. Man blockiert niemanden durch Angriffe, kann aber gezielt Auktionen auslösen, begehrte Plättchen wegnehmen oder Konkurrenten zum Verbrauch starker Gebote zwingen.",
+    "tension": "Die Ra-Leiste macht das Ende jeder Epoche zunehmend bedrohlich. Besonders wenn noch Sonnensteine ungenutzt sind, erzeugt jedes Ziehen die Frage, ob eine letzte Gelegenheit entsteht oder die Epoche sofort endet.",
+    "confrontation": "Die Konkurrenz ist deutlich, bleibt aber überwiegend wirtschaftlich und positional. Ärger entsteht durch Überbieten, Wegnehmen und defensive Käufe, nicht durch Zerstörung des persönlichen Spielbereichs.",
+    "planning_vs_reacting": "Dauerhafte Monumente und die Verteilung der Sonnensteine erlauben epochenübergreifende Planung. Die konkrete Auslage, Katastrophen und das variable Epochenende verlangen jedoch häufig taktische Neubewertung.",
+    "uncertainty_and_luck": "Die Reihenfolge der Plättchen bestimmt verfügbare Lose und das Epochenende erheblich. Weil man selbst zwischen Ziehen und Auktionsaufruf wählt, offene Informationen auswertet und mehrere Gelegenheiten erhält, wird der Zufall meist als zu verwaltendes Risiko statt als reine Ergebnislotterie erlebt.",
+    "communication": "Regelrelevante Verhandlungen oder Absprachen gibt es nicht. Kommentare, Drohgebärden und Schadenfreude können die Atmosphäre beleben, sind für gute Entscheidungen aber nicht erforderlich.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und fremde Entscheidungen verändern unmittelbar die Auslage oder die verfügbaren Gebote. Parallel planen kann man nur begrenzt, doch die Beobachtung des gemeinsamen Marktes hält alle beteiligt.",
+    "humor": "Komik entsteht gelegentlich durch gieriges Weiterziehen, eine plötzlich ruinierte Auslage oder eine Epoche, die jemanden mit ungenutzten Sonnensteinen überrascht. Sie ist Nebenprodukt der Situation, nicht Kern des Designs.",
+    "emotional_intensity": "Knapp gewonnene Auktionen, riskante Ziehentscheidungen und unerwartete Epochenenden erzeugen spürbare Erleichterung, Reue und Schadenfreude. Die Intensität bleibt konzentriert und punktuell statt erzählerisch überwältigend.",
+    "theme": "Die ägyptischen Kategorien und Katastrophen sind verständlich benannt, und der Sonnengott Ra fungiert passend als unerbittlicher Zeitgeber. Das eigentliche Erleben bleibt jedoch primär eine abstrakte Auktion mit Set-Wertungen; eine konkrete historische Rolle entsteht kaum.",
+    "player_agency": "Trotz zufälliger Plättchenfolge entscheiden Timing, Bewertung und der Umgang mit den Sonnensteinen stark über den Erfolg. Offene Bietwerte ermöglichen bewusste, oft präzise kalkulierbare Entscheidungen.",
+    "mistakes_and_recovery": "Ein überteuertes Los oder ein ungenutzter hoher Sonnenstein kann eine ganze Epoche belasten, und vernachlässigte Monumente wirken langfristig. Drei getrennte Epochen und wechselnde Auslagen lassen Rückkehrmöglichkeiten zu, gleichen grobe Fehler aber nicht automatisch aus."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "majority_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht aus Auktionen um eine gemeinsame Auslage und aus relativen Wertungen. Da Sonnensteine, Sammlungen und bereits verbrauchte Gebote offenliegen, kann man den Bedarf und die Bietreichweite der anderen gezielt berücksichtigen. Ein freiwilliger Ra-Aufruf kann eine günstige Gelegenheit sichern, einen Gegner unter Druck setzen oder dessen starken Sonnenstein binden. Die Konkurrenz ist dauerhaft relevant, obwohl persönliche Bestände kaum direkt beschädigt werden.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "hand_management",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die meisten Züge stellen eine knappe Wahl zwischen weiterem Ziehen und dem Auslösen einer Auktion dar. In der Auktion bewertet man nicht nur Punkte, sondern auch Katastrophen, langfristige Sammlungen, Mehrheiten, den Sonnenstein in der Mitte und die noch verfügbaren Gebote aller Beteiligten. Die Regeln begrenzen die Optionen stark, doch deren Wert verändert sich mit fast jedem Plättchen.",
+    "interesting_dilemmas": "Soll man eine nur ordentliche Auslage mit einem hohen Sonnenstein sichern oder auf ein besseres Los hoffen? Ist ein Paket wegen eigener Synergien wertvoll, wegen einer Katastrophe gefährlich oder vor allem deshalb kaufenswert, weil es einem Konkurrenten eine Mehrheit gäbe? Ebenso wichtig ist die Frage, ob der Sonnenstein in der Mitte den aktuellen Preis rechtfertigt und die eigene Position in einer späteren Auktion verbessert.",
+    "mistake_impact": "high",
+    "mistake_description": "Sonnensteine sind pro Epoche einmalige Chancen. Ein unnötig hohes Gebot, ein schlecht getimter Ra-Aufruf oder zu langes Warten kann mehrere spätere Auktionen kosten. Langfristige Monumententscheidungen verstärken frühe Fehlbewertungen, ohne die Partie zwingend sofort zu entscheiden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Unbekannt sind vor allem Reihenfolge und Zusammensetzung der noch im Beutel befindlichen Plättchen sowie die Bereitschaft der Gegner, ihre sichtbaren Sonnensteine für eine konkrete Auslage einzusetzen. Mit fortschreitender Epoche lässt sich die verbleibende Gefahr grob einschätzen, aber nie vollständig kontrollieren.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Dynastien im alten Ägypten sammeln Monumente, Zivilisation, Pharaonen, Nil- und Goldplättchen, während Katastrophen und der Ruf des Sonnengottes Ra die Epochen prägen.",
+    "integration_level": "supported",
+    "description": "Die Kategorien besitzen thematisch nachvollziehbare Beziehungen: Überschwemmungen machen den Nil wertvoll, Katastrophen vernichten passende Errungenschaften, und Ra beendet schrittweise eine Epoche. Dennoch werden die Entscheidungen hauptsächlich als Bewertung abstrakter Plättchenpakete und fester Gebotswerte erlebt, nicht als Simulation ägyptischer Herrschaft.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt jedes neue Plättchen, prüft die wachsende Auslage, zählt verbleibende Ra-Felder und vergleicht die Sonnensteine sowie Sammlungen der Konkurrenz. Während einer Auktion ist jeder unmittelbar beteiligt, bis er passt oder bietet.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "regret"
+    ],
+    "secondary": [
+      "satisfaction",
+      "relief",
+      "surprise",
+      "schadenfreude",
+      "greed",
+      "rivalry"
+    ],
+    "description": "Die emotionale Kurve wird von wachsender Gier und Zeitdruck getragen. Ein günstiges Los fühlt sich besonders clever an, wenn die sichtbaren Gebote der anderen korrekt gelesen wurden; ein plötzliches Epochenende erzeugt dagegen Reue und Schadenfreude. Überraschungen sind häufig, bleiben aber in einem klaren taktischen Rahmen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht vor allem, wenn jemand die Auslage gierig weiterfüllt, eine Katastrophe zieht oder mit mehreren ungenutzten Sonnensteinen vom Epochenende erwischt wird. Das Spiel verlangt keine komödiantische Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt wird über Gebote und Wertungspositionen ausgetragen. Man nimmt anderen begehrte Plättchen weg, verteidigt Mehrheiten und kann Auktionen zu Zeitpunkten erzwingen, die für bestimmte Gegner ungünstig sind. Persönliche Bestände werden normalerweise nicht direkt angegriffen; die Schärfe liegt im Entzug von Chancen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist rhythmisch und klar: Plättchen ziehen, Auslage neu bewerten, gelegentlich eine kurze Auktion durchführen. Die Spannung verdichtet sich innerhalb jeder Epoche, weil die Ra-Leiste wächst und immer weniger Sonnensteine verfügbar sind. Wertungen unterbrechen den Fluss am Epochenende kurz, strukturieren die Partie aber deutlich.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Einzelne Züge bestehen meist aus einer kurzen Entscheidung und einem Plättchenzug. Auktionen beziehen alle ein, und auch sonst muss man die gemeinsame Auslage beobachten; längere Wartephasen entstehen hauptsächlich bei gründlichen Wertberechnungen einzelner Spieler.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundentscheidung ist leicht zu verstehen, doch die Meisterschaft liegt in der relativen Bewertung komplexer Lose, im Gedächtnis für die Plättchenverteilung und im Timing der begrenzten Sonnensteine.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn einer Epoche sind viele Sonnensteine verfügbar und das unmittelbare Endrisiko gering. Spieler können selektiver sein, erste Sammlungsrichtungen erkennen und auf attraktive Auslagen warten.",
+    "midgame": "Mit verbrauchten Geboten werden Machtverhältnisse klarer. Auslagen lassen sich gezielter auf bestimmte Sonnenwerte zuschneiden, während langfristige Monumente und aktuelle Mehrheiten zunehmend unterschiedliche Interessen erzeugen.",
+    "endgame": "Nahe dem Epochenende steigt der Druck stark: Jeder weitere Zug kann die letzte Chance vernichten, und verbleibende Sonnensteine müssen gegen oft nur mittelmässige Lose abgewogen werden. In der letzten Epoche gewinnen dauerhafte Monumente und die Schlusswertung zusätzliches Gewicht.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "very_high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Der Plättchenbestand bleibt grundsätzlich gleich, doch Reihenfolge, Auslagenbildung, Sonnensteinverteilung und gegnerische Bewertungen erzeugen stark unterschiedliche Auktionen. Verschiedene Wertungshorizonte erlauben wechselnde Prioritäten, ohne dass beliebige Spezialisierung immer tragfähig wäre. Besonders das Risikoverhalten der Gruppe verändert Tempo und Preisniveau."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Zufällige Plättchenfolge und variables Epochenende",
+      "why_it_may_bother_some_players": "Wertvolle Kategorien können ungleich erscheinen, und eine Epoche kann enden, bevor verbliebene Sonnensteine eingesetzt werden. Wer vollständige Planbarkeit erwartet, kann dies als unverhältnismässigen Kontrollverlust empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Einmalige Gebotsressourcen",
+      "why_it_may_bother_some_players": "Ein schlecht eingesetzter hoher Sonnenstein lässt sich innerhalb derselben Epoche kaum korrigieren und kann mehrere spätere Chancen verschlechtern.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Einschätzung des verbleibenden Beutelinhalts",
+      "why_it_may_bother_some_players": "Erfahrene Spieler können aus bereits gezogenen Plättchen bessere Wahrscheinlichkeitsurteile ableiten. Wer nicht mitzählen möchte, spielt stärker nach Gefühl.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Mehrere unterschiedliche Wertungslogiken",
+      "why_it_may_bother_some_players": "Der Wert einer Auslage ist anfangs schwer zu erfassen, weil Kategorien sofort, pro Epoche, dauerhaft, relativ oder mit Strafen gewertet werden. Die Auktionen können dadurch für Neulinge zunächst undurchsichtig wirken.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Langfristige Monumentwertung",
+      "why_it_may_bother_some_players": "Wer dauerhafte Sammlungen früh vernachlässigt oder mehrfach ineffizient bietet, kann in der Schlusswertung einen Rückstand haben, der durch eine einzelne glückliche Auktion nicht leicht verschwindet.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Auktionen mögen, bei denen gegnerische Bietmöglichkeiten offen und präzise lesbar sind",
+      "gerne den relativen Wert eines Pakets für mehrere Spieler gleichzeitig einschätzen",
+      "Push-your-Luck-Spannung mit substanziellen taktischen Entscheidungen verbinden möchten",
+      "knappe Ressourcen über mehrere Gelegenheiten hinweg timen wollen",
+      "direkte Konkurrenz ohne zerstörerische Angriffe bevorzugen",
+      "sich flexibel an zufällig entstehende Märkte und ein unsicheres Rundenende anpassen",
+      "kompakte Regeln mit langfristig anspruchsvoller Gegnerbeobachtung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "Auktionsmechanismen grundsätzlich nicht mögen",
+      "eine langfristige Strategie möglichst unabhängig von zufälligen Angeboten verfolgen möchten",
+      "variable Epochenenden und ungenutzte Aktionsressourcen als unfair empfinden",
+      "vor allem thematische Rollenverkörperung oder erzählerische Entwicklung suchen",
+      "ungern ständig die offenen Ressourcen und Sammlungen aller Mitspieler vergleichen",
+      "unterschiedliche und teils relative Wertungsbedingungen als unnötig mühsam empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "opportunistic",
+      "controlled",
+      "high_agency",
+      "reactive",
+      "low_downtime",
+      "push_your_luck",
+      "auction_driven",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "open_information_auction",
+      "tactical_set_collection",
+      "shared_market_push_your_luck",
+      "high_interaction_euro",
+      "resource_timing_game"
+    ],
+    "primary_experience_family": "Taktisches Auktionsspiel mit Set Collection",
+    "secondary_experience_families": [
+      "Push-your-Luck mit gemeinsamem Markt",
+      "Offenes Ressourcen- und Timing-Spiel",
+      "Mehrheiten- und relative Wertungskonkurrenz"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ra ist ein interaktives Auktions- und Set-Collection-Spiel, in dem eine zufällig wachsende gemeinsame Auslage mit wenigen festen Sonnensteinen ersteigert wird. Alle Gebotswerte sind offen und pro Epoche nur einmal nutzbar, weshalb man gegnerische Reichweite, Bedürfnisse und verbleibende Chancen ständig beobachtet. Spannung entsteht durch das Ziehen aus dem Beutel: Neue Plättchen können das Los verbessern, Katastrophen hinzufügen oder die Epoche unerwartet beenden. Mehrere Wertungshorizonte verbinden kurzfristige Opportunität mit langfristiger Monumentplanung. Der Zufall prägt Angebote und Timing deutlich, doch die Entscheidungen über Auktionsaufruf, Gebot und Ressourcenverbrauch vermitteln hohe Kontrolle. Das Spiel passt besonders zu Spielern, die Auktionen, relative Bewertung, kalkuliertes Risiko und direkte Konkurrenz ohne aggressive Zerstörung mögen.",
+    "preference_match_signals": [
+      "mag offene Auktionen",
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag kalkuliertes Push-your-Luck",
+      "mag Set Collection mit mehreren Wertungshorizonten",
+      "mag knappe einmalige Ressourcen",
+      "mag geringe Downtime",
+      "mag Gegnerbeobachtung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Auktionen",
+      "mag keinen spürbaren Ziehzufall",
+      "möchte langfristige Pläne ohne Marktunsicherheit verfolgen",
+      "mag keine relativen Wertungen",
+      "sucht starke thematische Immersion",
+      "möchte gegnerische Ressourcen nicht ständig mitverfolgen"
+    ],
+    "comparison_keywords": [
+      "auction",
+      "open_information",
+      "set_collection",
+      "push_your_luck",
+      "timing",
+      "shared_market",
+      "high_interaction",
+      "resource_management",
+      "variable_round_end",
+      "opponent_reading",
+      "tactical",
+      "low_downtime"
+    ],
+    "embedding_text": "Ra verbindet offene Auktionen, Set Collection und Push-your-Luck. Spieler ziehen Plättchen aus einem Beutel in eine gemeinsame Auslage oder lösen freiwillig eine Auktion aus. Geboten wird mit wenigen festen Sonnensteinen, deren Werte für alle sichtbar sind und die pro Epoche nur einmal eingesetzt werden können. Dadurch ist die formale Bietmacht exakt lesbar, während der subjektive Wert eines Loses von Sammlungen, Mehrheiten, Katastrophen und langfristigen Zielen abhängt. Der Gewinner nimmt die gesamte Auslage und tauscht seinen eingesetzten Stein gegen den Sonnenstein in der Mitte, sodass jedes Gebot auch die künftige Position verändert. Spannung entsteht, weil gezogene Ra-Plättchen das Epochenende näherbringen: Weiterziehen kann ein Los verbessern, es beschädigen oder die verbleibenden Gebotschancen abrupt vernichten. Das Spiel belohnt Timing, relative Bewertung, Gegnerbeobachtung, Risikomanagement und flexible Prioritäten. Zufall beeinflusst Angebote und Tempo deutlich, wird aber durch offene Informationen und bewusste Auktionsentscheidungen eingehegt. Die Interaktion ist hoch, jedoch überwiegend wirtschaftlich und positional statt zerstörerisch. Kommunikation ist optional; fremde Züge bleiben wegen der gemeinsamen Auslage relevant, sodass wenig Downtime entsteht. Das ägyptische Thema unterstützt Kategorien und Zeitdruck, bleibt aber hinter dem abstrakten Auktionskern zurück. Typische Emotionen sind Erwartung, Druck, Erleichterung, Reue und Schadenfreude. Reibung entsteht für Spieler, die variable Epochenenden, unterschiedliche Wertungslogiken oder schwer korrigierbare Fehlgebote nicht mögen. Besonders passend ist Ra für Freunde kompakter, taktischer Auktionen mit hoher Agency und kalkuliertem Risiko."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Das konkrete Tempo, die Schärfe defensiver Gebote und der Humoranteil variieren mit Risikobereitschaft und Erfahrung der Gruppe.",
+      "Einzelne Editionen verändern Präsentation und kleinere Formulierungen, ohne das hier beschriebene grundlegende Spielerlebnis wesentlich zu verändern."
+    ]
+  }
+}

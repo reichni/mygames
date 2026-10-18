@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Carcassonne: Schafe & Hirten",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um Hirten, die auf Wiesen Schafherden vergrößern und rechtzeitig werten wollen, bevor ein Wolf den Ertrag zunichtemacht. Weinberge steigern den Wert benachbarter Klöster, während Hügel Gleichstände bei Gebietswertungen zugunsten der höher stehenden Figur entscheiden. Das vertraute Legespiel wird dadurch risikofreudiger, taktisch schärfer und bei Wiesen sowie Mehrheiten etwas konfrontativer.",
+    "core_hook": "Hirten verwandeln Wiesen in ein Push-your-Luck-Spiel, bei dem jede Vergrößerung der Herde mehr Punkte verspricht, aber ein gezogener Wolf den gesamten noch nicht gesicherten Ertrag vernichtet.",
+    "player_mindset": "Wie lange lasse ich meine Herde wachsen, wann sichere ich ihre Punkte, und wie nutze ich Hügel, Weinberge und neue Plättchen, ohne meine üblichen Mehrheiten und Bauprojekte aus den Augen zu verlieren?",
+    "one_paragraph_summary": "Schafe & Hirten verändert das Grundgerüst von Carcassonne nicht, setzt aber drei gezielte Akzente. Hirten eröffnen auf Wiesen eine separate Risikowertung: Man zieht Schaf- oder Wolfsplättchen und entscheidet wiederholt zwischen weiterem Wachstum und rechtzeitigem Sichern. Hügel machen bestimmte Gleichstände bei Straßen, Städten und Wiesen eindeutig und erhöhen damit den Wert taktischer Platzierung sowie den Druck in umkämpften Gebieten. Weinberge belohnen die räumliche Planung rund um Klöster. Insgesamt bleibt das Erlebnis zugänglich und überwiegend taktisch, gewinnt aber an Spannung, kleinen Glücksschwankungen und direkter Konkurrenz."
+  },
+  "core_experience": {
+    "what_you_do": "Zusätzlich zum üblichen Ziehen und Anlegen von Landschaftsplättchen setzt man Hirten auf Wiesen, zieht verdeckte Schafplättchen zur Vergrößerung ihrer Herden und entscheidet in späteren Zügen, ob man weitere Schafe riskiert oder die vorhandene Herde wertet. Gleichzeitig positioniert man Figuren auf Hügeln, um Gleichstände bei Mehrheiten zu gewinnen, und legt Weinberge möglichst günstig neben Klöster.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Herde wachsen lassen oder sichern",
+        "explanation": "Jeder weitere Griff in den Beutel kann die Herde wertvoller machen oder durch einen Wolf vollständig entwerten. Der Reiz liegt in kurzen, klaren Risikoentscheidungen mit sichtbarem Einsatz."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Neue räumliche Wertigkeiten",
+        "explanation": "Weinberge verändern den Wert von Klosterumgebungen, während Hügel einzelne Positionen in umkämpften Gebieten aufwerten. Dadurch erhalten bestimmte Landschaftsplättchen zusätzliche taktische Bedeutung."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mehr taktische Nebenentscheidungen",
+        "explanation": "Die Erweiterung verlangt, neue Chancen in die bestehende Plättchen- und Figurenökonomie einzuordnen: Ein Hirte bindet eine Figur, ein Hügel kann einen Konflikt entscheiden, und ein Weinberg kann fremde wie eigene Klöster aufwerten."
+      },
+      {
+        "type": "risk_management",
+        "label": "Punkte gegen Verlustgefahr abwägen",
+        "explanation": "Die Entscheidung zum Einholen einer Herde ist kontrollierbar, doch ihr optimaler Zeitpunkt hängt von Herdenwert, verbleibenden Schafplättchen und der eigenen Risikobereitschaft ab."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Hirtenwertung läuft auf denselben Wiesen wie die Bauernwertung, bleibt aber mechanisch getrennt und erzeugt dadurch eine zusätzliche Nutzungsebene ohne vollständigen Systemumbau.",
+      "Der Wolf bestraft ausschließlich die noch nicht gesicherte Herde und macht aus ansonsten schrittweisem Punkteaufbau eine klar erkennbare Alles-oder-nichts-Entscheidung.",
+      "Hügel lösen Gleichstände nicht durch zusätzliche Stärke, sondern durch einen Positionsvorteil, wodurch einzelne Figuren in Mehrheitskonflikten deutlich gefährlicher werden.",
+      "Weinberge schaffen lokale Wertsteigerungen rund um Klöster und geben Mitspielern zugleich Anreize, an deren Umgebung mitzuwirken oder davon zu profitieren.",
+      "Die Erweiterung erhöht Spannung und Varianz punktuell, ohne den überwiegend taktischen Charakter des Grundspiels zu verdrängen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Erweiterung übernimmt die starke räumliche Wechselwirkung des Grundspiels und verschärft sie durch Hügel, die Gleichstände entscheiden. Weinberge können fremde Klöster aufwerten, während Hirten zwar individuell gewertet werden, aber um geeignete Wiesenflächen und Figuren konkurrieren.",
+    "tension": "Die deutlichste neue Spannung entsteht beim Ziehen von Schafplättchen: Mit wachsender Herde steigt sowohl der mögliche Ertrag als auch die Sorge vor dem Wolf. Umkämpfte Hügelpositionen erzeugen zusätzlich Druck bei Mehrheitswertungen.",
+    "confrontation": "Konflikt bleibt meist indirekt und räumlich. Man greift keine Herden direkt an, kann aber Gebiete übernehmen, Bauvorhaben erschweren und mit einer Figur auf einem Hügel einen sonst geteilten Gleichstand gewinnen.",
+    "planning_vs_reacting": "Langfristige Überlegungen zu Wiesen, Klöstern und Figurenbindung bleiben wichtig, doch das gezogene Landschaftsplättchen und die aktuelle Brettlage bestimmen den unmittelbaren Zug. Die Herdenentscheidung ist kurzfristig und risikoorientiert.",
+    "uncertainty_and_luck": "Zum zufälligen Landschaftsplättchen kommt das verdeckte Ziehen aus dem Schafbeutel. Der Wolf kann eine ungesicherte Herde vollständig vernichten, doch Spieler bestimmen selbst, ob sie erneut ziehen oder vorher werten; Zufall wird daher teilweise durch freiwilliges Risiko gesteuert.",
+    "communication": "Verbale Absprachen sind nicht erforderlich. Kommentare zu riskanten Ziehungen und räumlichen Drohungen können die Tischatmosphäre beleben, haben aber keine formale Funktion.",
+    "downtime_and_parallel_play": "Die zusätzlichen Entscheidungen sind meist kurz, sodass die Wartezeit nur leicht steigt. Vorausplanung ist begrenzt, weil jedes neu gelegte Plättchen die verfügbaren Anschlüsse verändern kann; das Beobachten fremder Züge bleibt deshalb sinnvoll.",
+    "humor": "Komik entsteht gelegentlich, wenn eine große Herde unmittelbar vor der Wertung vom Wolf vernichtet wird oder jemand trotz Warnungen weiterzieht. Das ist eher Schadenfreude und Tischreaktion als ein dauerhaft humoristisches Design.",
+    "emotional_intensity": "Die Erweiterung erzeugt kleine Höhepunkte: mutiges Weiterziehen, erleichtertes Sichern und der abrupte Verlust durch einen Wolf. Diese Momente sind emotionaler als viele reguläre Einzelzüge, dominieren aber nicht die gesamte Partie.",
+    "theme": "Das Wachsenlassen und rechtzeitige Einholen einer Herde vermittelt das Thema nachvollziehbar, und der Wolf bildet das Risiko anschaulich ab. Hügel als Positionsvorteil und Weinberge als Klosterbonus sind thematisch plausibel, bleiben jedoch stärker regeltechnische Wertungsmodifikatoren.",
+    "player_agency": "Trotz zufälliger Plättchen und Schafziehungen bleiben Platzierung, Figurenwahl und der Zeitpunkt der Herdenwertung bedeutsam. Besonders beim Push-your-Luck entscheidet man bewusst, wie viel Zufallsrisiko man akzeptiert.",
+    "mistakes_and_recovery": "Ein zu lange riskierter Hirtenzug kann viele Punkte auf einmal kosten, und ein unterschätzter Hügel kann eine wichtige Mehrheit kippen. Solche Verluste sind spürbar, aber meist nicht allein spielentscheidend; spätere Wertungen und gegnerische Fehlschläge lassen begrenzte Erholung zu."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Alle bauen an derselben Landschaft und verändern damit fortlaufend Anschlüsse, Mehrheiten und Wertungschancen. Hügel erhöhen die Schärfe dieser Konkurrenz, weil eine dort platzierte Figur einen Gleichstand allein gewinnen kann. Hirten selbst werden nicht angegriffen und teilen sich eine Wiese ohne Mehrheitskampf, doch ihre Platzierung bindet Figuren und konkurriert um günstige Gelegenheiten.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "probability_assessment",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Jeder Zug verbindet die räumliche Frage nach der besten Plättchenposition mit der knappen Figurenökonomie des Grundspiels. Neu ist vor allem die Entscheidung, ob eine Wiese einen Hirten rechtfertigt, ob die Herde weiter wachsen soll und wie stark ein Hügel oder Weinberg die aktuelle Platzierung aufwertet.",
+    "interesting_dilemmas": "Eine große Herde verspricht sofortige Punkte, doch jeder weitere Zug kann alles kosten; frühes Sichern ist zuverlässig, lässt aber mögliche Erträge liegen. Gleichzeitig kann ein taktisch wertvoller Hirte eine Figur binden, die später für eine Stadt, Straße oder einen Hügel fehlt. Weinberge können ein Kloster lukrativer machen, helfen dabei aber gegebenenfalls einem Gegner.",
+    "mistake_impact": "high",
+    "mistake_description": "Überzogenes Risiko kann eine komplette Herde vernichten. Räumliche Fehler sind ebenfalls dauerhaft, weil ein ungünstig gesetzter Hirte oder eine verlorene Hügelmehrheit Figuren und Punkte über mehrere Züge bindet.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "push_your_luck",
+      "shared_supply"
+    ],
+    "description": "Die Landschaftsplättchen kommen zufällig, Gegner verändern den gemeinsamen Plan, und Schafplättchen werden verdeckt aus einem gemeinsamen Beutel gezogen. Die Zusammensetzung des Beutels ist grundsätzlich bekannt und bereits gezogene Plättchen sind sichtbar, sodass Wahrscheinlichkeiten grob eingeschätzt werden können.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Mittelalterliche Landschaften mit Hirten, wachsenden Schafherden, Wölfen, Hügeln und Weinbergen",
+    "integration_level": "supported",
+    "description": "Die Herde wächst durch wiederholtes Ziehen, kann rechtzeitig eingeholt werden und geht beim Auftauchen eines Wolfs verloren; diese Abfolge vermittelt das Hüten als verständliches Risiko. Hügel geben Figuren einen plausiblen Positionsvorteil, während Weinberge Klöster punkteträchtiger machen. Die Mechanismen passen zum Thema, bilden es aber abstrakt und ohne ausgeprägte Rollenhandlung ab.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "tactical",
+      "competitive",
+      "focused",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man beobachtet, welche Anschlüsse Gegner öffnen oder schließen, ob sie Mehrheiten mit Hügeln absichern und wie groß ihre Herden werden. Zugleich kann man mögliche Platzierungen für das nächste Landschaftsplättchen erwägen, muss diese Pläne aber häufig nach jedem fremden Zug anpassen.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "regret",
+      "relief"
+    ],
+    "secondary": [
+      "excitement",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "greed",
+      "rivalry"
+    ],
+    "description": "Das Wachstum einer Herde erzeugt Vorfreude und zunehmend nervöse Gier. Rechtzeitiges Sichern fühlt sich erleichternd an, während ein Wolf nach mehreren erfolgreichen Ziehungen Frust und häufig Schadenfreude am Tisch auslöst. Hügel verstärken die Rivalität, weil sie knappe Mehrheitskämpfe eindeutig entscheiden."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "system_generated",
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht vor allem aus riskantem Verhalten und dessen abrupten Folgen. Ein Wolf nach einer demonstrativ mutigen Entscheidung kann für Gelächter sorgen, ist für die betroffene Person aber ebenso gut frustrierend.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure"
+    ],
+    "description": "Die Erweiterung fügt keine Angriffe auf Herden hinzu, verschärft aber bestehende Gebietskonflikte. Eine Figur auf einem Hügel gewinnt Gleichstände bei der Wertung des betreffenden Gebiets, wodurch das Eindringen in Städte, Straßen und Wiesen oder deren Verteidigung taktisch bedeutsamer wird.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Grundrhythmus aus Plättchen ziehen, anlegen und gegebenenfalls eine Figur einsetzen bleibt erhalten. Hirten fügen gelegentlich einen kurzen Beutelzug und eine klare Risikoentscheidung hinzu; Hügel und Weinberge verlangen zusätzliche Wertungsprüfung, ohne den Ablauf grundlegend zu unterbrechen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Züge bleiben kompakt. Bei komplexer Landschaft kann die Suche nach der besten Platzierung länger dauern, und die zusätzlichen Wechselwirkungen erhöhen den Denkaufwand leicht; fremde Züge bleiben wegen ihrer Auswirkungen auf den gemeinsamen Plan relevant.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die neuen Regeln sind modular und leicht voneinander zu trennen. Meisterschaft entsteht weniger aus Regelkenntnis als aus Risikoeinschätzung, Figurenökonomie und dem Erkennen, wann Hügel oder Weinberge eine gewöhnliche Platzierung entscheidend verändern.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Züge schaffen erste Wiesen und Klosterumgebungen. Ein früh gesetzter Hirte kann lange wachsen, bindet aber eine Figur und beginnt mit einer noch kleinen, unsicheren Herde.",
+    "midgame": "Mehrere Herden können anwachsen, Weinberge verdichten Klosterwertungen und Hügel verschärfen entstehende Mehrheitskonflikte. Die Entscheidung zwischen weiterem Risiko und Sichern wird zunehmend relevant.",
+    "endgame": "Offene Bauwerke und Mehrheiten werden abgeschlossen oder abgesichert, während verbliebene Hirten ihre Herden rechtzeitig einholen müssen. Große ungesicherte Herden können noch markante Punkteschwankungen erzeugen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Die wechselnde Landschaft, die Reihenfolge der neuen Plättchen und der Verlauf des Schafbeutels erzeugen unterschiedliche Chancen. Die Erweiterung eröffnet keine völlig neuen strategischen Schulen, variiert aber Risikobereitschaft, Figurenbindung und die Bedeutung einzelner Mehrheitskämpfe von Partie zu Partie."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Vollständiger Verlust einer ungesicherten Herde",
+      "why_it_may_bother_some_players": "Ein Wolf kann den gesamten bis dahin aufgebauten Herdenwert vernichten. Obwohl das erneute Ziehen freiwillig ist, kann sich der Verlust im Vergleich zu den schrittweisen Wertungen des Grundspiels abrupt anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Überzogenes Risiko beim Hirten",
+      "why_it_may_bother_some_players": "Wer den richtigen Zeitpunkt zum Sichern verpasst, verliert nicht nur Punkte, sondern hat die eingesetzte Figur zeitweise ohne Ertrag gebunden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Hügel entscheiden Gleichstände allein",
+      "why_it_may_bother_some_players": "Ein zuvor geteilter Mehrheitskonflikt kann durch die erhöhte Figur eindeutig zugunsten eines Spielers ausgehen, was defensive oder friedliche Gruppen als schärfer als das Grundspiel empfinden können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Zusätzliche Wertungsdetails",
+      "why_it_may_bother_some_players": "Hügel müssen bei Gleichständen und Weinberge bei Klosterwertungen berücksichtigt werden. Das ist überschaubar, erhöht aber die Zahl kleiner Ausnahmen und Prüfungen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedlicher Nutzen der Module",
+      "why_it_may_bother_some_players": "Nicht jede Partie bietet allen Spielern gleich attraktive Hirten-, Hügel- oder Weinberggelegenheiten, da deren Nutzen stark von zufällig gezogenen Plättchen und der entstehenden Landschaft abhängt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das vertraute Carcassonne-Grundsystem um kurze Push-your-Luck-Entscheidungen ergänzen möchten",
+      "gerne zwischen sicherem Ertrag und freiwillig eingegangenem Verlustrisiko abwägen",
+      "räumliche Mehrheitskonflikte beobachten und taktische Positionsvorteile nutzen",
+      "auf zufällig entstehende Landschaften flexibel reagieren statt einen festen Plan abzuarbeiten",
+      "kleine dramatische Höhepunkte und gelegentliche Schadenfreude am Tisch mögen",
+      "modulare Erweiterungen bevorzugen, die den Grundablauf erhalten"
+    ],
+    "less_suitable_for_players_who": [
+      "den vollständigen Verlust angesammelter Punkte durch einen einzelnen Zufallszug stark frustrierend finden",
+      "Carcassonne möglichst friedlich und ohne verschärfte Gleichstandsregeln spielen möchten",
+      "zusätzliche Wertungsdetails bei Hügeln und Weinbergen vermeiden wollen",
+      "von einer Erweiterung eine grundlegende strategische Transformation statt punktueller Module erwarten",
+      "Push-your-Luck-Entscheidungen als wenig interessant oder zu glücksabhängig empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "opportunistic",
+      "push_your_luck",
+      "spatial",
+      "reactive",
+      "high_agency",
+      "competitive",
+      "story_generating",
+      "controlled",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "tactical_tile_laying",
+      "spatial_majority_competition",
+      "controlled_push_your_luck",
+      "shared_board_pressure",
+      "modular_family_strategy"
+    ],
+    "primary_experience_family": "Taktisches Legespiel mit Push-your-Luck-Erweiterung",
+    "secondary_experience_families": [
+      "Räumlicher Mehrheitskonflikt",
+      "Risikomanagement",
+      "Opportunistische Gebietsentwicklung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Schafe & Hirten erweitert Carcassonne um drei miteinander lose verbundene Module. Hirten werden auf Wiesen eingesetzt und bauen durch verdeckte Ziehungen Herden auf; nach jedem erfolgreichen Wachstum muss man zwischen weiterem Risiko und sofortiger Wertung wählen, während ein Wolf die gesamte ungesicherte Herde vernichtet. Hügel verschärfen Mehrheitskonflikte, weil eine dort stehende Figur Gleichstände gewinnt. Weinberge erhöhen den Wert benachbarter Klöster und schaffen neue lokale Platzierungsanreize. Das Erlebnis bleibt ein taktisches, interaktives Legespiel mit hoher Bedeutung der gemeinsamen Landschaft, erhält aber mehr Spannung, Zufall und kleine dramatische Ausschläge. Es passt zu Spielern, die flexible räumliche Entscheidungen, kontrolliertes Push-your-Luck und schärfere Positionskämpfe mögen, weniger zu Gruppen, die abrupten Punktverlust oder zusätzliche Wertungsdetails vermeiden möchten.",
+    "preference_match_signals": [
+      "mag taktische Plättchenplatzierung",
+      "mag kontrolliertes Push-your-Luck",
+      "mag räumliche Mehrheitskonflikte",
+      "mag flexible Anpassung an Zufall",
+      "mag gemeinsame Spielpläne mit Positionsdruck",
+      "mag modulare Erweiterungen",
+      "mag kurze dramatische Risikomomente"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen abrupten Verlust angesammelter Punkte",
+      "mag keine verschärften Mehrheitskonflikte",
+      "möchte möglichst wenig Zufallseinfluss",
+      "mag keine zusätzlichen Wertungsdetails",
+      "erwartet von Erweiterungen grundlegende Systemveränderungen"
+    ],
+    "comparison_keywords": [
+      "tile_laying",
+      "push_your_luck",
+      "shepherds",
+      "spatial",
+      "majority",
+      "hills",
+      "vineyards",
+      "shared_board",
+      "tactical",
+      "reactive",
+      "risk_management",
+      "positional_pressure"
+    ],
+    "embedding_text": "Carcassonne: Schafe & Hirten ergänzt das taktische Legen einer gemeinsamen Landschaft um kontrolliertes Push-your-Luck, schärfere Mehrheitskonflikte und neue lokale Wertungsanreize. Hirten werden statt einer normalen Figur auf Wiesen eingesetzt. Durch verdecktes Ziehen wachsen ihre Herden, doch nach jedem Erfolg steht die Entscheidung an, weiterzuziehen oder die Punkte zu sichern; erscheint ein Wolf, geht die gesamte ungesicherte Herde verloren. Diese freiwillige Risikokette erzeugt Vorfreude, Gier, Erleichterung und gelegentlichen Frust oder Schadenfreude. Hügel geben einer darauf platzierten Figur bei Gleichständen in Straßen, Städten oder Wiesen den Vorrang und erhöhen dadurch Positionsdruck sowie die Bedeutung gegnerischer Beobachtung. Weinberge steigern den Wert benachbarter Klöster und können eigene oder fremde Projekte attraktiver machen. Das Spiel bleibt überwiegend taktisch und reaktiv: Zufällig gezogene Landschaftsplättchen, gegnerische Platzierungen und die wechselnde Brettlage begrenzen langfristige Planung, während Figurenökonomie, räumliche Einschätzung und der Zeitpunkt der Herdenwertung hohe Entscheidungskontrolle bieten. Kommunikation ist optional; die Interaktion entsteht hauptsächlich durch Blockieren, gemeinsame Landschaftsentwicklung und Mehrheitskämpfe. Reibungspunkte sind der abrupte Verlust großer Herden, zusätzliche Wertungsdetails und Hügel, die zuvor geteilte Konflikte eindeutig entscheiden. Die Erweiterung passt zu Spielern, die Carcassonne um kurze Risikomomente, taktische Anpassung und etwas konfrontativere Gebietswertungen ergänzen möchten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte des Wolfs und der Hügel hängt deutlich von Risikobereitschaft, Spielstil und den zusätzlich kombinierten Carcassonne-Erweiterungen ab.",
+      "Downtime und Analyseparalyse können bei Kombination mit vielen weiteren Modulen stärker ausfallen als hier für diese Erweiterung isoliert bewertet."
+    ]
+  }
+}

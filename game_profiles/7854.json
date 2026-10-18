@@ -1,0 +1,342 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "YINSH",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell bewegt man Ringe über ein hexagonales Raster; übersprungene Marker werden dabei auf ihre andere Farbe gedreht. Ziel ist es, wiederholt Reihen aus fünf eigenen Markern zu bilden und dafür eigene Ringe vom Brett zu nehmen. Der Reiz liegt in der ungewöhnlichen Verbindung aus räumlicher Vorausplanung, taktischen Kettenreaktionen und einem Fortschritt, der zugleich die eigene Bewegungsfreiheit verringert.",
+    "core_hook": "Jeder erzielte Teilerfolg entfernt einen eigenen Ring und schwächt damit zugleich die künftigen Handlungsmöglichkeiten.",
+    "player_mindset": "Welche Ringbewegung verändert das Farbmuster zu meinen Gunsten, ohne dem Gegner durch dieselben Drehungen eine stärkere Reihe oder einen taktischen Gegenschlag zu eröffnen?",
+    "one_paragraph_summary": "YINSH ist ein deterministisches abstraktes Strategiespiel, in dem Ringbewegungen Marker platzieren und übersprungene Marker wenden. Dadurch verändert ein Zug oft mehrere potenzielle Reihen gleichzeitig und kann eigene wie gegnerische Chancen erzeugen. Man plant räumliche Drohungen, sucht Doppelangriffe, kontrolliert wichtige Linien und muss gegnerische Absichten genau lesen. Besonders prägend ist der gegenläufige Fortschrittsmechanismus: Wer eine Fünferreihe vollendet, kommt dem Sieg näher, muss aber einen eigenen Ring entfernen und verfügt danach über weniger Aktionsmöglichkeiten. Das Spiel wirkt konzentriert, konfrontativ und elegant, mit hoher Kontrolle, vollständiger Information und beträchtlicher taktischer Tiefe."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt zunächst eigene Ringe auf das Raster. Danach legt man in jedem Zug einen Marker der eigenen Farbe in einen Ring und bewegt diesen geradlinig auf ein freies Feld; alle übersprungenen Marker werden gewendet. So baut man Reihen aus fünf eigenen Markern auf, stört gegnerische Muster und positioniert die Ringe für spätere Drohungen. Eine vollendete Reihe wird entfernt, anschließend nimmt man einen eigenen Ring vom Brett; wer genügend eigene Ringe entfernt hat, gewinnt.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Dynamische Linienplanung",
+        "explanation": "Jede Ringbewegung verändert nicht nur die Position eines Rings, sondern durch das Wenden übersprungener Marker zugleich mehrere Linien und künftige Zugwege."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Mehrzügige Drohungsbildung",
+        "explanation": "Starke Züge bereiten überlappende Reihen und Doppelbedrohungen vor, die der Gegner nicht mit einer einzigen Antwort neutralisieren kann."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Ständiges Neubewerten des Bretts",
+        "explanation": "Da Marker ihre Zugehörigkeit wechseln, kann ein einzelner gegnerischer Zug die Bedeutung ganzer Linien umkehren und eine unmittelbare Reaktion erzwingen."
+      },
+      {
+        "type": "interaction",
+        "label": "Unmittelbarer Positionskampf",
+        "explanation": "Beide Seiten arbeiten am selben Markermuster; fast jede Veränderung kann gegnerische Pläne fördern, stören oder in eine Gegenchance verwandeln."
+      },
+      {
+        "type": "timing",
+        "label": "Fortschritt gegen Handlungsmacht",
+        "explanation": "Das Entfernen eines eigenen Rings ist notwendig zum Sieg, reduziert aber die Zahl der beweglichen Figuren und macht den richtigen Zeitpunkt eines Punktgewinns strategisch bedeutsam."
+      }
+    ],
+    "distinctive_traits": [
+      "Übersprungene Marker wechseln die Farbe, sodass dieselbe Bewegung gleichzeitig eigene Reihen aufbauen und gegnerische Strukturen umformen kann.",
+      "Erfolgreiches Punkten schwächt die eigene Brettpräsenz, weil für jede gewertete Reihe ein eigener Ring entfernt werden muss.",
+      "Ringe bewegen sich entlang von Markerketten, dürfen aber nicht über freie Zwischenfelder oder andere Ringe hinwegziehen; dadurch formen die Marker zugleich Wertungsmuster und Bewegungsinfrastruktur.",
+      "Das vollständig offene Spiel erzeugt seine Unsicherheit ausschließlich aus der Tiefe des Entscheidungsbaums und den Plänen des Gegners.",
+      "Lokale taktische Wendungen und langfristige Ringpositionierung sind eng gekoppelt: Ein attraktiver Farbwechsel kann einen Ring strategisch schlecht platzieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 9,
+    "tactical_adaptation": 9,
+    "uncertainty": 4,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 0,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 10,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Beide Seiten verändern dasselbe Netz aus Markern und Linien. Eigene Aufbauzüge können gegnerische Marker wenden, gegnerische Reihen unterbrechen oder unbeabsichtigt neue Drohungen ermöglichen; isoliertes Optimieren ist praktisch unmöglich.",
+    "tension": "Spannung entsteht aus wachsenden Reihen, schwer abwehrbaren Doppelbedrohungen und der Frage, ob ein scheinbar produktiver Zug eine taktische Antwort übersieht. Mit jedem entfernten Ring steigt zudem die Bedeutung der verbleibenden Bewegungsmöglichkeiten.",
+    "confrontation": "Es gibt keine thematischen Angriffe oder zerstörerischen Effekte, aber der Positionskampf ist direkt: Man blockiert Linien, dreht gegnerische Marker um und zwingt die andere Seite zur Verteidigung.",
+    "planning_vs_reacting": "Langfristige Ringpositionierung und der Aufbau überlappender Linien sind zentral. Gleichzeitig können Farbwechsel das Brett abrupt neu bewerten lassen, sodass präzise taktische Reaktionen ebenso wichtig sind wie der ursprüngliche Plan.",
+    "uncertainty_and_luck": "Es gibt keinen Zufall und keine verdeckten Informationen. Unsicherheit entsteht allein daraus, welche Fortsetzungen der Gegner erkennt und wie weit beide Seiten die zahlreichen Folgen einer Bewegung berechnen können.",
+    "communication": "Verbale Kommunikation ist für das System bedeutungslos; die Auseinandersetzung findet fast vollständig über Züge und sichtbare Drohungen auf dem Brett statt.",
+    "downtime_and_parallel_play": "Während des gegnerischen Zuges beobachtet man dessen Berechnung und bewertet anschließend ein oft deutlich verändertes Brett. Vorausplanung ist möglich, aber nur begrenzt parallel, weil jeder Zug Markerfarben und Bewegungswege verändern kann; bei gründlichen Spielern können Denkpausen spürbar werden.",
+    "humor": "Das Spiel erzeugt weder durch Thema noch durch Regeln regelmäßig Komik. Gelegentliches Lachen über ein Übersehen ist rein situations- und gruppenabhängig.",
+    "emotional_intensity": "Die Atmosphäre bleibt meist kontrolliert, doch überraschende Wendungen, entdeckte Doppelbedrohungen und folgenschwere Übersehfehler können deutliche Anspannung, Triumph oder Bedauern auslösen.",
+    "theme": "YINSH ist nahezu vollständig abstrakt. Die visuelle Yin-und-Yang-Anmutung passt zum Wenden der Marker und zum Wechselspiel der Farben, vermittelt aber keine ausgeprägte Rolle oder Geschichte.",
+    "player_agency": "Alle relevanten Informationen sind offen und es gibt keinen Zufall. Der Verlauf wird nahezu vollständig durch Positionierung, Berechnung, Priorisierung und das Lesen gegnerischer Drohungen bestimmt.",
+    "mistakes_and_recovery": "Ein übersehener Reihenabschluss oder eine zugelassene Doppelbedrohung kann unmittelbar einen Ring kosten und langfristig entscheidend sein. Die selbstschwächende Wertung verhindert jedoch, dass jeder frühe Rückstand automatisch zu wachsender Brettüberlegenheit des Führenden führt."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "blocking",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig brettgebunden und dennoch sehr direkt. Beide Spieler nutzen dasselbe Markermuster, verändern durch Sprünge die Farbe potenziell wichtiger Steine und konkurrieren um Linien, Zugwege und taktische Tempi. Ein Zug lässt sich kaum nur nach seinem eigenen Nutzen bewerten, weil er fast immer auch die gegnerischen Reihen und Ringoptionen verändert.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "threat_assessment",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Man entscheidet, welcher Ring einen Marker setzt, in welche Richtung er zieht, welche Marker dabei gewendet werden und wo der Ring für spätere Züge landet. Dabei müssen unmittelbare Reihen, gegnerische Antworten, künftige Bewegungsachsen und die langfristige Verteilung der eigenen Ringe gemeinsam berücksichtigt werden.",
+    "interesting_dilemmas": "Ein Zug kann eine eigene Reihe verlängern, zugleich aber gegnerische Marker günstig wenden oder einen wichtigen Ring aus einer zentralen Position entfernen. Auch ein schneller Reihenabschluss ist nicht nur positiv: Er bringt den Sieg näher, reduziert aber die eigene Zahl an Ringen und damit die Flexibilität. Häufig steht die Abwehr einer sichtbaren Drohung gegen den Aufbau einer stärkeren Gegen- oder Doppelbedrohung.",
+    "mistake_impact": "high",
+    "mistake_description": "Taktische Überseher können sofort eine Fünferreihe oder eine nicht mehr vollständig abwehrbare Doppelbedrohung ermöglichen. Strategisch schlechte Ringpositionen wirken über mehrere Züge nach, weil sie Bewegungsrichtungen und Zugriff auf relevante Markerketten einschränken.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions"
+    ],
+    "description": "Der Zustand des Spiels ist vollständig sichtbar und deterministisch. Unvorhersehbarkeit entsteht durch die große Zahl sinnvoller Ringbewegungen, die mehrschichtigen Folgen des Markerwendens und die Frage, welche taktischen Ressourcen der Gegner erkennt.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstraktes Wechselspiel zweier Farben mit Yin-und-Yang-Anklängen",
+    "integration_level": "decorative",
+    "description": "Das Wenden schwarzer und weißer Marker sowie der gegenläufige Zusammenhang von Fortschritt und abnehmender Stärke spiegeln lose die Idee von Gegensätzen und Balance. Das Spiel vermittelt jedoch keine konkrete Handlung, Welt oder Rolle; seine Bedeutung entsteht primär aus der geometrischen Struktur.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Marker der Gegner wendet, prüft neu entstandene Reihen und sucht nach unmittelbaren Drohungen oder taktischen Antworten. Da sich die Stellung mit jedem Zug substanziell verändern kann, ist Beobachtung wichtiger als das starre Vorplanen einer eigenen Zugfolge.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "satisfaction",
+      "pressure"
+    ],
+    "secondary": [
+      "anticipation",
+      "surprise",
+      "regret",
+      "triumph",
+      "frustration",
+      "accomplishment"
+    ],
+    "description": "Typisch ist die konzentrierte Befriedigung, eine mehrzügige Drohung oder elegante Wendesequenz zu erkennen. Druck entsteht, wenn mehrere Reihen gleichzeitig gefährlich werden. Übersehene Diagonalen und unerwartete Farbwechsel erzeugen Überraschung und Bedauern, während ein erzwungener Reihenabschluss ein klares Gefühl taktischer Leistung vermittelt."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [
+      "none"
+    ],
+    "description": "Humor ist kein Bestandteil des vorgesehenen Spielerlebnisses; die Partie ist überwiegend still, konzentriert und ernsthaft.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt besteht im direkten Kampf um Linien und Tempi. Man dreht gegnerische Marker, unterbricht Reihen, besetzt oder verlässt Schlüsselpositionen und versucht, mehrere Wertungsdrohungen zugleich aufzubauen. Es gibt kein Take-that außerhalb der gemeinsamen Brettlogik.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Zugregel selbst ist klar und wiederholt sich konsistent, doch die Bewertung eines Zuges kann anspruchsvoll sein. Kurze, präzise Züge wechseln sich je nach Spielstil mit längeren Berechnungsphasen ab; nach der Ausführung ist die Veränderung des Bretts unmittelbar sichtbar.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Es gibt keine simultanen Aktionen und keine Reaktionen außerhalb des eigenen Zuges. Fremde Züge bleiben dennoch relevant, weil man die veränderten Farben und Linien verfolgen muss. Bei intuitivem Spiel ist die Wartezeit moderat, bei gründlicher Variantenberechnung kann sie deutlich anwachsen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur ist knapp und konsistent, während die Beherrschung stark von Mustererkennung, Variantenberechnung, Ringmobilität und dem Aufbau mehrfacher Drohungen abhängt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die anfängliche Platzierung der Ringe legt langfristige Bewegungsachsen und Einflussbereiche fest. Danach entstehen zunächst lockere Markerstrukturen, deren spätere Bedeutung noch nicht immer offensichtlich ist.",
+    "midgame": "Das Brett verdichtet sich, Markerketten werden länger und Farbwechsel betreffen zunehmend mehrere relevante Linien. Doppelbedrohungen, Tempozüge und die Mobilität einzelner Ringe rücken in den Mittelpunkt.",
+    "endgame": "Mit weniger eigenen Ringen sinkt die Flexibilität, während jede weitere Reihe unmittelbar siegentscheidend werden kann. Das Brett kann zugleich offener werden, weil gewertete Markerreihen entfernt werden; dadurch bleiben taktische Wendungen möglich.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "high",
+    "strategic_variety": "very_high",
+    "group_variability": "medium",
+    "description": "Es gibt kaum wechselnden Inhalt und keinen Zufallsaufbau. Die große Zahl möglicher Ringplatzierungen, Bewegungsfolgen und entstehender Markermuster sorgt dennoch für stark unterschiedliche Stellungen. Wiederspielreiz entsteht vor allem aus wachsender Mustererkennung, neuen strategischen Ideen und der Anpassung an den Stil des Gegners."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele schwer vergleichbare Ringbewegungen",
+      "why_it_may_bother_some_players": "Da ein Zug mehrere Marker wenden, Reihen verändern und den Ring neu positionieren kann, können gründliche Spieler lange Varianten berechnen und den Spielfluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Taktische Überseher werden deutlich bestraft",
+      "why_it_may_bother_some_players": "Eine übersehene Linie oder Doppelbedrohung kann einen dauerhaften Wertungsnachteil erzeugen, ohne dass Zufall oder verdeckte Informationen als Erklärung dienen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Nahezu vollständig abstraktes Spielgeschehen",
+      "why_it_may_bother_some_players": "Wer Motivation aus Rollen, Weltaufbau oder erzählerischen Ereignissen zieht, findet hier fast ausschließlich geometrische und taktische Bedeutung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Ein klarer taktischer Rückstand ist schwer aufzuholen",
+      "why_it_may_bother_some_players": "Die selbstschwächende Wertung bremst den Führenden zwar, doch gegen präzises Spiel lassen sich verlorene Tempi und zugelassene Drohungsstrukturen oft nur begrenzt reparieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Hohe Anforderungen an räumliche Mustererkennung",
+      "why_it_may_bother_some_players": "Diagonale Linien, Farbwechsel und künftige Ringwege müssen gleichzeitig erfasst werden; wer solche abstrakten Brettmuster schwer liest, kann sich dauerhaft orientierungslos fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Duelle mit vollständiger Information mögen",
+      "gerne räumliche Muster, Linien und mehrzügige Drohungen analysieren",
+      "eine enge Verbindung aus langfristiger Positionierung und taktischer Anpassung suchen",
+      "direkte Interaktion ohne Zufall, Verhandlung oder Sondereffekte bevorzugen",
+      "Freude daran haben, ein knappes Regelsystem über viele Partien zunehmend besser zu verstehen",
+      "mit folgenreichen eigenen Fehlern und einem starken Leistungsgefälle umgehen können"
+    ],
+    "less_suitable_for_players_who": [
+      "Thema, Rollen oder erzählerische Ereignisse als zentrale Motivation benötigen",
+      "Zufall oder verdeckte Informationen als Ausgleich unterschiedlicher Spielstärke wünschen",
+      "lange Denkpausen bei offenen, berechenbaren Stellungen vermeiden möchten",
+      "räumliche Linienmuster und abstrakte Vorausberechnung anstrengend finden",
+      "Fehler lieber schnell und ohne dauerhafte Folgen korrigieren möchten",
+      "soziale Kommunikation, Humor oder Verhandlung am Tisch suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "controlled",
+      "abstract",
+      "high_agency",
+      "deterministic",
+      "reactive",
+      "spatial",
+      "unforgiving",
+      "serious"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "deterministic_abstract_strategy",
+      "tactical_line_building",
+      "shared_board_positional_conflict",
+      "perfect_information_duel"
+    ],
+    "primary_experience_family": "Abstraktes Strategiespiel mit vollständiger Information",
+    "secondary_experience_families": [
+      "Räumliches Taktikduell",
+      "Linienbildungs- und Mustererkennungsspiel",
+      "Deterministischer Positionskampf"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "YINSH ist ein deterministisches abstraktes Duell auf einem gemeinsamen hexagonalen Raster. Man bewegt Ringe über Markerketten, wendet dabei übersprungene Marker und versucht, Reihen aus fünf eigenen Markern zu bilden. Jeder Zug verändert zugleich Linien, Farben, Bewegungswege und die Position eines Rings, weshalb räumliche Planung und taktische Neubewertung eng verbunden sind. Die Interaktion ist sehr hoch, obwohl weder gesprochen noch mit Sondereffekten angegriffen wird: Beide Seiten formen dasselbe Brett und können gegnerische Chancen direkt umkehren. Zufall und verdeckte Informationen fehlen vollständig. Besonders ist, dass eine gewertete Reihe zwar dem Sieg näherbringt, aber das Entfernen eines eigenen Rings verlangt und damit die künftige Flexibilität senkt. Geeignet ist es vor allem für Spieler, die anspruchsvolle, kontrollierte und konfrontative Denksportduelle mit hoher Eigenverantwortung mögen.",
+    "preference_match_signals": [
+      "mag deterministische Spiele ohne Zufall",
+      "mag räumliche Mustererkennung",
+      "mag direkte Spielerinteraktion",
+      "mag langfristige Planung und taktische Anpassung",
+      "mag vollständige Information",
+      "mag knappe Regeln mit hoher strategischer Tiefe",
+      "mag konfrontative Duelle"
+    ],
+    "preference_mismatch_signals": [
+      "möchte ein starkes Thema oder eine Geschichte",
+      "mag keine folgenreichen eigenen Fehler",
+      "möchte wenig Variantenberechnung",
+      "mag keine abstrakten räumlichen Aufgaben",
+      "sucht soziale Kommunikation oder Verhandlung",
+      "wünscht Zufall als Ausgleich unterschiedlicher Spielstärke"
+    ],
+    "comparison_keywords": [
+      "abstract_strategy",
+      "perfect_information",
+      "deterministic",
+      "spatial_duel",
+      "marker_flipping",
+      "line_building",
+      "positional_conflict",
+      "high_interaction",
+      "high_agency",
+      "tactical_adaptation",
+      "long_term_planning",
+      "double_threats",
+      "self_balancing_progress"
+    ],
+    "embedding_text": "YINSH ist ein abstraktes, deterministisches Strategiespiel auf einem gemeinsamen hexagonalen Raster. Die Spieler platzieren und bewegen Ringe, legen dabei Marker ab und wenden alle Marker, die bei einer geradlinigen Bewegung übersprungen werden. Ziel ist es, Reihen aus fünf eigenen Markern zu bilden. Eine gewertete Reihe wird entfernt und zwingt den erfolgreichen Spieler zugleich, einen eigenen Ring vom Brett zu nehmen. Dieser gegenläufige Fortschritt ist der zentrale Kniff: Man nähert sich dem Sieg, verliert aber Bewegungsoptionen und Brettpräsenz. Entscheidungen verbinden räumliche Mustererkennung, langfristige Ringpositionierung, Tempo und unmittelbare Drohungsabwehr. Ein Zug kann eigene Linien stärken, gegnerische Marker umdrehen, neue Bewegungswege schaffen und zugleich eine unerwartete Gegenchance eröffnen. Die Interaktion ist sehr hoch, weil beide Seiten dasselbe Markermuster formen; es gibt jedoch keine Verhandlung, Kommunikation oder zufällige Konfrontation. Alle Informationen sind offen, Zufall fehlt vollständig, und das Kontrollgefühl ist entsprechend hoch. Unsicherheit entsteht aus der kombinatorischen Tiefe und den Absichten des Gegners. Die Atmosphäre ist konzentriert, analytisch und angespannt. Doppelbedrohungen und übersehene Diagonalen erzeugen Triumph, Druck, Überraschung und Bedauern. Das Thema bleibt dekorativ und liefert kaum Erzählung. Mögliche Reibungspunkte sind lange Denkpausen, hohe Anforderungen an räumliche Übersicht und die deutliche Bestrafung taktischer Fehler. Das Spiel passt besonders zu Spielern, die vollständige Information, direkte Positionskämpfe, knappe Regeln und langfristig erlernbare strategische Tiefe mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Wahrgenommene Downtime und Analyseparalyse hängen stark von Spielstärke und individuellem Berechnungsstil ab.",
+      "Das tatsächliche Comeback-Potenzial variiert mit dem Spielniveau; der selbstschwächende Wertungsmechanismus hilft dem Zurückliegenden, kompensiert gegen präzises Spiel aber nicht jeden frühen Nachteil."
+    ]
+  }
+}

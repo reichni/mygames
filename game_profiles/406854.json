@@ -1,0 +1,332 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Odin",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Odin ist ein schnelles Ablegespiel, in dem man einzelne Karten oder gleichfarbige beziehungsweise gleichwertige Kartengruppen ausspielt und dabei den zuletzt gelegten Zahlenwert übertreffen muss. Nach jedem Zug nimmt man eine Karte der vorherigen Auslage auf, sodass das Verbessern der eigenen Hand zugleich neue Probleme schafft. Der Reiz liegt in knapper Handplanung, gutem Timing und plötzlichen Wendungen kurz vor dem Rundenende.",
+    "core_hook": "Jeder erfolgreiche Angriff auf die Auslage zwingt einen, eine Karte daraus zurückzunehmen, wodurch starke Kombinationen zugleich den nächsten Zug vorbereiten oder die eigene Hand wieder verschlechtern.",
+    "player_mindset": "Welche Karten kann ich jetzt als möglichst starke Gruppe abwerfen, welche Karte muss ich dafür zurücknehmen, und wie verhindere ich, dass jemand vor meinem nächsten Zug die Runde beendet?",
+    "one_paragraph_summary": "Odin verdichtet Handmanagement und Climbing auf wenige, folgenreiche Entscheidungen. Karten dürfen einzeln oder als Gruppe gleicher Farbe beziehungsweise gleichen Werts gespielt werden; ihre Anordnung bildet eine Zahl, die über der aktuellen Auslage liegen muss. Weil anschließend eine Karte der überbotenen Auslage auf die Hand wandert, schrumpft diese nicht so geradlinig, wie es zunächst scheint. Man beobachtet daher Handgrößen, verfügbare Kombinationen und das Risiko eines abrupten Rundenendes. Das Spiel bleibt leicht zugänglich, ist aber taktischer als ein reines Glücks-Ablegespiel und kann durch Kartenziehen sowie schwer passende Restkarten spürbar schwanken."
+  },
+  "core_experience": {
+    "what_you_do": "Man versucht, die eigene Kartenhand möglichst weit zu leeren. Dazu spielt man eine einzelne Karte oder mehrere Karten mit gemeinsamer Farbe beziehungsweise gemeinsamem Wert und ordnet deren Ziffern zu einer Zahl an, die die aktuelle Auslage übertrifft. Anschließend nimmt man eine Karte aus der überbotenen Auslage auf die Hand; kann oder will man nicht spielen, zieht man stattdessen eine Karte. Sobald jemand die Hand leert oder nach einem Zug nur noch eine Karte hält, endet die Runde, und verbliebene Karten zählen als Minuspunkte.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Kombinationen formen und auflösen",
+        "explanation": "Man wägt ab, welche Farb- oder Wertgruppen sofort viele Karten entsorgen und welche Karten als Bausteine für spätere Züge erhalten bleiben sollten."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Moment zum Leeren der Hand finden",
+        "explanation": "Da eine Runde überraschend enden kann, ist nicht nur die Stärke eines Zuges wichtig, sondern auch, wann man eine große Gruppe ausspielt und welche Resthand danach bleibt."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit wechselnden Auslagen improvisieren",
+        "explanation": "Jeder fremde Zug verändert die zu überbietende Zahl und bietet andere Karten zur Rücknahme an, sodass langfristige Pläne regelmäßig angepasst werden müssen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Tempo gegen Handqualität abwägen",
+        "explanation": "Ein großer Abwurf bringt das Rundenende näher, kann aber eine unhandliche Rücknahmekarte hinterlassen oder wertvolle Anschlusskombinationen zerstören."
+      }
+    ],
+    "distinctive_traits": [
+      "Mehrkartenzüge beruhen nicht auf Straßen, sondern auf gleicher Farbe oder gleichem Wert, wodurch sich zwei unterschiedliche Arten von Kombinationen überlagern.",
+      "Die ausgespielten Ziffern dürfen zu einer möglichst hohen Zahl angeordnet werden; dadurch zählt nicht nur die Kartengruppe, sondern auch ihre Reihenfolge.",
+      "Nach einem erfolgreichen Zug kehrt genau eine Karte der vorherigen Auslage auf die eigene Hand zurück, sodass Ablegen und Aufnehmen unmittelbar gekoppelt sind.",
+      "Das Rundenende kann bereits mit einer einzelnen verbliebenen Handkarte ausgelöst werden, was das Tempo gegenüber vielen klassischen Ablegespielen verschärft.",
+      "Verbliebene Karten werden nach ihren Zahlenwerten bestraft, weshalb hohe Karten zugleich nützliche Überbietungswerkzeuge und gefährliche Restlasten sind."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 1,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist indirekt, aber ständig relevant: Jeder Zug setzt die nächste Hürde, verändert die zur Rücknahme verfügbaren Karten und kann die Runde beenden. Man greift niemanden direkt an, beeinflusst aber fortlaufend dessen Optionen und Zeitfenster.",
+    "tension": "Spannung entsteht vor allem durch schrumpfende Hände und die Möglichkeit, dass jemand mit einem großen Abwurf unvermittelt auf eine oder keine Karte fällt. Je näher mehrere Personen dem Rundenende kommen, desto riskanter wird jeder zusätzliche Zug.",
+    "confrontation": "Es gibt weder Angriffe noch Besitzzerstörung. Konfrontation zeigt sich nur darin, anderen eine ungünstige Auslage zu hinterlassen oder das Rundenende auszulösen, bevor sie ihre teuren Karten loswerden.",
+    "planning_vs_reacting": "Man kann Farb- und Wertgruppen vorbereiten und eine gewünschte Resthand planen, doch die aktuelle Auslage und die von anderen gesetzte Zahl erzwingen häufig kurzfristige Anpassungen. Gute Planung besteht deshalb eher aus flexiblen Anschlussmöglichkeiten als aus einer festen Zugfolge.",
+    "uncertainty_and_luck": "Die Kartenhand und spätere Nachziehkarten bestimmen stark, welche Kombinationen verfügbar sind. Fremde Züge sind ebenfalls schwer vollständig vorherzusagen. Innerhalb dieser Grenzen bestehen jedoch echte Entscheidungen über Gruppengröße, Zahlenanordnung, Rücknahmekarte und Zeitpunkt des Abwurfs.",
+    "communication": "Verbale Kommunikation ist für das Spiel praktisch nicht erforderlich. Kommentare über überraschende Züge oder drohende Rundenenden können die Atmosphäre beleben, haben aber keine regeltechnische Funktion.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und die aktuelle Auslage muss beobachtet werden. Vorausplanung ist nur begrenzt parallel möglich, weil jeder Zug die zu überbietende Zahl und die verfügbaren Rücknahmekarten verändert; dennoch bleibt die Wartezeit gering.",
+    "humor": "Humor entsteht höchstens aus unerwartet großen Kombinationen, missglückten Resthänden oder Schadenfreude über eine unpassende Rücknahmekarte. Er ist kein tragender Bestandteil des Systems.",
+    "emotional_intensity": "Die kurzen Runden erzeugen konzentrierte Anspannung, kleine Triumphmomente und gelegentliche Frustration über schlechte Karten. Die Emotionen sind deutlich, bleiben aber meist leichter als in stark konfrontativen oder langfristig bestrafenden Spielen.",
+    "theme": "Die nordische Benennung und Gestaltung geben dem Spiel Identität, erklären aber die abstrakten Zahlen-, Farb- und Ablegeregeln kaum. Das Erlebnis ist primär das eines kompakten Kartenspiels.",
+    "player_agency": "Trotz relevanter Kartenvarianz kann man durch geschickte Gruppierung, Zahlenanordnung und Auswahl der aufgenommenen Karte viel beeinflussen. Nicht jede Hand bietet gleich gute Chancen, doch Entscheidungen bestimmen häufig, wie effizient man sie verwertet.",
+    "mistakes_and_recovery": "Eine schlecht gewählte Rücknahmekarte oder das voreilige Auflösen einer Gruppe kann die Resthand erheblich verschlechtern. Wegen kurzer Runden, neuer Karten und wechselnder Auslagen sind Fehler jedoch selten dauerhaft vernichtend; Aufholchancen bestehen sowohl innerhalb einer Runde als auch über die Gesamtpartie."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Alle spielen auf dieselbe fortlaufende Auslage und bestimmen damit, welche Zahl als Nächstes überboten werden muss. Die Handgrößen der anderen erzeugen Zeitdruck, und eine bewusst hohe oder strukturell ungünstige Auslage kann deren Möglichkeiten einschränken. Die Interaktion bleibt vollständig systemvermittelt: Es gibt keine Verhandlungen, Angriffe oder gezielte Kartenentnahme aus fremden Händen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "tactical_adaptation",
+      "timing",
+      "risk_management",
+      "prioritization",
+      "opportunism",
+      "tempo_management"
+    ],
+    "description": "Die Kernentscheidung lautet, ob man jetzt eine kleine, flexible Kombination oder einen großen, tempobringenden Abwurf nutzt. Dabei ordnet man Ziffern für den nötigen Zahlenwert, prüft die entstehende Resthand und wählt aus der alten Auslage eine Karte, die möglichst gut an vorhandene Farben oder Werte anschließt.",
+    "interesting_dilemmas": "Große Gruppen reduzieren die Hand schnell, verbrauchen aber oft mehrere gut verknüpfte Karten auf einmal. Hohe Karten überbieten zuverlässig, sind jedoch teuer, falls die Runde endet. Eine attraktive Rücknahmekarte kann einen Zug langfristig verbessern, während eine möglichst unbrauchbare Karte für den nächsten Spieler die unmittelbare Rennsituation beeinflusst.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehler zeigen sich häufig erst in der Resthand: Eine isolierte hohe Karte oder eine zerstörte Farb- beziehungsweise Wertgruppe kann zusätzliche Züge und Minuspunkte verursachen. Die Folgen sind spürbar, aber durch neue Auslagen und Kartenziehen nicht immer endgültig.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "hidden_information"
+    ],
+    "description": "Die eigenen Karten sind bekannt, fremde Hände jedoch nur über Handgröße und bisherige Züge grob einschätzbar. Zufällige Anfangshände und Nachziehkarten beeinflussen die Qualität möglicher Gruppen, während jeder fremde Zug die aktuelle Hürde verändert. Dadurch bleibt das unmittelbare Problem klar, der weitere Verlauf aber nur begrenzt planbar.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstrakt dargestellte nordische Krieger und Götterwelt",
+    "integration_level": "decorative",
+    "description": "Die nordische Rahmung prägt Namen und Illustration, während das eigentliche Spiel aus Farben, Zahlen, Gruppenbildung und Überbieten besteht. Die Entscheidungen vermitteln weder Kampf noch Mythologie in nennenswertem Maß.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tactical",
+      "competitive",
+      "tense",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, wie hoch die neue Auslage ist, welche Karten dort liegen, wie viele Karten die anderen noch halten und ob der eigene vorbereitete Zug weiterhin möglich ist. Weil die Lage sich nach fast jedem Zug ändert, bleibt Beobachtung sinnvoll, ohne dass dauernde Reaktionen oder Gespräche nötig wären.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "satisfaction",
+      "cleverness",
+      "pressure"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "relief",
+      "regret",
+      "triumph"
+    ],
+    "description": "Befriedigend sind Züge, die viele Karten abwerfen und zugleich eine passende Karte aus der alten Auslage aufnehmen. Druck entsteht, sobald eine fremde Hand fast leer ist und die eigenen hohen Restkarten drohen. Überraschende Mehrkartenzüge sorgen für kurze Spitzen aus Triumph, Erleichterung oder Frust."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "schadenfreude",
+      "player_interaction"
+    ],
+    "description": "Komische Momente entstehen eher beiläufig, etwa wenn eine scheinbar sichere Führung durch einen großen Abwurf endet oder jemand immer wieder eine unpassende Karte aufnehmen muss. Das System zielt jedoch stärker auf taktische Spannung als auf Lachen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Der Konflikt besteht im Wettlauf um die leere Hand und im Setzen einer Auslage, die andere übertreffen müssen. Man kann Gegner unter Druck setzen, aber weder ihre Karten stehlen noch ihren aufgebauten Spielbereich zerstören.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in raschen, klaren Zügen: Kombination prüfen, Zahl bilden, ausspielen und eine Karte zurücknehmen. Der Rhythmus beschleunigt sich gefühlt, wenn Hände kleiner werden, kann aber kurz stocken, wenn mehrere Anordnungen und Rücknahmekarten verglichen werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit ist gewöhnlich kurz. Vollständiges Vorausplanen ist zwar kaum möglich, doch das Beobachten der neuen Auslage und fremder Handgrößen hält die Beteiligung zwischen den eigenen Zügen aufrecht.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verstanden; Können zeigt sich darin, Gruppen nicht nur nach sofortigem Kartenabbau, sondern nach Resthand, Rücknahmekarte, Tempo und drohendem Rundenende zu bewerten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sondiert man die Hand, erkennt Farb- und Wertgruppen und versucht, flexible Verbindungen nicht vorschnell aufzubrechen. Der unmittelbare Druck ist noch begrenzt.",
+    "midgame": "Die Hände werden ungleich groß, Auslagen höher und Rücknahmekarten wichtiger. Man muss zunehmend zwischen effizientem Abwerfen und dem Erhalt einer spielbaren Reststruktur wählen.",
+    "endgame": "Sobald jemand nur noch wenige Karten hält, kann jeder Zug der letzte sein. Große Gruppen und überraschende Zahlenanordnungen erzeugen einen kurzen, oft abrupten Schlussspurt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Das Material und die Regeln bleiben konstant, doch unterschiedliche Hände, Kartenfolgen und Auslagen erzeugen laufend neue Kombinationsprobleme. Die strategische Grundidee verändert sich wenig; die taktischen Wege, Handstrukturen und Zeitpunkte des Rundenendes variieren dagegen stark."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleich starke Kartenhände und Nachziehkarten",
+      "why_it_may_bother_some_players": "Manche Hände bilden früh große, gut verknüpfte Gruppen, während andere stärker auf passende Auslagen oder glückliches Nachziehen angewiesen sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Runden können überraschend enden",
+      "why_it_may_bother_some_players": "Ein großer Mehrkartenzug kann die Runde beenden, bevor andere ihre teuren Restkarten noch einmal ausspielen können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Ungünstige Restkarten nach einem schlecht getimten Zug",
+      "why_it_may_bother_some_players": "Wer eine flexible Gruppe zu früh auflöst oder eine unpassende Karte zurücknimmt, kann mit wenigen, aber schwer spielbaren und punkteträchtigen Karten zurückbleiben.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstrakte Umsetzung des nordischen Themas",
+      "why_it_may_bother_some_players": "Wer aus dem Titel ein erzählerisches oder atmosphärisch stark eingebundenes Wikingerspiel erwartet, findet hauptsächlich ein Zahlen- und Farbkartenspiel.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Kartenspiele mit schnell wechselnden taktischen Problemen mögen",
+      "gerne Kartenhände nach mehreren überlappenden Gruppierungsmerkmalen optimieren",
+      "den Zeitpunkt eines großen Abwurfs wichtiger finden als langfristigen Engine-Aufbau",
+      "indirekte Interaktion und ein sichtbares Rennen ohne persönliche Angriffe bevorzugen",
+      "mit moderatem Kartenglück leben können, solange Entscheidungen über Timing und Handstruktur relevant bleiben",
+      "kurze Züge und geringe Wartezeit schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig planbare oder nahezu deterministische Kartenspiele suchen",
+      "ein stark thematisches Erlebnis mit Rollen- oder Geschichtenbildung erwarten",
+      "zufällige Anfangshände und Nachziehkarten als grundsätzlich unfair empfinden",
+      "abrupte Rundenenden durch überraschende Mehrkartenzüge nicht mögen",
+      "Verhandlungen, Bluff oder intensive soziale Kommunikation als Kern eines Kartenspiels wünschen",
+      "eine langfristig wachsende Strategie statt wiederholter taktischer Handprobleme bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "race_like",
+      "low_downtime",
+      "hand_management",
+      "climbing_game",
+      "abstract",
+      "controlled",
+      "competitive"
+    ],
+    "similar_experience_tags": [
+      "tactical_climbing_game",
+      "hand_management_race",
+      "indirectly_interactive_card_game",
+      "combination_shedding_game",
+      "tempo_driven_card_game"
+    ],
+    "primary_experience_family": "Taktisches Climbing- und Ablegespiel",
+    "secondary_experience_families": [
+      "Handmanagement",
+      "Kartenrennen",
+      "Kombinationsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Odin ist ein kompaktes Climbing- und Ablegespiel, in dem einzelne Karten oder Gruppen gleicher Farbe beziehungsweise gleichen Werts eine bestehende Zahl überbieten. Die Ziffern einer Gruppe dürfen angeordnet werden, doch nach jedem erfolgreichen Zug muss eine Karte der alten Auslage aufgenommen werden. Dadurch verbindet jeder Abwurf unmittelbaren Fortschritt mit der Frage, welche Resthand und welche Anschlusskombination entstehen. Die Interaktion ist indirekt, aber relevant: Fremde Züge setzen die nächste Hürde, verändern verfügbare Rücknahmekarten und können die Runde überraschend beenden. Planung ist möglich, bleibt jedoch taktisch und flexibel, weil Kartenverteilung und Gegneraktionen den Verlauf prägen. Das Spiel passt zu Menschen, die schnelles Handmanagement, Timing, moderate Varianz und ein angespanntes Rennen ohne direkte Angriffe mögen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag Handmanagement",
+      "mag kompakte Climbing-Spiele",
+      "mag indirekte Spielerinteraktion",
+      "mag Timing- und Tempoentscheidungen",
+      "mag kurze Züge und geringe Downtime",
+      "akzeptiert moderates Kartenglück"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Kartenzufall",
+      "erwartet starke thematische Integration",
+      "mag keine abrupten Rundenenden",
+      "sucht langfristigen Engine-Aufbau",
+      "möchte Verhandlung oder Bluff",
+      "bevorzugt vollständig planbare Spiele"
+    ],
+    "comparison_keywords": [
+      "climbing",
+      "shedding",
+      "hand_management",
+      "tactical",
+      "reactive",
+      "timing",
+      "tempo",
+      "indirect_interaction",
+      "card_combinations",
+      "racing",
+      "moderate_luck",
+      "low_downtime",
+      "abstract"
+    ],
+    "embedding_text": "Odin ist ein schnelles, abstraktes Climbing- und Ablegekartenspiel mit taktischem Handmanagement. Man spielt eine einzelne Karte oder eine Gruppe mit gleicher Farbe beziehungsweise gleichem Wert und ordnet deren Ziffern zu einer Zahl, die die aktuelle Auslage übertrifft. Danach muss eine Karte der überbotenen Auslage auf die eigene Hand genommen werden. Fortschritt ist deshalb nie völlig kostenlos: Ein großer Abwurf verkleinert die Hand, kann aber eine ungünstige Restkarte erzeugen oder eine wertvolle Kombination auflösen. Zentrale Entscheidungen betreffen Gruppengröße, Zahlenanordnung, Rücknahmekarte, Tempo und den Zeitpunkt, zu dem man auf eine oder keine Karte fällt. Die Interaktion ist indirekt, aber kontinuierlich. Andere setzen die nächste Zahlenhürde, verändern die verfügbaren Karten und können die Runde überraschend beenden; direkte Angriffe, Verhandlungen und Bluff fehlen. Das Spielgefühl ist fokussiert, flott, opportunistisch und zunehmend angespannt, sobald Hände schrumpfen. Planung bleibt mittelfristig, weil zufällige Hände, Nachziehkarten und gegnerische Züge häufige Anpassung verlangen. Kartenglück beeinflusst die Qualität möglicher Gruppen, während geschicktes Timing und flexible Handstruktur deutliche Kontrolle geben. Das nordische Thema ist überwiegend dekorativ. Typische Emotionen sind Antizipation, Befriedigung über elegante Mehrkartenzüge, Druck durch drohende Rundenenden und gelegentliche Frustration über isolierte hohe Karten. Passend ist Odin für Fans kompakter, reaktiver Kartenspiele mit geringer Downtime; weniger passend für Menschen, die starke Thematik, langfristigen Aufbau oder nahezu vollständige Planbarkeit suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke von Kartenglück und Aufholchancen kann je nach Gruppengröße, Erfahrung und Anzahl gespielter Runden variieren."
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": 251247,
+  "name": "Wasserkraft",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2019,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 90,
+  "maxPlaytime": 180,
+  "complexity": 4.12,
+  "rating": 8.13,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 2,
+    "communication": 2,
+    "group_dependency": 6,
+    "downtime": 6,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 5,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 9,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag hohe Spielerinteraktion",
+    "mag langfristige Infrastrukturplanung",
+    "mag räumliche Ressourcensteuerung",
+    "mag geringen Zufall und hohe Eigenverantwortung",
+    "mag taktische Anpassung innerhalb strategischer Pläne",
+    "mag harte Konkurrenz um gemeinsame Ressourcen",
+    "mag thematisch integrierte Wirtschaftssysteme"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine dauerhaften Blockaden",
+    "möchte hohe Fehlertoleranz",
+    "mag keine direkte wirtschaftliche Konfrontation",
+    "möchte wenig Analyseparalyse",
+    "bevorzugt starke Aufholmechanismen",
+    "sucht ein lockeres oder humorvolles Spiel",
+    "möchte weitgehend unabhängig vom Spielplan der anderen optimieren"
+  ],
+  "comparison_keywords": [
+    "high_interaction",
+    "infrastructure",
+    "water_flow",
+    "network_building",
+    "worker_placement",
+    "resource_denial",
+    "spatial",
+    "strategic",
+    "tactical_adaptation",
+    "low_luck",
+    "high_agency",
+    "unforgiving",
+    "asymmetry",
+    "shared_board",
+    "economic_conflict"
+  ],
+  "short_profile": {
+    "elevator_description": "Man errichtet in einem gemeinsam genutzten Gebirgssystem Dämme, Leitungen und Kraftwerke, staut Wasser und leitet es zur Stromproduktion durch das eigene Netz. Der Reiz liegt in langfristiger Infrastrukturplanung unter scharfem Konkurrenzdruck: Wasser, Bauplätze, Aufträge und Aktionsfelder sind umkämpft, und fremde Bauten können den Wert eigener Investitionen drastisch verändern. Die Partie fühlt sich methodisch, eng und konfrontativ an, mit wenigen zufälligen Auswegen aus strategischen Fehlern.",
+    "core_hook": "Wasser fliesst physisch durch ein gemeinsam kontrolliertes Netz, sodass jede neue Staustufe und Leitung zugleich Produktionsmaschine und Eingriff in die Pläne der Konkurrenz ist.",
+    "player_mindset": "Wo wird das Wasser künftig verfügbar sein, wie sichere ich seinen Weg durch meine Infrastruktur, und welche entscheidende Position muss ich besetzen, bevor es jemand anderes tut?"
+  },
+  "compact_summary": "Wasserkraft ist ein hochinteraktives Infrastrukturspiel, in dem Dämme, Leitungen und Kraftwerke in einem gemeinsamen Gebirgssystem errichtet werden. Wasser fliesst topografisch durch dieses von allen veränderte Netz, kann gestaut, umgeleitet und nach einer Produktion flussabwärts erneut genutzt werden. Der Kernreiz liegt in langfristiger räumlicher Planung, dem Timing grosser Produktionszüge und der Konkurrenz um Wasser, Bauplätze, Aufträge und Aktionsfelder. Zufall spielt eine geringe Rolle; Unsicherheit entsteht vor allem durch gegnerische Entscheidungen. Die Partie wirkt analytisch, angespannt und konfrontativ, belohnt flexible Planung und bestraft frühe Infrastruktur- oder Wirtschaftsfehler deutlich. Sie passt besonders zu Spielern, die harte Interaktion, hohe Eigenverantwortung und thematisch schlüssige Wirtschaftssysteme mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "langfristige Infrastruktur aufbauen und zugleich ständig gegnerische Pläne beobachten möchten",
+      "harte Konkurrenz um gemeinsame Ressourcen und dauerhafte Positionen mögen",
+      "Freude an räumlicher Planung, Logistik und mehrstufigen Produktionsketten haben",
+      "geringen Zufall und eine starke Abhängigkeit von eigenen Entscheidungen bevorzugen",
+      "bereit sind, einen strategischen Plan nach gegnerischen Eingriffen taktisch umzubauen",
+      "befriedigende Kombinationszüge mögen, die Produktion, Auftrag, Einkommen und Wertung verbinden",
+      "thematisch nachvollziehbare Wirtschaftssysteme mit hoher mechanischer Verzahnung schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört am eigenen Tableau optimieren möchten",
+      "dauerhafte Blockaden oder die Entwertung langfristiger Investitionen frustrierend finden",
+      "nach frühen Fehlern starke automatische Aufholhilfen erwarten",
+      "kurze, intuitiv entscheidbare Züge ohne umfangreiche Vorausberechnung bevorzugen",
+      "direkte Konkurrenz um knappe Ressourcen vermeiden möchten",
+      "ein lockeres, humorvolles oder kommunikatives Spielerlebnis suchen",
+      "hohe strategische Verantwortung als belastend statt reizvoll empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Infrastrukturfehler wirken lange nach",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein ungünstiger Standort oder eine schlechte Maschinenbindung kann den wirtschaftlichen Aufbau über mehrere Runden bremsen, ohne dass das System einen einfachen Neustart innerhalb der Partie bietet."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Dauerhafte Eingriffe in gegnerische Wasser- und Baupläne",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Obwohl keine Bauwerke zerstört werden, können andere den Wasserzufluss kontrollieren oder Schlüsselplätze besetzen und damit langfristige Investitionen deutlich entwerten."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Weitreichende und miteinander gekoppelte Entscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wasserwege, Baukosten, Maschinenrückkehr, Aufträge und Wertungen müssen gleichzeitig bedacht werden; gründliche Spieler können dadurch lange Züge verursachen."
+    },
+    {
+      "type": "snowballing",
+      "aspect": "Einkommen und Infrastruktur können sich gegenseitig verstärken",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer früh zuverlässig produziert und Einkommen freischaltet, erhält mehr Möglichkeiten für weitere starke Züge, während ein schwacher Start die Finanzierung der Aufholjagd erschwert."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte systemische Aufholmechanismen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Rückstände bei Einkommen, Energie und Wasserzugang lassen sich meist nur durch sehr gutes taktisches Spiel oder Fehler der Konkurrenz ausgleichen."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Längere Denkphasen vor entscheidenden Aktionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die hohe Abhängigkeit von aktuellen Plan- und Wasserlagen erschwert parallele Planung, sodass gründliche Berechnungen den Rhythmus merklich verlangsamen können."
+    }
+  ]
+}

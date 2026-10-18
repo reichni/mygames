@@ -1,0 +1,386 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Arkham Horror: Das Kartenspiel – Neuauflage",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein kooperatives Kampagnen-Kartenspiel, in dem Ermittler Schauplätze erkunden, Hinweise sammeln, Gegner bekämpfen und eine fortschreitende Bedrohung eindämmen. Karten aus dem eigenen Deck dienen zugleich als Fähigkeiten, Ausrüstung und Verstärkung für riskante Proben. Der Reiz liegt in der engen Verbindung aus Deckbau, taktischer Zusammenarbeit und einer Geschichte, die Erfolge, Fehlschläge und traumatische Folgen weiterträgt.",
+    "core_hook": "Das eigene Deck verkörpert den Ermittler, während bestandene wie gescheiterte Szenarien die Kampagne dauerhaft und oft ohne schlichtes Gewinnen oder Verlieren verändern.",
+    "player_mindset": "Welche Bedrohung muss jetzt gelöst werden, wer kann sie am effizientesten bewältigen, und wie viele Karten oder Ressourcen dürfen wir für eine unsichere Probe riskieren, ohne für die nächste Krise schutzlos zu sein?",
+    "one_paragraph_summary": "Das Spiel verbindet kooperative Krisenbewältigung mit anpassbarem Deckbau und verzweigtem Kampagnenverlauf. Jede Runde zwingt die Gruppe, knappe Aktionen zwischen Bewegung, Ermittlung, Kampf, Vorbereitung und Schadensbegrenzung aufzuteilen, während der Mythos neue Gegner, Verrat und Zeitdruck erzeugt. Der Chaosbeutel macht Proben unsicher, lässt Risiken aber durch Werte, Karten und Teamhilfe gezielt beeinflussen. Dadurch fühlt sich eine Partie zugleich planbar und prekär an: Gute Rollenverteilung zählt, doch unerwartete Rückschläge verlangen Improvisation. Besonders prägend sind die thematisch eingebetteten Szenarioregeln und die Bereitschaft des Systems, auch Niederlagen als Geschichte fortzuführen."
+  },
+  "core_experience": {
+    "what_you_do": "Man steuert einen Ermittler über miteinander verbundene Schauplätze, entdeckt Hinweise, bekämpft oder umgeht Gegner und erfüllt das jeweilige Szenarioziel, bevor Zeit, Verderben oder körperliche und geistige Belastung die Gruppe überwältigen. Dafür spielt man Karten aus einem individuell konstruierten Deck, verwaltet Ressourcen und Aktionen und verstärkt Proben mit passenden Kartensymbolen. Zwischen Szenarien verbessert man das Deck mit Erfahrung und trägt Konsequenzen wie Trauma, Schwächen oder erzählerische Entscheidungen weiter.",
+    "central_appeal": [
+      {
+        "type": "deckbuilding",
+        "label": "Deckbau als Charakterentwicklung",
+        "explanation": "Kartenauswahl und spätere Aufwertungen definieren Rolle, Stärken und Arbeitsweise eines Ermittlers; das Deck entwickelt sich parallel zur Kampagnengeschichte."
+      },
+      {
+        "type": "cooperation",
+        "label": "Kooperative Rollenverteilung",
+        "explanation": "Die Gruppe muss laufend entscheiden, wer Hinweise beschafft, Gegner bindet, Unterstützung leistet oder eine akute Krise übernimmt. Spezialisierung ist stark, verlangt aber gegenseitige Absicherung."
+      },
+      {
+        "type": "risk_management",
+        "label": "Kalkulierte Proben unter Unsicherheit",
+        "explanation": "Vor jeder wichtigen Probe wägt man ab, wie weit der eigenen Wert über der Schwierigkeit liegen sollte und welche Karten man opfert, obwohl selbst gute Vorbereitung keine absolute Sicherheit garantiert."
+      },
+      {
+        "type": "storytelling",
+        "label": "Konsequenzreiche Kampagnenerzählung",
+        "explanation": "Szenarioausgänge sind häufig abgestuft statt binär. Entscheidungen, gerettete Personen, verpasste Ziele und erlittene Traumata verändern spätere Texte, Karten und Ausgangslagen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation unter wachsendem Druck",
+        "explanation": "Neue Begegnungskarten, Gegner und Chaosmarker können Prioritäten abrupt verschieben, sodass langfristige Rollenpläne ständig in konkrete Rettungsaktionen übersetzt werden müssen."
+      }
+    ],
+    "distinctive_traits": [
+      "Karten sind nicht nur ausgespielte Effekte, sondern können über ihre Symbole zur Verstärkung von Proben eingesetzt werden; dadurch konkurriert langfristiger Nutzen ständig mit unmittelbarer Sicherheit.",
+      "Der Chaosbeutel erzeugt eine veränderliche Wahrscheinlichkeitslandschaft, deren Markerzusammensetzung durch Schwierigkeitsgrad, Szenario und Kampagnenentscheidungen beeinflusst wird.",
+      "Scheitern beendet die Geschichte oft nicht, sondern führt zu schlechteren Auflösungen, Trauma oder veränderten Folgeszenarien.",
+      "Szenarien verändern mit eigenen Schauplänen, Zielen und Sonderregeln den Ablauf deutlich, ohne das grundlegende Aktions- und Probensystem aufzugeben.",
+      "Der Ermittlerdeckbau verbindet feste Identität, Klassenkarten, individuelle Einschränkungen und persönliche Schwächen zu mechanisch klar unterscheidbaren Rollen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 9,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 7,
+    "group_dependency": 6,
+    "downtime": 3,
+    "parallel_play": 5,
+    "humor": 2,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 9,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kooperation ist räumlich und mechanisch konkret: Ermittler können Gegner übernehmen, Karten zu Proben anderer beitragen, Unterstützungseffekte bereitstellen und ihre Aktionen in frei gewählter Reihenfolge koordinieren. Viele Aufgaben lassen sich allein kaum effizient lösen.",
+    "tension": "Verderben setzt eine sichtbare Frist, Begegnungskarten erzeugen jede Runde neue Probleme und der Chaosbeutel hält selbst vorbereitete Schlüsselproben unsicher. Gesundheit, geistige Stabilität, Karten und Aktionen werden unter diesem Druck zunehmend knapp.",
+    "confrontation": "Die Gegnerschaft kommt fast vollständig vom System. Zwischen den Spielern gibt es keine vorgesehene Konkurrenz, auch wenn Diskussionen über Ressourcen, Risiken und Prioritäten entstehen können.",
+    "planning_vs_reacting": "Deckbau, Rollenverteilung und Aktionsökonomie belohnen langfristige Planung. Im Szenario erzwingen Begegnungskarten, Gegnerbewegung und unerwartete Probenergebnisse jedoch häufig sofortige Neupriorisierung.",
+    "uncertainty_and_luck": "Kartenziehen, Begegnungsdeck und Chaosbeutel erzeugen erhebliche Varianz. Die Gruppe kann Wahrscheinlichkeiten durch hohe Fertigkeitswerte, Kartenbeiträge, Wiederholungen und gezielte Effekte beeinflussen, aber selten vollständig kontrollieren.",
+    "communication": "Absprachen über Zugreihenfolge, Aufgaben, verfügbare Unterstützung und akzeptable Risiken sind wichtig. Das Spiel verlangt keine eingeschränkte Kommunikation; detaillierte gemeinsame Planung ist möglich und üblich.",
+    "downtime_and_parallel_play": "Obwohl Aktionen nacheinander ausgeführt werden, bleibt man durch gemeinsame Planung, mögliche Kartenbeiträge und die Folgen fremder Züge beteiligt. Eigene Optionen lassen sich teilweise vorausdenken, können sich aber durch den laufenden Zug verändern.",
+    "humor": "Das System zielt überwiegend auf düsteren Horror. Gelegentliche Komik entsteht eher aus groteskem Pech, überzeichneten Kartenkombinationen oder Kommentaren der Gruppe als aus einem humoristischen Grundton.",
+    "emotional_intensity": "Knapp bestandene Proben, plötzlich gezogene Automatikfehlschläge, Opferentscheidungen und dauerhafte Kampagnenfolgen erzeugen starke Erleichterung, Frustration, Angst und Triumph.",
+    "theme": "Ermittlung, Wahnsinn, Verletzungen, eskalierende Mythosbedrohungen und persönliche Schwächen werden unmittelbar durch Karten, Proben und Kampagnenfolgen ausgedrückt. Die Mechanismen erzeugen regelmäßig glaubwürdige Horrorsituationen.",
+    "player_agency": "Deckbau, Aktionswahl, Positionierung und Risikomanagement geben der Gruppe viele wirksame Hebel. Zufall kann einzelne Pläne vereiteln, doch gute Vorbereitung und flexible Entscheidungen beeinflussen den Gesamterfolg deutlich.",
+    "mistakes_and_recovery": "Verschwendete Aktionen, schlechte Positionierung oder unzureichend abgesicherte Proben können eine Abwärtsspirale aus Gegnern und Zeitverlust auslösen. Einzelne Rückschläge sind oft auffangbar, größere Defizite werden wegen der festen Frist jedoch schwer aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "shared_incentives",
+      "information_exchange",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler verfolgen ein gemeinsames Ziel und greifen über Positionierung, Kartenbeiträge, Heilung, Gegnerkontrolle und Aktionsreihenfolge direkt ineinander. Da Ermittler meist unterschiedliche Aufgaben besonders gut erfüllen, beeinflusst die Lage jedes Einzelnen die Pläne der gesamten Gruppe. Die Interaktion besteht weniger aus ständigem Kartentausch als aus koordinierter Arbeitsteilung und gegenseitiger Rettung.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "resource_management",
+      "timing",
+      "hand_management",
+      "action_efficiency",
+      "prioritization",
+      "cooperation",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen reichen vom Kampagnen-Deckbau bis zur Frage, welche drei Aktionen im aktuellen Zug den größten Druck abbauen. Man bewertet Wege über Schauplätze, Gegnerreichweite, verbleibendes Verderben, Handkarten, Ressourcen und die Wahrscheinlichkeiten des Chaosbeutels. Besonders wichtig ist, nicht jede sichtbare Gefahr zu bekämpfen, sondern zwischen Szenariofortschritt und Schadensbegrenzung zu priorisieren.",
+    "interesting_dilemmas": "Eine starke Karte kann ausgespielt, für eine spätere Krise behalten oder als Symbol für eine aktuelle Probe geopfert werden. Ebenso muss die Gruppe entscheiden, ob sie Zeit in Vorbereitung und Nebenaufgaben investiert oder das Hauptziel verfolgt, bevor der Mythos eskaliert. Häufig steht ein sicherer, langsamer Weg einem riskanten Zug mit hohem Zeitgewinn gegenüber.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler kosten meist nicht nur eine Aktion, sondern können Gegnerangriffe, zusätzliche Begegnungsrunden oder dauerhafte Kampagnenfolgen auslösen. Das System erlaubt Improvisation, doch wiederholte Ineffizienz wird durch den Zeitdruck hart bestraft.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "random_events",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die eigene Kartenreihenfolge, das verdeckte Begegnungsdeck, unbekannte Szenarioentwicklungen und zufällig gezogene Chaosmarker verhindern vollständige Berechnung. Die Wahrscheinlichkeiten des Chaosbeutels sind grundsätzlich einschätzbar, doch einzelne Sondermarker und der Automatikfehlschlag halten auch gut vorbereitete Proben riskant. Bei bekannten Szenarien sinkt die inhaltliche Überraschung, nicht aber die taktische Varianz.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Kosmischer Horror und okkulte Ermittlungen im Arkham der 1920er Jahre",
+    "integration_level": "integrated",
+    "description": "Das Spiel übersetzt Ermittlungsarbeit in das Erkunden von Schauplätzen und Sammeln von Hinweisen, während Gegner, Verrat und Verderben den Mythosdruck verkörpern. Schaden, Horror, Trauma und persönliche Schwächen machen körperlichen und geistigen Verfall mechanisch spürbar. Szenariospezifische Karten verändern Orte und Ziele so, dass die Handlung nicht nur gelesen, sondern durch Entscheidungen und Rückschläge gespielt wird.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "very_high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "collaborative",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Die Gruppe verfolgt, welche Gegner gebunden sind, welche Proben unterstützt werden können und wie sich die Reihenfolge der Ermittlerzüge auf den gemeinsamen Plan auswirkt. Man diskutiert Alternativen, berechnet grob Chaosbeutelrisiken und passt den eigenen Zug an bereits erzielte oder verfehlte Ergebnisse an.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anxiety",
+      "anticipation",
+      "pressure",
+      "uncertainty",
+      "relief"
+    ],
+    "secondary": [
+      "excitement",
+      "satisfaction",
+      "frustration",
+      "surprise",
+      "curiosity",
+      "regret",
+      "hope",
+      "triumph",
+      "camaraderie",
+      "accomplishment"
+    ],
+    "description": "Die emotionale Kurve lebt von drohendem Kontrollverlust: Ein Szenario kann lange beherrschbar wirken und durch eine Begegnungskarte oder einen schlechten Markerzug kippen. Umgekehrt erzeugen koordinierte Rettungen und knapp bestandene Schlüsselproben starke Erleichterung. Kampagnenentscheidungen verleihen Verlusten und Teilerfolgen zusätzliches Gewicht."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Systemzweck. Er entsteht vor allem, wenn ein hochkompetenter Ermittler an einer banalen Probe scheitert, eine Schwäche im denkbar ungünstigsten Moment erscheint oder die Gruppe das kosmische Elend trocken kommentiert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Zwischen den Spielern besteht kein mechanischer Konflikt; alle arbeiten gegen das Szenario. Meinungsverschiedenheiten betreffen lediglich Prioritäten, Risikobereitschaft und die Verteilung gemeinsamer Aufgaben.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Ermittlerphase ist flexibel, weil die Gruppe die Zugreihenfolge selbst bestimmt und Aktionen eng aufeinander abstimmen kann. Danach folgen kompakte Systemphasen, die Gegner aktivieren, Ressourcen auffrischen und neue Bedrohungen verteilen. Der Ablauf ist grundsätzlich flüssig, wird aber bei komplexen Kartenkombinationen, Regelfragen oder weitreichender Gruppenplanung gelegentlich unterbrochen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit bleibt meist begrenzt, weil fremde Züge den gemeinsamen Plan verändern und eigene Karten zu Proben beigetragen werden können. Bei großen Entscheidungsbäumen oder einem stark grübelnden Spieler kann die offene Kooperation jedoch längere Planungsdiskussionen erzeugen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Der wiederkehrende Rundenrahmen ist klar, doch Timingfenster, Schlüsselwörter, Karteninteraktionen und Deckbaugrenzen verlangen Präzision. Meisterschaft entsteht vor allem durch effiziente Aktionsfolgen, Kenntnis des Chaosbeutels, gute Deckkonstruktion und das Erkennen, welche Bedrohungen ignoriert werden dürfen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn baut die Gruppe ihre Auslage auf, erkundet die Ausgangslage und versucht, Rollen und Wege zu etablieren, bevor Begegnungskarten zu viel Druck erzeugen. Schlechte Starthände oder frühe Gegner können diese Aufbauphase sofort stören.",
+    "midgame": "Die Karte öffnet sich häufig, mehrere Aufgaben konkurrieren um Aufmerksamkeit und die Ermittler müssen zwischen Fortschritt, Rettungsaktionen und Vorbereitung abwägen. Hier zeigt sich, ob Decks und Rollen sinnvoll ineinandergreifen.",
+    "endgame": "Verderben, erschöpfte Ressourcen und angesammelter Schaden verdichten die Entscheidungen. Viele Szenarien enden in einem riskanten Sprint, einer letzten Schlüsselprobe oder einer bewussten Entscheidung, Verluste zu akzeptieren und mit einem unvollkommenen Ausgang weiterzuleben.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "very_high",
+    "group_variability": "high",
+    "description": "Unterschiedliche Ermittler, Deckkonzepte, Schwierigkeitsgrade, Chaosbeutelverläufe und Kampagnenentscheidungen verändern Rollen und Lösungswege deutlich. Bekannte Szenarien verlieren einen Teil ihrer Überraschung, bleiben durch Kartenreihenfolge und Deckwahl aber taktisch variabel. Das Revised Core Set allein bietet einen begrenzteren Szenarioumfang als das erweiterbare Gesamtsystem; die große langfristige Vielfalt entsteht vor allem durch zusätzliche Kampagnen und Spielerkarten."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Unsichere Fertigkeitsproben trotz Vorbereitung",
+      "why_it_may_bother_some_players": "Ein einzelner Chaosmarker, insbesondere der Automatikfehlschlag, kann einen sorgfältig vorbereiteten Schlüsselzug vereiteln. Spieler mit starkem Bedürfnis nach deterministischer Kontrolle können dies als unfair empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler werden durch Zeitdruck verstärkt",
+      "why_it_may_bother_some_players": "Ineffiziente Aktionen oder schlechte Positionierung können zusätzliche Mythosphasen verursachen und dadurch eine schwer umkehrbare Abwärtsspirale auslösen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene kooperative Planung",
+      "why_it_may_bother_some_players": "Da Informationen offen diskutiert und Züge gemeinsam optimiert werden können, kann eine dominante oder sehr erfahrene Person Entscheidungen anderer übermäßig lenken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele kombinierbare Aktions- und Kartenoptionen",
+      "why_it_may_bother_some_players": "Zugreihenfolge, Kartenbeiträge, Wahrscheinlichkeiten und mögliche Folgewirkungen können längere Gruppendiskussionen auslösen, besonders bei komplexeren Decks.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Präzise Timing- und Karteninteraktionen",
+      "why_it_may_bother_some_players": "Szenariospezifische Regeln und Kartentexte erzeugen Grenzfälle, bei denen eine intuitive thematische Auslegung nicht immer der formalen Regel entspricht.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulierende Belastung innerhalb eines Szenarios",
+      "why_it_may_bother_some_players": "Wer bei Aktionen, Gesundheit oder geistiger Stabilität stark zurückfällt, erhält nur begrenzte systemische Hilfe und muss oft einen schlechteren Ausgang akzeptieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Deckbau ist ein wesentlicher Teil des Erlebnisses",
+      "why_it_may_bother_some_players": "Wer Kartenlisten ungern konstruiert oder zwischen Szenarien optimiert, kann einen zentralen Reiz als Vorbereitungsarbeit erleben; vorgefertigte Decks reduzieren dies, ersetzen es aber nicht vollständig.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kooperative Spiele mit klarer Rollenverteilung und laufender Abstimmung mögen",
+      "Deckbau als Ausdruck einer Figur und als langfristige Charakterentwicklung schätzen",
+      "kalkulierte Risiken akzeptieren und auch nach unerwartetem Pech improvisieren möchten",
+      "Kampagnen mögen, in denen Teilerfolge, Niederlagen und Entscheidungen weitergetragen werden",
+      "Freude an thematisch eingebetteten Szenarioregeln und emergenten Horrorgeschichten haben",
+      "gerne knappe Aktionen optimieren, ohne ein vollständig berechenbares Puzzle zu erwarten",
+      "bereit sind, Karteninteraktionen und Timingfragen präzise zu lernen"
+    ],
+    "less_suitable_for_players_who": [
+      "Zufall in entscheidenden Proben grundsätzlich als unfair empfinden",
+      "ein vollständig deterministisches kooperatives Puzzle suchen",
+      "Deckkonstruktion und Kartenoptimierung ungern außerhalb des eigentlichen Szenarios betreiben",
+      "dauerhafte negative Kampagnenfolgen oder unvollkommene Ausgänge frustrierend finden",
+      "offene Gruppenplanung vermeiden möchten oder sich leicht von dominanten Mitspielern lenken lassen",
+      "Regelgrenzfälle und detaillierte Kartentexte möglichst nicht nachschlagen möchten",
+      "eine leichte, humorvolle oder emotional unverbindliche Atmosphäre bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "thematic",
+      "story_generating",
+      "tactical",
+      "strategic",
+      "reactive",
+      "tense",
+      "high_agency",
+      "highly_variable",
+      "group_dependent",
+      "optimization_heavy"
+    ],
+    "similar_experience_tags": [
+      "campaign_deckbuilding",
+      "cooperative_crisis_management",
+      "narrative_card_game",
+      "risk_driven_cooperative",
+      "thematic_tactical_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives narratives Kampagnen-Kartenspiel",
+    "secondary_experience_families": [
+      "Anpassbarer Deckbau",
+      "Taktische Krisenbewältigung",
+      "Thematisches Erkundungs- und Horrorspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ein kooperatives Kampagnen-Kartenspiel über Ermittler, die Schauplätze erkunden, Hinweise sammeln, Gegner bewältigen und unter einer Verderbensfrist Szenarioziele verfolgen. Individuell konstruierte Decks bilden Fähigkeiten, Ausrüstung und Schwächen der Figuren ab und werden mit Erfahrung weiterentwickelt. Der Kernreiz liegt in der Verbindung aus enger Rollenkoordination, knapper Aktionsökonomie und riskanten Fertigkeitsproben über den Chaosbeutel. Planung ist wichtig, wird aber regelmäßig durch Begegnungskarten, Gegner und unerwartete Markerzüge gestört. Das Spiel ist stark thematisch und erzeugt aus Erfolgen, Fehlschlägen, Trauma und verzweigten Auflösungen erinnerungswürdige Horrorgeschichten. Es passt besonders zu Gruppen, die Deckbau, taktische Kooperation, Unsicherheit und fortlaufende Konsequenzen mögen; deterministisch orientierte Spieler können die Zufallsspitzen und kumulierenden Rückschläge als belastend empfinden.",
+    "preference_match_signals": [
+      "mag kooperative Rollenverteilung",
+      "mag anpassbaren Deckbau",
+      "mag taktische Anpassung",
+      "mag kalkuliertes Risiko",
+      "mag Kampagnen mit Konsequenzen",
+      "mag starke thematische Integration",
+      "mag emergente Geschichten",
+      "mag gemeinsame strategische Diskussionen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen einflussreichen Zufall",
+      "möchte ein deterministisches Puzzle",
+      "mag keine dauerhaften negativen Folgen",
+      "möchte keinen Deckbau betreiben",
+      "mag keine präzisen Karten- und Timingregeln",
+      "möchte keine offene Gruppenoptimierung",
+      "bevorzugt hohe Comeback-Unterstützung"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "campaign",
+      "deckbuilding",
+      "narrative",
+      "cosmic_horror",
+      "skill_tests",
+      "chaos_bag",
+      "risk_management",
+      "tactical_adaptation",
+      "role_specialization",
+      "high_tension",
+      "persistent_consequences",
+      "scenario_driven",
+      "high_agency"
+    ],
+    "embedding_text": "Arkham Horror: Das Kartenspiel ist ein kooperatives, szenariobasiertes Kampagnenspiel, in dem Ermittler Schauplätze erkunden, Hinweise sammeln, Gegner bekämpfen oder umgehen und eine eskalierende Mythosbedrohung eindämmen. Jeder Ermittler wird durch ein individuell konstruiertes Deck mit Fähigkeiten, Ausrüstung, Ereignissen und persönlichen Schwächen verkörpert. Karten können ausgespielt oder über Symbole für Fertigkeitsproben geopfert werden, wodurch langfristiger Nutzen ständig gegen unmittelbare Sicherheit abgewogen wird. Die Gruppe koordiniert Zugreihenfolge, Positionierung, Rollen und Kartenbeiträge; Kommunikation und gegenseitige Absicherung sind wichtig, ohne dass Konkurrenz zwischen den Spielern entsteht. Verderben erzeugt Zeitdruck, während Begegnungskarten und zufällig gezogene Chaosmarker Pläne stören. Wahrscheinlichkeiten lassen sich durch Vorbereitung und Spezialisierung beeinflussen, aber nicht vollständig kontrollieren. Das Spiel verbindet strategischen Deckbau mit sehr hoher taktischer Anpassung und erzeugt Spannung durch knappe Aktionen, kumulierende Bedrohungen und riskante Schlüsselproben. Szenarioausgänge sind oft abgestuft: Fehlschläge, Trauma und Entscheidungen verändern spätere Situationen, statt die Kampagne einfach zu beenden. Thema und Mechanik sind eng verbunden; Wahnsinn, Verletzungen und kosmischer Kontrollverlust werden spielerisch spürbar. Typische Emotionen sind Anspannung, Unsicherheit, Frustration, Erleichterung und gemeinsamer Triumph. Reibung entsteht durch Zufallsspitzen, präzise Timingfragen, mögliche dominante Gruppenplanung und geringe Erholung von schweren Rückständen. Besonders passend ist es für Spieler, die kooperative Rollenarbeit, Deckentwicklung, emergente Geschichten und kalkuliertes Risiko mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die langfristige Wiederspielvariabilität hängt stark davon ab, ob nur das Revised Core Set oder das erweiterbare Gesamtsystem betrachtet wird.",
+      "Downtime, Analyseparalyse und Dominanzrisiko variieren deutlich mit Gruppengröße, Regelsicherheit und Kommunikationsstil."
+    ]
+  }
+}

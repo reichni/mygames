@@ -1,0 +1,342 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "SCOUT",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In SCOUT spielt man aus einer unveränderlich angeordneten Kartenhand einzelne Karten oder gleichwertige Folgen und Sets aus, um die aktuelle Auslage zu übertreffen. Stattdessen kann man eine Karte aus der gegnerischen Auslage aufnehmen und passend in die eigene Hand einfügen, wodurch sich neue Kombinationen eröffnen. Das Spiel fühlt sich wie ein konzentriertes, taktisches Klettern an, bei dem Timing, Handumbau und das Lesen der gegnerischen Möglichkeiten eng zusammenhängen.",
+    "core_hook": "Weil die Kartenhand weder sortiert noch umgeordnet werden darf, wird das gezielte Aufnehmen und Einfügen gegnerischer Karten zum eigentlichen Werkzeug für den Aufbau stärkerer Kombinationen.",
+    "player_mindset": "Welche Kombination kann ich jetzt entbehren, wo füge ich eine aufgenommene Karte ein, und wann muss ich eine starke Auslage schlagen, bevor jemand anderes sie zerlegt oder die Runde beendet?",
+    "one_paragraph_summary": "SCOUT ist ein kompaktes Climbing-Spiel mit einer ungewöhnlich räumlichen Handverwaltung: Die Reihenfolge der Karten bleibt bestehen, doch jede Karte besitzt zwei mögliche Werte, und die gesamte Hand darf zu Beginn ausgerichtet werden. Im Verlauf verbessert man sie, indem man entweder gegnerische Kombinationen überbietet oder eine Randkarte der aktuellen Auslage aufnimmt und an einer frei gewählten Stelle einfügt. Dadurch entsteht ein taktisches Wechselspiel aus unmittelbarem Punkten, Vorbereitung späterer Züge und der Frage, wie viel Zeit die Mitspieler noch lassen. Die Interaktion ist deutlich, aber überwiegend indirekt; Spannung entsteht aus dem gemeinsamen Kartenstapel, knappen Timingfenstern und überraschend starken Kettenzügen."
+  },
+  "core_experience": {
+    "what_you_do": "Man versucht, die aktuelle Kartenkombination mit einer gleich langen, aber stärkeren Kombination oder mit mehr Karten zu überbieten. Alternativ nimmt man eine der beiden äußeren Karten dieser Auslage, fügt sie mit gewählter Orientierung an beliebiger Stelle in die eigene unveränderlich geordnete Hand ein und verbessert so deren Struktur. Ein begrenzter Sonderzug erlaubt einmal pro Runde, beides direkt zu verbinden. Ziel ist es, Karten loszuwerden, ausgespielte Karten als Punkte zu sammeln und den Gegnern möglichst wenig Nutzen aus der eigenen Auslage zu geben.",
+    "central_appeal": [
+      {
+        "type": "hand_management",
+        "label": "Unveränderliche Hand als räumliches Puzzle",
+        "explanation": "Da Karten nicht umsortiert werden dürfen, muss man vorhandene Nachbarschaften erkennen und jede neu aufgenommene Karte so einfügen, dass sie mehrere spätere Optionen eröffnet."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Ständiger Umbau durch fremde Auslagen",
+        "explanation": "Welche Karte man aufnehmen kann und welche Kombination gerade geschlagen werden muss, hängt unmittelbar von den Zügen der anderen ab; langfristige Ideen werden daher laufend angepasst."
+      },
+      {
+        "type": "timing",
+        "label": "Abwägen zwischen Vorbereiten und Zuschlagen",
+        "explanation": "Scouten verbessert die Hand, kostet aber Tempo und belohnt den Ausspielenden. Wer zu lange vorbereitet, riskiert, dass jemand seine letzte Karte ablegt und die Runde beendet."
+      },
+      {
+        "type": "information_management",
+        "label": "Lesen schrumpfender Hände",
+        "explanation": "Offene Auslagen und Handgrößen liefern Hinweise darauf, wer bald aussteigen könnte und welche Kombinationen möglicherweise noch drohen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kartenreihenfolge ist fix, sodass Handmanagement zugleich ein lineares Anordnungsproblem ist.",
+      "Jede Karte besitzt zwei Werte; die anfängliche Ausrichtung der gesamten Hand legt fest, welche Seite für die Runde gilt.",
+      "Eine starke Auslage ist zugleich Angriff und Ressource, weil Gegner ihre Randkarten aufnehmen und damit ihre Hände verbessern können.",
+      "Das Aufnehmen einer Karte belohnt den Spieler, dessen Auslage gescoutet wird, wodurch selbst ein nicht geschlagener Zug Punkte erzeugen kann.",
+      "Der einmalige Scout-&-Show-Zug schafft ein markantes Timingfenster für plötzliche Handverbesserung und unmittelbares Überbieten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jeder Zug verändert die Kombination, die alle anderen schlagen oder als Kartenquelle nutzen können. Wer welche Randkarte entfernt, kann eine Auslage schwächen, auflösen oder einem nachfolgenden Spieler ein günstiges Überbieten ermöglichen.",
+    "tension": "Die Spannung steigt, sobald Hände klein werden oder eine lange Kombination ausliegt. Dann wird jede Entscheidung zwischen Scouten und Ausspielen zur Frage, ob noch genug Zeit für den eigenen Handumbau bleibt.",
+    "confrontation": "Man greift keine persönlichen Spielbereiche direkt an, kann aber Auslagen schlagen, Punkte verhindern und durch die Wahl einer Scout-Karte die Chancen der nachfolgenden Personen beeinflussen. Die Gegnerschaft ist klar, bleibt jedoch meist sachlich und positionsbezogen.",
+    "planning_vs_reacting": "Die feste Handstruktur lädt dazu ein, mehrere Züge vorauszuplanen und Karten für spätere Folgen oder Sets zu bewahren. Da die verfügbare Scout-Karte und die zu überbietende Auslage ständig wechseln, dominiert dennoch taktische Anpassung.",
+    "uncertainty_and_luck": "Die ausgeteilte Hand bestimmt die Ausgangsstruktur und kann unterschiedlich bequem sein, doch doppelte Werte, freie Anfangsausrichtung und gezieltes Scouten geben erhebliche Kontrolle. Größere Unsicherheit entsteht aus den verborgenen Händen und dem Timing der Mitspieler.",
+    "communication": "Verbale Absprachen sind mechanisch nicht nötig. Tischgespräche bestehen meist aus Reaktionen auf überraschende Kombinationen, knappe Rundenenden oder unfreiwillige Vorlagen.",
+    "downtime_and_parallel_play": "Züge sind gewöhnlich kurz, und man kann die eigene Hand zwischen den Zügen prüfen. Vollständig parallel lässt sich jedoch nicht planen, weil jede neue Auslage und jede entfernte Karte die Optionen verändert.",
+    "humor": "Komik entsteht gelegentlich aus unerwartet langen Kombinationen, einer perfekt passenden Scout-Karte oder einer Runde, die jemand früher als erwartet beendet. Humor ist ein Nebenprodukt der Spielsituation, nicht der thematische Kern.",
+    "emotional_intensity": "Knappe Überbietungen, plötzlich geleerte Hände und das Zerlegen einer vermeintlich sicheren Auslage erzeugen spürbare Freude, Frust und Schadenfreude, ohne die Intensität eines direkten Angriffsspiels zu erreichen.",
+    "theme": "Die Zirkus- beziehungsweise Talentscouting-Idee erklärt Begriffe und Präsentation, trägt die Entscheidungen aber kaum. Das Erlebnis ist vor allem abstraktes Kartenmanagement.",
+    "player_agency": "Trotz zufälliger Ausgangshand entscheiden Ausrichtung, Einfügeposition, Kombinationsteilung und Timing stark über den Erfolg. Einschränkungen erzeugen das Puzzle, statt Entscheidungen weitgehend zu ersetzen.",
+    "mistakes_and_recovery": "Eine falsch eingefügte Karte oder eine zu früh aufgebrochene Kombination kann die Hand für den Rest der kurzen Runde beschädigen. Über mehrere Runden sind Rückstände aufholbar, doch ein Gegner mit nur wenigen Karten kann ein Comeback innerhalb der laufenden Runde abrupt abschneiden."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "indirect_competition",
+      "racing",
+      "resource_competition",
+      "positional_pressure"
+    ],
+    "description": "Die zentrale Auslage ist ein gemeinsamer Konfliktpunkt: Man muss sie überbieten oder eine ihrer Randkarten nehmen. Scout-Entscheidungen verändern nicht nur die eigene Hand, sondern auch die Vorlage für die nächste Person; dadurch können sie unbeabsichtigt helfen oder gezielt ungünstige Optionen hinterlassen. Handgrößen und bereits gezeigte Kombinationen müssen ständig beobachtet werden.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "tactical_adaptation",
+      "timing",
+      "prioritization",
+      "tempo_management",
+      "opportunism",
+      "information_management",
+      "risk_management"
+    ],
+    "description": "Entscheidungen drehen sich darum, welche zusammenhängenden Karten man jetzt ausspielt, welche Struktur dadurch in der Resthand entsteht und ob eine verfügbare Scout-Karte den Tempoverlust rechtfertigt. Ebenso wichtig sind die Orientierung und Einfügeposition einer aufgenommenen Karte sowie der richtige Moment für den einmaligen kombinierten Zug.",
+    "interesting_dilemmas": "Eine lange Kombination bringt viele Karten aus der Hand und ist schwer zu schlagen, bietet den Gegnern aber attraktive Karten und kann durch Scouten schrittweise abgebaut werden. Kleine Kombinationen bewahren Flexibilität, geben anderen jedoch leichter die Initiative. Häufig muss man zwischen einer sofortigen, nur mäßig effizienten Auslage und einem Scout wählen, der eine starke spätere Kombination vorbereitet, aber einem Gegner einen Punkt schenkt.",
+    "mistake_impact": "high",
+    "mistake_description": "Da die Hand nicht neu sortiert werden darf, kann eine schlechte Einfügeposition dauerhaft tote Übergänge erzeugen. Auch das Aufbrechen einer wertvollen Folge oder das Zurückhalten einer Kombination kann bestraft werden, wenn die Runde unerwartet endet.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "player_order"
+    ],
+    "description": "Die Ausgangshand ist zufällig und gegnerische Hände bleiben verborgen, doch ihre Größe, ausgespielte Muster und Scout-Entscheidungen liefern zunehmend Informationen. Der genaue Rundenverlauf bleibt schwer vorhersehbar, weil ein einzelner starker Zug oder eine passend eingefügte Karte das Tempo deutlich verändern kann.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Zirkusdirektoren stellen Darbietungen zusammen und werben Talente aus anderen Shows ab.",
+    "integration_level": "decorative",
+    "description": "Das Scouten einer Karte lässt sich als Abwerben eines Talents lesen, und ausgespielte Kombinationen stellen Shows dar. Die eigentlichen Entscheidungen folgen jedoch abstrakten Zahlenbeziehungen und der räumlichen Ordnung der Hand; das Thema prägt weder Atmosphäre noch Rollenempfinden wesentlich.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tactical",
+      "tense",
+      "competitive",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man prüft, ob und wie die neue Auslage geschlagen werden kann, beobachtet sinkende Handgrößen und bewertet die beiden Karten, die aktuell gescoutet werden dürfen. Zugleich plant man mögliche Teilungen der eigenen Hand, muss diesen Plan aber nach fast jedem fremden Zug neu bewerten.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "pressure"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "regret",
+      "triumph",
+      "schadenfreude"
+    ],
+    "description": "Besonders befriedigend ist es, durch eine präzise eingefügte Karte mehrere Handsegmente zu verbinden oder eine lange Kombination im richtigen Moment abzulegen. Druck entsteht, wenn ein Gegner nur noch wenige Karten hält; Überraschung und Frust folgen oft aus einem unerwarteten Überbieten oder einem abrupten Rundenende."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Lachen entsteht meist aus dramatisch überbotenen Auslagen, einer offensichtlich perfekten Scout-Karte oder dem Scheitern eines sorgfältig vorbereiteten Plans. Das System kann solche Momente liefern, ist aber nicht auf Komik ausgerichtet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "positional_pressure",
+      "resource_denial"
+    ],
+    "description": "Der Konflikt besteht im Überbieten gemeinsamer Auslagen, im Wettlauf zum Leeren der Hand und in der Frage, welche Randkarte man den Nachfolgenden übrig lässt. Es gibt keine Zerstörung fremder Hände und kaum klassisches Take-that; dennoch können Züge die Chancen einzelner Gegner deutlich verändern.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen, klaren Einzelzügen, die meist nur aus Ausspielen oder Scouten bestehen. Trotz einfacher Zugstruktur bleibt jeder Zug relevant, weil die zentrale Auslage sofort wechselt oder kleiner wird. Das Tempo beschleunigt sich häufig, sobald erste große Kombinationen erscheinen und Hände sichtbar schrumpfen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die Wartezeit ist gewöhnlich gering, und fremde Züge sind wichtig für die eigene Planung. Kurze Denkpausen können entstehen, wenn mehrere mögliche Teilkombinationen, Einfügepositionen und Folgen für die Resthand verglichen werden.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundzüge sind knapp, doch gutes Spiel verlangt ein geschultes Auge für überlappende Folgen und Sets, effiziente Einfügepositionen, Tempo und die wahrscheinlichen Möglichkeiten der Gegner.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn richtet jeder seine doppelseitige Hand aus und versucht, in der vorgegebenen Reihenfolge brauchbare Segmente zu erkennen. Frühe Züge dienen oft dazu, kleine Kombinationen abzulegen oder durch Scouten bessere Verbindungen zu schaffen.",
+    "midgame": "Die Auslagen werden tendenziell stärker, Scout-Karten verbinden zuvor getrennte Handbereiche, und die einmaligen Scout-&-Show-Züge schaffen Tempowechsel. Die Handgrößen machen zunehmend sichtbar, wer das Rundenende bedroht.",
+    "endgame": "Sobald jemand nur noch wenige Karten hält, werden vorbereitende Scouts riskant und das Überbieten erhält Renncharakter. Eine lange letzte Kombination oder eine nicht mehr schlagbare Auslage kann die Runde plötzlich beenden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Das Kartensystem bleibt konstant, doch zufällige Hände, doppelte Kartenorientierungen und die wechselnde Reihenfolge der Auslagen erzeugen immer neue lineare Handpuzzles. Unterschiedliche Risikobereitschaft beim Scouten und Ausspielen verändert Tempo und Interaktionsmuster deutlich. Die strategischen Grundprinzipien bleiben erkennbar, während die konkrete taktische Lösung stark variiert."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen einer schlechten Einfügeposition",
+      "why_it_may_bother_some_players": "Eine einmal eingefügte Karte kann nicht mehr verschoben werden; ein räumlicher Fehlgriff kann deshalb mehrere spätere Kombinationen blockieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Schwer kalkulierbare gegnerische Kombinationen",
+      "why_it_may_bother_some_players": "Trotz sichtbarer Handgrößen kann eine unerwartet lange Folge die Runde beenden, bevor ein eigener Aufbau genutzt wird.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Spürbarer Einfluss von Sitzreihenfolge und Vorlagen",
+      "why_it_may_bother_some_players": "Ein Scout kann die Auslage so verändern, dass die nächste Person besonders leicht überbietet; solche indirekten Hilfen sind nicht immer vollständig kontrollierbar.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Spielerlebnis",
+      "why_it_may_bother_some_players": "Wer Rollenverkörperung oder eine mechanisch erzählte Zirkusgeschichte erwartet, findet vor allem ein Zahlen- und Handordnungspuzzle.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele lokale Möglichkeiten trotz kurzer Regeln",
+      "why_it_may_bother_some_players": "Das Prüfen aller zusammenhängenden Sets, Folgen und möglichen Einfügepositionen kann bei gründlichen Spielern den sonst schnellen Rhythmus bremsen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "ungewöhnliches Handmanagement und räumliche Kartenpuzzles mögen",
+      "gerne taktisch auf wechselnde Auslagen reagieren",
+      "knappe Timingentscheidungen zwischen Vorbereitung und sofortigem Tempo schätzen",
+      "andere Hände und das drohende Rundenende aufmerksam beobachten",
+      "Interaktion über gemeinsame Karten und Renncharakter statt direkte Angriffe bevorzugen",
+      "aus wenigen Regeln langfristig zu meisternde Entscheidungsmuster gewinnen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ihre Karten jederzeit frei sortieren und einen stabilen Langzeitplan verfolgen möchten",
+      "verdeckte gegnerische Kombinationen und plötzliche Rundenenden als unfair empfinden",
+      "ein stark thematisches oder erzählerisches Kartenspiel suchen",
+      "indirekte Vorteile durch Sitzreihenfolge und fremde Scout-Entscheidungen störend finden",
+      "bei jeder Entscheidung vollständige Berechenbarkeit erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "race_like",
+      "high_agency",
+      "low_downtime",
+      "opportunistic",
+      "controlled",
+      "abstract",
+      "hand_management"
+    ],
+    "similar_experience_tags": [
+      "tactical_climbing_game",
+      "spatial_hand_management",
+      "interactive_shedding_game",
+      "timing_driven_card_game",
+      "tactical_race"
+    ],
+    "primary_experience_family": "Taktisches Climbing- und Shedding-Kartenspiel",
+    "secondary_experience_families": [
+      "Räumliches Handmanagement",
+      "Interaktives Timing-Puzzle",
+      "Rennspiel mit indirekter Konkurrenz"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "SCOUT ist ein taktisches Climbing- und Shedding-Spiel, in dem die Kartenhand nicht umsortiert werden darf. Man überbietet eine zentrale Auslage mit stärkeren Sets oder Folgen oder nimmt eine ihrer Randkarten auf und fügt sie gezielt in die eigene Hand ein. Der Kernreiz liegt darin, aus einer starren Reihenfolge durch Orientierung, Teilung und Einfügen immer bessere Kombinationen zu formen. Die Interaktion ist hoch, aber meist indirekt: Jede Auslage wird zur Hürde und zugleich zur Ressource für alle anderen. Zufall prägt die Ausgangshand, während die Entscheidungen viel Kontrolle bieten. Das Spiel ist schnell, angespannt und stark taktisch; langfristige Pläne bleiben möglich, müssen aber laufend an fremde Züge angepasst werden. Es passt besonders zu Spielern, die kompaktes Handmanagement, Timing und aufmerksame Gegnerbeobachtung mögen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag interaktives Handmanagement",
+      "mag Timingentscheidungen",
+      "mag kurze, bedeutungsvolle Züge",
+      "mag indirekte Konkurrenz",
+      "mag räumliche Kartenpuzzles",
+      "mag hohe Entscheidungsfreiheit unter Einschränkungen"
+    ],
+    "preference_mismatch_signals": [
+      "möchte Karten frei sortieren können",
+      "mag keine verborgenen gegnerischen Möglichkeiten",
+      "sucht starke thematische Immersion",
+      "mag keine plötzlichen Rundenenden",
+      "möchte langfristige Pläne ungestört ausführen",
+      "stört sich an Sitzreihenfolgeeffekten"
+    ],
+    "comparison_keywords": [
+      "climbing",
+      "shedding",
+      "hand_management",
+      "fixed_hand_order",
+      "tactical",
+      "high_interaction",
+      "timing",
+      "indirect_competition",
+      "racing",
+      "low_downtime",
+      "high_agency",
+      "abstract"
+    ],
+    "embedding_text": "SCOUT ist ein interaktives Climbing- und Shedding-Kartenspiel mit einer unveränderlich angeordneten Hand. Karten besitzen zwei mögliche Werte; zu Rundenbeginn wird die gesamte Hand ausgerichtet, danach darf sie weder gedreht noch umsortiert werden. Man spielt zusammenhängende Sets oder Zahlenfolgen aus, um die aktuelle Auslage zu überbieten. Alternativ nimmt man eine äußere Karte dieser Auslage, wählt ihre Orientierung und fügt sie an beliebiger Stelle in die eigene Hand ein. Dadurch wird Handmanagement zu einem räumlichen Puzzle: Jede Einfügeposition kann getrennte Segmente verbinden, aber ein Fehler bleibt für die Runde bestehen. Der zentrale Reiz ist das Timing zwischen sofortigem Ausspielen und vorbereitendem Scouten. Scouten verbessert die Hand, schenkt dem Ausspielenden jedoch einen Punkt und kostet Tempo, während schrumpfende gegnerische Hände ein plötzliches Rundenende androhen. Die Interaktion ist hoch, aber überwiegend indirekt. Fremde Züge bestimmen die zu schlagende Kombination und die verfügbaren Karten; das Entfernen einer Randkarte kann zudem die Vorlage für die nächste Person entscheidend verändern. Zufällige Ausgangshände und verborgene gegnerische Kombinationen erzeugen Unsicherheit, doch Orientierung, Einfügen und Kombinationsteilung vermitteln hohe Kontrolle. Das Spielgefühl ist fokussiert, taktisch, knapp und zunehmend angespannt, mit wenig Downtime und gelegentlichen überraschenden Kettenzügen. Das Zirkusthema bleibt dekorativ. Reibung entsteht durch irreversible Einfügefehler, Sitzreihenfolgeeffekte und unerwartet frühe Rundenenden. Besonders passend ist SCOUT für Spieler, die kompakte Regeln, reaktives Handmanagement, indirekte Konkurrenz und präzise Timingentscheidungen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Stärke von Sitzreihenfolgeeffekten und indirektem Kingmaking variiert mit Gruppengröße, Erfahrung und Spielstil.",
+      "Wahrgenommene Analyseparalyse hängt stark davon ab, wie systematisch Spieler alle möglichen Handsegmente prüfen."
+    ]
+  }
+}

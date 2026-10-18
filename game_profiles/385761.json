@@ -1,0 +1,334 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Faraway",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man legt nacheinander acht Regionskarten aus, sammelt Symbole und erfüllt Wertungsbedingungen. Der entscheidende Kniff ist die rückwärts erfolgende Auswertung: Später gelegte Karten werden zuerst gewertet, während frühere Karten dabei noch verdeckt und ihre Symbole zunächst nicht verfügbar sind. Dadurch entsteht ein kompaktes, überwiegend indirektes Optimierungsspiel, in dem man Ziele oft lange vor den dafür benötigten Voraussetzungen festlegt.",
+    "core_hook": "Man baut seine Kartenreihe vorwärts auf, muss sie aber rückwärts denken und werten.",
+    "player_mindset": "Welche Wertungsbedingungen kann ich jetzt festlegen, obwohl ich ihre Voraussetzungen erst mit späteren Karten beschaffen muss, und welche Karte bekomme ich aus der gemeinsamen Auswahl überhaupt?",
+    "one_paragraph_summary": "Faraway verbindet simultane Kartenauswahl mit einer ungewöhnlichen Rückwärtswertung. Jede ausgespielte Region kann Symbole, Ressourcen oder eine Wertungsbedingung liefern; bei der Schlusswertung werden die Regionen jedoch von rechts nach links aufgedeckt, sodass eine Karte nur auf bereits aufgedeckte spätere Regionen und dauerhaft verfügbare Heiligtümer zugreifen kann. Das erzeugt ein reizvolles Planungsparadox: Frühe Ziele müssen durch spätere Karten vorbereitet werden. Die Interaktion bleibt indirekt und konzentriert sich auf die gemeinsame Kartenauslage sowie die Reihenfolge beim Nachziehen. Das Spielgefühl ist zügig, rätselhaft und opportunistisch, mit hoher gleichzeitiger Beteiligung und wenig Konfrontation."
+  },
+  "core_experience": {
+    "what_you_do": "Alle wählen gleichzeitig eine Regionskarte aus ihrer Hand und legen sie an ihre persönliche Reihe. Wer eine Karte mit niedrigerer Erkundungszahl spielt, darf früher aus der gemeinsamen Auslage nachziehen; aufsteigende Zahlenfolgen können zudem Heiligtümer erschließen. Über acht Runden versucht man, Wertungsbedingungen, benötigte Farbsymbole und Ressourcen so anzuordnen, dass sie bei der rückwärts laufenden Schlusswertung im richtigen Moment verfügbar sind.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Rückwärts planen",
+        "explanation": "Früh gelegte Wertungskarten werden spät ausgewertet und können deshalb von später gespielten Karten profitieren. Man plant Voraussetzungen zeitlich entgegengesetzt zur Auslage."
+      },
+      {
+        "type": "optimization",
+        "label": "Kompakte Symboloptimierung",
+        "explanation": "Mit nur wenigen Karten müssen Wertungsbedingungen, Ressourcen, Farben und Reihenfolge möglichst effizient ineinandergreifen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit unvollständiger Auswahl improvisieren",
+        "explanation": "Die eigene Hand und die wechselnde offene Auslage begrenzen, welche Bausteine erreichbar sind. Gute Pläne müssen daher regelmäßig an verfügbare Karten angepasst werden."
+      },
+      {
+        "type": "timing",
+        "label": "Erkundungszahlen gezielt einsetzen",
+        "explanation": "Die Zahl einer ausgespielten Karte beeinflusst sowohl aufsteigende Folgen für Heiligtümer als auch die Priorität beim Nachziehen. Eine attraktive Region kann dadurch einen ungünstigen Tempoeffekt haben."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Schlusswertung kehrt die gewohnte Leserichtung um und macht die Position einer Karte ebenso wichtig wie ihren Inhalt.",
+      "Wertungsziele werden häufig festgelegt, bevor ihre Voraussetzungen vorhanden sind; Planung fühlt sich deshalb wie das nachträgliche Erfüllen früher Versprechen an.",
+      "Simultane Auswahl hält alle beteiligt, obwohl jeder eine eigene Kartenlandschaft aufbaut.",
+      "Die Erkundungszahlen verbinden persönliche Reihenfolgeplanung mit einem kleinen, aber relevanten Wettlauf um die offene Kartenauslage.",
+      "Heiligtümer bleiben während der Rückwärtswertung verfügbar und können dadurch fehlende Symbole absichern oder Wertungen ergänzen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 4,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere beeinflussen vor allem, welche offenen Karten verfügbar bleiben und in welcher Reihenfolge nachgezogen wird. Direkte Eingriffe in fremde Auslagen gibt es nicht; die Interaktion ist ein leiser Wettbewerb um Optionen.",
+    "tension": "Spannung entsteht aus der Frage, ob später noch passende Symbole und Ressourcen auftauchen, ob man beim Nachziehen rechtzeitig an die gewünschte Karte kommt und ob die rückwärts aufgebaute Wertung tatsächlich funktioniert.",
+    "confrontation": "Man kann anderen begehrte Karten wegnehmen oder ihre Nachziehpriorität überbieten, greift ihre bereits gebaute Reihe aber nicht an. Konflikt bleibt indirekt und meist sachlich.",
+    "planning_vs_reacting": "Die acht Karten verlangen eine übergreifende Struktur, besonders weil frühe Wertungsbedingungen erst später versorgt werden. Gleichzeitig erzwingen Handkarten, offene Auslage und gegnerische Auswahl häufig taktische Kurskorrekturen.",
+    "uncertainty_and_luck": "Kartenausgabe und wechselnde Auslage bestimmen, welche Kombinationen überhaupt erreichbar sind. Der Zufall setzt den Möglichkeitsraum, doch Handmanagement, flexible Zielwahl und Nachziehpriorität geben spürbare Kontrolle.",
+    "communication": "Verbale Kommunikation ist für das System nahezu bedeutungslos. Gespräche können die Partie begleiten, verändern aber normalerweise weder Informationen noch Entscheidungen.",
+    "downtime_and_parallel_play": "Die zentrale Kartenauswahl erfolgt gleichzeitig, und auch die eigene Planung kann parallel stattfinden. Nur das geordnete Nachziehen und gelegentliche Prüfen von Heiligtümern erzeugen kurze Unterbrechungen.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik. Gelegentliche Reaktionen auf eine weggeschnappte Karte oder eine misslungene Wertung sind gruppenbedingt.",
+    "emotional_intensity": "Die Partie erzeugt eher konzentrierte Erwartung und Befriedigung über gelungene Verknüpfungen als starke Dramatik. Frust kann entstehen, wenn ein benötigtes Symbol nicht mehr erreichbar ist.",
+    "theme": "Das Erkunden einer Landschaft wird durch das fortlaufende Auslegen von Regionen und die Entdeckung von Heiligtümern angedeutet. Die rückwärts laufende Wertungslogik ist jedoch primär ein abstrakter Mechanismus und vermittelt nur begrenzt eine Reisegeschichte.",
+    "player_agency": "Jede Kartenposition und jede Wahl aus der Hand ist relevant, und flexible Planung wird belohnt. Die konkrete Kartenauswahl bleibt jedoch durch Ziehglück und die Entscheidungen der anderen begrenzt.",
+    "mistakes_and_recovery": "Eine falsch platzierte Wertungsbedingung oder ein übersehenes Voraussetzungssymbol kann dauerhaft Punkte kosten, weil Karten nicht umgeordnet werden. Späte Karten können Lücken teilweise schließen, doch die kurze Struktur lässt wenig Zeit für grundlegende Reparaturen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "drafting_competition",
+      "indirect_competition",
+      "racing"
+    ],
+    "description": "Die Spieler bauen getrennte Reihen, konkurrieren aber um dieselbe offene Kartenauslage. Niedrige ausgespielte Erkundungszahlen sichern eine frühere Auswahl, während hohe oder aufsteigende Zahlen andere persönliche Vorteile ermöglichen können. Das Beobachten fremder Bedürfnisse hilft beim Einschätzen, welche Karte wahrscheinlich verschwindet, ist aber weniger wichtig als die Optimierung der eigenen Reihe.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "hand_management",
+      "resource_management",
+      "prioritization",
+      "action_efficiency"
+    ],
+    "description": "In jeder Runde wählt man eine Karte, die zugleich Position, Wertungsinhalt, Symbole, Erkundungszahl und Zugriff auf die nächste offene Auswahl beeinflusst. Die Entscheidungen sind kompakt, aber mehrschichtig: Eine Karte kann langfristig hervorragend punkten, kurzfristig jedoch die Zahlenfolge brechen oder eine schlechte Nachziehposition verursachen.",
+    "interesting_dilemmas": "Soll man eine starke Wertungsbedingung früh festlegen und darauf hoffen, ihre Voraussetzungen später zu finden, oder eine sichere Symbolkarte nehmen? Ist eine niedrige Zahl für den ersten Zugriff auf die Auslage wichtiger als eine aufsteigende Folge, die ein Heiligtum bringt? Und lohnt sich eine Karte mit hohem Eigenwert, wenn ihre Position in der Rückwärtswertung ungünstig ist?",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler in der Reihenfolge sind nicht korrigierbar und werden oft erst bei der Schlusswertung vollständig sichtbar. Einzelne schwache Karten sind verkraftbar, aber mehrere unverbundene Ziele oder fehlende Voraussetzungssymbole können große Teile der Auslage entwerten.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "simultaneous_choices",
+      "variable_market",
+      "shared_supply"
+    ],
+    "description": "Man kennt die eigene Hand und die aktuelle offene Auslage, aber nicht die kommenden Karten oder die simultane Wahl der anderen. Dadurch lässt sich eine Richtung planen, nicht jedoch zuverlässig jede benötigte Ressource garantieren.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Erkundung des geheimnisvollen Kontinents Alula mit unterschiedlichen Landschaften, Ressourcen und Heiligtümern",
+    "integration_level": "supported",
+    "description": "Die wachsende Kartenreihe vermittelt eine Reise durch wechselnde Regionen, und Heiligtümer wirken wie zusätzliche Entdeckungen. Farben und Ressourcen passen zur Landschaftsdarstellung. Der spielbestimmende Rückwärtswertungsmechanismus ist allerdings eher ein elegantes abstraktes Ordnungsrätsel als eine unmittelbar thematische Handlung.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "opportunistic",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Da alle ihre Karte gleichzeitig wählen, gibt es kaum klassische fremde Züge. Während Karten aufgedeckt und in Nachziehreihenfolge abgehandelt werden, prüft man die offene Auslage, beobachtet mögliche Konkurrenz und bereitet die nächste Entscheidung vor.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "cleverness",
+      "uncertainty"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "relief",
+      "accomplishment"
+    ],
+    "description": "Der stärkste emotionale Moment ist meist das Aufgehen einer rückwärts konstruierten Kombination. Ebenso prägend ist das Bedauern, wenn eine früh gelegte Bedingung mangels späterer Symbole leerläuft oder eine benötigte Karte unmittelbar vor dem eigenen Zugriff genommen wird."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er entsteht höchstens aus gleichzeitigen Fehlkalkulationen, überraschend schlechten Wertungen oder dem knappen Wegnehmen einer begehrten Karte.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "resource_denial"
+    ],
+    "description": "Konflikt beschränkt sich auf den Wettlauf um offene Karten. Eine Karte kann gezielt oder beiläufig vor einem Mitspieler genommen werden, doch es gibt weder Angriffe noch Zerstörung oder Eingriffe in bestehende Auslagen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in einem klaren Rhythmus aus simultaner Auswahl, Aufdecken, gegebenenfalls Heiligtum nehmen und geordnetem Nachziehen. Mit wachsender Reihe werden die Entscheidungen anspruchsvoller, ohne dass sich die Grundstruktur verändert.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Wartezeit ist sehr gering, weil alle gleichzeitig entscheiden. Kurze Pausen können entstehen, wenn jemand die Wechselwirkungen mehrerer Wertungsbedingungen durchrechnet oder die Nachziehreihenfolge abgewickelt wird.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundschleife ist schnell erfassbar, doch die umgekehrte Verfügbarkeit von Symbolen widerspricht zunächst gewohnten Wertungsmustern. Meisterschaft zeigt sich in räumlich-zeitlicher Planung, flexibler Zielwahl und dem Abwägen von Kartennutzen gegen Nachziehpriorität.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Frühe Karten setzen Wertungsziele und strategische Richtungen, obwohl noch unklar ist, ob die nötigen Ressourcen später erscheinen. Entscheidungen wirken offen, können aber die gesamte Reihe prägen.",
+    "midgame": "Die Reihe beginnt Bedingungen vorzugeben. Man sucht gezielter nach fehlenden Symbolen, wägt Heiligtümer gegen Kartenzugriff ab und muss erste Pläne an die tatsächliche Auslage anpassen.",
+    "endgame": "Die letzten Karten sind besonders wichtig, weil ihre Symbole bei vielen später ausgewerteten Regionen verfügbar sein können. Die abschließende Rückwärtswertung löst die zuvor nur geschätzten Kombinationen auf und kann deutliche Überraschungen bringen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Regeln und der Ablauf bleiben konstant, doch wechselnde Hände, offene Karten, Wertungsbedingungen und Heiligtümer erzeugen immer neue Optimierungsprobleme. Unterschiedliche Ressourcen- und Farbstrategien sind möglich, werden aber stark von der verfügbaren Kartenauswahl gelenkt. Mit erfahrenen Mitspielern wird die Konkurrenz um passende Karten bewusster."
+  },
+  "friction_points": [
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Abstraktes Rückwärtswertungsrätsel",
+      "why_it_may_bother_some_players": "Wer eine Reisegeschichte oder starke thematische Entscheidungen erwartet, kann die Partie als überwiegend mathematisches Kartenpuzzle empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Abhängigkeit von Hand und offener Kartenauslage",
+      "why_it_may_bother_some_players": "Benötigte Symbole oder passende Wertungsbedingungen erscheinen nicht immer rechtzeitig, und eine begehrte offene Karte kann vor dem eigenen Zugriff verschwinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Nicht korrigierbare Kartenreihenfolge",
+      "why_it_may_bother_some_players": "Eine missverstandene oder schlecht positionierte Karte bleibt liegen und kann bei der Schlusswertung mehrere geplante Verknüpfungen schwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Getrennte persönliche Auslagen",
+      "why_it_may_bother_some_players": "Abseits des Wettbewerbs um offene Karten beschäftigt man sich fast ausschließlich mit dem eigenen Puzzle.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Schwer abschätzbare Zwischenstände",
+      "why_it_may_bother_some_players": "Die verschachtelten Bedingungen und die rückwärts laufende Verfügbarkeit machen es anfangs schwierig, den eigenen oder fremden Endwert zuverlässig einzuschätzen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Optimierungsspiele mit ungewöhnlicher räumlicher oder zeitlicher Logik mögen",
+      "gerne langfristige Ziele setzen und sie mit später verfügbaren Karten taktisch erfüllen",
+      "simultane Auswahl und sehr geringe Wartezeiten schätzen",
+      "indirekte Konkurrenz um eine gemeinsame Kartenauslage mögen",
+      "mit unvollständiger Kartenauswahl flexibel improvisieren können",
+      "Befriedigung aus effizienten Symbolketten und mehrfach genutzten Karten ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion, Verhandlung oder Konfrontation erwarten",
+      "Zufall bei der Verfügbarkeit zentraler Kombinationsbausteine vermeiden möchten",
+      "Wertungen bevorzugen, die während der Partie jederzeit intuitiv überschaubar sind",
+      "Fehlentscheidungen nachträglich korrigieren oder ihre Strategie grundlegend wechseln möchten",
+      "vor allem thematische Immersion und emergente Geschichten suchen",
+      "solitäre persönliche Auslagen trotz gemeinsamer Kartenauswahl wenig reizvoll finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "strategic",
+      "tactical",
+      "opportunistic",
+      "simultaneous",
+      "low_downtime",
+      "optimization_heavy",
+      "reactive",
+      "controlled",
+      "multiplayer_solitaire"
+    ],
+    "similar_experience_tags": [
+      "simultaneous_card_optimization",
+      "reverse_scoring_puzzle",
+      "indirect_drafting_competition",
+      "symbol_synergy_builder",
+      "tactical_set_collection"
+    ],
+    "primary_experience_family": "Kompaktes Kartenoptimierungsspiel mit Rückwärtswertung",
+    "secondary_experience_families": [
+      "Simultane Kartenauswahl",
+      "Indirekter Drafting-Wettbewerb",
+      "Symbol- und Bedingungspuzzle"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Faraway ist ein kompaktes Kartenoptimierungsspiel, in dem alle gleichzeitig Regionen ausspielen und eine persönliche Reihe aus acht Karten bilden. Sein Kern ist die umgekehrte Schlusswertung: Die zuletzt gelegte Region wird zuerst ausgewertet, während frühere Karten zunächst verdeckt sind. Deshalb setzt man Wertungsbedingungen oft früh und muss ihre Symbole oder Ressourcen erst später beschaffen. Die gemeinsame offene Auslage erzeugt indirekte Konkurrenz, da niedrige ausgespielte Zahlen früheren Zugriff auf neue Karten geben; direkte Angriffe fehlen. Das Spiel fühlt sich konzentriert, zügig und rätselhaft an, mit sehr wenig Downtime. Kartenziehen und simultane Entscheidungen schaffen Unsicherheit, während flexible Planung und geschickte Reihenfolge deutliche Kontrolle bieten. Es passt besonders zu Spielern, die effiziente Symbolkombinationen, taktische Anpassung und ungewöhnliche Wertungslogik mögen, aber keine starke soziale oder konfrontative Interaktion benötigen.",
+    "preference_match_signals": [
+      "mag kompakte Optimierungspuzzles",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag simultane Kartenauswahl",
+      "mag geringe Downtime",
+      "mag indirekte Konkurrenz",
+      "mag Symbolkombinationen und Mehrfachwertungen",
+      "mag ungewöhnliche Wertungslogik"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine zufallsabhängige Kartenauswahl",
+      "möchte starke direkte Interaktion",
+      "mag keine schwer abschätzbaren Wertungen",
+      "möchte Fehler nachträglich korrigieren können",
+      "sucht starke thematische Immersion",
+      "mag keine weitgehend getrennten persönlichen Auslagen"
+    ],
+    "comparison_keywords": [
+      "reverse_scoring",
+      "card_optimization",
+      "simultaneous_selection",
+      "symbol_synergy",
+      "indirect_interaction",
+      "shared_market",
+      "low_downtime",
+      "tactical_adaptation",
+      "long_term_planning",
+      "set_collection",
+      "multiplayer_solitaire",
+      "puzzle_like"
+    ],
+    "embedding_text": "Faraway ist ein kompaktes Kartenoptimierungsspiel über eine Reise durch unterschiedliche Regionen. Alle wählen gleichzeitig eine Karte aus ihrer Hand und legen sie an eine persönliche Reihe. Karten liefern Landschaftsfarben, Ressourcen, Erkundungszahlen und Wertungsbedingungen. Der prägende Kniff ist die rückwärts laufende Schlusswertung: Die zuletzt gespielte Region wird zuerst aufgedeckt und gewertet; frühere Regionen sind zu diesem Zeitpunkt noch verdeckt und stellen ihre Symbole nicht bereit. Dadurch legt man Ziele häufig fest, bevor man ihre Voraussetzungen besitzt, und versucht anschließend, die benötigten Ressourcen mit späteren Karten zu beschaffen. Heiligtümer bleiben verfügbar und können fehlende Symbole oder zusätzliche Wertungen liefern. Die Erkundungszahl erzeugt ein Timing-Dilemma, weil niedrige ausgespielte Werte früheren Zugriff auf die gemeinsame offene Kartenauslage geben, während aufsteigende Zahlenfolgen Heiligtümer erschließen können. Interaktion entsteht fast ausschließlich durch diesen Wettbewerb um Karten und das Einschätzen simultaner Entscheidungen; direkte Angriffe und Verhandlungen fehlen. Das Spielgefühl ist analytisch, zügig, opportunistisch und puzzleartig. Zufällige Hände und wechselnde Auslagen begrenzen die Planbarkeit, doch flexible Zielwahl und geschickte Reihenfolge vermitteln hohe Handlungsfreiheit. Spannung entsteht aus fehlenden Symbolen, knapper Kartenauswahl und der abschließenden Auflösung der Kombinationen. Reibungspunkte sind schwer abschätzbare Zwischenstände, nicht korrigierbare Platzierungsfehler und eine gewisse Multiplayer-Solitaire-Tendenz. Besonders passend ist es für Spieler, die geringe Downtime, Symbolsynergien, indirekte Konkurrenz und Planung unter wechselnden Kartenangeboten mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

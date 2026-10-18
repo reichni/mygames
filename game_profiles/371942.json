@@ -1,0 +1,365 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Die weisse Burg",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In einem stark verdichteten Eurogame setzt man Würfel als Arbeiter auf Aktionsfelder, verwaltet Ressourcen und entsendet Höflinge, Gärtner und Krieger an strategisch wichtige Orte der Burg Himeji. Da nur wenige Züge zur Verfügung stehen, soll möglichst jede Aktion Ressourcen, Folgeaktionen und Wertungen miteinander verketten. Das Spiel fühlt sich konzentriert, knapp und belohnend an, kann aber durch die Vielzahl ineinandergreifender Möglichkeiten zum Grübeln verleiten.",
+    "core_hook": "Mit nur wenigen Hauptzügen versucht man, aus einem gemeinsam veränderlichen Würfelangebot möglichst lange Ketten aus Ressourcen, Figurenbewegungen und Folgeaktionen herauszuholen.",
+    "player_mindset": "Welche Würfelfarbe und welcher Wert öffnen mir jetzt die effizienteste Aktionskette, ohne dass mir die anderen den benötigten Würfel, Platz oder Bonus zuvor wegnehmen?",
+    "one_paragraph_summary": "Die weisse Burg ist ein kompaktes Optimierungsspiel, dessen Spannung aus extremer Aktionsknappheit und eng verzahnten Teilsystemen entsteht. Man wählt Würfel aus gemeinsamen Brücken, setzt sie auf Burg- oder persönliche Aktionsfelder und nutzt ihre Farbe und ihren Wert, um Ressourcen zu erhalten, Figuren einzusetzen und weitere Aktionen auszulösen. Die Interaktion bleibt überwiegend indirekt, ist wegen des gemeinsamen Würfelangebots, begrenzter Plätze und veränderlicher Aktionswerte aber ständig relevant. Gute Partien belohnen Vorausplanung ebenso wie die Fähigkeit, nach fremden Zugriffen neu zu rechnen. Das historische Thema strukturiert die Systeme plausibel, doch das unmittelbare Erlebnis bleibt vor allem ein anspruchsvolles Effizienzpuzzle."
+  },
+  "core_experience": {
+    "what_you_do": "Man nimmt einen Würfel von einer der gemeinsamen Brücken und platziert ihn auf einem passenden Aktionsfeld. Farbe, Wert und Platzierung bestimmen, welche Ressourcen, Figurenaktionen oder Boni ausgelöst werden und ob zusätzlich Geld gezahlt oder erhalten wird. Über Höflinge im Schloss, Gärtner in den Gärten und Krieger auf den Übungsplätzen baut man Wertungspotenzial auf, während das persönliche Tableau Ressourcen in weitere Aktionen umwandelt. Weil die Partie nur wenige Hauptaktionen bietet, plant man Ketten, in denen ein Einsatz mehrere Folgeschritte finanziert oder auslöst.",
+    "central_appeal": [
+      {
+        "type": "optimization",
+        "label": "Maximaler Ertrag aus wenigen Zügen",
+        "explanation": "Jeder Hauptzug ist kostbar. Der Reiz liegt darin, aus einem Würfel nicht nur eine einzelne Aktion, sondern eine möglichst ertragreiche Folge aus Ressourcen, Figurenbewegungen und Zusatzaktionen zu gewinnen."
+      },
+      {
+        "type": "combo_building",
+        "label": "Verkettete Aktionsfolgen",
+        "explanation": "Persönliche Karten, Burgaktionen und Ressourcenflüsse greifen ineinander. Gut vorbereitete Züge können mehrere Systeme nacheinander aktivieren und vermitteln ein starkes Gefühl cleverer Verdichtung."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an das gemeinsame Würfelangebot",
+        "explanation": "Die verfügbaren Würfel und ihre Werte verändern sich durch jeden Zugriff. Man kann vorausplanen, muss aber häufig alternative Wege finden, wenn ein benötigter Würfel oder Platz verschwindet."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappes Ressourcengetriebe",
+        "explanation": "Geld, Nahrung, Eisen, Perlmutt und Siegel sind eng miteinander verbunden. Oft entscheidet nicht die attraktivste Aktion, sondern die Frage, welche Ressource die nächste Stufe einer Kette überhaupt ermöglicht."
+      },
+      {
+        "type": "timing",
+        "label": "Reihenfolge unter Aktionsdruck",
+        "explanation": "Viele Vorhaben funktionieren nur, wenn Ressourcen, Würfel und Positionen in der richtigen Reihenfolge verfügbar sind. Zu frühes oder zu spätes Handeln kann eine ganze Aktionskette schwächen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die sehr geringe Zahl an Hauptzügen macht Aktionsökonomie zum dominierenden Problem und lässt selbst kleine Zusatzaktionen besonders wertvoll erscheinen.",
+      "Würfel sind zugleich Arbeiter, Farbschlüssel und Zahlenwerte; ihre Platzierung verändert zudem die Bedingungen für spätere Einsätze auf demselben Feld.",
+      "Drei Figurenbereiche erzeugen unterschiedliche Wertungs- und Timingfragen, werden aber durch denselben engen Ressourcenhaushalt verbunden.",
+      "Das persönliche Tableau ist kein isolierter Motor: Neue Karten verändern die Erträge bestimmter Würfelfarben und damit den Wert des gemeinsamen Angebots.",
+      "Die kompakte Struktur erzeugt das Gefühl eines grossen Euro-Puzzles, ohne eine lange Aufbauphase für eine klassische Engine zu benötigen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere greifen nicht direkt den eigenen Spielbereich an, verändern aber fortlaufend das gemeinsame Würfelangebot, belegen Aktionsplätze und konkurrieren um Positionen und Mehrheiten. Dadurch muss man ihre wahrscheinlichen Prioritäten beobachten, auch wenn der Kern des eigenen Zuges ein persönliches Optimierungspuzzle bleibt.",
+    "tension": "Die Spannung entsteht vor allem aus der extrem begrenzten Zahl an Hauptaktionen. Ein fehlender Rohstoff, ein weggenommener Würfel oder eine ungünstige Reihenfolge kann verhindern, dass eine vorbereitete Kette rechtzeitig zustande kommt.",
+    "confrontation": "Konflikt zeigt sich als Konkurrenz um Würfel, Aktionsfelder und Wertungspositionen, nicht als Zerstörung oder direkter Angriff. Blockaden können schmerzen, wirken aber meist wie opportunistische Konkurrenz statt persönliche Aggression.",
+    "planning_vs_reacting": "Langfristige Planung ist wichtig, weil Figurenwege und Ressourcenketten vorbereitet werden müssen. Gleichzeitig erzwingen das wechselnde Würfelangebot und fremde Platzierungen taktische Neuberechnungen; robuste Pläne mit mehreren Zugängen sind meist stärker als starre Sequenzen.",
+    "uncertainty_and_luck": "Der Würfelwurf zu Beginn einer Runde bestimmt Werte und damit die wirtschaftlichen Bedingungen, doch alle Würfel liegen offen und werden bewusst gewählt. Zufall formt das Puzzle stärker, als dass er einzelne Aktionen entscheidet; die grösste laufende Unsicherheit entsteht durch die Entscheidungen der Mitspieler.",
+    "communication": "Verbale Kommunikation ist für das System kaum erforderlich. Gespräche können die Partie begleiten, Verhandlung, Bluff oder Informationsaustausch sind jedoch keine tragenden Elemente.",
+    "downtime_and_parallel_play": "Man kann während fremder Züge Optionen prüfen, doch jede Würfelentnahme und Platzierung kann Kosten, Erträge und Verfügbarkeit verändern. Komplexe Ketten lassen sich daher nur teilweise parallel planen, und gründliche Rechner können merkliche Wartezeiten verursachen.",
+    "humor": "Das Spiel erzeugt kaum gezielt Komik. Gelegentliche Reaktionen auf einen weggeschnappten Würfel oder eine besonders lange Aktionskette sind gruppenbedingt, nicht Teil der eigentlichen Identität.",
+    "emotional_intensity": "Die Emotionen bleiben meist kontrolliert und analytisch, steigen aber bei knappen Ressourcen, blockierten Plänen und gelungenen Kombinationszügen. Befriedigung und Bedauern sind typischer als laute Konfrontation.",
+    "theme": "Höflinge steigen im Schloss auf, Gärtner arbeiten an Gartenplätzen und Krieger besuchen Übungsplätze; diese Zuordnungen geben den Systemen nachvollziehbare Bedeutung. Dennoch werden Entscheidungen überwiegend als Ressourcen- und Effizienzrechnung erlebt, nicht als historische Erzählung.",
+    "player_agency": "Die offene Informationslage und die vielen Umwandlungswege geben erfahrenen Spielern viel Kontrolle. Der Würfelwurf setzt Rahmenbedingungen, aber Auswahl, Reihenfolge und Aufbau der Aktionsketten bestimmen den Erfolg deutlich stärker.",
+    "mistakes_and_recovery": "Bei so wenigen Hauptzügen sind ineffiziente Einsätze oder fehlgeplante Ressourcen teuer. Kleine Fehler können durch flexible Bonusaktionen aufgefangen werden, doch ein verlorener Zug oder eine nicht vollendete Wertungsstrategie ist schwer zu kompensieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "majority_competition",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion konzentriert sich auf gemeinsam genutzte Würfel und Aktionsräume. Wer einen Würfel nimmt, entzieht ihn allen anderen; wer ihn platziert, kann die wirtschaftlichen Bedingungen eines Feldes verändern oder einen knappen Platz besetzen. Hinzu kommen Rennen um lukrative Positionen und Konkurrenz in Wertungsbereichen. Man kann gegnerische Pläne gezielt erschweren, doch meist wählt man den für sich effizientesten Zug und nimmt dessen blockierende Nebenwirkung in Kauf.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "resource_management",
+      "combo_building",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Die zentrale Entscheidung lautet nicht nur, welche Aktion man ausführt, sondern welcher Würfel sie zu welchen Kosten ermöglicht und welche Folgeaktionen dadurch erreichbar werden. Man wägt unmittelbare Ressourcen gegen Figurenfortschritt, persönliche Kartenverbesserungen und spätere Wertungen ab. Da fast alles miteinander verbunden ist, muss man Reihenfolgen durchrechnen und zugleich Alternativen für den Fall bereithalten, dass ein Mitspieler den bevorzugten Zugang nimmt.",
+    "interesting_dilemmas": "Soll man einen wertvollen Würfel sofort sichern oder zunächst die Ressourcen vorbereiten, die ihn erst richtig stark machen? Investiert man in Höflinge und bessere persönliche Karten, in Gärtner mit wiederkehrenden Erträgen oder in Krieger und Übungsplätze? Nutzt man einen hohen beziehungsweise niedrigen Würfel für einen unmittelbaren Geldvorteil, obwohl Farbe oder Aktionsort strategisch weniger gut passen? Häufig konkurrieren kurzfristige Aktionsketten mit der Vorbereitung einer stärkeren Schlusswertung.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei Ressourcenbedarf, Reihenfolge oder Würfelwahl können eine geplante Kette abbrechen und damit einen erheblichen Anteil der wenigen Hauptaktionen entwerten. Frühe Entscheidungen legen Richtungen fest, ohne das Spiel vollständig zu determinieren; flexible Ressourcen und mehrere Wertungswege bleiben wichtig.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Runden beginnen mit offen ausgewürfelten Werten, sodass die konkrete Aktionslandschaft variiert. Danach gibt es wenig verborgene Information: Unsicherheit entsteht vor allem daraus, welche Würfel und Plätze die anderen zuerst beanspruchen. Die variable Anordnung von Karten und Plättchen verändert zudem, welche Kombinationen besonders attraktiv sind.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Verwaltung und Einfluss am Hof der Burg Himeji im feudalen Japan, dargestellt durch Höflinge, Gärtner und Krieger.",
+    "integration_level": "supported",
+    "description": "Die drei Figurentypen besitzen thematisch unterscheidbare Einsatzorte und Funktionen: Höflinge bewegen sich durch das Schloss, Gärtner besetzen Gartenplätze und Krieger werden auf Übungsplätzen eingesetzt. Ressourcen und Ikonografie stützen diese Rollen. Die Mechanismen ergeben dadurch ein kohärentes Bild höfischer Organisation, bleiben in ihrer Wahrnehmung jedoch stark abstrakte Umwandlungs- und Wertungssysteme.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man beobachtet, welche Würfel verschwinden, wie sich belegte Aktionsfelder verändern und welche Bereiche die anderen entwickeln. Gleichzeitig rechnet man eigene Ressourcenketten vor, muss diese Berechnung nach relevanten fremden Zügen aber häufig anpassen.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "tension",
+      "cleverness",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "regret",
+      "relief",
+      "rivalry"
+    ],
+    "description": "Gelungene Aktionsketten erzeugen starke Befriedigung, weil aus einem einzelnen Würfeleinsatz mehrere sichtbare Fortschritte entstehen. Der knappe Aktionsrahmen sorgt zugleich für Druck und Bedauern, wenn eine Ressource fehlt oder ein Mitspieler den entscheidenden Würfel nimmt. Die emotionale Kurve bleibt eher konzentriert als dramatisch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction"
+    ],
+    "description": "Humor entsteht höchstens beiläufig durch Tischreaktionen auf blockierte Pläne, überraschend lange Kombinationen oder eigene Rechenfehler. Das System selbst zielt weder auf absurde Situationen noch auf komische Darstellung.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "majority_fighting",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt ist indirekt, aber relevant: Würfel werden aus einem gemeinsamen Angebot genommen, Aktionsplätze können unattraktiver oder unzugänglich werden, und mehrere Wertungsbereiche belohnen bessere Positionierung. Gezieltes Blockieren ist möglich, kostet aber meist die Gelegenheit, den eigenen Motor optimal zu bedienen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in wenigen, bedeutungsschweren Hauptzügen. Ein Zug kann durch Bonusaktionen und Ressourcenketten beträchtlich anwachsen, wodurch sich kurze Auswahlmomente mit längeren Ausführungssequenzen abwechseln. Mit Erfahrung werden Abläufe flüssiger, die Berechnung der besten Option bleibt jedoch anspruchsvoll.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Fremde Züge sind relevant und sollten beobachtet werden, doch lange Optimierungsphasen einzelner Spieler können spürbare Pausen erzeugen. Vorausplanung hilft nur begrenzt, weil Würfelentnahmen und neue Belegungen die eigene Rechnung verändern. Besonders bei ähnlich attraktiven Optionen oder komplexen Ketten steigt die Wartezeit.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur aus Würfel nehmen, einsetzen und Aktionen abhandeln ist klarer als die strategische Beherrschung. Anspruch entsteht vor allem aus den Wechselwirkungen, der korrekten Reihenfolge von Effekten und der Bewertung langfristiger Folgen, nicht aus ständig neuen Regelarten.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn legt man die wirtschaftliche Grundlage, erschliesst persönliche Karten und positioniert erste Figuren. Frühe Entscheidungen sind wichtig, weil nur wenig Zeit bleibt, Investitionen später auszunutzen.",
+    "midgame": "Die Systeme greifen zunehmend ineinander. Ressourcen werden gezielter in Figurenfortschritt und Zusatzaktionen umgewandelt, während die Konkurrenz um passende Würfel und Plätze deutlicher wird.",
+    "endgame": "Die letzten Züge sind stark verdichtet: Man versucht, vorbereitete Ketten abzuschliessen, Figuren in wertvolle Positionen zu bringen und ungenutzte Ressourcen zu vermeiden. Die Schlusswertung kann mehrere zuvor aufgebaute Bereiche zusammenführen, wirkt aber eher rechnerisch als erzählerisch.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Variable Karten- und Plättchenkombinationen sowie neu gewürfelte Werte verändern die Effizienz einzelner Wege. Die drei Figurenbereiche und ihre Verknüpfung erlauben unterschiedliche Schwerpunktsetzungen, auch wenn das übergeordnete Ziel stets effiziente Aktionsverkettung bleibt. Mit wachsender Erfahrung verschiebt sich der Reiz von der Entdeckung der Systeme zur präzisen Bewertung wechselnder Kombinationen und gegnerischer Prioritäten."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele ineinandergreifende Optionen pro Würfelwahl",
+      "why_it_may_bother_some_players": "Da Farbe, Wert, Kosten, Aktionsort, Ressourcenfolgen und mögliche Ketten gleichzeitig bewertet werden, können gründliche Spieler lange rechnen und den Spielfluss bremsen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Wenig Raum für ineffiziente Hauptaktionen",
+      "why_it_may_bother_some_players": "Die geringe Zahl an Zügen macht vergessene Kosten, falsche Reihenfolgen oder schwache Einsätze überproportional folgenreich. Ein misslungener Zug lässt sich nur schwer vollständig ausgleichen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Starker Fokus auf Effizienzrechnung",
+      "why_it_may_bother_some_players": "Wer Atmosphäre, Erzählung oder soziale Dynamik sucht, kann die Partie trotz des historischen Rahmens vor allem als abstraktes Ressourcen- und Kombinationspuzzle erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Berechnungen bei komplexen Aktionsketten",
+      "why_it_may_bother_some_players": "Obwohl fremde Züge relevant sind, kann man den eigenen Zug nicht vollständig vorplanen. In grübellastigen Gruppen entstehen daher merkliche Wartephasen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Frühe Effizienzvorteile sind schwer einzuholen",
+      "why_it_may_bother_some_players": "Wer früh Ressourcenzyklen verfehlt oder Zusatzaktionen schlechter nutzt, erhält nur begrenzte systemische Hilfe, um den Rückstand später aufzuholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Mehrere miteinander verknüpfte Wertungswege",
+      "why_it_may_bother_some_players": "Vor allem in frühen Partien ist schwer einzuschätzen, wie stark Figurenpositionen, Mehrheiten und vorbereitete Wertungen im Verhältnis zueinander sind. Dadurch kann der Endstand überraschender wirken als die weitgehend offene Information erwarten lässt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus sehr wenigen Aktionen maximalen Ertrag herausholen",
+      "Freude an eng verzahnten Ressourcen- und Aktionsketten haben",
+      "langfristige Vorbereitung mit taktischer Anpassung an ein gemeinsames Angebot verbinden möchten",
+      "indirekte Konkurrenz und Blockaden mögen, ohne direkte Angriffe zu benötigen",
+      "während fremder Züge aufmerksam beobachten, welche Optionen verschwinden",
+      "kompakte, anspruchsvolle Euro-Puzzles mit hoher Entscheidungsdichte schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "lange Berechnungen und Optimierungsvergleiche vermeiden möchten",
+      "nach Fehlern deutliche Aufholmechanismen erwarten",
+      "vor allem Verhandlung, Gespräch oder direkte Konfrontation suchen",
+      "ein historisches Thema hauptsächlich durch Erzählung und starke Rollenidentifikation erleben möchten",
+      "ungern Pläne ändern, wenn Mitspieler gemeinsame Optionen wegnehmen",
+      "bei Wertungen jederzeit intuitiv erkennen möchten, wer vorne liegt"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "methodical",
+      "puzzle_like",
+      "high_agency",
+      "reactive",
+      "indirect_interaction",
+      "combo_driven",
+      "unforgiving",
+      "analysis_paralysis_prone",
+      "resource_tight"
+    ],
+    "similar_experience_tags": [
+      "compact_efficiency_euro",
+      "dice_worker_placement",
+      "action_chain_optimization",
+      "indirect_competition_euro",
+      "resource_conversion_puzzle"
+    ],
+    "primary_experience_family": "Verdichtetes Eurogame zur Aktions- und Ressourcenoptimierung",
+    "secondary_experience_families": [
+      "Würfeleinsetzspiel",
+      "Kombinations- und Aktionskettenspiel",
+      "Indirektes Konkurrenzspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die weisse Burg ist ein stark verdichtetes Eurogame, in dem offene Würfel aus einem gemeinsamen Angebot genommen und als Arbeiter auf Aktionsfelder gesetzt werden. Farbe, Wert und Platzierung bestimmen Kosten, Erträge und mögliche Folgeaktionen. Der Kernreiz besteht darin, aus sehr wenigen Hauptzügen lange, effiziente Ketten zu bauen und Höflinge, Gärtner sowie Krieger für unterschiedliche Wertungen zu positionieren. Interaktion entsteht indirekt durch Würfelentnahme, Blockaden, veränderte Aktionsbedingungen und Konkurrenz um Positionen; Kommunikation spielt kaum eine Rolle. Das Spiel belohnt langfristige Vorbereitung, verlangt wegen fremder Zugriffe aber häufig taktische Anpassung. Zufall variiert das offene Puzzle, während Entscheidungen den Erfolg deutlich stärker prägen. Es passt besonders zu Spielern, die knappe Ressourcen, hohe Entscheidungsdichte und anspruchsvolle Optimierung mögen, kann aber Grübeln, Downtime und harte Folgen ineffizienter Züge erzeugen.",
+    "preference_match_signals": [
+      "mag anspruchsvolle Optimierung",
+      "mag verkettete Bonusaktionen",
+      "mag knappe Ressourcen",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag indirekte Spielerinteraktion",
+      "mag hohe Entscheidungsdichte",
+      "mag offene Information und hohe Kontrolle"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Analyseparalyse",
+      "möchte starke Aufholmechanismen",
+      "sucht intensive Kommunikation oder Verhandlung",
+      "mag keine harten Folgen ineffizienter Züge",
+      "sucht starke narrative Immersion",
+      "möchte den eigenen Zug vollständig parallel planen"
+    ],
+    "comparison_keywords": [
+      "dice_worker_placement",
+      "optimization",
+      "action_chains",
+      "resource_management",
+      "indirect_interaction",
+      "shared_dice_market",
+      "tactical_adaptation",
+      "strategic_planning",
+      "high_agency",
+      "tight_action_economy",
+      "analysis_paralysis",
+      "compact_euro"
+    ],
+    "embedding_text": "Die weisse Burg ist ein kompaktes, anspruchsvolles Eurogame über Aktionsökonomie. Spieler wählen offen ausliegende Würfel von gemeinsamen Brücken und setzen sie auf Burg- oder persönliche Aktionsfelder. Würfelfarbe und -wert beeinflussen verfügbare Aktionen, Kosten und Erträge. Ressourcen werden genutzt, um Höflinge im Schloss aufsteigen zu lassen, Gärtner in Gärten einzusetzen, Krieger auf Übungsplätze zu schicken und persönliche Karten zu verbessern. Der zentrale Reiz liegt in der Verkettung: Ein einziger Hauptzug soll Ressourcen erzeugen, Figuren aktivieren und weitere Aktionen auslösen. Weil nur sehr wenige Hauptaktionen verfügbar sind, sind Reihenfolge, Timing und präzise Ressourcenplanung entscheidend. Interaktion ist indirekt, aber ständig relevant. Mitspieler nehmen benötigte Würfel, belegen Plätze, verändern Aktionsbedingungen und konkurrieren um Positionen und Mehrheiten. Direkte Angriffe, Verhandlung und Tischgespräch spielen kaum eine Rolle. Der offene Würfelwurf variiert das Puzzle und erzwingt Anpassung, ohne die hohe Entscheidungskontrolle grundsätzlich zu verdrängen. Das Spiel wirkt analytisch, angespannt und methodisch; gelungene Kombinationszüge erzeugen Befriedigung, während fehlende Ressourcen oder blockierte Optionen Frustration und Bedauern auslösen können. Das historische Thema stützt die Funktionen der Figuren und Orte, bleibt im Erleben jedoch hinter dem abstrakten Effizienzpuzzle zurück. Typische Reibungspunkte sind Analyseparalyse, Downtime durch lange Berechnungen, schwer korrigierbare Fehler und begrenzte Aufholmöglichkeiten. Besonders passend ist es für Spieler, die knappe Ressourcen, hohe Entscheidungsdichte, Aktionsketten und taktisch anpassbare Langzeitplanung mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und Analyseparalyse hängen stark von Erfahrung und Grübelneigung der Gruppe ab.",
+      "Die Stärke einzelner Wertungswege und damit die empfundene strategische Vielfalt kann sich mit Gruppenniveau und wiederholtem Spiel verändern."
+    ]
+  }
+}

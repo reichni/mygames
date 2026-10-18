@@ -1,0 +1,115 @@
+{
+  "id": 400265,
+  "name": "Ab ins Beet",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "3-5",
+  "minPlaytime": 20,
+  "maxPlaytime": 30,
+  "complexity": 1.29,
+  "rating": 6.41,
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 4,
+    "confrontation": 1,
+    "planning": 6,
+    "tactical_adaptation": 6,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 4,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Legerätsel",
+    "mag Musterbildung und Optimierung",
+    "mag geringe direkte Konfrontation",
+    "mag taktische Anpassung",
+    "mag persönliche Auslagen",
+    "mag paralleles Planen",
+    "mag überschaubare Entscheidungsräume"
+  ],
+  "preference_mismatch_signals": [
+    "möchte starke direkte Spielerinteraktion",
+    "mag keine weitgehend getrennten Auslagen",
+    "sucht ausgeprägte thematische Simulation",
+    "mag keine räumlichen Wertungspuzzles",
+    "möchte Fehlplatzierungen leicht korrigieren können"
+  ],
+  "comparison_keywords": [
+    "spatial_puzzle",
+    "pattern_building",
+    "personal_tableau",
+    "optimization",
+    "low_interaction",
+    "indirect_competition",
+    "tactical_adaptation",
+    "parallel_planning",
+    "low_downtime",
+    "garden_theme"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Legespiel baut man mit Karten ein eigenes Beet auf und versucht, passende Pflanzen räumlich günstig anzuordnen. Der Reiz liegt darin, aus begrenzten Platzierungsmöglichkeiten möglichst wertvolle Muster zu formen und dabei auf wechselnde Vorgaben zu reagieren. Das Spielgefühl ist ruhig, zugänglich und überwiegend puzzelartig.",
+    "core_hook": "Ein kleines Kartenraster wird zum räumlichen Optimierungspuzzle, in dem jede neue Pflanze zugleich Chancen schafft und künftige Platzierungen einschränkt.",
+    "player_mindset": "Wo passt diese Karte so in mein Beet, dass sie aktuelle Wertungen erfüllt, mehrere Zusammenhänge vorbereitet und mir später noch genügend Spielraum lässt?"
+  },
+  "compact_summary": "Ab ins Beet ist ein ruhiges räumliches Optimierungsspiel, in dem Pflanzenkarten in einer persönlichen Auslage so angeordnet werden, dass Nachbarschaften, Gruppen oder andere Wertungsmuster entstehen. Der Kernreiz liegt in Platzierungen, die sofort Punkte bringen und zugleich flexible Anschlüsse für spätere Karten offenhalten. Die Interaktion ist gering und überwiegend indirekt: Andere können begehrte Optionen aus einer gemeinsamen Auswahl nehmen, greifen aber kaum in das eigene Beet ein. Planung und taktische Anpassung halten sich ungefähr die Waage, weil eine Grundstruktur hilfreich ist, die konkrete Verfügbarkeit jedoch Improvisation verlangt. Zufall variiert die Optionen, während die Platzierungsentscheidungen ein deutliches Kontrollgefühl erhalten. Das Spiel passt besonders zu Menschen, die kompakte, friedliche Legerätsel und paralleles Nachdenken mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kompakte räumliche Legerätsel lösen",
+      "Freude daran haben, mehrere Wertungsbedingungen mit einer Platzierung zu verbinden",
+      "ruhige Konkurrenz ohne direkte Angriffe bevorzugen",
+      "einen groben Plan entwickeln und ihn an wechselnde Karten anpassen möchten",
+      "während fremder Züge gern parallel an der eigenen Auslage weiterdenken"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder konfrontative Züge erwarten",
+      "ein Gartenspiel mit ausgeprägter Simulation oder emergenten Geschichten suchen",
+      "weitgehend getrennte persönliche Auslagen als zu solitär empfinden",
+      "räumliche Optimierung und Musterwertungen wenig reizvoll finden",
+      "Fehlplatzierungen jederzeit problemlos korrigieren möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Starker Fokus auf die eigene Auslage",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer von einem gemeinsamen Beetthema viel gegenseitige Einflussnahme erwartet, kann die überwiegend getrennten Puzzles als zu solitär empfinden."
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Abstrakte räumliche Optimierung dominiert das Thema",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Pflanzenkulisse trägt die Lesbarkeit, doch Entscheidungen fühlen sich häufiger nach Musterwertung als nach tatsächlicher Gartenplanung an."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Platzierungen können spätere Optionen verengen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer eine Karte ungeschickt positioniert, kann die entstehende Lücke oder blockierte Nachbarschaft oft nicht vollständig reparieren."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehrere ähnlich plausible Platzierungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Gründliche Optimierer können kleine Punktunterschiede lange durchrechnen und dadurch den ansonsten flüssigen Ablauf bremsen."
+    }
+  ]
+}

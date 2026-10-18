@@ -1,0 +1,397 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root – Die Marodeur-Erweiterung",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Root um zwei stark asymmetrische Fraktionen: den militärisch expandierenden Herrn der Hundertschaften und die religiös geprägten Eisenwächter, die Relikte bergen und bewachen. Hinzu kommen vier Mietlingsgruppen, die besonders Partien mit kleiner Besetzung mehr Präsenz, Konflikt und politische Entscheidungen geben. Das Ergebnis ist kein eigenständiges Spiel, sondern eine Erweiterung, die Root noch konfrontativer, variabler und in seinen Fraktionsrollen ausgeprägter macht.",
+    "core_hook": "Zwei eigenwillige Kriegsparteien und wechselnd kontrollierte Mietlinge verdichten den Wald zu einem konfliktreicheren Machtgefüge, insbesondere wenn nur wenige Hauptfraktionen beteiligt sind.",
+    "player_mindset": "Wie nutze ich die besondere Logik meiner Fraktion, ohne einem Gegner zu viel Raum zu lassen, und wann verschafft mir die Kontrolle über Mietlinge den entscheidenden taktischen Vorteil?",
+    "one_paragraph_summary": "Die Marodeur-Erweiterung richtet sich an Gruppen, die Root als asymmetrisches Konfliktspiel schätzen und zusätzliche strategische Rollen suchen. Der Herr der Hundertschaften erobert mit einer wachsenden Armee, plündert Gegenstände und wechselt zwischen charakterprägenden Stimmungen; die Eisenwächter ziehen mit Gefolgsleuten durch den Wald, bergen Relikte und müssen ihre wertvollen Funde gegen Angriffe absichern. Mietlinge füllen die Karte mit zusätzlichen Einheiten und Fähigkeiten, wechseln im Verlauf die Kontrolle und schaffen neue Anreize für Angriffe, Positionierung und Timing. Dadurch werden besonders kleinere Partien lebendiger, zugleich steigen Verwaltungsaufwand, Regeldichte und die Bedeutung genauer Fraktionskenntnis."
+  },
+  "core_experience": {
+    "what_you_do": "Man integriert neue Fraktionen und modulare Mietlingsgruppen in Root. Als Herr der Hundertschaften rekrutiert und bewegt man eine große Armee, errichtet Festungen, plündert Gegenstände und nutzt wechselnde Stimmungen für besondere Fähigkeiten. Als Eisenwächter führt man Gefolgsleute zu verstreuten Relikten, birgt diese und bringt sie zu passenden Wegstationen, wobei verlorene Relikte die eigene Handlungsfähigkeit beeinträchtigen können. Unabhängig von der Hauptfraktion können Spieler zeitweise Mietlinge kontrollieren, um zusätzliche Truppen, Aktionen oder Sonderfähigkeiten taktisch einzusetzen.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Zwei ausgeprägte neue Fraktionsrollen",
+        "explanation": "Beide Fraktionen verfolgen eigene Aktionslogiken, räumliche Ziele und Verwundbarkeiten. Sie verlangen nicht nur andere Strategien, sondern erzeugen auch deutlich unterschiedliche Rollen am Tisch."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Verdichteter militärischer Konflikt",
+        "explanation": "Große Armeen, wertvolle Relikte und zusätzliche Mietlingseinheiten erhöhen den Druck auf Lichtungen. Angriffe dienen nicht nur der Gebietskontrolle, sondern können gegnerische Aktionsmöglichkeiten und Wertungspläne unmittelbar stören."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Situativer Einsatz von Mietlingen",
+        "explanation": "Mietlinge geben zeitweise zusätzliche Einheiten oder Fähigkeiten, bleiben aber nicht dauerhaft bei einem Spieler. Ihr wechselnder Besitz macht Timing und kurzfristige Anpassung wichtiger."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Routen, Herrschaft und Schutz",
+        "explanation": "Die neuen Fraktionen müssen Bewegungswege, kontrollierte Lichtungen und exponierte Ziele sorgfältig abwägen. Besonders die Eisenwächter verbinden Logistik mit der Verteidigung ihrer geborgenen Relikte."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Neue Machtbalance im Wald",
+        "explanation": "Mietlinge und militärisch präsente Fraktionen verändern, wer wen eindämmen muss. Die Gruppe muss Bedrohungen neu bewerten und darf temporäre Vorteile nicht mit dauerhafter Sicherheit verwechseln."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Herr der Hundertschaften verbindet klassische Gebietseroberung mit dem Sammeln von Gegenständen, die seine wechselnden Stimmungen und damit seinen Aktionsstil bestimmen.",
+      "Die Eisenwächter behandeln Krieger zugleich als Gefolgsleute und Aktionsressource; Verluste an geborgenen Relikten können ihre organisatorische Stärke direkt schwächen.",
+      "Mietlinge sind keine bloßen neutralen Hindernisse, sondern zeitweise kontrollierte Kleinstfraktionen, deren Truppen und Fähigkeiten in die Machtpolitik der Hauptfraktionen eingreifen.",
+      "Die Erweiterung zielt besonders darauf, den Wald bei kleiner Besetzung räumlich dichter und interaktiver wirken zu lassen.",
+      "Die neuen Systeme erhöhen nicht nur die Fraktionsauswahl, sondern verändern auch die Bewertung von Herrschaft, Bewegungswegen und lokalen Kämpfen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die neuen Fraktionen besetzen viel Raum, tragen wertvolle Ziele offen über die Karte und greifen aktiv in die Herrschaftsverhältnisse ein. Mietlinge schaffen zusätzliche Blockaden, Angriffsoptionen und temporäre Machtverschiebungen.",
+    "tension": "Relikte können verloren gehen, große Armeen müssen rechtzeitig eingedämmt werden und die Kontrolle über Mietlinge ist vorübergehend. Dadurch bleibt die Frage präsent, wer gerade zu viel Raum oder Wertungspotenzial erhält.",
+    "confrontation": "Beide neuen Fraktionen sind stark auf Präsenz im gemeinsamen Wald angewiesen. Kämpfe, Vertreibung, Herrschaft und die Zerstörung wichtiger Infrastruktur gehören regelmäßig zum Spiel.",
+    "planning_vs_reacting": "Fraktionsaufbau, Reliktrouten und Rekrutierung verlangen mehrzügige Planung. Gegnerische Angriffe, Würfelergebnisse, wechselnde Mietlingskontrolle und veränderte Herrschaft zwingen jedoch häufig zur taktischen Korrektur.",
+    "uncertainty_and_luck": "Kampfwürfel und Kartenziehen beeinflussen einzelne Möglichkeiten, doch die größere Unsicherheit entsteht aus den asymmetrischen Plänen der Gegner und dem wechselnden Zugriff auf Mietlinge. Zufall kann schmerzhafte lokale Folgen haben, ersetzt aber nicht die strategische Positionierung.",
+    "communication": "Regeln erzwingen kaum Verhandlung, doch Bedrohungsdebatten, Warnungen vor führenden Fraktionen und informelle Absprachen sind typisch. Wie stark dies ausfällt, hängt deutlich von der Gruppe ab.",
+    "downtime_and_parallel_play": "Eigene Züge können wegen fraktionsspezifischer Aktionsketten und vieler räumlicher Folgen länger dauern. Vorausplanung ist nur begrenzt möglich, weil fremde Züge die Karte verändern; zugleich bleibt das Beobachten wichtig.",
+    "humor": "Humor entsteht eher aus dramatischen Fehlschlägen, überzogenen Machtansprüchen und Tischgesprächen als aus einem komödiantischen System. Die Erweiterung selbst bleibt überwiegend ernsthaft-konfrontativ.",
+    "emotional_intensity": "Der Verlust geborgener Relikte, die Zerschlagung einer Armee oder ein überraschender Mietlingseinsatz können starke Freude und Frustration erzeugen. Die offene Angreifbarkeit macht Erfolge und Rückschläge persönlich spürbar.",
+    "theme": "Die Mechanismen vermitteln klare Rollen: ein plündernder Kriegsherr mit wechselnden Launen und eine disziplinierte Schar, die heilige Relikte sucht, birgt und bewacht. Auch Mietlinge wirken wie kleinere Waldparteien mit eigener Identität.",
+    "player_agency": "Die Spieler verfügen über viele Möglichkeiten bei Bewegung, Kampf, Aufbau und Timing. Einschränkungen entstehen vor allem aus der eigenen Fraktionsökonomie und aus gegnerischem Druck, nicht aus einem stark skriptgesteuerten Ablauf.",
+    "mistakes_and_recovery": "Schlecht geschützte Relikte, überdehnte Armeen oder falsch eingeschätzte Gegner können mehrere Züge nachwirken. Eine Erholung ist möglich, aber Root bietet nur begrenzte automatische Aufholmechanismen und die Gruppe entscheidet oft mit, ob ein Rückstand ausgenutzt wird."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "racing",
+      "indirect_competition",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Erweiterung verstärkt Roots gemeinsame Kartenökonomie. Der Herr der Hundertschaften beansprucht Lichtungen mit einer großen Armee und kann Gegenstände plündern; die Eisenwächter müssen Relikte erreichen, bergen und sichern; Mietlinge fügen weitere Einheiten und Fähigkeiten hinzu. Fast jede räumliche Entscheidung verändert Bewegungswege, Herrschaft oder Angriffsflächen anderer Spieler. Informelle Koalitionen gegen eine führende Partei bleiben wichtig, sind aber nicht bindend.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "logistics",
+      "political_positioning",
+      "action_efficiency",
+      "tempo_management",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen verbinden fraktionsspezifische Ressourcen mit der gemeinsamen Karte. Man plant Rekrutierung, Bewegungsrouten, Schutz wichtiger Figuren oder Relikte und den Zeitpunkt von Kämpfen. Gleichzeitig muss man einschätzen, welche gegnerische Engine oder Position sofort gestört werden muss und ob ein Mietlingseinsatz den kurzfristigen Vorteil rechtfertigt.",
+    "interesting_dilemmas": "Der Herr der Hundertschaften muss zwischen Expansion, Sicherung seiner Festungen und dem Sammeln passender Gegenstände abwägen; seine gewählte Stimmung eröffnet starke Möglichkeiten, legt den Zug aber auch auf einen Stil fest. Die Eisenwächter wollen Relikte schnell bergen, dürfen ihre Gefolgsleute und wertvollen Funde jedoch nicht überdehnen. Bei Mietlingen stellt sich regelmäßig die Frage, ob man ihre Macht sofort offensiv nutzt oder sie für Positionierung und Abschreckung einsetzt, bevor die Kontrolle weiterwandert.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine ungeschützte Wegstation, ein verlorenes Relikt oder eine zu weit auseinandergezogene Armee kann Aktionsökonomie und Wertung zugleich beschädigen. Auch das Versäumnis, eine wachsende Fraktion rechtzeitig einzudämmen, ist häufig schwer nachzuholen.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Kartenhände und Kampfwürfel erzeugen operative Unsicherheit, während Fraktionskombination, Mietlingsauswahl und Aufbau die Ausgangslage verändern. Am stärksten prägen jedoch gegnerische Entscheidungen den Verlauf: Ein unerwarteter Angriff oder eine neue Mietlingskontrolle kann Herrschaft, Routen und Schutzbedürfnisse sofort verschieben.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Asymmetrischer Machtkampf im Wald zwischen einem plündernden Kriegsherrn, reliquiensuchenden Rittern und kleineren lokalen Parteien.",
+    "integration_level": "integrated",
+    "description": "Der Herr der Hundertschaften wächst durch Rekrutierung und Festungen zu einer Besatzungsmacht, sammelt geplünderte Gegenstände und wird durch seine jeweilige Stimmung mechanisch geprägt. Die Eisenwächter organisieren Gefolgsleute, suchen verstreute Relikte, bergen sie und bringen sie zu passenden Wegstationen; der Verlust dieser Schätze schwächt ihre Handlungsstruktur. Mietlinge verkörpern kleinere Fraktionen, die zeitweise einer Großmacht dienen, ohne dauerhaft zu ihr zu gehören.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt Bewegungen, Kämpfe und Wertungsfortschritte, prüft neue Angriffsflächen und überlegt, ob die eigene Route oder Infrastruktur noch funktioniert. Häufig wird diskutiert, wer aktuell die größte Bedrohung darstellt und wer für deren Eindämmung verantwortlich sein sollte.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "alliance_building"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "pressure",
+      "rivalry",
+      "anticipation"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "regret",
+      "surprise",
+      "satisfaction",
+      "schadenfreude"
+    ],
+    "description": "Die Erweiterung erzeugt Spannung durch offen bedrohte Ziele und stark sichtbare Machtkonzentrationen. Das Bergen eines Relikts oder der Aufbau einer großen Armee fühlt sich befriedigend an, macht einen aber zugleich zum Ziel. Überraschende Kämpfe und Mietlingseinsätze sorgen für Triumph oder Frustration, während politische Fehleinschätzungen oft Reue auslösen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Komik entsteht vor allem durch übertriebene Drohungen, wechselnde Zweckbündnisse, die Launen des Kriegsherrn und spektakulär misslungene Kämpfe. Ohne eine entsprechend gesprächige Gruppe bleibt das Erlebnis eher angespannt als humorvoll.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "economic_pressure"
+    ],
+    "description": "Konflikt ist für die neuen Inhalte strukturell notwendig. Der Herr der Hundertschaften will Raum beherrschen und plündern, während die Eisenwächter sichere Wege und Standorte für ihre Relikte benötigen. Mietlinge erhöhen die Zahl taktisch relevanter Einheiten und können lokale Kräfteverhältnisse abrupt verändern. Angriffe treffen häufig nicht nur Punkte, sondern auch die künftige Aktionsfähigkeit.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Erweiterung fügt sich in Roots wechselnde Fraktionszüge ein, erhöht aber die Zahl der Sonderregeln und räumlichen Konsequenzen. Züge können flüssig sein, wenn alle ihre Fraktion kennen; bei neuen Fraktionen, Mietlingsfähigkeiten oder komplexen Kampffolgen entsteht eher ein Stop-and-go-Rhythmus.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Während fremder Züge gibt es keine durchgehende aktive Beteiligung, doch die Karte verändert sich so stark, dass Beobachtung wichtig bleibt. Längere Aktionsketten und Regelfragen können Wartezeit erzeugen, und vollständige Vorausplanung ist wegen möglicher Angriffe nur eingeschränkt möglich.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur bleibt Root, doch jede neue Fraktion besitzt eine eigene Aktionsökonomie und mehrere Sonderfälle. Regelkenntnis ermöglicht das Mitspielen; echte Meisterschaft verlangt zusätzlich, die Verwundbarkeiten aller beteiligten Fraktionen und den Wert der Mietlinge einschätzen zu können.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die neuen Fraktionen etablieren ihre Infrastruktur und räumlichen Ziele: Der Herr der Hundertschaften baut militärische Präsenz auf, während die Eisenwächter Routen zu Relikten und geeigneten Wegstationen vorbereiten. Frühe Mietlingskontrolle kann die anfängliche Positionierung deutlich beeinflussen.",
+    "midgame": "Armeen und Reliktwege geraten stärker aneinander, Mietlinge wechseln die Kontrolle und die Gruppe beginnt, sichtbare Spitzenreiter gezielt zu bremsen. Die Karte wird enger und lokale Kämpfe haben zunehmend strategische Folgen.",
+    "endgame": "Punktesprünge, gezielte Angriffe auf Wertungsquellen und politische Appelle verdichten sich. Wer seine Position zu früh offenlegt, kann gemeinsam zurückgedrängt werden; wer zu lange wartet, überlässt einem Gegner möglicherweise den entscheidenden Zug.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Der größte Wiederspielreiz entsteht aus der Kombination der neuen Fraktionen und Mietlinge mit dem bestehenden Root-System. Unterschiedliche Fraktionskonstellationen verändern Bedrohungsprofile, räumliche Engpässe und politische Verantwortlichkeiten erheblich. Die Mietlinge sind modular und wirken je nach Hauptfraktionen anders; zugleich hängt der Verlauf stark davon ab, wie aggressiv und verhandlungsfreudig die Gruppe spielt."
+  },
+  "friction_points": [
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche asymmetrische Regelsysteme",
+      "why_it_may_bother_some_players": "Beide Fraktionen und die Mietlinge bringen eigene Begriffe, Abläufe und Sonderfälle mit. Wer bereits Mühe hat, gegnerische Root-Fraktionen zu überblicken, erhält eine weitere Wissensschicht.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Offene Angriffe auf zentrale Ziele",
+      "why_it_may_bother_some_players": "Relikte, Wegstationen, Festungen und Armeen sind bewusst angreifbar. Der Verlust kann nicht nur Punkte, sondern auch künftige Aktionen und den gesamten Plan beeinträchtigen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Starke Abhängigkeit von Fraktionskombination und Gruppeneingriffen",
+      "why_it_may_bother_some_players": "Wie ausgewogen sich eine Partie anfühlt, hängt von Aufbau, Fraktionsmix, Mietlingsauswahl und der Bereitschaft ab, führende Parteien rechtzeitig zu bremsen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Einfluss ausgeschiedener oder zurückliegender Parteien auf den Ausgang",
+      "why_it_may_bother_some_players": "Gezielte Angriffe und die Nutzung von Mietlingen können im Endspiel entscheiden, welcher von mehreren führenden Spielern gewinnt, selbst wenn der handelnde Spieler kaum noch eigene Siegchancen hat.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche und politische Folgewirkungen",
+      "why_it_may_bother_some_players": "Bewegung, Herrschaft, Kampf, Fraktionsressourcen und Mietlingsfähigkeiten greifen ineinander. Gründliche Spieler können lange prüfen, welche Aktion die wenigsten Gegenangriffe ermöglicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Schwer rückgängig zu machende Positionsfehler",
+      "why_it_may_bother_some_players": "Überdehnte Truppen oder ungeschützte Relikte können in einem einzigen gegnerischen Zug erhebliche strukturelle Verluste verursachen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Politische Selbstregulierung bleibt wichtig",
+      "why_it_may_bother_some_players": "Wenn die Gruppe Bedrohungen sehr unterschiedlich einschätzt oder Angriffe aus persönlicher Zurückhaltung vermeidet, können Machtspitzen weniger zuverlässig kontrolliert werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root bereits mögen und zusätzliche stark asymmetrische Fraktionen suchen",
+      "direkte Angriffe, Gebietsdruck und das Zerschlagen gegnerischer Pläne als legitimen Kern des Spiels schätzen",
+      "gerne die Aktionsökonomien und Verwundbarkeiten mehrerer Fraktionen lernen",
+      "räumliche Logistik mit taktischer Improvisation verbinden möchten",
+      "kleinere Root-Partien durch zusätzliche Einheiten und wechselnde Mietlingskontrolle verdichten wollen",
+      "politische Bedrohungsbewertung und informelle Zweckbündnisse mögen",
+      "Freude an emergenten Geschichten über Reliktraub, Plünderung und wechselnde Machtverhältnisse haben"
+    ],
+    "less_suitable_for_players_who": [
+      "ein eigenständig spielbares Produkt statt einer Erweiterung suchen",
+      "direkte Angriffe auf mühsam aufgebaute Positionen frustrierend finden",
+      "möglichst wenige Fraktionssonderregeln lernen oder überwachen möchten",
+      "eine unabhängig von Fraktionsmix und Gruppendynamik gleichmäßig austarierte Erfahrung erwarten",
+      "ungern an politischen Debatten über den führenden Spieler teilnehmen",
+      "vollständig vorausplanbare Züge und geringe taktische Störung bevorzugen",
+      "bei längeren, folgenreichen Einzelzügen möglichst keine Wartezeit möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "confrontational",
+      "strategic",
+      "tactical",
+      "reactive",
+      "political",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "unforgiving",
+      "highly_variable",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "tactical_area_control",
+      "political_wargame",
+      "emergent_story_game",
+      "high_interaction_strategy"
+    ],
+    "primary_experience_family": "Asymmetrisches Konflikt- und Gebietskontrollspiel",
+    "secondary_experience_families": [
+      "Politisches Mehrparteienspiel",
+      "Taktisches Positionsspiel",
+      "Fraktionsspezifisches Ressourcenmanagement",
+      "Modulare Erweiterung mit neutralen Kleinstfraktionen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Marodeur-Erweiterung ergänzt Root um zwei stark asymmetrische, militärisch präsente Fraktionen und ein modulares Mietlingssystem. Der Herr der Hundertschaften baut eine große Armee auf, errichtet Festungen, plündert Gegenstände und nutzt wechselnde Stimmungen; die Eisenwächter führen Gefolgsleute zu Relikten, bergen und sichern diese an passenden Wegstationen. Mietlinge verdichten besonders kleinere Partien, wechseln zeitweise die Kontrolle und schaffen zusätzliche taktische Fähigkeiten, Blockaden und politische Hebel. Das Erlebnis ist hochinteraktiv, konfrontativ und räumlich anspruchsvoll. Langfristige Aufbaupläne müssen ständig an Angriffe, Herrschaftswechsel und gegnerische Bedrohungen angepasst werden. Kampfwürfel und Karten erzeugen Unsicherheit, doch Positionierung und Spielerentscheidungen dominieren. Geeignet ist die Erweiterung für Root-Gruppen, die neue Fraktionslogiken, direkte Konflikte und emergente Machtgeschichten mögen; weniger für Spieler, die geringe Regeldichte oder geschützten Aufbau bevorzugen.",
+    "preference_match_signals": [
+      "mag stark asymmetrische Fraktionen",
+      "mag direkte Spielerinteraktion",
+      "mag taktische Gebietskontrolle",
+      "mag politische Bedrohungsbewertung",
+      "mag räumliche Logistik",
+      "mag emergente Geschichten",
+      "mag hohe strategische Variabilität"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keine fraktionsspezifischen Sonderregeln",
+      "möchte den eigenen Aufbau vor Angriffen schützen",
+      "mag keine gruppenabhängige Balance",
+      "möchte geringe Analyseparalyse",
+      "mag keine schwerwiegenden Positionsfehler"
+    ],
+    "comparison_keywords": [
+      "asymmetric_conflict",
+      "area_control",
+      "high_interaction",
+      "direct_conflict",
+      "political",
+      "hirelings",
+      "spatial_logistics",
+      "tactical_adaptation",
+      "variable_factions",
+      "emergent_narrative",
+      "high_agency",
+      "unforgiving"
+    ],
+    "embedding_text": "Root – Die Marodeur-Erweiterung erweitert das asymmetrische Konfliktspiel um zwei eigenständige Fraktionslogiken und wechselnd kontrollierte Mietlinge. Der Herr der Hundertschaften rekrutiert eine große Armee, errichtet Festungen, plündert Gegenstände und wählt über seine Stimmung besondere Fähigkeiten; sein Spielgefühl ist expansiv, aggressiv und auf sichtbare Macht konzentriert. Die Eisenwächter führen Gefolgsleute durch den Wald, suchen verstreute Relikte, bergen sie und bringen sie zu passenden Wegstationen. Ihre Entscheidungen verbinden Routenplanung, Schutz wertvoller Ziele und eine empfindliche Aktionsökonomie, die durch Verluste geschwächt werden kann. Mietlinge fügen zusätzliche Einheiten und Fähigkeiten hinzu, verdichten besonders kleinere Partien und verändern durch ihren zeitweiligen Besitzer lokale Kräfteverhältnisse. Interaktion und Konfrontation sind sehr hoch: Herrschaft, Bewegungswege, Infrastruktur und Wertungsquellen werden direkt angegriffen. Langfristige Planung bleibt wichtig, muss aber häufig an Gegneraktionen, Kampfwürfel, Karten und wechselnde Mietlingskontrolle angepasst werden. Das Thema ist eng mit den Mechanismen verbunden und erzeugt Geschichten über Plünderung, Reliktraub, Belagerung und Zweckbündnisse. Typische Emotionen sind Spannung, Triumph, Druck, Frustration und Rivalität. Reibung entsteht durch zusätzliche Sonderregeln, hohe Wissensanforderungen, harte Positionsfehler, Kingmaking-Potenzial und gruppenabhängige Machtbalance. Die Erweiterung passt zu Spielern, die Root bereits mögen, direkte Konflikte akzeptieren und Freude an asymmetrischer Meisterschaft, politischer Bedrohungsbewertung und taktischer Raumkontrolle haben."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke einzelner Fraktionen und Mietlinge variiert deutlich mit Fraktionsmix, Aufbau, Regelstand und Erfahrung der Gruppe.",
+      "Downtime, Kommunikationsintensität und Kingmaking-Potenzial hängen stark vom Spielstil und von der Vertrautheit aller Beteiligten mit Root ab.",
+      "Die Erweiterung enthält Mietlinge für bestimmte Root-Fraktionen; ihre konkrete Wirkung lässt sich ohne festgelegte Kombination nur auf Systemebene bewerten."
+    ]
+  }
+}

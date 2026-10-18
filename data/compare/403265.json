@@ -1,0 +1,126 @@
+{
+  "id": 403265,
+  "name": "Marabunta",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 2.16,
+  "rating": 7.4,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag hohe direkte Spielerrelevanz",
+    "mag taktische Anpassung",
+    "mag räumliche Mehrheitenkämpfe",
+    "mag „Ich teile, du wählst“-Entscheidungen",
+    "mag offene Information",
+    "mag kompakte konfrontative Duelle",
+    "mag geringe Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine Gebietsblockaden",
+    "möchte ungestört den eigenen Bereich optimieren",
+    "mag keinen Würfelzufall",
+    "möchte starke Aufholmechanismen",
+    "sucht thematische Immersion",
+    "neigt bei offenen Optionen zu starker Analyseparalyse"
+  ],
+  "comparison_keywords": [
+    "divide_and_choose",
+    "high_interaction",
+    "spatial_duel",
+    "area_control",
+    "majority_competition",
+    "roll_and_write",
+    "tactical",
+    "reactive",
+    "open_information",
+    "dice_mitigation",
+    "low_downtime",
+    "psychological_reading"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell teilt eine Person einen Würfelwurf in zwei Aktionsgruppen, während die andere zuerst eine davon auswählt. Mit den gewählten Ergebnissen breitet man die eigene Ameisenkolonie auf einer gemeinsamen Karte aus, beansprucht Gebiete und sammelt Cupcakes. Der Reiz liegt im ständigen Abwägen, wie man ein Angebot so gestaltet, dass beide Hälften nützlich wirken, ohne dem Gegenüber die entscheidende Aktion zu überlassen.",
+    "core_hook": "Jeder Würfelwurf wird nach dem Prinzip „Ich teile, du wählst“ aufgeteilt, sodass schon das Zusammenstellen der Angebote zum psychologischen Positionskampf wird.",
+    "player_mindset": "Welche zwei Pakete sind für mein Gegenüber ähnlich verlockend, obwohl mir seine wahrscheinliche Wahl möglichst wenig schadet?"
+  },
+  "compact_summary": "Marabunta ist ein stark interaktives, abstrakt geprägtes Gebietskontroll-Duell. Eine Person würfelt und teilt Würfel sowie ein Aktionsplättchen in zwei Pakete; das Gegenüber wählt zuerst, die teilende Person erhält den Rest. Anschließend werden Zahlen und Effekte genutzt, um die eigene Ameisenkolonie auf einer gemeinsamen Karte auszubreiten, regionale Mehrheiten zu sichern, Wertungen auszulösen und Cupcakes zu sammeln. Der Kernreiz liegt weniger im Würfelglück als in der Frage, wie man zwei Angebote konstruiert, ohne dem Gegenüber eine eindeutig starke Wahl zu geben. Räumliche Planung ist wichtig, doch wechselnde Ergebnisse und gegnerische Entscheidungen verlangen ständige Anpassung. Das Spiel fühlt sich konzentriert, angespannt und konfrontativ an, bietet wenig Downtime und bestraft schlecht eingeschätzte Angebote. Es passt besonders zu Spielern, die offene Information, taktische Positionskämpfe und psychologische Auswahlprobleme mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "„Ich teile, du wählst“-Dilemmata und das Lesen gegnerischer Prioritäten mögen",
+      "gerne auf einer gemeinsamen Karte um Mehrheiten und Zugänge kämpfen",
+      "taktische Anpassung an Würfel bevorzugen, ohne Entscheidungen vollständig dem Zufall zu überlassen",
+      "kompakte Duelle mit fast permanenter gegenseitiger Relevanz suchen",
+      "Freude daran haben, mehrere offene Konsequenzen eines Angebots gegeneinander abzuwägen",
+      "konfrontative Roll-and-Write-Varianten interessanter finden als parallele Optimierung"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen persönlichen Aufbauplan verfolgen möchten",
+      "Gebietsblockaden und das gezielte Vorenthalten guter Optionen frustrierend finden",
+      "vollständig deterministische abstrakte Spiele bevorzugen",
+      "bei offenen Entscheidungslagen zum langen Durchrechnen neigen und einen sehr schnellen Spielfluss erwarten",
+      "vor allem thematische Immersion oder emergente Geschichten suchen",
+      "Fehler gern durch starke Aufholmechanismen ausgleichen möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele Folgen einer Paketaufteilung sind offen berechenbar",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jede mögliche Auswahl und deren räumliche Konsequenzen vollständig prüfen möchte, kann den ansonsten zügigen Rhythmus merklich bremsen."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Aktionsmöglichkeiten werden durch Würfel und Plättchen vorgegeben",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl das Teilungsprinzip den Zufall stark vermittelt, können unpassende Zahlen oder Effekte einen vorbereiteten Plan erschweren."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehlerhafte Angebote und verlorene Zugänge wirken lange nach",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine einzige schlecht eingeschätzte Paketbildung kann eine wichtige Mehrheit oder Position abgeben, ohne dass später eine einfache Korrektur möglich ist."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Ständige Konkurrenz auf einer gemeinsamen Karte",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer Roll-and-Write-Spiele vor allem als ruhige persönliche Optimierung mag, kann das gezielte Vorenthalten und Blockieren als ungewöhnlich scharf empfinden."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Das Ameisenthema bleibt hinter dem abstrakten Positionsspiel zurück",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Mechanismen passen zur territorialen Ausbreitung, erzeugen aber kaum Rollenidentifikation oder erzählerische Entwicklung."
+    }
+  ]
+}

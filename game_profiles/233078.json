@@ -1,0 +1,445 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Twilight Imperium: 4. Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Jede Fraktion baut ein interstellares Reich aus, bewegt Flotten, erforscht Technologien und verfolgt öffentliche sowie geheime Ziele. Der eigentliche Kern liegt in Diplomatie, Handel, Drohungen und sorgfältig begrenzter Gewalt: Nicht die grösste Militärmacht gewinnt automatisch, sondern wer seine Macht zum richtigen Zeitpunkt in Siegpunkte übersetzt. Die Partie fühlt sich wie ein ausgedehntes politisches Weltraumepos an, in dem Absprachen und Rivalitäten ebenso wichtig sind wie die Positionen auf der Karte.",
+    "core_hook": "Ein galaktisches Eroberungsspiel, in dem militärische Stärke vor allem als politisches Druckmittel dient und fast jede Aktion diplomatische Folgen haben kann.",
+    "player_mindset": "Welche Ziele kann ich jetzt oder bald erfüllen, wem kann ich dabei vertrauen, und wie viel militärische oder politische Gegenwehr löst mein nächster Schritt aus?",
+    "one_paragraph_summary": "Twilight Imperium verbindet asymmetrischen Reichsausbau, räumliche Expansion, Ressourcenmanagement und taktische Flottenkonflikte mit einem stark sozialen Metaspiel. Punkte entstehen überwiegend durch konkrete Ziele, weshalb Expansion und Krieg Mittel zum Zweck bleiben und effizientes Timing wichtiger ist als blosse Vernichtung. Handel, bindende Transaktionen, unverbindliche Versprechen, politische Abstimmungen und die Wahl mächtiger Strategiekarten schaffen ständig neue Abhängigkeiten. Langfristige Pläne sind wichtig, werden aber durch gegnerische Absichten, geheime Ziele, Aktionskarten, Würfelkämpfe und wechselnde Allianzen regelmässig gestört. Das Ergebnis ist ein spannungsreiches, gruppenabhängiges Spiel mit hoher Handlungsfreiheit, starken Erinnerungsmomenten und beträchtlichem Potenzial für Verhandlung, Verrat und Königsmachereffekte."
+  },
+  "core_experience": {
+    "what_you_do": "Man expandiert von seinem Heimatgebiet aus, kontrolliert Planeten, produziert und bewegt Einheiten, entwickelt Technologien und nutzt die besonderen Fähigkeiten seiner Fraktion. Gleichzeitig wählt man Strategiekarten, handelt Waren und Gefälligkeiten, verhandelt Grenzen oder gemeinsame Aktionen, stimmt über galaktische Gesetze ab und richtet nahezu alles auf öffentliche sowie geheime Ziele aus. Kämpfe werden mit Flottenpositionierung und Einheitenzusammenstellung vorbereitet, aber letztlich durch Würfel entschieden.",
+    "central_appeal": [
+      {
+        "type": "political_positioning",
+        "label": "Galaktische Machtpolitik",
+        "explanation": "Flotten, Ressourcen, Handelsmöglichkeiten und Stimmen bilden politische Hebel. Man versucht, bedrohlich genug zu wirken, um Zugeständnisse zu erhalten, ohne die übrigen Fraktionen gegen sich zu vereinen."
+      },
+      {
+        "type": "negotiation",
+        "label": "Verhandlungen mit realen Konsequenzen",
+        "explanation": "Handel, Grenzabsprachen, Unterstützungsversprechen und gemeinsame Angriffe verändern unmittelbar die strategische Lage. Bindende Transaktionen und unverbindliche Zukunftsversprechen erzeugen unterschiedliche Grade von Vertrauen."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Zielorientierter Reichsausbau",
+        "explanation": "Expansion, Technologie und Produktion sind keine Selbstzwecke. Der Reiz liegt darin, das eigene Reich so zu entwickeln, dass aktuelle und kommende Ziele mit möglichst wenig Tempoverlust erreichbar werden."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Stark unterschiedliche Fraktionsidentitäten",
+        "explanation": "Fraktionsfähigkeiten, Startpositionen und besondere Technologien fördern unterschiedliche wirtschaftliche, diplomatische und militärische Ansätze, ohne die gemeinsame Zielstruktur aufzulösen."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Gemeinsam erzeugte galaktische Geschichte",
+        "explanation": "Blockaden, überraschende Bündnisse, politische Abstimmungen, riskante Angriffe und gebrochene Versprechen verbinden sich zu einer einmaligen Erzählung, die überwiegend aus Spielerentscheidungen entsteht."
+      }
+    ],
+    "distinctive_traits": [
+      "Militärische Überlegenheit ist wertvoll, gewinnt aber nur dann die Partie, wenn sie rechtzeitig in Zielerfüllung und Punkte umgewandelt wird.",
+      "Das Aktivierungssystem zwingt zu räumlicher und zeitlicher Disziplin: Ein früh aktiviertes System kann später nur eingeschränkt erneut genutzt werden.",
+      "Strategiekarten geben starke Hauptaktionen und eröffnen den anderen Fraktionen passende Sekundäraktionen, wodurch Timing und Ressourcenreserven eng miteinander verknüpft sind.",
+      "Versprechen können durch handelbare Promissory Notes regeltechnisch gestützt werden, während mündliche Zukunftsabsprachen bewusst brechbar bleiben.",
+      "Die Agenda-Phase verwandelt wirtschaftliche und militärische Rivalen regelmässig in eine politische Versammlung mit Stimmenhandel, Koalitionen und überraschenden Gesetzesfolgen.",
+      "Die asymmetrischen Fraktionen verändern nicht nur Effizienzwerte, sondern häufig auch diplomatische Rollen, Bedrohungswahrnehmung und bevorzugte Wege durch die Galaxis."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 5,
+    "communication": 9,
+    "group_dependency": 10,
+    "downtime": 6,
+    "parallel_play": 3,
+    "humor": 5,
+    "emotional_intensity": 9,
+    "thematic_integration": 9,
+    "narrative_emergence": 10,
+    "player_agency": 9,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Andere Fraktionen beeinflussen nahezu jede wichtige Entscheidung durch ihre Flottenpositionen, Zielchancen, Handelsangebote, Stimmen, Strategiekarten und glaubwürdigen Drohungen. Selbst friedlicher Ausbau findet unter ständiger Beobachtung und politischem Druck statt.",
+    "tension": "Spannung entsteht aus knappen Zielgelegenheiten, verdeckten Absichten, dem Rennen um zentrale Positionen und der Frage, wann ein bisheriger Partner zum Konkurrenten wird. Besonders gegen Ende kann jeder scheinbar harmlose Zug einen Punktgewinn oder einen entscheidenden Angriff vorbereiten.",
+    "confrontation": "Gebiete können erobert, Flotten zerstört und Heimatwelten bedroht werden. Ebenso prägend ist indirekte Konfrontation durch Blockaden, Erpressung, Abstimmungen und die Verweigerung von Handel; dauernder Krieg ist jedoch oft ineffizient.",
+    "planning_vs_reacting": "Technologiepfade, Flottenlogistik und Zielvorbereitung verlangen mehrere Runden Vorausplanung. Neue Ziele, gegnerische Manöver, Aktionskarten und diplomatische Wendungen erzwingen zugleich häufige Anpassungen, sodass starre Pläne riskant sind.",
+    "uncertainty_and_luck": "Die grösste Unsicherheit kommt von anderen Spielern, geheimen Zielen und verdeckten Karten. Würfel können einzelne Schlachten deutlich kippen, doch Flottengrösse, Einheitenmix, Upgrades und die Entscheidung, ob man überhaupt kämpft, bleiben stark steuerbar.",
+    "communication": "Handel, Drohungen, Grenzabsprachen, Stimmenkauf und Koalitionsbildung sind zentrale Werkzeuge. Eine schweigsame Runde lässt zwar regelkonformes Spiel zu, entfernt aber einen wesentlichen Teil der vorgesehenen Dynamik.",
+    "downtime_and_parallel_play": "Fremde taktische Aktionen und grosse Kämpfe können dauern, und die eigene Planung wird oft durch jeden Zug verändert. Man bleibt jedoch durch Verhandlungen, Sekundäraktionen, Beobachtung und politische Neubewertung beteiligt; echte parallele Abwicklung ist begrenzt.",
+    "humor": "Komik entsteht meist sozial: aus überzogenen Drohungen, fadenscheinigen Rechtfertigungen, spektakulär schlechten Würfeln und plötzlich gebrochenen Absprachen. Das System unterstützt solche Situationen, Humor ist aber nicht sein Hauptzweck.",
+    "emotional_intensity": "Vertrauen, Verrat, riskante Schlachten und überraschende Punktgewinne erzeugen starke Freude, Ärger, Erleichterung und Rivalität. Weil Entscheidungen lange vorbereitet werden und persönliche Absprachen betreffen, können Rückschläge besonders intensiv wirken.",
+    "theme": "Expansion, Logistik, Handel, Forschung, Krieg und galaktische Gesetzgebung greifen mechanisch ineinander. Die Regeln erzeugen glaubwürdige Machtpolitik, auch wenn einzelne Technologien, Karten und abstrakte Punktziele spielmechanisch bleiben.",
+    "player_agency": "Es gibt viele wirksame Hebel: Positionierung, Produktion, Forschung, Diplomatie, Strategiekarten und Aktionsreihenfolge. Andere Spieler und Würfel können Pläne vereiteln, doch meist entscheidet man selbst, welche Risiken man eingeht und welche Ziele man vorbereitet.",
+    "mistakes_and_recovery": "Fehlaktivierungen, ungeschützte Heimatgebiete oder verpasste Wertungsfenster können dauerhaft zurückwerfen. Diplomatie und wechselnde Zielbedingungen ermöglichen begrenzte Erholung, doch ein deutlicher Punkterückstand ist schwer aufzuholen, weil die führende Fraktion oft ebenfalls weiter punktet."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "negotiation",
+      "trading",
+      "voting",
+      "shared_incentives",
+      "racing",
+      "indirect_competition",
+      "information_exchange",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Interaktion ist allgegenwärtig und reicht von offenem Krieg bis zu subtiler Abschreckung. Nachbarn handeln Waren, tauschen Promissory Notes, vereinbaren Grenzen oder koordinieren Angriffe, während sie zugleich um Planeten, Ziele, Mecatol Rex und Initiative konkurrieren. Die Möglichkeit, Versprechen später zu brechen, macht Reputation zu einer echten Ressource. Auch die Wahl einer Strategiekarte beeinflusst alle, weil deren Sekundärfähigkeit von anderen genutzt werden kann.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "probability_assessment",
+      "negotiation",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "political_positioning",
+      "logistics",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden operative Logistik mit politischer Einschätzung. Man plant, welche Systeme aktiviert werden, wo Flotten stehen müssen, welche Ressourcen für Produktion, Technologie oder Sekundäraktionen reserviert bleiben und wann ein Ziel gewertet werden kann. Gleichzeitig muss man abschätzen, welche Absichten glaubwürdig sind, wer einen Angriff bestrafen könnte und ob ein kurzfristiger Vorteil die eigene Bedrohungswirkung zu stark erhöht.",
+    "interesting_dilemmas": "Typisch ist der Konflikt zwischen sichtbarer Stärke und politischer Unauffälligkeit: Eine grosse Flotte schützt und erpresst, kann aber eine Gegenkoalition auslösen. Ebenso muss man zwischen Reichsausbau und unmittelbarer Zielerfüllung, zwischen eigener Strategieaktion und dem Timing fremder Sekundäraktionen sowie zwischen einem verlässlichen Abkommen und einem profitablen Verrat abwägen.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falsch gesetzter Befehlsmarker, eine überdehnte Front oder ein zu früh offengelegter Plan kann mehrere spätere Optionen blockieren. Besonders schmerzhaft sind verpasste Wertungen und diplomatische Fehleinschätzungen, weil verlorenes Tempo und beschädigtes Vertrauen nur schwer zurückzugewinnen sind.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "random_events",
+      "negotiation",
+      "unknown_objectives",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Öffentliche Positionen und viele Kapazitäten sind sichtbar, doch geheime Ziele, Aktionskarten, unerwartete Absprachen und die tatsächliche Risikobereitschaft der Gegner bleiben verborgen. Neue öffentliche Ziele können strategische Prioritäten verschieben. Kämpfe sind probabilistisch und politische Agenden können dauerhafte, teils schwer vorhersehbare Folgen haben.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Asymmetrische Weltraumzivilisationen ringen nach dem Zusammenbruch eines Imperiums um politische Vorherrschaft und den galaktischen Thron.",
+    "integration_level": "integrated",
+    "description": "Die Mechanismen bilden nicht nur Expansion und Flottenkrieg ab, sondern vor allem die politische Ökonomie eines instabilen Machtgefüges. Handel schafft gegenseitige Abhängigkeit, Flotten erzeugen Abschreckung, Promissory Notes formalisieren diplomatische Zugeständnisse und die Agenda-Phase lässt die Fraktionen über galaktische Regeln verhandeln. Abstrakte Siegpunkte und manche Zielkarten bleiben als Spielstruktur sichtbar, lenken das Geschehen aber wirkungsvoll auf imperiale Ambitionen.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "very_high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "social",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "immersive",
+      "opportunistic",
+      "political"
+    ],
+    "what_happens_between_turns": "Man verfolgt Flottenbewegungen und Ressourcenstände, prüft mögliche Zielerfüllungen, verhandelt Geschäfte, reagiert auf Strategieaktionen und bewertet fortlaufend Bedrohungen neu. Bei längeren Kämpfen oder komplexen Einzelzügen kann die aktive Beteiligung sinken, doch deren Ausgang verändert häufig die gesamte politische Lage.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "information_sharing",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "rivalry",
+      "triumph",
+      "betrayal",
+      "pressure"
+    ],
+    "secondary": [
+      "satisfaction",
+      "relief",
+      "frustration",
+      "suspicion",
+      "surprise",
+      "regret",
+      "hope",
+      "cleverness",
+      "accomplishment"
+    ],
+    "description": "Die emotionale Wirkung entsteht aus langfristig aufgebauten Beziehungen und Einsätzen. Ein erfolgreich ausgehandelter Rückzug kann ebenso befriedigen wie eine gewonnene Schlacht; ein gebrochenes Versprechen kann stärker treffen als ein zufälliger Verlust. Das Endspiel verdichtet diese Gefühle, weil jeder Zug als möglicher Siegversuch gelesen wird."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads",
+      "roleplay"
+    ],
+    "description": "Humor entsteht vor allem aus der Diskrepanz zwischen imperialem Ernst und menschlicher Verhandlungspraxis: übertriebene Friedensbeteuerungen, absurde Handelsforderungen und katastrophale Kampfwürfe. In sachlich spielenden Gruppen kann die Partie dagegen weitgehend ernst bleiben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "voting",
+      "economic_pressure"
+    ],
+    "description": "Konflikt umfasst mehr als Schlachten. Flotten kontrollieren Zugänge, bedrohen Planeten und verleihen Verhandlungen Gewicht; Handel kann belohnen oder isolieren, und Abstimmungen können einzelne Fraktionen gezielt treffen. Offener Krieg ist spektakulär, aber teuer und macht häufig beide Seiten gegenüber unbeteiligten Konkurrenten schwächer.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "very_high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in Aktionsrunden mit kurzen taktischen Zügen, die sich mit Verhandlungen, Strategieaktionen und gelegentlich langen Kämpfen abwechseln. Das Grundtempo ist dadurch wechselhaft: Manche Sequenzen laufen zügig, während komplexe Manöver oder politische Debatten den Ablauf deutlich verlangsamen. Mit wachsender Galaxis und mehr verfügbaren Optionen steigt die Entscheidungsdauer.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Einzelne Züge können durch Flottenbewegung, Produktion, Karteneffekte und mehrere Kampfrunden lang werden. Da fremde Aktionen eigene Pläne verändern und Verhandlungen jederzeit relevant sind, bleibt man oft mental beteiligt; wer nicht gern beobachtet oder verhandelt, erlebt dieselben Phasen jedoch als erhebliche Wartezeit.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die grundlegende Aktionsstruktur ist klarer als die strategische Tiefe vermuten lässt. Meisterschaft entsteht aus Timing, Zielökonomie, Fraktionskenntnis, Wahrscheinlichkeiten und sozialer Einschätzung; Kartenwissen und das Erkennen möglicher Punktkombinationen verschaffen erfahrenen Spielern deutliche Vorteile.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Nachbarschaften etabliert, neutrale Systeme besetzt und wirtschaftliche Grundlagen gelegt. Erste Handelsbeziehungen und Grenzabsprachen prägen oft schon die spätere politische Ordnung.",
+    "midgame": "Mit dichter besetzter Karte, stärker entwickelten Fraktionen und der politischen Agenda-Phase nehmen Konkurrenz und Verhandlung zu. Öffentliche Ziele zwingen zu sichtbaren Prioritäten, während begrenzte Räume und Ressourcen erste ernsthafte Konflikte auslösen.",
+    "endgame": "Nahe am Sieg wird jede Aktion auf mögliche Punktgewinne geprüft. Führende Fraktionen werden blockiert, frühere Partner wenden sich gegeneinander, geheime Ziele sorgen für Überraschungen und Initiative sowie Wertungsreihenfolge können entscheidend werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Variable Galaxien, zahlreiche asymmetrische Fraktionen, wechselnde Ziele, Karten und politische Agenden verändern Ausgangslage und Prioritäten. Noch stärker variiert das Spiel durch die Menschen: Risikobereitschaft, Verhandlungsstil, Reputation und Fraktionswahrnehmung erzeugen selbst bei ähnlichem Aufbau andere Machtgefüge. Wiederkehrende Grundmuster wie Expansion, Zielrennen und spätes Eindämmen der Führung bleiben dennoch erkennbar."
+  },
+  "friction_points": [
+    {
+      "type": "downtime",
+      "aspect": "Lange Einzelzüge und ausführliche Konfliktabwicklung",
+      "why_it_may_bother_some_players": "Komplexe Manöver, Produktion und grosse Schlachten können dauern, besonders wenn man weder beteiligt ist noch sinnvoll mitverhandeln kann.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr weit verzweigter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Räumliche, wirtschaftliche, politische und punktbezogene Folgen müssen gleichzeitig bedacht werden; gründliche Spieler können das Tempo stark bremsen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "negotiation_dependency",
+      "aspect": "Verhandlungen tragen einen grossen Teil des Erlebnisses",
+      "why_it_may_bother_some_players": "Zurückhaltende oder rein transaktional spielende Gruppen können Diplomatie, Handel und politische Dynamik deutlich verflachen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Spielstil und sozialer Übereinkunft",
+      "why_it_may_bother_some_players": "Unterschiedliche Erwartungen an Absprachen, Verrat, Regelauslegung oder Verhandlungslänge können das Erlebnis stärker beeinflussen als bei rein systemischen Strategiespielen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Einfluss ausgeschiedener Siegchancen auf den Ausgang",
+      "why_it_may_bother_some_players": "Fraktionen ohne realistische eigene Siegchance können durch Angriffe, Stimmen oder Unterstützung wesentlich bestimmen, wer gewinnt.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Gemeinsames Eindämmen der führenden Fraktion",
+      "why_it_may_bother_some_players": "Wer sichtbar in Führung geht, wird häufig diplomatisch isoliert oder militärisch blockiert; dies ist Teil der Machtpolitik, kann sich aber wie Bestrafung für gutes Spiel anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen logistischer und diplomatischer Fehler",
+      "why_it_may_bother_some_players": "Eine Fehlaktivierung, ein verlorenes Heimatgebiet oder beschädigtes Vertrauen kann über mehrere Runden nachwirken und lässt sich nicht leicht korrigieren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Würfelabhängige Schlachten und ungleich passende Karten",
+      "why_it_may_bother_some_players": "Einzelne Kampfergebnisse oder besonders passende geheime Ziele und Aktionskarten können trotz guter Vorbereitung erhebliche Auswirkungen haben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Fraktionsstärke und Sitzposition hängen vom konkreten Umfeld ab",
+      "why_it_may_bother_some_players": "Karte, Nachbarn, Zielauslage und Erfahrung der Gruppe können bestimmte Fraktionen oder Ausgangslagen begünstigen; perfekte symmetrische Fairness ist nicht der Schwerpunkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Verhandlungen, Handel und politische Absprachen als gleichwertigen Teil eines Strategiespiels mögen",
+      "gerne langfristig planen, aber auf überraschende Manöver und neue Ziele flexibel reagieren",
+      "Freude an asymmetrischen Fraktionen und stark unterschiedlichen strategischen Rollen haben",
+      "direkte Konflikte mögen, ohne dass permanenter Krieg der einzige Weg zum Sieg ist",
+      "während fremder Züge aufmerksam Machtverhältnisse, Drohungen und Punktchancen beobachten",
+      "Spiele schätzen, aus deren Mechanismen erinnerungswürdige Geschichten über Bündnisse und Verrat entstehen",
+      "mit Würfelrisiken leben können, solange Vorbereitung und politische Entscheidungen erheblichen Einfluss behalten",
+      "komplexe räumliche, wirtschaftliche und soziale Entscheidungen miteinander verknüpfen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ohne Verhandlungen oder soziale Einflussnahme spielen möchten",
+      "lange fremde Züge und ausführliche Tischgespräche als störend empfinden",
+      "direkte Angriffe auf den eigenen Aufbau oder gebrochene Versprechen vermeiden möchten",
+      "vollständig berechenbare Konfliktergebnisse erwarten",
+      "Kingmaking und gemeinsames Vorgehen gegen die Führung grundsätzlich ablehnen",
+      "Fehler schnell und zuverlässig korrigieren können möchten",
+      "ein gleichmässig schnelles, streng taktendes Spieltempo bevorzugen",
+      "asymmetrische Ausgangslagen und gruppenabhängige Balance als unfair empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "reactive",
+      "confrontational",
+      "negotiation_heavy",
+      "political",
+      "table_talk_heavy",
+      "thematic",
+      "story_generating",
+      "group_dependent",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "political_negotiation_game",
+      "asymmetric_conflict",
+      "negotiation_driven_conflict",
+      "emergent_story_game",
+      "objective_driven_empire_game"
+    ],
+    "primary_experience_family": "Politisches Weltraum-Epos mit Verhandlung und Gebietskonflikt",
+    "secondary_experience_families": [
+      "Asymmetrischer Reichsausbau",
+      "Zielorientiertes Area Control",
+      "Diplomatisches Konfliktspiel",
+      "Emergentes Erzählspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Twilight Imperium: 4. Edition ist ein asymmetrisches Weltraum- und Machtpolitikspiel, in dem Fraktionen expandieren, Planeten nutzen, Technologien entwickeln, Flotten bewegen und öffentliche sowie geheime Ziele erfüllen. Der Kernreiz liegt nicht in reiner Eroberung, sondern darin, militärische, wirtschaftliche und diplomatische Macht zum richtigen Zeitpunkt in Punkte umzusetzen. Handel, Versprechen, Drohungen, Abstimmungen und wechselnde Bündnisse machen die Interaktion extrem hoch und das Erlebnis stark gruppenabhängig. Langfristige Planung ist wichtig, wird aber durch gegnerische Aktionen, neue Ziele, verdeckte Karten und würfelbasierte Kämpfe laufend herausgefordert. Die Partie wirkt angespannt, politisch und erzählerisch, kann jedoch lange Züge, Analyseparalyse, harte Fehlerfolgen, Kingmaking und gemeinsames Vorgehen gegen die Führung enthalten. Sie passt besonders zu Spielern, die komplexe Strategie mit intensiver Verhandlung und emergenten Geschichten verbinden möchten.",
+    "preference_match_signals": [
+      "mag sehr hohe Spielerinteraktion",
+      "mag politische Verhandlungen und Handel",
+      "mag asymmetrische Fraktionen",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag direkte Konflikte und räumliche Abschreckung",
+      "mag emergente Geschichten",
+      "mag hohe Handlungsfreiheit",
+      "mag komplexe Machtgefüge"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine langen fremden Züge",
+      "mag keine gruppenabhängigen Spiele",
+      "mag keine Verhandlungen oder gebrochenen Versprechen",
+      "mag keine direkte Konfrontation",
+      "lehnt Kingmaking und Bash-the-Leader ab",
+      "mag keine würfelabhängigen Kämpfe",
+      "möchte Fehler leicht korrigieren können",
+      "bevorzugt vollständig berechenbare Strategiespiele"
+    ],
+    "comparison_keywords": [
+      "space_empire",
+      "high_interaction",
+      "negotiation",
+      "political",
+      "asymmetric",
+      "area_control",
+      "objective_driven",
+      "direct_conflict",
+      "alliances",
+      "voting",
+      "story_generating",
+      "high_agency",
+      "group_dependent",
+      "dice_combat",
+      "strategic_tactical"
+    ],
+    "embedding_text": "Twilight Imperium: 4. Edition verbindet asymmetrischen Reichsausbau mit intensiver Diplomatie und räumlichem Konflikt. Die Fraktionen besetzen Planeten, produzieren und bewegen Flotten, erforschen Technologien und richten ihre Wirtschaft auf öffentliche sowie geheime Ziele aus. Entscheidend ist nicht maximale Eroberung, sondern die effiziente Umwandlung militärischer, wirtschaftlicher und politischer Macht in Siegpunkte. Flotten dienen zugleich als Werkzeug für Angriff, Abschreckung und Verhandlung. Handel, Promissory Notes, Grenzabsprachen, Drohungen, Stimmenkauf und unverbindliche Zukunftsversprechen machen Kommunikation und Reputation zentral. Langfristige Planung betrifft Technologie, Logistik, Befehlsmarker und Zielvorbereitung; gegnerische Manöver, neue Ziele, Aktionskarten, politische Agenden und wechselnde Bündnisse verlangen starke taktische Anpassung. Kämpfe werden gewürfelt und können kippen, doch Vorbereitung, Einheitenmix und die Wahl des Konflikts geben erhebliche Kontrolle. Das Spielgefühl ist angespannt, politisch, konfrontativ und stark erzählerisch. Besonders das Endspiel erzeugt Druck, weil jeder Zug einen verdeckten Siegversuch darstellen kann und führende Fraktionen gemeinsam eingedämmt werden. Typische Emotionen sind Triumph, Misstrauen, Erleichterung, Frustration und das Gefühl persönlichen Verrats. Reibung entsteht durch lange Einzelzüge, Analyseparalyse, harte Fehlerfolgen, Kingmaking, Bash-the-Leader und starke Gruppenabhängigkeit. Das Erlebnis passt zu Spielern, die komplexe Strategie, asymmetrische Rollen, direkte Interaktion, Verhandlungen und emergente Geschichten mögen, weniger zu Spielern, die berechenbare Konflikte, geringe Wartezeit oder ungestörten Aufbau bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Downtime, Humor und dominante Persönlichkeitsdynamik variieren stark mit Verhandlungsstil, Erfahrung und Tempo der konkreten Gruppe.",
+      "Fraktionsbalance und Comeback-Chancen hängen deutlich von Galaxieaufbau, Zielauslage, Nachbarschaften und gruppenspezifischer Bedrohungsbewertung ab."
+    ]
+  }
+}

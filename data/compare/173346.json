@@ -1,0 +1,127 @@
+{
+  "id": 173346,
+  "name": "7 Wonders Duel",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2015,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 30,
+  "maxPlaytime": 30,
+  "complexity": 2.23,
+  "rating": 8.07,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag hohe indirekte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag vorausschauendes Timing",
+    "mag Ressourcenmanagement",
+    "mag mehrere Siegpfade",
+    "mag kurze Züge mit hoher Entscheidungsdichte",
+    "mag Kartenentzug und Blockieren"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine konfrontative Kartenverweigerung",
+    "möchte ungestört eine eigene Engine aufbauen",
+    "mag keine verdeckten Zufallselemente",
+    "möchte hohe Aufholchancen",
+    "mag keine folgenreichen frühen Fehler",
+    "sucht starke Kommunikation oder Verhandlung",
+    "sucht ausgeprägtes narratives Erleben"
+  ],
+  "comparison_keywords": [
+    "card_duel",
+    "high_interaction",
+    "shared_display",
+    "blocking",
+    "resource_management",
+    "tactical",
+    "strategic",
+    "tempo_control",
+    "multiple_victory_paths",
+    "instant_win_threats",
+    "low_downtime",
+    "moderate_uncertainty"
+  ],
+  "short_profile": {
+    "elevator_description": "Zwei rivalisierende Zivilisationen wählen abwechselnd Karten aus einer teilweise verdeckten Auslage, bauen Ressourcen, Wissenschaft, Militär und Weltwunder auf und öffnen dabei ständig neue Optionen für die Gegenseite. Der Reiz liegt weniger im isolierten Aufbau als im Timing: Fast jede genommene Karte verändert, worauf der Gegner anschließend zugreifen kann. Die Partie fühlt sich konzentriert, taktisch und zunehmend angespannt an.",
+    "core_hook": "Jede Kartenwahl entwickelt die eigene Zivilisation und legt zugleich fest, welche Möglichkeiten man dem Gegner als Nächstes freigibt.",
+    "player_mindset": "Welche Karte brauche ich selbst, welche darf mein Gegner keinesfalls bekommen, und wie kann ich die Auslage so öffnen, dass der nächste Zugriff zu meinen Gunsten ausfällt?"
+  },
+  "compact_summary": "7 Wonders Duel ist ein konzentriertes Aufbauduell, in dem beide Seiten Karten aus einer teilweise verdeckten, überlappenden Auslage wählen. Jede Karte stärkt die eigene Wirtschaft, Wertung, Wissenschaft oder Militärposition, kann aber zugleich neue Optionen für den Gegner freilegen. Der Kernreiz liegt im Timing, im Vorenthalten wichtiger Karten und in der Kontrolle der Zugriffskette. Militärische und wissenschaftliche Sofortsiege erzeugen dauerhaften Druck neben der normalen Punktewertung. Planung ist wichtig, besonders bei Ressourcen, Kettenbauten und Weltwundern, muss aber wegen verdeckter Karten und gegnerischer Züge laufend angepasst werden. Die Interaktion ist hoch, die Kommunikation gering und die Wartezeit kurz. Das Spiel passt zu Spielern, die taktische Duelle, knappe Ressourcen und folgenreiche Entscheidungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne jeden gegnerischen Zug beobachten und daraus den eigenen Plan ableiten",
+      "Aufbau mit ständigem Kartenentzug und Positionsdruck verbinden möchten",
+      "taktische Zugriffspuzzles und vorausschauendes Timing mögen",
+      "mehrere Siegpfade gleichzeitig überwachen und glaubwürdige Drohungen aufbauen möchten",
+      "mit moderater Unsicherheit leben können, solange Entscheidungen den Ausschlag geben",
+      "kurze, konzentrierte Züge mit hoher Entscheidungsdichte bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört eine eigene Engine aufbauen möchten",
+      "das gezielte Vorenthalten wichtiger Karten als frustrierend empfinden",
+      "verdeckte Informationen in einem ansonsten berechenbaren Strategiespiel ablehnen",
+      "Fehler leicht korrigieren und regelmäßig aus deutlichem Rückstand zurückkommen möchten",
+      "vor allem erzählerische Immersion oder kommunikative Gruppendynamik suchen",
+      "bei jeder Entscheidung zu vollständiger Vorausberechnung neigen und dadurch unter Zeitdruck geraten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler beim Öffnen der Kartenauslage",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine einzige unbedachte Wahl kann dem Gegner eine Schlüsselkarte oder sogar den entscheidenden Sofortsiegzug zugänglich machen."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Verdeckte Karten in der Auslage",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine neu aufgedeckte Karte kann genau dem Spieler helfen, der als Nächstes zugreifen darf, obwohl ihr Inhalt zuvor nicht berechenbar war."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Berechnung mehrerer Zugriffsketten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jede mögliche Kartenfolge, Wunderaktivierung und gegnerische Antwort prüfen möchte, kann das ansonsten schnelle Wechselspiel deutlich verlangsamen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulative wirtschaftliche Vorteile",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine bessere Rohstoffbasis und kostenlose Kettenbauten können sich über mehrere Zeitalter verstärken, während der zurückliegende Spieler zusätzlich auf akute Drohungen reagieren muss."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Permanentes Blockieren und Verwehren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der optimale Zug besteht häufig darin, dem Gegenüber etwas Wichtiges wegzunehmen oder es zu einem defensiven Zug zu zwingen."
+    }
+  ]
+}

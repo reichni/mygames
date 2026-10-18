@@ -1,0 +1,404 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "StarCraft: The Board Game",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Spieler führen asymmetrische Science-Fiction-Fraktionen, erschließen Planeten, gewinnen Ressourcen, erforschen Technologien und produzieren Einheiten für Kämpfe um Gebiete und Siegpunkte. Der besondere Reiz liegt im verdeckten Stapeln von Befehlen auf umkämpften Planeten: Früh programmierte Aktionen können durch später aufgelegte Befehle verzögert, blockiert oder taktisch ausgenutzt werden. Die Partie fühlt sich strategisch, konfrontativ und zunehmend angespannt an.",
+    "core_hook": "Verdeckt gestapelte Befehle verbinden langfristige Aufbauplanung mit einem interaktiven Programmierduell, in dem Reihenfolge, Timing und gegnerische Absichten entscheidend sind.",
+    "player_mindset": "Welche Gebiete und Technologien brauche ich langfristig, welche Befehle planen meine Gegner dort vermutlich, und in welcher Reihenfolge muss ich meine eigenen Aktionen programmieren, damit Aufbau, Bewegung und Angriff tatsächlich funktionieren?",
+    "one_paragraph_summary": "StarCraft: The Board Game übersetzt ein Echtzeit-Strategiespiel in einen schweren, rundenbasierten Konflikt um Planeten, Ressourcen und Siegbedingungen. Man baut eine wirtschaftliche und technologische Grundlage auf, produziert spezialisierte Einheiten und programmiert verdeckte Befehle, deren spätere Auflösung stark von der Reihenfolge im gemeinsamen Stapel abhängt. Dadurch beeinflussen Gegner nicht nur Besitzverhältnisse, sondern auch das Timing der eigenen Pläne. Kämpfe werden durch Einheitenwerte, Unterstützungsbeziehungen und Karten geprägt; Vorbereitung und Zusammensetzung zählen, doch Kartenunsicherheit verhindert vollständige Berechenbarkeit. Das Ergebnis ist ein planungsintensives, aggressives und asymmetrisches Strategiespiel mit hoher Beobachtungs- und Anpassungsanforderung."
+  },
+  "core_experience": {
+    "what_you_do": "Man verbindet Planeten zu einem variablen Spielfeld, kontrolliert ressourcen- und punkteträchtige Gebiete, baut Basen und Module, erforscht Technologien, produziert Einheiten und bewegt Flotten in gegnerische Räume. Aktionen werden als verdeckte Befehle auf Planeten gestapelt und später in umgekehrter Reihenfolge aufgelöst. In Kämpfen ordnet man Einheiten Gefechten zu, nutzt Unterstützer und spielt Kampfkarten, um passende Einheitenkombinationen und technologische Vorteile zur Geltung zu bringen.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Verzahnte Aufbau- und Eroberungsplanung",
+        "explanation": "Wirtschaft, Forschung, Produktion und Bewegung müssen über mehrere Befehle hinweg aufeinander abgestimmt werden; ein Angriff funktioniert nur, wenn Infrastruktur und Einheiten rechtzeitig bereitstehen."
+      },
+      {
+        "type": "timing",
+        "label": "Interaktives Befehlsprogrammieren",
+        "explanation": "Befehle mehrerer Spieler liegen verdeckt im selben Planetenstapel. Wer wann welchen Befehl platziert, bestimmt, welche Aktion zuerst verfügbar wird und ob ein Plan noch zur veränderten Lage passt."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Vorbereitete, folgenreiche Raumkämpfe",
+        "explanation": "Gebiete, Ressourcen und Siegpositionen werden direkt angegriffen. Einheitenzusammensetzung, Unterstützungsstruktur und Kampfkarten machen die Vorbereitung ebenso wichtig wie die Entscheidung zum Angriff."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Fraktionsspezifische Entwicklung",
+        "explanation": "Die drei Völker und ihre Fraktionen unterscheiden sich durch Einheiten, Technologien und besondere Siegwege, wodurch Aufbauprioritäten und Bedrohungsprofile variieren."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf gestörte Pläne",
+        "explanation": "Da Gegner Befehlsstapel verändern, Gebiete erobern und unerwartete Karten einsetzen, muss man langfristige Vorhaben regelmäßig an eine neue Lage anpassen."
+      }
+    ],
+    "distinctive_traits": [
+      "Gemeinsame, verdeckte Befehlsstapel machen Aktionsplanung unmittelbar interaktiv: Gegner können die zeitliche Zugänglichkeit eigener Befehle verändern.",
+      "Die umgekehrte Auflösung der Befehle belohnt das Denken in Aktionsketten und erzeugt bewusst verzögerte Pläne.",
+      "Das variable Planetennetz schafft räumliche Engpässe und wechselnde Fronten, ohne ein klassisches zusammenhängendes Landkartengefühl vorauszusetzen.",
+      "Kämpfe kombinieren Einheitenpaarungen, Unterstützung und Karten statt nur Truppenmengen zu vergleichen.",
+      "Alternative fraktionsspezifische Siegbedingungen können die Bedrohungslage plötzlich verändern und zwingen zur Beobachtung gegnerischer Entwicklung."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 9,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 4,
+    "group_dependency": 6,
+    "downtime": 7,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Gebietskontrolle, Angriffe, Ressourcenentzug und gemeinsame Befehlsstapel sorgen dafür, dass gegnerische Entscheidungen fast jeden wichtigen Plan beeinflussen. Selbst ohne unmittelbaren Kampf konkurriert man um Positionen und das richtige Aktionstiming.",
+    "tension": "Verdeckte Befehle, drohende Angriffe, knappe Aktionsketten und alternative Siegbedingungen erzeugen fortlaufenden Druck. Besonders angespannt ist die Frage, ob ein vorbereiteter Befehl noch rechtzeitig und unter brauchbaren Bedingungen aufgelöst werden kann.",
+    "confrontation": "Direkte Invasionen und die Vernichtung oder Vertreibung von Einheiten gehören zum Kern. Wirtschaftliche Räume und punkteträchtige Gebiete sind angreifbar, sodass friedliches Nebeneinander nur begrenzt tragfähig ist.",
+    "planning_vs_reacting": "Langfristige Technologie-, Produktions- und Expansionspläne sind zentral, werden aber durch die programmierte Befehlsreihenfolge und gegnerische Eingriffe regelmäßig gestört. Erfolgreiches Spiel verlangt daher sowohl mehrstufige Planung als auch taktische Umleitung.",
+    "uncertainty_and_luck": "Unsicherheit entsteht aus verdeckten Befehlen, gegnerischen Absichten, Kampfkarten und variabler Kartenverfügbarkeit. Zufall beeinflusst einzelne Gefechte und Entwicklungsoptionen, wird aber durch Deckaufbau, Vorbereitung, Einheitenwahl und Risikoverteilung deutlich eingehegt.",
+    "communication": "Absprachen, Drohungen und Hinweise auf führende Spieler können politisch relevant sein, sind aber nicht formal notwendig. Die entscheidende Interaktion erfolgt überwiegend über Positionierung, Befehle und Angriffe statt über verpflichtende Verhandlungen.",
+    "downtime_and_parallel_play": "Die Planung eigener Befehle kann teilweise während fremder Aktionen erfolgen, doch Kämpfe, Produktionsentscheidungen und komplexe Auflösungen verlangen oft Aufmerksamkeit und Zeit. Da sich die Lage stark ändern kann, ist vollständiges Vorausplanen schwierig; mit grübelnden Spielern entsteht merkliche Wartezeit.",
+    "humor": "Das System zielt auf militärische Spannung und Optimierung, nicht auf Komik. Gelegentliche Schadenfreude über vereitelte Befehle ist gruppenbedingt und kein tragender Bestandteil.",
+    "emotional_intensity": "Gelungene Invasionen, überraschende Kampfkarten und blockierte Aktionsketten können Triumph, Frust und Erleichterung deutlich hervorrufen. Verluste sind materiell und strategisch spürbar.",
+    "theme": "Expansion, Ressourcenabbau, technologische Aufrüstung, Einheitenproduktion und spezialisierte Armeen bilden die Logik einer interstellaren Echtzeitstrategie überzeugend in Rundenform ab. Die abstrakte Befehlsprogrammierung ist spielmechanisch, erzeugt aber glaubhaft operative Reibung und verzögerte Reaktionen.",
+    "player_agency": "Die meisten Ergebnisse hängen stark von Aufbau, Positionierung, Befehlsreihenfolge, Deckentwicklung und Kampfvorbereitung ab. Karten und Gegner verhindern sichere Ausführung, nehmen den Spielern aber selten die Bedeutung ihrer Entscheidungen.",
+    "mistakes_and_recovery": "Fehlerhafte Befehlsreihenfolgen, ungeschützte Produktionsräume oder schlecht vorbereitete Angriffe können mehrere Aktionen und Einheiten kosten. Erholung ist möglich, wird jedoch durch verlorene Ressourcen, Karten und Positionen erschwert; ein früher Rückstand kann lange nachwirken."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Interaktion findet auf mehreren Ebenen statt: Spieler greifen Systeme direkt an, nehmen Ressourcen- und Sieggebiete ein, bedrohen Verbindungen und beeinflussen durch das Auflegen eigener Befehle die Reihenfolge fremder Aktionen. Die gemeinsame Befehlsstruktur macht selbst Aufbauaktionen auf umkämpften Planeten zu einem Timingkonflikt. Diplomatische Absprachen können entstehen, doch die Regeln erzwingen keine Verhandlung.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen reichen von langfristiger Technologie- und Infrastrukturentwicklung bis zur genauen Reihenfolge einzelner Befehle. Man wägt ab, welche Planeten verteidigt werden müssen, wann Produktion wichtiger als Forschung ist, welche Einheiten gegen erwartete Gegner passen und ob ein Angriff den Ressourceneinsatz sowie das Kartenrisiko rechtfertigt.",
+    "interesting_dilemmas": "Starke Expansion verbessert Einkommen und Siegchancen, verlängert aber die Front und schafft angreifbare Ziele. Ein früh platzierter Befehl kann eine notwendige Aktionskette vorbereiten, liegt jedoch länger offen für zeitliche Überlagerung; ein später Befehl wird früher aufgelöst, kann aber von bereits veränderten Voraussetzungen abhängen. Spezialisierte Technologien erhöhen die Kampfkraft, konkurrieren jedoch mit unmittelbarer Produktion und territorialer Sicherung.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falsch geordneter oder am falschen Planeten platzierter Befehl kann eine ganze Runde ineffizient machen. Strategische Überdehnung und verlorene Schlüsselgebiete schwächen Einkommen und militärische Präsenz zugleich; dennoch bleiben taktische Gegenangriffe und alternative Ziele grundsätzlich möglich.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Verdeckte Befehle und unbekannte gegnerische Kampfkarten erschweren die genaue Vorhersage von Timing und Gefechtsausgang. Das variable Planetennetz verändert strategische Engpässe, während Kartenreihenfolge und gegnerische Technologieentwicklung unterschiedliche taktische Möglichkeiten eröffnen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Interstellarer Krieg zwischen Terranern, Protoss und Zerg um Planeten, Ressourcen und militärische Vorherrschaft im StarCraft-Universum.",
+    "integration_level": "integrated",
+    "description": "Die Spieler erleben den typischen Zyklus aus Expansion, Ressourcenerschließung, Basisentwicklung, Forschung, Einheitenproduktion und Angriff. Fraktionsspezifische Einheiten und Technologien erzeugen unterschiedliche militärische Identitäten. Die rundenbasierte Befehlsprogrammierung abstrahiert das Echtzeitvorbild stark, bewahrt aber dessen Druck, Produktionsketten und Gegenmaßnahmen aufeinander abzustimmen.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Befehle auf welchen Planeten gestapelt werden, prüft neue Bedrohungen und versucht, gegnerische Produktions- oder Angriffsabsichten zu lesen. Bei Kämpfen anderer Spieler beobachtet man Verluste und Kartenverbrauch, weil beides die eigene Frontplanung verändert. Gleichzeitig lässt sich der nächste Befehl nur bedingt vorausplanen, da jede Auflösung die Lage verschieben kann.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "alliance_building"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "anticipation",
+      "rivalry",
+      "triumph",
+      "frustration"
+    ],
+    "secondary": [
+      "satisfaction",
+      "surprise",
+      "regret",
+      "confidence",
+      "uncertainty",
+      "relief",
+      "accomplishment"
+    ],
+    "description": "Die emotionale Kurve wird von vorbereiteten Offensiven und der bangen Auflösung verdeckter Befehle getragen. Ein exakt funktionierender Produktions- und Angriffsplan vermittelt starke Befriedigung; ein überlagerter Befehl oder eine unerwartete Kampfkarte kann ebenso deutlichen Frust auslösen. Rivalität und Bedrohungsgefühl nehmen mit wachsender Reichweite der Armeen zu."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens aus Tischreaktionen auf misslungene Befehlsfolgen, überraschende Niederlagen oder überzogene Drohungen. Das Spiel selbst bleibt überwiegend ernst und konfliktorientiert.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Militärische Expansion und die Eroberung gegnerisch kontrollierter Gebiete sind zentrale Wege zu Ressourcen, Punkten und strategischer Sicherheit. Konflikt ist nicht auf einzelne Schlachten beschränkt: Schon die Platzierung von Befehlen, die Besetzung von Verbindungen und die Drohung mit einer Invasion zwingen Gegner zu kostspieligen Reaktionen.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Eine Runde wechselt zwischen dem verdeckten Platzieren von Befehlen und ihrer schrittweisen Auflösung. Diese Struktur erzeugt eine klare strategische Dramaturgie, kann aber durch umfangreiche Produktions-, Forschungs- und Kampfentscheidungen ins Stocken geraten. Mit Erfahrung werden Aktionsketten flüssiger, während die taktische Tiefe erhalten bleibt.",
+    "turn_structure_feeling": "stop_and_go",
+    "downtime_description": "Fremde Befehle können ausführliche Entscheidungen und mehrstufige Kämpfe auslösen. Beobachtung bleibt strategisch wichtig, ersetzt aber nicht immer die eigene Aktivität; besonders bei Gefechten an entfernten Fronten oder bei gründlichen Optimierern entsteht spürbare Wartezeit. Die veränderliche Lage begrenzt parallele Planung.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur aus Befehlen, Ressourcen, Technologie und Kampf ist nachvollziehbar, doch Meisterschaft verlangt ein gutes Verständnis von Befehlsreihenfolge, Einheitenmatchups, Kartendecks, Fraktionsentwicklung und räumlichem Tempo. Regelsicherheit verkürzt die Abläufe deutlich, beseitigt aber nicht die anspruchsvollen Abwägungen.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden wirtschaftliche Grundlagen, Verbindungen und erste Entwicklungsrichtungen festgelegt. Frühe Expansion wirkt konstruktiv, enthält aber bereits die Frage, welche Fronten später verteidigt werden können.",
+    "midgame": "Mit verbesserten Einheiten und wachsender Reichweite überlappen die Interessensphären. Befehlsstapel werden umkämpfter, Angriffe häufiger und die Spezialisierungen der Fraktionen deutlicher.",
+    "endgame": "Siegpunkte, besondere Siegbedingungen und verwundbare Schlüsselpositionen erzeugen einen Wettlauf. Spieler müssen entscheiden, ob sie den eigenen Abschluss beschleunigen oder einen führenden Gegner militärisch stoppen; dadurch kann das Ende dramatisch, aber auch politisch geprägt sein.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "high",
+    "description": "Variable Planetenanordnung, unterschiedliche Fraktionen, technologische Entwicklungswege, Kampfkartendecks und gegnerische Strategien verändern Fronten und Prioritäten deutlich. Die gemeinsame Befehlsmechanik reagiert stark auf den Stil der Gruppe: aggressive, defensive oder politisch koordinierte Runden entwickeln sich spürbar verschieden."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Komplexe, voneinander abhängige Befehlsplanung",
+      "why_it_may_bother_some_players": "Jeder Befehl hängt von Ressourcen, Reihenfolge, gegnerischen Stapeln und möglichen Lageänderungen ab. Gründliche Spieler können deshalb lange über einzelne Platzierungen und Auflösungen nachdenken.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Ausführliche Auflösung fremder Aktionen und Kämpfe",
+      "why_it_may_bother_some_players": "Produktion, Forschung und Gefechte können mehrere Einzelschritte enthalten. Nicht jede fremde Aktion betrifft die eigene Position unmittelbar, obwohl Beobachtung grundsätzlich wichtig bleibt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler in der Befehlsreihenfolge wirken über mehrere Aktionen",
+      "why_it_may_bother_some_players": "Ein falsch programmierter Befehl kann zu spät kommen, seine Voraussetzung verlieren oder eine ganze Aktionskette entwerten. Solche Fehler sind oft schwer kurzfristig zu korrigieren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Angriffe auf Wirtschaft und militärische Präsenz",
+      "why_it_may_bother_some_players": "Verlorene Gebiete reduzieren nicht nur Punkte, sondern können Ressourcen, Position und künftige Handlungsfähigkeit beeinträchtigen. Wer den eigenen Aufbau ungern zerstört sieht, kann die Konflikte als belastend empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Territoriale und wirtschaftliche Rückstände können sich verstärken",
+      "why_it_may_bother_some_players": "Wer Schlüsselgebiete und Einheiten verliert, verfügt häufig zugleich über weniger Ressourcen für den Wiederaufbau. Gegnerische Bedrohungen oder politische Gegenmaßnahmen können helfen, garantieren aber keine Erholung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Angriffe können den Sieger bestimmen",
+      "why_it_may_bother_some_players": "Wenn mehrere Spieler kurz vor einer Siegbedingung stehen, kann die Wahl des Angriffsziels entscheidend sein. Ein zurückliegender Spieler besitzt dadurch mitunter großen Einfluss auf den Ausgang.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Viele fraktions-, einheiten- und kartenspezifische Wechselwirkungen",
+      "why_it_may_bother_some_players": "Die strategische Einschätzung verlangt Kenntnis zahlreicher Fähigkeiten und Kampfdetails. In frühen Partien können übersehene Wechselwirkungen Pläne unerwartet entwerten.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Kampfkarten können knappe Gefechte drehen",
+      "why_it_may_bother_some_players": "Gute Vorbereitung verbessert die Chancen, beseitigt aber die Unsicherheit der Kartenhand und des Nachziehens nicht. Wer militärische Ergebnisse vollständig berechenbar erwartet, kann einzelne Ausgänge als zu swingy empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "mehrstufige Aufbau- und Angriffspläne gerne präzise programmieren",
+      "direkte Gebietskonflikte und die Zerstörung gegnerischer Positionen als zentralen Reiz mögen",
+      "ständig beobachten möchten, welche Aktionen und Bedrohungen andere Spieler vorbereiten",
+      "langfristige Entwicklung mit häufig notwendiger taktischer Anpassung verbinden wollen",
+      "asymmetrische Fraktionen, spezialisierte Einheiten und technologische Gegenstrategien schätzen",
+      "mit verdeckter Information und kontrollierbarer Kartenunsicherheit umgehen mögen",
+      "Freude an schweren Konfliktspielen mit politischer Bedrohungsbewertung haben"
+    ],
+    "less_suitable_for_players_who": [
+      "den eigenen Aufbau möglichst ohne direkte Eingriffe anderer entwickeln möchten",
+      "lange Entscheidungs- und Auflösungsphasen während fremder Aktionen vermeiden wollen",
+      "Fehler in der Aktionsreihenfolge leicht und sofort korrigieren möchten",
+      "militärische Ergebnisse vollständig deterministisch erwarten",
+      "starke Angriffe auf Ressourcen und Produktionsfähigkeit frustrierend finden",
+      "Spiele mit möglichem Kingmaking oder gemeinsamer Eindämmung des Führenden ablehnen",
+      "eine kurze Lernkurve ohne viele Einheiten- und Kartenwechselwirkungen bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "thematic",
+      "high_agency",
+      "unforgiving",
+      "reactive",
+      "story_generating",
+      "high_downtime",
+      "highly_variable",
+      "political"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "programmed_action_warfare",
+      "strategic_area_control",
+      "technology_driven_conquest",
+      "high_interaction_strategy_game"
+    ],
+    "primary_experience_family": "Asymmetrisches strategisches Konflikt- und Gebietskontrollspiel",
+    "secondary_experience_families": [
+      "Programmed-Action-Spiel",
+      "Technologie- und Produktionsaufbau",
+      "Kartengetriebenes taktisches Kampfsystem",
+      "Politischer Mehrfrontenkonflikt"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "StarCraft: The Board Game ist ein asymmetrisches, stark konfrontatives Strategiespiel über Expansion, Ressourcen, Forschung, Produktion und planetare Eroberung. Sein Kern ist das verdeckte Stapeln von Befehlen auf Planeten: Später platzierte Befehle werden früher zugänglich, und gegnerische Befehle können das Timing eigener Aktionsketten verändern. Dadurch verbindet das Spiel langfristige Aufbauplanung mit hoher taktischer Anpassung und intensiver Gegnerbeobachtung. Kämpfe beruhen auf Einheitenzusammensetzung, Unterstützung und Kampfkarten; Zufall bleibt relevant, wird aber durch Vorbereitung und Deckentwicklung begrenzt. Die Atmosphäre ist analytisch, angespannt und aggressiv, mit möglichen politischen Absprachen und Kingmaking im Endspiel. Es passt besonders zu Spielern, die komplexe Aktionsplanung, asymmetrische Fraktionen und direkte Gebietskonflikte mögen und dabei harte Fehlerfolgen sowie merkliche Downtime akzeptieren.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag strategische Mehrschrittplanung",
+      "mag taktische Anpassung",
+      "mag asymmetrische Fraktionen",
+      "mag Gebietskontrolle und militärische Konflikte",
+      "mag Technologie- und Produktionsentwicklung",
+      "mag verdeckte Aktionsplanung",
+      "mag emergente Konfliktgeschichten"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "möchte wenig Downtime",
+      "mag keine hart bestraften Planungsfehler",
+      "möchte vollständig berechenbare Kämpfe",
+      "mag kein Kingmaking",
+      "bevorzugt weitgehend ungestörten Aufbau",
+      "mag keine hohe Regeldichte"
+    ],
+    "comparison_keywords": [
+      "asymmetric_conflict",
+      "programmed_actions",
+      "area_control",
+      "technology_tree",
+      "unit_production",
+      "card_combat",
+      "high_interaction",
+      "direct_conflict",
+      "strategic_planning",
+      "tactical_adaptation",
+      "variable_map",
+      "hidden_orders",
+      "political_endgame",
+      "high_downtime"
+    ],
+    "embedding_text": "StarCraft: The Board Game ist ein schweres, asymmetrisches Konfliktspiel, in dem Fraktionen Planeten erschließen, Ressourcen sichern, Basen und Module entwickeln, Technologien erforschen, Einheiten produzieren und gegnerische Systeme angreifen. Der prägende Mechanismus sind verdeckte Befehle, die mehrere Spieler auf denselben Planeten stapeln und später in umgekehrter Reihenfolge auflösen. Dadurch wird Aktionsprogrammierung unmittelbar interaktiv: Ein gegnerischer Befehl kann das Timing verändern, Voraussetzungen zerstören oder einen vorbereiteten Plan zur Anpassung zwingen. Die zentralen Entscheidungen betreffen langfristige Wirtschafts- und Technologieentwicklung, räumliche Expansion, Einheitenzusammensetzung, Tempo und die genaue Reihenfolge von Aufbau, Produktion und Angriff. Kämpfe kombinieren Einheitenpaarungen, Unterstützung und Kampfkarten. Karten erzeugen Unsicherheit und können knappe Gefechte drehen, doch Vorbereitung, Deckentwicklung und Risikoverteilung geben den Spielern hohe Kontrolle. Das Spielgefühl ist analytisch, angespannt, konfrontativ und zunehmend dramatisch. Kommunikation ist optional, wird aber durch Drohungen, Absprachen und die gemeinsame Eindämmung führender Spieler relevant. Das Thema ist eng mit Expansion, Ressourcenabbau, Forschung und militärischer Spezialisierung verbunden; aus Frontverschiebungen und überraschenden Schlachten entstehen erinnerungswürdige Geschichten. Reibungspunkte sind hohe Grübelgefahr, längere fremde Auflösungen, harte Folgen falsch programmierter Befehle, begrenzte Aufholmöglichkeiten und mögliches Kingmaking. Besonders passend ist das Spiel für Gruppen, die direkte Gebietskonflikte, asymmetrische Entwicklung, komplexe Mehrschrittplanung und taktische Reaktion auf gegnerische Eingriffe mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Downtime und politische Gruppendynamik schwanken deutlich mit Regelsicherheit, Spielstil und Bereitschaft zu Absprachen.",
+      "Der Einfluss der Kampfkarten wird je nach Erfahrung mit Deckentwicklung und Einheitenmatchups unterschiedlich stark wahrgenommen."
+    ]
+  }
+}

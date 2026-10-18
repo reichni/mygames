@@ -1,0 +1,338 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Punto",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Punto legt man nacheinander Karten mit farbigen Punktwerten in ein gemeinsames, begrenztes Raster und versucht, eine zusammenhängende Reihe der eigenen Farbe zu bilden. Karten dürfen freie Plätze belegen oder schwächere Karten überdecken, sodass jeder Zug zugleich die eigene Linie erweitert und gegnerische Pläne stören kann. Das Ergebnis ist ein schnelles, abstraktes Positionsduell mit hoher Übersicht, etwas Ziehglück und überraschenden Wendungen.",
+    "core_hook": "Das Überdecken niedrigerer Karten verwandelt ein schlichtes Reihenpuzzle in einen fortlaufenden Kampf darum, welche Positionen im gemeinsamen Raster überhaupt Bestand haben.",
+    "player_mindset": "Wo kann ich meine Reihe mit mehreren Anschlussmöglichkeiten entwickeln, ohne den Gegnern eine unmittelbare Linie zu öffnen, und welche sichtbare Karte lässt sich später wahrscheinlich überdecken?",
+    "one_paragraph_summary": "Punto verdichtet räumliche Musterbildung, Blockieren und ein kleines Maß an Risikomanagement auf wenige Regeln. Weil alle Karten in derselben begrenzten Auslage liegen, verändert jeder Zug die Möglichkeiten aller Beteiligten. Hohe Werte eignen sich zum Erobern wichtiger Felder, niedrige Werte sind verwundbar, können aber als flexible Bausteine dienen. Die zufällige Reihenfolge des eigenen Stapels verhindert vollständige Berechenbarkeit, während die offene Auslage klare taktische Entscheidungen ermöglicht. Partien wirken konzentriert, direkt und oft knapper, als die einfache Grundidee vermuten lässt."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht jeweils die oberste Karte des eigenen verdeckten Stapels und legt sie orthogonal oder diagonal angrenzend an die bestehende Auslage. Alternativ darf sie eine bereits liegende Karte mit niedrigerem Punktwert überdecken. Dabei baut man horizontale, vertikale oder diagonale Reihen der eigenen Farbe auf, blockiert gegnerische Verbindungen und hält die Auslage innerhalb ihrer Größenbegrenzung.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Reihenbildung",
+        "explanation": "Jede Karte verändert mehrere mögliche Linien zugleich; gute Züge schaffen eigene Anschlussstellen und schließen gegnerische Wege."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an den aktuellen Kartenwert",
+        "explanation": "Da die nächste eigene Karte zufällig aufgedeckt wird, muss man laufend entscheiden, ob ihr Wert besser zum Aufbau, Blockieren oder Überdecken taugt."
+      },
+      {
+        "type": "interaction",
+        "label": "Gemeinsamer Positionskampf",
+        "explanation": "Alle spielen in dieselbe kompakte Auslage, sodass Platzierung und Überdeckung die Pläne der anderen unmittelbar verändern."
+      },
+      {
+        "type": "timing",
+        "label": "Wert und Position im richtigen Moment verbinden",
+        "explanation": "Starke Karten können umkämpfte Felder sichern, während ein zu früher oder ungeschützter Ausbau die eigene Linie leicht lesbar macht."
+      }
+    ],
+    "distinctive_traits": [
+      "Kartenwerte dienen nicht der Wertung, sondern bestimmen, welche bereits belegten Positionen übernommen werden können.",
+      "Das begrenzte gemeinsame Raster zwingt Linien in unmittelbare Nachbarschaft und verhindert ein ungestörtes Ausweichen.",
+      "Eine fast fertige Reihe kann durch eine einzige Überdeckung aufbrechen, bleibt aber häufig über alternative Richtungen weiter nutzbar.",
+      "Die Regeln sind sehr knapp, dennoch muss man gleichzeitig horizontale, vertikale und diagonale Drohungen beobachten.",
+      "Mehrere kurze Durchgänge belohnen wiederholte taktische Anpassung, ohne die Zufallsreihenfolge der Karten vollständig zu neutralisieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 4,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 0,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die gemeinsame Auslage ist vollständig umkämpft. Blockieren, Überdecken und das Öffnen oder Schließen von Linien wirken unmittelbar auf alle Beteiligten.",
+    "tension": "Spannung entsteht durch sichtbare Reihenansätze, knappen Raum und die Möglichkeit, dass eine passende Karte eine Drohung vollendet oder ein scheinbar sicheres Feld übernimmt.",
+    "confrontation": "Es gibt keine thematischen Angriffe, aber gegnerische Karten werden gezielt blockiert oder überdeckt. Die Konfrontation ist abstrakt und klar spürbar.",
+    "planning_vs_reacting": "Mehrzügige Linien und alternative Anschlussstellen lassen sich vorbereiten, doch der jeweils gezogene Wert und gegnerische Platzierungen verlangen häufig eine kurzfristige Neubewertung.",
+    "uncertainty_and_luck": "Die Auslage ist offen, aber die Reihenfolge der Karten im eigenen Stapel ist unbekannt. Ziehglück beeinflusst, ob gerade ein starker Überdeckungswert oder nur eine verwundbare Karte verfügbar ist, ohne die Platzierungsentscheidung abzunehmen.",
+    "communication": "Verbale Kommunikation ist spielmechanisch bedeutungslos; das Spielgeschehen wird über die gemeinsame Auslage vermittelt.",
+    "downtime_and_parallel_play": "Züge bestehen aus einer einzelnen Platzierung und verlaufen meist schnell. Vorausplanung ist möglich, kann durch jeden fremden Zug jedoch sofort überholt werden, weshalb Beobachtung wichtiger als paralleles Durchrechnen ist.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude bei einer überraschenden Überdeckung bleibt eine Begleiterscheinung der Gruppe.",
+    "emotional_intensity": "Beinahe vollendete Reihen, knappe Blockaden und unerwartete Überdeckungen erzeugen kurze Spitzen aus Anspannung, Erleichterung und Frustration.",
+    "theme": "Punto ist ein abstraktes Muster- und Positionsspiel ohne erzählerische Rolle oder thematische Erklärung seiner Regeln.",
+    "player_agency": "Trotz zufälliger Kartenreihenfolge bieten Position, Richtung, Blockade und Überdeckung regelmäßig bedeutsame Wahlmöglichkeiten. In einzelnen Situationen kann ein unpassender Wert die Optionen deutlich einschränken.",
+    "mistakes_and_recovery": "Übersehene unmittelbare Reihen können einen Durchgang schnell entscheiden. Weniger offensichtliche Positionsfehler lassen sich durch Überdeckungen oder alternative Linien teilweise korrigieren."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig räumlich: Man konkurriert um dieselben Felder, unterbricht Reihen und ersetzt schwächere Karten. Selbst ein primär offensiver Zug kann unbeabsichtigt neue Anschlussmöglichkeiten für andere schaffen. Im Spiel mit mehreren Farben muss man zudem verschiedene unmittelbare Drohungen gegeneinander abwägen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "timing",
+      "risk_management",
+      "threat_assessment",
+      "opportunism",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen konzentrieren sich auf den besten Ort für genau eine bekannte Karte. Dabei zählen Linienpotenzial, Verwundbarkeit durch höhere Werte, gegnerische Drohungen, die Grenzen der Auslage und mögliche Anschlussrichtungen.",
+    "interesting_dilemmas": "Oft muss man zwischen dem Ausbau der eigenen Reihe und dem sofortigen Blockieren einer gegnerischen Drohung wählen. Ebenso ist abzuwägen, ob eine hohe Karte zum Überdecken eines wichtigen Feldes eingesetzt oder als schwer angreifbarer Anker für eine neue Linie genutzt wird.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine übersehene direkte Gewinnmöglichkeit oder ein Feld, das zwei gegnerische Linien zugleich unterstützt, kann den Durchgang unmittelbar kosten. Frühere Ungenauigkeiten sind weniger endgültig, weil Karten überdeckt und Linien umgelenkt werden können.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions"
+    ],
+    "description": "Man kennt die aktuelle eigene Karte und die gesamte Auslage, nicht aber die Reihenfolge der noch kommenden Werte. Zusätzlich bleibt offen, welche der sichtbaren Drohungen die anderen priorisieren und ob sie aufbauen, blockieren oder überdecken.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Abstrakte farbige Punktkarten und geometrische Reihenbildung",
+    "integration_level": "decorative",
+    "description": "Es gibt keine ausgearbeitete thematische Ebene. Farben, Punkte und räumliche Anordnung sind funktionale Informationsträger; das Erlebnis entsteht aus dem abstrakten Positionskampf.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Reihen entstehen, welche niedrigen Karten überdeckbar sind und ob der nächste Spieler eine unmittelbare Drohung abwehren muss. Da sich die Lage mit jeder Karte verändert, bleibt die Aufmerksamkeit meist bei der Auslage.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "anticipation",
+      "satisfaction"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "surprise",
+      "rivalry",
+      "regret"
+    ],
+    "description": "Das Spiel erzeugt vor allem die konzentrierte Spannung sichtbarer Drohungen. Eine geschickt vorbereitete Doppeldrohung fühlt sich clever an, während eine überdeckte Schlüsselkarte oder ein übersehener Diagonalzug kurze, deutliche Frustration auslösen kann."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist nicht systemtragend. Er entsteht höchstens aus einer überraschenden Überdeckung, einer übersehenen Linie oder der Reaktion der Beteiligten darauf.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt besteht im Wettlauf um eine fertige Reihe und im gezielten Unterbrechen gegnerischer Muster. Das Überdecken ist ein direkter Eingriff in die Auslage, bleibt aber lokal, transparent und frei von langfristiger Zerstörung eines persönlichen Spielbereichs.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als schnelle Folge einzelner Kartenplatzierungen. Anfangs wächst die Auslage offen, danach verdichten sich Drohungen und Überdeckungen; die knappe Zugstruktur hält den Ablauf meist flüssig.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Die formale Wartezeit ist sehr gering. Fremde Züge sind relevant, weil sie eigene Linien verändern oder neue unmittelbare Gefahren schaffen; nur stark grübelnde Personen können den Rhythmus merklich bremsen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundregeln sind schnell erfassbar, doch das gleichzeitige Erkennen mehrerer Linien, Überdeckungsmöglichkeiten und Doppeldrohungen entwickelt sich erst mit Erfahrung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Karten definieren Form und Ausrichtung der gemeinsamen Auslage. Man versucht, flexible Anschlussmöglichkeiten zu schaffen, ohne die eigene Absicht zu früh auf eine einzige Linie festzulegen.",
+    "midgame": "Mit wachsender Auslage überschneiden sich Reihen, der Raum wird enger und Überdeckungen gewinnen an Bedeutung. Offensive Entwicklung und unmittelbare Verteidigung konkurrieren zunehmend.",
+    "endgame": "Mehrere sichtbare Drohungen können gleichzeitig bestehen, sodass einzelne Karten den Durchgang abrupt entscheiden. Häufig gewinnt, wer eine Doppeldrohung vorbereitet oder eine gegnerische Blockade mit einem höheren Wert überwindet.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Das Material und die Zielstruktur bleiben konstant, doch Kartenreihenfolge, wachsende Rasterform und gegnerische Prioritäten erzeugen wechselnde taktische Lagen. Die Vielfalt liegt stärker in konkreten Positionsproblemen als in grundsätzlich verschiedenen Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Zufällige Reihenfolge der eigenen Kartenwerte",
+      "why_it_may_bother_some_players": "Ein gerade benötigter hoher Wert kann ausbleiben, während ein Gegner passend überdecken kann. Wer von abstrakten Spielen weitgehende Determiniertheit erwartet, kann dies als störend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Unmittelbare Folgen übersehener Reihen",
+      "why_it_may_bother_some_players": "Eine nicht bemerkte horizontale, vertikale oder diagonale Drohung kann einen Durchgang ohne weitere Korrekturmöglichkeit beenden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernaufgabe",
+      "why_it_may_bother_some_players": "Jeder Zug bleibt eine einzelne Platzierung mit demselben Reihenziel. Wer wechselnde Fähigkeiten, Ziele oder Entwicklungsbögen sucht, kann die Variation als zu schmal empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Selektives Blockieren bei mehreren konkurrierenden Farben",
+      "why_it_may_bother_some_players": "Wenn mehrere Personen gleichzeitig drohen, kann die Entscheidung, welche Linie blockiert wird, den Erfolg einer anderen Person indirekt bestimmen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Rein abstrakte Präsentation",
+      "why_it_may_bother_some_players": "Das Spiel bietet weder Rollenidentifikation noch erzählerische Entwicklung; Bedeutung entsteht ausschließlich aus Farben, Werten und Positionen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte abstrakte Spiele mit direkter räumlicher Konkurrenz mögen",
+      "gerne horizontale, vertikale und diagonale Drohungen gleichzeitig beobachten",
+      "taktische Anpassung an einen zufällig verfügbaren Kartenwert reizvoll finden",
+      "Blockieren und Überdecken als befriedigende Interaktion erleben",
+      "kurze Züge und eine ständig relevante gemeinsame Auslage schätzen",
+      "einfache Regeln mit wachsender Mustererkennung bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "von abstrakten Spielen vollständige Berechenbarkeit ohne Ziehglück erwarten",
+      "ein starkes Thema oder erzählerische Entwicklung suchen",
+      "gezieltes Blockieren und das Überdecken eigener Karten frustrierend finden",
+      "langfristige Aufbaupläne gegenüber kurzfristiger Positionsanpassung bevorzugen",
+      "viel strategische Vielfalt durch unterschiedliche Fähigkeiten oder Ziele wünschen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "spatial",
+      "abstract",
+      "reactive",
+      "competitive",
+      "race_like",
+      "low_downtime",
+      "controlled",
+      "opportunistic"
+    ],
+    "similar_experience_tags": [
+      "tactical_spatial_race",
+      "abstract_connection_game",
+      "shared_grid_conflict",
+      "pattern_building_duel",
+      "positional_card_game"
+    ],
+    "primary_experience_family": "Abstraktes taktisches Verbindungsspiel",
+    "secondary_experience_families": [
+      "Räumliches Kartenspiel",
+      "Blockier- und Überdeckungsspiel",
+      "Musterbildungsrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Punto ist ein abstraktes, räumliches Kartenspiel, in dem alle Beteiligten Karten in eine gemeinsame begrenzte Auslage legen und eine zusammenhängende Reihe der eigenen Farbe bilden wollen. Höhere Punktwerte dürfen niedrigere Karten überdecken; dadurch sind Positionen nicht dauerhaft sicher und jeder Zug kann zugleich aufbauen, blockieren oder ein umkämpftes Feld übernehmen. Die Interaktion ist hoch, aber fast vollständig nonverbal und positional. Langfristige Linienplanung hilft, doch die zufällige Reihenfolge der eigenen Karten und gegnerische Eingriffe verlangen vor allem taktische Anpassung. Züge sind kurz, die Wartezeit gering und sichtbare Drohungen erzeugen eine stetig steigende Spannung. Das Spiel passt besonders zu Personen, die einfache Regeln, Mustererkennung, direkte Konkurrenz und etwas Ziehunsicherheit mögen, weniger zu Gruppen, die Thema, langfristigen Aufbau oder deterministische abstrakte Duelle suchen.",
+    "preference_match_signals": [
+      "mag räumliche Mustererkennung",
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag abstrakte Spiele",
+      "mag kurze und relevante Züge",
+      "mag Blockieren und Positionskampf",
+      "akzeptiert moderates Ziehglück"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen Zufall in abstrakten Spielen",
+      "mag kein gezieltes Blockieren",
+      "sucht starke thematische Einbettung",
+      "bevorzugt langfristigen Engine-Aufbau",
+      "möchte hohe strategische Asymmetrie",
+      "findet übersehene Sofortdrohungen frustrierend"
+    ],
+    "comparison_keywords": [
+      "abstract",
+      "spatial",
+      "connection",
+      "pattern_building",
+      "shared_grid",
+      "blocking",
+      "overwriting",
+      "tactical",
+      "high_interaction",
+      "card_draw",
+      "low_downtime",
+      "race",
+      "positional_pressure"
+    ],
+    "embedding_text": "Punto ist ein abstraktes taktisches Kartenspiel über räumliche Reihenbildung in einer gemeinsamen, begrenzten Auslage. Man zieht jeweils eine eigene Karte und platziert sie angrenzend an das bestehende Muster oder überdeckt damit eine Karte mit niedrigerem Punktwert. Ziel ist eine horizontale, vertikale oder diagonale Reihe der eigenen Farbe. Die zentrale Entscheidung lautet, ob der aktuelle Wert zum Ausbau einer flexiblen Linie, zum Blockieren einer sichtbaren Drohung oder zur Übernahme eines wichtigen Feldes eingesetzt werden soll. Weil alle dieselbe Auslage verändern, ist die Interaktion hoch: Gegnerische Reihen werden unterbrochen, schwache Karten überdeckt und knapper Raum wird positional kontrolliert. Kommunikation spielt kaum eine Rolle; während fremder Züge beobachtet man neue Linien, verwundbare Positionen und unmittelbare Gewinnmöglichkeiten. Die offene Auslage vermittelt viel Kontrolle, während die unbekannte Reihenfolge der eigenen Karten moderate Unsicherheit und erzwungene Improvisation erzeugt. Das Spiel fühlt sich fokussiert, schnell und zunehmend angespannt an. Geschickte Doppeldrohungen schaffen Befriedigung, übersehene Diagonalen oder überraschende Überdeckungen dagegen Frustration und kurze Wendungen. Thema und Erzählung fehlen nahezu vollständig. Reibung entsteht für Personen, die deterministische abstrakte Spiele erwarten, zufällige Kartenwerte ablehnen oder das gezielte Zerstören einer fast fertigen Reihe unangenehm finden. Punto passt zu Spielern, die einfache Regeln, räumliche Mustererkennung, direkte Konkurrenz, kurze Züge und taktische Anpassung bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke von Kingmaking und Gruppendynamik variiert deutlich mit der Zahl der beteiligten Farben und dem Spielstil der Gruppe.",
+      "Die wahrgenommene Zufallsstärke hängt davon ab, wie stark Spieler flexible Linien gegenüber dem Warten auf bestimmte Kartenwerte priorisieren."
+    ]
+  }
+}

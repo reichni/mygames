@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "So Klee-ver",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle bilden zunächst geheim aus vier kreuzförmig angeordneten Begriffskarten ein Netz aus Ein-Wort-Hinweisen: Jeder Hinweis soll die beiden Begriffe an einer Kante verbinden. Anschließend rekonstruiert die Gruppe gemeinsam die ursprüngliche Anordnung, wobei eine zusätzliche Karte plausible Irrwege schafft. Der Reiz liegt im Erfinden mehrdeutiger Verbindungen und im Gespräch darüber, wie eine andere Person gedacht haben könnte.",
+    "core_hook": "Vier Hinweise müssen jeweils zwei benachbarte Begriffe zugleich verbinden und ergeben später ein kleines kooperatives Gedankenlese-Puzzle.",
+    "player_mindset": "Welches einzelne Wort verbindet dieses Begriffspaar eindeutig genug, und wie hat die hinweisgebende Person ihre vier Assoziationen wahrscheinlich miteinander verzahnt?",
+    "one_paragraph_summary": "So Klee-ver verbindet individuelles Wortassoziieren mit gemeinsamer Rekonstruktion. In der stillen Hinweisphase sucht jede Person knappe Brücken zwischen Begriffspaaren; in der Auflösungsphase diskutiert die Gruppe Bedeutungen, testet Kartenanordnungen und versucht, die Denkweise des Hinweisgebers nachzuvollziehen. Das Spiel ist kooperativ, kommunikativ und meist freundlich, erzeugt aber durch mehrdeutige Hinweise, eine zusätzliche Begriffskarte und den begrenzten zweiten Versuch spürbare Spannung. Erfolg fühlt sich weniger wie nüchterne Optimierung als wie ein gemeinsamer Aha-Moment an."
+  },
+  "core_experience": {
+    "what_you_do": "Man ordnet vier Begriffskarten in einem Raster an und schreibt an jede Außenkante des Kleeblatts einen einzelnen Hinweis, der die beiden dort angrenzenden Begriffe verbindet. Danach werden die Karten entfernt, eine zusätzliche Karte beigemischt und die übrigen Personen versuchen im offenen Gespräch, die ursprünglichen Karten auszuwählen, auszurichten und korrekt anzuordnen. Die hinweisgebende Person bleibt dabei stumm, bis die Rekonstruktion bewertet wird.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Prägnante Doppelassoziationen",
+        "explanation": "Jeder Hinweis muss zwei Begriffe gleichzeitig tragen. Gute Lösungen entstehen durch sprachliche Mehrdeutigkeit, gemeinsame Kategorien, Redewendungen oder überraschende gedankliche Brücken."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsame Rekonstruktion",
+        "explanation": "Die Gruppe kombiniert vier Hinweise zu einem zusammenhängenden Anordnungspuzzle und korrigiert gegenseitig vorschnelle Deutungen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Die Denkweise anderer lesen",
+        "explanation": "Nicht nur die Wörter selbst, sondern Wortwahl, Vorlieben und typische Assoziationen der hinweisgebenden Person werden zu relevanten Informationen."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Verzahntes Logik- und Sprachpuzzle",
+        "explanation": "Jede Karte muss zu mehreren Hinweisen passen; dadurch lassen sich lokale Vermutungen über das gesamte Raster hinweg bestätigen oder widerlegen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die vier Hinweise sind nicht unabhängig: Jede Begriffskarte berührt zwei Kanten, sodass eine plausible Zuordnung zugleich an einer zweiten Stelle bestehen muss.",
+      "Die zusätzliche Begriffskarte erzeugt Ablenkung, ohne das Puzzle durch reinen Zufall zu entscheiden.",
+      "Die hinweisgebende Person wechselt von kreativer Autorenschaft in eine stille Beobachterrolle, während die Gruppe ihre Gedanken laut rekonstruiert.",
+      "Unvollkommene oder eigenwillige Hinweise sind oft interessanter als völlig eindeutige, weil sie Diskussionen und überraschende Aha-Momente auslösen.",
+      "Alle erstellen ihre Rätsel zunächst parallel, wodurch die kreative Phase trotz konzentrierter Einzelarbeit zügig bleibt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 0,
+    "planning": 3,
+    "tactical_adaptation": 5,
+    "uncertainty": 6,
+    "luck_influence": 3,
+    "communication": 8,
+    "group_dependency": 8,
+    "downtime": 3,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 2,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Hinweisproduktion ist individuell, doch die Auflösung lebt von intensivem Austausch. Deutungen werden vorgeschlagen, angezweifelt und mit den übrigen Kanten abgeglichen; die Gedankenwelt der hinweisgebenden Person ist dabei der gemeinsame Gegenstand.",
+    "tension": "Spannung entsteht vor allem dann, wenn mehrere Anordnungen plausibel wirken oder eine fast passende Karte das gesamte Raster blockiert. Der erste Fehlversuch erhöht den Druck, bleibt wegen des kooperativen und fehlertoleranten Rahmens aber mild.",
+    "confrontation": "Es gibt keine gegnerischen Angriffe oder Konkurrenz um den Sieg. Meinungsverschiedenheiten betreffen die Interpretation der Hinweise und werden als gemeinsames Problem verhandelt.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Beim Schreiben muss man jedoch bedenken, wie alle vier Hinweise später zusammenwirken; beim Lösen reagiert die Gruppe fortlaufend auf neue Zuordnungen und Widersprüche.",
+    "uncertainty_and_luck": "Zufällig gezogene Begriffe bestimmen, wie leicht oder sperrig ein Rätsel wird, und die zusätzliche Karte kann mehr oder weniger überzeugend ablenken. Das Ergebnis hängt dennoch überwiegend von Hinweisqualität, Sprachgefühl und gemeinsamer Schlussfolgerung ab.",
+    "communication": "Die Lösungsphase besteht fast vollständig aus offenem Abwägen von Bedeutungen und Kartenpositionen. Die hinweisgebende Person darf währenddessen nicht helfen, wodurch die Diskussion der übrigen Gruppe besonders wichtig wird.",
+    "downtime_and_parallel_play": "Die Hinweise werden gleichzeitig erstellt. Während der Auflösung eines fremden Kleeblatts sind fast alle aktiv beteiligt; nur dessen Autor bleibt stumm, kann die Diskussion aber aufmerksam und oft amüsiert verfolgen.",
+    "humor": "Komik entsteht aus schiefen Assoziationen, selbstbewusst falschen Interpretationen und der sichtbaren Reaktion des stummen Autors. Wie häufig das passiert, hängt stark von Wortwahl und Gruppenton ab.",
+    "emotional_intensity": "Das Spiel erzeugt eher leichte Anspannung, Neugier, Lachen und befriedigende Aha-Momente als starke Dramatik. Besonders emotional sind Situationen, in denen eine scheinbar absurde Verbindung plötzlich verständlich wird.",
+    "theme": "Das Kleeblatt gibt dem räumlichen Hinweisprinzip eine anschauliche Form, ist aber keine erzählte Welt oder Rolle. Das Erlebnis ist im Kern ein abstraktes Wortassoziationsspiel.",
+    "player_agency": "Die Qualität des Rätsels und seine Lösung werden stark durch eigene Wortwahl, Interpretation und Diskussion bestimmt. Zufällige Begriffe setzen den Rahmen, nehmen den Beteiligten aber selten das Gefühl, selbst verantwortlich zu sein.",
+    "mistakes_and_recovery": "Fehler sind lokal und wenig hart: Nach einer falschen Gesamtanordnung erhält die Gruppe einen weiteren Versuch, und das nächste Kleeblatt beginnt ohne dauerhaften Nachteil. Schwache Hinweise kosten Punkte, erzeugen aber häufig gerade die unterhaltsamsten Gespräche."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die zentrale Interaktion ist kooperatives Bedeutungsverhandeln. Die Gruppe legt offen, welche Assoziationen sie sieht, prüft Karten gegen mehrere Hinweise und versucht, sich auf eine vollständige Anordnung zu einigen. Die hinweisgebende Person liefert zuvor indirekt Informationen, darf während der Lösung aber nicht eingreifen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "deduction",
+      "information_management",
+      "cooperation",
+      "prioritization"
+    ],
+    "description": "Beim Schreiben entscheidet man, welche gemeinsame Eigenschaft zweier Begriffe als einzelnes Wort zugleich verständlich und nicht zu allgemein ist. Beim Lösen muss die Gruppe Karten, Ausrichtungen und Positionen als zusammenhängendes System betrachten, statt jeden Hinweis isoliert zu deuten.",
+    "interesting_dilemmas": "Ein naheliegender Hinweis ist oft leicht verständlich, kann aber zu viele Karten zulassen; ein origineller Hinweis grenzt stärker ein, setzt jedoch voraus, dass die Gruppe denselben gedanklichen Sprung macht. Beim Lösen muss man zwischen lokal überzeugenden Paarungen und einer global stimmigen Gesamtanordnung wählen.",
+    "mistake_impact": "low",
+    "mistake_description": "Eine missverständliche Wortwahl kann ein einzelnes Rätsel erschweren, hat aber keine langfristigen Folgen. Eine falsche erste Rekonstruktion lässt sich mit zusätzlicher Information noch korrigieren.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "variable_setup",
+      "asymmetric_information"
+    ],
+    "description": "Die zufällige Begriffskombination verändert Schwierigkeit und Charakter jedes Rätsels. Während der Auflösung kennt nur der Autor die korrekte Anordnung und die beabsichtigten Assoziationen; die Gruppe muss aus knappen Hinweisen und der Struktur des Rasters darauf schließen.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein Kleeblatt dient als Raster für miteinander verbundene Wortpaare und ihre Hinweise.",
+    "integration_level": "supported",
+    "description": "Die Kleeblattform macht unmittelbar sichtbar, dass jeder Hinweis an einer Kante zwei Begriffe verbindet. Darüber hinaus bleibt das Thema funktionale Gestaltung; Rollen, Handlung oder eine simulierte Welt entstehen nicht.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "collaborative",
+      "conversational",
+      "playful",
+      "focused",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klassische Züge. Zunächst schreiben alle gleichzeitig; anschließend diskutieren fast alle gemeinsam das Kleeblatt einer Person. Dessen Autor hört stumm zu, beobachtet Fehlinterpretationen und wartet auf die Wertung.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "camaraderie"
+    ],
+    "secondary": [
+      "laughter",
+      "surprise",
+      "anticipation",
+      "frustration",
+      "delight"
+    ],
+    "description": "Typisch ist der Wechsel zwischen konzentrierter Suche nach einem passenden Hinweis, neugierigem Rätseln und dem befriedigenden Moment, in dem mehrere Kanten gleichzeitig Sinn ergeben. Missverständnisse sorgen eher für freundliche Frustration oder Lachen als für Ärger."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads",
+      "wordplay"
+    ],
+    "description": "Humor entsteht vor allem, wenn die Gruppe einen Hinweis völlig anders deutet als beabsichtigt oder eine abwegige Erklärung erstaunlich überzeugend vertritt. Das System schafft dafür häufig Gelegenheiten, garantiert aber keine komische Atmosphäre.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Das Spiel ist vollständig kooperativ. Unterschiedliche Meinungen über eine Zuordnung können lebhaft diskutiert werden, sind aber keine regelmechanische Gegnerschaft.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen einer ruhigen, simultanen Kreativphase und mehreren lebhaften gemeinsamen Lösungsphasen. Jedes Kleeblatt bildet eine kurze, weitgehend eigenständige Episode mit Diskussion, Festlegung und Auflösung.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Beim Schreiben arbeiten alle parallel. Beim Lösen sind die Ratenden durchgehend beteiligt; nur der jeweilige Autor darf nicht sprechen, bleibt durch das Beobachten der eigenen Rätselauflösung aber emotional eingebunden. Längere Pausen entstehen vor allem, wenn jemand sehr lange nach Hinweisen sucht oder die Gruppe sich in Deutungen festbeißt.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich; Können zeigt sich weniger in Regelbeherrschung als in präziser Wortwahl, dem Einschätzen gemeinsamer Assoziationen und dem globalen Prüfen der Kartenanordnung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die zufällig entstandenen Begriffspaare werden still geprüft, und erste naheliegende oder problematische Verbindungen zeichnen sich ab.",
+    "midgame": "Die Gruppe löst nacheinander die Kleeblätter. Jede Runde entwickelt eine eigene kleine Spannungskurve aus Hypothesen, Widersprüchen und möglichen Aha-Momenten.",
+    "endgame": "Nach dem letzten Rätsel wird das gemeinsame Ergebnis sichtbar; der Abschluss wirkt eher wie die Summe mehrerer gelöster Episoden als wie ein großer finaler Höhepunkt.",
+    "tension_curve": "spiky",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Neue Begriffskombinationen erzeugen fortlaufend andere Assoziationsprobleme, obwohl die Grundstruktur unverändert bleibt. Besonders stark verändert sich das Erlebnis mit der Gruppe: gemeinsamer Wortschatz, Insiderwissen, kulturelle Bezüge und individuelle Denkweisen beeinflussen sowohl Hinweise als auch Lösungen."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von gemeinsamem Sprach- und Assoziationsraum",
+      "why_it_may_bother_some_players": "Stark unterschiedliche Wortschätze, kulturelle Bezüge oder Denkstile können Hinweise ungewollt unzugänglich machen und das Gefühl gemeinsamer Deduktion schwächen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Eine selbstsichere Person kann die Lösungsdiskussion lenken",
+      "why_it_may_bother_some_players": "Da die Gruppe eine gemeinsame Anordnung abgeben muss, können leisere Beteiligte mit guten Alternativen übergangen werden, wenn nicht bewusst Raum für mehrere Deutungen geschaffen wird.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Offene Suche nach dem perfekten Ein-Wort-Hinweis",
+      "why_it_may_bother_some_players": "Einige Begriffspaare laden zu langem Grübeln ein, weil ein Hinweis zugleich treffend, knapp und für die konkrete Gruppe verständlich sein soll.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Sprachliche und kulturelle Abhängigkeit",
+      "why_it_may_bother_some_players": "Mehrdeutigkeit, Wortfelder und Redewendungen funktionieren nicht immer gleich gut über Sprachkenntnisse oder Lokalisierungen hinweg.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Grundstruktur der Rätsel",
+      "why_it_may_bother_some_players": "Trotz wechselnder Begriffe wiederholt sich stets derselbe Ablauf aus Hinweisbildung, Rekonstruktion und Wertung; wer mechanische Entwicklung erwartet, kann dies als gleichförmig empfinden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne kreative Ein-Wort-Assoziationen bilden",
+      "kooperative Sprachrätsel mit offener Diskussion mögen",
+      "Freude daran haben, die Denkweise anderer Personen nachzuvollziehen",
+      "Aha-Momente und freundliche Fehlinterpretationen wichtiger finden als Wettbewerb",
+      "ein Spiel mit paralleler Kreativphase und geringer Wartezeit schätzen",
+      "gerne mehrere lokale Hinweise zu einer stimmigen Gesamtlösung verbinden"
+    ],
+    "less_suitable_for_players_who": [
+      "Wortspiele oder assoziatives Denken wenig ansprechend finden",
+      "eine ausgeprägte strategische Entwicklung über die gesamte Partie erwarten",
+      "ungern vor einer Gruppe eigene kreative Hinweise offenlegen",
+      "bei kooperativen Diskussionen leicht von dominanten Stimmen frustriert werden",
+      "möglichst sprachunabhängige oder kulturell neutrale Rätsel bevorzugen",
+      "eine starke thematische Handlung oder Rollenverkörperung suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "social",
+      "puzzle_like",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "funny",
+      "high_agency",
+      "creative",
+      "word_association",
+      "conversational"
+    ],
+    "similar_experience_tags": [
+      "cooperative_word_puzzle",
+      "collaborative_deduction",
+      "creative_association_game",
+      "conversational_party_game",
+      "shared_meaning_puzzle"
+    ],
+    "primary_experience_family": "Kooperatives Wortassoziations- und Rekonstruktionsspiel",
+    "secondary_experience_families": [
+      "Kreatives Kommunikationsspiel",
+      "Gemeinsames Deduktionspuzzle",
+      "Leichtes Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "So Klee-ver ist ein kooperatives Wortassoziationsspiel, in dem jede Person vier Ein-Wort-Hinweise schreibt. Jeder Hinweis muss zwei benachbarte Begriffe auf einem kleeblattförmigen Raster verbinden. Danach rekonstruiert die Gruppe aus den Hinweisen die ursprüngliche Anordnung, während eine zusätzliche Begriffskarte als Ablenkung dient und der Autor schweigt. Der Kernreiz liegt in prägnanten Doppelassoziationen, im globalen Abgleichen aller Kanten und im Nachvollziehen fremder Denkwege. Die Lösungsphasen sind stark kommunikativ, freundlich und häufig humorvoll; die Hinweisphase läuft parallel und konzentriert. Zufällige Begriffe beeinflussen die Schwierigkeit, doch Kreativität und gemeinsame Deduktion bestimmen den Erfolg stärker als Glück. Besonders passend ist es für Gruppen, die Wortspiele, offene Diskussionen, Aha-Momente und kooperative Rätsel mögen.",
+    "preference_match_signals": [
+      "mag kooperative Wortspiele",
+      "mag kreative Assoziationen",
+      "mag gemeinsame Deduktion",
+      "mag offene Gruppendiskussionen",
+      "mag Aha-Momente",
+      "mag geringe Downtime",
+      "mag freundlichen, gruppenabhängigen Humor"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine sprachabhängigen Spiele",
+      "möchte langfristige strategische Planung",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte starke thematische Immersion",
+      "mag keine offenen kooperativen Diskussionen",
+      "möchte mechanische Entwicklung statt wiederkehrender Rätselstruktur"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "word_association",
+      "creative_clues",
+      "collaborative_deduction",
+      "high_communication",
+      "group_dependent",
+      "low_downtime",
+      "simultaneous_clue_writing",
+      "shared_puzzle",
+      "social_reading",
+      "light_humor"
+    ],
+    "embedding_text": "So Klee-ver ist ein kooperatives Wortassoziations- und Rekonstruktionsspiel. Jede Person erhält ein kleeblattförmiges Raster mit vier Begriffskarten und schreibt an jede Außenkante genau einen Hinweis, der die beiden dort angrenzenden Begriffe zugleich verbinden soll. Anschließend werden die Karten entfernt, um eine zusätzliche Begriffskarte ergänzt und von der Gruppe ausgewählt, ausgerichtet und in die ursprüngliche Position gebracht. Weil jede Karte zwei Hinweise berührt, müssen lokale Assoziationen zu einer global stimmigen Lösung verzahnt werden. Der Autor bleibt während der Auflösung stumm, während die übrigen Personen Bedeutungen diskutieren, Hypothesen prüfen und versuchen, dessen Denkweise nachzuvollziehen. Das Erlebnis ist kommunikativ, freundlich, konzentriert und oft humorvoll; schiefe Deutungen und überraschende gedankliche Brücken erzeugen Lachen und Aha-Momente. Langfristige Planung ist kaum relevant, kreative Wortwahl und taktische Neubewertung dagegen schon. Zufällig gezogene Begriffe und die Ablenkungskarte verändern Schwierigkeit und Verlauf, doch der Einfluss des Glücks bleibt gegenüber Hinweisqualität und gemeinsamer Deduktion begrenzt. Die Hinweisphase läuft parallel, die Lösungsphase bindet fast alle aktiv ein. Reibung entsteht durch unterschiedliche Sprachkenntnisse, kulturelle Bezüge, langes Grübeln nach dem perfekten Hinweis oder dominante Stimmen in der Gruppendiskussion. Das Spiel passt besonders zu Menschen, die kooperative Sprachrätsel, soziale Interpretation und kompakte gemeinsame Erfolgsmomente mögen; weniger zu Gruppen, die strategische Entwicklung, starke thematische Immersion oder sprachunabhängige Aufgaben suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humorintensität und Gruppendynamik variieren deutlich mit den beteiligten Personen und ihrem gemeinsamen sprachlich-kulturellen Hintergrund.",
+      "Die wahrgenommene Schwierigkeit kann je nach zufälliger Begriffskombination und Sprachfassung merklich schwanken."
+    ]
+  }
+}

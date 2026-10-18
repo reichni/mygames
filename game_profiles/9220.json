@@ -1,0 +1,367 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Saboteur",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Als Goldsucher legt man gemeinsam ein Wegenetz zu verdeckten Zielkarten, während heimliche Saboteure den Tunnelbau stören. Karten erweitern oder zerstören Wege, blockieren Werkzeuge und reparieren Mitspieler, sodass jede Aktion zugleich praktisch und verdächtig wirken kann. Das Spiel fühlt sich wie eine leichte Mischung aus kooperativem Kartenlegen, verdeckten Rollen und gegenseitigen Anschuldigungen an.",
+    "core_hook": "Ein scheinbar gemeinsames Wegenetz wird von unbekannten Verrätern manipuliert, sodass selbst ein unpassendes Tunnelstück als Indiz oder Ausrede dient.",
+    "player_mindset": "Hilft diese Karte dem Goldsucherteam wirklich, wer arbeitet gegen uns, und wie offen kann ich meine eigene Rolle zeigen, ohne zum Ziel von Blockadekarten zu werden?",
+    "one_paragraph_summary": "Saboteur verbindet einfaches Wegelegen mit verdeckten Teamrollen. Goldsucher versuchen, einen durchgängigen Tunnel zum Gold zu bauen, während Saboteure Umwege, Sackgassen und beschädigte Werkzeuge einsetzen, ohne sich zu früh eindeutig zu entlarven. Der spielerische Reiz liegt weniger in tiefer Deduktion als in mehrdeutigen Aktionen, Anschuldigungen und opportunistischem Stören. Kartenglück und die Gesprächsbereitschaft der Gruppe prägen den Verlauf deutlich; einzelne Runden können spannend kippen, aber auch durch ungünstige Hände oder früh enttarnte Rollen recht eindeutig werden."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt reihum Wegekarten in ein gemeinsames Tunnelnetz, nutzt Aktionskarten zum Blockieren, Reparieren, Erkunden oder Zerstören und versucht aus den Aktionen der anderen deren geheime Teamzugehörigkeit abzuleiten. Goldsucher müssen trotz begrenzter Kommunikation und möglicher Sabotage einen erreichbaren Zielpunkt finden; Saboteure wollen den Fortschritt verzögern oder verhindern, ohne sofort als Gegner festzustehen.",
+    "central_appeal": [
+      {
+        "type": "social_dynamics",
+        "label": "Verdacht am gemeinsamen Tunnel",
+        "explanation": "Jede unpraktische Verbindung kann ehrliches Kartenpech, einen taktischen Umweg oder absichtliche Sabotage bedeuten und liefert Gesprächsstoff."
+      },
+      {
+        "type": "bluffing",
+        "label": "Sabotage mit plausibler Ausrede",
+        "explanation": "Saboteure versuchen, schädliche Karten als notwendige oder alternativlose Züge erscheinen zu lassen und ihre Rolle erst spät offenzulegen."
+      },
+      {
+        "type": "cooperation",
+        "label": "Unsichere Zusammenarbeit",
+        "explanation": "Die Goldsucher arbeiten am selben Wegenetz, können aber nicht sicher sein, wessen Hilfe verlässlich ist und wen sie reparieren sollten."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit der Kartenhand",
+        "explanation": "Die eigene Hand gibt oft keine ideale Verbindung her; man muss Umwege, Blockaden und wechselnde Verdachtslagen kurzfristig verarbeiten."
+      }
+    ],
+    "distinctive_traits": [
+      "Das gemeinsame Wegenetz macht Loyalität räumlich sichtbar, bleibt wegen unpassender Kartenhände aber bewusst mehrdeutig.",
+      "Werkzeugschäden nehmen Spielern nicht den ganzen Zug, schränken aber das zentrale Wegelegen ein und erzeugen soziale Entscheidungen darüber, wer Hilfe verdient.",
+      "Die verdeckten Ziele erlauben Erkundung, Fehlinformation und riskante Richtungsentscheidungen, ohne ein komplexes Deduktionssystem zu benötigen.",
+      "Die Teamzugehörigkeit bleibt innerhalb einer Runde geheim, während die individuelle Goldverteilung auch unter vermeintlichen Verbündeten einen eigennützigen Unterton erzeugt.",
+      "Das Spiel lebt stärker von Anschuldigungen und Rechtfertigungen als von logisch zwingender Deduktion."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 6,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 6,
+    "thematic_integration": 5,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Karte verändert ein gemeinsames Problem oder den Handlungsspielraum einer konkreten Person. Wege können umgeleitet, Werkzeuge beschädigt, Spieler repariert und Tunnelabschnitte zerstört werden; zugleich beeinflusst jede Aktion den Verdacht am Tisch.",
+    "tension": "Spannung entsteht aus der unbekannten Rollenverteilung, dem schrumpfenden Kartenstapel und der Frage, ob der Tunnel rechtzeitig das richtige Ziel erreicht. Sie schwankt jedoch: Früh enttarnte Saboteure oder ein klar dominierendes Team können eine Runde berechenbarer machen.",
+    "confrontation": "Blockadekarten und Anschuldigungen richten sich unmittelbar gegen Personen. Die Konfrontation bleibt spielerisch und kurzlebig, kann sich aber durch wiederholtes Blockieren oder vorschnelle Verdächtigungen persönlich anfühlen.",
+    "planning_vs_reacting": "Eine grobe Tunnelrichtung lässt sich planen, doch Kartenhand, Sabotage und verdeckte Ziele erzwingen häufige Anpassungen. Langfristige Pläne sind weniger wichtig als das richtige Timing für Reparatur, Blockade, Einsturz oder Erkundung.",
+    "uncertainty_and_luck": "Geheime Rollen, verdeckte Ziele und unbekannte Hände erzeugen soziale Unsicherheit; Kartenziehen bestimmt zusätzlich stark, ob passende Wege, Reparaturen oder Angriffe verfügbar sind. Geschick zeigt sich vor allem darin, begrenzte Optionen glaubwürdig und zum richtigen Zeitpunkt einzusetzen.",
+    "communication": "Diskussionen darüber, wer verdächtig ist, wer repariert werden sollte und welcher Weg sinnvoll erscheint, gehören zum Kern. Die Regeln erzwingen keine ausgefeilte Verhandlung, doch eine schweigsame Gruppe verliert einen großen Teil der Dynamik.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und fremde Aktionen sind wegen ihrer Auswirkungen auf Tunnel und Verdachtslage relevant. Man kann die eigene Hand vorprüfen, muss den konkreten Zug aber oft an die unmittelbar veränderte Lage anpassen.",
+    "humor": "Komik entsteht vor allem aus fadenscheinigen Rechtfertigungen, falschen Anschuldigungen, plötzlichen Blockaden und Schadenfreude. Wie lustig dies wirkt, hängt stark davon ab, ob die Gruppe solche Momente spielerisch kommentiert.",
+    "emotional_intensity": "Enttarnung, gezielte Blockaden und ein knapp erreichter oder verfehlter Goldfund erzeugen deutliche Reaktionen. Die kurzen, glücksabhängigen Runden begrenzen meist die langfristige Schwere von Frust.",
+    "theme": "Tunnelbau, kaputte Werkzeuge, Einstürze und Goldsuche passen nachvollziehbar zu den Kartenfunktionen. Die Rollen erzeugen passende Situationen, bleiben aber mechanisch abstrakt; ein starkes Gefühl, tatsächlich eine Figur in einer Bergwerksgeschichte zu verkörpern, entsteht nur begrenzt.",
+    "player_agency": "Spieler treffen relevante Ziel-, Timing- und Vertrauensentscheidungen, sind aber stark von ihrer Kartenhand und den Aktionen anderer abhängig. Besonders eine beschädigte Ausrüstung ohne passende Reparatur kann den eigenen Einfluss zeitweise deutlich reduzieren.",
+    "mistakes_and_recovery": "Eine falsche Reparatur, ein voreiliger Angriff oder ein schlecht platzierter Weg kann dem gegnerischen Team helfen und Vertrauen kosten. Da Wege zerstört, Spieler repariert und Verdachtslagen revidiert werden können, sind viele Fehler korrigierbar, solange noch genügend Karten bleiben."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "cooperation",
+      "betrayal",
+      "take_that",
+      "information_exchange",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler bauen an derselben Auslage und greifen mit Aktionskarten direkt in die Möglichkeiten anderer ein. Kooperation ist notwendig, aber wegen geheimer Rollen nie vollständig vertrauenswürdig. Interaktion entsteht sowohl mechanisch durch Blockieren, Reparieren und Zerstören als auch sozial durch Verdacht, Rechtfertigung und gelegentliche Fehlinformation.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "psychological_reading",
+      "timing",
+      "hand_management",
+      "information_management",
+      "threat_assessment",
+      "spatial_reasoning",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind einzeln meist leicht verständlich: einen Weg erweitern, eine Person blockieren oder reparieren, Informationen über ein Ziel gewinnen, einen Abschnitt zerstören oder eine Karte abwerfen. Interessant werden sie durch unvollständige Information und soziale Folgen: Ein effizienter Zug kann die eigene Rolle verraten, während ein schwacher Zug verdächtig wirkt.",
+    "interesting_dilemmas": "Soll man einen verdächtigen Spieler sofort blockieren und riskieren, einen Goldsucher auszuschalten, oder ihm noch einen Zug zugestehen? Nutzt man eine seltene Reparatur für einen möglichen Verbündeten, erkundet man ein Ziel oder hält man eine starke Sabotagekarte zurück, bis ihre Wirkung entscheidend ist? Auch die Wahl zwischen direktem Fortschritt und einem längeren, flexibleren Tunnel ist häufig relevant.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehler können Karten und Tempo kosten, einen Saboteur schützen oder die eigene Rolle offenlegen. Sie entscheiden nicht immer sofort die Runde, werden aber gegen Ende schwerer zu korrigieren, weil Handkarten und verbleibende Züge knapper werden.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "unknown_objectives",
+      "asymmetric_information",
+      "variable_setup"
+    ],
+    "description": "Unbekannt sind die Rollen, die Hände der Mitspieler und zunächst auch die Identität der Zielkarten. Selbst beobachtbare Fehlzüge sind nicht eindeutig interpretierbar, weil unpassende Karten ehrliche Spieler zu verdächtigen Aktionen zwingen können. Der Kartenstapel bestimmt, welche Werkzeuge zur Lösung oder Verschärfung einer Lage überhaupt verfügbar sind.",
+    "luck_function": [
+      "tactical_variability",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Goldsuchende Zwerge graben ein Tunnelsystem, während heimliche Saboteure Werkzeuge beschädigen, Wege fehlleiten und Einstürze verursachen.",
+    "integration_level": "supported",
+    "description": "Die zentralen Kartenaktionen lassen sich thematisch unmittelbar lesen: Wege werden gebaut, Werkzeuge gehen kaputt, Tunnel stürzen ein und Ziele werden erkundet. Das Thema unterstützt damit das Verständnis und die Tischgeschichte, doch die abstrakte Kartenauslage und die knappe Rollenstruktur erzeugen nur begrenzte Immersion.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "suspicious",
+      "playful",
+      "competitive",
+      "conversational",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, ob neue Wege plausibel sind, kommentiert Blockaden, aktualisiert Verdachtslisten und versucht, aus Reparaturen oder verweigerter Hilfe Teamzugehörigkeiten abzuleiten. Häufig wird diskutiert, wer als Nächstes blockiert oder unterstützt werden sollte.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "surprise",
+      "rivalry"
+    ],
+    "secondary": [
+      "laughter",
+      "frustration",
+      "schadenfreude",
+      "relief",
+      "triumph",
+      "regret"
+    ],
+    "description": "Typisch ist ein Wechsel aus Misstrauen, spielerischer Empörung und Erleichterung, wenn eine Rolle richtig gelesen oder das Gold knapp erreicht wird. Falsche Anschuldigungen und unpassende Karten können frustrieren, erzeugen in lockeren Gruppen aber ebenso oft Gelächter und Schadenfreude."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Das System liefert Vorlagen für Komik, etwa einen offensichtlich schädlichen Tunnel mit dünner Ausrede oder die Reparatur eines später enttarnten Saboteurs. Der eigentliche Humor entsteht überwiegend durch Kommentare, Übertreibungen und Fehlinterpretationen der Gruppe.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "destruction",
+      "positional_pressure",
+      "take_that",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt zeigt sich durch beschädigte Werkzeuge, zerstörte Wege und absichtlich schlechte Tunnelverbindungen. Da Angriffe auf vermuteten Rollen beruhen, verbinden sich mechanische Behinderung und soziale Anschuldigung. Die Teamstruktur verhindert klassischen freien Gebietskampf, erlaubt aber gezieltes Ausschalten einflussreicher Personen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "high"
+  },
+  "flow": {
+    "description": "Die Grundzüge laufen zügig: Karte spielen oder abwerfen, nachziehen und die veränderte Lage bewerten. Der Rhythmus wird vor allem durch Diskussionen und Anschuldigungen unterbrochen, die jedoch Teil des beabsichtigten Erlebnisses sind. Gegen Rundenende steigt die Bedeutung jedes Zuges, ohne dass der Entscheidungsraum stark anwächst.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist meist gering, weil einzelne Aktionen kurz sind. Fremde Züge bleiben relevant, da sie das gemeinsame Wegenetz und die Einschätzung der Rollen verändern; längere Pausen entstehen eher durch ausufernde Tischdiskussionen als durch komplexe Berechnungen.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Regeln sind schnell erfassbar; Erfahrung verbessert vor allem Timing, Rollenverschleierung und die Einschätzung, wann ein ungewöhnlicher Weg tatsächlich verdächtig ist. Die begrenzte Hand und der hohe Zufallsanteil setzen der strategischen Meisterschaft jedoch klare Grenzen.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Rollen vorsichtig gelesen und erste Tunnelrichtungen festgelegt. Saboteure können sich zunächst kooperativ geben, während frühe unpassende Karten schnell unbegründeten Verdacht erzeugen.",
+    "midgame": "Das Wegenetz verzweigt sich, erste Blockaden und Reparaturen schaffen Lager, und Informationen über Ziele werden wertvoller. Rollen werden zunehmend vermutet, bleiben aber oft noch plausibel abstreitbar.",
+    "endgame": "Mit schwindendem Stapel werden direkte Blockaden, Einstürze und der letzte Weg zum Ziel entscheidend. Enttarnte Saboteure spielen häufig offen gegen den Tunnel, während Goldsucher ihre knappen Reparaturen und passenden Verbindungen koordinieren müssen.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die Kartenfunktionen und grundlegenden Ziele bleiben überschaubar, doch Rollenverteilung, Kartenreihenfolge, Zielpositionen und soziale Dynamik erzeugen wechselnde Verläufe. Die größte Varianz kommt von den Mitspielern: Bluffstil, Gesprächsfreude und Bereitschaft zu riskanten Anschuldigungen verändern das Erlebnis stärker als neue strategische Systeme."
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Starker Einfluss der Kartenhand",
+      "why_it_may_bother_some_players": "Unpassende Wegekarten oder fehlende Reparaturen können sinnvolle Beiträge verhindern und ehrliche Spieler ohne eigenes Verschulden verdächtig erscheinen lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezielte Werkzeugblockaden",
+      "why_it_may_bother_some_players": "Wiederholte Angriffe können das zentrale Wegelegen einer Person zeitweise verhindern und sich trotz kurzer Runden persönlich anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von lebhafter Tischkommunikation",
+      "why_it_may_bother_some_players": "In stillen Gruppen reduziert sich das Spiel stärker auf glücksabhängiges Kartenlegen, während sehr laute Gruppen vorschnelle Verdächtigungen dominieren lassen können.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrdeutige statt logisch zwingender Deduktion",
+      "why_it_may_bother_some_players": "Rollen lassen sich häufig nur aus schwachen Indizien und Kartenwahrscheinlichkeiten ableiten; wer harte Deduktionsketten erwartet, kann die Anschuldigungen als beliebig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Schwankende Rundendynamik durch Rollen und Kartenverteilung",
+      "why_it_may_bother_some_players": "Manche Runden bleiben bis zum Ende offen, andere kippen früh, wenn ein Team besonders passende Karten erhält oder Saboteure schnell eindeutig erkannt werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Einfluss überzeugender oder lauter Mitspieler",
+      "why_it_may_bother_some_players": "Wer die Diskussion beherrscht, kann Blockaden und Reparaturen stark lenken, obwohl die vorgebrachten Verdachtsmomente nicht zwingend belastbar sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "leichte verdeckte Rollen mit direkter Auswirkung auf ein gemeinsames Spielfeld mögen",
+      "gerne aus mehrdeutigen Aktionen Verdacht ableiten und darüber diskutieren",
+      "spielerische Anschuldigungen, Bluff und Schadenfreude nicht persönlich nehmen",
+      "taktische Improvisation mit einer begrenzten Kartenhand mögen",
+      "kurze Spannungsbögen mit möglichen späten Wendungen schätzen",
+      "soziale Interaktion wichtiger finden als langfristige strategische Kontrolle"
+    ],
+    "less_suitable_for_players_who": [
+      "eine Rolle durch logisch eindeutige Hinweise statt durch weiche Indizien bestimmen möchten",
+      "starken Einfluss der Kartenhand als unfair empfinden",
+      "gezielte Blockaden des eigenen Handlungsspielraums frustrierend finden",
+      "möglichst ungestört einen langfristigen Plan verfolgen möchten",
+      "ungern bluffen, beschuldigen oder sich gegen Verdacht rechtfertigen",
+      "ein weitgehend gruppenunabhängiges Spielerlebnis bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "bluff_heavy",
+      "tactical",
+      "reactive",
+      "group_dependent",
+      "take_that",
+      "story_generating",
+      "low_downtime",
+      "swingy",
+      "playful"
+    ],
+    "similar_experience_tags": [
+      "light_hidden_role_game",
+      "social_bluffing",
+      "shared_board_sabotage",
+      "team_based_take_that",
+      "tactical_path_building"
+    ],
+    "primary_experience_family": "Soziales Spiel mit verdeckten Teamrollen und Sabotage",
+    "secondary_experience_families": [
+      "Taktisches Wegelegespiel",
+      "Leichtes Bluff- und Verdachtsspiel",
+      "Teamorientiertes Take-that-Spiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Saboteur ist ein leichtes Spiel mit verdeckten Teamrollen, in dem alle an einem gemeinsamen Tunnelsystem zu verdeckten Zielen bauen. Goldsucher wollen das Gold erreichen, während Saboteure Wege fehlleiten, Werkzeuge beschädigen und Fortschritt zerstören, ohne sich zu früh zu verraten. Der Kernreiz liegt in mehrdeutigen Aktionen: Ein schlechter Weg kann Sabotage oder schlicht eine unpassende Hand sein. Dadurch entstehen Anschuldigungen, Bluff, Reparaturentscheidungen und direkte Blockaden. Das Spiel ist stark interaktiv, taktisch und gruppenabhängig, aber nur begrenzt langfristig planbar. Kartenglück beeinflusst Handlungsmöglichkeiten und Rundenausgang deutlich. Es passt besonders zu Gruppen, die lockere soziale Deduktion, spielerisches Take-that und kurze, schwankende Spannungsbögen mögen, weniger zu Spielern, die harte Logik, hohe Kontrolle oder konfliktarmes Optimieren suchen.",
+    "preference_match_signals": [
+      "mag verdeckte Teamrollen",
+      "mag direkte Spielerinteraktion",
+      "mag soziale Verdächtigungen und Bluff",
+      "mag taktische Anpassung",
+      "mag gemeinsames Kartenlegen mit Verrätern",
+      "mag spielerisches Take-that",
+      "mag kurze dramatische Wendungen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Einfluss der Kartenhand",
+      "mag keine gezielten Blockaden",
+      "möchte hohe langfristige Planbarkeit",
+      "mag keine gruppenabhängigen Spiele",
+      "bevorzugt logisch zwingende Deduktion",
+      "möchte wenig soziale Konfrontation"
+    ],
+    "comparison_keywords": [
+      "hidden_roles",
+      "team_sabotage",
+      "path_building",
+      "social_bluffing",
+      "high_interaction",
+      "take_that",
+      "shared_board",
+      "tactical",
+      "reactive",
+      "card_luck",
+      "group_dependent",
+      "low_downtime"
+    ],
+    "embedding_text": "Saboteur verbindet gemeinsames Wegelegen mit verdeckten Teamrollen. Die Spieler erweitern ein Tunnelsystem zu unbekannten Zielkarten, beschädigen oder reparieren Werkzeuge, erkunden Ziele und lassen Tunnelabschnitte einstürzen. Goldsucher benötigen Kooperation, wissen aber nicht sicher, wer zu ihnen gehört; Saboteure wollen den Fortschritt glaubwürdig behindern und ihre Rolle möglichst spät offenbaren. Zentrale Entscheidungen betreffen das Timing von Blockaden und Reparaturen, die Wahl einer Tunnelrichtung, den Umgang mit knappen passenden Karten und die Frage, ob ein verdächtiger Zug Absicht oder Kartenpech war. Die Interaktion ist hoch und direkt, mit Take-that, gemeinsamer Brettentwicklung, Bluff, Anschuldigungen und sozialer Einschätzung. Langfristige Planung bleibt begrenzt, weil Kartenhand, fremde Aktionen und verdeckte Ziele häufige taktische Anpassung verlangen. Zufall beeinflusst deutlich, welche Wege und Gegenmaßnahmen verfügbar sind; dadurch können Runden spannend kippen, aber auch früh einseitig werden. Das Spielgefühl ist locker, misstrauisch, konfrontativ und oft humorvoll, sofern die Gruppe fadenscheinige Ausreden und falsche Verdächtigungen ausspielt. Das Bergwerksthema unterstützt die Kartenfunktionen, erzeugt aber nur moderate Immersion. Reibung entsteht durch wiederholte Blockaden, weiche statt zwingender Deduktion, schwankende Teamchancen und den Einfluss dominanter Stimmen. Passend ist das Spiel für Gruppen, die soziale Dynamik, leichte Regeln, taktische Improvisation und spielerische Sabotage höher gewichten als Kontrolle, strategische Tiefe oder konfliktarmes Optimieren."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Intensität von Kommunikation, Humor und sozialer Deduktion schwankt stark mit der Spielgruppe.",
+      "Rollenverteilung und Goldvergabe unterscheiden sich in ihrer konkreten Auswirkung je nach Gruppenkonstellation und verwendeter Auflage, ohne den beschriebenen Kernablauf wesentlich zu verändern."
+    ]
+  }
+}

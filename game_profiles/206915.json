@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Tempel des Schreckens",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem Social-Deduction-Spiel gehören alle heimlich entweder zu den Abenteurern oder zu den Tempelwächtern. Reihum entscheidet die Gruppe anhand von Behauptungen und Verdächtigungen, bei wem eine verdeckte Kammer geöffnet wird: Die Abenteurer suchen alle Schätze, während die Wächter sie in Fallen laufen lassen wollen. Das Erlebnis ist kurz, gesprächig und von Bluff, Misstrauen und plötzlichen Enthüllungen geprägt.",
+    "core_hook": "Jeder kennt nur die eigenen verdeckten Kammern, sodass selbst ehrliche Aussagen unvollständig sein können und Lügen schwer von Irrtümern zu unterscheiden sind.",
+    "player_mindset": "Wer wirkt glaubwürdig, welche Behauptungen passen zu den bisherigen Enthüllungen, und wie kann ich die nächste Öffnung zugunsten meines geheimen Teams beeinflussen?"
+  ,
+    "one_paragraph_summary": "Tempel des Schreckens verdichtet Social Deduction auf eine Folge gemeinsamer Entscheidungen darüber, wessen verdeckte Kammer als Nächstes geöffnet wird. Informationen stammen vor allem aus den Aussagen der Spieler, sind aber grundsätzlich unvollständig, weil jeder nur die eigenen Kammern kennt. Dadurch können Abenteurer glaubhaft irren und Tempelwächter mit wahren Aussagen Vertrauen aufbauen. Der Reiz liegt weniger in formaler Deduktion als im Lesen von Personen, im geschickten Dosieren von Wahrheit und Lüge sowie in der wachsenden Spannung, wenn Schätze und Fallen aufgedeckt werden."
+  },
+  "core_experience": {
+    "what_you_do": "Man betrachtet heimlich die eigenen verdeckten Kammern, beschreibt oder verschleiert deren Inhalt und diskutiert, bei welcher Person die nächste Kammer geöffnet werden soll. Dabei versucht man, aus Aussagen, Abstimmungsverhalten und bereits aufgedeckten Plättchen die Teamzugehörigkeiten abzuleiten. Abenteurer koordinieren die Schatzsuche, während Tempelwächter Vertrauen gewinnen, falsche Spuren legen und Öffnungen in Richtung der tödlichen Fallen lenken.",
+    "central_appeal": [
+      {
+        "type": "bluffing",
+        "label": "Wahrheit und Lüge dosieren",
+        "explanation": "Tempelwächter müssen nicht ständig lügen; wahre Angaben können Vertrauen schaffen und spätere Manipulationen glaubwürdiger machen."
+      },
+      {
+        "type": "deduction",
+        "label": "Aussagen und Verhalten deuten",
+        "explanation": "Die Gruppe vergleicht Behauptungen mit Enthüllungen und beobachtet, wer welche Öffnung unterstützt oder verhindert."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Entscheidungen unter Misstrauen",
+        "explanation": "Fast jede Öffnung wird durch Überzeugung, Verdacht und wechselnde Glaubwürdigkeit vorbereitet."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Menschen statt nur Daten lesen",
+        "explanation": "Tonfall, Zögern und argumentative Widersprüche sind oft ebenso wichtig wie die begrenzten sachlichen Informationen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kenntnis der eigenen Kammern ist unvollständig genug, dass ehrliche Spieler falsche Erwartungen wecken können.",
+      "Eine geöffnete Kammer liefert zugleich Fortschritt und soziale Information darüber, wie glaubwürdig frühere Aussagen waren.",
+      "Tempelwächter können lange kooperativ erscheinen und erst bei einer entscheidenden Öffnung ihre Absicht erkennen lassen.",
+      "Die Deduktion bleibt bewusst weich: Wahrscheinlichkeiten und Menschenkenntnis zählen stärker als ein eindeutig lösbares Logikrätsel."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 6,
+    "communication": 9,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 6,
+    "player_agency": 6,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Das Spiel besteht fast vollständig daraus, andere zu überzeugen, ihre Aussagen zu prüfen und gemeinsam festzulegen, wo geöffnet wird. Selbst eine passive Äusserung verändert Vertrauen und Verdacht.",
+    "tension": "Jede Enthüllung kann einen Schatz bringen, eine harmlose leere Kammer verschwenden oder den Abenteurern durch eine Falle unmittelbar schaden. Mit jeder Runde steigt zudem der Druck auf bislang glaubwürdige Aussagen.",
+    "confrontation": "Die Gegnerschaft ist deutlich, wird aber überwiegend verbal und verdeckt ausgetragen. Offene Anschuldigungen kommen häufig vor, direkte mechanische Angriffe dagegen kaum.",
+    "planning_vs_reacting": "Langfristige Blufflinien sind möglich, doch neue Enthüllungen und wechselnde Verdächtigungen erzwingen vor allem kurzfristige Anpassung. Ein Tempelwächter kann Vertrauen vorbereiten, aber selten einen festen Ablauf durchsetzen.",
+    "uncertainty_and_luck": "Geheime Rollen, verdeckte Kammern und die begrenzte Kenntnis des eigenen Vorrats erzeugen hohe Unsicherheit. Die zufällige Verteilung kann einzelne Entscheidungen stark begünstigen oder entwerten, wird aber durch Diskussion und Auswahl teilweise steuerbar.",
+    "communication": "Behaupten, nachfragen, beschuldigen und verteidigen sind der eigentliche Motor. Eine Gruppe, die kaum argumentiert oder blufft, lässt einen grossen Teil des Spiels ungenutzt.",
+    "downtime_and_parallel_play": "Formale Züge sind kurz, und während der Entscheidungen bleiben alle durch Diskussion und Beobachtung beteiligt. Nur sehr dominante oder ausufernde Debatten können einzelne Personen zeitweise an den Rand drängen.",
+    "humor": "Komik entsteht vor allem aus dreisten Lügen, überzogenen Verdächtigungen, Fehlinterpretationen und dem Moment, in dem eine vermeintlich sichere Kammer das Gegenteil enthält.",
+    "emotional_intensity": "Misstrauen, Hoffnung und Schadenfreude können schnell wechseln. Besonders eine späte Falle oder die Entlarvung eines lange glaubwürdigen Wächters erzeugt starke Reaktionen.",
+    "theme": "Die Schatzsuche und die tödlichen Fallen geben den Enthüllungen eine verständliche Dramaturgie. Das eigentliche Spiel bleibt jedoch ein abstraktes Vertrauens- und Bluffsystem, dessen Thema unterstützend statt vollständig simulierend wirkt.",
+    "player_agency": "Spieler beeinflussen durch Aussagen und Auswahlentscheidungen deutlich, welche Kammern geöffnet werden. Gleichzeitig begrenzen Rollenverteilung, verdeckte Inhalte und die Bereitschaft der Gruppe, einem zuzuhören, die Kontrolle.",
+    "mistakes_and_recovery": "Unbedachte Behauptungen können die eigene Glaubwürdigkeit dauerhaft beschädigen, und eine falsche Öffnung kann unmittelbar entscheidend sein. Neue Informationen erlauben aber gelegentlich eine Neubewertung, sodass nicht jeder frühe Irrtum endgültig ist."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "voting",
+      "information_exchange",
+      "shared_incentives",
+      "cooperation",
+      "betrayal"
+    ],
+    "description": "Die Spieler handeln nicht nebeneinander, sondern verhandeln fortlaufend über die nächste Öffnung. Teammitglieder teilen Ziele, kennen einander jedoch nicht sicher; dadurch werden Kooperation und Informationsaustausch ständig von möglicher Täuschung unterlaufen. Enthüllte Kammern verändern sofort, wem die Gruppe glaubt.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "psychological_reading",
+      "information_management",
+      "tactical_adaptation",
+      "risk_management",
+      "persuasion",
+      "threat_assessment"
+    ],
+    "description": "Die zentralen Entscheidungen betreffen Glaubwürdigkeit: Welche Information gibt man preis, wem vertraut man und bei wem ist das Risiko einer Falle vertretbar? Mechanisch sind die Optionen überschaubar, doch ihre Bewertung hängt von widersprüchlichen Aussagen und sozialen Signalen ab.",
+    "interesting_dilemmas": "Wer seine sicheren Kammern zu offensiv anpreist, kann verdächtig wirken; wer zurückhaltend bleibt, verliert Einfluss. Abenteurer müssen entscheiden, ob sie einer plausiblen Aussage folgen oder einen Verdächtigen testen, während Wächter abwägen, wann eine Lüge mehr nützt als eine vertrauensbildende Wahrheit.",
+    "mistake_impact": "high",
+    "mistake_description": "Eine schlecht begründete Behauptung kann Vertrauen für den Rest der Partie zerstören. Noch gravierender ist eine falsche Öffnungsentscheidung, weil eine Falle den Abenteurern unmittelbar einen grossen Rückschlag zufügt und je nach Situation das Ende herbeiführen kann.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "asymmetric_information",
+      "opponent_actions",
+      "unknown_objectives",
+      "variable_setup"
+    ],
+    "description": "Niemand besitzt ein vollständiges Bild: Rollen sind geheim, Kammern verdeckt und selbst die Information über den eigenen Vorrat begrenzt. Aussagen können wahr, gelogen oder ehrlich fehlinterpretiert sein. Dadurch bleibt die Zuordnung von Absicht und Ergebnis bis spät unsicher.",
+    "luck_function": [
+      "uncertainty_creation",
+      "forced_adaptation",
+      "dramatic_swings",
+      "replay_variability",
+      "narrative_generation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Abenteurer durchsuchen einen verfluchten Tempel nach Schätzen, während verborgene Tempelwächter sie zu tödlichen Fallen führen wollen.",
+    "integration_level": "supported",
+    "description": "Verdeckte Kammern, Schatzfunde und Fallen machen die Ziele unmittelbar verständlich und verleihen jeder Enthüllung Bedeutung. Bluff und geheime Loyalitäten passen zur Idee infiltrierter Wächter, bilden aber eher eine zugängliche Abenteuergeschichte als eine detaillierte Tempelerkundung ab.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "suspicious",
+      "tense",
+      "conversational",
+      "playful",
+      "dramatic",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Man hört Behauptungen zu, prüft sie gegen frühere Aussagen und Enthüllungen, beobachtet Reaktionen und versucht, die laufende Diskussion zu beeinflussen. Da die nächste Entscheidung alle betrifft, gibt es kaum echte mentale Auszeiten.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "information_sharing",
+      "social_reading",
+      "strategic_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "uncertainty",
+      "anticipation",
+      "surprise"
+    ],
+    "secondary": [
+      "laughter",
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "betrayal",
+      "relief",
+      "cleverness"
+    ],
+    "description": "Die Partie lebt vom Wechsel zwischen vorsichtigem Vertrauen und plötzlichem Verdacht. Eine bestätigte Aussage bringt Erleichterung, eine Falle kann Empörung oder Schadenfreude auslösen, und eine gelungene Täuschung vermittelt dem Wächter ein starkes Gefühl sozialer Cleverness."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "social_misreads",
+      "unexpected_outcomes",
+      "schadenfreude"
+    ],
+    "description": "Das Regelwerk erzwingt keine Komik, schafft aber häufig Situationen, in denen selbstbewusste Prognosen spektakulär scheitern oder ein offensichtlicher Lügner dennoch überzeugt. Wie lustig das wirkt, hängt stark vom Ton der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "betrayal",
+      "voting",
+      "negotiation_pressure"
+    ],
+    "description": "Der Konflikt wird über Information und Vertrauen ausgetragen. Tempelwächter sabotieren die gemeinsame Suche verdeckt, während Abenteurer Personen öffentlich verdächtigen und deren Vorschläge zurückweisen. Persönlich wirkende Anschuldigungen sind Teil des Systems, obwohl es kaum direkte Zerstörung oder Besitzentzug gibt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Kurze Enthüllungen wechseln mit lebhaften Diskussionsphasen. Der Ablauf ist mechanisch flüssig, kann aber ins Stocken geraten, wenn dieselben Verdachtsmomente wiederholt oder einzelne Aussagen überanalysiert werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Auch ohne formale Entscheidung bleibt man durch Zuhören, Beobachten und Überzeugen aktiv. Wahrgenommene Wartezeit entsteht eher durch monopolisierten Gesprächsraum als durch die Zugstruktur.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich; die eigentliche Meisterschaft liegt im glaubwürdigen Informationsmanagement, im Erkennen gruppenspezifischer Verhaltensmuster und im richtigen Zeitpunkt für Risiko oder Täuschung.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn fehlen belastbare Hinweise. Spieler präsentieren ihre ersten Informationen, testen Glaubwürdigkeit und versuchen, ohne klare Rollenkenntnis eine gemeinsame Richtung zu finden.",
+    "midgame": "Enthüllte Kammern machen frühere Aussagen überprüfbar. Verdachtsketten entstehen, Vertrauen verschiebt sich und Wächter müssen entscheiden, ob sie ihre Tarnung bewahren oder aggressiver auf Fallen hinlenken.",
+    "endgame": "Wenige verbleibende Kammern und die Nähe zu Schatz- oder Fallenbedingungen verdichten jede Entscheidung. Eine einzelne überzeugende Aussage oder Enthüllung kann die Partie abrupt und dramatisch entscheiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die materiellen Situationen variieren nur begrenzt, doch geheime Rollen, Kammerverteilungen, Bluffstile und wechselnde Vertrauensbeziehungen erzeugen deutlich unterschiedliche Verläufe. Der grösste Variationsfaktor sind die Mitspieler: bekannte Verhaltensmuster können neue Metaebenen schaffen, während zurückhaltende Gruppen das Spektrum verengen."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Gesprächsbereitschaft und Bluffkultur",
+      "why_it_may_bother_some_players": "Wenn wenig argumentiert wird oder Täuschung nur widerwillig stattfindet, verliert das Spiel einen grossen Teil seiner Spannung und Entscheidungstiefe.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Ungleicher Einfluss auf die Gruppenauswahl",
+      "why_it_may_bother_some_players": "Redegewandte oder sehr selbstsichere Personen können die Diskussion prägen und leisere Spieler überstimmen, unabhängig von der Qualität ihrer Informationen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Deduktion bleibt probabilistisch und sozial",
+      "why_it_may_bother_some_players": "Wer ein logisch eindeutig lösbares Rätsel erwartet, kann die Mehrdeutigkeit von Aussagen und die Abhängigkeit von Menschenkenntnis als beliebig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Zufällige Verteilung der verdeckten Kammern",
+      "why_it_may_bother_some_players": "Eine riskante Öffnung kann trotz plausibler Argumentation sofort eine Falle treffen, während günstige Verteilungen Täuschungen erleichtern oder erschweren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliches Lügen, Beschuldigen und Verteidigen",
+      "why_it_may_bother_some_players": "Wer ungern im Mittelpunkt steht oder persönliche Verdächtigungen unangenehm findet, kann sich trotz einfacher Regeln stark unter Druck gesetzt fühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne bluffen und dabei Wahrheit und Lüge gezielt mischen",
+      "Freude daran haben, Tonfall, Verhalten und Widersprüche anderer zu deuten",
+      "offene Diskussionen, Verdächtigungen und Überzeugungsversuche als Kern eines Spiels mögen",
+      "mit unvollständiger Information und probabilistischen Entscheidungen gut leben können",
+      "kurze, dramatische Enthüllungen und gruppenabhängige Geschichten schätzen",
+      "auch ohne vollständige Kontrolle gerne taktisch improvisieren"
+    ],
+    "less_suitable_for_players_who": [
+      "ein objektiv lösbares Deduktionsrätsel statt sozialer Menschenkenntnis erwarten",
+      "ungern lügen, beschuldigen oder sich öffentlich rechtfertigen",
+      "starken Einfluss redegewandter Mitspieler vermeiden möchten",
+      "Zufall bei entscheidenden Enthüllungen als unfair empfinden",
+      "lieber langfristig planen als fortlaufend auf Gespräch und Verdacht zu reagieren",
+      "ein weitgehend stilles oder unabhängig optimierbares Spielerlebnis suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "bluff_heavy",
+      "deduction_focused",
+      "table_talk_heavy",
+      "group_dependent",
+      "reactive",
+      "tense",
+      "story_generating",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "social_bluffing",
+      "hidden_role_deduction",
+      "conversational_team_conflict",
+      "trust_based_information_game",
+      "dramatic_reveal_game"
+    ],
+    "primary_experience_family": "Soziales Bluff- und Hidden-Role-Spiel",
+    "secondary_experience_families": [
+      "Teamorientierte Deduktion",
+      "Kommunikationsgetriebenes Risikospiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Tempel des Schreckens ist ein kompaktes Hidden-Role-Spiel, in dem Abenteurer Schätze suchen und verdeckte Tempelwächter sie zu Fallen lenken. Jeder kennt nur die eigenen verdeckten Kammern und beschreibt deren Inhalt gegenüber der Gruppe; gemeinsam wird entschieden, wo als Nächstes geöffnet wird. Der Kernreiz liegt im Mischen von Wahrheit und Lüge, im Prüfen früherer Aussagen und im Lesen sozialer Signale. Die Interaktion ist sehr hoch, die Downtime gering und die Spannung wächst mit jeder Enthüllung. Langfristige Planung spielt eine kleinere Rolle als taktische Anpassung an neue Informationen. Zufällige Verteilungen und unvollständiges Wissen begrenzen die Kontrolle, ohne Entscheidungen bedeutungslos zu machen. Besonders passend ist es für gesprächige Gruppen, die Bluff, Verdächtigungen und dramatische Fehleinschätzungen mögen.",
+    "preference_match_signals": [
+      "mag soziale Deduktion",
+      "mag Bluff und geheime Rollen",
+      "mag sehr hohe Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag intensive Tischgespräche",
+      "mag dramatische Enthüllungen",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine gruppenabhängigen Spiele",
+      "mag keinen sozialen Druck",
+      "möchte nicht lügen oder beschuldigen",
+      "mag keinen relevanten Zufall",
+      "bevorzugt langfristige strategische Planung",
+      "erwartet eindeutig lösbare Deduktion"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_roles",
+      "bluffing",
+      "high_interaction",
+      "table_talk",
+      "team_conflict",
+      "hidden_information",
+      "dramatic_reveals",
+      "tactical",
+      "group_dependent",
+      "low_downtime"
+    ],
+    "embedding_text": "Tempel des Schreckens ist ein soziales Hidden-Role- und Bluffspiel über eine gemeinsame Schatzsuche, die von verdeckten Tempelwächtern sabotiert wird. Jeder Spieler kennt nur die eigenen verdeckten Kammern und behauptet gegenüber der Gruppe, wo Schätze, leere Räume oder Fallen liegen könnten. Die zentrale Entscheidung ist, welcher Person man vertraut und bei wem die nächste Kammer geöffnet wird. Dabei zählen frühere Aussagen, aufgedeckte Inhalte, Abstimmungsverhalten, Tonfall und wahrgenommene Motive. Weil selbst ehrliche Spieler nur unvollständige Informationen besitzen, können Irrtum und Lüge ähnlich aussehen; Tempelwächter können mit wahren Aussagen Vertrauen aufbauen, bevor sie die Gruppe fehlleiten. Das Spiel ist sehr interaktiv, gesprächig, misstrauisch und taktisch. Langfristige Blufflinien sind möglich, doch neue Enthüllungen verlangen ständige Anpassung. Zufällige Rollen- und Kammerverteilungen erzeugen relevante Unsicherheit und gelegentliche starke Wendungen, während die gemeinsame Auswahl dennoch spürbare Handlungsmacht bietet. Zwischen formalen Zügen bleiben alle durch Diskussion und Beobachtung beteiligt, sodass wenig Downtime entsteht. Das Tempelthema unterstützt die Dramaturgie von Schatz und Falle, bleibt aber leichter Rahmen für ein soziales Vertrauensspiel. Typische Emotionen sind Spannung, Verdacht, Überraschung, Erleichterung, Schadenfreude und Lachen über selbstbewusste Fehleinschätzungen. Reibung entsteht durch sozialen Druck, dominante Gesprächsführer, probabilistische statt eindeutige Deduktion und gruppenabhängige Qualität. Passend ist es für Spieler, die bluffen, Menschen lesen, öffentlich argumentieren und mit begrenzter Kontrolle umgehen möchten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke von Humor, sozialem Druck und dominantem Spielerverhalten variiert erheblich mit der Gruppe."
+    ]
+  }
+}

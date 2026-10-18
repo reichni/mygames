@@ -1,0 +1,126 @@
+{
+  "id": 363247,
+  "name": "Azul: Meister-Chocolatier",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "2-3",
+  "minPlaytime": 30,
+  "maxPlaytime": 45,
+  "complexity": 1.78,
+  "rating": 7.85,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Optimierung",
+    "mag interaktives Drafting",
+    "mag offene Informationen",
+    "mag taktische Anpassung",
+    "mag indirekten Konkurrenzdruck",
+    "mag einfache Regeln mit strategischer Tiefe",
+    "mag hohe Entscheidungswirksamkeit"
+  ],
+  "preference_mismatch_signals": [
+    "mag kein gezieltes Wegnehmen",
+    "möchte starke Aufholmechanismen",
+    "mag keine langfristig wirksamen Fehler",
+    "sucht starke thematische Immersion",
+    "sucht viel Kommunikation oder Verhandlung",
+    "mag keine abstrakte Mengenoptimierung"
+  ],
+  "comparison_keywords": [
+    "tile_drafting",
+    "spatial_optimization",
+    "shared_supply",
+    "blocking",
+    "indirect_conflict",
+    "open_information",
+    "tactical_adaptation",
+    "pattern_building",
+    "overflow_penalties",
+    "high_agency",
+    "low_downtime",
+    "set_collection"
+  ],
+  "short_profile": {
+    "elevator_description": "Man nimmt Schokoladenplättchen einer Sorte aus gemeinsamen Auslagen und legt sie zunächst in eigene Vorbereitungsreihen, um vollständige Reihen später in die Pralinenschachtel zu übertragen. Der Reiz liegt im räumlichen Punkten, im richtigen Timing und darin, aus jeder Entnahme zugleich Nutzen für sich und Probleme für andere zu erzeugen. Das Spiel wirkt elegant und zugänglich, kann unter seiner freundlichen Präsentation aber überraschend scharf und berechnend sein.",
+    "core_hook": "Jede Entnahme verändert das gemeinsame Angebot und kann Gegner dazu zwingen, unpassende Überschüsse mit Minuspunkten aufzunehmen.",
+    "player_mindset": "Welche Sorte bringt mir jetzt den besten räumlichen Ertrag, was gebe ich dadurch für die anderen frei, und kann ich jemanden zu schädlichem Überschuss zwingen?"
+  },
+  "compact_summary": "Azul: Meister-Chocolatier nutzt das klassische Azul-System in einer Schokoladenfassung und ergänzt optionale Spezial-Manufakturen. Man nimmt alle Plättchen einer Sorte aus einer gemeinsamen Auslage, füllt damit eigene Vorbereitungsreihen und überträgt aus vollständigen Reihen einzelne Plättchen in ein festes Raster. Dort erzeugen horizontale und vertikale Nachbarschaften Punkte; nicht unterbringbare Überschüsse bringen Minuspunkte. Der Kernreiz verbindet räumliche Optimierung mit indirekter, aber deutlicher Interaktion: Jede Entnahme verändert das gemeinsame Angebot, kann begehrte Sorten entfernen und problematische Restmengen für andere erzeugen. Das Angebot ist zufällig, danach jedoch offen und gut analysierbar. Langfristige Rasterplanung muss deshalb ständig an gegnerische Züge angepasst werden. Passend ist das Spiel für Menschen, die elegante Regeln, hohe Entscheidungswirksamkeit, taktisches Drafting und kontrollierten Konkurrenzdruck mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "einfache Zugregeln mit beträchtlicher taktischer Tiefe mögen",
+      "gerne gemeinsame Auslagen lesen und gegnerische Bedürfnisse beobachten",
+      "Freude an räumlicher Optimierung und effizienten Wertungsketten haben",
+      "indirekte Interaktion schätzen, die scharf sein kann, ohne fremde Tableaus zu zerstören",
+      "langfristige Rasterplanung mit laufender taktischer Anpassung verbinden möchten",
+      "offene Informationen und weitgehend kontrollierbare Entscheidungen bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark erzählerische oder immersive Umsetzung des Schokoladenthemas erwarten",
+      "das gezielte Wegnehmen benötigter Optionen als unangenehm empfinden",
+      "Fehler möglichst schnell und vollständig korrigieren können möchten",
+      "starke Aufholmechanismen für Zurückliegende bevorzugen",
+      "bei abstrakten Optimierungsspielen wenig Freude am Berechnen von Mengen und Positionen haben",
+      "ein kommunikatives, verhandlungsreiches Spielerlebnis suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Reihen- und Platzierungsfehler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine ungünstig belegte Vorbereitungsreihe kann Flexibilität über mehrere Runden binden, während verschenkte Anschlüsse und Minuspunkte nur begrenzt korrigierbar sind."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele sichtbare Folgewirkungen einer einfachen Entnahme",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jede mögliche Restmenge, gegnerische Reihe und spätere Rasterwertung vollständig berechnen möchte, kann kurze Züge deutlich verlängern."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Aufholmöglichkeiten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein effizient aufgebauter Vorsprung lässt sich schwer einholen, weil es keine starke automatische Unterstützung für Zurückliegende gibt."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Optimieren trotz anschaulicher Schokoladenkulisse",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer eine ausgeprägte Simulation der Pralinenherstellung oder erzählerische Entwicklung erwartet, findet vor allem Farben, Mengen und räumliche Wertung."
+    },
+    {
+      "type": "other",
+      "aspect": "Indirekte, aber gezielt schädliche Auswahlentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Das freundliche Erscheinungsbild kann darüber hinwegtäuschen, dass erfahrene Spieler Sorten bewusst wegnehmen und Gegner in hohe Minuspunkte drängen."
+    }
+  ]
+}

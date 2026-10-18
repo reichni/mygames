@@ -1,0 +1,328 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Behind",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Behind ist ein kooperatives Legespiel, in dem man zunächst die Rückseiten zahlreicher Bildplättchen untersucht, sie anhand visueller und logischer Hinweise ordnet und zu einem Raster zusammensetzt. Erst wenn die vermutete Anordnung steht, wird das gesamte Gebilde umgedreht und zeigt, ob daraus auf der Vorderseite ein stimmiges Gesamtbild entsteht. Der Reiz liegt im gemeinsamen Entschlüsseln eines unbekannten Ordnungssystems und im befriedigenden Moment der visuellen Auflösung.",
+    "core_hook": "Man rekonstruiert ein verborgenes Gesamtbild ausschliesslich aus den Hinweisen auf den Rückseiten seiner Teile und erhält durch das gemeinsame Umdrehen eine unmittelbare visuelle Auflösung.",
+    "player_mindset": "Welche Plättchen gehören logisch oder visuell zusammen, welche Regel strukturiert das Raster, und welche bereits gelegte Annahme muss ich revidieren, damit alle Hinweise gleichzeitig passen?",
+    "one_paragraph_summary": "Behind verbindet Puzzlelogik mit Bildrekonstruktion: Die sichtbaren Rückseiten liefern Symbole, Linien, Farben, Zahlen oder andere Beziehungen, aus denen die korrekte Position und Ausrichtung der Plättchen erschlossen werden muss. Das Spiel ist kooperativ und weitgehend frei von Zeitdruck, lebt aber von konzentrierter Kommunikation, dem Vergleich verschiedener Hypothesen und der Bereitschaft, grössere Teilbereiche wieder umzubauen. Zufall entscheidet kaum über Erfolg; Unsicherheit entsteht vor allem daraus, dass das zugrunde liegende System zunächst unbekannt ist. Die abschliessende Enthüllung des Gesamtbildes erzeugt einen klaren Höhepunkt, während der Weg dorthin eher ruhig, analytisch und gelegentlich festgefahren wirkt."
+  },
+  "core_experience": {
+    "what_you_do": "Man breitet die Plättchen eines Szenarios mit der Hinweisseite nach oben aus, sucht wiederkehrende Merkmale und Beziehungen, bildet Teilgruppen und ordnet sie zu einem vollständigen Raster. Dabei werden Positionen und Ausrichtungen fortlaufend diskutiert, getestet und korrigiert. Ist die Gruppe überzeugt, wird die Anordnung umgedreht; das entstehende Bild dient als anschauliche Kontrolle und Auflösung.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Ein unbekanntes Ordnungssystem entschlüsseln",
+        "explanation": "Jedes Bild verlangt, aus verstreuten visuellen Hinweisen eine zusammenhängende Logik abzuleiten, statt lediglich ein bekanntes Puzzleverfahren abzuarbeiten."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Hypothesenbilden",
+        "explanation": "Mehrere Personen können gleichzeitig Muster suchen, Teilbereiche bearbeiten und ihre Beobachtungen zu einer gemeinsamen Lösung verbinden."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Beziehungen rekonstruieren",
+        "explanation": "Nicht nur die Zugehörigkeit, sondern auch Position, Nachbarschaft und Ausrichtung jedes Plättchens müssen aus indirekten Hinweisen erschlossen werden."
+      },
+      {
+        "type": "deduction",
+        "label": "Hinweise gegeneinander prüfen",
+        "explanation": "Eine plausible lokale Verbindung reicht nicht aus; die Anordnung muss mit allen übrigen Beziehungen im Raster vereinbar sein."
+      }
+    ],
+    "distinctive_traits": [
+      "Die eigentliche Illustration bleibt während der Lösung verborgen, sodass nicht das Bildmotiv selbst, sondern ein separates Hinweissystem zusammengesetzt wird.",
+      "Das vollständige Umdrehen verwandelt eine abstrakte Arbeitsfläche in ein zusammenhängendes Bild und liefert einen ungewöhnlich greifbaren Auflösungsmoment.",
+      "Die enthaltenen Bilder verwenden unterschiedliche Hinweislogiken, wodurch sich nicht jedes Puzzle mit derselben Routine lösen lässt.",
+      "Die Kooperation ist offen und informationsreich: Der Kern liegt im gemeinsamen Sehen und Begründen, nicht in eingeschränkter Kommunikation oder individuellen Rollen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 0,
+    "planning": 5,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 7,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 7,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 3,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 8
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist vollständig kooperativ: Beobachtungen werden geteilt, Hypothesen gemeinsam geprüft und Plättchen zusammengeführt. Andere Personen beeinflussen den Denkprozess stark, obwohl es weder Konkurrenz noch verdeckte Interessen gibt.",
+    "tension": "Spannung entsteht aus der Frage, ob die scheinbar schlüssige Anordnung beim Umdrehen tatsächlich ein korrektes Bild ergibt. Ohne Zeitdruck bleibt diese Spannung meist ruhig und konzentriert statt nervös.",
+    "confrontation": "Das System erzeugt keine Gegnerschaft. Meinungsverschiedenheiten betreffen lediglich konkurrierende Lösungshypothesen und sollten durch Hinweise geklärt werden.",
+    "planning_vs_reacting": "Eine grobe Strategie wie Sortieren, Randstrukturen suchen oder Teilgruppen bilden hilft, doch neue Zusammenhänge erzwingen häufig lokale und manchmal grossflächige Umbauten. Anpassungsfähigkeit ist wichtiger als das starre Verfolgen eines frühen Plans.",
+    "uncertainty_and_luck": "Die Unsicherheit ist epistemisch: Zu Beginn kennt man weder die genaue Bildstruktur noch immer sofort die Bedeutung aller Hinweise. Zufall beeinflusst die Lösung praktisch nicht; sorgfältige Beobachtung und Schlussfolgerungen bestimmen den Fortschritt.",
+    "communication": "Verbaler Austausch ist besonders in Gruppen wichtig, weil Beobachtungen benannt, räumliche Beziehungen erklärt und widersprüchliche Annahmen abgeglichen werden. Allein entfällt dieser soziale Teil, das Puzzle bleibt jedoch vollständig spielbar.",
+    "downtime_and_parallel_play": "Viele Plättchen können gleichzeitig untersucht und vorsortiert werden, sodass kaum formale Wartezeit entsteht. Bei zentralen Umstrukturierungen bündelt sich die Aufmerksamkeit allerdings auf eine gemeinsame Diskussion.",
+    "humor": "Humor ist kein tragender Bestandteil. Gelegentliche Komik entsteht eher aus hartnäckigen Fehlinterpretationen oder einer überraschend falschen Enthüllung.",
+    "emotional_intensity": "Das Erlebnis bewegt sich meist zwischen Neugier, konzentrierter Unsicherheit und kleinen Aha-Momenten. Die Enthüllung kann deutliche Erleichterung und Befriedigung auslösen, bleibt aber weniger dramatisch als ein konflikt- oder zeitgetriebenes Finale.",
+    "theme": "Die einzelnen Motive geben den Puzzles visuelle Identität, doch während des Lösens arbeitet man primär mit abstrakten Hinweisen auf den Rückseiten. Das Thema unterstützt die Auflösung, trägt aber keine fortlaufende Rolle oder Geschichte.",
+    "player_agency": "Fortschritt und Erfolg hängen fast vollständig von den eigenen Beobachtungen, Schlussfolgerungen und Korrekturen ab. Hilfen können ein Festfahren auflösen, reduzieren dann aber den selbst erarbeiteten Anteil.",
+    "mistakes_and_recovery": "Fehlplatzierungen können weitere falsche Annahmen nach sich ziehen, verursachen jedoch keinen dauerhaften Schaden. Da Plättchen jederzeit neu angeordnet werden können, ist eine vollständige Erholung grundsätzlich möglich."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Alle arbeiten am selben räumlichen Problem und verfügen grundsätzlich über dieselben sichtbaren Informationen. Interaktion entsteht durch das Zusammenführen unterschiedlicher Beobachtungen: Eine Person erkennt etwa eine Symbolfolge, eine andere eine geometrische Nachbarschaft. Das Spiel verlangt keine Kooperation durch künstliche Informationsbarrieren, weshalb eine Gruppe sowohl lebhaft gemeinsam als auch arbeitsteilig und still vorgehen kann.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "deduction",
+      "information_management",
+      "prioritization",
+      "cooperation",
+      "creative_thinking"
+    ],
+    "description": "Die Entscheidungen betreffen vor allem die Interpretation visueller Hinweise: Welche Merkmale sind strukturell relevant, welche Plättchen bilden eine Reihe oder Region, wo liegen Ränder, und wie müssen Teile ausgerichtet sein? Hinzu kommt die methodische Frage, ob man sichere Teilstrukturen fixiert oder eine umfassendere Hypothese früh testet.",
+    "interesting_dilemmas": "Man muss abwägen, ob eine lokal überzeugende Verbindung bereits als Anker dienen darf oder ob sie zu viele spätere Möglichkeiten einschränkt. Besonders interessant wird es, wenn zwei Deutungen jeweils mehrere Hinweise erklären, aber nur eine mit der globalen Rasterstruktur vereinbar sein kann.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Eine falsche frühe Annahme kann einen ganzen Teilbereich plausibel, aber unlösbar erscheinen lassen und dadurch Zeit kosten. Sie vernichtet jedoch keine Ressourcen und kann nach dem Erkennen vollständig rückgängig gemacht werden.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information"
+    ],
+    "description": "Das Zielbild und die genaue Bedeutung des Hinweissystems sind während der Arbeit nicht vollständig sichtbar. Die Unsicherheit nimmt durch logische Verknüpfungen stetig ab und ist nicht von zufälligen Ereignissen oder unberechenbaren Gegenspielern abhängig.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Rekonstruktion verborgener Illustrationen aus den codierten Rückseiten ihrer Bildteile",
+    "integration_level": "supported",
+    "description": "Das Verborgene und die abschliessende Enthüllung sind eng mit der Präsentation der Bildmotive verbunden. Die konkrete Denkarbeit bleibt jedoch überwiegend abstrakt-visuell: Man verkörpert keine Rolle und erlebt keine Handlung, sondern entschlüsselt die Struktur eines Kunstwerks.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "collaborative",
+      "contemplative",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Es gibt kaum klar abgegrenzte Züge. Alle können Plättchen betrachten, Merkmale vergleichen, Teilgruppen bilden oder die Vorschläge anderer prüfen; dadurch bleibt die Gruppe fast durchgehend beteiligt.",
+    "communication_style": [
+      "strategic_discussion",
+      "cooperation",
+      "information_sharing"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "accomplishment"
+    ],
+    "secondary": [
+      "uncertainty",
+      "anticipation",
+      "relief",
+      "frustration",
+      "surprise"
+    ],
+    "description": "Die emotionale Kurve besteht aus anfänglicher Ratlosigkeit, wachsender Mustererkennung und wiederholten Aha-Momenten. Festgefahrene Fehlannahmen können frustrieren, während das Umdrehen der fertigen Anordnung Vorfreude und anschliessend entweder Erleichterung oder den Impuls zur Fehlersuche erzeugt."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes"
+    ],
+    "description": "Das Spiel zielt nicht auf Komik. Lachen entsteht allenfalls, wenn eine selbstbewusst vertretene Theorie spektakulär scheitert oder das umgedrehte Bild eine unerwartete Fehlstelle offenbart.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Es gibt keinen systemischen Konflikt zwischen den Beteiligten. Unterschiedliche Meinungen über die Lösung sind Teil der gemeinsamen Analyse und nicht mit persönlichen Vorteilen verbunden.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist frei und organisch: Zunächst wird breit gesucht und sortiert, dann verdichten sich einzelne Erkenntnisse zu Teilstrukturen, bis grössere Bereiche zusammengefügt werden können. Der Fortschritt kann sehr flüssig wirken, aber bei einer falschen Grundannahme abrupt stocken und eine Phase systematischer Revision verlangen.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Da es keine starre Zugfolge gibt, können alle gleichzeitig beobachten und Vorschläge machen. Wahrgenommene Wartezeit entsteht eher dann, wenn eine Person die Plättchen physisch kontrolliert oder eine dominante Stimme jede Hypothese einzeln ausdiskutiert.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundidee ist schnell verstanden; die Herausforderung liegt nicht in Regelbeherrschung, sondern im Erkennen der jeweils verwendeten visuellen Grammatik und in einer effizienten gemeinsamen Arbeitsweise.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn wirkt die Auslage informationsreich, aber ungeordnet. Die Gruppe sucht nach offensichtlichen Paaren, Sequenzen, Rändern und wiederkehrenden Symbolen, ohne bereits sicher zu wissen, welche Beobachtungen tragfähig sind.",
+    "midgame": "Sichere Teilgruppen entstehen und werden zu grösseren Strukturen verbunden. Widersprüche decken falsche Annahmen auf; Fortschritt erfolgt häufig in Schüben, wenn eine neue Deutung mehrere offene Stellen zugleich erklärt.",
+    "endgame": "Die letzten Lücken dienen als Konsistenzprüfung, bevor das Raster umgedreht wird. Die Enthüllung ist ein klarer visueller Höhepunkt und zeigt unmittelbar, ob noch Teile falsch liegen.",
+    "tension_curve": "late_surge",
+    "comeback_potential": "very_high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Die verschiedenen Bilder und Hinweislogiken bieten eigenständige Erstlösungen. Nach erfolgreichem Abschluss sinkt der Rätselwert desselben Bildes deutlich, weil Struktur und Ergebnis bekannt sind; Wiederholung eignet sich eher mit zeitlichem Abstand, mit anderen Mitspielern oder zum Begleiten ihrer Lösung. Die Variabilität stammt daher primär aus den unterschiedlichen enthaltenen Puzzles, weniger aus einem dauerhaft neu kombinierenden System."
+  },
+  "friction_points": [
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Reines gemeinsames Logik- und Beobachtungspuzzle",
+      "why_it_may_bother_some_players": "Wer von Brettspielen Ressourcenentwicklung, Wettbewerb, Rollen oder eine fortlaufende Handlung erwartet, findet hier fast ausschliesslich räumliche Musteranalyse.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Offene Kooperation ohne individuelle Zuständigkeiten",
+      "why_it_may_bother_some_players": "Eine besonders schnelle oder durchsetzungsstarke Person kann Plättchen und Diskussion kontrollieren, sodass andere eher zuschauen als selbst entdecken.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Begrenzter Rätselwert bereits gelöster Bilder",
+      "why_it_may_bother_some_players": "Sobald Hinweislogik und Gesamtanordnung bekannt sind, lässt sich die ursprüngliche Entdeckung nur eingeschränkt wiederholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Festfahren bei plausiblen Fehlannahmen",
+      "why_it_may_bother_some_players": "Wenn eine falsche Teilstruktur lange widerspruchsfrei erscheint, kann die Gruppe ausgiebig Varianten prüfen, ohne sichtbaren Fortschritt zu erzielen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Denkarbeit trotz illustrativer Auflösung",
+      "why_it_may_bother_some_players": "Die Motive verleihen jedem Puzzle Charakter, erzeugen aber während der Lösung kaum Rollenidentifikation oder erzählerische Entwicklung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne visuelle Muster, räumliche Beziehungen und indirekte Hinweise entschlüsseln",
+      "kooperative Spiele ohne Zeitdruck, Zufall oder Gegenspieler bevorzugen",
+      "Freude daran haben, Beobachtungen laut zu teilen und gemeinsame Hypothesen zu revidieren",
+      "einen klaren Aha- und Enthüllungsmoment am Ende eines Puzzles schätzen",
+      "auch ohne starre Zugstruktur konzentriert und gleichberechtigt zusammenarbeiten können"
+    ],
+    "less_suitable_for_players_who": [
+      "Wettbewerb, direkte Konfrontation oder individuelle Siegchancen benötigen",
+      "von einem Spiel vor allem strategischen Aufbau über mehrere Partien oder stark verzweigte Langzeitpläne erwarten",
+      "bei offenen Kooperationspuzzles leicht von schnelleren Mitspielern übergangen werden",
+      "bereits gelöste Inhalte möglichst oft mit unverändertem Entdeckungswert wiederholen möchten",
+      "visuelle Detailarbeit und längere Phasen des Feststeckens frustrierend finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "puzzle_like",
+      "spatial",
+      "deduction_focused",
+      "calm",
+      "analytical",
+      "low_downtime",
+      "high_agency",
+      "controlled",
+      "reactive"
+    ],
+    "similar_experience_tags": [
+      "cooperative_puzzle",
+      "spatial_deduction",
+      "visual_pattern_puzzle",
+      "shared_information_puzzle",
+      "image_reconstruction"
+    ],
+    "primary_experience_family": "Kooperatives visuell-räumliches Deduktionspuzzle",
+    "secondary_experience_families": [
+      "Bildrekonstruktion",
+      "Gemeinsames Logikrätsel",
+      "Mustererkennung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Behind ist ein kooperatives visuelles Legerätsel. Die Gruppe sieht zunächst nur die codierten Rückseiten zahlreicher Bildteile und muss aus Symbolen, Linien, Farben und räumlichen Beziehungen deren korrekte Position und Ausrichtung in einem Raster ableiten. Der Kernreiz liegt im gemeinsamen Erkennen einer zunächst unbekannten Hinweislogik und in der abschliessenden Enthüllung: Das Raster wird umgedreht und sollte ein zusammenhängendes Bild ergeben. Es gibt kaum Zufall, keine Konkurrenz und keine starre Zugfolge; Erfolg hängt fast vollständig von Beobachtung, Deduktion und der Bereitschaft ab, plausible Annahmen wieder zu verwerfen. Das Spiel wirkt ruhig, fokussiert und befriedigend, kann bei Fehlhypothesen aber festfahren. Es passt besonders zu Gruppen, die offene Kooperation, räumliche Muster und klare Aha-Momente mögen.",
+    "preference_match_signals": [
+      "mag kooperative Logikrätsel",
+      "mag visuelle Mustererkennung",
+      "mag räumliche Deduktion",
+      "mag hohe Kontrolle und wenig Zufall",
+      "mag offene Informationsweitergabe",
+      "mag gemeinsames Hypothesenbilden",
+      "mag klare Enthüllungsmomente"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine puzzle-dominanten Spiele",
+      "möchte direkte Konkurrenz",
+      "möchte starke thematische Rollen",
+      "mag keine offenen Kooperationen mit Dominanzrisiko",
+      "möchte Inhalte häufig mit vollem Entdeckungswert wiederholen",
+      "mag längeres Feststecken nicht"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "visual_deduction",
+      "spatial_puzzle",
+      "pattern_recognition",
+      "shared_information",
+      "low_luck",
+      "high_agency",
+      "open_cooperation",
+      "image_reconstruction",
+      "reveal",
+      "calm",
+      "low_downtime"
+    ],
+    "embedding_text": "Behind ist ein kooperatives visuell-räumliches Puzzle, bei dem ein verborgenes Gesamtbild aus den Hinweisseiten seiner einzelnen Plättchen rekonstruiert wird. Die Gruppe untersucht Symbole, Linien, Farben, Zahlen oder andere Beziehungen, sortiert Teile, bildet lokale Strukturen und ordnet alles zu einem Raster. Entscheidend sind Mustererkennung, räumliche Deduktion und die Prüfung, ob eine lokal plausible Verbindung auch mit der globalen Anordnung vereinbar ist. Es gibt keine starre Zugfolge; mehrere Personen können gleichzeitig suchen, Beobachtungen austauschen und Teilbereiche bearbeiten. Dadurch ist die Wartezeit gering, allerdings kann eine dominante Person die offene Kooperation an sich ziehen. Zufall spielt praktisch keine Rolle. Unsicherheit entsteht durch das zunächst unbekannte Ordnungssystem und das verdeckte Zielbild, während die eigenen Schlussfolgerungen den Fortschritt fast vollständig bestimmen. Das Spielgefühl ist ruhig, konzentriert und puzzleartig. Spannung baut sich vor allem vor der abschliessenden Enthüllung auf, wenn das fertige Raster umgedreht wird und ein zusammenhängendes Bild zeigen soll. Falsche Annahmen können längere Sackgassen verursachen, bleiben aber jederzeit korrigierbar. Die Motive geben den Puzzles visuelle Identität, erzeugen jedoch weder Rollenverkörperung noch eine fortlaufende Geschichte. Typische Emotionen sind Neugier, Ratlosigkeit, Aha-Erlebnisse, Frustration beim Feststecken und Befriedigung bei der Auflösung. Besonders passend ist Behind für Menschen, die gemeinsame Logikrätsel, visuelle Details, wenig Zufall und offene Kommunikation mögen; weniger passend für Gruppen, die Wettbewerb, starke Narration oder dauerhaft wiederholbare Einzellösungen suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Ausprägung einzelner Hinweisarten und der Schwierigkeitsverlauf unterscheiden sich zwischen den enthaltenen Bildern.",
+      "Gruppendynamik, Kommunikationsintensität und Dominanzrisiko variieren deutlich zwischen Solo- und Gruppenspiel sowie je nach Arbeitsweise der Beteiligten."
+    ]
+  }
+}

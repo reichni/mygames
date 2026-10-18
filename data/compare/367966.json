@@ -1,0 +1,128 @@
+{
+  "id": 367966,
+  "name": "Endeavor: Die Tiefsee",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Cooperative",
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 60,
+  "maxPlaytime": 120,
+  "complexity": 2.93,
+  "rating": 8.21,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 4,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag verzahnten Engine-Aufbau",
+    "mag räumliche Positionierung und Mehrheiten",
+    "mag hohe Spielerinteraktion ohne direkte Angriffe",
+    "mag langfristige Planung mit taktischer Anpassung",
+    "mag effiziente Aktionsketten",
+    "mag variable Szenarien und modulare Spielpläne",
+    "mag hohe Entscheidungskontrolle"
+  ],
+  "preference_mismatch_signals": [
+    "möchte sehr geringe Interaktion",
+    "mag keine langfristigen Folgen früher Fehler",
+    "möchte starke Aufholmechanismen",
+    "mag keine Optimierungsphasen mit Analyseparalyse-Risiko",
+    "sucht direkte aggressive Konfrontation",
+    "erwartet stark erzählerische Tiefseeabenteuer"
+  ],
+  "comparison_keywords": [
+    "engine_building",
+    "action_efficiency",
+    "spatial",
+    "majority_competition",
+    "shared_board",
+    "high_interaction_euro",
+    "modular_map",
+    "scenario_variability",
+    "tactical_adaptation",
+    "long_term_planning",
+    "low_luck",
+    "non_destructive_conflict"
+  ],
+  "short_profile": {
+    "elevator_description": "Man leitet ein Forschungsinstitut, verbessert dessen Fähigkeiten und entsendet U-Boote in eine gemeinsam erschlossene Tiefsee. Dort bewegt man sich zwischen modularen Meereszonen, sammelt Forschung, betreibt Naturschutz und veröffentlicht Entdeckungen. Der Reiz liegt in effizienten Aktionsketten auf einem zunehmend umkämpften gemeinsamen Plan, wobei die Partie kompetitiv, kooperativ oder allein gespielt werden kann.",
+    "core_hook": "Die gemeinsam entdeckte Tiefsee wird zugleich zum räumlichen Aktionsnetz, in dem jede Bewegung neue Möglichkeiten eröffnet und die Präsenz anderer Institute den Wert der eigenen Forschung verändert.",
+    "player_mindset": "Welche Institutsfähigkeit muss ich jetzt ausbauen, und wie verbinde ich Bewegung, Forschung, Naturschutz und Veröffentlichung zu einer effizienten Aktionsfolge, bevor andere die attraktivsten Positionen und Mehrheiten besetzen?"
+  },
+  "compact_summary": "Endeavor: Die Tiefsee ist ein interaktives Eurogame über den Ausbau eines Forschungsinstituts und die Erkundung eines modular entstehenden Meeresplans. Spieler verbessern vier Fähigkeiten, rekrutieren Spezialisten und aktivieren sie, um U-Boote zu bewegen, zu forschen, Naturschutz zu betreiben und Ergebnisse zu veröffentlichen. Der Kernreiz liegt in effizienten Aktionsketten und der Verbindung von langfristigem Engine-Aufbau mit räumlicher Anpassung. Konkurrenz entsteht durch begrenzte Positionen, Mehrheiten, gemeinsame Forschungsbereiche und Timing, nicht durch direkte Angriffe. Zufall beeinflusst vor allem Aufbau und Entdeckung; Entscheidungen bleiben stark kontrollierbar. Das Spiel wirkt konzentriert, methodisch und zunehmend spannungsvoll. Es passt besonders zu Spielern, die verzahnte Optimierung, variable Szenarien und deutliche Interaktion ohne destruktiven Konflikt mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne eine Aktionsengine aufbauen, deren Wachstum unmittelbar mehr Handlungsmöglichkeiten erzeugt",
+      "Freude daran haben, mehrere Aktionen in einer präzisen Reihenfolge miteinander zu verketten",
+      "interaktive Strategiespiele ohne direkte Angriffe oder Zerstörung bevorzugen",
+      "räumliche Positionierung, Reichweite und Mehrheiten aufmerksam gegeneinander abwägen",
+      "langfristige Entwicklung mit regelmäßiger taktischer Anpassung verbinden möchten",
+      "variable Szenarien und modulare Spielpläne als Quelle strategischer Abwechslung mögen",
+      "ein wissenschaftliches Thema schätzen, auch wenn das Spiel klar eurogameartig und abstrakt bleibt"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark erzählerische oder simulationsnahe Tiefseeexpedition erwarten",
+      "lange Optimierungsüberlegungen und verzweigte Aktionsketten ungern abwarten",
+      "frühe Entwicklungsentscheidungen ohne langfristige Konsequenzen bevorzugen",
+      "starke Aufholmechanismen für zurückliegende Spieler wünschen",
+      "entweder nahezu solitäres Optimieren oder sehr direkte, aggressive Konfrontation suchen",
+      "in kooperativen Spielen offene Gruppenplanung wegen möglicher Dominanz einzelner Personen meiden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Verzweigte Aktionsfolgen in späteren Runden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Mit wachsender Engine müssen Reichweite, Mehrheiten, Leistenboni und die Reihenfolge mehrerer Spezialisten gleichzeitig bewertet werden. Stark optimierende Spieler können den ansonsten flüssigen Wechsel deutlich verlangsamen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Institutsentwicklung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer zentrale Fähigkeiten zu spät entwickelt oder Spezialisten schlecht kombiniert, verfügt später über weniger wirksame Aktionsketten. Diese strukturellen Nachteile lassen sich nur begrenzt korrigieren."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulativer Effizienzvorsprung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein gut entwickeltes Institut erzeugt mehr und stärkere Aktionen. Rückstände bleiben zwar spielbar, doch gegen präzise Konkurrenz fehlen oft starke Aufholmechanismen."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Darstellung wissenschaftlicher Arbeit",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Erkundung und Naturschutz sind mechanisch plausibel eingebunden, werden aber vor allem über Leisten, Symbole und Mehrheiten abgewickelt. Wer eine stark erzählerische oder simulationsnahe Tiefseeerfahrung erwartet, kann Distanz zum Thema empfinden."
+    },
+    {
+      "type": "alpha_player_problem",
+      "aspect": "Offene Koordination in kooperativen Szenarien",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Da viele Informationen offenliegen und Aktionen effizient abgestimmt werden können, kann eine dominante Person die gemeinsame Planung an sich ziehen."
+    }
+  ]
+}

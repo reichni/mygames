@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Splendor Duel",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem reinen Duell sammelt man Edelstein- und Perlenmarker aus einem gemeinsamen Raster, kauft damit Karten und baut dauerhafte Rabatte sowie mehrere mögliche Siegpfade auf. Der zentrale Reiz liegt darin, dass jede Entnahme das Raster für den Gegner verändert und begehrte Ressourcen, Karten und Privilegien ständig umkämpft sind. Die Partie wirkt konzentriert, taktisch und kontrolliert, kann aber durch das Nachfüllen des Rasters und verdeckte Karten kurzfristige Wendungen erzeugen.",
+    "core_hook": "Das gemeinsame Edelsteinraster macht jede Ressourcenentnahme zugleich zu einem räumlichen Puzzle, einem Tempozug und einer möglichen Vorlage für den Gegner.",
+    "player_mindset": "Welche Ressourcenfolge bringt meinen Plan voran, ohne dem Gegner eine stärkere Entnahme, eine Schlüsselkarte oder einen schnellen Siegpfad zu öffnen?",
+    "one_paragraph_summary": "Splendor Duel verdichtet Ressourcenaufbau und Kartenkauf zu einem eng verzahnten Zweikampf. Man nimmt Marker nach räumlichen Regeln aus einem gemeinsamen Raster, nutzt sie zum Erwerb von Karten und profitiert anschließend von deren dauerhaften Rabatten und weiteren Effekten. Neben der eigenen Effizienz muss man fortlaufend gegnerische Farben, Kronen, Prestige und erreichbare Karten beobachten, weil mehrere Siegbedingungen parallel drohen. Die offene Auslage bietet viel Information und Kontrolle, doch Nachfüllungen, verdeckte Karten und einzelne Bonusaktionen verlangen taktische Anpassung. Das Ergebnis ist ein eher stilles, analytisches Duell mit hoher indirekter Interaktion, gelegentlicher Ressourcenverweigerung und wenig Leerlauf."
+  },
+  "core_experience": {
+    "what_you_do": "Man entnimmt nach Linien- und Farbvorgaben Edelstein- und Perlenmarker aus einem gemeinsamen Raster, kauft damit offen ausliegende Karten und baut dauerhafte Farbrabatte auf. Karten liefern Prestige, Kronen und teils Soforteffekte; dadurch verfolgt man mehrere Siegbedingungen, plant effiziente Kaufketten und versucht zugleich, dem Gegner wichtige Ressourcen oder Karten vorzuenthalten. Privilegien erlauben flexible Einzelentnahmen und dienen auch als Ausgleich, wenn besonders starke Markerzüge oder das Nachfüllen des Rasters ausgelöst werden.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliches Ressourcenpuzzle",
+        "explanation": "Die Marker werden nicht beliebig genommen: Ihre Lage im gemeinsamen Raster bestimmt, welche Kombinationen verfügbar sind und was nach der Entnahme für den Gegner zurückbleibt."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktive Zugplanung",
+        "explanation": "Jeder gegnerische Zug verändert Ressourcenlage, Kartenauslage und unmittelbare Sieggefahren, sodass langfristige Ziele regelmäßig taktisch angepasst werden müssen."
+      },
+      {
+        "type": "resource_management",
+        "label": "Knappes Ressourcen- und Rabattmanagement",
+        "explanation": "Kurzfristig benötigte Marker, dauerhafte Kartenrabatte und flexible Goldmarker müssen so kombiniert werden, dass Käufe effizient aufeinander aufbauen."
+      },
+      {
+        "type": "racing",
+        "label": "Mehrgleisiges Wettrennen",
+        "explanation": "Prestige, Kronen und Farbspezialisierung eröffnen unterschiedliche Siegpfade; dadurch muss man nicht nur den Gesamtfortschritt, sondern mehrere konkrete Bedrohungen überwachen."
+      },
+      {
+        "type": "timing",
+        "label": "Timing von Entnahmen und Käufen",
+        "explanation": "Ein starker Zug kann dem Gegner ein Privileg geben, das Raster günstig öffnen oder eine begehrte Karte ungeschützt lassen, weshalb die Reihenfolge der Aktionen entscheidend ist."
+      }
+    ],
+    "distinctive_traits": [
+      "Das gemeinsame Markerraster verbindet Ressourcenwahl mit räumlicher Vorausberechnung und unmittelbarer Zugfolge-Interaktion.",
+      "Mehrere alternative Siegbedingungen zwingen dazu, gegnerische Fortschritte in Prestige, Kronen und einzelnen Farben gleichzeitig zu beachten.",
+      "Privilegien mildern Sackgassen und belohnen den Gegner, wenn man bestimmte besonders ergiebige Entnahmen oder eine Rasterauffüllung auslöst.",
+      "Karteneffekte wie zusätzliche Züge, Markerentzug oder flexible Boni erzeugen taktische Kombinationen, ohne den grundlegenden Aufbaucharakter zu verdrängen.",
+      "Der eigene Rabattmotor wächst sichtbar, bleibt aber durch das enge Rennen und die gemeinsame Auslage stärker konfrontativ als bei vielen solitären Engine-Buildern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast alle relevanten Angebote werden geteilt. Markerentnahmen verändern das Raster, Karten können weggeschnappt werden, Ressourcen lassen sich verknappen und sichtbare Siegpfade erzeugen Blockierzwang; einzelne Karteneffekte greifen zudem direkt in den gegnerischen Vorrat ein.",
+    "tension": "Die Spannung steigt durch sichtbare Kaufmöglichkeiten und mehrere abrupt erreichbare Siegbedingungen. Häufig muss man entscheiden, ob man den eigenen Aufbau beschleunigt oder eine unmittelbar drohende Krone, Farbsumme oder Prestigeschwelle verhindert.",
+    "confrontation": "Der Konflikt ist überwiegend wirtschaftlich und positional: Man nimmt Ressourcen und Karten weg, blockiert Linien und setzt den Gegner unter Tempodruck. Direkte Markerentzüge kommen vor, sind aber nicht der alleinige Kern.",
+    "planning_vs_reacting": "Ein geplanter Rabattmotor und vorbereitete Kaufketten sind wichtig, doch das gemeinsame Raster und die offene Kartenauslage verändern sich nach jedem Zug. Erfolgreiches Spiel verbindet mittelfristige Farbschwerpunkte mit kurzfristigem Blockieren und opportunistischen Effekten.",
+    "uncertainty_and_luck": "Die meisten aktuellen Optionen sind offen sichtbar. Zufall entsteht vor allem beim Nachfüllen des Markerrasters und beim Aufdecken neuer Karten; er verändert taktische Chancen, überstimmt aber gewöhnlich nicht die Qualität der Entscheidungen.",
+    "communication": "Verbale Kommunikation ist spielmechanisch nahezu bedeutungslos. Das Duell lebt von stiller Beobachtung, dem Lesen gegnerischer Prioritäten und gelegentlichen Reaktionen auf besonders scharfe Blockaden.",
+    "downtime_and_parallel_play": "Es gibt kaum formale Wartezeit, weil die Züge abwechselnd und meist kompakt sind. Sinnvolle Planung ist jedoch nur begrenzt parallel möglich, da jede Entnahme das Raster und jeder Kauf die Auslage verändert.",
+    "humor": "Das System zielt nicht auf Komik. Lachen oder Schadenfreude können bei einem knapp vereitelten Kauf entstehen, bleiben aber beiläufig und gruppenabhängig.",
+    "emotional_intensity": "Knappe Rennen, sichtbare Siegbedrohungen und das Wegnehmen einer Schlüsselkarte erzeugen Druck, Triumph und Frustration. Die Atmosphäre bleibt dennoch eher kontrolliert als dramatisch-chaotisch.",
+    "theme": "Das Sammeln von Edelsteinen, der Erwerb von Schmuckkarten und königliche Gunst passen oberflächlich zusammen, doch die räumlichen Entnahmeregeln und Siegbedingungen fühlen sich primär abstrakt und funktional an.",
+    "player_agency": "Die offene Informationslage, mehrere Handlungswege und flexible Privilegien geben ein starkes Gefühl von Kontrolle. Zufällige Nachfüllungen können Chancen verschieben, lassen aber meist mehrere sinnvolle Reaktionen zu.",
+    "mistakes_and_recovery": "Wer eine Siegbedrohung übersieht, dem Gegner eine starke Entnahme öffnet oder den eigenen Motor ineffizient ausrichtet, verliert oft entscheidendes Tempo. Privilegien und alternative Siegpfade ermöglichen Gegenwehr, doch ein sauber aufgebauter Vorsprung ist nicht leicht einzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "take_that"
+    ],
+    "description": "Die Interaktion entsteht vor allem aus dem vollständig geteilten Ressourcenraster und der gemeinsamen Kartenauslage. Eine Entnahme kann dem Gegner Farben verwehren, zugleich aber neue Linien öffnen; ein Kartenkauf kann dessen geplante Rabatt- oder Kronenkette unterbrechen. Sichtbare alternative Siegbedingungen machen die Beobachtung des Gegners unverzichtbar. Direkte Effekte wie Markerentzug verschärfen den Konflikt punktuell, während Privilegien besonders starke Züge teilweise ausgleichen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "resource_management",
+      "engine_building",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Man wägt räumlich mögliche Markerentnahmen, kurzfristig kaufbare Karten, dauerhafte Rabatte, Karteneffekte und mehrere Siegpfade gegeneinander ab. Da fast jede Aktion ein gemeinsames Angebot verändert, gehört die Bewertung des gegnerischen Folgezugs fest zur eigenen Entscheidung.",
+    "interesting_dilemmas": "Soll man die effizienteste Ressourcenkombination nehmen, obwohl sie dem Gegner ein Privileg oder eine noch bessere Linie eröffnet? Kauft man eine Karte für den eigenen Motor, blockiert man eine gegnerische Schlüsselkarte oder investiert man in Kronen beziehungsweise eine einzelne Farbe, um eine alternative Siegbedrohung aufzubauen? Auch das Nachfüllen des Rasters kann notwendig sein, verschafft dem Gegner aber Flexibilität und möglicherweise den ersten Zugriff auf neue Marker.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein einzelner Zug kann eine sofortige Siegchance öffnen oder eine Schlüsselkarte preisgeben. Frühere Ineffizienz wirkt zudem über verlorenes Tempo und schwächere Rabatte fort, ohne dass jede Fehlentscheidung automatisch irreparabel wäre.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Offene Karten, sichtbare Marker und bekannte Siegbedingungen machen die aktuelle Lage gut lesbar. Unsicherheit entsteht daraus, welchen Plan der Gegner priorisiert, welche Karten nach einem Kauf erscheinen und wie zufällig aus dem Beutel gezogene Marker das Raster beim Nachfüllen verändern.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Rivalisierende Schmuckmeister sammeln Edelsteine und Perlen, fertigen kostbare Werke und werben um königliche Gunst.",
+    "integration_level": "supported",
+    "description": "Ressourcen werden in Schmuckkarten und dauerhafte Produktionsvorteile umgewandelt, während Kronen königliche Anerkennung darstellen. Diese Zuordnung ist verständlich, doch das Spielerlebnis wird stärker vom abstrakten Rasterpuzzle, von Rabatten und Siegschwellen als von einer glaubhaften wirtschaftlichen oder erzählerischen Simulation getragen.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "methodical",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man prüft, welche Markerlinien der gegnerische Zug geöffnet hat, welche Karten nun erreichbar sind und ob eine Siegbedrohung entstanden ist. Weil sich die Lage unmittelbar verändert, beobachtet man den gegnerischen Zug aufmerksam und rechnet den eigenen Plan meist neu durch.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "satisfaction",
+      "cleverness",
+      "pressure",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "regret",
+      "surprise",
+      "confidence"
+    ],
+    "description": "Befriedigung entsteht aus effizienten Entnahmen, vorbereiteten Kaufketten und dem rechtzeitigen Erkennen gegnerischer Drohungen. Knappe Blockaden und plötzlich erreichbare Siegschwellen erzeugen Druck; eine übersehene Linie oder weggeschnappte Karte kann deutliche Frustration und Reue auslösen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude"
+    ],
+    "description": "Humor ist kein systematischer Schwerpunkt. Er entsteht höchstens aus der Reaktion auf eine besonders gemeine Blockade, einen unerwarteten Markerentzug oder einen knapp vereitelten Plan.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "stealing",
+      "positional_pressure",
+      "racing",
+      "take_that",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt ist eng, aber meist indirekt: Beide konkurrieren um dieselben Marker und Karten, verändern gegenseitig das Raster und zwingen einander zu defensiven Käufen. Bestimmte Karteneffekte können Marker direkt entfernen oder zusätzliche Tempozüge ermöglichen. Das fühlt sich konfrontativer an als ein paralleler Motorenbau, bleibt jedoch weitgehend kalkulierbar.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen alternierenden Zügen, deren Konsequenzen sofort sichtbar sind. Mit wachsendem Rabattmotor werden Käufe häufiger und Kombinationen schärfer; zusätzliche Aktionen können das Tempo punktuell beschleunigen. Der Spielfluss stockt vor allem dann, wenn mehrere Markerlinien, Karteneffekte und gegnerische Siegbedrohungen gleichzeitig durchgerechnet werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die formale Wartezeit ist gering, und der gegnerische Zug ist für die eigene Planung relevant. Vollständiges Vorausplanen ist kaum möglich, sodass Grübler dennoch spürbare Pausen verursachen können.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundaktionen sind überschaubar, doch gutes Spiel verlangt räumliche Vorausberechnung, Tempoeinschätzung und das gleichzeitige Überwachen mehrerer Siegbedingungen. Die strategische Tiefe entsteht stärker aus der Verzahnung weniger Systeme als aus Regelumfang.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Rabatte und Farbschwerpunkte aufgebaut. Markerentnahmen sind bereits interaktiv, doch die langfristige Richtung bleibt noch flexibel.",
+    "midgame": "Rabatte, Kronen und Karteneffekte verdichten die Möglichkeiten. Beide Seiten erkennen klarere Siegpfade, und Blockieren wird ebenso wichtig wie die eigene Effizienz.",
+    "endgame": "Mehrere sichtbare Schwellen können gleichzeitig in Reichweite geraten. Einzelne Entnahmen oder Käufe entscheiden darüber, ob man selbst abschließt oder einen gegnerischen Sieg gerade noch verhindert.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Zufällige Kartenreihenfolgen, wechselnde Markeranordnungen und mehrere Siegbedingungen erzeugen unterschiedliche taktische Lagen. Strategisch variieren Farbschwerpunkte, Kronenrennen, Prestigefortschritt und der Einsatz von Karteneffekten. Das Grundgerüst bleibt konstant, doch die gemeinsame Auslage sorgt dafür, dass sich konkrete Zugfolgen selten identisch entwickeln."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele sichtbare Folgewirkungen pro Zug",
+      "why_it_may_bother_some_players": "Markerlinien, offene Karten, Rabatte, Effekte und mehrere Siegschwellen lassen sich weit vorausberechnen; gründliche Spieler können dadurch den ansonsten schnellen Rhythmus bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Übersehene Siegbedrohungen und Tempoverluste",
+      "why_it_may_bother_some_players": "Eine geöffnete Markerlinie oder nicht blockierte Karte kann dem Gegner unmittelbar den entscheidenden Kauf ermöglichen, während ineffizienter Motoraufbau länger nachwirkt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Vorsprünge in Rabatten und Tempo verstärken sich",
+      "why_it_may_bother_some_players": "Wer günstiger kaufen und zusätzliche Aktionen verketten kann, zwingt den Rückliegenden oft in defensive Züge; Privilegien gleichen dies nur teilweise aus.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Duell unter einer Schmuckhandwerkskulisse",
+      "why_it_may_bother_some_players": "Die Mechanismen sind klar und elegant, erzeugen aber nur wenig Rollenidentifikation oder erzählerische Entwicklung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "take_that",
+      "aspect": "Punktuelle Markerentzüge und gezielte Blockaden",
+      "why_it_may_bother_some_players": "Obwohl der Konflikt meist kalkulierbar ist, können direkte Effekte und das bewusste Wegnehmen einer benötigten Karte als persönlich oder frustrierend empfunden werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte, hochgradig interaktive Duelle mit offener Information mögen",
+      "gerne räumliche Ressourcenpuzzles und Zugfolgen vorausberechnen",
+      "den gegnerischen Aufbau ebenso aufmerksam beobachten wie den eigenen",
+      "Motorenbau mit Blockieren, Tempodruck und taktischer Anpassung verbinden möchten",
+      "mehrere parallele Siegbedingungen und sichtbare Bedrohungen reizvoll finden",
+      "geringen Zufallseinfluss bei dennoch wechselnden taktischen Lagen bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Motor aufbauen möchten",
+      "gezieltes Wegnehmen von Ressourcen oder Schlüsselkarten frustrierend finden",
+      "starke thematische Immersion oder emergente Geschichten erwarten",
+      "bei offenen, weit berechenbaren Stellungen leicht ins Grübeln geraten",
+      "hohe Chancen auf eine späte Aufholjagd wünschen",
+      "soziale Kommunikation, Verhandlung oder gemeinsames Erzählen als Kern suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "reactive",
+      "spatial",
+      "engine_builder",
+      "race_like",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "methodical",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "spatial_resource_duel",
+      "high_interaction_engine_builder",
+      "tactical_open_information_race",
+      "shared_market_duel",
+      "multi_path_victory_race"
+    ],
+    "primary_experience_family": "Taktisches Ressourcen- und Engine-Building-Duell",
+    "secondary_experience_families": [
+      "Räumliches Entnahmepuzzle",
+      "Offenes Wettrennen mit mehreren Siegpfaden",
+      "Interaktives Markt- und Tempomanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Splendor Duel ist ein konzentriertes Ressourcen- und Engine-Building-Duell mit offener Information. Man entnimmt Edelsteine und Perlen nach räumlichen Regeln aus einem gemeinsamen Raster, kauft Karten und baut dauerhafte Rabatte sowie Prestige, Kronen und Farbschwerpunkte auf. Der Kernreiz liegt in der doppelten Wirkung fast jedes Zuges: Er verbessert die eigene Position, verändert aber zugleich die Optionen des Gegners. Mehrere Siegbedingungen erzeugen sichtbare Bedrohungen und zwingen zu Blockaden, Tempomanagement und taktischer Anpassung. Zufall beim Nachfüllen und Aufdecken schafft Abwechslung, während Entscheidungen den Ausgang deutlich stärker prägen. Die Atmosphäre ist still, analytisch und zunehmend angespannt; Kommunikation und Thema spielen nur Nebenrollen. Besonders passend ist es für Spieler, die räumliche Planung, direkte Konkurrenz um gemeinsame Angebote und knappe, kontrollierte Duelle mögen.",
+    "preference_match_signals": [
+      "mag hochinteraktive Duelle",
+      "mag räumliche Ressourcenpuzzles",
+      "mag offene Information und hohe Kontrolle",
+      "mag taktische Anpassung",
+      "mag Engine Building mit Blockaden",
+      "mag mehrere Siegpfade",
+      "mag geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine gezielte Ressourcenverweigerung",
+      "möchte ungestört einen eigenen Motor aufbauen",
+      "erwartet starke thematische Immersion",
+      "mag keine bestrafenden Tempoverluste",
+      "möchte hohe Comeback-Chancen",
+      "sucht kommunikatives oder humorvolles Spiel"
+    ],
+    "comparison_keywords": [
+      "duel",
+      "high_interaction",
+      "spatial_drafting",
+      "resource_management",
+      "engine_building",
+      "shared_market",
+      "blocking",
+      "open_information",
+      "tactical",
+      "multi_path_victory",
+      "tempo",
+      "low_luck",
+      "low_downtime"
+    ],
+    "embedding_text": "Splendor Duel ist ein enges, weitgehend offen informiertes Ressourcen- und Engine-Building-Duell. Spieler entnehmen Edelsteine und Perlen nach räumlichen Vorgaben aus einem gemeinsamen Raster, kaufen Karten und erhalten dauerhafte Farbrabatte, Prestige, Kronen sowie taktische Soforteffekte. Jede Entnahme ist zugleich Optimierung und Interaktion: Sie kann benötigte Ressourcen sichern, dem Gegner Farben verwehren, aber auch eine bessere Linie für dessen nächsten Zug öffnen. Die gemeinsame Kartenauslage verstärkt das Rennen, weil Schlüsselrabatte, Kronen und Effekte weggeschnappt oder defensiv gekauft werden können. Mehrere Siegbedingungen verlangen ständige Bedrohungsanalyse; ein Gegner kann über Prestige, Kronen oder starke Konzentration in einer Farbe gefährlich werden. Das Spiel belohnt mittelfristige Planung, effiziente Kaufketten, räumliche Vorausberechnung und flexibles Reagieren. Zufall entsteht beim Aufdecken von Karten und Nachfüllen des Markerrasters, beeinflusst vor allem taktische Gelegenheiten und lässt die hohe Entscheidungsautonomie bestehen. Kommunikation ist kaum erforderlich, die Atmosphäre meist still, methodisch und zunehmend angespannt. Das Schmuckthema unterstützt die Ressourcenlogik, bleibt jedoch gegenüber dem abstrakten Duellpuzzle im Hintergrund. Typische Emotionen sind Befriedigung über effiziente Züge, Druck durch sichtbare Siegschwellen und Frustration über blockierte Karten. Mögliche Reibungspunkte sind Grübelpotenzial, bestrafende Tempoverluste und begrenzte Aufholmöglichkeiten. Besonders passend ist das Spiel für Freunde kontrollierter, interaktiver Duelle mit wenig Downtime."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": []
+  }
+}

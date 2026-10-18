@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dixit: Anniversary",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Dixit um neue, wortlose Bildkarten, die von Illustratoren früherer Dixit-Sets gestaltet wurden. Im Grundspiel gibt eine Person zu einer Bildkarte einen Hinweis, während die anderen passende Täuschungskarten beisteuern und anschließend über die ursprüngliche Karte abstimmen. Der Reiz liegt im Austarieren von Verständlichkeit und Mehrdeutigkeit sowie darin, Assoziationen der Mitspielenden einzuschätzen.",
+    "core_hook": "Die Jubiläumskarten bündeln unterschiedliche vertraute Illustrationsstile in einem Set und erweitern damit vor allem den gemeinsamen Assoziationsraum von Dixit.",
+    "player_mindset": "Welche Andeutung verstehen einige Mitspielende, ohne dass sie für alle offensichtlich wird, und welche eigene Karte kann glaubwürdig als Ursprung eines fremden Hinweises durchgehen?",
+    "one_paragraph_summary": "Dixit: Anniversary verändert das Grundsystem nicht, sondern liefert zusätzliche Bildkarten für das kommunikative Assoziations- und Bluffspiel Dixit. Hinweise sollen weder zu eindeutig noch zu unverständlich sein; zugleich versucht man, mit einer eigenen Karte andere Stimmen anzulocken und beim Abstimmen die Denkweise der hinweisgebenden Person zu lesen. Das Erlebnis ist kreativ, gesprächig und stark gruppenabhängig. Zufall bestimmt vor allem die Kartenhand, während Erfolg wesentlich aus Menschenkenntnis, gemeinsamem kulturellem Bezug und geschickter Mehrdeutigkeit entsteht."
+  },
+  "core_experience": {
+    "what_you_do": "Die Erweiterung wird in Dixit eingemischt und fügt neue Bildmotive hinzu. Eine hinweisgebende Person wählt eine Handkarte und nennt dazu ein Wort, einen Satz, ein Zitat, ein Geräusch oder eine andere Assoziation. Die übrigen wählen verdeckt möglichst passende eigene Karten; danach werden alle Beiträge gemischt, ausgelegt und die ursprüngliche Karte wird per Abstimmung gesucht. Dabei versucht man zugleich, fremde Stimmen auf die eigene Täuschungskarte zu ziehen.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Mehrdeutige Hinweise erfinden",
+        "explanation": "Die surrealen Motive lassen viele Deutungen zu. Gute Hinweise verbinden persönliche Assoziation mit bewusster Unschärfe, statt lediglich das Bild zu beschreiben."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Den Assoziationsraum der Gruppe lesen",
+        "explanation": "Man schätzt ein, welche Erinnerungen, Begriffe und kulturellen Bezüge bestimmte Mitspielende teilen und wie wörtlich oder abstrakt sie einen Hinweis verstehen."
+      },
+      {
+        "type": "bluffing",
+        "label": "Plausible Bildköder ausspielen",
+        "explanation": "Als nicht hinweisgebende Person sucht man eine Karte, die überzeugend zum Hinweis passt und dadurch Stimmen von anderen erhalten kann."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Deutungen entdecken",
+        "explanation": "Die Auflösung macht sichtbar, wie unterschiedlich dieselben Bilder und Hinweise gelesen werden, und erzeugt dadurch Gespräch, Überraschung und gelegentliche Komik."
+      }
+    ],
+    "distinctive_traits": [
+      "Als reine Kartenerweiterung verändert das Set keine Regeln, sondern vergrößert die Vielfalt möglicher Hinweise, Täuschungen und Bildkombinationen.",
+      "Die Motive stammen von Illustratoren früherer Dixit-Veröffentlichungen und verbinden dadurch mehrere visuelle Handschriften in einem bewusst rückblickenden Set.",
+      "Die Bilder sind wortlos und stark mehrdeutig, sodass Sprachabhängigkeit vor allem durch die frei formulierten Hinweise der Gruppe entsteht.",
+      "Der Erfolg eines Hinweises hängt nicht von objektiver Richtigkeit ab, sondern davon, ob er für genau den richtigen Teil der Gruppe zugänglich ist.",
+      "Die Karten gewinnen ihren spielerischen Wert aus dem Mischen mit einem Dixit-Grundspiel oder einer kompatiblen eigenständigen Ausgabe; allein bilden sie kein vollständiges Spiel."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 5,
+    "thematic_integration": 2,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Entscheidung bezieht sich auf die Wahrnehmung anderer: Hinweise werden für konkrete Menschen formuliert, Täuschungskarten konkurrieren um deren Stimmen und Abstimmungen verlangen soziale Interpretation. Die Interaktion bleibt überwiegend indirekt und selten aggressiv.",
+    "tension": "Spannung entsteht vor allem beim Aufdecken und Abstimmen: War der Hinweis zu offensichtlich, zu privat oder genau richtig dosiert? Der Druck ist meist leicht und spielerisch statt existenziell.",
+    "confrontation": "Man täuscht einander und konkurriert um Stimmen, greift jedoch keine aufgebauten Positionen an. Schadenfreude und Rivalität können vorkommen, ohne dass das System harte Konfrontation verlangt.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Man reagiert auf die aktuelle Kartenhand, den jeweiligen Hinweis und das bisher beobachtete Assoziationsverhalten der Gruppe.",
+    "uncertainty_and_luck": "Die Kartenhand begrenzt, welche Hinweise und Täuschungen verfügbar sind; die größere Unsicherheit liegt jedoch in den Interpretationen und Entscheidungen der Mitspielenden. Zufall schafft kreative Ausgangslagen, entscheidet aber nicht allein über gelungene Hinweise.",
+    "communication": "Freie Hinweise sind der Kern des Systems, und die Auflösung lädt zu Erklärungen und Gesprächen über Bilddeutungen ein. Die spielrelevante Kommunikation ist während der Auswahl begrenzt, damit keine zusätzlichen Hinweise verraten werden.",
+    "downtime_and_parallel_play": "Nach einem Hinweis suchen alle übrigen gleichzeitig eine passende Karte und stimmen anschließend weitgehend parallel ab. Nur die kreative Suche der hinweisgebenden Person kann gelegentlich eine kurze Pause erzeugen.",
+    "humor": "Komik entsteht aus unerwartet passenden Täuschungskarten, schiefen Assoziationen und den Erklärungen nach der Auflösung. Wie häufig gelacht wird, hängt stark von Hinweisstil und Gruppenkultur ab.",
+    "emotional_intensity": "Überraschung, Freude über einen treffenden Hinweis und leichte Frustration über missverstandene Assoziationen prägen die Partie. Die niedrige Fehlerhärte hält die emotionale Fallhöhe meist moderat.",
+    "theme": "Die Erweiterung besitzt kein simuliertes Thema; ihre fantasievollen Bilder liefern vielmehr offene Motive und kleine visuelle Szenen. Die Illustrationen sind funktional zentral, aber nicht Ausdruck einer mechanisch integrierten Spielwelt.",
+    "player_agency": "Die Wahl von Hinweis, Täuschungskarte und Stimme ist bedeutsam und erlaubt viel persönlichen Ausdruck. Eine unpassende Kartenhand oder unvorhersehbare Gruppendeutungen begrenzen die Kontrolle über das Ergebnis.",
+    "mistakes_and_recovery": "Ein zu eindeutiger oder zu obskurer Hinweis kostet gewöhnlich nur in einer einzelnen Runde Punkte. Da keine langfristige Position beschädigt wird und Wertungen schwanken können, bleiben Aufholchancen gut."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange",
+      "racing"
+    ],
+    "description": "Die Mitspielenden sind zugleich Publikum, Rätsel und Konkurrenz. Man kalibriert Hinweise auf ihr Wissen, legt irreführende Karten aus und versucht beim Abstimmen, Absicht von Zufall zu unterscheiden. Niemand blockiert oder zerstört etwas direkt, doch ohne aufmerksames Lesen der Gruppe verliert das Spiel seinen Kern.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "hand_management",
+      "opportunism",
+      "prioritization"
+    ],
+    "description": "Die Entscheidungen sind kompakt, aber offen: Als hinweisgebende Person wählt man Bild und Formulierung so, dass der Hinweis selektiv verständlich bleibt. Die anderen vergleichen ihre Hand mit dem Hinweis, wählen den glaubwürdigsten Köder und lesen anschließend die gesamte Auslage.",
+    "interesting_dilemmas": "Ein konkreter Hinweis ist leichter zu verstehen, kann aber allen die Lösung verraten; ein persönlicher oder abstrakter Hinweis kann einzelne Personen erreichen, riskiert jedoch völliges Unverständnis. Beim Täuschen konkurriert die stärkste passende Karte mit dem Wunsch, vielseitige Karten für spätere Runden zu behalten.",
+    "mistake_impact": "low",
+    "mistake_description": "Schlecht kalibrierte Hinweise oder unplausible Täuschungskarten wirken meist nur auf die aktuelle Wertung. Sie können außerdem nützliche Informationen darüber liefern, wie die Gruppe denkt.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "simultaneous_choices",
+      "asymmetric_information"
+    ],
+    "description": "Niemand kennt die fremden Hände oder die eingereichten Karten, und nur die hinweisgebende Person kennt zunächst die gesuchte Lösung. Selbst nach dem Auslegen bleibt offen, welche Assoziation beabsichtigt war und welche Karte zufällig besonders gut passt.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Surreale, traumartige Bildwelten und eine Jubiläumsrückschau auf verschiedene Dixit-Illustrationsstile",
+    "integration_level": "decorative",
+    "description": "Es gibt keine fortlaufende Handlung oder feste Rolle. Die Bildwelten sind dennoch nicht bloß Schmuck, weil ihre Details und Mehrdeutigkeit das gesamte Assoziationsspiel ermöglichen; thematisch simuliert wird jedoch nichts.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "playful",
+      "conversational",
+      "creative",
+      "focused"
+    ],
+    "what_happens_between_turns": "Während die hinweisgebende Person nach einer Formulierung sucht, betrachten die anderen ihre Karten und warten auf den Hinweis. Danach wählen alle gleichzeitig, beobachten die Auslage, stimmen ab und diskutieren nach der Auflösung häufig, warum bestimmte Bilder passend oder irreführend wirkten.",
+    "communication_style": [
+      "table_talk",
+      "creative_expression",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "surprise",
+      "cleverness",
+      "delight"
+    ],
+    "secondary": [
+      "laughter",
+      "anticipation",
+      "satisfaction",
+      "frustration",
+      "camaraderie"
+    ],
+    "description": "Die stärksten Momente entstehen, wenn ein scheinbar seltsamer Hinweis für einige Personen plötzlich einleuchtet oder eine Täuschungskarte überzeugender wirkt als das Original. Missverständnisse können kurz frustrieren, werden aber oft selbst zum Gesprächs- oder Lachanlass."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads",
+      "absurd_situations"
+    ],
+    "description": "Das System produziert keine festen Pointen. Humor entsteht aus überraschenden Bild-Hinweis-Kombinationen, völlig unterschiedlichen Gedankengängen und der Erkenntnis, dass eine vermeintlich eindeutige Assoziation für andere absurd war.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "bluffing",
+      "racing"
+    ],
+    "description": "Die Konkurrenz besteht darin, die richtige Karte zu erkennen und mit eigenen Bildern Stimmen abzufangen. Es gibt keine direkten Angriffe, keinen Besitzverlust und kaum Möglichkeiten, gezielt eine bestimmte Person zu schädigen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Runden folgen einem klaren Rhythmus aus Hinweis, simultaner Kartenauswahl, Auslage, Abstimmung und Auflösung. Kreative Denkpausen wechseln mit schnellen, sozialen Aha-Momenten.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die meisten Entscheidungen erfolgen gleichzeitig und fremde Beiträge sind unmittelbar relevant. Verzögerungen entstehen hauptsächlich, wenn jemand lange nach einem Hinweis oder einer passenden Handkarte sucht.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Das Grundverfahren ist schnell verständlich; die eigentliche Meisterschaft liegt in der gruppenspezifischen Dosierung von Hinweisen und im Erkennen plausibler Täuschungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Runden dienen oft dazu, den Abstraktionsgrad, gemeinsame Referenzen und die Risikobereitschaft der Gruppe einzuschätzen.",
+    "midgame": "Mit wachsendem Wissen über typische Hinweise und Denkweisen werden Täuschungen gezielter, Insiderbezüge wahrscheinlicher und Abstimmungen psychologischer.",
+    "endgame": "Das Ende wird durch die Wertungsbedingung des verwendeten Dixit-Grundspiels bestimmt. Es kann ein enges Rennen erzeugen, bleibt aber eher eine letzte Auflösung als ein dramatischer Höhepunkt.",
+    "tension_curve": "variable",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Die zusätzlichen Motive erhöhen die Zahl möglicher Hände, Auslagen und Hinweis-Kombinationen deutlich, besonders wenn sie mit anderen Sets gemischt werden. Das Regelsystem bleibt unverändert; die größte Varianz entsteht durch wechselnde Gruppen, persönliche Referenzen und neue Deutungen bekannter Bilder."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamen Referenzen und Hinweisstil",
+      "why_it_may_bother_some_players": "Sehr unterschiedliche kulturelle Hintergründe oder eine Gruppe mit wenig Freude an freien Assoziationen können Hinweise beliebig oder unverständlich wirken lassen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Keine eigenständige Spielerfahrung",
+      "why_it_may_bother_some_players": "Das Set erweitert nur den Kartenpool und benötigt die Regeln sowie weiteres Spielmaterial einer kompatiblen Dixit-Ausgabe.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "other",
+      "aspect": "Offene kreative Aufgaben",
+      "why_it_may_bother_some_players": "Wer ungern spontan Hinweise erfindet oder persönliche Assoziationen vor einer Gruppe äußert, kann sich besonders in der hinweisgebenden Rolle unter Druck gesetzt fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Unterschiedlich brauchbare Kartenhände",
+      "why_it_may_bother_some_players": "Manche Hände bieten für einen Hinweis mehrere überzeugende Köder, andere kaum einen; dadurch ist die eigene Erfolgschance nicht immer gleich gut kontrollierbar.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Unveränderte Rundenstruktur",
+      "why_it_may_bother_some_players": "Die Erweiterung bringt neue Bilder, aber keine neuen Entscheidungen oder Regelvarianten. Wer vom Jubiläumsset mechanische Neuerungen erwartet, erhält vor allem mehr Inhalt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrdeutige Hinweise erfinden und Bilder frei interpretieren",
+      "Freude daran haben, Denkweisen und gemeinsame Referenzen ihrer Mitspielenden einzuschätzen",
+      "soziale Interaktion ohne aggressive direkte Angriffe bevorzugen",
+      "über überraschende Assoziationen und Fehlinterpretationen sprechen und lachen möchten",
+      "ihren vorhandenen Dixit-Kartenpool um unterschiedliche Illustrationsstile erweitern wollen",
+      "kurze taktische Kreativentscheidungen langfristiger Planung vorziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine eigenständig spielbare Erweiterung oder neue Mechanismen erwarten",
+      "offene kreative Aufgaben und spontane Hinweise unangenehm finden",
+      "Erfolg möglichst unabhängig von Gruppenkultur und gemeinsamen Referenzen bestimmen möchten",
+      "hohe strategische Planbarkeit oder langfristigen Aufbau suchen",
+      "subjektive Bilddeutung und schwer kontrollierbare Abstimmungen frustrierend finden",
+      "mit dem grundlegenden Dixit-Ablauf bereits wenig anfangen können"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "creative",
+      "bluff_heavy",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "reactive",
+      "playful",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "creative_association_game",
+      "social_bluffing",
+      "image_interpretation_game",
+      "group_reading_game",
+      "conversational_party_game"
+    ],
+    "primary_experience_family": "Kreatives Assoziations- und Bildinterpretationsspiel",
+    "secondary_experience_families": [
+      "Soziales Bluffspiel",
+      "Kommunikatives Partyspiel",
+      "Psychologisches Einschätzungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dixit: Anniversary ist eine reine Kartenerweiterung für Dixit und ergänzt dessen Bildpool um Motive verschiedener früherer Illustratoren. Im zugrunde liegenden Spiel formuliert eine Person zu einer eigenen Bildkarte einen mehrdeutigen Hinweis; die anderen reichen passende Täuschungskarten ein und suchen anschließend per Abstimmung das Original. Der Kernreiz liegt in kreativer Hinweisgebung, sozialer Einschätzung und glaubwürdigem Bluffen. Die Interaktion ist hoch, aber kaum konfrontativ, Entscheidungen sind kurzfristig und die meisten Phasen laufen parallel. Zufällige Kartenhände beeinflussen die Möglichkeiten, wichtiger bleibt jedoch, wie gut man gemeinsame Referenzen und Denkweisen der Gruppe liest. Das Set passt besonders zu Gruppen, die freie Assoziation, überraschende Deutungen und Gespräch mögen; es bietet keine neuen Regeln und funktioniert nicht eigenständig.",
+    "preference_match_signals": [
+      "mag kreative Bildassoziationen",
+      "mag soziale Einschätzung",
+      "mag Bluffen ohne direkte Angriffe",
+      "mag hohe Interaktion",
+      "mag paralleles Spielen",
+      "mag gruppenabhängigen Humor",
+      "sucht zusätzliche Inhalte für Dixit"
+    ],
+    "preference_mismatch_signals": [
+      "sucht eine eigenständig spielbare Erweiterung",
+      "erwartet neue Mechanismen",
+      "mag keine offenen kreativen Aufgaben",
+      "möchte langfristig strategisch planen",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte geringe subjektive Unsicherheit"
+    ],
+    "comparison_keywords": [
+      "creative_association",
+      "image_interpretation",
+      "social_bluffing",
+      "psychological_reading",
+      "high_interaction",
+      "low_confrontation",
+      "simultaneous",
+      "group_dependent",
+      "low_downtime",
+      "expansion_content"
+    ],
+    "embedding_text": "Dixit: Anniversary erweitert Dixit ausschließlich um neue, wortlose Bildkarten und benötigt eine kompatible Grundausgabe. Die Motive stammen von mehreren Illustratoren früherer Dixit-Sets und verbinden unterschiedliche surreale, traumartige Bildsprachen. Im Grundablauf wählt die hinweisgebende Person eine Handkarte und formuliert eine Assoziation, die weder für alle offensichtlich noch für alle unverständlich sein sollte. Die übrigen reichen gleichzeitig eigene Karten als plausible Köder ein; anschließend wird die ursprüngliche Karte in der gemischten Auslage gesucht. Zentrale Entscheidungen betreffen kreative Mehrdeutigkeit, Handmanagement, Bluff und psychologisches Lesen der Gruppe. Interaktion und Kommunikation sind hoch, direkte Konfrontation dagegen gering. Spannung entsteht beim Abstimmen und Aufdecken: Ein fremdes Bild kann unerwartet besser zum Hinweis passen als das Original. Langfristige Planung ist kaum relevant; man reagiert taktisch auf Kartenhand, Hinweis und beobachtete Denkweisen. Zufall bestimmt die verfügbaren Bilder, während die größere Unsicherheit aus subjektiven Deutungen und simultanen Entscheidungen entsteht. Das Spielgefühl ist sozial, verspielt und häufig humorvoll, wobei Humor und Erfolg stark von gemeinsamen Referenzen und der Bereitschaft zu freier Assoziation abhängen. Die meisten Phasen laufen parallel, daher bleibt die Wartezeit niedrig. Die Erweiterung erhöht Inhalts- und Kombinationsvielfalt, verändert aber weder Rundenstruktur noch Mechanismen. Sie passt zu Gruppen, die kreative Hinweise, Bildinterpretation und sanftes Bluffen mögen, weniger zu Menschen, die objektive Lösungen, langfristige Strategie oder eine eigenständige Erweiterung suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Einzelne Motive können je nach Druckauflage oder regionaler Produktfassung geringfügig anders präsentiert sein; dies verändert das beschriebene Spielerlebnis nicht.",
+      "Dramaturgie und genaue Wertungswirkung richten sich nach der verwendeten Dixit-Grundausgabe, da Anniversary selbst nur Karten ergänzt."
+    ]
+  }
+}

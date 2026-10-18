@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Just One",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kooperativen Wortspiel versucht jeweils eine ratende Person, einen geheimen Begriff anhand einzelner Hinweise der anderen zu erkennen. Identische Hinweise werden vor dem Raten entfernt, weshalb alle möglichst eindeutig, aber zugleich originell denken müssen. Das Spiel fühlt sich leicht, kommunikativ und oft überraschend komisch an.",
+    "core_hook": "Alle schreiben unabhängig genau einen Hinweis, doch doppelte Hinweise verschwinden und machen naheliegende Einfälle riskant.",
+    "player_mindset": "Welcher einzelne Hinweis führt zuverlässig zum Begriff, ohne so offensichtlich zu sein, dass jemand anderes denselben schreibt?",
+    "one_paragraph_summary": "Just One verdichtet kooperatives Begrifferaten auf ein einfaches Dilemma: Ein Hinweis muss verständlich genug sein, um zu helfen, aber ungewöhnlich genug, um nicht mit einem anderen Hinweis zu kollidieren. Dadurch denkt man nicht nur über den gesuchten Begriff, sondern auch über die Assoziationen der Gruppe nach. Die kurzen Runden erzeugen wenig Wartezeit, häufige Aha-Momente und Humor durch gestrichene Hinweise, kreative Umwege und spektakuläre Fehlinterpretationen. Erfolg hängt weniger von langfristiger Strategie als von Wortgefühl, Perspektivübernahme und einem guten Gespür für die Mitspielenden ab."
+  },
+  "core_experience": {
+    "what_you_do": "Eine Person sieht den gesuchten Begriff nicht, während alle anderen unabhängig je einen Ein-Wort-Hinweis notieren. Vor dem Raten vergleichen die Hinweisgebenden ihre Wörter und entfernen identische beziehungsweise regelgemäß gleichartige Hinweise. Die ratende Person versucht anschließend, den Begriff aus den verbleibenden Hinweisen abzuleiten.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Originelle Ein-Wort-Hinweise",
+        "explanation": "Man sucht eine Assoziation, die zugleich präzise, regelkonform und weniger naheliegend als die Einfälle der anderen ist."
+      },
+      {
+        "type": "cooperation",
+        "label": "Kooperatives Begrifferaten",
+        "explanation": "Alle arbeiten auf ein gemeinsames Ergebnis hin, ohne dass eine Person die Hinweise der anderen koordinieren kann."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Gedanken der Gruppe antizipieren",
+        "explanation": "Die zentrale Herausforderung besteht darin, vorherzusehen, welche offensichtlichen Hinweise andere vermutlich ebenfalls wählen."
+      },
+      {
+        "type": "deduction",
+        "label": "Bedeutung aus wenigen Hinweisen erschließen",
+        "explanation": "Die ratende Person verbindet unterschiedlich direkte Assoziationen und muss Mehrdeutigkeiten sinnvoll auflösen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsame Aha- und Fehlermomente",
+        "explanation": "Kollisionen, unerwartete Gedankengänge und Fehlinterpretationen erzeugen den größten Teil der Tischdynamik."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Streichen doppelter Hinweise verwandelt die naheliegendste Assoziation von einer sicheren Hilfe in ein soziales Risiko.",
+      "Die Beschränkung auf ein einziges Wort zwingt zu prägnanten Hinweisen und lässt bewusst Raum für Interpretation.",
+      "Die Hinweisgebenden kooperieren, dürfen ihre Einfälle aber vor dem Aufdecken nicht abstimmen.",
+      "Missverständnisse sind meist kurz und unterhaltsam, weil unmittelbar sichtbar wird, wie unterschiedlich Menschen Begriffe verknüpfen.",
+      "Die wechselnde Rolle der ratenden Person sorgt dafür, dass kreative Hinweisgebung und deduktives Kombinieren einander abwechseln."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 5,
+    "confrontation": 0,
+    "planning": 2,
+    "tactical_adaptation": 4,
+    "uncertainty": 7,
+    "luck_influence": 3,
+    "communication": 7,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 9,
+    "humor": 7,
+    "emotional_intensity": 5,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Hinweise werden zwar unabhängig geschrieben, erhalten ihren Wert aber erst im Verhältnis zu den Einfällen der anderen. Kollisionen entfernen Informationen, und die ratende Person interpretiert das gemeinsame Hinweisbild.",
+    "tension": "Kleine Spannungsspitzen entstehen beim gleichzeitigen Aufdecken, beim Streichen von Dopplungen und unmittelbar vor der Antwort. Der Grundton bleibt locker.",
+    "confrontation": "Es gibt keine gegnerischen Ziele oder Angriffe; selbst misslungene Hinweise und Kollisionen sind Teil einer gemeinsamen Aufgabe.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Jede Runde ist ein neues, kompaktes Problem; Anpassung zeigt sich vor allem darin, aus früheren Kollisionen etwas über die Denkweise der Gruppe zu lernen.",
+    "uncertainty_and_luck": "Unsicherheit entsteht hauptsächlich aus den unabhängig gewählten Hinweisen, den Assoziationen der ratenden Person und den zufällig verfügbaren Begriffen. Zufall setzt die Aufgabe, entscheidet sie aber selten ohne den Einfluss der Gruppe.",
+    "communication": "Verbale Kommunikation ist rund um Auflösung, Reaktionen und Diskussionen lebhaft, während die eigentliche Hinweiswahl bewusst ohne Abstimmung erfolgt. Die spielrelevante Information wird vor allem schriftlich übermittelt.",
+    "downtime_and_parallel_play": "Fast alle Hinweisgebenden denken und schreiben gleichzeitig. Nur die ratende Person wartet kurz, während die Hinweise entstehen, bleibt danach aber Mittelpunkt der Runde.",
+    "humor": "Komik entsteht aus identischen Einfällen, seltsam indirekten Hinweisen, überraschenden Assoziationen und Antworten, die aus Sicht der ratenden Person vollkommen plausibel wirken.",
+    "emotional_intensity": "Das Spiel erzeugt kurze Momente von Erwartung, Erleichterung, Freude und gutmütiger Frustration, bleibt aber selten emotional schwer oder anhaltend angespannt.",
+    "theme": "Es gibt kaum ein eigenständiges Thema; die Aktivität ist unmittelbar ein abstraktes, geselliges Wort- und Assoziationsspiel.",
+    "player_agency": "Die Qualität der Hinweise und die Interpretation bestimmen den Erfolg deutlich. Einschränkungen durch Wortauswahl und unvorhersehbare Mitspielerassoziationen verhindern jedoch vollständige Kontrolle.",
+    "mistakes_and_recovery": "Ein zu offensichtlicher, unklarer oder regelwidriger Hinweis kostet höchstens eine einzelne Aufgabe. Da die Runden weitgehend unabhängig sind, kann die Gruppe sofort wieder erfolgreich sein."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "shared_incentives"
+    ],
+    "description": "Die Interaktion ist indirekt, aber zentral: Hinweisgebende dürfen sich nicht koordinieren und müssen dennoch gedanklich berücksichtigen, was die anderen wahrscheinlich schreiben. Die ratende Person ist vollständig auf das gemeinsam erzeugte Informationsmuster angewiesen. Nach der Auflösung führen Kollisionen und ungewöhnliche Hinweise häufig zu lebhaften Gesprächen.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "deduction",
+      "risk_management",
+      "prioritization"
+    ],
+    "description": "Die Hinweisgebenden wählen zwischen direkten, aber kollisionsgefährdeten Begriffen und originelleren, aber möglicherweise schwer verständlichen Assoziationen. Die ratende Person bewertet, welche Hinweise eng zusammengehören, welche mehrdeutig sind und welche möglicherweise auf Umwegen zum Ziel führen.",
+    "interesting_dilemmas": "Ein offensichtlicher Hinweis ist meist leicht zu verstehen, kann aber durch eine Dopplung vollständig verschwinden. Ein ungewöhnlicher Hinweis bleibt eher liegen, riskiert jedoch, die ratende Person in die falsche Richtung zu schicken.",
+    "mistake_impact": "low",
+    "mistake_description": "Schwache Hinweise oder vorschnelle Antworten beeinträchtigen gewöhnlich nur die aktuelle Aufgabe. Es gibt kaum langfristige Folgewirkungen.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "medium"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "simultaneous_choices",
+      "card_draw",
+      "opponent_actions"
+    ],
+    "description": "Niemand weiß beim Schreiben, welche Hinweise die anderen wählen. Die ratende Person kennt weder den Zielbegriff noch die gestrichenen Hinweise und muss mit einem unvollständigen, gelegentlich widersprüchlichen Informationsbild arbeiten. Die zufällige Begriffsauswahl verändert Schwierigkeit und Assoziationsraum.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability",
+      "tactical_variability",
+      "accessibility"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Gemeinsames Erraten alltäglicher Begriffe durch einzelne Wortassoziationen",
+    "integration_level": "decorative",
+    "description": "Just One besitzt keine ausgeprägte fiktionale Welt oder Rollenidentität. Die Regeln bilden direkt eine Wortspielaufgabe ab; ein darüber hinausgehendes Thema trägt das Erlebnis nicht.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "collaborative",
+      "playful",
+      "conversational",
+      "focused"
+    ],
+    "what_happens_between_turns": "Die Hinweisgebenden denken und schreiben gleichzeitig, vergleichen anschließend ihre Wörter und reagieren auf Kollisionen. Die ratende Person wartet während des Schreibens kurz, ist beim Aufdecken und Kombinieren aber aktiv im Zentrum. Nach einer Antwort werden Gedankengänge häufig spontan erklärt und kommentiert.",
+    "communication_style": [
+      "information_sharing",
+      "restricted_communication",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "delight",
+      "laughter",
+      "anticipation",
+      "cleverness",
+      "camaraderie"
+    ],
+    "secondary": [
+      "surprise",
+      "satisfaction",
+      "frustration",
+      "relief",
+      "curiosity"
+    ],
+    "description": "Der typische emotionale Rhythmus besteht aus konzentrierter Hinweissuche, gespannter Erwartung beim Aufdecken und einer schnellen Auflösung in Freude, Lachen oder milde Frustration. Besonders befriedigend sind ungewöhnliche Hinweise, die genau verstanden werden, oder scheinbar disparate Wörter, die plötzlich zusammenpassen."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "player_interaction",
+      "social_misreads",
+      "unexpected_outcomes",
+      "absurd_situations",
+      "table_talk",
+      "creative_expression"
+    ],
+    "description": "Das Regelprinzip begünstigt komische Momente, wenn mehrere Personen exakt denselben Gedanken haben, ein vermeintlich genialer Hinweis unverständlich bleibt oder die ratende Person aus den Resten eine unerwartete Antwort konstruiert. Wie stark diese Momente ausgespielt werden, hängt von der Gesprächsfreude der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Alle verfolgen dasselbe Ziel. Das unbeabsichtigte Neutralisieren identischer Hinweise kann wie ein kleiner Rückschlag wirken, ist aber keine feindliche Handlung.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie besteht aus kurzen, klaren Zyklen: Begriff wählen, gleichzeitig Hinweise schreiben, Dopplungen entfernen, raten und auflösen. Dieser Rhythmus ist leicht verständlich und hält die Beteiligung hoch, kann aber ins Stocken geraten, wenn jemand lange nach einem besonders originellen Hinweis sucht.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Durch simultanes Schreiben gibt es für Hinweisgebende fast keine Wartezeit. Die ratende Person hat eine kurze passive Phase, die meist durch Neugier auf die entstehenden Hinweise getragen wird.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist unmittelbar zugänglich. Besser wird man vor allem darin, die Assoziationsmuster der Gruppe einzuschätzen und Hinweise zwischen Offensichtlichkeit und Verständlichkeit auszubalancieren.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die erste Aufgabe etabliert schnell, wie direkt oder eigenwillig die Gruppe Hinweise formuliert und wie streng Grenzfälle bei Dopplungen behandelt werden.",
+    "midgame": "Mit jeder Runde wächst das Gespür für typische Assoziationen der Mitspielenden. Wiederkehrende Kollisionen und gelungene ungewöhnliche Hinweise prägen den gemeinsamen Rhythmus.",
+    "endgame": "Die letzten Aufgaben können durch den Blick auf das gemeinsame Ergebnis etwas mehr Gewicht erhalten, bleiben strukturell aber ähnlich wie frühere Runden.",
+    "tension_curve": "flat",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Viele mögliche Begriffe und unterschiedliche gewählte Zielwörter liefern reichlich inhaltliche Abwechslung, während der grundlegende Ablauf konstant bleibt. Besonders stark verändert sich das Erlebnis mit der Gruppe: gemeinsames Wissen, Sprache, kulturelle Bezüge und persönliche Assoziationen bestimmen, welche Hinweise funktionieren oder kollidieren."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von gemeinsamem Sprach- und Assoziationsraum",
+      "why_it_may_bother_some_players": "Große Unterschiede bei Wortschatz, kulturellen Bezügen oder Sprachsicherheit können Hinweise ungleich zugänglich machen und einzelne Personen benachteiligen.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rundenablauf",
+      "why_it_may_bother_some_players": "Wer mechanische Entwicklung oder zunehmende strategische Tiefe erwartet, kann die wiederholte Folge aus Schreiben, Streichen und Raten als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Unvollständige Hinweise durch Kollisionen",
+      "why_it_may_bother_some_players": "Gute und naheliegende Hinweise können ohne eigenes Verschulden verschwinden, wodurch manche Aufgaben deutlich schwerer oder kaum lösbar werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Regelgrenzen bei ähnlichen oder abgeleiteten Wörtern",
+      "why_it_may_bother_some_players": "Gelegentlich muss die Gruppe entscheiden, ob Hinweise als identisch gelten oder ob ein Hinweis regelkonform ist. Unterschiedlich strenge Auslegung kann kurze Diskussionen auslösen.",
+      "severity": "minor",
+      "depends_on_preference": false
+    },
+    {
+      "type": "other",
+      "aspect": "Leistungsdruck beim Finden eines originellen Hinweises",
+      "why_it_may_bother_some_players": "Menschen, die Wortspiele oder spontane Assoziationen unangenehm finden, können sich trotz des kooperativen Rahmens beobachtet oder kreativ unter Druck gesetzt fühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mit Wörtern, Bedeutungen und spontanen Assoziationen spielen",
+      "kooperative Spiele mit sehr kurzen Aufgaben und unmittelbarer Auflösung mögen",
+      "Freude daran haben, die Denkweise ihrer Mitspielenden einzuschätzen",
+      "gleichzeitiges Spielen und geringe Wartezeiten bevorzugen",
+      "über kreative Missverständnisse und unerwartete Antworten lachen können",
+      "leicht zugängliche Regeln mit sozialer statt langfristig strategischer Tiefe mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Planung, Aufbau oder mechanische Entwicklung erwarten",
+      "Wortfindung und Begrifferaten grundsätzlich nicht mögen",
+      "sich bei spontanen kreativen Aufgaben schnell unter Leistungsdruck fühlen",
+      "ein starkes Thema oder eine entstehende Geschichte suchen",
+      "möglichst vollständige Kontrolle über den Erfolg haben möchten",
+      "wiederkehrende Rundenstrukturen ohne große Regelvariation schnell eintönig finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "social",
+      "funny",
+      "simultaneous",
+      "low_downtime",
+      "group_dependent",
+      "high_agency",
+      "playful",
+      "reactive",
+      "word_association"
+    ],
+    "similar_experience_tags": [
+      "cooperative_word_game",
+      "creative_clue_giving",
+      "collaborative_deduction",
+      "conversational_party_game",
+      "simultaneous_association_game"
+    ],
+    "primary_experience_family": "Kooperatives Wort- und Assoziationsspiel",
+    "secondary_experience_families": [
+      "Kreatives Hinweisgeben",
+      "Geselliges Deduktionsspiel",
+      "Leichtes kooperatives Partyspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Just One ist ein kooperatives Wortspiel, in dem alle außer der ratenden Person unabhängig je einen Ein-Wort-Hinweis zu einem geheimen Begriff schreiben. Identische oder regelgemäß gleichartige Hinweise werden entfernt, bevor geraten wird. Der Kernreiz liegt deshalb im Balanceakt zwischen einem klaren, naheliegenden Hinweis und einer originellen Assoziation, die nicht mit den Einfällen der anderen kollidiert. Die Interaktion ist hoch, aber nicht konfrontativ: Man kooperiert ohne vorherige Abstimmung und versucht, die Denkweise der Gruppe einzuschätzen. Simultanes Schreiben hält die Wartezeit gering; Spannung und Humor entstehen beim Aufdecken, Streichen und Interpretieren. Langfristige Planung fehlt weitgehend, während Wortgefühl, Perspektivübernahme und kreative Deduktion zählen. Besonders passend ist es für Gruppen, die zugängliche, kommunikative Wortspiele und gemeinsame Aha-Momente mögen.",
+    "preference_match_signals": [
+      "mag kooperative Wortspiele",
+      "mag kreative Hinweisgebung",
+      "mag soziale Deduktion ohne Konfrontation",
+      "mag simultanes Spielen",
+      "mag geringe Downtime",
+      "mag humorvolle Missverständnisse",
+      "mag leicht zugängliche Partyspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Wort- und Assoziationsspiele",
+      "sucht langfristige strategische Planung",
+      "sucht ein stark integriertes Thema",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte vollständige Kontrolle über Ergebnisse",
+      "mag keine wiederholten Rundenstrukturen"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "word_association",
+      "clue_giving",
+      "deduction",
+      "simultaneous",
+      "group_dependent",
+      "low_downtime",
+      "creative",
+      "humorous",
+      "hidden_information",
+      "non_confrontational",
+      "party_game"
+    ],
+    "embedding_text": "Just One ist ein kooperatives Wort- und Assoziationsspiel mit kurzen, wiederkehrenden Aufgaben. Eine Person soll einen geheimen Begriff erraten; alle anderen schreiben gleichzeitig genau einen Hinweis. Vor dem Raten werden identische oder regelgemäß gleichartige Hinweise entfernt. Dadurch entsteht das zentrale Dilemma: Ein direkter Hinweis ist leicht verständlich, wird aber wahrscheinlich auch von anderen gewählt, während ein origineller Hinweis eher erhalten bleibt, jedoch missverständlich sein kann. Die wichtigsten Entscheidungen betreffen Wortwahl, Informationswert, Kollisionsrisiko und die Einschätzung typischer Assoziationen der Gruppe. Interaktion prägt das Erlebnis stark, obwohl es keine Konfrontation gibt: Die Hinweisgebenden dürfen sich nicht abstimmen, beeinflussen einander aber durch ihre simultanen Entscheidungen, und die ratende Person interpretiert das gemeinsame Informationsbild. Das Spiel wirkt locker, sozial, fokussiert und häufig humorvoll. Spannung entsteht beim Aufdecken der Hinweise, beim Streichen von Dopplungen und vor der Antwort. Zufällige Begriffe und unvorhersehbare Gedankengänge schaffen Unsicherheit, doch kreative Entscheidungen bestimmen den Erfolg stärker als Glück. Simultanes Schreiben sorgt für geringe Downtime. Das Thema ist kaum mehr als der unmittelbare Rahmen des Begrifferatens; emergente Geschichten sind selten, erinnerungswürdige Missverständnisse dagegen häufig. Reibung entsteht durch Sprachunterschiede, Grenzfälle bei ähnlichen Hinweisen, kreativen Leistungsdruck und den konstanten Rundenablauf. Besonders passend ist das Spiel für Gruppen, die kooperative Wortspiele, Perspektivübernahme, gemeinsames Lachen und schnelle Aha-Momente mögen, weniger für Menschen, die langfristige Strategie, starke thematische Immersion oder mechanische Entwicklung suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Humor, Gesprächsintensität und empfundener kreativer Druck variieren deutlich mit der Gruppe.",
+      "Die praktische Behandlung ähnlich geschriebener oder bedeutungsverwandter Hinweise kann je nach Regelauslegung der Gruppe leicht variieren."
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Root: Vagabunden-Set",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese kleine Erweiterung ergänzt Root um drei neue Vagabundencharaktere: Abenteurer, Ronin und Harrier. Wer den Vagabunden spielt, erkundet Ruinen, verwaltet und verbessert Gegenstände, erfüllt Aufträge und entscheidet opportunistisch, ob Beziehungen, Handel oder offene Feindschaft den grössten Vorteil bringen. Das Set verändert vor allem die taktischen Möglichkeiten und die Persönlichkeit dieser stark asymmetrischen Rolle, nicht das Grundgefühl des Gesamtsystems.",
+    "core_hook": "Drei neue Charakterfähigkeiten lassen dieselbe unabhängige Vagabundenrolle wahlweise flexibler, beweglicher oder kampforientierter auftreten.",
+    "player_mindset": "Welche Route, Gegenstandsnutzung und Beziehung zu den Fraktionen bringt mir jetzt den grössten Vorteil, ohne mich zum gemeinsamen Ziel der anderen zu machen?",
+    "one_paragraph_summary": "Das Vagabunden-Set ist eine modulare Charaktererweiterung für Root und kein eigenständiges Spiel. Seine drei Vagabunden verändern die Prioritäten innerhalb der bekannten Einzelgängerrolle: Der Abenteurer nutzt Aufträge flexibler, der Ronin kann im Kampf gezielter Druck ausüben, und der Harrier bewegt sich aussergewöhnlich frei über die Karte. Dadurch entstehen neue taktische Linien und andere politische Signale an die übrigen Fraktionen. Der Umfang der Veränderung bleibt bewusst eng: Wer Root wegen asymmetrischem Konflikt, wechselnden Allianzen und opportunistischem Timing mag, erhält mehr Varianz; wer eine neue Fraktion oder ein grundlegend neues Subsystem erwartet, findet hier nur begrenzte zusätzliche Tiefe."
+  },
+  "core_experience": {
+    "what_you_do": "Als Vagabund bewegst du eine einzelne Figur durch den Wald, erkundest Ruinen, erhältst und erschöpfst Gegenstände für Aktionen, erfüllst Aufträge und interagierst mit den Fraktionen durch Hilfe oder Kampf. Das Set erweitert die Auswahl der Charakterfähigkeiten und verschiebt damit, welche Routen, Gegenstände und politischen Beziehungen besonders attraktiv sind.",
+    "central_appeal": [
+      {
+        "type": "asymmetry",
+        "label": "Neue Ausprägungen der Einzelgängerrolle",
+        "explanation": "Die drei Charaktere spielen innerhalb derselben Vagabundenstruktur unterschiedlich und setzen eigene Schwerpunkte bei Mobilität, Aufträgen und Kampf."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Opportunistische Nutzung der Waldlage",
+        "explanation": "Die neuen Fähigkeiten belohnen das Reagieren auf offene Wege, verfügbare Aufträge, Gegenstände und verwundbare Fraktionen."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Nutzen und Gefahr politischer Unabhängigkeit",
+        "explanation": "Der Vagabund kann Fraktionen unterstützen oder bekämpfen, muss aber vermeiden, durch effizientes Punkten oder aggressive Angriffe die gesamte Runde gegen sich aufzubringen."
+      },
+      {
+        "type": "resource_management",
+        "label": "Gegenstände als Aktionsökonomie",
+        "explanation": "Jeder Gegenstand eröffnet bestimmte Aktionen; Beschädigung, Erschöpfung und Reparatur bestimmen, wie flexibel der Vagabund handeln kann."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Harrier kann sich mit seiner Fähigkeit über grosse Distanzen bewegen und verändert dadurch die übliche Bedeutung von Kartenposition und blockierten Routen.",
+      "Der Ronin verstärkt die Bedrohung durch gezielte Kampfeffizienz und macht den Vagabunden als Angreifer berechenbarer gefährlich.",
+      "Der Abenteurer kann Aufträge flexibler nutzen und richtet den Blick stärker auf Handmanagement und passende Auftragsgelegenheiten.",
+      "Die Erweiterung variiert eine bereits stark asymmetrische Rolle, ohne eine neue Fraktionsökonomie oder zusätzliche Kartenregeln einzuführen.",
+      "Zusätzliche Vagabundenfiguren erleichtern die visuelle Unterscheidung verschiedener Charaktere, verändern das eigentliche Spielsystem aber nicht."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 5,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 5,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die neuen Charaktere bleiben vollständig in Roots gemeinsamem Konfliktraum verankert. Hilfe, Handel, Angriffe, Kartenposition und die Bedrohungswahrnehmung der Gruppe beeinflussen fast jede wichtige Entscheidung.",
+    "tension": "Spannung entsteht aus dem engen Wettrennen um Siegpunkte, der Verwundbarkeit von Gegenständen und der Frage, wann die übrigen Fraktionen einen erfolgreichen Vagabunden gemeinsam bremsen.",
+    "confrontation": "Der Vagabund kann direkt kämpfen und feindliche Fraktionen wiederholt angreifen; besonders der Ronin unterstützt eine offensivere Ausrichtung. Konflikt ist jedoch nicht die einzige Route, da Hilfe und Aufträge ebenfalls wichtig bleiben.",
+    "planning_vs_reacting": "Eine grobe Gegenstands- und Beziehungsstrategie ist sinnvoll, doch Kartenlage, verfügbare Gegenstände, Aufträge und gegnerische Züge verlangen häufig kurzfristige Anpassung. Harrier und Abenteurer erweitern gerade diese taktische Flexibilität.",
+    "uncertainty_and_luck": "Kartenziehen, Würfelkämpfe und die Entscheidungen asymmetrischer Gegner erzeugen deutliche Unsicherheit. Zufall beeinflusst einzelne Chancen und Kämpfe, wird aber durch Positionierung, Gegenstandsökonomie und die Wahl des Konfliktzeitpunkts begrenzt.",
+    "communication": "Absprachen, Warnungen und politische Argumente sind nicht formal zwingend, prägen aber häufig, wer als Bedrohung gilt und ob der Vagabund Unterstützung oder Gegenwehr erfährt.",
+    "downtime_and_parallel_play": "Während fremder Züge muss der Vagabund Kartenlage, hergestellte Gegenstände und politische Verschiebungen beobachten. Eigene Aktionsketten können dennoch länger dauern, und konkrete Planung ist wegen der hohen Veränderlichkeit nur begrenzt parallel möglich.",
+    "humor": "Humor entsteht eher beiläufig aus dem Kontrast zwischen niedlichen Waldfiguren und harter Machtpolitik oder aus überraschenden Wendungen. Das Set selbst ist nicht auf Komik ausgerichtet.",
+    "emotional_intensity": "Überraschende Angriffe, beschädigte Gegenstände, politische Gegenkoalitionen und knappe Punkteläufe erzeugen Triumph, Frust, Rivalität und Schadenfreude.",
+    "theme": "Die Charakterfähigkeiten vermitteln unterschiedliche Abenteureridentitäten: aussergewöhnliche Reisebewegung, kampferprobte Präzision oder flexible Auftragsbewältigung. Sie fügen sich nachvollziehbar in Roots Waldkrieg und die unabhängige Vagabundenrolle ein.",
+    "player_agency": "Der Vagabund verfügt über viele mögliche Ziele und kann Beziehungen, Route und Aktionsreihenfolge aktiv gestalten. Gegner und Würfel können Pläne stören, nehmen ihm aber selten sämtliche sinnvollen Optionen.",
+    "mistakes_and_recovery": "Schlechte Positionierung, unpassend erschöpfte Gegenstände oder zu frühe Aggression können mehrere Züge nachwirken. Reparatur und politische Neuorientierung ermöglichen Erholung, doch eine vereinte Gegenreaktion kann einen Rückstand verfestigen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "resource_competition",
+      "area_control",
+      "trading",
+      "shared_incentives",
+      "racing",
+      "indirect_competition",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Obwohl der Vagabund keine Gebiete kontrolliert, ist seine Rolle eng mit allen Fraktionen verflochten. Er benötigt von ihnen hergestellte Gegenstände, kann durch Hilfe Beziehungen verbessern und greift Figuren oder Gebäude an, wenn dies Punkte oder politische Vorteile verspricht. Die neuen Charaktere verändern die Art dieses Drucks: Der Harrier kann fast überall auftauchen, der Ronin droht effizienter mit Kampf, und der Abenteurer kann stärker auf Auftragsgelegenheiten reagieren. Andere müssen daher nicht nur die Position, sondern auch die spezifische Fähigkeit des Vagabunden berücksichtigen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "political_positioning",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen drehen sich um die effiziente Nutzung begrenzter Gegenstände, die Reihenfolge von Bewegung, Hilfe, Erkundung, Auftrag und Kampf sowie die politische Wirkung jeder Aktion. Die Charakterfähigkeit verschiebt dabei den Wert einzelner Optionen, ersetzt aber nicht die grundlegende Vagabundenökonomie.",
+    "interesting_dilemmas": "Ein Angriff kann sofort Punkte und Tempo bringen, zugleich aber eine Fraktion dauerhaft feindlich machen und die Gruppe alarmieren. Hilfe verbessert Beziehungen und tauscht Karten gegen Gegenstände, kann jedoch einen Gegner stärken. Gegenstände lassen sich für produktive Aktionen erschöpfen, müssen aber für spätere Chancen oder zur Absicherung gegen Angriffe verfügbar bleiben.",
+    "mistake_impact": "high",
+    "mistake_description": "Zu aggressive Punkteschübe können eine Gegenkoalition auslösen; schlechte Gegenstandsverwaltung oder eine riskante Position kann zu Beschädigungen und verlorenen Aktionsmöglichkeiten führen. Da die Rolle nur eine Figur besitzt, sind einzelne Fehlentscheidungen besonders sichtbar.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Waldlage verändert sich durch jede Fraktion, während Kartenhände und Absichten nur teilweise bekannt sind. Kämpfe werden gewürfelt, verfügbare Gegenstände hängen von den Bauentscheidungen anderer ab, und die gewählte Fraktionsmischung verändert die politischen und räumlichen Möglichkeiten der neuen Vagabunden.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Ein unabhängiger Wanderer bewegt sich durch einen von asymmetrischen Waldfraktionen umkämpften Wald und verfolgt eigene Ziele zwischen Hilfe, Abenteuer und Gewalt.",
+    "integration_level": "integrated",
+    "description": "Die Gegenstände des Vagabunden sind zugleich seine konkreten Handlungsmöglichkeiten, Beziehungen verändern den Umgang mit Fraktionen, und Beschädigungen zwingen ihn zur Reparatur. Die drei neuen Fähigkeiten geben den Charakteren erkennbare Rollen: Der Harrier reist aussergewöhnlich frei, der Ronin ist ein präziser Kämpfer, und der Abenteurer nutzt Aufträge besonders vielseitig.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "tactical",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "political",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Fraktion Gegenstände herstellt, wo sich verwundbare Ziele öffnen, wer dem Sieg nahekommt und ob sich eine Koalition gegen den Vagabunden oder einen anderen Spitzenreiter bildet. Die eigene Route muss nach fast jedem gegnerischen Zug neu bewertet werden.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "cleverness",
+      "pressure",
+      "rivalry"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "surprise",
+      "regret",
+      "hope",
+      "accomplishment"
+    ],
+    "description": "Die neuen Charaktere erzeugen vor allem das befriedigende Gefühl, mit einer besonderen Fähigkeit genau die richtige Gelegenheit auszunutzen. Gleichzeitig kann ein erfolgreicher Vagabund Misstrauen und gemeinsame Gegenwehr provozieren; beschädigte Gegenstände oder ein unerwartet schlechter Kampf fühlen sich entsprechend einschneidend an."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Komische Momente entstehen aus politischer Übertreibung, Würfelergebnissen und dem Gegensatz von freundlicher Waldoptik und rücksichtsloser Kriegsführung. Die Erweiterung fügt keine eigene Humorstruktur hinzu.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "destruction",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "economic_pressure"
+    ],
+    "description": "Der Vagabund greift Figuren und Gebäude direkt an, kann durch Feindschaft zusätzliche Punkte erzielen und wird seinerseits durch Angriffe auf seine Gegenstände gebremst. Der Ronin verstärkt die offensive Drohung, während die Mobilität des Harriers räumliche Sicherheit reduziert. Politisch entsteht häufig Druck, den Vagabunden rechtzeitig zu kontrollieren, ohne dafür allein Ressourcen aufzuwenden.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Vagabundenzüge bestehen oft aus verketteten Aktionen, deren Reichweite durch verfügbare und erschöpfte Gegenstände klar begrenzt ist. Die neuen Fähigkeiten können diese Ketten überraschend erweitern, besonders durch zusätzliche Mobilität oder flexible Auftragsnutzung. Der Ablauf bleibt grundsätzlich flüssig, verlangt aber genaue Prüfung von Kartenlage, Beziehungen und Aktionsreihenfolge.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Fremde Züge können länger ausfallen, besonders bei komplexen Fraktionen oder gründlichen Planern. Da fast jede Veränderung der Karte die eigene Route und Zielwahl beeinflusst, bleibt Beobachtung wichtig; dennoch gibt es Phasen ohne direkte Beteiligung.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die drei Charakterfähigkeiten sind kompakt, doch ihre optimale Nutzung setzt ein gutes Verständnis der Vagabundenregeln, der gegnerischen Fraktionen und der politischen Bedrohungslage voraus. Die Erweiterung erhöht eher die strategische Auswahl als die Regelhürde.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn stehen Erkundung, erste Gegenstände und die Wahl einer günstigen Route im Vordergrund. Die Charakterfähigkeit beeinflusst früh, welche Aufträge, Beziehungen oder Positionen besonders attraktiv sind.",
+    "midgame": "Mit wachsender Gegenstandsausstattung werden längere Aktionsketten möglich. Der Vagabund entscheidet zunehmend zwischen kooperativem Handel, Aufträgen und aggressiven Punkteschüben, während die übrigen Fraktionen seine Bedrohung neu bewerten.",
+    "endgame": "Das Ende wird häufig zu einem taktischen Rennen, in dem der Vagabund überraschend viele Punkte in einem Zug erzielen kann. Gegner versuchen, Gegenstände zu beschädigen oder lohnende Ziele zu entziehen; politische Absprachen und Zugreihenfolge gewinnen stark an Gewicht.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Das Set liefert nur drei neue Charakterfähigkeiten und damit begrenzten eigenen Content. Ihre Wirkung variiert jedoch stark mit Fraktionsmischung, Kartenlage, hergestellten Gegenständen und dem politischen Verhalten der Gruppe. Der grösste Wiederspielwert entsteht aus neuen Kombinationen innerhalb des Root-Systems, nicht aus umfangreichem Zusatzmaterial."
+  },
+  "friction_points": [
+    {
+      "type": "balance_dependency",
+      "aspect": "Stärke hängt von Fraktionsmischung, Karte und Regelstand ab",
+      "why_it_may_bother_some_players": "Einzelne Vagabundenfähigkeiten können je nach Zusammensetzung und verwendeten Root-Regeln deutlich unterschiedlich wirksam erscheinen; besonders hohe Mobilität kann räumliche Gegenmassnahmen entwerten.",
+      "severity": "moderate",
+      "depends_on_preference": false
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Erfolgreiche Vagabunden benötigen oft gemeinsame Gegenwehr",
+      "why_it_may_bother_some_players": "Wer sichtbar effizient punktet, kann zum Ziel mehrerer Fraktionen werden und mehrere Züge mit Reparatur statt Fortschritt verbringen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Angriffe und Hilfe können das Rennen anderer Fraktionen entscheiden",
+      "why_it_may_bother_some_players": "Der mobile Vagabund kann gezielt einen Spitzenreiter bremsen oder einer Fraktion Vorteile verschaffen, selbst wenn der eigene Sieg unwahrscheinlich geworden ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler bei Positionierung und Gegenstandsverwaltung wirken nach",
+      "why_it_may_bother_some_players": "Beschädigte oder ungünstig erschöpfte Gegenstände reduzieren die Aktionsökonomie deutlich und können einen ganzen Folgezug prägen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Politische Kontrolle des Vagabunden ist gruppenabhängig",
+      "why_it_may_bother_some_players": "Wenn niemand Ressourcen zum Bremsen investieren will oder die Bedrohung falsch einschätzt, kann der Vagabund ungehindert beschleunigen; übermässige Fokussierung kann ihn dagegen stark aus dem Spiel nehmen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Sehr enger Erweiterungsumfang",
+      "why_it_may_bother_some_players": "Das Set erweitert nur die Charakterauswahl einer bestehenden Rolle und bietet weder eine neue Fraktion noch ein grundlegend neues Subsystem.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root regelmässig spielen und mehr Varianz innerhalb der Vagabundenrolle wünschen",
+      "gerne opportunistisch auf Kartenlage und gegnerische Schwächen reagieren",
+      "asymmetrische Charakterfähigkeiten mit klar unterschiedlichen taktischen Schwerpunkten mögen",
+      "politische Bedrohungssteuerung und wechselnde Beziehungen interessant finden",
+      "Gegenstände als flexible, aber verwundbare Aktionsökonomie verwalten möchten",
+      "direkten Konflikt und emergente Geschichten aus einem gemeinsamen Spielbrett schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine umfangreiche neue Fraktion oder ein eigenständiges Erweiterungssystem erwarten",
+      "direkte Angriffe und koordinierte Gegenwehr gegen führende Spieler frustrierend finden",
+      "möglichst unabhängig von der Bedrohungswahrnehmung der Gruppe spielen möchten",
+      "starke Asymmetrie und das Erlernen gegnerischer Fähigkeiten vermeiden möchten",
+      "Würfelkämpfe und taktische Unsicherheit als störenden Kontrollverlust empfinden",
+      "die Vagabundenrolle grundsätzlich nicht mögen oder aus ihren Root-Partien ausschliessen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "confrontational",
+      "political",
+      "thematic",
+      "story_generating",
+      "high_agency",
+      "group_dependent",
+      "reactive",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "asymmetric_conflict",
+      "political_area_conflict",
+      "opportunistic_adventure_role",
+      "shared_board_wargame",
+      "emergent_story_game"
+    ],
+    "primary_experience_family": "Modulare Charaktererweiterung für asymmetrischen Konflikt",
+    "secondary_experience_families": [
+      "Politisches Positionsspiel",
+      "Taktisches Gegenstandsmanagement",
+      "Opportunistisches Abenteuerspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Das Vagabunden-Set erweitert Root um Abenteurer, Ronin und Harrier, drei neue Ausprägungen der unabhängigen Vagabundenrolle. Man bewegt eine einzelne Figur durch den umkämpften Wald, verwaltet Gegenstände als Aktionsressourcen, erkundet Ruinen, erfüllt Aufträge, hilft Fraktionen oder greift sie an. Die neuen Fähigkeiten verschieben den Schwerpunkt zu flexibler Auftragsnutzung, präziserem Kampf oder aussergewöhnlicher Mobilität. Das Erlebnis bleibt hochinteraktiv, taktisch und politisch: Gegner liefern benötigte Gegenstände, bieten Angriffsziele und entscheiden gemeinsam oder widerwillig, wann der Vagabund gebremst werden muss. Planung ist möglich, doch Kartenlage, Würfelkämpfe und asymmetrische Gegner verlangen häufige Anpassung. Das Set passt besonders zu erfahrenen Root-Gruppen, die mehr Charaktervarianz und emergente Konfliktgeschichten wünschen, bietet aber keine neue Fraktion und behebt keine grundsätzlichen Vorbehalte gegen die Vagabundenrolle.",
+    "preference_match_signals": [
+      "mag asymmetrische Rollen",
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag politische Bedrohungssteuerung",
+      "mag Gegenstands- und Aktionsmanagement",
+      "mag emergente Geschichten",
+      "möchte mehr Varianz für den Vagabunden"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "mag keine gruppenabhängige Balance",
+      "mag keine Würfelkämpfe",
+      "möchte langfristig ungestört planen",
+      "mag die Vagabundenrolle nicht",
+      "erwartet eine umfangreiche neue Fraktion"
+    ],
+    "comparison_keywords": [
+      "asymmetry",
+      "vagabond",
+      "character_variability",
+      "high_interaction",
+      "political",
+      "tactical",
+      "opportunistic",
+      "item_management",
+      "direct_conflict",
+      "mobility",
+      "quests",
+      "group_dependent"
+    ],
+    "embedding_text": "Root: Das Vagabunden-Set ist eine modulare Erweiterung für die unabhängige Vagabundenrolle und ergänzt Abenteurer, Ronin und Harrier. Der Vagabund bewegt eine einzelne Figur durch den umkämpften Wald, erkundet Ruinen, verwaltet Gegenstände als konkrete Aktionsressourcen, erfüllt Aufträge und entscheidet zwischen Hilfe, Handel und Angriffen auf asymmetrische Fraktionen. Der Abenteurer macht Aufträge flexibler, der Ronin unterstützt eine kampforientierte Spielweise, und der Harrier verändert durch aussergewöhnliche Mobilität die räumliche Bedrohung. Der Kernreiz liegt in opportunistischen Aktionsketten und politischer Positionierung: Man möchte von anderen hergestellte Gegenstände nutzen und profitable Ziele angreifen, ohne so bedrohlich zu wirken, dass mehrere Gegner gemeinsam zurückschlagen. Das Erlebnis ist hochinteraktiv, konfrontativ, reaktiv und stark gruppenabhängig. Langfristige Pläne geben Orientierung, werden aber durch gegnerische Züge, Kartenhände, Würfelkämpfe und wechselnde Koalitionen regelmässig angepasst. Zwischen den Zügen beobachtet man neue Gegenstände, offene Wege, verwundbare Ziele und das Siegpunktrennen. Typische Emotionen sind Spannung, Cleverness, Triumph, Frust und Rivalität; aus überraschenden Reisen, Angriffen und politischen Wendungen entstehen kleine Geschichten. Reibung entsteht durch Bash-the-Leader-Dynamik, Kingmaking-Potenzial, nachwirkende Gegenstandsschäden und die gruppenabhängige Kontrolle eines starken Vagabunden. Das Set eignet sich für Root-Gruppen, die zusätzliche Charaktervarianz innerhalb einer bekannten Rolle suchen, nicht für Spieler, die eine neue Fraktion oder ein grundlegend neues System erwarten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Charaktere hängt vom verwendeten Root-Regelstand, der Karte und der Fraktionszusammenstellung ab.",
+      "Die deutsche Benennung einzelner Charaktere kann je nach Lokalisierung abweichen."
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Volo",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Volo ist ein abstraktes Verbindungsspiel, in dem die Spieler Vögel auf einem hexagonalen Raster platzieren und bewegen, um die eigenen Gruppen zu einem zusammenhängenden Schwarm zu vereinen. Der zentrale Reiz liegt im räumlichen Wechselspiel aus Annäherung, Blockade und der Kontrolle wichtiger Verbindungslinien. Die Partie wirkt konzentriert, konfrontativ und weitgehend berechenbar.",
+    "core_hook": "Jeder Zug verändert zugleich die Form des eigenen Schwarms und die Bewegungs- oder Verbindungsmöglichkeiten des Gegners.",
+    "player_mindset": "Wie kann ich meine verstreuten Vögel effizient verbinden, ohne dem Gegner eine entscheidende Route zu öffnen oder meine eigene Formation angreifbar zu machen?",
+    "one_paragraph_summary": "Volo verdichtet ein Wettrennen um die Bildung eines einzigen zusammenhängenden Schwarms zu einem offenen räumlichen Duell. Platzierungen und Bewegungen dienen nicht nur dem eigenen Fortschritt, sondern erzeugen Engstellen, blockieren Wege und verändern die taktische Bedeutung benachbarter Felder. Da kaum verborgene oder zufällige Informationen den Zustand verschleiern, entsteht Spannung vor allem aus Vorausberechnung, Tempo und gegnerischem Druck. Das Spiel belohnt Mustererkennung und flexible Routenplanung, kann aber bei gründlichen Spielern zu längeren Denkpausen führen."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt und bewegt eigene Vögel auf einem hexagonalen Spielfeld, baut räumliche Verbindungen zwischen ihnen auf und versucht, alle eigenen Figuren zu einem zusammenhängenden Schwarm zu vereinen. Gleichzeitig stört man gegnerische Verbindungswege, besetzt Schlüsselstellen und prüft, welche Formationen nach den nächsten Zugfolgen erreichbar bleiben.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Schwarm als räumliches Netzwerk",
+        "explanation": "Der eigene Fortschritt wird nicht primär über Punkte, sondern über die Geometrie eines wachsenden Verbindungsnetzes sichtbar. Abstände, Engstellen und alternative Routen bestimmen den Wert eines Zuges."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Vorausschauende Verbindungsplanung",
+        "explanation": "Gute Züge bereiten mehrere spätere Anschlüsse vor und vermeiden isolierte Figuren, deren Einbindung zusätzliche Tempi kosten würde."
+      },
+      {
+        "type": "interaction",
+        "label": "Gemeinsamer Raum als Konfliktzone",
+        "explanation": "Beide Seiten nutzen dasselbe Raster. Schlüsselpositionen können besetzt und Verbindungskorridore unter Druck gesetzt werden, sodass gegnerische Pläne ständig relevant bleiben."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf veränderte Linien",
+        "explanation": "Ein gegnerischer Zug kann die günstigste Route sofort verändern. Erfolgreiches Spiel verlangt deshalb, langfristige Ziele mit lokalen Antworten zu verbinden."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Ziel, sämtliche eigenen Figuren zu einem einzigen Schwarm zu verbinden, macht die Gesamtform der eigenen Stellung wichtiger als einzelne lokale Mehrheiten.",
+      "Das hexagonale Raster eröffnet Verbindungen in mehrere Richtungen und erzeugt dadurch verzweigte Routen statt einfacher Frontlinien.",
+      "Fortschritt und Verwundbarkeit liegen eng beieinander: Eine schnelle Annäherung kann zugleich Engstellen schaffen, die der Gegner ausnutzt.",
+      "Die offene Information verlagert Unsicherheit fast vollständig auf die Frage, welche Zugfolge der Gegner wählt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 4,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler greifen nicht primär über Effekte an, beeinflussen einander aber fortlaufend durch Besetzung, Blockade und räumlichen Druck auf demselben Raster. Fast jeder gegnerische Zug kann die eigene beste Route verändern.",
+    "tension": "Spannung entsteht aus dem sichtbaren Wettlauf zur vollständigen Verbindung und aus drohenden Engstellen. Je näher ein Schwarm dem Ziel kommt, desto wichtiger werden Tempo und präzise Verteidigung.",
+    "confrontation": "Der Konflikt ist abstrakt und positional: Man zerstört keine thematischen Einheiten, kann dem Gegner aber wertvolle Felder nehmen und seine Verbindung deutlich erschweren.",
+    "planning_vs_reacting": "Mehrzügige Planung ist wichtig, weil isolierte Figuren und schlechte Routen langfristige Kosten verursachen. Zugleich erzwingt der gemeinsame Raum häufig taktische Anpassungen an neue Blockaden oder unmittelbare Drohungen.",
+    "uncertainty_and_luck": "Es gibt praktisch keinen Zufall; Unsicherheit entsteht aus der gegnerischen Zugwahl und der Tiefe möglicher Varianten. Der Spielzustand bleibt grundsätzlich offen und analysierbar.",
+    "communication": "Verbaler Austausch ist für das System nicht erforderlich. Die wesentliche Kommunikation findet über Züge, Drohungen und räumliche Absichten auf dem Brett statt.",
+    "downtime_and_parallel_play": "Während des gegnerischen Zuges lohnt sich genaue Beobachtung, doch konkrete Vorausplanung ist begrenzt, weil ein einzelner Zug die relevante Geometrie verändern kann. Bei gründlicher Variantenberechnung können spürbare Denkpausen entstehen.",
+    "humor": "Das System erzeugt kaum gezielt komische Situationen. Gelegentliches Lachen über ein übersehenes Manöver bleibt von den Spielern abhängig.",
+    "emotional_intensity": "Die Emotionen sind eher konzentriert als ausgelassen. Gelungene Blockaden, entdeckte Verbindungen und übersehene taktische Antworten können dennoch deutliche Befriedigung oder Frustration auslösen.",
+    "theme": "Die Idee, einzelne Vögel zu einem Schwarm zusammenzuführen, erklärt das Verbindungsziel anschaulich. Das Spielgefühl bleibt jedoch überwiegend das eines abstrakten räumlichen Strategiespiels.",
+    "player_agency": "Ohne Zufall und mit offenem Brett werden Ergebnisse stark durch Positionierung, Tempo und Vorausberechnung bestimmt. Der Gegner begrenzt die Optionen, aber nicht durch unkontrollierbare Ereignisse.",
+    "mistakes_and_recovery": "Ein ineffizient platzierter oder isolierter Vogel kann mehrere zusätzliche Züge kosten, während der Gegner weiter an seiner Verbindung arbeitet. Taktische Gegenchancen bestehen, doch klare Tempoverluste sind nicht immer aufzuholen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht vollständig auf dem gemeinsamen Spielfeld. Spieler konkurrieren um günstige Knotenpunkte und Korridore, blockieren mögliche Anschlüsse und erzeugen Drohungen, auf die der Gegner reagieren muss. Obwohl jeder den eigenen Schwarm vervollständigt, ist dies kein paralleles Solitärpuzzle.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen drehen sich um die Form des eigenen Netzwerks, die Reihenfolge notwendiger Anschlüsse und die Frage, wann ein gegnerischer Korridor wichtiger ist als der eigene unmittelbare Fortschritt. Lokale Züge müssen stets gegen ihre Wirkung auf die Gesamtstellung abgewogen werden.",
+    "interesting_dilemmas": "Soll man den eigenen Schwarm möglichst direkt verdichten, eine flexible alternative Route vorbereiten oder ein Tempo investieren, um eine gegnerische Schlüsselverbindung zu verhindern? Besonders heikel ist die Wahl zwischen einem kurzfristig effizienten Anschluss und einer robusteren Formation mit mehreren späteren Optionen.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlecht positionierte Figuren können isoliert bleiben oder eine Formation in einen leicht blockierbaren Korridor zwingen. Da kein Zufall Fehler kaschiert, werden verlorene Tempi häufig dauerhaft sichtbar.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions"
+    ],
+    "description": "Alle relevanten Positionen sind sichtbar. Nicht vorhersehbar ist vor allem, welche von mehreren offensiven oder defensiven Möglichkeiten der Gegner priorisiert und ob eine berechnete Zugfolge durch ein Zwischenmanöver widerlegt wird.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Vögel formieren sich auf einem Landschaftsraster zu einem zusammenhängenden Schwarm.",
+    "integration_level": "supported",
+    "description": "Das Zusammenführen einzelner Vögel zu einem Schwarm gibt dem Verbindungsziel eine verständliche thematische Logik. Die konkreten Entscheidungen werden jedoch vor allem als geometrische Positionierung, Blockade und Tempo erlebt; das Thema trägt die Lesbarkeit stärker als eine ausgeprägte Simulation.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Verbindung der Gegner vorbereitet, prüft unmittelbare Gewinn- oder Blockadedrohungen und berechnet die eigene Antwort neu. Die Aufmerksamkeit bleibt auf dem Brett, auch wenn keine formalen Reaktionen ausserhalb des eigenen Zuges stattfinden.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "satisfaction",
+      "pressure"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "regret",
+      "triumph"
+    ],
+    "description": "Volo erzeugt die stille Spannung eines offenen Positionskampfs. Eine elegante Verbindung oder rechtzeitige Blockade vermittelt starke intellektuelle Befriedigung; ein übersehener Korridor kann dagegen unmittelbar Frustration und Reue auslösen."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [
+      "none"
+    ],
+    "description": "Humor ist kein systematischer Bestandteil des Spielerlebnisses. Komische Momente entstehen höchstens aus den Reaktionen der Beteiligten auf ein übersehenes Manöver.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt besteht im Kampf um Raum und Tempo. Man besetzt wichtige Felder, schränkt gegnerische Verbindungslinien ein und zwingt den Gegner zu Umwegen, ohne dass das Spiel auf zufällige Angriffe oder Take-that-Effekte setzt.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Züge selbst sind strukturell klar, doch ihre räumlichen Folgen können umfangreiche Berechnung verlangen. Dadurch wechselt das Spiel zwischen kurzen, entschlossenen Manövern und längeren Denkphasen, besonders wenn mehrere Verbindungs- und Blockadeoptionen gleichzeitig bestehen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Es gibt keine simultane Ausführung, und bei tiefem Nachdenken kann der aktive Spieler längere Zeit beanspruchen. Die Wartezeit bleibt teilweise involvierend, weil man gegnerische Absichten lesen und Antworten vorbereiten muss.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die grundlegenden Ziele und Zugwirkungen sind leichter zu erfassen als ihre strategischen Konsequenzen. Meisterschaft entsteht durch Mustererkennung, Variantenberechnung, Tempoverständnis und das frühzeitige Erkennen kritischer Engstellen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden die Grundlagen der eigenen Schwarmstruktur gelegt. Flexible Positionen und mehrere mögliche Anschlussrichtungen sind oft wertvoller als eine vorschnelle Festlegung auf einen einzigen Korridor.",
+    "midgame": "Die Formationen greifen stärker ineinander, Schlüsselstellen werden umkämpft und lokale Blockaden erhalten langfristige Bedeutung. Planung und taktische Gegenmassnahmen sind hier eng verzahnt.",
+    "endgame": "Sobald ein Schwarm nur noch wenige Anschlüsse benötigt, verdichtet sich die Partie zu konkreten Gewinn- und Abwehrdrohungen. Einzelne Tempi und die genaue Reihenfolge der Züge können entscheiden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Abwechslung stammt weniger aus wechselndem Inhalt als aus der kombinatorischen Tiefe des offenen Rasters. Unterschiedliche Eröffnungen, Formationen und gegnerische Prioritäten erzeugen neue Verbindungsprobleme, wobei sich der Charakter mit offensiver oder defensiver Spielweise merklich verändert."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Folgevarianten",
+      "why_it_may_bother_some_players": "Da mehrere plausible Verbindungen und Blockaden miteinander verglichen werden können, neigen gründliche Spieler zu langen Denkphasen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Sichtbare und schwer kaschierbare Tempoverluste",
+      "why_it_may_bother_some_players": "Ein übersehener Korridor oder eine ungünstig isolierte Figur kann die Stellung langfristig belasten, ohne dass Zufall eine einfache Rückkehr ermöglicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "why_it_may_bother_some_players": "Das Schwarmthema erklärt das Ziel, erzeugt aber nur wenig Rollenidentifikation oder erzählerische Entwicklung.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Vorsprünge bei Raum und Tempo können stabil sein",
+      "why_it_may_bother_some_players": "Wer mehrere ineffiziente Züge macht, erhält keine systematische Aufholhilfe und muss auf einen gegnerischen Fehler hoffen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "offene, zufallsfreie Positionskämpfe mögen",
+      "gerne räumliche Netzwerke und Verbindungslinien analysieren",
+      "den gegnerischen Plan in jedem Zug mitdenken möchten",
+      "langfristige Struktur mit taktischer Anpassung verbinden wollen",
+      "Befriedigung aus präzisen Blockaden und effizienten Zugfolgen ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke Geschichte oder ausgeprägte Rollenidentifikation erwarten",
+      "Fehler durch Zufall oder Aufholmechanismen abgefedert sehen möchten",
+      "lange Denkpausen bei offenen Brettstellungen vermeiden wollen",
+      "lieber parallel am eigenen Bereich bauen, ohne gegnerische Eingriffe zu berücksichtigen",
+      "soziale Kommunikation, Verhandlung oder Humor als zentralen Spielreiz suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "controlled",
+      "abstract",
+      "high_agency",
+      "spatial",
+      "methodical",
+      "reactive",
+      "unforgiving"
+    ],
+    "similar_experience_tags": [
+      "abstract_connection_game",
+      "spatial_duel",
+      "tactical_race",
+      "positional_blocking_game"
+    ],
+    "primary_experience_family": "Abstraktes Verbindungsspiel",
+    "secondary_experience_families": [
+      "Räumlicher Positionskampf",
+      "Taktisches Wettrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Volo ist ein abstraktes, weitgehend zufallsfreies Verbindungsspiel auf einem hexagonalen Raster. Spieler platzieren und bewegen Vögel, um alle eigenen Figuren zu einem zusammenhängenden Schwarm zu vereinen. Der Reiz entsteht aus räumlicher Netzwerkplanung: Man sucht effiziente Anschlüsse, hält alternative Routen offen und besetzt Felder, die gegnerische Verbindungen erschweren. Die Interaktion ist hoch, obwohl es keine klassischen Angriffe gibt; Blockaden, Tempo und Positionsdruck bestimmen fast jeden Zug. Offene Information ermöglicht langfristige Planung, doch gegnerische Manöver verlangen laufende taktische Anpassung. Das Spiel wirkt konzentriert, kompetitiv und analytisch. Es passt besonders zu Spielern, die deterministische Positionskämpfe, Mustererkennung und präzise Zugfolgen mögen, weniger zu Gruppen, die starke Erzählung, soziale Kommunikation oder grosszügige Aufholmechanismen suchen.",
+    "preference_match_signals": [
+      "mag hohe räumliche Interaktion",
+      "mag zufallsfreie Entscheidungen",
+      "mag strategische Verbindungsplanung",
+      "mag taktische Anpassung",
+      "mag offene Information",
+      "mag abstrakte Positionskämpfe",
+      "mag hohe Spielerautonomie"
+    ],
+    "preference_mismatch_signals": [
+      "möchte eine starke Geschichte erleben",
+      "mag keine schwerwiegenden Fehler",
+      "möchte geringe Analyseparalyse",
+      "sucht soziale Kommunikation",
+      "möchte hohe Aufholchancen",
+      "mag keine Blockaden"
+    ],
+    "comparison_keywords": [
+      "abstract",
+      "connection",
+      "spatial",
+      "hex_grid",
+      "blocking",
+      "positional_pressure",
+      "tactical",
+      "strategic",
+      "deterministic",
+      "high_interaction",
+      "race",
+      "open_information"
+    ],
+    "embedding_text": "Volo ist ein abstraktes Verbindungsspiel, in dem Vögel auf einem hexagonalen Raster platziert und bewegt werden, bis alle eigenen Figuren einen zusammenhängenden Schwarm bilden. Die zentrale Denkarbeit besteht darin, ein räumliches Netzwerk effizient zu formen, isolierte Figuren zu vermeiden, alternative Anschlusswege offenzuhalten und die Reihenfolge notwendiger Verbindungen zu optimieren. Beide Seiten agieren im selben Raum, weshalb fast jeder Zug auch gegnerische Möglichkeiten verändert. Interaktion entsteht durch Blockaden, die Besetzung wichtiger Knotenpunkte, Positionsdruck und ein sichtbares Wettrennen um den vollständigen Schwarm, nicht durch zufällige Angriffe oder Take-that. Das Spielgefühl ist konzentriert, analytisch, kompetitiv und zunehmend angespannt. Offene Information und praktisch fehlender Zufall vermitteln hohe Kontrolle und machen Planung möglich; Unsicherheit stammt vor allem aus gegnerischen Entscheidungen und schwer überschaubaren Zugfolgen. Langfristige Formationsplanung und taktische Reaktion sind gleichermassen wichtig. Kommunikation spielt kaum eine Rolle, während genaue Beobachtung fremder Züge unverzichtbar bleibt. Das Vogelthema unterstützt das Verbindungsziel, doch das Erlebnis bleibt klar abstrakt und erzeugt wenig Geschichte. Gelungene Routen und präzise Blockaden schaffen Befriedigung und ein Gefühl von Cleverness; übersehene Korridore oder isolierte Figuren können frustrieren. Fehler kosten häufig dauerhaft Tempo, Aufholhilfen fehlen, und gründliche Variantenberechnung kann Denkpausen verursachen. Volo passt zu Spielern, die räumliche Duelle, deterministische Systeme, hohe Eigenverantwortung und direkte positionale Wechselwirkung mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Ausprägung einzelner Zugoptionen und ihre Wirkung auf das Spieltempo konnte nicht anhand einer konkret benannten Edition verifiziert werden.",
+      "Die Einschätzung von Analyseparalyse, Aufholpotenzial und Fehlerhärte beruht teilweise auf den strukturellen Eigenschaften des offenen abstrakten Verbindungsspiels.",
+      "Varianten oder alternative Spielmodi könnten einzelne Werte zur Interaktion und Wiederspielvariabilität verändern."
+    ]
+  }
+}

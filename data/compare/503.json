@@ -1,0 +1,127 @@
+{
+  "id": 503,
+  "name": "Through the Desert",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1998,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 45,
+  "maxPlaytime": 45,
+  "complexity": 2.16,
+  "rating": 7.2,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 1,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Planung",
+    "mag hohe indirekte Interaktion",
+    "mag taktische Anpassung",
+    "mag weitgehend deterministische Spiele",
+    "mag Blockieren und Gebietseinhegung",
+    "mag einfache Regeln mit hoher Entscheidungstiefe",
+    "mag Mehrheitenwettbewerbe"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine dauerhaften Blockaden",
+    "möchte starke Aufholmechanismen",
+    "mag keine abstrakten Spiele",
+    "möchte einen ungestörten eigenen Spielbereich",
+    "sucht viel Kommunikation oder Verhandlung",
+    "möchte Fehler leicht korrigieren können"
+  ],
+  "comparison_keywords": [
+    "spatial",
+    "area_enclosure",
+    "route_building",
+    "blocking",
+    "majority_competition",
+    "high_interaction",
+    "deterministic",
+    "tactical",
+    "strategic",
+    "shared_board",
+    "high_agency",
+    "abstract",
+    "positional_pressure"
+  ],
+  "short_profile": {
+    "elevator_description": "Man erweitert auf einem gemeinsamen Raster farbige Kamelkarawanen, indem man pro Zug zwei Kamele platziert. Dabei umschliesst man Gebiete, erreicht Wasserstellen und Oasen und konkurriert um Mehrheiten in den einzelnen Farben. Das Ergebnis ist ein ruhiges, abstraktes Positionsspiel, dessen freundliche Optik einen zunehmend engen und konfrontativen Raumkampf verbirgt.",
+    "core_hook": "Mit nur zwei Platzierungen pro Zug muss man zugleich eigene Gebiete schliessen, gegnerische Verbindungen abschneiden und mehrere farbgetrennte Mehrheitsrennen im Blick behalten.",
+    "player_mindset": "Welche Verbindung ist jetzt dringend, wo kann ich mit wenig Aufwand Raum beanspruchen, und welche gegnerische Karawane muss ich blockieren, bevor sich das Brett schliesst?"
+  },
+  "compact_summary": "Through the Desert ist ein weitgehend deterministisches, räumliches Legespiel, in dem Spieler farbgetrennte Kamelkarawanen auf einem gemeinsamen Raster erweitern. Pro Zug werden nur zwei Kamele gesetzt, doch jede Platzierung kann Wege sichern, Oasen oder Wasserstellen erreichen, Gebiete schliessen, Mehrheiten stärken oder gegnerische Netze dauerhaft blockieren. Die Interaktion ist hoch, obwohl es keine Angriffe oder Zerstörung gibt: Raum, Engstellen und Ziele werden zunehmend knapp. Langfristige Einhegungspläne treffen auf starke taktische Anpassung, weil fremde Züge Grenzen sofort verändern. Das Spiel wirkt konzentriert, kontrolliert und abstrakt; Zufall spielt nach dem Aufbau kaum eine Rolle. Es passt besonders zu Spielern, die klare Regeln, hohe Eigenverantwortung, räumliche Optimierung und indirekte Konfrontation mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne auf einem gemeinsamen Brett Engstellen, Grenzen und gegnerische Absichten lesen",
+      "einfache Zugregeln mit anspruchsvollen räumlichen Folgen mögen",
+      "indirekte, aber dauerhaft wirksame Konfrontation schätzen",
+      "weitgehend ohne Zufall planen und Verantwortung für eigene Fehler übernehmen möchten",
+      "zwischen langfristiger Gebietsentwicklung und taktischer Blockade abwägen wollen",
+      "mehrere parallele Mehrheits- und Punkterennen im Blick behalten mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Spielbereich entwickeln möchten",
+      "dauerhafte Blockaden oder abgeschnittene Pläne stark frustrierend finden",
+      "ein erzählerisch dichtes oder immersives Wüstenthema erwarten",
+      "bei offenen, optimierbaren Brettlagen leicht zu langen Denkpausen neigen",
+      "starke Aufholmechanismen bevorzugen",
+      "soziale Verhandlung, Bluff oder viel verbale Kommunikation als Kernreiz suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Folgen trotz einfacher Zugstruktur",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Auf einem dichten Brett können Spieler lange nach der optimalen Kombination aus zwei Platzierungen suchen und damit den ansonsten klaren Rhythmus bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen verpasster Engstellen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine einzige ungeschützte Lücke oder ungünstige Route kann ein grosses Gebiet kosten, ohne dass sich die Position später reparieren lässt."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Ständiges räumliches Blockieren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl keine Figuren angegriffen werden, können gezielte Sperren und abgeschnittene Karawanen ähnlich persönlich wirken wie direkte Konflikte."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer eine immersive Wüstenreise oder erzählerische Entwicklung erwartet, findet vor allem ein geometrisches Optimierungs- und Blockadespiel."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Schwer umkehrbare räumliche Nachteile",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Verlorener Zugang zu grossen Brettbereichen oder mehrere verpasste Mehrheiten lassen sich durch spätere Züge nur begrenzt ausgleichen."
+    }
+  ]
+}

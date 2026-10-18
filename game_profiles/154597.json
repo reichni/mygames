@@ -1,0 +1,337 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Hive Pocket Ultimate Edition",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem abstrakten Duell setzt und bewegt man Insektensteine in einem stetig wachsenden Schwarm, um die gegnerische Bienenkönigin vollständig einzuschließen. Jede Insektenart bewegt sich anders, doch der Schwarm darf niemals getrennt werden. Das erzeugt ein konzentriertes, konfrontatives Positionsspiel, in dem Angriff, Verteidigung und Beweglichkeit eng miteinander verknüpft sind.",
+    "core_hook": "Da der gemeinsame Schwarm nie auseinanderbrechen darf, kann schon das Festsetzen eines einzigen Verbindungssteins ganze Bewegungspläne blockieren oder ermöglichen.",
+    "player_mindset": "Welche gegnerischen Steine kann ich festsetzen, wo droht eine Umzingelung, und wie bewahre ich genug Beweglichkeit für Angriff und Verteidigung?",
+    "one_paragraph_summary": "Hive Pocket ist ein deterministisches abstraktes Duell ohne Spielbrett: Die Figuren selbst bilden das Spielfeld, dessen Form sich mit jedem Zug verändert. Der Kern liegt weniger im bloßen Vormarsch als in der Kontrolle von Beweglichkeit. Man bindet gegnerische Figuren, schützt eigene Schlüsselsteine und sucht nach Zugfolgen, die die gegnerische Königin einkreisen, ohne die eigene Verteidigung zu öffnen. Die unterschiedlichen Bewegungsmuster der Insekten schaffen ein räumlich anspruchsvolles Geflecht aus unmittelbaren Drohungen und langfristigen Bindungen. Zufall spielt keine Rolle; Unsicherheit entsteht allein durch die Pläne und taktischen Möglichkeiten des Gegenübers."
+  },
+  "core_experience": {
+    "what_you_do": "Man fügt neue Insekten an den gemeinsamen Schwarm an oder bewegt bereits eingesetzte Figuren nach ihren individuellen Bewegungsregeln. Dabei versucht man, die gegnerische Königin zu umschließen, gegnerische Figuren durch die Ein-Schwarm-Regel unbeweglich zu machen und zugleich die eigene Königin sowie wichtige Verteidiger beweglich zu halten.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Dynamische räumliche Kontrolle",
+        "explanation": "Das Spielfeld entsteht aus den Figuren und verändert fortlaufend seine Form. Engstellen, Kontaktflächen und Verbindungen bestimmen, welche Figuren überhaupt beweglich sind."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Konkrete Drohungen und Gegenzüge",
+        "explanation": "Fast jeder Zug verändert lokale Angriffs- und Verteidigungsmöglichkeiten. Man muss gegnerische Drohungen erkennen und häufig den eigenen Plan an eine neue Stellung anpassen."
+      },
+      {
+        "type": "strategic_planning",
+        "label": "Aufbau von Beweglichkeit und Bindungen",
+        "explanation": "Erfolgreiches Spiel verlangt, Figuren nicht nur für den nächsten Angriff einzusetzen, sondern ihre spätere Verfügbarkeit, Blockierbarkeit und Rolle im Gesamtschwarm mitzudenken."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Unmittelbarer Positionskampf",
+        "explanation": "Jeder Stein wirkt auf denselben gemeinsamen Raum. Angriffe, Blockaden und Verteidigungsmanöver greifen direkt ineinander, ohne getrennte persönliche Spielbereiche."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Figuren bilden selbst das Spielfeld, sodass sich Topologie und Bewegungsräume mit jedem Zug verändern.",
+      "Die Ein-Schwarm-Regel macht Verbindungssteine zu taktischen Fesseln: Wer sie bewegen würde, darf dies nicht, solange der Schwarm dadurch zerfiele.",
+      "Jede Insektenart besitzt ein klar unterscheidbares Bewegungsprofil, wodurch dieselbe Stellung je nach noch verfügbaren Figuren sehr unterschiedliche Drohungen enthält.",
+      "Das Spiel ist vollständig offen und zufallsfrei; Vorteile entstehen aus Stellungseinschätzung, Zugreihenfolge und dem Lesen gegnerischer Absichten.",
+      "Die zusätzlichen Insekten Marienkäfer, Moskito und Assel erweitern das Grundsystem um ungewöhnliche Wege über, durch oder mittels anderer Figuren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 8,
+    "tactical_adaptation": 9,
+    "uncertainty": 4,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 10,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle Figuren teilen denselben Schwarm, und nahezu jeder Zug verändert die Beweglichkeit, Sicherheit oder Angriffsmöglichkeiten beider Seiten. Blockieren, Festsetzen und Umzingeln sind keine Nebeneffekte, sondern der Kern des Spiels.",
+    "tension": "Die Spannung steigt, sobald Königinnen exponiert sind und mehrere potenzielle Einschließungsfelder entstehen. Einzelne freie Kontaktstellen können über Angriff, Rettung oder Niederlage entscheiden.",
+    "confrontation": "Das Spiel ist ein direktes Duell um dieselbe Stellung. Figuren werden zwar nicht geschlagen, aber gezielt gebunden, überdeckt, versetzt oder als Bewegungswege abgeschnitten.",
+    "planning_vs_reacting": "Langfristige Planung ist wichtig, weil schlecht platzierte Figuren dauerhaft unbrauchbar werden können. Gleichzeitig erzwingen konkrete Drohungen häufig sofortige Antworten, sodass strategischer Aufbau und taktische Reaktion eng verbunden sind.",
+    "uncertainty_and_luck": "Es gibt keinen Zufall und keine verdeckten Informationen. Unsicherheit entsteht ausschließlich aus der Zahl möglicher Zugfolgen, taktischen Ressourcen und der Schwierigkeit, gegnerische Absichten vorauszuberechnen.",
+    "communication": "Verbale Kommunikation ist für das System bedeutungslos. Die Auseinandersetzung findet fast vollständig über die Stellung und die gewählten Züge statt.",
+    "downtime_and_parallel_play": "Man kann während des gegnerischen Zuges Varianten prüfen, muss die eigene Planung nach dessen Entscheidung aber oft neu bewerten. Bei gründlichen Denkern können einzelne Züge dauern; echte parallele Ausführung gibt es nicht.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Schadenfreude über eine übersehene Fesselung ist möglich, aber nicht prägend.",
+    "emotional_intensity": "Knappe Rettungen, überraschende Fesselungen und irreversible Stellungsfehler erzeugen Druck, Triumph oder Frustration. Die Intensität bleibt dabei eher konzentriert als laut oder dramatisch inszeniert.",
+    "theme": "Die Bewegungsarten greifen Eigenschaften der Insekten lose auf und machen die Figuren intuitiv unterscheidbar. Das eigentliche Erlebnis bleibt jedoch ein abstrakter Positionskampf ohne ausgeprägtes Rollen- oder Erzählgefühl.",
+    "player_agency": "Das Ergebnis wird vollständig durch die Entscheidungen beider Seiten bestimmt. Es gibt keine zufälligen Korrekturen, aber die gegnerische Gegenwehr begrenzt selbstverständlich, welche Pläne umsetzbar sind.",
+    "mistakes_and_recovery": "Tempoverluste, eine zu frühe Bindung wichtiger Figuren oder eine offene Königin können langfristig schwer wiegen. Taktische Gegenchancen bestehen, doch gegen präzises Spiel lassen sich strukturelle Nachteile oft nur schwer reparieren."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist vollständig stellungsgebunden und permanent. Man greift nicht über Schadenspunkte an, sondern nimmt Bewegungsfreiheit, besetzt kritische Kontaktstellen, bindet Verbindungsfiguren und zwingt den Gegner zu Verteidigungszügen. Selbst ein scheinbar defensiver Zug kann eine gegnerische Figur festsetzen oder einen neuen Angriffsweg öffnen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "long_term_planning",
+      "timing",
+      "tempo_management",
+      "threat_assessment",
+      "prioritization"
+    ],
+    "description": "Man entscheidet zwischen dem Einsetzen neuer Figuren und der Aktivierung bereits platzierter Steine, bewertet Bewegungswege und prüft, welche Figuren durch die Schwarmstruktur gebunden sind. Wichtig sind Zugreihenfolge, Tempo und die Frage, ob ein Angriff genügend Reserven lässt, um einen Gegenangriff abzuwehren.",
+    "interesting_dilemmas": "Ein neuer Stein erweitert die eigenen Möglichkeiten, kostet aber ein Tempo und kann ungünstig gebunden werden. Ein Angriff auf die gegnerische Königin erzeugt Druck, kann jedoch die eigene Stellung ausdünnen. Besonders heikel ist die Wahl zwischen sofortiger Verteidigung und einem Gegenzwang, der den Gegner zuerst zum Reagieren bringen soll.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein einzelner übersehener Zwangszug kann unmittelbar verlieren; weniger offensichtliche Platzierungsfehler wirken oft über viele Züge, weil Figuren festgesetzt oder von relevanten Bereichen abgeschnitten bleiben.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions"
+    ],
+    "description": "Alle Informationen sind offen. Die Stellung bleibt dennoch schwer vollständig zu berechnen, weil unterschiedliche Bewegungsprofile, Fesselungen und Zugfolgen zahlreiche taktische Abzweigungen erzeugen.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "high"
+  },
+  "theme": {
+    "theme": "Zwei Insektenschwärme ringen darum, die gegnerische Bienenkönigin einzuschließen.",
+    "integration_level": "supported",
+    "description": "Die Insektennamen und Bewegungsweisen geben den Figuren eine anschauliche Identität: Käfer klettern, Grashüpfer springen und Ameisen bewegen sich flexibel am Rand. Diese Bezüge unterstützen das Verständnis, doch die Entscheidungen werden primär als abstrakte Geometrie, Beweglichkeit und Tempo erlebt.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "tactical",
+      "strategic",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Drohung der gegnerische Zug erzeugt, prüft neu entstandene Fesselungen und berechnet mögliche Antworten. Da sich die Stellung mit jedem Zug relevant ändern kann, ist Beobachtung wichtiger als unabhängiges Vorausplanen.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "satisfaction",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "triumph",
+      "frustration",
+      "regret",
+      "relief"
+    ],
+    "description": "Das Spiel erzeugt eine stille, konzentrierte Rivalität. Besonders befriedigend sind Züge, die mehrere Funktionen zugleich erfüllen oder eine gegnerische Figur unerwartet fesseln. Übersehene Drohungen können dagegen scharfes Bedauern auslösen, weil kein Zufall als Erklärung oder Rettung dient."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens beiläufig, etwa wenn eine vermeintlich starke Figur plötzlich unbeweglich ist oder ein übersehener Zug eine elegante Wendung bringt. Das System selbst ist ernst und analytisch.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "direct_attack"
+    ],
+    "description": "Der Konflikt besteht im Einkreisen der Königin und im Entzug gegnerischer Beweglichkeit. Figuren werden nicht entfernt, doch sie können durch Überdecken, Versetzen oder die Ein-Schwarm-Regel effektiv neutralisiert werden. Der Angriff ist präzise und räumlich statt destruktiv oder zufällig.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Züge sind formal knapp: einen Stein einsetzen oder bewegen. Das Spielgefühl kann dennoch stark nachdenklich sein, weil jeder legale Zug auf Schwarmzusammenhalt, Bewegungsfreiheit und taktische Folgen geprüft werden muss. Mit wachsender Erfahrung werden Muster schneller erkannt, während die strategische Tiefe erhalten bleibt.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Es gibt keine simultanen Züge, doch der gegnerische Zug ist unmittelbar relevant und lädt zum Mitrechnen ein. Wahrgenommene Wartezeit bleibt bei zügigem Spiel gering, kann bei komplexen Stellungen und gründlicher Variantenberechnung aber deutlich ansteigen.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur ist kompakt, doch die Beherrschung verlangt ein tiefes Verständnis von Beweglichkeit, Fesselungen, Tempo, Figurenwert und wiederkehrenden Angriffs- und Verteidigungsmustern.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Königin und Unterstützungsfiguren positioniert, wobei frühe Platzierungen die spätere Beweglichkeit stark prägen. Erfahrene Spieler achten bereits hier auf Tempo, Bindungen und flexible Entwicklungswege.",
+    "midgame": "Der Schwarm verdichtet sich, Figuren werden festgesetzt und lokale Kämpfe um Kontaktstellen entstehen. Angriff und Verteidigung wechseln häufig, während beide Seiten versuchen, aktive Reserven zu bewahren.",
+    "endgame": "Sobald eine Königin nur noch wenige freie Nachbarfelder besitzt, wird die Partie zu einer Folge konkreter Drohungen, Rettungszüge und möglicher Gegenzwänge. Das Ende kann sehr zugespitzt wirken, bei klarer positioneller Überlegenheit aber auch als technisch erzwungene Abwicklung.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "very_high",
+    "group_variability": "medium",
+    "description": "Die Variabilität entsteht nicht aus zufälligem Aufbau oder wechselndem Inhalt, sondern aus dem kombinatorischen Stellungsspiel. Unterschiedliche Eröffnungen, Figurenreihenfolgen und Angriffsrichtungen erzeugen viele Verläufe. Die zusätzlichen Insekten erweitern den taktischen Raum erheblich, können aber auch die Zahl zu prüfender Möglichkeiten erhöhen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele vollständig sichtbare Zugmöglichkeiten",
+      "why_it_may_bother_some_players": "Da es keinen Zufall und oft mehrere plausible Varianten gibt, können Spieler versuchen, die Stellung zu weit auszurechnen und dadurch das Tempo bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler sind nicht durch Zufall abgemildert",
+      "why_it_may_bother_some_players": "Eine übersehene Drohung oder dauerhaft gebundene Schlüsselfigur kann die Partie entscheiden, besonders gegen erfahrene Gegner.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Erfahrungsunterschiede wirken sich stark aus",
+      "why_it_may_bother_some_players": "Musterkenntnis und Stellungserfahrung geben geübten Spielern einen deutlichen Vorteil, sodass ungleich besetzte Duelle einseitig verlaufen können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstraktes Spielgefühl trotz Insektenthema",
+      "why_it_may_bother_some_players": "Wer Rollenverkörperung, Atmosphäre oder erzählerische Entwicklung sucht, erlebt die Insekten vor allem als anschauliche Bezeichnungen für Bewegungsmuster.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Strukturelle Nachteile können sich verfestigen",
+      "why_it_may_bother_some_players": "Verlorene Beweglichkeit und ungünstig gebundene Figuren lassen sich gegen präzise Gegenwehr oft nur schwer zurückgewinnen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Duelle ohne Zufall mögen",
+      "gerne räumliche Muster, Engstellen und Bewegungswege analysieren",
+      "direkte Interaktion über Blockaden und Positionsdruck schätzen",
+      "Freude daran haben, gegnerische Drohungen vorauszusehen und mit Gegenzwängen zu beantworten",
+      "kompakte Regelsysteme mit hoher strategischer Tiefe mögen",
+      "bereit sind, aus Fehlern und wiederkehrenden Stellungsmustern zu lernen"
+    ],
+    "less_suitable_for_players_who": [
+      "Thema, Rollenverkörperung oder emergente Geschichten als Hauptreiz suchen",
+      "Fehler durch Zufall oder Aufholmechanismen abgefedert sehen möchten",
+      "stark konfrontative Duelle unangenehm finden",
+      "bei offenen, berechenbaren Stellungen zum langen Grübeln neigen und dies vermeiden möchten",
+      "lieber kommunikative, humorvolle oder gruppenorientierte Spielerlebnisse mögen",
+      "deutliche Erfahrungsunterschiede am Tisch als frustrierend empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "abstract",
+      "deterministic",
+      "spatial",
+      "high_agency",
+      "unforgiving",
+      "reactive",
+      "serious",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "deterministic_abstract",
+      "tactical_encirclement",
+      "positional_blocking",
+      "perfect_information_conflict"
+    ],
+    "primary_experience_family": "Deterministisches abstraktes Positionsduell",
+    "secondary_experience_families": [
+      "Taktisches Einkreisungsspiel",
+      "Räumliches Blockadespiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Hive Pocket ist ein vollständig offenes, zufallsfreies Positionsduell, bei dem die Insektensteine selbst ein wachsendes Spielfeld bilden. Man setzt oder bewegt Figuren mit unterschiedlichen Bewegungsmustern, um die gegnerische Königin einzuschließen und zugleich die eigene Beweglichkeit zu erhalten. Zentral ist die Ein-Schwarm-Regel: Kein Zug darf den zusammenhängenden Schwarm trennen, wodurch Verbindungsfiguren gezielt festgesetzt werden können. Die Interaktion ist maximal und direkt, obwohl keine Figuren geschlagen werden; Blockaden, Überdeckungen und konkrete Umzingelungsdrohungen bestimmen jeden Zug. Langfristige Entwicklung und taktische Reaktion sind gleichermaßen wichtig. Das Spiel passt besonders zu Spielern, die räumliche Analyse, hohe Eigenverantwortung und konfrontative Duelle mit kompaktem Regelkern mögen. Fehler können hart wirken, Erfahrungsunterschiede sind deutlich, und das Insektenthema bleibt überwiegend eine anschauliche Stütze des abstrakten Systems.",
+    "preference_match_signals": [
+      "mag deterministische Spiele ohne Zufall",
+      "mag direkte Spielerinteraktion",
+      "mag räumliches Denken",
+      "mag taktische Anpassung",
+      "mag langfristige Positionsplanung",
+      "mag kompakte Regeln mit hoher Spieltiefe",
+      "mag hohe Spielerautonomie"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "möchte Fehler leicht ausgleichen können",
+      "mag keine abstrakten Spiele",
+      "sucht starke thematische Immersion",
+      "mag keine grübelanfälligen Stellungen",
+      "bevorzugt kommunikative Gruppenspiele"
+    ],
+    "comparison_keywords": [
+      "abstract_duel",
+      "perfect_information",
+      "deterministic",
+      "spatial",
+      "encirclement",
+      "blocking",
+      "positional_pressure",
+      "high_interaction",
+      "high_agency",
+      "tactical",
+      "strategic",
+      "unforgiving"
+    ],
+    "embedding_text": "Hive Pocket ist ein deterministisches abstraktes Duell, in dem die Insektensteine selbst einen zusammenhängenden, ständig wachsenden Schwarm bilden. In jedem Zug wird eine neue Figur eingesetzt oder eine bereits platzierte Figur nach ihrem eigenen Bewegungsmuster bewegt. Ziel ist, die gegnerische Bienenkönigin vollständig einzuschließen. Die zentrale Entscheidung betrifft jedoch meist Beweglichkeit: Welche Figur kann eine kritische Lücke besetzen, welche gegnerische Figur lässt sich festsetzen, und welcher eigene Stein muss für spätere Verteidigung frei bleiben? Da der Schwarm niemals getrennt werden darf, werden Verbindungssteine zu taktischen Fesseln. Käfer, Ameisen, Spinnen, Grashüpfer sowie die zusätzlichen Figuren Marienkäfer, Moskito und Assel schaffen unterschiedliche Wege, Blockaden und Gegenzwänge. Die Interaktion ist maximal, direkt und rein positionell; es gibt keine getrennten Aufbauten und keine zufälligen Ereignisse. Planung ist wichtig, doch konkrete Umzingelungsdrohungen erzwingen häufig taktische Anpassung. Alle Informationen sind offen, sodass Unsicherheit nur aus gegnerischen Entscheidungen und der kombinatorischen Tiefe entsteht. Das Spielgefühl ist konzentriert, angespannt, konfrontativ und eher still als kommunikativ. Knappe Rettungen und elegante Fesselungen erzeugen Befriedigung, während übersehene Drohungen hart bestraft werden können. Das Insektenthema unterstützt die Bewegungslogik, bleibt aber hinter dem abstrakten Positionsspiel zurück. Passend ist das Spiel für Freunde räumlicher, zufallsfreier Duelle mit hoher Eigenverantwortung; weniger passend für Spieler, die starke Immersion, Aufholmechanismen oder geringe Grübelneigung suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Bezeichnung „Ultimate Edition“ ist nicht als eigenständige Edition im Datensatz ausgewiesen; die Analyse orientiert sich an Hive Pocket mit den Erweiterungsinsekten Marienkäfer, Moskito und Assel gemäß BGG-ID 154597.",
+      "Analyseparalyse und wahrgenommene Downtime hängen stark von Erfahrung, Spielstil und Bereitschaft zur Variantenberechnung ab."
+    ]
+  }
+}

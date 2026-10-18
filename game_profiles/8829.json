@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Nobody is perfect",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Zu ungewöhnlichen Begriffen, Personen, Geschichten oder Fragen erfinden die Spieler glaubwürdig klingende Antworten und versuchen anschließend, die echte Lösung zwischen allen Täuschungen zu erkennen. Punkte entstehen sowohl durch richtiges Raten als auch dadurch, andere mit der eigenen Erfindung hereinzulegen. Das Spiel fühlt sich kommunikativ, kreativ und oft komisch an, wobei überzeugendes Formulieren wichtiger ist als reines Faktenwissen.",
+    "core_hook": "Man muss falsche Antworten so plausibel formulieren, dass sie neben einer ebenso unwahrscheinlich klingenden Wahrheit bestehen können.",
+    "player_mindset": "Welche erfundene Antwort klingt glaubwürdig genug, um andere zu täuschen, und welche der vorliegenden Formulierungen verrät die echte Lösung?",
+    "one_paragraph_summary": "Nobody is perfect verbindet kreatives Schreiben mit Bluff und sozialer Einschätzung. In jeder Runde kennt eine Person die richtige Antwort, während die übrigen plausible Fälschungen verfassen; anschließend werden alle Antworten anonym präsentiert und bewertet. Der Reiz liegt im Wechsel zwischen Erfinden und Entlarven: Man imitiert den Ton einer Lexikondefinition, nutzt Erwartungen der Gruppe und versucht zugleich, typische Schreibweisen der Mitspieler zu erkennen. Wissen kann helfen, dominiert das Erlebnis aber weniger als sprachliche Glaubwürdigkeit, Menschenkenntnis und die Bereitschaft, sich auf absurde Inhalte einzulassen."
+  },
+  "core_experience": {
+    "what_you_do": "Man hört oder liest eine Frage mit einer meist unbekannten, kuriosen Lösung, schreibt eine frei erfundene, aber möglichst glaubwürdige Antwort und reicht sie verdeckt ein. Die leitende Person mischt diese Täuschungen mit der echten Lösung, liest alles vor und sammelt die Tipps der anderen. Danach wird aufgelöst, wer die Wahrheit erkannt und wessen Falschantwort Mitspieler überzeugt hat.",
+    "central_appeal": [
+      {
+        "type": "creativity",
+        "label": "Plausible Falschantworten erfinden",
+        "explanation": "Die zentrale kreative Aufgabe besteht nicht in beliebiger Komik, sondern darin, Stil, Detailgrad und Ton einer glaubwürdigen Erklärung nachzuahmen."
+      },
+      {
+        "type": "bluffing",
+        "label": "Täuschungen glaubwürdig verkaufen",
+        "explanation": "Die eigene Erfindung muss zwischen mehreren Antworten bestehen, ohne durch Übertreibung, Formulierung oder Vortrag als Bluff aufzufallen."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Wahrheit und Urheberschaft lesen",
+        "explanation": "Beim Tippen bewertet man nicht nur Inhalte, sondern auch Schreibgewohnheiten, Humor und Täuschungsstrategien der Gruppe."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gemeinsames Staunen und Lachen",
+        "explanation": "Die Auflösung erzeugt Gesprächsstoff, weil echte Lösungen häufig ebenso absurd wirken wie die erfundenen und gelungene Täuschungen unmittelbar sichtbar werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Wahrheit ist häufig so kurios, dass sie keinen offensichtlichen Glaubwürdigkeitsvorteil gegenüber den erfundenen Antworten besitzt.",
+      "Kreativität wird indirekt belohnt: Nicht die lustigste, sondern die überzeugendste Erfindung bringt andere zum falschen Tipp.",
+      "Jede Runde wechselt zwischen einer stillen Schreibphase und einer lebhaften Präsentations- und Auflösungsphase.",
+      "Mit wachsender Vertrautheit werden persönliche Schreibstile erkennbar, wodurch Bluff und Gegenbluff wichtiger werden.",
+      "Die leitende Person kennt die Lösung und übernimmt Präsentation sowie Neutralität, statt unter denselben Informationsbedingungen zu raten."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 8,
+    "group_dependency": 9,
+    "downtime": 3,
+    "parallel_play": 8,
+    "humor": 8,
+    "emotional_intensity": 6,
+    "thematic_integration": 3,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Antworten der Mitspieler bilden den eigentlichen Entscheidungsraum. Eigene Punkte hängen davon ab, wie andere die eigene Formulierung beurteilen, während deren Stil und Verhalten die eigene Wahl beeinflussen.",
+    "tension": "Spannung entsteht beim Vorlesen, bei der geheimen Wahl und besonders kurz vor der Auflösung: Hat jemand die eigene Erfindung gewählt, und war die vermeintlich absurde Antwort doch wahr?",
+    "confrontation": "Man täuscht einander gezielt und konkurriert um Punkte, greift aber weder Besitz noch Positionen direkt an. Die Gegnerschaft bleibt meist spielerisch.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Wichtiger sind spontane Ideen, die Anpassung an die konkrete Frage und das Variieren des eigenen Schreibstils, sobald die Gruppe persönliche Muster erkennt.",
+    "uncertainty_and_luck": "Verdeckte Urheberschaft, unbekannte Fakten und die schwer vorhersehbaren Einfälle der Mitspieler erzeugen hohe Unsicherheit. Die Auswahl der Fragen und zufällige Wissensüberschneidungen können helfen, doch Formulierung und soziale Einschätzung bleiben entscheidend.",
+    "communication": "Vorlesen, Reaktionen, Kommentare und die gemeinsame Auflösung prägen die Partie. Die schriftlichen Antworten sind selbst eine zentrale Form der Kommunikation, auch wenn ihre Urheber zunächst verborgen bleiben.",
+    "downtime_and_parallel_play": "Die meisten Spieler schreiben gleichzeitig und wählen innerhalb derselben Phase, wodurch wenig formale Wartezeit entsteht. Verzögerungen treten vor allem auf, wenn einzelne Personen lange nach einer Formulierung suchen oder die leitende Person Antworten sortiert und vorliest.",
+    "humor": "Komik entsteht aus absurden, aber ernst vorgetragenen Erklärungen, aus überraschend glaubwürdigen Täuschungen und aus der Erkenntnis, auf welchen Unsinn man hereingefallen ist. Wie stark dies trägt, hängt deutlich von Einfallsreichtum und Ton der Gruppe ab.",
+    "emotional_intensity": "Gelungene Bluffs erzeugen Stolz und Schadenfreude, falsche Tipps amüsierte Frustration und echte kuriose Lösungen Überraschung. Der Einsatz bleibt gewöhnlich leicht, kann aber bei der Auflösung lebhaft werden.",
+    "theme": "Das Spiel besitzt eher den Rahmen eines kuriosen Wissens- und Definitionsspiels als eine ausgearbeitete fiktionale Welt. Aufgabe und Präsentation passen zusammen, erzeugen aber kaum Rollenverkörperung.",
+    "player_agency": "Die Qualität der eigenen Falschantwort und die Einschätzung der Auslage sind klar beeinflussbar. Gleichzeitig kann eine gute Erfindung wirkungslos bleiben, wenn die Gruppe anders denkt oder jemand die echte Antwort zufällig kennt.",
+    "mistakes_and_recovery": "Eine auffällig alberne Formulierung oder ein schlechter Tipp kostet meist nur Chancen in einer einzelnen Runde. Da die Runden weitgehend unabhängig sind, bleiben Rückstände aufholbar und Fehler selten dauerhaft."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "bluffing",
+      "indirect_competition",
+      "information_exchange"
+    ],
+    "description": "Die Interaktion ist sozial und informationsbezogen: Jeder produziert eine Täuschung für die anderen und muss anschließend deren Täuschungen beurteilen. Persönliche Formulierungsgewohnheiten, Reaktionen beim Vorlesen und das Wissen über den Humor der Gruppe können zu verwertbaren Hinweisen werden. Es gibt keine direkte Zerstörung, aber fast jede erfolgreiche Aktion beruht darauf, einen Mitspieler zu einer falschen Einschätzung zu bringen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "creative_thinking",
+      "psychological_reading",
+      "information_management",
+      "tactical_adaptation",
+      "bluffing",
+      "prioritization"
+    ],
+    "description": "Die wichtigste Entscheidung ist, welche Art von Falschantwort zur Frage und zur Gruppe passt: nüchtern, detailliert, knapp, exotisch oder bewusst unspektakulär. Beim Raten wägt man Sachplausibilität gegen sprachliche Hinweise und vermutete Urheberschaft ab. Der Entscheidungsraum ist überschaubar, aber offen, weil die Antwort frei formuliert wird.",
+    "interesting_dilemmas": "Eine besonders witzige Idee sorgt möglicherweise für Lacher, ist aber als Täuschung zu auffällig; eine trockene Antwort kann glaubwürdiger sein, wirkt jedoch neben der echten Lösung vielleicht zu konstruiert. Beim Tippen muss man entscheiden, ob man dem Inhalt vertraut oder gerade die Antwort meidet, die nach einem bekannten Mitspieler klingt.",
+    "mistake_impact": "low",
+    "mistake_description": "Schwache Antworten oder Fehlentscheidungen wirken gewöhnlich nur in der aktuellen Runde. Wiederholt erkennbare Schreibmuster können allerdings dazu führen, dass die Gruppe spätere Bluffs leichter zuordnet.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "card_draw"
+    ],
+    "description": "Die echte Lösung ist den ratenden Spielern unbekannt und wird mit frei erfundenen Antworten vermischt. Dadurch bleibt offen, welche Aussage sachlich stimmt, wer welche Fälschung geschrieben hat und welche Formulierung die Gruppe überzeugen wird. Die leitende Person besitzt vorübergehend mehr Information als die übrigen.",
+    "luck_function": [
+      "uncertainty_creation",
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Kuriose Wissensfragen und glaubwürdig erfundene Erklärungen",
+    "integration_level": "supported",
+    "description": "Der Rahmen eines Lexikon-, Kuriositäten- und Wissensspiels unterstützt die Mechanik unmittelbar: Unbekannte, seltsam klingende Fakten schaffen den Raum, in dem erfundene Antworten plausibel erscheinen. Eine darüber hinausgehende Welt oder Handlung gibt es nicht.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "humorous",
+      "playful",
+      "conversational",
+      "suspicious",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Alle nicht leitenden Spieler verfassen ihre Antworten gleichzeitig, hören danach aufmerksam sämtliche Optionen und beobachten Reaktionen sowie mögliche Hinweise auf die Urheberschaft. Bei der Auflösung wird gemeinsam kommentiert, gelacht und über die echte Lösung gestaunt.",
+    "communication_style": [
+      "table_talk",
+      "bluffing",
+      "creative_expression",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "medium",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "laughter",
+      "suspicion",
+      "surprise",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "schadenfreude",
+      "pride",
+      "frustration",
+      "delight",
+      "rivalry"
+    ],
+    "description": "Die emotionale Spitze liegt in der Auflösung: Eine überzeugende Fälschung vermittelt Cleverness und Stolz, während ein Fehlgriff meist eher amüsierte Frustration als echten Ärger auslöst. Kuriose Wahrheiten sorgen regelmäßig für Überraschung, und das Warten darauf, ob jemand den eigenen Bluff gewählt hat, erzeugt leichte Spannung."
+  },
+  "humor": {
+    "importance": "high",
+    "sources": [
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "creative_expression",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht vor allem aus ernsthaft formuliertem Unsinn, aus den individuellen Einfällen der Spieler und aus der Diskrepanz zwischen plausibler Fälschung und bizarrer Wahrheit. Wer ausschließlich auf offensichtliche Pointen setzt, schwächt häufig den Bluff; besonders wirkungsvoll ist die Komik deshalb oft erst bei der Auflösung.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "bluffing",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt besteht im gezielten Irreführen und Entlarven. Er ist persönlich genug, dass man Schreibstile und Denkweisen gegeneinander nutzt, bleibt aber ohne Angriffe, Entzug oder dauerhafte Schädigung.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in klaren, wiederkehrenden Wellen: Frage, gleichzeitiges Erfinden, Vorlesen, Wahl und Auflösung. Die Schreibphase ist konzentriert und eher still, während Präsentation und Wertung lebhaft sind. Der Rhythmus funktioniert am besten, wenn Antworten zügig entstehen und die leitende Person neutral sowie flüssig vorliest.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Durch gleichzeitiges Schreiben und gemeinsames Zuhören bleiben fast alle beteiligt. Wahrnehmbare Wartezeit entsteht hauptsächlich, wenn einzelne Spieler lange an einer Antwort feilen oder wenn organisatorische Schritte und Punktevergabe ausgedehnt werden.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell verständlich; Meisterschaft zeigt sich weniger in Regelkenntnis als in glaubwürdiger Sprache, Variation des eigenen Stils und genauer Beobachtung der Gruppe.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Runden dienen häufig dazu, den gewünschten Grad an Plausibilität zu finden und die Schreibstile der anderen kennenzulernen.",
+    "midgame": "Mit zunehmender Vertrautheit entstehen Gegenbluffs: Spieler vermeiden typische Formulierungen, imitieren einen sachlichen Ton oder versuchen bewusst, wie jemand anderes zu klingen.",
+    "endgame": "Der Punktestand kann die Aufmerksamkeit auf erfolgreiche Täuscher lenken, doch die einzelnen Runden bleiben strukturell ähnlich. Das Ende wirkt eher wie der Abschluss einer Folge von Pointen und Enthüllungen als wie ein dramatischer Höhepunkt.",
+    "tension_curve": "variable",
+    "comeback_potential": "high",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "very_high",
+    "description": "Neue Fragen liefern frische Ausgangspunkte, doch die Rundenstruktur bleibt konstant. Besonders stark verändert sich das Erlebnis mit der Gruppe: Wortwitz, Allgemeinwissen, Schreibstil und gegenseitige Vertrautheit bestimmen, welche Bluffs funktionieren. Wiederholte Nutzung derselben bekannten Fragen schwächt die zentrale Unsicherheit deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Kreativität und Spiellust der Gruppe",
+      "why_it_may_bother_some_players": "Wenn mehrere Personen nur widerwillig schreiben, kaum bluffen oder jede Antwort als reine Pointe behandeln, verliert das Spiel einen großen Teil seiner Täuschungsdynamik.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Freies Formulieren unter sozialer Beobachtung",
+      "why_it_may_bother_some_players": "Wer sich beim kreativen Schreiben unsicher fühlt oder Angst hat, dass die eigene Antwort sofort erkannt wird, kann die Aufgabe als Prüfung statt als Spielraum erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiede bei Sprache, Wissen und Ausdruck",
+      "why_it_may_bother_some_players": "Sprachlich gewandte oder mit bestimmten Fakten vertraute Personen können Vorteile haben; bei stark unterschiedlichen Fähigkeiten werden Urheberschaft und Wahrheit teilweise leichter erkennbar.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Rundenstruktur",
+      "why_it_may_bother_some_players": "Trotz wechselnder Inhalte wiederholt sich der Ablauf aus Erfinden, Vorlesen, Tippen und Auflösen nahezu unverändert.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Bekannte Fragen verlieren ihren Reiz",
+      "why_it_may_bother_some_players": "Wer eine Lösung aus einer früheren Partie kennt, kann nicht mehr unter denselben Bedingungen mitraten und beeinflusst die Runde stärker durch Faktenwissen.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne plausible Erklärungen und Definitionen improvisieren",
+      "Bluff lieber über Sprache und Menschenkenntnis als über Pokerface betreiben",
+      "Freude an kuriosen Fakten und überraschenden Auflösungen haben",
+      "soziale Spiele mit viel gemeinsamem Lachen und Kommentieren mögen",
+      "gerne Schreibstile, Reaktionen und Denkweisen ihrer Mitspieler beobachten",
+      "kurze, weitgehend unabhängige Runden mit guten Aufholmöglichkeiten bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "ungern frei formulieren oder sich durch kreative Aufgaben unter Druck gesetzt fühlen",
+      "ein strategisches Spiel mit langfristiger Planung und Aufbau suchen",
+      "Bluff und gezielte Irreführung nicht mögen",
+      "ein weitgehend gruppenunabhängiges Spielerlebnis bevorzugen",
+      "stark unterschiedliche Sprachfertigkeiten in der Gruppe als störend empfinden",
+      "bei wiederkehrenden Rundenabläufen schnell Ermüdung verspüren"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "funny",
+      "bluff_heavy",
+      "group_dependent",
+      "simultaneous",
+      "low_downtime",
+      "reactive",
+      "table_talk_heavy",
+      "creative"
+    ],
+    "similar_experience_tags": [
+      "creative_bluffing",
+      "conversational_party_game",
+      "social_wordplay",
+      "plausibility_deduction",
+      "player_generated_humor"
+    ],
+    "primary_experience_family": "Kreatives soziales Bluffspiel",
+    "secondary_experience_families": [
+      "Partyspiel",
+      "Kurioses Wissensspiel",
+      "Sprachliches Einschätzungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Nobody is perfect ist ein kreatives Bluff- und Wissensspiel, in dem Spieler zu kuriosen Fragen glaubwürdige Falschantworten verfassen. Diese werden anonym mit der echten Lösung vorgelesen; anschließend versucht jeder, die Wahrheit zu erkennen und zugleich andere mit der eigenen Erfindung zu täuschen. Die Interaktion ist hoch, aber kaum aggressiv: Sie beruht auf Sprache, Menschenkenntnis, Schreibstilen und gemeinsamen Reaktionen. Langfristige Planung fehlt fast vollständig, während spontane Anpassung und psychologisches Lesen wichtig sind. Unbekannte Fakten und verdeckte Urheberschaft erzeugen Unsicherheit, ohne Entscheidungen bedeutungslos zu machen. Das Erlebnis ist meist humorvoll, kommunikativ und von überraschenden Auflösungen geprägt, hängt jedoch stark von Kreativität, Sprachsicherheit und Spiellust der Gruppe ab. Es passt besonders zu Spielern, die plausiblen Unsinn, soziale Täuschung und kuriose Wahrheiten mögen.",
+    "preference_match_signals": [
+      "mag kreatives Formulieren",
+      "mag soziales Bluffen",
+      "mag hohe Spielerinteraktion",
+      "mag kuriose Fakten",
+      "mag spielergenerierten Humor",
+      "mag psychologisches Lesen",
+      "mag gleichzeitige Spielphasen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine freien Schreibaufgaben",
+      "mag kein Bluffen",
+      "sucht langfristige Strategie",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte geringe soziale Sichtbarkeit",
+      "mag keine wiederkehrende Rundenstruktur"
+    ],
+    "comparison_keywords": [
+      "creative_bluffing",
+      "plausible_fake_answers",
+      "hidden_authorship",
+      "social_reading",
+      "curious_facts",
+      "player_generated_humor",
+      "high_interaction",
+      "simultaneous_writing",
+      "low_confrontation",
+      "group_dependent",
+      "party_game"
+    ],
+    "embedding_text": "Nobody is perfect ist ein soziales Kreativ- und Bluffspiel rund um kuriose, meist unbekannte Fakten. Zu einer Frage verfassen die Spieler gleichzeitig frei erfundene Antworten, die möglichst sachlich und glaubwürdig klingen sollen. Eine leitende Person mischt sie mit der echten Lösung und liest alle Optionen anonym vor. Danach wählt jeder die vermeintliche Wahrheit; Erfolg entsteht sowohl durch richtiges Erkennen als auch dadurch, Mitspieler mit der eigenen Fälschung zu überzeugen. Die zentralen Entscheidungen betreffen Ton, Detailgrad und Plausibilität der Erfindung sowie die Abwägung zwischen Sachlogik, Schreibstil und vermuteter Urheberschaft beim Raten. Die Interaktion ist hoch, aber wenig aggressiv: Man täuscht, beobachtet Reaktionen und lernt persönliche Ausdrucksmuster, ohne Besitz oder Positionen anzugreifen. Langfristige Planung ist kaum vorhanden; spontane Kreativität, taktische Anpassung und Menschenkenntnis dominieren. Unsicherheit entsteht aus verdeckten Informationen, fremden Einfällen und bizarren Wahrheiten, während zufällige Wissensvorteile einen moderaten Einfluss haben. Gleichzeitiges Schreiben hält die Wartezeit meist niedrig. Humor entsteht aus ernst präsentiertem Unsinn, überraschenden Fakten, sozialen Fehleinschätzungen und der Auflösung gelungener Bluffs. Das Erlebnis hängt stark von Sprachsicherheit, Einfallsreichtum und Spiellust der Gruppe ab. Zurückhaltende Spieler können die freie Formulierung als sozialen Druck empfinden, und die konstante Rundenstruktur kann repetitiv wirken. Passend ist es für Gruppen, die sprachliches Improvisieren, spielerische Täuschung, gemeinsames Lachen und psychologisches Lesen mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Einzelne Ausgaben können sich bei Fragekategorien, Wertungsdetails und der genauen Rolle der leitenden Person unterscheiden.",
+      "Humor, Kommunikationsintensität und wahrgenommener sozialer Druck variieren besonders stark mit der konkreten Gruppe."
+    ]
+  }
+}

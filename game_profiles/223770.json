@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Startups",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man sammelt Anteile an sechs Unternehmen, indem man Karten aus der Hand ausspielt, Karten nachzieht und gelegentlich offen ausliegende Karten samt darauf angesammelter Münzen übernimmt. Wer am Ende die Mehrheit an einem Unternehmen hält, erhält Zahlungen von allen anderen Anteilseignern dieses Unternehmens. Der Reiz liegt im Lesen gegnerischer Interessen, im gezielten Zurückhalten von Informationen und in der Frage, wann eine wertvolle Karte den Preis ihrer Aufnahme rechtfertigt.",
+    "core_hook": "Offen ausliegende Anteile werden durch übersprungene Münzen immer attraktiver, während jede eigene Mehrheit zugleich verrät, welche Unternehmen man künftig nicht mehr aus dieser Auslage nehmen darf.",
+    "player_mindset": "Welche Unternehmen verfolgen die anderen wirklich, welche Mehrheiten kann ich noch drehen, und wann lohnt es sich, meine Absichten durch das Ausspielen einer Karte offenzulegen?",
+    "one_paragraph_summary": "Startups ist ein kompaktes Mehrheiten- und Handmanagementspiel mit wenigen Aktionen, aber viel psychologischem Lesen. Karten in der Hand verbergen die tatsächlichen Beteiligungen, offen ausgespielte Karten schaffen dagegen sichtbare Mehrheiten und können den Zugriff auf bestimmte Karten der zentralen Auslage sperren. Dadurch wägt man ständig Information, Flexibilität und Timing gegeneinander ab. Zufälliges Nachziehen begrenzt die Planbarkeit, doch Beobachtung, Wahrscheinlichkeiten und das Ausnutzen der Münzökonomie geben den Entscheidungen Gewicht. Die Schlussabrechnung ist scharf: Minderheitsbeteiligungen an gegnerisch kontrollierten Unternehmen können teuer werden."
+  },
+  "core_experience": {
+    "what_you_do": "Im eigenen Zug spielt man eine Anteilskarte offen vor sich aus und zieht anschließend entweder verdeckt vom Stapel oder nimmt eine offene Karte aus der zentralen Auslage. Übersprungene offene Karten werden mit Münzen aufgewertet; wer eine solche Karte später nimmt, erhält die angesammelten Münzen. Offen ausgespielte Mehrheiten verleihen Anti-Monopoly-Marker, die den Zugriff auf entsprechende Karten der Auslage verhindern. Am Ende werden Handkarten ebenfalls zu den Beteiligungen gezählt, und Mehrheitsinhaber kassieren von allen übrigen Anteilseignern.",
+    "central_appeal": [
+      {
+        "type": "psychological_reading",
+        "label": "Verdeckte Interessen lesen",
+        "explanation": "Da Handkarten erst am Ende zählen, muss man aus offenen Beteiligungen, ausgelassenen Karten und dem Zugverhalten ableiten, welche Unternehmen die anderen tatsächlich verfolgen."
+      },
+      {
+        "type": "timing",
+        "label": "Mehrheiten zum richtigen Zeitpunkt zeigen",
+        "explanation": "Das frühe Offenlegen einer Mehrheit kann Karten blockieren und Sicherheit schaffen, verrät aber die eigene Position und schränkt den Zugriff auf die zentrale Auslage ein."
+      },
+      {
+        "type": "hand_management",
+        "label": "Information und Flexibilität verwalten",
+        "explanation": "Jede ausgespielte Karte verändert die sichtbare Mehrheitenlage; zurückgehaltene Karten bewahren Überraschungspotenzial, müssen aber bis zum Ende sinnvoll in die eigene Gesamtposition passen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Minderheitsrisiken begrenzen",
+        "explanation": "Eine Beteiligung ist nicht automatisch wertvoll: Wer eine Mehrheit verfehlt, muss dem Gewinner zahlen und kann durch zusätzliche eigene Anteile sogar stärker belastet werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Die offene Auslage besitzt eine selbstregulierende Preisbildung: Nicht genommene Karten sammeln Münzen an und werden dadurch zunehmend verlockend.",
+      "Sichtbare Mehrheiten sind zugleich Macht und Einschränkung, weil der zugehörige Anti-Monopoly-Marker bestimmte Kartenaufnahmen verbietet.",
+      "Handkarten zählen erst in der Schlussabrechnung und ermöglichen überraschende Mehrheitswechsel trotz weitgehend sichtbarer Tischlage.",
+      "Die Wertung macht Minderheitsanteile zu potenziellen Verbindlichkeiten statt zu sicheren Punkten.",
+      "Sehr einfache Zugoptionen erzeugen ein dichtes Beobachtungs- und Bluffspiel ohne notwendige Verhandlungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 4,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jede Kartenaufnahme, sichtbare Beteiligung und Mehrheit verändert die Chancen und Einschränkungen der anderen. Die Interaktion ist überwiegend indirekt, aber nahezu jede Entscheidung wird anhand gegnerischer Positionen getroffen.",
+    "tension": "Spannung entsteht durch knappe Mehrheiten, unbekannte Handkarten und die Frage, ob eine scheinbar sichere Position bei der Schlussabrechnung kippt. Auch das Anwachsen der Münzen auf begehrten Karten erzeugt Druck.",
+    "confrontation": "Man greift niemanden direkt an, kann aber benötigte Anteile wegnehmen, Mehrheiten drehen und andere durch die Endwertung zu Zahlungen zwingen. Das wirkt kompetitiv und gelegentlich schadenfroh, ohne destruktives Take-that zu sein.",
+    "planning_vs_reacting": "Eine grobe Ausrichtung auf bestimmte Unternehmen ist sinnvoll, doch Kartenangebot, gegnerische Offenlegungen und Anti-Monopoly-Marker verlangen häufige Kurswechsel. Taktisches Timing wiegt stärker als ein langfristig unveränderter Plan.",
+    "uncertainty_and_luck": "Verdecktes Nachziehen und unbekannte Handkarten schaffen erhebliche Unsicherheit. Kartenzufall kann passende oder unbrauchbare Beteiligungen liefern, wird aber durch die offene Auslage, Wahrscheinlichkeitsabschätzung und flexible Schwerpunktsetzung teilweise kontrolliert.",
+    "communication": "Verbale Kommunikation ist mechanisch kaum nötig. Kommentare, Täuschungsversuche und Reaktionen können die Atmosphäre bereichern, doch die entscheidenden Informationen werden hauptsächlich über Kartenentscheidungen vermittelt.",
+    "downtime_and_parallel_play": "Die Züge sind kurz, und fremde Entscheidungen sind relevant für die eigene Planung. Man kann Optionen vorprüfen, muss sie nach jeder Kartenaufnahme jedoch neu bewerten; wahrgenommene Wartezeit bleibt meist gering.",
+    "humor": "Komik entsteht gelegentlich aus offensichtlichen Täuschungsmanövern, unerwarteten Handkarten und hohen Zahlungen bei der Abrechnung. Sie ist eher ein Nebenprodukt der Gruppe als ein systematischer Schwerpunkt.",
+    "emotional_intensity": "Die Partie erzeugt Nervosität beim Offenlegen, Genugtuung über gedrehte Mehrheiten und teils deutliche Schadenfreude oder Frustration bei der Schlusszahlung. Die kurze, konzentrierte Struktur hält diese Emotionen kompakt.",
+    "theme": "Unternehmensanteile, Mehrheitsbesitz und Zahlungen der Minderheitsaktionäre passen grundsätzlich zusammen. Die Anti-Monopoly-Einschränkung und die abstrakte Kartenökonomie dienen jedoch vor allem dem Spieldesign, sodass das Thema unterstützt, aber nicht umfassend simuliert wird.",
+    "player_agency": "Die Wahl zwischen offener Auslage und verdecktem Stapel, das Timing ausgespielter Karten und die Verteilung eigener Risiken bieten spürbaren Einfluss. Schlechte oder unpassende Nachzüge können die verfügbaren Linien dennoch merklich begrenzen.",
+    "mistakes_and_recovery": "Zu frühes Festlegen, das Übersehen gegnerischer Handmöglichkeiten oder eine riskante Minderheitsbeteiligung können bei der Abrechnung teuer werden. Durch neue Karten und wechselnde Mehrheiten bleibt Anpassung möglich, doch manche Fehlpositionen lassen sich spät kaum noch auflösen."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "majority_competition",
+      "indirect_competition",
+      "drafting_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler konkurrieren um begrenzte Anteilskarten und um Mehrheiten in sechs Unternehmen. Offene Kartenwahl beeinflusst nicht nur die eigene Sammlung, sondern entzieht Optionen, verändert Münzanreize und kann sichtbare Mehrheiten samt Zugriffsbeschränkungen verschieben. Die Interaktion erfolgt ohne Angriffe oder Verhandlungen, ist aber für fast jede Entscheidung zentral.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "psychological_reading",
+      "timing",
+      "hand_management",
+      "opportunism",
+      "information_management",
+      "prioritization"
+    ],
+    "description": "Die einzelnen Züge bieten nur wenige formale Optionen, doch deren Wert hängt stark von sichtbaren Mehrheiten, vermuteten Handkarten, Kartenhäufigkeiten, Münzen in der Auslage und den eigenen Zugriffsbeschränkungen ab. Man entscheidet fortlaufend, welche Information man preisgibt und welches Unternehmen noch realistisch zu gewinnen oder besser aufzugeben ist.",
+    "interesting_dilemmas": "Eine offen ausliegende Karte kann strategisch wichtig, durch Münzen lukrativ oder beides sein, doch ihre Aufnahme kann die eigene Absicht verraten. Umgekehrt bewahrt ein verdeckter Zug Flexibilität, birgt aber das Risiko einer unpassenden Karte. Besonders heikel ist, ob man eine knappe Mehrheit sichtbar absichert und dadurch den Anti-Monopoly-Marker übernimmt oder die entscheidende Karte verdeckt hält.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehleinschätzungen können dazu führen, dass man mehrere Anteile an einem Unternehmen hält, dessen Mehrheit ein Gegner gewinnt; jeder dieser Anteile erhöht dann die eigene Zahlung. Auch unnötig offengelegte Informationen oder falsch bewertete Kartenhäufigkeiten sind schwer zurückzunehmen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Verteilung der Karten ist bekannt, ihre Reihenfolge und die gegnerischen Hände jedoch nicht. Sichtbare Beteiligungen liefern Anhaltspunkte, bleiben aber unvollständig, sodass selbst klare Mehrheiten bis zur Schlussabrechnung unsicher sein können. Die offene Auslage reduziert Blindheit, verändert sich jedoch laufend durch gegnerische Entscheidungen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Investitionen in aufstrebende Unternehmen und Konkurrenz um kontrollierende Aktienmehrheiten",
+    "integration_level": "supported",
+    "description": "Das Sammeln von Unternehmensanteilen, die Kontrolle durch Mehrheiten und Zahlungen zwischen Mehrheits- und Minderheitsaktionären vermitteln eine verständliche wirtschaftliche Logik. Die Mechanismen bleiben zugleich stark abstrahiert; insbesondere die Zugriffssperre durch Anti-Monopoly-Marker ist eher ein eleganter Regelhebel als eine überzeugende Simulation.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Unternehmen andere offen stärken, welche Karten sie auslassen und wo Münzen anwachsen. Zugleich aktualisiert man Vermutungen über verdeckte Hände und prüft, ob die eigene geplante Kartenaufnahme noch möglich oder sinnvoll ist.",
+    "communication_style": [
+      "minimal",
+      "table_talk",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "anticipation",
+      "uncertainty",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "surprise",
+      "regret",
+      "schadenfreude",
+      "frustration"
+    ],
+    "description": "Das Spiel lebt vom Gefühl, eine gegnerische Absicht erkannt oder die eigene Beteiligung erfolgreich verschleiert zu haben. Die Schlussabrechnung bringt häufig Überraschung, Erleichterung und Schadenfreude, kann bei knapp verlorenen Mehrheiten aber ebenso scharf frustrieren."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht vor allem, wenn ein vermeintlich durchschaubarer Plan durch verdeckte Karten widerlegt wird oder jemand bei der Abrechnung unerwartet hohe Zahlungen leisten muss. Das System unterstützt solche Momente, ist aber nicht auf Komik ausgerichtet.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "majority_fighting",
+      "positional_pressure",
+      "economic_pressure"
+    ],
+    "description": "Der Konflikt besteht im Wettstreit um Anteile und in der finanziellen Konsequenz verlorener Mehrheiten. Karten werden einander indirekt entzogen, und eine erfolgreiche Mehrheit belastet konkurrierende Anteilseigner. Direkte Angriffe, Zerstörung und klassisches Take-that fehlen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist zügig und wiederholt eine klare Folge aus Ausspielen und Nachziehen. Die eigentliche Tiefe liegt nicht in langen Aktionsketten, sondern im kurzen Neubewerten der Mehrheiten und Informationen nach jedem Zug.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da Züge meist aus zwei knappen Entscheidungen bestehen und jede Kartenbewegung relevant ist, bleibt die Wartezeit gering. Grübler können bei knappen Mehrheiten oder einer reich mit Münzen belegten Auslage bremsen, ohne den Ablauf grundsätzlich zu dominieren.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist schnell erfassbar, doch gutes Spiel verlangt Kartenhäufigkeiten, verdeckte Informationen, Münzwerte und die Nebenwirkungen sichtbarer Mehrheiten gleichzeitig zu lesen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Interessen vorsichtig sondiert. Frühe Karten schaffen erste sichtbare Schwerpunkte, sind aber noch wenig verlässlich, weil die Hände einen großen Teil der tatsächlichen Lage verbergen.",
+    "midgame": "Mehrheiten und Anti-Monopoly-Marker wechseln, die Auslage sammelt Münzen, und aus ersten Vermutungen werden gezielte Kämpfe oder bewusste Rückzüge. Opportunistische Kartenaufnahmen können neue Unternehmenslinien eröffnen.",
+    "endgame": "Mit schrumpfendem Stapel steigt der Druck, riskante Minderheitspositionen zu vermeiden und entscheidende Karten richtig zu platzieren. Die Aufdeckung der Hände kann mehrere scheinbar klare Mehrheiten drehen und führt zu einer konzentrierten Zahlungsabrechnung.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Der Kartenbestand und die Regeln bleiben konstant, doch Kartenreihenfolge, offene Auslage, verdeckte Hände und gegnerische Schwerpunktsetzung erzeugen wechselnde Mehrheiten und Anreizstrukturen. Unterschiedlich lesbare, vorsichtige oder aggressive Gruppen verändern das Bluff- und Risikoprofil deutlich."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von verdeckten Kartenzügen",
+      "why_it_may_bother_some_players": "Wer keine passende offene Karte nehmen kann oder will, zieht blind; mehrere ungünstige Anteile können die strategischen Möglichkeiten einschränken und bei der Wertung teuer werden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrheiten bleiben bis zur Schlussabrechnung unsicher",
+      "why_it_may_bother_some_players": "Sichtbar gute Positionen können durch gegnerische Handkarten überraschend kippen, was Spieler mit starkem Bedürfnis nach vollständiger Berechenbarkeit frustrieren kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Verlorene Minderheitsbeteiligungen verursachen Zahlungen",
+      "why_it_may_bother_some_players": "Eine falsch eingeschätzte Mehrheit kostet nicht nur eine Gewinnchance; mehrere eigene Anteile können die Niederlage finanziell verstärken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Abstrakte Umsetzung des Wirtschaftsthemas",
+      "why_it_may_bother_some_players": "Wer ein ausgeprägtes Gefühl von Unternehmensführung oder Marktgeschehen erwartet, findet vor allem ein abstraktes Karten- und Mehrheitengeflecht.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche Kartenhäufigkeiten der Unternehmen",
+      "why_it_may_bother_some_players": "Die Unternehmen besitzen verschieden große Kartensätze; wer diese Verteilung nicht berücksichtigt, kann Mehrheiten und Wahrscheinlichkeiten deutlich schlechter einschätzen.",
+      "severity": "minor",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus wenigen sichtbaren Hinweisen auf verdeckte Absichten schließen",
+      "knappe Mehrheiten und indirekte Konkurrenz mögen",
+      "taktische Anpassung wichtiger finden als einen unveränderten Langzeitplan",
+      "mit Wahrscheinlichkeiten und begrenzter Information arbeiten möchten",
+      "kurze Züge mit hoher Beobachtungsrelevanz schätzen",
+      "Freude an riskanten Schlussabrechnungen und überraschenden Mehrheitswechseln haben"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständige Planbarkeit und offene Informationen bevorzugen",
+      "ungünstige Kartenzüge als besonders unfair empfinden",
+      "verlorene Mehrheiten mit direkten finanziellen Strafen frustrierend finden",
+      "ein stark erzählerisches oder immersives Wirtschaftsthema erwarten",
+      "lieber langfristige Engines aufbauen als gegnerische Positionen lesen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "controlled",
+      "serious",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "tactical_majority_game",
+      "hidden_information_card_game",
+      "indirect_economic_conflict",
+      "psychological_set_collection",
+      "opportunistic_drafting_game"
+    ],
+    "primary_experience_family": "Taktisches Mehrheiten- und Handmanagementspiel mit verdeckten Informationen",
+    "secondary_experience_families": [
+      "Indirektes wirtschaftliches Konfliktspiel",
+      "Psychologisches Kartenspiel",
+      "Opportunistisches Drafting- und Risikospiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Startups ist ein taktisches Kartenspiel über Unternehmensanteile und Mehrheiten. Man spielt pro Zug einen Anteil offen aus und zieht anschließend entweder verdeckt oder aus einer offenen Auslage, deren übersprungene Karten Münzen ansammeln. Sichtbare Mehrheiten verleihen Anti-Monopoly-Marker, sperren aber zugleich den Zugriff auf entsprechende Auslagenkarten. Da Handkarten erst am Ende zählen, bleibt die tatsächliche Mehrheitenlage unsicher. Der Kernreiz liegt im Lesen gegnerischer Interessen, im Timing eigener Offenlegungen und im Abwägen zwischen wertvollen Münzen, passenden Anteilen und riskanten Minderheitspositionen. Die Interaktion ist hoch, aber indirekt; Kommunikation ist optional. Zufällige Nachzüge beeinflussen die Partie merklich, während Beobachtung und Wahrscheinlichkeitsdenken Kontrolle zurückgeben. Passend ist es für Spieler, die kurze Züge, psychologische Information und scharfe Schlussabrechnungen mögen.",
+    "preference_match_signals": [
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag verdeckte Informationen",
+      "mag Mehrheitenwettbewerb",
+      "mag psychologisches Lesen",
+      "mag kurze Züge und geringe Downtime",
+      "mag Risiko- und Wahrscheinlichkeitsabwägung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen merklichen Kartenzufall",
+      "möchte vollständig offene Informationen",
+      "mag keine strafenden Schlussabrechnungen",
+      "sucht langfristigen Engine-Aufbau",
+      "sucht starke thematische Immersion",
+      "möchte möglichst wenig direkte Konkurrenz um begrenzte Karten"
+    ],
+    "comparison_keywords": [
+      "majority_competition",
+      "hidden_information",
+      "hand_management",
+      "card_drafting",
+      "psychological_reading",
+      "indirect_conflict",
+      "tactical",
+      "opportunistic",
+      "market_incentives",
+      "low_downtime",
+      "set_collection",
+      "risk_management"
+    ],
+    "embedding_text": "Startups ist ein kompaktes, hoch interaktives Kartenspiel über Unternehmensanteile und knappe Mehrheiten. In jedem Zug wird eine Handkarte offen in die eigene Beteiligung gespielt; danach zieht man entweder blind vom Stapel oder nimmt eine Karte aus der zentralen Auslage. Wer eine offene Karte überspringt, legt eine Münze darauf, sodass zunächst unerwünschte Anteile zunehmend lukrativ werden. Sichtbare Mehrheiten verleihen Anti-Monopoly-Marker, die den Zugriff auf entsprechende Auslagenkarten sperren. Dadurch ist eine Mehrheit zugleich Vorteil, Informationssignal und taktische Einschränkung. Handkarten zählen erst bei der Schlussabrechnung, weshalb scheinbar sichere Mehrheiten überraschend kippen können. Gewinner eines Unternehmens erhalten Zahlungen von allen anderen Anteilseignern; eine verlorene Minderheitsposition kann daher umso teurer sein, je stärker man investiert hat. Die zentralen Entscheidungen betreffen Timing, Informationskontrolle, Wahrscheinlichkeiten, Kartenhäufigkeiten und die Frage, wann man eine Unternehmenslinie aufgibt. Andere Spieler werden ständig beobachtet, obwohl Verhandlungen und direkte Angriffe fehlen. Das Spielgefühl ist konzentriert, opportunistisch und angespannt, mit kurzen Zügen und geringer Downtime. Kartenziehen erzeugt merklichen Zufall, doch offene Optionen und psychologisches Lesen schaffen Handlungsspielraum. Das Wirtschaftsthema unterstützt die Mehrheiten- und Zahlungslogik, bleibt aber abstrakt. Typische Emotionen sind Cleverness, Nervosität, Überraschung, Schadenfreude und Reue. Geeignet ist es für Spieler, die indirekten Konflikt, verdeckte Informationen und scharfe Endwertungen mögen; weniger für Gruppen, die vollständige Planbarkeit, langfristigen Aufbau oder starke thematische Immersion suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke von Zufall und psychologischem Bluff variiert mit Erfahrung, Kartenkenntnis und Spielgruppe.",
+      "Gruppendynamik und Konfliktschärfe können je nach Besetzung und konkreter Spielerzahl merklich schwanken."
+    ]
+  }
+}

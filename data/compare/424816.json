@@ -1,0 +1,119 @@
+{
+  "id": 424816,
+  "name": "Jungo",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2025,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.13,
+  "rating": 7.07,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 4,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag taktische Kartenspiele",
+    "mag direkte Konkurrenz um eine gemeinsame Auslage",
+    "mag ungewöhnliches Handmanagement",
+    "mag kurze Züge und wenig Downtime",
+    "mag taktische Anpassung",
+    "mag Wettrennen mit Aufholmöglichkeiten",
+    "akzeptiert moderaten Zufall"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen spürbaren Kartenzufall",
+    "möchte langfristig und verlässlich vorausplanen",
+    "mag keine gegnerischen Überbietungen",
+    "sucht starke thematische Einbettung",
+    "bevorzugt komplexe strategische Entwicklung",
+    "möchte die eigene Kartenhand frei sortieren"
+  ],
+  "comparison_keywords": [
+    "climbing",
+    "shedding",
+    "hand_management",
+    "fixed_hand_order",
+    "tactical",
+    "reactive",
+    "high_interaction",
+    "racing",
+    "card_combinations",
+    "low_downtime",
+    "moderate_luck",
+    "comeback_potential"
+  ],
+  "short_profile": {
+    "elevator_description": "Jungo ist ein schnelles Ablegespiel, in dem man einzelne Karten oder zusammenhängende Gruppen gleichwertiger Karten aus der eigenen, nicht umsortierbaren Hand ausspielt. Wer überboten wird, muss entscheiden, ob die verdrängten Karten abgeworfen oder an einer gewählten Stelle in die Hand aufgenommen werden. Der Reiz liegt darin, die starre Kartenreihenfolge durch kluges Aufnehmen zu verbessern, günstige Kombinationen vorzubereiten und im richtigen Moment mehrere Karten auf einmal loszuwerden.",
+    "core_hook": "Die Hand darf nicht sortiert werden, doch geschlagene Karten können gezielt wieder eingefügt werden und dadurch erst die starken zusammenhängenden Gruppen späterer Züge erzeugen.",
+    "player_mindset": "Welche Karten kann ich jetzt abgeben, welche verdrängte Gruppe lohnt sich als Baustein für meine Hand, und wie verhindere ich, dass andere ihre vorbereiteten Kombinationen ausspielen?"
+  },
+  "compact_summary": "Jungo ist ein taktisches Ablegespiel, bei dem die Karten in der Hand nicht umsortiert werden dürfen. Man überbietet die aktuelle Auslage mit einzelnen Karten oder zusammenhängenden Gruppen gleicher Werte und entscheidet bei geschlagenen Karten zwischen Abwerfen und gezieltem Einfügen in die eigene Hand. Dadurch wird eine scheinbare Strafe zum Werkzeug für spätere Kombinationen. Das Spiel ist deutlich interaktiv: Fremde Züge verändern die Hürde, verfügbare Karten und das Tempo des Rennens. Planung betrifft vor allem die Handstruktur und das Timing vorbereiteter Gruppen, wird aber regelmäßig durch Kartenziehen und gegnerische Aktionen durchkreuzt. Die Atmosphäre ist flott, kompetitiv und opportunistisch, mit wenig Wartezeit und gelegentlicher Schadenfreude. Es passt besonders zu Spielern, die kompakte Climbing-Spiele, taktische Improvisation und ungewöhnliches Handmanagement mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte, interaktive Kartenspiele mit kurzen taktischen Entscheidungen mögen",
+      "Freude daran haben, eine starre Kartenreihenfolge als räumliches Handpuzzle zu optimieren",
+      "gerne zwischen sofortigem Fortschritt und dem Aufbau stärkerer späterer Kombinationen abwägen",
+      "ein wechselhaftes Wettrennen mit realistischen Aufholmöglichkeiten schätzen",
+      "Zufall als Anlass zur Improvisation statt als grundsätzliches Problem betrachten",
+      "während fremder Züge die Auslage und den Fortschritt der Konkurrenz beobachten möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig planbare oder nahezu deterministische Kartenspiele bevorzugen",
+      "eine starke thematische Einbettung oder erzählerische Entwicklung erwarten",
+      "zufällige Unterschiede in der anfänglichen Handstruktur als unfair empfinden",
+      "ungern von gegnerischen Überbietungen und Kartenentzug abhängig sind",
+      "vor allem langfristige, mehrstufige Strategien statt taktischer Anpassung suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Starker Einfluss der anfänglichen Kartenreihenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Manche Hände bieten früh natürliche Gruppen oder günstige Werte, während andere zunächst mehr Umbau benötigen. Wer gleichmäßige Ausgangslagen erwartet, kann dies als unfair empfinden."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Begrenzte Vorhersagbarkeit gegnerischer Antworten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Eine sorgfältig vorbereitete Auslage kann unerwartet geschlagen werden, weil die genaue Struktur fremder Hände nicht bekannt ist."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Gezieltes Entfernen oder Überbieten nützlicher Karten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Obwohl die Eingriffe kurz und abstrakt bleiben, können sie sich persönlich anfühlen, wenn ein führender Spieler wiederholt ausgebremst wird."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Spielerlebnis",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Entscheidungen aus einer Rolle oder Geschichte heraus verstehen möchte, findet hier hauptsächlich Zahlen, Reihenfolgen und Kombinationslogik."
+    }
+  ]
+}

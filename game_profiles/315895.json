@@ -1,0 +1,433 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Twilight Imperium: 4. Edition – Prophezeiung der Könige",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung verbreitert Twilight Imperium um neue Fraktionen, Anführer, Mechs, Erkundung, Relikte und weitere politische wie räumliche Möglichkeiten. Man baut weiterhin ein interstellares Reich auf, handelt, droht, stimmt ab und kämpft um öffentliche Ziele, erhält nun aber mehr asymmetrische Werkzeuge und lokale Entdeckungen. Das Erlebnis wird variabler, thematischer und taktisch beweglicher, zugleich aber auch informationsreicher und unberechenbarer.",
+    "core_hook": "Fraktionsspezifische Anführer und Mechs sowie die Erkundung unbekannter Welten geben nahezu jedem Reich zusätzliche asymmetrische Hebel für Diplomatie, Expansion und überraschende Wendungen.",
+    "player_mindset": "Welche Ziele kann ich effizient erreichen, welche Absichten verfolgen die anderen, und wie setze ich meine asymmetrischen Fähigkeiten ein, ohne zu früh als führende Bedrohung zu erscheinen?",
+    "one_paragraph_summary": "Prophezeiung der Könige ersetzt das Grundspiel nicht, sondern erweitert dessen politisches Weltraumepos in fast jeder Richtung. Erkundung und Relikte belohnen Expansion mit unsicheren Funden, während Agenten, Kommandanten, Helden und Mechs die Fraktionen stärker voneinander unterscheiden und neue Verhandlungsmasse schaffen. Der Kern bleibt ein Wettlauf um Siegpunkte, bei dem Flottenstärke, Handel, Absprachen, Drohungen und Timing ineinandergreifen. Die Erweiterung erhöht Vielfalt, thematische Geschichten und taktische Optionen, aber auch Regellast, Informationsaufwand und das Potenzial für spektakuläre, schwer vorhersehbare Effekte."
+  },
+  "core_experience": {
+    "what_you_do": "Man erweitert und verwaltet ein galaktisches Reich, erkundet Planeten und Raumgebiete, entwickelt Technologien, baut Flotten, handelt mit Nachbarn, schliesst zeitweilige Abkommen und erfüllt öffentliche sowie geheime Ziele. Die Erweiterung fügt fraktionsspezifische Anführer und Mechs, Erkundungskarten, Relikte, legendäre Planeten und weitere Systeme hinzu, die Expansion und Diplomatie mit neuen Chancen und Risiken versehen.",
+    "central_appeal": [
+      {
+        "type": "political_positioning",
+        "label": "Galaktische Machtpolitik",
+        "explanation": "Punkteführung, Flottenpositionen und verfügbare Fähigkeiten verändern fortlaufend, wer als Partner, Rivale oder gemeinsame Bedrohung gilt."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Stärker ausgeprägte Fraktionsidentitäten",
+        "explanation": "Agenten, Kommandanten, Helden und Mechs geben den Reichen zusätzliche, oft markante Werkzeuge und verändern ihre Prioritäten sowie ihren Verhandlungswert."
+      },
+      {
+        "type": "negotiation",
+        "label": "Verhandlungen mit konkreten Hebeln",
+        "explanation": "Ressourcen, Versprechen, Promissory Notes, Agentenfähigkeiten, Grenzfragen und militärische Zurückhaltung können zu situativen Geschäften verbunden werden."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Ungeplante galaktische Geschichten",
+        "explanation": "Erkundungsfunde, Relikte, Heldeneffekte, politische Entscheidungen und Kriege erzeugen erinnerungswürdige Wendungen, die nicht vollständig planbar sind."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Reaktion auf eine wachsende Werkzeuglandschaft",
+        "explanation": "Neue Fähigkeiten und Entdeckungen eröffnen kurzfristige Chancen, verlangen aber auch, gegnerische Überraschungen und veränderte Kartenlagen laufend neu zu bewerten."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Erweiterung verstärkt die ohnehin hohe Asymmetrie des Grundspiels durch mehrere fraktionsspezifische Anführer und individuelle Mechs.",
+      "Erkundung macht die frühe Expansion weniger rein kalkulierbar und verknüpft Gebietserwerb mit kleinen Entdeckungsmomenten.",
+      "Heldenfähigkeiten können einmalige, weitreichende Höhepunkte erzeugen, die politische und militärische Pläne abrupt verändern.",
+      "Neue Fraktionen und zusätzliche Kartenteile vergrössern den strategischen und diplomatischen Möglichkeitsraum deutlich.",
+      "Viele neue Effekte sind nicht nur persönliche Vorteile, sondern werden zu Drohmitteln, Gefälligkeiten oder Verhandlungsmasse."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 8,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 5,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 7,
+    "parallel_play": 4,
+    "humor": 4,
+    "emotional_intensity": 9,
+    "thematic_integration": 9,
+    "narrative_emergence": 10,
+    "player_agency": 9,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede relevante Entscheidung besitzt eine zwischenmenschliche Dimension: Expansion berührt Grenzen, Flotten erzeugen Druck, Handel schafft Abhängigkeiten und die Punkteführung beeinflusst Koalitionen. Die neuen Anführerfähigkeiten liefern zusätzliche Gründe, miteinander zu verhandeln oder gegnerische Möglichkeiten genau zu beobachten.",
+    "tension": "Spannung entsteht aus dem offenen Punkterennen, unsicheren Absichten, verwundbaren Grenzen und der Frage, wann ein Abkommen endet. Helden, Relikte und neue Fraktionsfähigkeiten erhöhen das Potenzial für plötzliche Wendungen.",
+    "confrontation": "Militärische Gewalt ist ein zentraler Hebel, aber nicht jede Drohung wird umgesetzt. Häufig wirken Flottenpositionen, Abschreckung und ausgehandelte Grenzen stärker als tatsächliche Schlachten.",
+    "planning_vs_reacting": "Langfristige Planung für Ziele, Technologie, Produktion und Positionierung bleibt entscheidend. Erkundungsfunde, gegnerische Fähigkeiten, politische Absprachen und wechselnde Punktchancen erzwingen jedoch häufig taktische Anpassungen.",
+    "uncertainty_and_luck": "Würfel entscheiden Kämpfe, Karten und Erkundung erzeugen variable Chancen, und gegnerische Absichten bleiben unsicher. Zufall kann wichtige Situationen beeinflussen, doch Vorbereitung, Diplomatie, Risikostreuung und Zielwahl bestimmen meist stärker, wer konkurrenzfähig bleibt.",
+    "communication": "Verhandeln, Versprechen, Drohen, Beschwichtigen und gemeinsames Bewerten der Führung sind tragende Bestandteile. Eine rein schweigende Runde würde einen wesentlichen Teil des Systems und seiner politischen Dynamik verlieren.",
+    "downtime_and_parallel_play": "Einzelne taktische Aktionen, Kämpfe und komplexe Verhandlungen können lange dauern. Fremde Züge bleiben oft relevant, weil Positionen, Abkommen und Fähigkeiten beobachtet werden müssen; echte parallele Abwicklung ist wegen der vielen Reaktions- und Verhandlungsmöglichkeiten begrenzt.",
+    "humor": "Humor entsteht eher aus überzogenen Drohungen, gebrochenen Erwartungen, unwahrscheinlichen Kampfergebnissen und gruppeninternem Theater als aus einem komödiantischen Regelsystem.",
+    "emotional_intensity": "Riskante Angriffe, Verrat, knappe Zielerfüllung und überraschende Heldeneffekte können starke Freude, Frustration, Erleichterung oder Empörung auslösen. Die lange gemeinsame Entwicklung einer Partie verstärkt die Bedeutung einzelner Wendepunkte.",
+    "theme": "Expansion, Diplomatie, technologische Entwicklung, politische Abstimmungen und militärische Abschreckung greifen überzeugend ineinander. Die Erweiterung stärkt das Rollenbild der einzelnen Zivilisationen und erzeugt mehr konkrete Entdeckungs- und Heldengeschichten.",
+    "player_agency": "Spieler verfügen über zahlreiche wirtschaftliche, militärische, diplomatische und fraktionsspezifische Werkzeuge. Die Handlungsfreiheit ist hoch, wird aber durch Nachbarn, Zielauslage, Initiative, Zufall und die politische Reaktion der Gruppe begrenzt.",
+    "mistakes_and_recovery": "Überdehnung, ein schlecht abgesicherter Heimatbereich oder ein zu früh offengelegter Punktevorsprung können langfristig teuer sein. Diplomatie und wechselnde Koalitionen erlauben gelegentlich eine Rückkehr, doch verlorenes Tempo lässt sich nicht zuverlässig aufholen."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_competition",
+      "area_control",
+      "negotiation",
+      "trading",
+      "voting",
+      "shared_incentives",
+      "racing",
+      "indirect_competition",
+      "information_exchange",
+      "alliances",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die gemeinsame Galaxie verbindet räumlichen Wettbewerb, Handel, Abstimmungen und ein offenes Punkterennen. Selbst friedliche Entscheidungen verändern Machtverhältnisse oder die Verhandlungsposition anderer. Bündnisse sind zweckgebunden und meist vorläufig; die Erweiterung vermehrt durch Agenten, Kommandanten und Helden sowohl die Kooperationsangebote als auch die möglichen Überraschungen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "negotiation",
+      "timing",
+      "resource_management",
+      "political_positioning",
+      "opportunism",
+      "logistics",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden Zielerfüllung, Aktionsökonomie, Flottenlogistik, Ressourcenverwendung und politische Wirkung. Eine effiziente Aktion kann strategisch falsch sein, wenn sie die eigene Absicht verrät, einen Nachbarn provoziert oder die Gruppe gegen den Führenden mobilisiert.",
+    "interesting_dilemmas": "Man wägt ab, ob man für Punkte expandiert oder Grenzen stabil hält, ob man eine starke Fähigkeit sofort nutzt oder als Drohung bewahrt, ob ein Handel den eigenen Fortschritt rechtfertigt, obwohl er einen Rivalen stärkt, und wann ein Bündnis seinen Zweck erfüllt hat. Die Erweiterung fügt die Frage hinzu, wie aggressiv man Erkundung, Anführerfreischaltung und einmalige Heldeneffekte in den Punkteplan integriert.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler bei Positionierung, Timing oder Bedrohungswahrnehmung können mehrere Runden nachwirken. Besonders gefährlich sind ungeschützte Heimatgebiete, ineffiziente Kommandomarkenverwendung und ein Auftreten, das die gesamte Runde gegen die eigene Führung vereint.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "random_events",
+      "negotiation",
+      "unknown_objectives",
+      "variable_setup",
+      "asymmetric_information",
+      "player_order",
+      "shared_supply"
+    ],
+    "description": "Die Galaxie, Zielauslage, Aktionskarten, geheime Ziele, Erkundungsfunde und Relikte variieren, während Würfel den Ausgang von Kämpfen beeinflussen. Noch wichtiger ist die soziale Unsicherheit: Zusagen sind nicht immer bindend, Absichten können verschleiert werden und neue Fraktionsfähigkeiten erschweren die vollständige Berechnung gegnerischer Optionen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "strategic_disruption",
+      "dramatic_swings",
+      "narrative_generation",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Aufstieg, Diplomatie und Konflikt interstellarer Zivilisationen im Ringen um die galaktische Vorherrschaft",
+    "integration_level": "integrated",
+    "description": "Mechanismen bilden nicht nur abstrakte Effizienz ab, sondern erzeugen nachvollziehbare imperiale Entscheidungen: Grenzen werden ausgehandelt, Handelsbeziehungen schaffen Interessen, Flotten dienen der Abschreckung und politische Mehrheiten verändern Regeln. Erkundung, Relikte und fraktionsspezifische Anführer verstärken das Gefühl, eine eigenständige Zivilisation mit Geschichte und besonderen Machtmitteln zu führen.",
+    "role_feeling": "very_strong",
+    "emergent_storytelling": "very_high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "confrontational",
+      "social",
+      "strategic",
+      "dramatic",
+      "competitive",
+      "conversational",
+      "immersive",
+      "opportunistic",
+      "political"
+    ],
+    "what_happens_between_turns": "Man verfolgt Flottenbewegungen, prüft Zielchancen, bewertet neue Fähigkeiten, verhandelt Geschäfte und versucht zu erkennen, ob eine Aktion Vorbereitung, Bluff oder unmittelbare Bedrohung ist. Bei längeren Kämpfen oder weit entfernten Detailaktionen kann die Aufmerksamkeit dennoch absinken.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "negotiation",
+      "persuasion",
+      "bluffing",
+      "information_sharing",
+      "alliance_building",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "rivalry",
+      "pressure",
+      "triumph",
+      "uncertainty"
+    ],
+    "secondary": [
+      "excitement",
+      "satisfaction",
+      "relief",
+      "frustration",
+      "suspicion",
+      "surprise",
+      "regret",
+      "hope",
+      "betrayal",
+      "accomplishment"
+    ],
+    "description": "Die Partie lebt von langfristig aufgebautem Druck und emotional aufgeladenen Wendepunkten. Ein erfolgreicher Handel, ein knapp gewonnener Kampf oder ein überraschend erfülltes Ziel kann triumphal wirken; gebrochene Absprachen und Würfelpech können entsprechend stark frustrieren."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Komik entsteht vor allem durch die Gruppe: pathetische Diplomatie, offensichtlich eigennützige Friedensangebote, Fehlinterpretationen und absurde Kampfergebnisse. Das System selbst zielt primär auf Drama und Politik, nicht auf Humor.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "area_control",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "voting",
+      "economic_pressure",
+      "information_warfare",
+      "bluffing"
+    ],
+    "description": "Konflikt reicht von offenen Flottenkämpfen bis zu Grenzdruck, Handelsentzug, Abstimmungskoalitionen und dem Wettlauf um Ziele. Militärische Stärke ist oft am wertvollsten, wenn sie nicht eingesetzt werden muss. Da der Sieg über Punkte und nicht über vollständige Vernichtung läuft, bleibt Diplomatie meist ebenso wichtig wie Feuerkraft.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "very_high",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen zügigen Aufbauaktionen, intensiven Verhandlungen, detaillierten Kämpfen und längeren Entscheidungsphasen. Die Erweiterung erhöht die Zahl relevanter Fähigkeiten und Reaktionsfenster, wodurch erfahrene Gruppen einen reicheren, aber nicht unbedingt schnelleren Ablauf erleben.",
+    "turn_structure_feeling": "stop_and_go",
+    "downtime_description": "Da Aktionen nacheinander ausgeführt werden und Kämpfe, Handel oder komplexe Fähigkeitseffekte Zeit beanspruchen, kann merkliche Wartezeit entstehen. Beobachtung und Verhandlung halten viele fremde Züge relevant, doch nicht jede Aktion betrifft alle Beteiligten gleich stark.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die zusätzlichen Systeme sind einzeln meist verständlich, doch Meisterschaft verlangt Kenntnis zahlreicher Fraktionsfähigkeiten, Timingfenster und politischer Wechselwirkungen. Der Informationsumfang wächst stärker als die grundlegende Zugstruktur.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Die frühe Partie konzentriert sich auf Expansion, Erkundung, Nachbarschaftsbeziehungen und den Aufbau einer wirtschaftlichen sowie logistischen Basis. Erste Funde und Anführerfreischaltungen können die strategische Richtung beeinflussen.",
+    "midgame": "Grenzen verhärten sich, Ziele werden umkämpfter und fraktionsspezifische Werkzeuge treten deutlicher hervor. Handel, Abschreckung und punktuelle Kriege bestimmen, wer Tempo gewinnt, ohne eine zu grosse Koalition gegen sich zu provozieren.",
+    "endgame": "Das offene Punkterennen verdichtet jede Aktion. Geheime Ziele, Initiative, Heldeneffekte und die Bereitschaft der Gruppe, den Führenden zu stoppen, können die Reihenfolge möglicher Siege entscheidend verändern.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Neue Fraktionen, modulare Galaxien, wechselnde Ziele, Erkundung, Relikte und unterschiedliche Anführerkombinationen erzeugen enorme inhaltliche Vielfalt. Noch stärker variiert das Erlebnis durch Nachbarschaften, Verhandlungsstile, Bündnisse und die Frage, welche Fähigkeiten die Gruppe als Bedrohung wahrnimmt."
+  },
+  "friction_points": [
+    {
+      "type": "downtime",
+      "aspect": "Lange Phasen zwischen eigenen Aktionen",
+      "why_it_may_bother_some_players": "Kämpfe, Verhandlungen und komplexe Effekte können viel Zeit beanspruchen, auch wenn die eigene Position gerade kaum betroffen ist.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr grosser taktischer und politischer Möglichkeitsraum",
+      "why_it_may_bother_some_players": "Viele Fähigkeiten, Zielpfade und soziale Folgen machen Entscheidungen schwer vergleichbar und können gründliche Spieler stark verlangsamen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von Verhandlungsstil und gemeinsamer Erwartung",
+      "why_it_may_bother_some_players": "Passive, übermässig aggressive oder sehr ungleich erfahrene Gruppen können die politische Balance und damit das gesamte Erlebnis deutlich verändern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Eingriffe in ein enges Punkterennen",
+      "why_it_may_bother_some_players": "Zurückliegende Reiche können durch Angriffe, Stimmen oder Unterstützung erheblich beeinflussen, welcher Konkurrent gewinnt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Gemeinsame Kontrolle des sichtbaren Spitzenreiters",
+      "why_it_may_bother_some_players": "Wer zu früh führt oder bedrohlich wirkt, kann zum Ziel koordinierter Blockaden und Angriffe werden, selbst wenn diese für einzelne Beteiligte kurzfristig ineffizient sind.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Hoher Umfang an fraktionsspezifischen Sonderfähigkeiten",
+      "why_it_may_bother_some_players": "Anführer, Mechs, Relikte und neue Fraktionen erhöhen den Lern- und Erinnerungsaufwand und erschweren die Einschätzung gegnerischer Möglichkeiten.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Dramatische Würfel- und Kartenergebnisse",
+      "why_it_may_bother_some_players": "Ein wichtiger Kampf, ein Erkundungsfund oder ein passendes Relikt kann Pläne deutlich begünstigen oder beschädigen, obwohl der Gesamterfolg nicht allein vom Zufall abhängt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen politischer und räumlicher Fehlentscheidungen",
+      "why_it_may_bother_some_players": "Überdehnung, falsches Timing oder eine unterschätzte Fähigkeit können über mehrere Runden nachwirken und sind nicht immer reparierbar.",
+      "severity": "major",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Verhandlungen, Drohungen und wechselnde Bündnisse als zentralen Teil eines Strategiespiels mögen",
+      "gerne langfristige Punktepläne mit taktischer Improvisation verbinden",
+      "starke Fraktionsasymmetrie und das Erlernen vieler besonderer Fähigkeiten schätzen",
+      "Freude an emergenten Geschichten aus Politik, Erkundung und Konflikt haben",
+      "auch während fremder Züge Machtverhältnisse und Absichten aufmerksam beobachten",
+      "direkte Konfrontation akzeptieren, ohne jeden Konflikt militärisch lösen zu wollen",
+      "dramatische Wendungen und begrenzte Zufallseinflüsse als Teil eines grossen Strategieerlebnisses mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst kurze, gleichmässig schnelle Züge und sehr wenig Downtime wünschen",
+      "Verhandlungen, unverbindliche Zusagen oder politische Gruppendynamik ungern zum Spielkern machen",
+      "direkte Angriffe auf den eigenen Aufbau stark frustrierend finden",
+      "alle gegnerischen Möglichkeiten ohne hohen Lernaufwand vollständig überblicken möchten",
+      "Würfel in entscheidenden Konflikten oder zufällige Entdeckungen grundsätzlich ablehnen",
+      "Bash-the-Leader- und Kingmaking-Situationen als inakzeptabel empfinden",
+      "ein weitgehend solitäres Optimierungsspiel bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "confrontational",
+      "negotiation_heavy",
+      "thematic",
+      "story_generating",
+      "group_dependent",
+      "political",
+      "highly_variable",
+      "high_agency",
+      "table_talk_heavy"
+    ],
+    "similar_experience_tags": [
+      "political_negotiation_game",
+      "asymmetric_conflict",
+      "emergent_story_game",
+      "negotiation_driven_conflict",
+      "high_interaction_strategy_game"
+    ],
+    "primary_experience_family": "Politisches Weltraumepos mit asymmetrischem Konflikt und Verhandlung",
+    "secondary_experience_families": [
+      "Zielorientiertes Area-Control-Spiel",
+      "Asymmetrisches Zivilisationsspiel",
+      "Emergentes Erzählspiel",
+      "Diplomatisches Konfliktspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Prophezeiung der Könige erweitert Twilight Imperium um Erkundung, Relikte, legendäre Planeten, neue Fraktionen sowie fraktionsspezifische Agenten, Kommandanten, Helden und Mechs. Der Kern bleibt ein hochinteraktives Punkterennen: Reiche expandieren, handeln, stimmen ab, drohen mit Flotten und führen punktuelle Kriege, während sie öffentliche und geheime Ziele verfolgen. Die neuen Systeme verstärken Asymmetrie, thematische Identität, taktische Überraschungen und emergente Geschichten. Langfristige Planung ist wichtig, muss aber ständig an gegnerische Absichten, Verhandlungen, Kartenfunde und einmalige Fähigkeiten angepasst werden. Zufall beeinflusst Kämpfe und Entdeckungen, ohne die Bedeutung von Positionierung und Diplomatie zu verdrängen. Besonders passend ist die Erweiterung für Gruppen, die politische Tischdynamik, hohe Variabilität und komplexe Machtwechsel mögen; weniger passend für Spieler, die geringe Wartezeit, vollständige Berechenbarkeit oder konfliktarme Optimierung suchen.",
+    "preference_match_signals": [
+      "mag intensive Verhandlungen",
+      "mag starke Fraktionsasymmetrie",
+      "mag direkte und indirekte Spielerinteraktion",
+      "mag langfristige Planung mit taktischer Anpassung",
+      "mag emergente Geschichten",
+      "mag politische Machtwechsel",
+      "mag thematische Konfliktspiele",
+      "mag hohe Variabilität"
+    ],
+    "preference_mismatch_signals": [
+      "möchte sehr wenig Downtime",
+      "mag keine direkte Konfrontation",
+      "mag keine gruppenabhängigen Spiele",
+      "möchte vollständige Berechenbarkeit",
+      "mag keine unverbindlichen Absprachen",
+      "mag keinen hohen Informationsaufwand",
+      "lehnt Kingmaking und Bash-the-Leader ab"
+    ],
+    "comparison_keywords": [
+      "negotiation",
+      "high_interaction",
+      "political",
+      "asymmetric",
+      "area_control",
+      "emergent_story",
+      "exploration",
+      "objective_race",
+      "direct_conflict",
+      "table_talk",
+      "high_variability",
+      "dramatic",
+      "high_agency",
+      "group_dependent"
+    ],
+    "embedding_text": "Prophezeiung der Könige erweitert das politische Weltraumepos von Twilight Imperium um Erkundung, Relikte, legendäre Planeten, neue Fraktionen sowie individuelle Agenten, Kommandanten, Helden und Mechs. Spieler expandieren in einer gemeinsamen Galaxie, verwalten Ressourcen und Kommandomarken, entwickeln Technologien, bauen Flotten und verfolgen öffentliche wie geheime Ziele. Der eigentliche Kern liegt in der Verbindung von Punkteplanung und Tischpolitik: Grenzen werden ausgehandelt, Handel schafft vorübergehende Interessen, Flotten dienen als Drohung und Bündnisse können enden, sobald sich die Punktelage verändert. Die Erweiterung verstärkt Fraktionsasymmetrie und gibt vielen Reichen neue taktische sowie diplomatische Hebel. Langfristige Planung bleibt wichtig, doch Erkundungsfunde, Relikte, gegnerische Fähigkeiten, Abstimmungen und einmalige Heldeneffekte verlangen häufige Anpassung. Würfel können entscheidende Kämpfe drehen, während Karten und verdeckte Ziele zusätzliche Unsicherheit erzeugen; Positionierung, Risikomanagement und Verhandlung bestimmen den Verlauf dennoch stark. Das Spielgefühl ist angespannt, dramatisch, konfrontativ und stark gruppenabhängig. Typische Emotionen sind Antizipation, Triumph, Misstrauen, Erleichterung, Frustration und gelegentlich Verratsgefühl. Reibung entsteht durch lange Wartephasen, hohen Informationsaufwand, Analyseparalyse, harte Fehlerfolgen sowie Bash-the-Leader- und Kingmaking-Potenzial. Passend ist die Erweiterung für Spieler, die intensive Verhandlungen, asymmetrische Mächte, emergente Geschichten und ein hochvariables strategisches Konflikterlebnis suchen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Downtime, Humor und die praktische Stärke einzelner Anführerfähigkeiten hängen deutlich von Gruppengrösse, Erfahrung, Fraktionsauswahl und Spielstil ab.",
+      "Die Erweiterung ist nicht eigenständig; sämtliche Bewertungen beziehen sich auf das Grundspielerlebnis von Twilight Imperium: 4. Edition mit integrierter Erweiterung.",
+      "Balancewahrnehmungen einzelner Fraktionen und Fähigkeiten können je nach verwendeten Errata, Codices oder weiteren offiziellen Aktualisierungen abweichen."
+    ]
+  }
+}

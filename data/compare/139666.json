@@ -1,0 +1,126 @@
+{
+  "id": 139666,
+  "name": "Hive Pocket Assel Erweiterung",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2013,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2-2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 2.4,
+  "rating": 7.72,
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 8,
+    "tactical_adaptation": 9,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 2,
+    "parallel_play": 1,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 10,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag deterministische Spiele ohne Zufall",
+    "mag direkte Spielerinteraktion",
+    "mag räumliche Taktik",
+    "mag hohe Spielerautonomie",
+    "mag taktische Anpassung",
+    "mag kombinatorische Duelle",
+    "mag präzise Gegenmanöver"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "möchte einen kleinen Variantenbaum",
+    "mag keine hart bestraften taktischen Fehler",
+    "möchte starkes Thema oder Erzählung",
+    "mag keine längeren Denkpausen",
+    "möchte keine Sonderregeln mit Grenzfällen"
+  ],
+  "comparison_keywords": [
+    "abstract_duel",
+    "pillbug",
+    "piece_displacement",
+    "spatial_control",
+    "blocking",
+    "deterministic",
+    "high_interaction",
+    "tactical",
+    "reactive",
+    "open_information",
+    "high_agency",
+    "positional_pressure"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Hive um je eine Assel pro Farbe. Die Assel bewegt sich selbst wie die Königin und kann statt einer normalen Bewegung eine benachbarte Figur versetzen, wodurch Angriffe, Blockaden und Rettungsmanöver überraschend umgebaut werden. Das bekannte abstrakte Duell wird dadurch taktisch beweglicher, interaktiver und etwas schwerer vollständig vorauszuberechnen.",
+    "core_hook": "Die Assel kann benachbarte Figuren beider Seiten versetzen und macht damit selbst scheinbar festgefahrene Stellungen wieder taktisch formbar.",
+    "player_mindset": "Welche Figur kann die Assel im nächsten Zug versetzen, welche Drohung verhindert das, und öffne ich mit meinem Manöver zugleich eine stärkere Antwort des Gegners?"
+  },
+  "compact_summary": "Die Assel-Erweiterung ergänzt Hive um eine Figur, die sich selbst wie die Königin bewegt oder eine benachbarte eigene beziehungsweise gegnerische Figur versetzt. Dadurch werden Blockaden weniger endgültig, Verteidiger können aus Positionen gezogen und gebundene eigene Steine gerettet werden. Das Erlebnis bleibt vollständig offen, deterministisch und extrem interaktiv, erhält aber einen größeren taktischen Variantenbaum. Langfristige Positionierung ist wichtig, doch gegnerische Asselzüge erzwingen häufige Neubewertungen und flexible Antworten. Zufall und Kommunikation spielen praktisch keine Rolle; Spannung entsteht aus unmittelbaren Königinbedrohungen und der Gefahr, eine Versetzungsmöglichkeit zu übersehen. Die Erweiterung passt besonders zu Spielern, die räumliche Duelle, hohe Eigenverantwortung und präzise Gegenmanöver mögen. Wer das reduzierte Grundspiel bevorzugt oder zu langen Analysen neigt, kann die zusätzliche Komplexität als störend empfinden.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Duelle mit vollständig offenen Informationen mögen",
+      "gerne räumliche Drohungen und mehrzügige Zugfolgen berechnen",
+      "direkte Manipulation einer gemeinsamen Stellung reizvoll finden",
+      "Hive taktisch beweglicher und weniger von dauerhaften Blockaden geprägt erleben möchten",
+      "Freude an starken, aber klar begrenzten Sonderfähigkeiten haben",
+      "während gegnerischer Züge aufmerksam nach neuen Antworten suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "Hive möglichst reduziert und mit einem kleineren Variantenbaum bevorzugen",
+      "lange Denkpausen bei kombinatorischen Stellungen vermeiden möchten",
+      "direkte Eingriffe in die Position eigener Figuren frustrierend finden",
+      "Fehler durch Zufall oder versteckte Informationen relativiert sehen möchten",
+      "vor allem erzählerische oder atmosphärisch thematische Erweiterungen suchen",
+      "Sonderregeln und deren Grenzfälle ungern im Blick behalten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Erweiterter Variantenbaum",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Neben allen normalen Bewegungen müssen zusätzliche Versetzungen eigener und gegnerischer Figuren geprüft werden, was bei gründlichen Spielern die Denkzeiten spürbar erhöhen kann."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Leicht zu übersehende Asseldrohungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein nicht erkannter Versetzungszug kann eine sorgfältig aufgebaute Verteidigung unmittelbar entwerten, ohne dass Zufall oder verborgene Information als Erklärung dienen."
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Sonderfälle der Versetzungsfähigkeit",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Fähigkeit ist zwar kompakt, besitzt aber wichtige Einschränkungen und Wechselwirkungen, die anfangs häufiger nachgeschlagen oder bewusst geprüft werden müssen."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Manipulation gegnerischer Figuren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Assel kann gegnerische Steine aus nützlichen Positionen entfernen und macht den ohnehin direkten Positionskampf noch invasiver."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer von der Tierdarstellung eine erzählerische oder stark thematische Erfahrung erwartet, erhält hauptsächlich eine neue abstrakte Bewegungs- und Kontrollregel."
+    }
+  ]
+}

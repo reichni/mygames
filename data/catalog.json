@@ -144,7 +144,7 @@
     },
     {
       "id": 54,
-      "name": "Tikal",
+      "name": "Tikal (EN)",
       "gameType": "Base Game",
       "gameplayTypes": [
         "Competitive"
@@ -1895,7 +1895,7 @@
     },
     {
       "id": 63268,
-      "name": "Dobble",
+      "name": "Dobble Waterproof",
       "gameType": "Base Game",
       "gameplayTypes": [
         "Competitive"
@@ -2261,7 +2261,7 @@
       "minPlaytime": 15,
       "maxPlaytime": 45,
       "complexity": 1.12,
-      "rating": 7.17,
+      "rating": 7.16,
       "experience_profile": {
         "interaction": 10,
         "tension": 9,
@@ -2453,6 +2453,76 @@
         "open_ended",
         "story_generating",
         "expansion_content"
+      ]
+    },
+    {
+      "id": 130592,
+      "name": "Cluedo",
+      "gameType": "Base Game",
+      "gameplayTypes": [
+        "Competitive"
+      ],
+      "year": 2012,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "recommendedPlayersRaw": "3-6",
+      "bestPlayersRaw": "4",
+      "minPlaytime": 40,
+      "maxPlaytime": 40,
+      "complexity": 1.48,
+      "rating": 5.91,
+      "experience_profile": {
+        "interaction": 7,
+        "tension": 6,
+        "confrontation": 3,
+        "planning": 5,
+        "tactical_adaptation": 6,
+        "uncertainty": 7,
+        "luck_influence": 5,
+        "communication": 3,
+        "group_dependency": 4,
+        "downtime": 5,
+        "parallel_play": 4,
+        "humor": 2,
+        "emotional_intensity": 5,
+        "thematic_integration": 5,
+        "narrative_emergence": 3,
+        "player_agency": 6,
+        "replay_variability": 5,
+        "analysis_paralysis_risk": 3,
+        "punishment_for_mistakes": 7,
+        "comeback_potential": 3
+      },
+      "preference_match_signals": [
+        "mag kompetitive Deduktion",
+        "mag systematisches Ausschließen",
+        "mag verdeckte Informationen",
+        "beobachtet gerne gegnerische Entscheidungen",
+        "mag indirekte Interaktion",
+        "mag Informationsrennen",
+        "akzeptiert Würfelbewegung"
+      ],
+      "preference_mismatch_signals": [
+        "mag keinen zufälligen Bewegungsfortschritt",
+        "möchte keine Notizen führen",
+        "mag keine harten Folgen falscher Schlussfolgerungen",
+        "sucht starke narrative Ermittlungen",
+        "möchte hohe strategische Vielfalt",
+        "möchte möglichst wenig Downtime"
+      ],
+      "comparison_keywords": [
+        "deduction",
+        "logic_elimination",
+        "hidden_information",
+        "information_race",
+        "opponent_observation",
+        "note_taking",
+        "dice_movement",
+        "indirect_interaction",
+        "crime_theme",
+        "harsh_accusation",
+        "methodical",
+        "spatial_access"
       ]
     },
     {
@@ -2740,6 +2810,76 @@
       ]
     },
     {
+      "id": 139666,
+      "name": "Hive Pocket Assel Erweiterung",
+      "gameType": "Expansion",
+      "gameplayTypes": [
+        "Competitive"
+      ],
+      "year": 2013,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "recommendedPlayersRaw": "2-2",
+      "bestPlayersRaw": "2",
+      "minPlaytime": 20,
+      "maxPlaytime": 20,
+      "complexity": 2.4,
+      "rating": 7.72,
+      "experience_profile": {
+        "interaction": 10,
+        "tension": 8,
+        "confrontation": 8,
+        "planning": 8,
+        "tactical_adaptation": 9,
+        "uncertainty": 5,
+        "luck_influence": 0,
+        "communication": 1,
+        "group_dependency": 2,
+        "downtime": 2,
+        "parallel_play": 1,
+        "humor": 1,
+        "emotional_intensity": 7,
+        "thematic_integration": 3,
+        "narrative_emergence": 2,
+        "player_agency": 10,
+        "replay_variability": 8,
+        "analysis_paralysis_risk": 7,
+        "punishment_for_mistakes": 8,
+        "comeback_potential": 5
+      },
+      "preference_match_signals": [
+        "mag deterministische Spiele ohne Zufall",
+        "mag direkte Spielerinteraktion",
+        "mag räumliche Taktik",
+        "mag hohe Spielerautonomie",
+        "mag taktische Anpassung",
+        "mag kombinatorische Duelle",
+        "mag präzise Gegenmanöver"
+      ],
+      "preference_mismatch_signals": [
+        "mag keine direkte Konfrontation",
+        "möchte einen kleinen Variantenbaum",
+        "mag keine hart bestraften taktischen Fehler",
+        "möchte starkes Thema oder Erzählung",
+        "mag keine längeren Denkpausen",
+        "möchte keine Sonderregeln mit Grenzfällen"
+      ],
+      "comparison_keywords": [
+        "abstract_duel",
+        "pillbug",
+        "piece_displacement",
+        "spatial_control",
+        "blocking",
+        "deterministic",
+        "high_interaction",
+        "tactical",
+        "reactive",
+        "open_information",
+        "high_agency",
+        "positional_pressure"
+      ]
+    },
+    {
       "id": 140934,
       "name": "Arboretum",
       "gameType": "Base Game",
@@ -2962,7 +3102,7 @@
       "minPlayers": 2,
       "maxPlayers": 8,
       "recommendedPlayersRaw": "3-6",
-      "bestPlayersRaw": "4-6",
+      "bestPlayersRaw": "4-5",
       "minPlaytime": 30,
       "maxPlaytime": 30,
       "complexity": 1.73,
@@ -3232,7 +3372,7 @@
     },
     {
       "id": 156546,
-      "name": "Monikers",
+      "name": "Monikers (EN)",
       "gameType": "Base Game",
       "gameplayTypes": [
         "Competitive"
@@ -4938,7 +5078,7 @@
       "minPlaytime": 15,
       "maxPlaytime": 30,
       "complexity": 1.36,
-      "rating": 7.4,
+      "rating": 7.41,
       "experience_profile": {
         "interaction": 9,
         "tension": 7,
@@ -5365,7 +5505,7 @@
       "minPlaytime": 15,
       "maxPlaytime": 20,
       "complexity": 1.1,
-      "rating": 6.82,
+      "rating": 6.83,
       "experience_profile": {
         "interaction": 9,
         "tension": 8,
@@ -5578,7 +5718,7 @@
       "minPlaytime": 25,
       "maxPlaytime": 45,
       "complexity": 1.04,
-      "rating": 7.44,
+      "rating": 7.45,
       "experience_profile": {
         "interaction": 7,
         "tension": 3,
@@ -5710,13 +5850,13 @@
         "Competitive"
       ],
       "year": 2022,
-      "minPlayers": 6,
+      "minPlayers": 5,
       "maxPlayers": 21,
       "recommendedPlayersRaw": "7-16",
       "bestPlayersRaw": "9-12",
       "minPlaytime": 30,
       "maxPlaytime": 120,
-      "complexity": 3.02,
+      "complexity": 3.01,
       "rating": 8.33,
       "experience_profile": {
         "interaction": 10,
@@ -5930,7 +6070,7 @@
       "bestPlayersRaw": "4",
       "minPlaytime": 90,
       "maxPlaytime": 180,
-      "complexity": 4.12,
+      "complexity": 4.11,
       "rating": 8.13,
       "experience_profile": {
         "interaction": 9,
@@ -6143,7 +6283,7 @@
       "minPlaytime": 45,
       "maxPlaytime": 120,
       "complexity": 3.84,
-      "rating": 8.11,
+      "rating": 8.12,
       "experience_profile": {
         "interaction": 9,
         "tension": 9,
@@ -6426,8 +6566,8 @@
       "maxPlayers": 10,
       "recommendedPlayersRaw": "4-10",
       "bestPlayersRaw": "6-8",
-      "minPlaytime": null,
-      "maxPlaytime": null,
+      "minPlaytime": 0,
+      "maxPlaytime": 0,
       "complexity": 1.07,
       "rating": 6.91,
       "experience_profile": {
@@ -6922,8 +7062,8 @@
       "maxPlayers": 6,
       "recommendedPlayersRaw": "2-5",
       "bestPlayersRaw": "4",
-      "minPlaytime": null,
-      "maxPlaytime": null,
+      "minPlaytime": 0,
+      "maxPlaytime": 0,
       "complexity": 3.82,
       "rating": 8.72,
       "experience_profile": {
@@ -7051,7 +7191,7 @@
     },
     {
       "id": 283151,
-      "name": "Monikers: classics",
+      "name": "Monikers: classics (EN)",
       "gameType": "Base Game",
       "gameplayTypes": [
         "Competitive"
@@ -7064,7 +7204,7 @@
       "minPlaytime": 60,
       "maxPlaytime": 60,
       "complexity": 1.0,
-      "rating": 8.16,
+      "rating": 8.15,
       "experience_profile": {
         "interaction": 9,
         "tension": 6,
@@ -7417,7 +7557,7 @@
       "minPlaytime": 5,
       "maxPlaytime": 45,
       "complexity": 2.0,
-      "rating": 6.95,
+      "rating": 6.96,
       "experience_profile": {
         "interaction": 9,
         "tension": 7,
@@ -7555,11 +7695,11 @@
       "year": 2020,
       "minPlayers": 1,
       "maxPlayers": 5,
-      "recommendedPlayersRaw": "1-4",
+      "recommendedPlayersRaw": "1-5",
       "bestPlayersRaw": "2-3",
       "minPlaytime": 15,
       "maxPlaytime": 40,
-      "complexity": 2.09,
+      "complexity": 2.1,
       "rating": 7.12,
       "experience_profile": {
         "interaction": 4,
@@ -7766,7 +7906,7 @@
       "minPlaytime": 30,
       "maxPlaytime": 30,
       "complexity": 1.08,
-      "rating": 7.36,
+      "rating": 7.35,
       "experience_profile": {
         "interaction": 8,
         "tension": 5,
@@ -8113,7 +8253,7 @@
       "minPlaytime": 30,
       "maxPlaytime": 120,
       "complexity": 2.93,
-      "rating": 8.08,
+      "rating": 8.09,
       "experience_profile": {
         "interaction": 5,
         "tension": 6,
@@ -8384,7 +8524,7 @@
     },
     {
       "id": 324856,
-      "name": "The Crew: Mission Deep Sea",
+      "name": "Die Crew: Mission Tiefsee",
       "gameType": "Base Game",
       "gameplayTypes": [
         "Cooperative"
@@ -8816,7 +8956,7 @@
       "bestPlayersRaw": "4",
       "minPlaytime": 60,
       "maxPlaytime": 90,
-      "complexity": 3.96,
+      "complexity": 3.94,
       "rating": 8.82,
       "experience_profile": {
         "interaction": 9,
@@ -8956,7 +9096,7 @@
       "bestPlayersRaw": "3",
       "minPlaytime": 90,
       "maxPlaytime": 120,
-      "complexity": 3.46,
+      "complexity": 3.47,
       "rating": 8.04,
       "experience_profile": {
         "interaction": 5,
@@ -9240,7 +9380,7 @@
       "minPlaytime": 60,
       "maxPlaytime": 90,
       "complexity": 3.91,
-      "rating": 8.46,
+      "rating": 8.45,
       "experience_profile": {
         "interaction": 9,
         "tension": 8,
@@ -9383,7 +9523,7 @@
       "bestPlayersRaw": "1",
       "minPlaytime": 90,
       "maxPlaytime": 240,
-      "complexity": 4.62,
+      "complexity": 4.63,
       "rating": 8.5,
       "experience_profile": {
         "interaction": 7,
@@ -9525,7 +9665,7 @@
       "bestPlayersRaw": "2",
       "minPlaytime": 30,
       "maxPlaytime": 150,
-      "complexity": 2.91,
+      "complexity": 2.9,
       "rating": 8.61,
       "experience_profile": {
         "interaction": 8,
@@ -10092,7 +10232,7 @@
       "bestPlayersRaw": "1",
       "minPlaytime": 20,
       "maxPlaytime": 20,
-      "complexity": 2.53,
+      "complexity": 2.52,
       "rating": 7.59,
       "experience_profile": {
         "interaction": 3,
@@ -10875,7 +11015,7 @@
       "bestPlayersRaw": "2",
       "minPlaytime": 30,
       "maxPlaytime": 45,
-      "complexity": 1.49,
+      "complexity": 1.5,
       "rating": 7.51,
       "experience_profile": {
         "interaction": 6,
@@ -11071,6 +11211,81 @@
         "long_term_planning",
         "low_luck",
         "non_destructive_conflict"
+      ]
+    },
+    {
+      "id": 368061,
+      "name": "Zoo Vadis (EN)",
+      "gameType": "Base Game",
+      "gameplayTypes": [
+        "Competitive"
+      ],
+      "year": 2023,
+      "minPlayers": 3,
+      "maxPlayers": 7,
+      "recommendedPlayersRaw": "4-7",
+      "bestPlayersRaw": "5",
+      "minPlaytime": 20,
+      "maxPlaytime": 40,
+      "complexity": 2.09,
+      "rating": 7.43,
+      "experience_profile": {
+        "interaction": 10,
+        "tension": 8,
+        "confrontation": 6,
+        "planning": 5,
+        "tactical_adaptation": 9,
+        "uncertainty": 8,
+        "luck_influence": 1,
+        "communication": 10,
+        "group_dependency": 10,
+        "downtime": 3,
+        "parallel_play": 4,
+        "humor": 6,
+        "emotional_intensity": 8,
+        "thematic_integration": 7,
+        "narrative_emergence": 8,
+        "player_agency": 9,
+        "replay_variability": 9,
+        "analysis_paralysis_risk": 5,
+        "punishment_for_mistakes": 7,
+        "comeback_potential": 6
+      },
+      "preference_match_signals": [
+        "mag intensive Verhandlungen",
+        "mag hohe direkte Spielerinteraktion",
+        "mag politische Bündnisse und wechselnde Koalitionen",
+        "mag taktische Anpassung",
+        "mag weitgehend zufallsfreie Systeme",
+        "mag asymmetrische Fähigkeiten",
+        "mag emergente Geschichten aus Spielerentscheidungen",
+        "mag lebhaftes Table Talk"
+      ],
+      "preference_mismatch_signals": [
+        "mag keine Verhandlungen",
+        "bevorzugt solitäre Optimierung",
+        "mag keine politischen Blockaden",
+        "mag kein Kingmaking-Potenzial",
+        "möchte geringe Gruppenabhängigkeit",
+        "mag keine unverbindlichen Versprechen",
+        "möchte wenig sozialen Druck",
+        "mag keine ausgedehnten Preisdebatten"
+      ],
+      "comparison_keywords": [
+        "negotiation",
+        "high_interaction",
+        "political",
+        "voting",
+        "alliances",
+        "asymmetry",
+        "tactical",
+        "low_luck",
+        "shared_incentives",
+        "positional_race",
+        "table_talk",
+        "group_dependent",
+        "kingmaking",
+        "resource_bargaining"
       ]
     },
     {
@@ -11367,7 +11582,7 @@
       "minPlaytime": 60,
       "maxPlaytime": 120,
       "complexity": 2.0,
-      "rating": 8.63,
+      "rating": 8.62,
       "experience_profile": {
         "interaction": 8,
         "tension": 8,
@@ -11578,7 +11793,7 @@
       "bestPlayersRaw": "4",
       "minPlaytime": 40,
       "maxPlaytime": 200,
-      "complexity": 4.27,
+      "complexity": 4.26,
       "rating": 8.42,
       "experience_profile": {
         "interaction": 7,
@@ -11720,7 +11935,7 @@
       "bestPlayersRaw": "4-5",
       "minPlaytime": 30,
       "maxPlaytime": 60,
-      "complexity": 1.75,
+      "complexity": 1.74,
       "rating": 7.14,
       "experience_profile": {
         "interaction": 6,
@@ -11930,8 +12145,8 @@
       "bestPlayersRaw": "1",
       "minPlaytime": 20,
       "maxPlaytime": 20,
-      "complexity": 3.31,
-      "rating": 7.46,
+      "complexity": 3.32,
+      "rating": 7.45,
       "experience_profile": {
         "interaction": 0,
         "tension": 7,
@@ -12001,7 +12216,7 @@
       "minPlaytime": 30,
       "maxPlaytime": 45,
       "complexity": 1.57,
-      "rating": 7.12,
+      "rating": 7.11,
       "experience_profile": {
         "interaction": 9,
         "tension": 6,
@@ -12069,7 +12284,7 @@
       "bestPlayersRaw": "2",
       "minPlaytime": 30,
       "maxPlaytime": 45,
-      "complexity": 1.44,
+      "complexity": 1.42,
       "rating": 7.78,
       "experience_profile": {
         "interaction": 6,
@@ -12139,7 +12354,7 @@
       "minPlaytime": 20,
       "maxPlaytime": 40,
       "complexity": 2.2,
-      "rating": 7.74,
+      "rating": 7.73,
       "experience_profile": {
         "interaction": 8,
         "tension": 8,
@@ -12426,7 +12641,7 @@
       "minPlaytime": 20,
       "maxPlaytime": 30,
       "complexity": 1.29,
-      "rating": 6.41,
+      "rating": 6.4,
       "experience_profile": {
         "interaction": 3,
         "tension": 4,
@@ -12489,11 +12704,11 @@
       "minPlayers": 3,
       "maxPlayers": 7,
       "recommendedPlayersRaw": "4-7",
-      "bestPlayersRaw": "5-7",
+      "bestPlayersRaw": "5-6",
       "minPlaytime": 30,
       "maxPlaytime": 45,
       "complexity": 1.05,
-      "rating": 7.29,
+      "rating": 7.3,
       "experience_profile": {
         "interaction": 7,
         "tension": 4,
@@ -13194,7 +13409,7 @@
       "minPlaytime": 30,
       "maxPlaytime": 45,
       "complexity": 2.01,
-      "rating": 8.03,
+      "rating": 8.04,
       "experience_profile": {
         "interaction": 4,
         "tension": 5,
@@ -13263,7 +13478,7 @@
       "bestPlayersRaw": "2",
       "minPlaytime": 10,
       "maxPlaytime": 25,
-      "complexity": 1.73,
+      "complexity": 1.74,
       "rating": 7.67,
       "experience_profile": {
         "interaction": 4,
@@ -13614,7 +13829,7 @@
       "bestPlayersRaw": "2-3",
       "minPlaytime": 90,
       "maxPlaytime": 110,
-      "complexity": 3.31,
+      "complexity": 3.28,
       "rating": 8.35,
       "experience_profile": {
         "interaction": 6,
@@ -13685,7 +13900,7 @@
       "bestPlayersRaw": "2",
       "minPlaytime": 10,
       "maxPlaytime": 20,
-      "complexity": 1.21,
+      "complexity": 1.2,
       "rating": 7.51,
       "experience_profile": {
         "interaction": 9,
@@ -13828,7 +14043,7 @@
       "minPlaytime": 45,
       "maxPlaytime": 90,
       "complexity": 1.7,
-      "rating": 7.57,
+      "rating": 7.56,
       "experience_profile": {
         "interaction": 6,
         "tension": 5,
@@ -14108,7 +14323,7 @@
       "bestPlayersRaw": "4",
       "minPlaytime": 45,
       "maxPlaytime": 45,
-      "complexity": 1.47,
+      "complexity": 1.48,
       "rating": 7.44,
       "experience_profile": {
         "interaction": 9,
@@ -14648,6 +14863,54 @@
       ]
     },
     {
+      "id": 432456,
+      "name": "dnup",
+      "gameType": "Base Game",
+      "gameplayTypes": [
+        "Competitive"
+      ],
+      "year": 2024,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "recommendedPlayersRaw": "2-5",
+      "bestPlayersRaw": "4",
+      "minPlaytime": 15,
+      "maxPlaytime": 20,
+      "complexity": 1.34,
+      "rating": 7.24,
+      "experience_profile": {
+        "interaction": 0,
+        "tension": 0,
+        "confrontation": 0,
+        "planning": 0,
+        "tactical_adaptation": 0,
+        "uncertainty": 0,
+        "luck_influence": 0,
+        "communication": 0,
+        "group_dependency": 0,
+        "downtime": 0,
+        "parallel_play": 0,
+        "humor": 0,
+        "emotional_intensity": 0,
+        "thematic_integration": 0,
+        "narrative_emergence": 0,
+        "player_agency": 0,
+        "replay_variability": 0,
+        "analysis_paralysis_risk": 0,
+        "punishment_for_mistakes": 0,
+        "comeback_potential": 0
+      },
+      "preference_match_signals": [],
+      "preference_mismatch_signals": [],
+      "comparison_keywords": [
+        "unknown_experience",
+        "insufficient_information",
+        "base_game",
+        "unverified_mechanics",
+        "unclassified"
+      ]
+    },
+    {
       "id": 434654,
       "name": "Toy Battle",
       "gameType": "Base Game",
@@ -14799,7 +15062,7 @@
       "minPlaytime": 45,
       "maxPlaytime": 45,
       "complexity": 1.17,
-      "rating": 7.92,
+      "rating": 7.9,
       "experience_profile": {
         "interaction": 9,
         "tension": 8,
@@ -14870,7 +15133,7 @@
       "minPlaytime": 30,
       "maxPlaytime": 30,
       "complexity": 1.0,
-      "rating": 7.75,
+      "rating": 7.74,
       "experience_profile": {
         "interaction": 9,
         "tension": 5,
@@ -14939,7 +15202,7 @@
       "bestPlayersRaw": "3-4",
       "minPlaytime": 30,
       "maxPlaytime": 30,
-      "complexity": 1.76,
+      "complexity": 1.75,
       "rating": 7.73,
       "experience_profile": {
         "interaction": 8,
@@ -15153,7 +15416,7 @@
       "minPlaytime": 45,
       "maxPlaytime": 90,
       "complexity": 2.8,
-      "rating": 7.87,
+      "rating": 7.88,
       "experience_profile": {
         "interaction": 7,
         "tension": 6,
@@ -15225,7 +15488,7 @@
       "minPlaytime": 40,
       "maxPlaytime": 160,
       "complexity": 3.75,
-      "rating": 8.86,
+      "rating": 8.85,
       "experience_profile": {
         "interaction": 6,
         "tension": 7,
@@ -15362,8 +15625,8 @@
       "bestPlayersRaw": "6",
       "minPlaytime": 240,
       "maxPlaytime": 480,
-      "complexity": 4.48,
-      "rating": 8.88,
+      "complexity": 4.5,
+      "rating": 8.89,
       "experience_profile": {
         "interaction": 10,
         "tension": 9,
@@ -15438,7 +15701,7 @@
       "minPlaytime": 5,
       "maxPlaytime": 2700,
       "complexity": 1.35,
-      "rating": 8.85,
+      "rating": 8.84,
       "experience_profile": {
         "interaction": 0,
         "tension": 0,
@@ -15550,8 +15813,8 @@
       "maxPlayers": 6,
       "recommendedPlayersRaw": null,
       "bestPlayersRaw": null,
-      "minPlaytime": null,
-      "maxPlaytime": null,
+      "minPlaytime": 0,
+      "maxPlaytime": 0,
       "complexity": 2.0,
       "rating": 7.74,
       "experience_profile": {
@@ -15619,8 +15882,8 @@
       "maxPlayers": 6,
       "recommendedPlayersRaw": null,
       "bestPlayersRaw": null,
-      "minPlaytime": null,
-      "maxPlaytime": null,
+      "minPlaytime": 0,
+      "maxPlaytime": 0,
       "complexity": null,
       "rating": 7.94,
       "experience_profile": {
@@ -15685,11 +15948,11 @@
       "minPlayers": 3,
       "maxPlayers": 28,
       "recommendedPlayersRaw": "3-8",
-      "bestPlayersRaw": "4",
+      "bestPlayersRaw": "4-6",
       "minPlaytime": 20,
       "maxPlaytime": 20,
       "complexity": 1.04,
-      "rating": 7.14,
+      "rating": 7.13,
       "experience_profile": {
         "interaction": 7,
         "tension": 8,
@@ -15759,7 +16022,7 @@
       "minPlaytime": 30,
       "maxPlaytime": 30,
       "complexity": 1.0,
-      "rating": 7.24,
+      "rating": 7.33,
       "experience_profile": {
         "interaction": 7,
         "tension": 4,

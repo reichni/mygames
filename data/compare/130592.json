@@ -1,0 +1,132 @@
+{
+  "id": 130592,
+  "name": "Cluedo",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2012,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 40,
+  "maxPlaytime": 40,
+  "complexity": 1.48,
+  "rating": 5.91,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag kompetitive Deduktion",
+    "mag systematisches Ausschließen",
+    "mag verdeckte Informationen",
+    "beobachtet gerne gegnerische Entscheidungen",
+    "mag indirekte Interaktion",
+    "mag Informationsrennen",
+    "akzeptiert Würfelbewegung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen zufälligen Bewegungsfortschritt",
+    "möchte keine Notizen führen",
+    "mag keine harten Folgen falscher Schlussfolgerungen",
+    "sucht starke narrative Ermittlungen",
+    "möchte hohe strategische Vielfalt",
+    "möchte möglichst wenig Downtime"
+  ],
+  "comparison_keywords": [
+    "deduction",
+    "logic_elimination",
+    "hidden_information",
+    "information_race",
+    "opponent_observation",
+    "note_taking",
+    "dice_movement",
+    "indirect_interaction",
+    "crime_theme",
+    "harsh_accusation",
+    "methodical",
+    "spatial_access"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Spieler bewegen ihre Figuren durch ein Herrenhaus und versuchen durch Vorschläge zu ermitteln, welche Person mit welcher Waffe in welchem Raum einen Mord begangen hat. Gezeigte Karten schließen Möglichkeiten aus, doch ebenso wichtig ist, wer eine Behauptung nicht widerlegen konnte. Das Spiel fühlt sich wie ein zugängliches Ausschlussrätsel an, dessen Deduktion regelmäßig durch Würfelbewegung und begrenzte Informationszugänge gebremst wird.",
+    "core_hook": "Jeder Vorschlag ist zugleich eine Informationsabfrage, bei der auch das Schweigen der Mitspieler Hinweise liefert.",
+    "player_mindset": "Welche Karten sind bereits sicher ausgeschlossen, wer konnte welche Kombination widerlegen, und mit welchem Vorschlag gewinne ich möglichst neue Information, ohne den anderen zu viel zu verraten?"
+  },
+  "compact_summary": "Cluedo ist ein kompetitives Ausschlussrätsel, bei dem Spieler Räume eines Herrenhauses erreichen und Kombinationen aus Verdächtigem, Waffe und Raum testen. Andere widerlegen diese Vorschläge gegebenenfalls mit einer verdeckt gezeigten Karte; ebenso wichtig ist, wer nicht antworten konnte. Der Reiz liegt in sauberer Notation, gezielten Informationsabfragen und dem Beobachten fremder Fragen. Die Interaktion ist hoch, aber überwiegend indirekt und wenig aggressiv. Planung betrifft Routen und Testkombinationen, während Würfelbewegung, Kartenverteilung und neue Hinweise taktische Anpassung verlangen. Das Krimithema macht die Logik anschaulich, erzeugt jedoch nur begrenzt eine Geschichte. Passend ist das Spiel für Menschen, die zugängliche Deduktion, Informationsrennen und methodisches Ausschließen mögen und zufällige Bewegung akzeptieren.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Informationen systematisch ausschließen und handschriftlich festhalten",
+      "auch aus dem Schweigen und den Fragen anderer Spieler Schlüsse ziehen möchten",
+      "zugängliche Deduktion mit einem klaren Krimithema mögen",
+      "einen indirekten Wettlauf um Wissen spannender finden als direkte Angriffe",
+      "bereit sind, taktische Informationsplanung mit zufälliger Bewegung zu verbinden",
+      "Freude daran haben, den richtigen Zeitpunkt für eine riskante Schlussfolgerung abzuwägen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein vollständig kontrollierbares Logikrätsel ohne Würfelbewegung erwarten",
+      "während fremder Züge keine Antwortfolgen beobachten oder Notizen führen möchten",
+      "eine falsche Schlussfolgerung nicht mit dem Ausscheiden aus dem Siegrennen bezahlen wollen",
+      "starke narrative Ermittlungen mit Motiven, Spurenketten und wechselnden Fällen suchen",
+      "viel strategische Vielfalt oder stark unterschiedliche Partieverläufe erwarten",
+      "wiederholte Abläufe aus Bewegung und standardisierten Abfragen schnell monoton finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Würfelabhängiger Zugang zu Räumen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer einen bestimmten Raum prüfen muss, kann durch niedrige Würfe mehrere Züge verlieren, obwohl die logische nächste Frage bereits feststeht."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Endgültige Konsequenz einer falschen Anklage",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Ein einzelner Irrtum kann die eigene Gewinnchance vollständig beenden, obwohl die Partie für die übrigen Spieler weiterläuft."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Abhängigkeit von sorgfältiger Notation",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Antwortfolgen nicht konsequent erfasst oder eine Markierung falsch setzt, kann später kaum rekonstruieren, wo der logische Fehler entstand."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Sequentielle Züge und Prüfung der Notizen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gründliches Nachdenken über mögliche Kartenverteilungen kann fremde Züge verlängern; die Beobachtungsaufgabe hält nicht jeden Spieler gleichermaßen beschäftigt."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Gleichförmiger Ermittlungsablauf",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Trotz wechselnder Lösung wiederholt sich die Schleife aus Würfeln, Raum betreten, Kombination nennen und Karte prüfen mit wenig struktureller Veränderung."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Schwer aufholbarer Informationsrückstand",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer durch Bewegung, ineffiziente Fragen oder Notizfehler zurückfällt, erhält nur wenige systematische Hilfen, um den Wissensvorsprung anderer einzuholen."
+    }
+  ]
+}

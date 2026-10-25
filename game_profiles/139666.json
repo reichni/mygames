@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Hive Pocket Assel Erweiterung",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Hive um je eine Assel pro Farbe. Die Assel bewegt sich selbst wie die Königin und kann statt einer normalen Bewegung eine benachbarte Figur versetzen, wodurch Angriffe, Blockaden und Rettungsmanöver überraschend umgebaut werden. Das bekannte abstrakte Duell wird dadurch taktisch beweglicher, interaktiver und etwas schwerer vollständig vorauszuberechnen.",
+    "core_hook": "Die Assel kann benachbarte Figuren beider Seiten versetzen und macht damit selbst scheinbar festgefahrene Stellungen wieder taktisch formbar.",
+    "player_mindset": "Welche Figur kann die Assel im nächsten Zug versetzen, welche Drohung verhindert das, und öffne ich mit meinem Manöver zugleich eine stärkere Antwort des Gegners?",
+    "one_paragraph_summary": "Die Assel erweitert Hive nicht primär um eine weitere Bewegungsart, sondern um lokale Kontrolle über andere Figuren. Sie kann eigene Steine aus einer Bindung lösen, gegnerische Verteidiger wegziehen, Angreifer umlenken oder neue Blockaden vorbereiten. Weil ihre Fähigkeit durch Nachbarschaft, den Ein-Hive-Grundsatz und zeitweilige Bewegungseinschränkungen begrenzt ist, bleibt sie ein präzises taktisches Werkzeug statt einer beliebigen Teleportation. Partien gewinnen an Gegenangriffen, Rettungsmöglichkeiten und schwerer lesbaren Zugfolgen; zugleich steigt die Gefahr, wichtige Assel-Drohungen zu übersehen."
+  },
+  "core_experience": {
+    "what_you_do": "Man integriert die Assel in das bestehende Hive-Duell, positioniert sie an taktisch relevanten Kontaktstellen und entscheidet fortlaufend, ob sie selbst ziehen oder eine benachbarte eigene beziehungsweise gegnerische Figur versetzen soll. Dabei plant man Angriffe auf die gegnerische Königin, schützt die eigene und prüft nach jedem Zug neue Verschiebe-, Blockade- und Befreiungsmöglichkeiten.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Dynamische Stellungsumbauten",
+        "explanation": "Die Assel kann lokale Bindungen und Verteidigungslinien verändern, sodass man häufiger auf neu entstandene Drohungen reagieren und Pläne umstellen muss."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Kontrolle durch Nachbarschaft",
+        "explanation": "Nicht nur freie Bewegungswege, sondern auch die Frage, welche Figuren neben einer Assel stehen oder künftig dort landen können, bestimmt den taktischen Wert einer Position."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Manipulation gegnerischer Figuren",
+        "explanation": "Die Assel darf auch gegnerische Steine versetzen und greift damit unmittelbar in deren Angriff, Verteidigung und Mobilität ein."
+      },
+      {
+        "type": "timing",
+        "label": "Präzises Aktivieren und Neutralisieren",
+        "explanation": "Ein Asselzug ist besonders stark, wenn er eine konkrete Drohung erzeugt oder beantwortet; zu frühes oder ungeschütztes Positionieren kann dem Gegner dieselben taktischen Hebel eröffnen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die neue Figur kontrolliert nicht nur ihren eigenen Standort, sondern verändert die Beweglichkeit aller direkt benachbarten Figuren.",
+      "Eigene und gegnerische Steine können zum Ziel der Fähigkeit werden, wodurch dieselbe Regel sowohl Rettungswerkzeug als auch Angriffsmittel ist.",
+      "Festgefahren wirkende Blockaden werden weniger endgültig, weil gebundene Figuren unter passenden Bedingungen versetzt werden können.",
+      "Die Assel erhöht die Zahl relevanter Antwortzüge, ohne Zufall oder verborgene Informationen einzuführen.",
+      "Ihre Sonderfähigkeit wird durch klare räumliche und zeitliche Einschränkungen gebremst, sodass Gegenmaßnahmen planbar bleiben."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 8,
+    "tactical_adaptation": 9,
+    "uncertainty": 5,
+    "luck_influence": 0,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 2,
+    "parallel_play": 1,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 10,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Jeder Zug verändert eine vollständig geteilte Stellung. Die Assel steigert diese Verflechtung zusätzlich, weil sie gegnerische Figuren direkt umsetzen und eigene Figuren aus gegnerischen Bindungen lösen kann.",
+    "tension": "Die Königin bleibt dauerhaft bedroht, und eine passend platzierte Assel kann Verteidigung und Angriff mit einem einzigen Stellungsumbau verändern. Dadurch müssen auch scheinbar stabile Positionen aufmerksam geprüft werden.",
+    "confrontation": "Das Ziel bleibt das vollständige Einschließen der gegnerischen Königin. Die Assel verschärft den direkten Positionskampf, obwohl keine Figuren geschlagen oder dauerhaft entfernt werden.",
+    "planning_vs_reacting": "Mehrzügige Netze, Blockaden und Positionierungen bleiben wichtig, doch die zusätzliche Versetzungsfähigkeit vergrößert den Antwortbaum. Gute Planung muss deshalb gegnerische Asselzüge ausdrücklich einbeziehen und flexibel bleiben.",
+    "uncertainty_and_luck": "Es gibt keinen Zufall und keine verdeckten Informationen. Unsicherheit entsteht ausschließlich aus der Vielzahl legaler gegnerischer Antworten und aus schwer erkennbaren taktischen Folgen.",
+    "communication": "Verbale Kommunikation ist spielerisch nahezu bedeutungslos; die Auseinandersetzung findet über die gemeinsame Stellung statt.",
+    "downtime_and_parallel_play": "Man kann nicht gleichzeitig handeln, bleibt während des gegnerischen Zuges aber stark beteiligt, weil jede Bewegung die eigenen Drohungen und legalen Antworten verändern kann. Lange Denkphasen sind möglich, formale Wartezeit bleibt jedoch gering.",
+    "humor": "Humor ist kein vorgesehener Bestandteil und entsteht höchstens beiläufig durch überraschende taktische Wendungen.",
+    "emotional_intensity": "Übersehene Asselzüge können unmittelbar eine Verteidigung aufbrechen oder einen Angriff neutralisieren. Das erzeugt Druck, Erleichterung und gelegentlich deutlichen Ärger über eigene taktische Blindheit.",
+    "theme": "Die Insektenidentität gibt den Figuren Wiedererkennung, doch die Assel funktioniert vor allem als abstraktes räumliches Werkzeug. Ihre Fähigkeit ist mechanisch klarer als thematisch zwingend.",
+    "player_agency": "Alle Informationen sind offen, und der Verlauf wird vollständig durch die Entscheidungen beider Seiten bestimmt. Die Assel erweitert die Handlungsoptionen und kann zuvor starre Positionen wieder aktiv beeinflussen.",
+    "mistakes_and_recovery": "Ein übersehener Versetzungszug oder eine schlecht platzierte Assel kann eine entscheidende Lücke schaffen. Ihre defensive Flexibilität ermöglicht allerdings auch Rettungsmanöver, sodass nicht jeder Nachteil sofort endgültig ist."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Erweiterung wirkt innerhalb eines vollständig gemeinsamen, konfliktgeladenen Spielfelds. Besonders prägend ist, dass die Assel Figuren beider Seiten versetzen kann: Man greift damit gegnerische Strukturen direkt an, befreit eigene Steine oder verändert die Nachbarschaft zur Königin. Fast jede Positionierung muss deshalb aus beiden Perspektiven bewertet werden.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "threat_assessment",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Die Assel erweitert die Zugwahl um die Entscheidung zwischen eigener Bewegung und dem Versetzen einer benachbarten Figur. Relevant sind dabei die Integrität des Schwarms, Zugangswege, Blockaden, unmittelbare Königinbedrohungen und mögliche Gegenmanöver der gegnerischen Assel.",
+    "interesting_dilemmas": "Man muss abwägen, ob die Assel offensiv an die gegnerische Struktur heranrückt, defensiv nahe der eigenen Königin bleibt oder eine Figur sofort versetzt. Ein starkes Manöver kann zugleich eine neue Nachbarschaft schaffen, die der Gegner ausnutzt, oder die Assel so binden, dass ihre spätere Flexibilität sinkt.",
+    "mistake_impact": "high",
+    "mistake_description": "Taktische Fehler sind oft sofort ausnutzbar, insbesondere wenn man eine Versetzungsmöglichkeit, eine Bewegungsbeschränkung oder die Folgen für den zusammenhängenden Schwarm übersieht. Da keine Zufallseffekte helfen, muss eine schlechte Stellung durch präzises Gegenspiel korrigiert werden.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions"
+    ],
+    "description": "Die Stellung ist vollständig offen und deterministisch. Dennoch erhöht die Assel die kombinatorische Unsicherheit, weil neben normalen Bewegungen auch zahlreiche lokale Versetzungen geprüft werden müssen und ein einzelner Zug mehrere Bindungen gleichzeitig verändern kann.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "very_high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein Schwarm unterschiedlicher Gliederfüßer umzingelt die gegnerische Bienenkönigin; die Assel ergänzt ihn als Figur, die benachbarte Tiere versetzen kann.",
+    "integration_level": "decorative",
+    "description": "Die unterschiedlichen Bewegungsprofile verleihen den Tierarten Identität, doch das Erlebnis bleibt ein abstrakter Positionskampf. Gerade die Fähigkeit der Assel ist vor allem als taktische Sonderregel verständlich und erzeugt wenig Rollen- oder Naturgefühl.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "tactical",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt den gegnerischen Zug genau, prüft neu entstandene Nachbarschaften und berechnet, welche Figuren die Asseln nun versetzen dürfen. Eigene Pläne lassen sich nur begrenzt unabhängig vorausdenken, weil schon eine lokale Veränderung mehrere Zugfolgen entwerten kann.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "satisfaction",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "relief",
+      "regret",
+      "triumph",
+      "frustration"
+    ],
+    "description": "Die Erweiterung erzeugt vor allem intellektuellen Druck: Man sucht nach einem präzisen Stellungsumbau und fürchtet zugleich den übersehenen Gegenzug. Gelungene Rettungen oder unerwartete Versetzungen fühlen sich clever an; taktische Aussetzer können wegen ihrer klaren Verantwortlichkeit besonders frustrieren."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [
+      "none"
+    ],
+    "description": "Die Assel ist auf konzentrierten Positionskampf ausgelegt und erzeugt systemisch kaum Komik.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "direct_attack"
+    ],
+    "description": "Der Konflikt besteht im räumlichen Einkreisen, Festsetzen und Umlenken von Figuren. Die Assel greift besonders direkt in gegnerische Formationen ein, ohne Steine zu schlagen: Sie kann einen Verteidiger entfernen, einen Angreifer versetzen oder eine Blockade auflösen, sofern die Bewegungsregeln dies erlauben.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Züge bleiben formal knapp, doch die Assel vergrößert den taktischen Prüfaufwand deutlich. Der Spielfluss wechselt daher zwischen schnellen Zwangsantworten und längeren Denkpausen, wenn mehrere normale Bewegungen und Versetzungsoptionen gegeneinander abgewogen werden.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Es gibt nur einen gegnerischen Zug zwischen den eigenen Aktionen, und dieser ist fast immer relevant. Wahrgenommene Wartezeit entsteht hauptsächlich dann, wenn ein Spieler den durch die Assel erweiterten Variantenbaum lange analysiert.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundidee der Assel ist kompakt, doch ihre Wechselwirkungen mit Bewegungsfreiheit, Schwarmzusammenhang, Blockaden und der Einschränkung frisch versetzter Figuren verlangen genaue Regelkenntnis. Strategische Beherrschung erfordert vor allem Mustererkennung und vorausschauende Variantenberechnung.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die Assel muss sinnvoll in den Schwarm eingebracht werden, ohne die Entwicklung anderer Figuren oder die Sicherheit der Königin zu vernachlässigen. Schon ihre bloße Nähe kann künftige Bewegungen beeinflussen.",
+    "midgame": "Mit zunehmenden Kontaktflächen wird die Versetzungsfähigkeit besonders relevant. Angriffsnetze, Befreiungen und Gegenangriffe wechseln schneller, weil lokale Blockaden weniger stabil sind.",
+    "endgame": "Rund um die Königin können einzelne Asselzüge entscheidend werden: Ein Verteidiger wird entfernt, ein Angreifer gerettet oder eine scheinbar geschlossene Drohung aufgebrochen. Das Ende kann dadurch entweder zugespitzt oder durch eine präzise Rettung hinausgezögert werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Erweiterung fügt nur einen festen Figurentyp pro Seite hinzu und besitzt keine variable Ausstattung. Ihre hohe Wiederspielbarkeit entsteht aus den kombinatorischen Wechselwirkungen: Zeitpunkt und Ort des Einsatzes, offensive oder defensive Nutzung sowie die Reaktion auf gegnerische Asselpositionen erzeugen sehr unterschiedliche Stellungen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Erweiterter Variantenbaum",
+      "why_it_may_bother_some_players": "Neben allen normalen Bewegungen müssen zusätzliche Versetzungen eigener und gegnerischer Figuren geprüft werden, was bei gründlichen Spielern die Denkzeiten spürbar erhöhen kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Leicht zu übersehende Asseldrohungen",
+      "why_it_may_bother_some_players": "Ein nicht erkannter Versetzungszug kann eine sorgfältig aufgebaute Verteidigung unmittelbar entwerten, ohne dass Zufall oder verborgene Information als Erklärung dienen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Sonderfälle der Versetzungsfähigkeit",
+      "why_it_may_bother_some_players": "Die Fähigkeit ist zwar kompakt, besitzt aber wichtige Einschränkungen und Wechselwirkungen, die anfangs häufiger nachgeschlagen oder bewusst geprüft werden müssen.",
+      "severity": "minor",
+      "depends_on_preference": false
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direkte Manipulation gegnerischer Figuren",
+      "why_it_may_bother_some_players": "Die Assel kann gegnerische Steine aus nützlichen Positionen entfernen und macht den ohnehin direkten Positionskampf noch invasiver.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "why_it_may_bother_some_players": "Wer von der Tierdarstellung eine erzählerische oder stark thematische Erfahrung erwartet, erhält hauptsächlich eine neue abstrakte Bewegungs- und Kontrollregel.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "deterministische Duelle mit vollständig offenen Informationen mögen",
+      "gerne räumliche Drohungen und mehrzügige Zugfolgen berechnen",
+      "direkte Manipulation einer gemeinsamen Stellung reizvoll finden",
+      "Hive taktisch beweglicher und weniger von dauerhaften Blockaden geprägt erleben möchten",
+      "Freude an starken, aber klar begrenzten Sonderfähigkeiten haben",
+      "während gegnerischer Züge aufmerksam nach neuen Antworten suchen"
+    ],
+    "less_suitable_for_players_who": [
+      "Hive möglichst reduziert und mit einem kleineren Variantenbaum bevorzugen",
+      "lange Denkpausen bei kombinatorischen Stellungen vermeiden möchten",
+      "direkte Eingriffe in die Position eigener Figuren frustrierend finden",
+      "Fehler durch Zufall oder versteckte Informationen relativiert sehen möchten",
+      "vor allem erzählerische oder atmosphärisch thematische Erweiterungen suchen",
+      "Sonderregeln und deren Grenzfälle ungern im Blick behalten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "strategic",
+      "confrontational",
+      "controlled",
+      "abstract",
+      "high_agency",
+      "deterministic",
+      "reactive",
+      "spatial",
+      "unforgiving",
+      "low_downtime"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "deterministic_tactical_conflict",
+      "abstract_positional_control",
+      "high_interaction_strategy",
+      "combinatorial_duel"
+    ],
+    "primary_experience_family": "Abstraktes taktisches Positionsduell",
+    "secondary_experience_families": [
+      "Deterministischer Konflikt",
+      "Räumliche Blockade und Mobilitätskontrolle",
+      "Kombinatorische Variantenberechnung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Die Assel-Erweiterung ergänzt Hive um eine Figur, die sich selbst wie die Königin bewegt oder eine benachbarte eigene beziehungsweise gegnerische Figur versetzt. Dadurch werden Blockaden weniger endgültig, Verteidiger können aus Positionen gezogen und gebundene eigene Steine gerettet werden. Das Erlebnis bleibt vollständig offen, deterministisch und extrem interaktiv, erhält aber einen größeren taktischen Variantenbaum. Langfristige Positionierung ist wichtig, doch gegnerische Asselzüge erzwingen häufige Neubewertungen und flexible Antworten. Zufall und Kommunikation spielen praktisch keine Rolle; Spannung entsteht aus unmittelbaren Königinbedrohungen und der Gefahr, eine Versetzungsmöglichkeit zu übersehen. Die Erweiterung passt besonders zu Spielern, die räumliche Duelle, hohe Eigenverantwortung und präzise Gegenmanöver mögen. Wer das reduzierte Grundspiel bevorzugt oder zu langen Analysen neigt, kann die zusätzliche Komplexität als störend empfinden.",
+    "preference_match_signals": [
+      "mag deterministische Spiele ohne Zufall",
+      "mag direkte Spielerinteraktion",
+      "mag räumliche Taktik",
+      "mag hohe Spielerautonomie",
+      "mag taktische Anpassung",
+      "mag kombinatorische Duelle",
+      "mag präzise Gegenmanöver"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Konfrontation",
+      "möchte einen kleinen Variantenbaum",
+      "mag keine hart bestraften taktischen Fehler",
+      "möchte starkes Thema oder Erzählung",
+      "mag keine längeren Denkpausen",
+      "möchte keine Sonderregeln mit Grenzfällen"
+    ],
+    "comparison_keywords": [
+      "abstract_duel",
+      "pillbug",
+      "piece_displacement",
+      "spatial_control",
+      "blocking",
+      "deterministic",
+      "high_interaction",
+      "tactical",
+      "reactive",
+      "open_information",
+      "high_agency",
+      "positional_pressure"
+    ],
+    "embedding_text": "Hive: The Pillbug beziehungsweise die Assel-Erweiterung ergänzt das abstrakte Hive-Duell um je eine Figur, die sich wie die Königin bewegt oder statt ihrer eigenen Bewegung eine benachbarte Figur versetzt. Ziel können eigene wie gegnerische Steine sein. Dadurch lassen sich gebundene Figuren retten, Verteidiger von der Königin entfernen, Angreifer umlenken und lokale Blockaden neu ordnen. Die Fähigkeit bleibt durch Nachbarschaft, den zusammenhängenden Schwarm und besondere zeitliche Bewegungseinschränkungen begrenzt. Das Spielgefühl wird taktischer, reaktiver und noch stärker von unmittelbarer Positionskontrolle geprägt. Langfristige Entwicklung und mehrzügige Angriffsnetze bleiben relevant, müssen aber ständig gegen gegnerische Versetzungsdrohungen geprüft werden. Alle Informationen sind offen; es gibt keinen Zufall. Unsicherheit entsteht allein aus dem erweiterten Variantenbaum und der Qualität gegnerischer Entscheidungen. Kommunikation ist unwichtig, während genaue Beobachtung jedes fremden Zuges zentral bleibt. Die Assel erhöht Gegenangriffs- und Rettungsmöglichkeiten, kann aber auch Analyseparalyse fördern und übersehene Taktik hart bestrafen. Das Insektenthema dient überwiegend als abstrakte Rahmung und erzeugt kaum Erzählung. Typische Emotionen sind Spannung, Druck, Befriedigung über präzise Manöver, Erleichterung nach einer Rettung und Frustration über einen übersehenen Versetzungszug. Geeignet ist die Erweiterung für Spieler, die deterministische räumliche Duelle, direkte Interaktion, hohe Eigenverantwortung und flexible Gegenmanöver mögen; weniger passend ist sie für Gruppen, die Hive bewusst minimalistisch halten oder zusätzliche Sonderfälle und längere Berechnung vermeiden möchten."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Zunahme von Analyseparalyse hängt stark von Spielstärke und Denkstil ab.",
+      "Die Bewertung von Comeback-Potenzial und Eröffnungsrisiko kann je nach Kombination mit weiteren offiziellen Hive-Erweiterungsfiguren variieren."
+    ]
+  }
+}

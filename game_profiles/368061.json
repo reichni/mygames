@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Zoo Vadis",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Zoo Vadis verhandeln die Spieler als ehrgeizige Zootiere über Mehrheiten und Zustimmungen, um ihre Figuren durch mehrere Gehege bis ins begehrte Star-Gehege zu bewegen. Stimmen, Gefälligkeiten, Punkte und die besonderen Fähigkeiten der Tierarten werden offen gehandelt. Das Ergebnis ist ein zugängliches, aber ausgesprochen politisches Verhandlungsspiel, in dem soziale Glaubwürdigkeit und flexible Bündnisse wichtiger sind als ein ungestörter Langzeitplan.",
+    "core_hook": "Jeder Aufstieg braucht fremde Zustimmung, doch nur wer zugleich genügend Lorbeeren sammelt und rechtzeitig das Star-Gehege erreicht, kann gewinnen.",
+    "player_mindset": "Wessen Stimme brauche ich jetzt, was kann ich dafür anbieten, und wie verhindere ich, dass mein Handel einen gefährlichen Rivalen stärker macht als mich?",
+    "one_paragraph_summary": "Zoo Vadis verdichtet Verhandlung auf ein klares räumliches Rennen: Tiere müssen durch Gehege aufsteigen, wofür sie die Zustimmung anderer Tiere im jeweiligen Bereich benötigen. Dadurch wird fast jeder Fortschritt zum Anlass für Handel, Versprechen, Koalitionen oder Blockaden. Lorbeeren dienen als Siegpunkte und Verhandlungsmasse, während asymmetrische Tierfähigkeiten zusätzliche Dienstleistungen und politische Hebel schaffen. Zufall spielt kaum eine Rolle; die Unsicherheit entsteht aus wechselnden Interessen, glaubwürdigen oder unverbindlichen Zusagen und der Frage, wer wem den entscheidenden Weg öffnet. Die Partie wirkt lebhaft, opportunistisch und oft humorvoll, ist aber stark von einer gesprächsbereiten, fair verhandelnden Gruppe abhängig."
+  },
+  "core_experience": {
+    "what_you_do": "Man bewegt eigene Tierfiguren von Gehege zu Gehege in Richtung Star-Gehege. Für viele Bewegungen müssen andere anwesende Tiere zustimmen, weshalb man Stimmen durch Lorbeeren, Gegenstimmen, künftige Hilfe oder den Einsatz asymmetrischer Fähigkeiten gewinnt. Gleichzeitig sammelt und schützt man Lorbeeren, beobachtet Mehrheiten und versucht, Rivalen weder zu früh noch zu günstig voranzubringen.",
+    "central_appeal": [
+      {
+        "type": "negotiation",
+        "label": "Konkrete Stimmen aushandeln",
+        "explanation": "Fortschritt hängt unmittelbar von der Zustimmung anderer ab. Angebote haben deshalb ein klares Ziel und können Punkte, Dienste, Gegengeschäfte oder politische Zusagen umfassen."
+      },
+      {
+        "type": "political_positioning",
+        "label": "Wechselnde Koalitionen",
+        "explanation": "Wer gerade Partner ist, kann kurz darauf zum wichtigsten Konkurrenten werden. Man muss Beziehungen pflegen, ohne einen Mitspieler dauerhaft zu mächtig zu machen."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Glaubwürdigkeit als Ressource",
+        "explanation": "Der Wert eines Versprechens hängt von der bisherigen Verlässlichkeit und der Wahrnehmung am Tisch ab. Ruf, Tonfall und Verhandlungsgeschick beeinflussen die realen Handlungsmöglichkeiten."
+      },
+      {
+        "type": "asymmetry",
+        "label": "Tierfähigkeiten als handelbare Dienste",
+        "explanation": "Die Tierarten besitzen unterschiedliche politische Werkzeuge, die nicht nur dem Besitzer nutzen, sondern als Leistungen angeboten und in Absprachen eingebaut werden können."
+      },
+      {
+        "type": "timing",
+        "label": "Fortschritt und Wertung ausbalancieren",
+        "explanation": "Das Star-Gehege rechtzeitig zu erreichen ist notwendig, reicht aber ohne genügend Lorbeeren nicht aus. Zu schnelles Vorpreschen kann teuer sein und Gegenkoalitionen auslösen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die räumliche Bewegung liefert Verhandlungen ein sichtbares, leicht verständliches Gerüst: Es ist stets klar, wer wessen Zustimmung benötigt.",
+      "Lorbeeren sind zugleich Siegpunkte und Verhandlungsmasse, sodass jeder bezahlte Preis den eigenen Endstand unmittelbar berührt.",
+      "Nur Tiere im Star-Gehege kommen für den Sieg infrage; reine Punktesammlung ohne politischen Aufstieg genügt daher nicht.",
+      "Asymmetrische Fähigkeiten funktionieren häufig als soziale Dienstleistungen und erweitern den Verhandlungsraum statt nur individuelle Effizienz zu erzeugen.",
+      "Neutrale Pfauen können Zustimmung liefern und verhindern, dass jede Bewegung vollständig von menschlichen Mitspielern abhängt.",
+      "Absprachen sind politisch wertvoll, aber nicht durch ein umfassendes Vertragssystem abgesichert; Vertrauen und Reputation bleiben entscheidend."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 8,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 8,
+    "luck_influence": 1,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 6,
+    "emotional_intensity": 8,
+    "thematic_integration": 7,
+    "narrative_emergence": 8,
+    "player_agency": 9,
+    "replay_variability": 9,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jeder Aufstieg berührt fremde Interessen und benötigt Stimmen. Spieler handeln direkt miteinander, verweigern Zustimmung, bilden kurzfristige Koalitionen und verkaufen ihre Fähigkeiten.",
+    "tension": "Spannung entsteht aus knappen Zustimmungen, steigenden Preisen, drohenden Blockaden und dem Wettlauf darum, das Star-Gehege mit einer konkurrenzfähigen Lorbeerzahl zu erreichen.",
+    "confrontation": "Der Konflikt ist überwiegend politisch und wirtschaftlich statt destruktiv. Stimmen können verweigert und Rivalen gezielt ausgebremst werden, doch Fortschritt verlangt zugleich immer wieder Zusammenarbeit.",
+    "planning_vs_reacting": "Eine grobe Route, ein Lorbeerbudget und der Umgang mit der eigenen Fähigkeit lassen sich planen. Konkrete Züge hängen jedoch stark von aktuellen Positionen, Angeboten und Koalitionen ab, weshalb taktische Anpassung dominiert.",
+    "uncertainty_and_luck": "Das System ist fast vollständig offen und weitgehend zufallsfrei. Unberechenbar sind vor allem die Entscheidungen, Preise, Versprechen und wechselnden Loyalitäten der Mitspieler.",
+    "communication": "Verbaler Austausch ist kein Beiwerk, sondern der zentrale Handlungsraum. Angebote, Gegenangebote, Warnungen, Versprechen und öffentliche Einschätzungen bestimmen, welche Bewegungen möglich oder bezahlbar werden.",
+    "downtime_and_parallel_play": "Züge erfolgen nacheinander, doch Verhandlungen beziehen häufig mehrere Personen ein und fremde Bewegungen verändern die politische Lage. Wer gerade nicht beteiligt ist, sollte Angebote und Machtverschiebungen beobachten; bei langwierigen Verhandlern kann dennoch Wartezeit entstehen.",
+    "humor": "Komik entsteht vor allem durch überzogene Tierpolitik, dreiste Angebote, gebrochene Erwartungen und Schadenfreude. Wie häufig das geschieht, hängt stark von der Gesprächskultur der Gruppe ab.",
+    "emotional_intensity": "Erfolgreiche Deals erzeugen Triumph und Erleichterung, während verweigerte Stimmen, Wortbruch oder eine gegen die Führung gerichtete Koalition spürbare Frustration und Rivalität auslösen können.",
+    "theme": "Die Tiere verhalten sich wie politische Akteure, die um Prestige und Zugang zum besten Gehege feilschen. Fähigkeiten und Aufstiegsstruktur stützen diese satirische Zoo-Politik, auch wenn die Verhandlungslogik abstrakt bleibt.",
+    "player_agency": "Es gibt kaum zufällige Eingriffe; Ergebnisse entstehen überwiegend aus Positionierung, Preisgestaltung, Bündnissen und sozialem Urteilsvermögen. Die eigene Handlungsfreiheit ist allerdings bewusst von fremder Zustimmung abhängig.",
+    "mistakes_and_recovery": "Zu hohe Zahlungen, unglaubwürdige Versprechen oder das vorschnelle Fördern eines Rivalen können lange nachwirken. Politische Neuorientierung und gemeinsame Gegenwehr ermöglichen Erholung, garantieren sie aber nicht."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "negotiation",
+      "voting",
+      "alliances",
+      "shared_incentives",
+      "blocking",
+      "racing",
+      "positional_pressure",
+      "information_exchange"
+    ],
+    "description": "Interaktion ist die eigentliche Spielsubstanz. Für Bewegungen werden Zustimmungen benötigt, deren Besitzer Preise verlangen, Gegengeschäfte vorschlagen oder aus strategischen Gründen ablehnen können. Da mehrere Spieler oft vom selben Handel profitieren oder bedroht werden, entstehen öffentliche Debatten, temporäre Bündnisse und Gegenkoalitionen. Selbst scheinbar bilaterale Geschäfte verändern die Machtverhältnisse für den gesamten Tisch.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "negotiation",
+      "political_positioning",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "tactical_adaptation",
+      "threat_assessment",
+      "opportunism"
+    ],
+    "description": "Man entscheidet, welches Tier wann aufsteigen soll, welche Stimmen dafür nötig sind, wie viele Lorbeeren oder Gefälligkeiten man opfert und ob ein Versprechen glaubwürdig sowie langfristig tragbar ist. Ebenso wichtig ist die Frage, wann man anderen hilft, wann man Zustimmung zurückhält und wie offen man einen führenden Spieler als Bedrohung markiert.",
+    "interesting_dilemmas": "Eine günstige Kooperation kann beide Seiten voranbringen, aber der Partner könnte stärker profitieren. Lorbeeren zu bezahlen erleichtert den Aufstieg, schwächt jedoch die eigene Wertung. Verlässlichkeit verbessert künftige Geschäfte, während ein strategischer Wortbruch kurzfristig entscheidend sein kann. Wer früh führt, gewinnt Position, wird aber leichter Ziel gemeinsamer Blockaden.",
+    "mistake_impact": "high",
+    "mistake_description": "Überzahlungen und schlecht bewertete Bündnisse sind schwer rückgängig zu machen. Besonders schädlich sind Geschäfte, die einem Rivalen zugleich Position und Lorbeeren verschaffen, oder ein Reputationsverlust, nach dem spätere Versprechen kaum noch Wert besitzen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "negotiation",
+      "simultaneous_choices"
+    ],
+    "description": "Positionen und Ressourcen sind weitgehend sichtbar, doch die Bereitschaft anderer, einem Angebot zuzustimmen, bleibt sozial unsicher. Gleichzeitige geheime Entscheidungen bei bestimmten Abstimmungen und unverbindliche Zukunftsversprechen erschweren vollständige Berechnung zusätzlich.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Ehrgeizige Zootiere betreiben politische Lobbyarbeit, um durch die Gehege aufzusteigen und als prestigeträchtige Stars anerkannt zu werden.",
+    "integration_level": "supported",
+    "description": "Das Aufsteigen durch Gehege, die Zustimmung anderer Tiere und die unterschiedlichen Tierfähigkeiten vermitteln eine humorvolle politische Hierarchie. Die Mechanismen erzeugen passende Szenen von Lobbyarbeit, Stimmenhandel und Koalitionsbildung, bleiben im Kern aber ein abstraktes Verhandlungssystem.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "political",
+      "conversational",
+      "competitive",
+      "opportunistic",
+      "tense",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man hört Angebote mit, bewertet neue Mehrheiten, prüft, ob Zusagen eingehalten werden, beteiligt sich an fremden Verhandlungen und bereitet Gegenangebote oder Warnungen vor. Da fast jeder Deal die relative Position verändert, bleiben aufmerksame Spieler auch ohne eigenen Zug eingebunden.",
+    "communication_style": [
+      "negotiation",
+      "persuasion",
+      "table_talk",
+      "alliance_building",
+      "strategic_discussion",
+      "social_reading"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "rivalry",
+      "cleverness",
+      "pressure"
+    ],
+    "secondary": [
+      "triumph",
+      "frustration",
+      "schadenfreude",
+      "laughter",
+      "regret",
+      "relief"
+    ],
+    "description": "Die emotionale Wirkung kommt aus menschlichen Entscheidungen: Ein überraschend günstiger Deal fühlt sich clever an, eine verweigerte Schlüsselstimme persönlich und eine erfolgreiche Gegenkoalition triumphal. Weil Vertrauen und Reputation beteiligt sind, können Enttäuschung und Schadenfreude stärker ausfallen als in einem rein rechnerischen Spiel."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "schadenfreude",
+      "social_misreads",
+      "absurd_situations",
+      "theme"
+    ],
+    "description": "Die Vorstellung politisch taktierender Zootiere liefert einen leichten satirischen Rahmen. Der meiste Humor entsteht jedoch aus dreisten Forderungen, scheinheiligen Begründungen, Fehlkalkulationen und den Reaktionen auf überraschende Abstimmungen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "negotiation_pressure",
+      "alliance_conflict",
+      "voting",
+      "economic_pressure",
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt zeigt sich vor allem durch verweigerte Zustimmung, hohe Preise, konkurrierende Koalitionen und das gezielte Verzögern gefährlicher Tiere. Direkte Zerstörung steht nicht im Mittelpunkt; die Härte entsteht daraus, dass andere den eigenen Fortschritt kontrollieren und politische Entscheidungen offen gegen eine Person gerichtet sein können.",
+    "kingmaking_potential": "high",
+    "bash_the_leader_potential": "high",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Regeln geben kurze, klare Zugoptionen vor, aber die Verhandlung kann einen einzelnen Zug stark ausdehnen. In kommunikativen Gruppen entsteht ein lebhafter Gesprächsfluss; bei zähen Preisdebatten oder wiederholten Neuangeboten wirkt die Partie eher stop-and-go.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Formale Züge sind seriell, doch häufig sprechen mehrere Spieler mit und alle sollten die politischen Folgen verfolgen. Wahrgenommene Wartezeit bleibt meist begrenzt, steigt aber deutlich, wenn einzelne Personen jeden Handel ausreizen oder Gespräche dominieren.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegenden Aktionen und Abstimmungen sind vergleichsweise leicht zu verstehen. Meisterschaft liegt weniger in Regelkenntnis als in Preisgefühl, Timing, Bedrohungsbewertung, glaubwürdigen Zusagen und dem produktiven Einsatz der asymmetrischen Fähigkeiten.",
+    "interruptions": "frequent"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Positionen aufgebaut, Fähigkeiten erprobt und erste Beziehungen etabliert. Frühe Geschäfte setzen Erwartungen darüber, wer zuverlässig, teuer oder besonders kooperationsbereit ist.",
+    "midgame": "Die Gehege verdichten sich, Stimmen werden wertvoller und wiederkehrende Partnerschaften treffen auf wechselnde Interessen. Führende Spieler werden sichtbarer und Gegenkoalitionen wahrscheinlicher.",
+    "endgame": "Der Zugang zum Star-Gehege und die verbleibenden Lorbeeren werden akut. Stimmen können sehr teuer werden, frühere Zusagen werden eingefordert und einzelne Entscheidungen können bestimmen, wer überhaupt noch siegfähig ist.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Die asymmetrischen Tierarten und ihre Kombinationen verändern verfügbare Dienste und politische Hebel. Noch stärker variiert das Spiel durch die Menschen selbst: Preisvorstellungen, Bündnistreue, Risikobereitschaft und Gesprächsstil erzeugen sehr unterschiedliche Machtverläufe, obwohl das Grundsystem stabil bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "negotiation_dependency",
+      "aspect": "Verhandlungen sind der Kern fast jeder wichtigen Aktion",
+      "why_it_may_bother_some_players": "Zurückhaltende Gruppen oder Spieler, die lieber über feste Systeme als über soziale Überzeugungskraft konkurrieren, können sich eingeschränkt oder benachteiligt fühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Die Qualität der Partie hängt stark von Gesprächskultur und Engagement ab",
+      "why_it_may_bother_some_players": "Passive, übervorsichtige oder dauerhaft unnachgiebige Mitspieler können den Handel verarmen lassen, während eine lebhafte Gruppe dasselbe System deutlich dynamischer erlebt.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Redegewandte Persönlichkeiten können die politische Agenda prägen",
+      "why_it_may_bother_some_players": "Wer Diskussionen schnell rahmt oder andere zu Koalitionen bewegt, kann überproportionalen Einfluss gewinnen; leisere Personen müssen aktiv Raum erhalten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Stimmen können den Sieger bestimmen",
+      "why_it_may_bother_some_players": "Spieler ohne realistische eigene Siegchance können durch Zustimmung, Ablehnung oder Preisgestaltung erheblich beeinflussen, welcher Konkurrent gewinnt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Sichtbare Führung lädt zu Gegenkoalitionen ein",
+      "why_it_may_bother_some_players": "Erfolgreiche Spieler werden häufig gemeinsam ausgebremst, sodass eine frühe Führung politisch gefährlich und Leistung nicht immer direkt in weiteren Fortschritt umsetzbar ist.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Einzelne Verhandlungen können sich ausdehnen",
+      "why_it_may_bother_some_players": "Wenn Angebote mehrfach nachgebessert oder Grundsatzdebatten geführt werden, kann der ansonsten kurze Zugrahmen ins Stocken geraten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Ablehnung und Wortbruch können persönlich wirken",
+      "why_it_may_bother_some_players": "Wer spielerische Zurückweisung, harte Preisforderungen oder unverbindliche Versprechen emotional schwer vom persönlichen Umgang trennt, kann die politische Reibung unangenehm finden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Verhandlungen als eigentlichen Kern eines Spiels mögen",
+      "gerne wechselnde Bündnisse bilden und politische Machtverschiebungen beobachten",
+      "Freude daran haben, den Wert von Stimmen, Gefälligkeiten und Versprechen einzuschätzen",
+      "weitgehend zufallsfreie Spiele mit hoher sozialer Unsicherheit mögen",
+      "taktisch auf Angebote und Positionen anderer reagieren möchten",
+      "asymmetrische Fähigkeiten gern kreativ als Dienstleistungen einsetzen",
+      "spielerischen Wortbruch, Gegenkoalitionen und öffentliches Feilschen nicht persönlich nehmen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst schweigend und unabhängig einen eigenen Plan optimieren möchten",
+      "ungern handeln, überzeugen oder um Zustimmung bitten",
+      "politische Blockaden und gemeinsames Vorgehen gegen Führende frustrierend finden",
+      "eine feste Beziehung zwischen spielerischer Leistung und Ergebnis ohne Kingmaking-Einfluss erwarten",
+      "sich in Gruppen mit sehr redegewandten Persönlichkeiten schnell übergangen fühlen",
+      "verbindliche, regeltechnisch abgesicherte Absprachen gegenüber sozialem Vertrauen bevorzugen",
+      "während längerer Preisverhandlungen rasch das Interesse verlieren"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "negotiation_heavy",
+      "political",
+      "social",
+      "table_talk_heavy",
+      "tactical",
+      "reactive",
+      "group_dependent",
+      "high_agency",
+      "story_generating",
+      "race_like",
+      "asymmetric"
+    ],
+    "similar_experience_tags": [
+      "political_negotiation_game",
+      "negotiation_driven_race",
+      "shared_incentive_game",
+      "asymmetric_social_strategy",
+      "voting_driven_positioning"
+    ],
+    "primary_experience_family": "Politisches Verhandlungsspiel",
+    "secondary_experience_families": [
+      "Taktisches Rennspiel",
+      "Asymmetrisches Mehrheitenspiel",
+      "Soziales Handelsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Zoo Vadis ist ein weitgehend zufallsfreies politisches Verhandlungsspiel, in dem Zootiere durch mehrere Gehege bis ins Star-Gehege aufsteigen. Viele Bewegungen benötigen die Zustimmung anderer anwesender Tiere, sodass Stimmen gegen Lorbeeren, Gegengeschäfte, Zukunftsversprechen oder asymmetrische Tierfähigkeiten gehandelt werden. Lorbeeren sind zugleich Siegpunkte und Zahlungsmittel; außerdem kann nur gewinnen, wer das Star-Gehege erreicht. Dadurch muss man Fortschritt, Vermögen und politische Gefährlichkeit ausbalancieren. Die Interaktion ist extrem hoch, der Konflikt überwiegend sozial und wirtschaftlich statt destruktiv. Planung liefert eine grobe Richtung, doch wechselnde Koalitionen und Preise verlangen ständige Anpassung. Das Spiel passt besonders zu Gruppen, die lebhaft feilschen, spielerischen Wortbruch tolerieren und menschliche Unberechenbarkeit interessanter finden als Zufall. Zurückhaltende oder verhandlungsaverse Gruppen verlieren einen großen Teil des Reizes.",
+    "preference_match_signals": [
+      "mag intensive Verhandlungen",
+      "mag hohe direkte Spielerinteraktion",
+      "mag politische Bündnisse und wechselnde Koalitionen",
+      "mag taktische Anpassung",
+      "mag weitgehend zufallsfreie Systeme",
+      "mag asymmetrische Fähigkeiten",
+      "mag emergente Geschichten aus Spielerentscheidungen",
+      "mag lebhaftes Table Talk"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine Verhandlungen",
+      "bevorzugt solitäre Optimierung",
+      "mag keine politischen Blockaden",
+      "mag kein Kingmaking-Potenzial",
+      "möchte geringe Gruppenabhängigkeit",
+      "mag keine unverbindlichen Versprechen",
+      "möchte wenig sozialen Druck",
+      "mag keine ausgedehnten Preisdebatten"
+    ],
+    "comparison_keywords": [
+      "negotiation",
+      "high_interaction",
+      "political",
+      "voting",
+      "alliances",
+      "asymmetry",
+      "tactical",
+      "low_luck",
+      "shared_incentives",
+      "positional_race",
+      "table_talk",
+      "group_dependent",
+      "kingmaking",
+      "resource_bargaining"
+    ],
+    "embedding_text": "Zoo Vadis ist ein politisches Verhandlungsspiel, in dem ehrgeizige Zootiere durch aufeinanderfolgende Gehege bis ins Star-Gehege aufsteigen. Für viele Bewegungen braucht man die Zustimmung anderer Tiere im aktuellen Bereich. Deshalb werden Stimmen offen gegen Lorbeeren, Gegenstimmen, spätere Hilfe, Versprechen oder den Einsatz asymmetrischer Tierfähigkeiten gehandelt. Lorbeeren sind zugleich Siegpunkte und Verhandlungsmasse, während nur Tiere im Star-Gehege überhaupt gewinnen können. Jede Zahlung erzeugt damit ein Dilemma zwischen notwendigem Fortschritt und eigener Wertung. Die Interaktion ist nahezu permanent: Spieler bilden kurzfristige Bündnisse, verweigern Zustimmung, markieren Bedrohungen und organisieren Gegenkoalitionen. Konflikt ist politisch, wirtschaftlich und positional, nicht primär destruktiv. Zufall hat kaum Einfluss; Unsicherheit entsteht aus menschlichen Entscheidungen, wechselnden Preisen, unverbindlichen Zukunftszusagen und einzelnen geheimen Abstimmungen. Grobe Planung ist möglich, doch taktische Anpassung, soziale Einschätzung und Timing dominieren. Fremde Züge bleiben relevant, weil jeder Handel Machtverhältnisse verändert, können sich bei ausgedehnten Debatten aber ziehen. Das Tierparlament-Thema stützt die Mechanismen humorvoll, und aus Wortbruch, dreisten Forderungen sowie überraschenden Allianzen entstehen erinnerungswürdige Geschichten. Reibungspunkte sind extreme Gruppenabhängigkeit, Vorteile redegewandter Persönlichkeiten, Bash-the-Leader- und Kingmaking-Potenzial sowie sozialer Druck. Besonders passend ist das Spiel für kommunikative Gruppen, die Feilschen, politische Manöver, hohe Agency und weitgehend zufallsfreie Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Härte unverbindlicher Absprachen sowie das Ausmaß von Kingmaking und Bash-the-Leader variieren stark mit der jeweiligen Gruppe.",
+      "Downtime und Humor hängen stärker als bei strukturell vergleichbaren Strategiespielen vom Verhandlungsstil der Mitspieler ab."
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Cluedo",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Spieler bewegen ihre Figuren durch ein Herrenhaus und versuchen durch Vorschläge zu ermitteln, welche Person mit welcher Waffe in welchem Raum einen Mord begangen hat. Gezeigte Karten schließen Möglichkeiten aus, doch ebenso wichtig ist, wer eine Behauptung nicht widerlegen konnte. Das Spiel fühlt sich wie ein zugängliches Ausschlussrätsel an, dessen Deduktion regelmäßig durch Würfelbewegung und begrenzte Informationszugänge gebremst wird.",
+    "core_hook": "Jeder Vorschlag ist zugleich eine Informationsabfrage, bei der auch das Schweigen der Mitspieler Hinweise liefert.",
+    "player_mindset": "Welche Karten sind bereits sicher ausgeschlossen, wer konnte welche Kombination widerlegen, und mit welchem Vorschlag gewinne ich möglichst neue Information, ohne den anderen zu viel zu verraten?",
+    "one_paragraph_summary": "Cluedo verbindet ein klassisches Ausschlussverfahren mit Bewegung auf einem Herrenhausplan. Man sammelt keine Beweise im erzählerischen Sinn, sondern testet systematisch Kombinationen aus Verdächtigen, Waffen und Räumen. Die Mitspieler beeinflussen den Erkenntnisgewinn stark: Sie zeigen verdeckt Karten, versetzen Figuren durch Vorschläge und verraten durch ihre Reaktionsmöglichkeiten indirekt Wissen. Der zentrale Reiz liegt im Notieren, Kombinieren und gelegentlichen Lesen fremder Fragen. Zufällige Bewegung und die Notwendigkeit, bestimmte Räume zu erreichen, machen den Verlauf weniger kontrollierbar als bei einem reinen Logikrätsel; eine verfrühte falsche Anklage kann die eigene Siegchance vollständig beenden."
+  },
+  "core_experience": {
+    "what_you_do": "Man würfelt, bewegt sich zwischen Räumen und nennt dort jeweils eine Kombination aus Person, Waffe und Raum. Reihum versuchen die anderen, diese Vermutung mit genau einer passenden Handkarte zu widerlegen; nur der fragende Spieler sieht die gezeigte Karte. Aus gezeigten Karten, aus fehlenden Widerlegungen und aus den Fragen der anderen führt man Notizen, bis man die verdeckte Lösung zu kennen glaubt und eine endgültige Anklage erhebt.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Ausschlusslogik",
+        "explanation": "Der Kern besteht darin, bekannte Karten zu streichen und aus unvollständigen Antworten die einzige mögliche Täter-Waffe-Raum-Kombination herzuleiten."
+      },
+      {
+        "type": "information_management",
+        "label": "Gezielte Informationsabfragen",
+        "explanation": "Gute Vorschläge kombinieren bekannte und unbekannte Elemente so, dass die Antwort möglichst eindeutig ist und den Mitspielern möglichst wenig hilft."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Beobachtung fremder Fragen",
+        "explanation": "Wer genau verfolgt, was andere fragen und wer darauf reagieren kann, gewinnt zusätzliche Hinweise, die über die eigenen gezeigten Karten hinausgehen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Zeitpunkt der Anklage",
+        "explanation": "Man muss abwägen, ob die Beweislage bereits genügt oder ob eine weitere Runde sicherer wäre, während ein Mitspieler möglicherweise kurz vor der Lösung steht."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Lösung besteht aus genau einer verdeckten Karte jeder Kategorie, wodurch ein klar strukturiertes Ausschlussraster entsteht.",
+      "Information wird asymmetrisch verteilt: Eine Widerlegung ist öffentlich sichtbar, die konkrete Karte jedoch nur dem Fragenden bekannt.",
+      "Nicht nur gezeigte Karten, sondern auch die Unfähigkeit mehrerer Spieler zu antworten, kann entscheidende Information liefern.",
+      "Der Raumanteil einer Vermutung ist an den aktuellen Standort gebunden, sodass Bewegung und Deduktion unmittelbar miteinander verzahnt sind.",
+      "Vorschläge versetzen die genannte Figur in den betreffenden Raum und können dadurch fremde Positionen unbeabsichtigt verbessern oder stören.",
+      "Eine falsche endgültige Anklage ist drastisch: Der Spieler kann nicht mehr gewinnen, bleibt aber üblicherweise noch als Kartenhalter am Informationssystem beteiligt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 6,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 5,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jeder Erkenntnisgewinn läuft über die Karten und Reaktionen der Mitspieler. Ihre Vorschläge liefern beobachtbare Hinweise, ihre Widerlegungen begrenzen den eigenen Informationszugang, und das Versetzen genannter Figuren verändert Positionen auf dem Plan.",
+    "tension": "Spannung entsteht vor allem aus dem Wettlauf um die Lösung und aus der Frage, ob die eigene Schlussfolgerung bereits sicher genug für eine Anklage ist. Sie steigt meist, sobald mehrere Kategorien fast vollständig geklärt sind.",
+    "confrontation": "Die Konkurrenz ist deutlich, aber überwiegend indirekt. Man greift keine Bestände an; Reibung entsteht durch Informationsvorsprünge, Positionsveränderungen und den Wettlauf zur richtigen Anklage.",
+    "planning_vs_reacting": "Man kann Räume und Testfragen vorausplanen, muss aber auf Würfelergebnisse, gezeigte Karten und die Vorschläge der anderen reagieren. Die Deduktion ist methodisch, der Zugang zu den gewünschten Abfragen jedoch nicht vollständig planbar.",
+    "uncertainty_and_luck": "Die Kartenverteilung erzeugt verdeckte, grundsätzlich logisch auflösbare Information. Würfelbewegung beeinflusst, wann gewünschte Räume erreichbar sind, und kann den Informationsfortschritt merklich beschleunigen oder verzögern, entscheidet aber nicht allein über die Lösung.",
+    "communication": "Verbale Kommunikation ist funktional und stark formalisiert: Vorschläge werden ausgesprochen und Karten verdeckt gezeigt. Freies Verhandeln oder Überzeugen ist nicht nötig; zusätzliche Tischgespräche sind eher gruppenabhängig.",
+    "downtime_and_parallel_play": "Während fremder Züge sollte man Vorschläge, Antwortreihenfolge und ausbleibende Widerlegungen verfolgen und notieren. Dadurch bleibt man geistig beteiligt, kann aber den eigenen nächsten Zug wegen möglicher neuer Informationen nur begrenzt vollständig vorausplanen.",
+    "humor": "Humor ist kein tragender Systembestandteil. Er kann aus den melodramatischen Figuren, wiederholten absurden Mordkombinationen oder lockeren Kommentaren der Gruppe entstehen.",
+    "emotional_intensity": "Das Spiel erzeugt eher konzentrierte Neugier und Schlussphasendruck als starke Dramatik. Eine bestätigte Deduktion befriedigt, während eine falsche Anklage wegen ihrer Endgültigkeit deutlich frustrieren kann.",
+    "theme": "Räume, Verdächtige und Waffen geben dem Ausschlussraster eine einprägsame Krimiform, und das Betreten eines Raums ermöglicht die passende Befragung. Dennoch simuliert das System keine eigentliche Spurensuche; die Kartenlogik bleibt klar als abstraktes Rätsel erkennbar.",
+    "player_agency": "Die Qualität der Notizen, die Konstruktion der Vorschläge und das Beobachten fremder Antworten bestimmen den Erfolg wesentlich. Die Würfelbewegung und die zufällige Kartenverteilung begrenzen jedoch, welche Informationen wann erreichbar sind.",
+    "mistakes_and_recovery": "Übersehene Antworten oder ungenaue Notizen können sich lange fortpflanzen und sind schwer zu korrigieren. Eine falsche Anklage beendet die eigene Gewinnchance, während ein bloßer Rückstand beim Informationsstand meist nur begrenzt aufzuholen ist."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "deduction",
+      "information_exchange",
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler tauschen keine Informationen freiwillig aus, sind aber ständig voneinander abhängig. Jeder Vorschlag prüft die Hände der anderen in fester Reihenfolge; wer antworten kann, wer passen muss und welche Karte man selbst sieht, formt das eigene Wissensmodell. Fremde Fragen sind daher relevant, auch wenn ihre konkrete Antwort verborgen bleibt. Das Benennen einer Figur kann deren Position verändern, doch diese räumliche Einwirkung ist meist ein Nebeneffekt statt aggressiver Kontrolle.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "prioritization",
+      "probability_assessment",
+      "timing",
+      "risk_management",
+      "tactical_adaptation"
+    ],
+    "description": "Die wichtigsten Entscheidungen betreffen die Wahl des nächsten erreichbaren Raums, die Zusammensetzung einer möglichst aussagekräftigen Vermutung und die Interpretation partieller Antworten. Fortgeschrittenes Spiel nutzt bereits bekannte eigene Karten in Vorschlägen, um die unbekannte Komponente gezielt zu isolieren, und berücksichtigt, in welcher Reihenfolge Mitspieler widerlegen dürfen.",
+    "interesting_dilemmas": "Soll man eine Kombination testen, die den eigenen Wissensstand sauber erweitert, oder eine weniger transparente Frage stellen, damit die Konkurrenz aus dem eigenen Interesse nichts ableitet? Ebenso muss man entscheiden, ob man einen schwer erreichbaren Raum weiter verfolgt, eine Abkürzung nutzt oder mit einer noch nicht völlig sicheren Lösung früh anklagt, bevor jemand anderes zuvorkommt.",
+    "mistake_impact": "high",
+    "mistake_description": "Schlechte Vorschläge kosten vor allem Tempo, doch fehlerhafte Notizen oder falsche logische Schlüsse können das gesamte Deduktionsmodell beschädigen. Die endgültige Anklage ist besonders hart, weil ein einziger Irrtum die Siegchance beseitigt.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "card_draw"
+    ],
+    "description": "Die zentrale Unsicherheit stammt aus der verdeckten Lösung und den ungleich verteilten Handkarten. Sie lässt sich durch systematische Fragen reduzieren, bleibt aber zwischen den Spielern asymmetrisch. Würfel bestimmen zusätzlich die Bewegung und damit, welche Raumfrage wann möglich ist; fremde Vorschläge können Figuren unerwartet versetzen und neue Optionen eröffnen.",
+    "luck_function": [
+      "uncertainty_creation",
+      "tactical_variability",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufklärung eines Mordfalls in einem Herrenhaus durch die Bestimmung von Täter, Tatwaffe und Tatort",
+    "integration_level": "supported",
+    "description": "Die Kategorien der Deduktion sind thematisch klar als Verdächtige, Waffen und Räume lesbar, und Vermutungen werden an konkreten Orten ausgesprochen. Das erzeugt eine verständliche Krimirahmung, doch die eigentliche Tätigkeit ist Tabellenlogik statt narrativer Ermittlung: Es gibt keine Motive, Zeugenaussagen oder kausal verbundenen Spuren.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "suspicious",
+      "competitive",
+      "puzzle_like",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Kombination genannt wird, welche Spieler nicht antworten können und an welcher Stelle eine Karte gezeigt wird. Sorgfältige Spieler aktualisieren dabei fortlaufend ihren Notizblock und versuchen aus wiederkehrenden Fragen die Wissenslücken der Konkurrenz abzuleiten.",
+    "communication_style": [
+      "minimal",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "anticipation",
+      "satisfaction",
+      "tension"
+    ],
+    "secondary": [
+      "uncertainty",
+      "pressure",
+      "regret",
+      "triumph",
+      "frustration"
+    ],
+    "description": "Typisch ist die Befriedigung, wenn mehrere verstreute Hinweise plötzlich eine eindeutige Lösung ergeben. Gegen Ende wächst der Druck, weil ein weiterer Zug Sicherheit schaffen könnte, zugleich aber einem Gegner Zeit gibt. Falsche Notizen, ungünstige Bewegung oder eine gescheiterte Anklage erzeugen eher Frustration als dramatische Schadenfreude."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "theme",
+      "absurd_situations",
+      "table_talk"
+    ],
+    "description": "Die Kombinationen aus exzentrischen Verdächtigen, ungewöhnlichen Waffen und wechselnden Räumen können beiläufig komisch wirken. Das Regelwerk baut jedoch keine Pointen auf; wie viel gelacht wird, hängt vor allem vom Ton der Gruppe ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing",
+      "positional_pressure",
+      "information_warfare"
+    ],
+    "description": "Der Konflikt ist ein Wissens- und Tempowettlauf. Spieler versuchen, selbst effizient Informationen zu gewinnen, ohne durch ihre Fragen zu viel preiszugeben. Das Versetzen fremder Figuren kann deren Route verändern, ist aber selten so kontrollierbar oder schädlich, dass es als starker Angriff wirkt.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie wechselt zwischen kurzen Bewegungszügen und informationsreichen Vorschlägen. Anfangs entsteht das Deduktionsnetz langsam; später können einzelne Antworten mehrere offene Möglichkeiten zugleich schließen. Der Rhythmus leidet, wenn Spieler lange Notizen prüfen oder wegen ungünstiger Würfe mehrere Züge ohne neue Raumabfrage verbringen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Fremde Züge sind formal nacheinander, aber ihre Informationsspuren müssen aufmerksam verfolgt werden. Wer nur auf direkt gezeigte Karten achtet, erlebt mehr Wartezeit; wer jede Antwortfolge protokolliert, bleibt stärker eingebunden. Längeres Grübeln über Notizen kann den Ablauf dennoch merklich bremsen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht verständlich, doch effiziente Vorschläge, saubere Notation und Schlussfolgerungen aus fremden Antwortmustern unterscheiden routiniertes von oberflächlichem Spiel deutlich.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind viele Kombinationen offen. Die ersten Vorschläge liefern meist breite Ausschlüsse, während Bewegung und Raumzugang den Aufbau des Wissens bestimmen.",
+    "midgame": "Die Notizen verdichten sich, bekannte Karten werden gezielt in Vorschläge eingebaut und die Fragen der anderen werden aussagekräftiger. Häufig kristallisieren sich Täter oder Waffe früher heraus als der schwerer zugängliche Raum.",
+    "endgame": "Mehrere Spieler können gleichzeitig nahe an der Lösung sein. Die Entscheidung zwischen einer weiteren Bestätigung und einer sofortigen Anklage erzeugt den stärksten Druck; das tatsächliche Ende kann durch eine richtige Anklage befriedigend oder durch einen überraschenden Fehlversuch abrupt wirken.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Die zufällige Lösung, Kartenverteilung und Bewegung verändern den konkreten Informationsverlauf jeder Partie. Das grundlegende Vorgehen bleibt jedoch stabil: Räume erreichen, Kombinationen testen, Antworten notieren und ausschließen. Unterschiede entstehen stärker durch die Sorgfalt und Transparenz der Mitspieler als durch grundlegend neue Strategien."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Würfelabhängiger Zugang zu Räumen",
+      "why_it_may_bother_some_players": "Wer einen bestimmten Raum prüfen muss, kann durch niedrige Würfe mehrere Züge verlieren, obwohl die logische nächste Frage bereits feststeht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Endgültige Konsequenz einer falschen Anklage",
+      "why_it_may_bother_some_players": "Ein einzelner Irrtum kann die eigene Gewinnchance vollständig beenden, obwohl die Partie für die übrigen Spieler weiterläuft.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Abhängigkeit von sorgfältiger Notation",
+      "why_it_may_bother_some_players": "Wer Antwortfolgen nicht konsequent erfasst oder eine Markierung falsch setzt, kann später kaum rekonstruieren, wo der logische Fehler entstand.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Sequentielle Züge und Prüfung der Notizen",
+      "why_it_may_bother_some_players": "Gründliches Nachdenken über mögliche Kartenverteilungen kann fremde Züge verlängern; die Beobachtungsaufgabe hält nicht jeden Spieler gleichermaßen beschäftigt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Gleichförmiger Ermittlungsablauf",
+      "why_it_may_bother_some_players": "Trotz wechselnder Lösung wiederholt sich die Schleife aus Würfeln, Raum betreten, Kombination nennen und Karte prüfen mit wenig struktureller Veränderung.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Schwer aufholbarer Informationsrückstand",
+      "why_it_may_bother_some_players": "Wer durch Bewegung, ineffiziente Fragen oder Notizfehler zurückfällt, erhält nur wenige systematische Hilfen, um den Wissensvorsprung anderer einzuholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne Informationen systematisch ausschließen und handschriftlich festhalten",
+      "auch aus dem Schweigen und den Fragen anderer Spieler Schlüsse ziehen möchten",
+      "zugängliche Deduktion mit einem klaren Krimithema mögen",
+      "einen indirekten Wettlauf um Wissen spannender finden als direkte Angriffe",
+      "bereit sind, taktische Informationsplanung mit zufälliger Bewegung zu verbinden",
+      "Freude daran haben, den richtigen Zeitpunkt für eine riskante Schlussfolgerung abzuwägen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein vollständig kontrollierbares Logikrätsel ohne Würfelbewegung erwarten",
+      "während fremder Züge keine Antwortfolgen beobachten oder Notizen führen möchten",
+      "eine falsche Schlussfolgerung nicht mit dem Ausscheiden aus dem Siegrennen bezahlen wollen",
+      "starke narrative Ermittlungen mit Motiven, Spurenketten und wechselnden Fällen suchen",
+      "viel strategische Vielfalt oder stark unterschiedliche Partieverläufe erwarten",
+      "wiederholte Abläufe aus Bewegung und standardisierten Abfragen schnell monoton finden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "deduction_focused",
+      "analytical",
+      "competitive",
+      "race_like",
+      "hidden_information",
+      "methodical",
+      "reactive",
+      "puzzle_like",
+      "unforgiving",
+      "observational"
+    ],
+    "similar_experience_tags": [
+      "competitive_deduction",
+      "hidden_information_race",
+      "logic_elimination_game",
+      "observational_deduction",
+      "spatial_information_puzzle"
+    ],
+    "primary_experience_family": "Kompetitives Ausschluss- und Deduktionsspiel",
+    "secondary_experience_families": [
+      "Informationsrennen",
+      "Bewegungsgebundenes Logikrätsel",
+      "Klassisches Krimispiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Cluedo ist ein kompetitives Ausschlussrätsel, bei dem Spieler Räume eines Herrenhauses erreichen und Kombinationen aus Verdächtigem, Waffe und Raum testen. Andere widerlegen diese Vorschläge gegebenenfalls mit einer verdeckt gezeigten Karte; ebenso wichtig ist, wer nicht antworten konnte. Der Reiz liegt in sauberer Notation, gezielten Informationsabfragen und dem Beobachten fremder Fragen. Die Interaktion ist hoch, aber überwiegend indirekt und wenig aggressiv. Planung betrifft Routen und Testkombinationen, während Würfelbewegung, Kartenverteilung und neue Hinweise taktische Anpassung verlangen. Das Krimithema macht die Logik anschaulich, erzeugt jedoch nur begrenzt eine Geschichte. Passend ist das Spiel für Menschen, die zugängliche Deduktion, Informationsrennen und methodisches Ausschließen mögen und zufällige Bewegung akzeptieren.",
+    "preference_match_signals": [
+      "mag kompetitive Deduktion",
+      "mag systematisches Ausschließen",
+      "mag verdeckte Informationen",
+      "beobachtet gerne gegnerische Entscheidungen",
+      "mag indirekte Interaktion",
+      "mag Informationsrennen",
+      "akzeptiert Würfelbewegung"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen zufälligen Bewegungsfortschritt",
+      "möchte keine Notizen führen",
+      "mag keine harten Folgen falscher Schlussfolgerungen",
+      "sucht starke narrative Ermittlungen",
+      "möchte hohe strategische Vielfalt",
+      "möchte möglichst wenig Downtime"
+    ],
+    "comparison_keywords": [
+      "deduction",
+      "logic_elimination",
+      "hidden_information",
+      "information_race",
+      "opponent_observation",
+      "note_taking",
+      "dice_movement",
+      "indirect_interaction",
+      "crime_theme",
+      "harsh_accusation",
+      "methodical",
+      "spatial_access"
+    ],
+    "embedding_text": "Cluedo ist ein kompetitives Deduktions- und Ausschlussspiel mit Krimirahmen. Spieler bewegen sich würfelgesteuert durch ein Herrenhaus und dürfen in erreichten Räumen eine Kombination aus Verdächtigem, Waffe und Raum vorschlagen. Die Mitspieler versuchen in fester Reihenfolge, diese Vermutung mit einer passenden Handkarte zu widerlegen; nur der Fragende sieht, welche Karte gezeigt wurde. Der Kern besteht deshalb aus sorgfältiger Notation, gezielten Testfragen und der Auswertung negativer Information: Wer nicht antworten konnte, verrät ebenfalls etwas. Fremde Vorschläge sind wichtig, weil sie Rückschlüsse auf Kartenbestände und Wissenslücken erlauben. Die Interaktion ist deutlich, aber indirekt und kaum konfrontativ; sie äußert sich als Informationsrennen, Beobachtung und gelegentliche Positionsveränderung genannter Figuren. Langfristige Raumplanung trifft auf taktische Anpassung an Würfel, neue Hinweise und gegnerische Fragen. Zufall beeinflusst vor allem, wann bestimmte Räume geprüft werden können, während logische Sorgfalt den Erkenntnisgewinn bestimmt. Das Thema unterstützt die Struktur verständlich, simuliert aber keine tiefgehende Spurensuche und erzeugt wenig Geschichte. Typische Gefühle sind Neugier, Befriedigung über gelungene Schlüsse und Druck vor der endgültigen Anklage. Reibung entsteht durch zufällige Bewegung, wiederholte Abläufe, mögliche Wartezeit und die harte Konsequenz einer falschen Anklage. Das Spiel passt zu Spielern, die zugängliche Logikrätsel, verdeckte Information und aufmerksame Gegnerbeobachtung mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die angegebene BGG-ID 130592 kann auf eine spezifische Veröffentlichung oder Variante verweisen; ohne verifizierte Editionsangabe basiert das Profil auf dem klassischen Cluedo-/Clue-Grundspiel.",
+      "Einzelne Editionen verändern Bewegungsregeln, Sonderfelder, Kartenarten oder das Verfahren der Anklage und können dadurch Zufall, Tempo und Deduktion leicht verschieben."
+    ]
+  }
+}

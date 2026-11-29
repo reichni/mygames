@@ -1,0 +1,134 @@
+{
+  "id": 180899,
+  "name": "Ponzi Scheme",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2015,
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 60,
+  "maxPlaytime": 90,
+  "complexity": 2.44,
+  "rating": 7.13,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 9,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 4,
+    "parallel_play": 4,
+    "humor": 5,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag hohe wirtschaftliche Interaktion",
+    "mag Cashflow- und Risikomanagement",
+    "mag psychologische Einschätzung",
+    "mag Bluff mit spielmechanischen Konsequenzen",
+    "mag taktische Anpassung",
+    "mag eskalierende Spannung",
+    "mag stark integrierte Wirtschaftsthemen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine verdeckten Geldbestände",
+    "mag keine wirtschaftliche Konfrontation",
+    "möchte Fehler leicht korrigieren können",
+    "bevorzugt vollständig planbare Spielverläufe",
+    "mag kein plötzliches Partieende",
+    "mag keine gruppenabhängige Dynamik"
+  ],
+  "comparison_keywords": [
+    "economic_game",
+    "cashflow",
+    "debt_spiral",
+    "hidden_money",
+    "bluffing",
+    "psychological_reading",
+    "hostile_takeover",
+    "high_interaction",
+    "risk_management",
+    "economic_pressure",
+    "escalating_tension",
+    "bankruptcy",
+    "thematic",
+    "unforgiving"
+  ],
+  "short_profile": {
+    "elevator_description": "Die Spieler bauen betrügerische Firmenimperien auf, indem sie neue Finanzierungsverträge abschließen, deren immer höhere Rückzahlungen später fällig werden. Gleichzeitig kaufen sie einander Branchenanteile über verdeckte Geldangebote ab und versuchen, liquide zu bleiben, bis jemand unter seinen Verpflichtungen zusammenbricht. Das Spiel fühlt sich wie eine angespannte Mischung aus Cashflow-Puzzle, Bluff und kollektivem Tanz am Abgrund an.",
+    "core_hook": "Man finanziert heutige Gewinne mit immer gefährlicheren künftigen Schulden und versucht über verdeckte Übernahmeangebote herauszufinden, wer noch zahlungsfähig ist.",
+    "player_mindset": "Welche Verpflichtungen werden bald fällig, wie beschaffe ich rechtzeitig Bargeld, und verrät das Verhalten meiner Konkurrenten, dass sie noch liquide sind oder bereits kurz vor dem Zusammenbruch stehen?"
+  },
+  "compact_summary": "Ponzi Scheme ist ein interaktives Wirtschaftsspiel, in dem sofortiges Kapital durch Verträge erkauft wird, die immer neue spätere Zahlungen erzeugen. Spieler erwerben Branchenanteile und machen einander verdeckte Übernahmeangebote: Der Empfänger verkauft entweder einen Anteil für den gebotenen Betrag oder zahlt denselben Betrag zurück und übernimmt selbst einen Anteil des Bieters. Dadurch werden Angebote zu Kaufversuch, Bluff und Liquiditätstest zugleich. Die eigene Fälligkeitsstruktur ist planbar, doch verborgenes Bargeld, variable Auslagen und gegnerische Eingriffe verlangen ständige Anpassung. Die Spannung eskaliert bis zum ersten Bankrott, der die Partie beendet. Besonders passend ist das Spiel für Gruppen, die wirtschaftlichen Druck, psychologische Einschätzung, kalkuliertes Risiko und schwarzen Humor mögen; weniger passend für Menschen, die vollständige Berechenbarkeit oder verzeihende Fehlerfolgen bevorzugen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Cashflow-Puzzles mögen, bei denen kurzfristige Lösungen langfristige Probleme erzeugen",
+      "gerne aus Verhalten und verdeckten Informationen auf die Lage anderer schließen",
+      "wirtschaftliche Konfrontation und gezielte Angebote spannender finden als direkte Angriffe",
+      "bereit sind, kalkulierte Risiken einzugehen und Pläne unter Druck anzupassen",
+      "Spiele mit eskalierender Spannung und einem möglichen plötzlichen Ende mögen",
+      "Freude an schwarzem Humor und thematisch folgerichtigen Zusammenbrüchen haben"
+    ],
+    "less_suitable_for_players_who": [
+      "ihren langfristigen Plan ohne direkte Eingriffe anderer verfolgen möchten",
+      "verdeckte Geldbestände und psychologische Einschätzung als unfair empfinden",
+      "schwerwiegende Folgen früher Fehlentscheidungen vermeiden möchten",
+      "ein sanft auslaufendes und vollständig vorhersehbares Spielende bevorzugen",
+      "wirtschaftliche Rechnerei und wiederkehrende Zahlungsverpflichtungen ermüdend finden",
+      "bei persönlichen Übernahmeangeboten oder gezieltem Liquiditätsdruck ungern im Fokus stehen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kumulativer Schaden durch frühe Fehlkalkulationen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Zu viele oder ungünstig getaktete Verpflichtungen können erst später ihre volle Wirkung zeigen und dann kaum noch reparierbar sein."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Bargeldbestände",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer vollständige Berechenbarkeit bevorzugt, kann es frustrierend finden, dass die Belastungsgrenze der Gegner nur aus indirekten Signalen erschlossen werden kann."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Komplexe Bewertung hoher Übernahmeangebote",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Wahl zwischen Verkauf und Gegenkauf verlangt zugleich Portfolio-, Liquiditäts- und Gegneranalyse und kann bei vorsichtigen Spielern den Spielfluss bremsen."
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Partieende beim ersten Bankrott",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der Zusammenbruch kann früher eintreten als erwartet und beendet die Entwicklung aller anderen Imperien unmittelbar."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezielte Angebote kurz vor dem Zusammenbruch",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ein Spieler in prekärer Lage kann durch die Wahl seines Angebotsziels und -betrags beeinflussen, wer Anteile oder Liquidität gewinnt, auch wenn dies durch Eigeninteresse begrenzt bleibt."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von Risikostil und Lesbarkeit der Gruppe",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Sehr zurückhaltende oder extrem unberechenbare Gruppen können die psychologische Feinabstimmung der Angebote abschwächen und den Verlauf stärker schwanken lassen."
+    }
+  ]
+}

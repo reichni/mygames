@@ -1,0 +1,401 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Blood on the Clocktower: The Carousel – Experimental Character Collection",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Blood on the Clocktower um experimentelle Charaktere, die von einem Storyteller zu eigenen Skripten kombiniert werden können. Gespielt wird weiterhin als Gesprächs- und Deduktionsspiel mit geheimen Rollen, öffentlichen Anschuldigungen, Hinrichtungen und nächtlichen Fähigkeiten; die Sammlung verändert vor allem die möglichen Informationsketten, Täuschungsmanöver und Sonderfälle. Ihr Reiz liegt weniger in einem festen Szenario als in einem variablen Baukasten für erfahrene Gruppen.",
+    "core_hook": "Ein modularer Pool ungewöhnlicher Rollen lässt Storyteller Deduktionsskripte bauen, deren Informationslogik, Täuschungspotenzial und soziale Dynamik sich je nach Auswahl deutlich verändern.",
+    "player_mindset": "Welche Aussagen passen zu den möglichen Rollen und Weltzuständen, wer könnte lügen oder vergiftet sein, und wie viel meiner eigenen Information sollte ich wann öffentlich machen?",
+    "one_paragraph_summary": "The Carousel ist kein eigenständiges Spiel und kein einzelnes festes Skript, sondern eine Sammlung experimenteller Charaktere für Blood on the Clocktower. Die konkrete Partie hängt deshalb stark davon ab, welche Rollen der Storyteller kombiniert und wie gut ihre Informationswege, Fehlinformationen und Siegbedingungen zusammenspielen. Im Kern bleibt das Erlebnis hochgradig sozial: Spieler führen private und öffentliche Gespräche, vergleichen Behauptungen, bilden Verdachtsmodelle und stimmen über Hinrichtungen ab, während das böse Team blufft und der Storyteller verdeckte Zustände verwaltet. Gegenüber grundlegenderen Charaktersets steigt typischerweise die Varianz und das Potenzial für ungewöhnliche Interaktionen, zugleich aber auch die Abhängigkeit von Skriptqualität, Regelauslegung und Gruppenerfahrung."
+  },
+  "core_experience": {
+    "what_you_do": "Der Storyteller stellt aus den enthaltenen Charakteren ein Skript zusammen oder integriert sie in andere Skripte. In der Partie tauschen Spieler Informationen aus, führen vertrauliche Gespräche, prüfen Rollenbehauptungen auf Widersprüche, nominieren Verdächtige und stimmen über Hinrichtungen ab. Gute Rollen versuchen, aus teils unsicheren Fähigkeiten ein belastbares Weltbild zu gewinnen; böse Rollen erfinden plausible Informationen, koordinieren Bluffs und lenken Abstimmungen. Der Storyteller löst Nachtfähigkeiten und Sonderfälle auf und steuert regelkonform, welche Informationen bestimmte Fähigkeiten erzeugen.",
+    "central_appeal": [
+      {
+        "type": "deduction",
+        "label": "Deduktion unter unsicheren Voraussetzungen",
+        "explanation": "Informationen müssen nicht nur auf Wahrheit geprüft, sondern im Kontext möglicher Rollen, Fehlinformationen und verdeckter Zustände interpretiert werden."
+      },
+      {
+        "type": "social_dynamics",
+        "label": "Gespräche als eigentlicher Spielraum",
+        "explanation": "Private Absprachen, öffentliche Verteidigungen, Anschuldigungen und Abstimmungen bestimmen, welche Informationen zirkulieren und wem geglaubt wird."
+      },
+      {
+        "type": "bluffing",
+        "label": "Rollenbluffs mit mechanischer Substanz",
+        "explanation": "Ein überzeugender Bluff muss nicht nur sozial glaubwürdig sein, sondern auch zu den möglichen Fähigkeiten, Zeitabläufen und Aussagen anderer passen."
+      },
+      {
+        "type": "emergent_play",
+        "label": "Modulare, skriptabhängige Situationen",
+        "explanation": "Die experimentellen Rollen erzeugen je nach Kombination andere Informationsnetze, Konflikte und überraschende Wechselwirkungen."
+      },
+      {
+        "type": "information_management",
+        "label": "Gezielte Offenlegung von Wissen",
+        "explanation": "Spieler entscheiden fortlaufend, wem sie welche Information anvertrauen und ob eine frühe Offenlegung mehr Klarheit oder nur ein Angriffsziel schafft."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Sammlung liefert keinen festgelegten dramaturgischen Rahmen; ihr Charakter entsteht erst durch die Auswahl und Kombination der Rollen.",
+      "Experimentelle Fähigkeiten erweitern den möglichen Zustandsraum und verlangen häufiger, mehrere ungewöhnliche Erklärungen gleichzeitig offenzuhalten.",
+      "Eliminierte Spieler bleiben durch Gespräche und ihre verbleibende Abstimmung weiterhin sozial und strategisch beteiligt.",
+      "Der Storyteller ist nicht nur Moderator, sondern eine zentrale Instanz für korrekte Auflösung, Informationsvergabe und Partierhythmus.",
+      "Die Qualität des Erlebnisses hängt ungewöhnlich stark davon ab, ob das gewählte Skript verständliche, faire und interessante Deduktionspfade erzeugt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 10,
+    "tension": 9,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 9,
+    "uncertainty": 10,
+    "luck_influence": 4,
+    "communication": 10,
+    "group_dependency": 10,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 6,
+    "emotional_intensity": 9,
+    "thematic_integration": 7,
+    "narrative_emergence": 9,
+    "player_agency": 8,
+    "replay_variability": 10,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede relevante Entscheidung betrifft andere Personen: Informationen werden geteilt oder zurückgehalten, Rollenbehauptungen geprüft, Allianzen gebildet und Verdächtige durch Nominierungen und Abstimmungen unter Druck gesetzt.",
+    "tension": "Spannung entsteht aus der Unsicherheit über Rollen, Wahrheitsgehalt und mögliche Fehlinformation sowie aus öffentlichen Abstimmungen, bei denen eine falsche Hinrichtung die Lage deutlich verschlechtern kann.",
+    "confrontation": "Anschuldigungen, Verteidigungen und Hinrichtungen sind offen konfrontativ, bleiben aber überwiegend verbal und argumentativ. Die Intensität hängt stark davon ab, wie persönlich oder spielerisch die Gruppe Verdacht behandelt.",
+    "planning_vs_reacting": "Bluffs und Informationsstrategien können vorbereitet werden, doch neue Behauptungen, Todesfälle und Fähigkeitsergebnisse erzwingen laufend Neubewertungen. Taktische Anpassung ist wichtiger als ein starrer Langzeitplan.",
+    "uncertainty_and_luck": "Die größte Unsicherheit stammt aus verdeckten Rollen, Lügen, möglichen Fehlinformationen und den Entscheidungen anderer. Zufällige Rollenverteilung und einzelne variable Effekte beeinflussen die Ausgangslage, aber Gesprächsführung und Schlussfolgerungen bleiben zentral.",
+    "communication": "Verbaler Austausch ist das Hauptmedium des Spiels. Private Gespräche, öffentliche Erklärungen, gezielte Fragen, Bluff und soziale Einschätzung sind keine Begleitung, sondern der Kern der Entscheidungsfindung.",
+    "downtime_and_parallel_play": "Während der Gesprächsphasen sind fast alle gleichzeitig aktiv oder beobachten relevante Unterhaltungen. Kurze Wartephasen entstehen vor allem durch nächtliche Auflösung, Regelklärungen oder längere öffentliche Debatten.",
+    "humor": "Komik entsteht häufig aus dreisten Bluffs, Fehlverdächtigungen, überraschenden Rollenenthüllungen und gruppeninternem Theater. Sie ist typisch, aber nicht garantiert und stark vom Ton der Gruppe abhängig.",
+    "emotional_intensity": "Öffentliche Verdächtigungen, riskante Offenlegungen, knappe Abstimmungen und späte Enthüllungen erzeugen starke Anspannung, Triumph, Frustration und gelegentlich Schadenfreude.",
+    "theme": "Das Motiv eines von einem Dämon heimgesuchten Dorfes trägt geheime Identitäten, nächtliche Todesfälle und öffentliche Hinrichtungen überzeugend. Einzelne experimentelle Fähigkeiten können jedoch stärker wie komplexe Regelkonstruktionen als wie intuitive Rollenhandlungen wirken.",
+    "player_agency": "Spieler bestimmen durch Gesprächspartner, Offenlegung, Bluff, Nominierung und Abstimmung wesentlich den Verlauf. Gleichzeitig können Fehlinformation, frühe Todesfälle und skriptspezifische Fähigkeiten die individuelle Kontrolle begrenzen.",
+    "mistakes_and_recovery": "Eine unbedachte Rollenoffenlegung, ein inkonsistenter Bluff oder eine falsche Hinrichtung kann langfristig nachwirken. Dennoch bleiben Tote beteiligt, neue Informationen können alte Modelle widerlegen, und ein überzeugender sozialer Kurswechsel ermöglicht häufig noch eine Erholung."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "bluffing",
+      "deduction",
+      "voting",
+      "information_exchange",
+      "alliances",
+      "cooperation",
+      "betrayal",
+      "shared_incentives",
+      "information_warfare"
+    ],
+    "description": "Interaktion ist das Spiel selbst: Gute Spieler müssen Informationen gemeinsam auswerten, ohne sicher zu wissen, wer zum eigenen Team gehört, während das böse Team durch Lügen, selektive Wahrheiten und koordinierte Rollenbehauptungen die gemeinsame Analyse manipuliert. Nominierungen und Abstimmungen übersetzen soziale Überzeugung direkt in Konsequenzen.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "psychological_reading",
+      "threat_assessment",
+      "cooperation",
+      "timing",
+      "tactical_adaptation",
+      "political_positioning",
+      "prioritization"
+    ],
+    "description": "Entscheidungen betreffen weniger Ressourcenoptimierung als den Umgang mit Menschen und unvollständigen Informationen: Wem vertraut man, welche Weltmodelle bleiben möglich, wann beansprucht man eine Rolle, wen nominiert man und welche Abstimmung ist eine Stimme wert? Die experimentellen Charaktere können zusätzliche Sonderlogiken und ungewöhnliche Siegpfade einführen.",
+    "interesting_dilemmas": "Wahre Informationen früh zu teilen hilft dem guten Team, kann aber die eigene Rolle für das Böse identifizierbar machen. Ein aggressiver Verdacht kann eine Lüge entlarven, zugleich aber einen nützlichen Verbündeten isolieren. Böse Spieler müssen entscheiden, ob sie sichere, unspektakuläre Bluffs wählen oder riskante Behauptungen aufstellen, die das gesamte Deduktionsmodell verschieben.",
+    "mistake_impact": "high",
+    "mistake_description": "Öffentliche Widersprüche und verbrauchte Abstimmungen lassen sich nur begrenzt zurücknehmen; eine falsche Hinrichtung kann entscheidend sein. Fehler sind jedoch nicht immer eindeutig erkennbar, und soziale Neuorientierung oder spätere Informationen können ihre Folgen teilweise auffangen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "rare",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "asymmetric_information",
+      "unknown_objectives",
+      "variable_setup",
+      "random_events"
+    ],
+    "description": "Verdeckte Teamzugehörigkeit, geheime Fähigkeiten, bewusste Lügen und potenziell unzuverlässige Informationen machen eindeutige Gewissheit selten. Da die Sammlung modular ist, hängt die genaue Art der Unsicherheit stark vom Skript ab; experimentelle Rollen können zusätzliche Zustände und Ausnahmen schaffen, die mehrere plausible Erklärungen offenhalten.",
+    "luck_function": [
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "narrative_generation",
+      "tactical_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "very_low"
+  },
+  "theme": {
+    "theme": "Ein von einem Dämon und seinen Helfern unterwandertes Dorf versucht durch Gespräche und Hinrichtungen, das Böse zu identifizieren, während übernatürliche Rollen nachts Informationen gewinnen oder den Zustand der Gemeinschaft verändern.",
+    "integration_level": "supported",
+    "description": "Geheime Identitäten, nächtliche Aktionen, Todesfälle und öffentliche Hinrichtungen stützen das Motiv von Paranoia und verborgener Verderbnis. Die soziale Struktur erzeugt glaubwürdige Verdächtigungen und dramatische Enthüllungen. Bei besonders komplexen experimentellen Rollen kann die mechanische Sonderlogik jedoch stärker hervortreten als die erzählerische Plausibilität.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "very_high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "social",
+      "tense",
+      "suspicious",
+      "conversational",
+      "dramatic",
+      "competitive",
+      "collaborative",
+      "political",
+      "energetic"
+    ],
+    "what_happens_between_turns": "Klassische Einzelzüge treten in den Hintergrund. Während des Tages führen Spieler parallel private Gespräche, vergleichen Aussagen, beobachten Bündnisse und bereiten öffentliche Argumente vor; bei Nominierungen hören sie Verteidigungen und wägen Stimmen ab. In der Nacht warten die meisten kurz, während der Storyteller einzelne Rollen nacheinander aufruft.",
+    "communication_style": [
+      "table_talk",
+      "strategic_discussion",
+      "persuasion",
+      "bluffing",
+      "accusation",
+      "cooperation",
+      "information_sharing",
+      "alliance_building",
+      "social_reading",
+      "simultaneous_discussion"
+    ],
+    "group_dependence": "very_high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "suspicion",
+      "tension",
+      "uncertainty",
+      "cleverness",
+      "pressure",
+      "excitement"
+    ],
+    "secondary": [
+      "surprise",
+      "triumph",
+      "frustration",
+      "betrayal",
+      "laughter",
+      "regret",
+      "camaraderie",
+      "relief"
+    ],
+    "description": "Das Erlebnis wechselt zwischen konzentrierter Spurensuche und sozialem Druck. Gelungene Bluffs oder korrekt zusammengesetzte Informationsketten vermitteln starke Cleverness und Triumph, während falsche Anschuldigungen, unzuverlässige Hinweise und knappe Abstimmungen Frustration oder Reue auslösen können. Enthüllungen am Ende machen viele Partien besonders erinnerungswürdig."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "social_misreads",
+      "unexpected_outcomes",
+      "schadenfreude",
+      "roleplay"
+    ],
+    "description": "Humor entsteht vor allem sozial: aus überzogenen Verteidigungen, selbstbewussten Fehlanalysen, dreisten Rollenbehauptungen und der späteren Auflösung absurder Verdachtsketten. Eine ernst oder stark kompetitiv spielende Gruppe kann denselben Stoff deutlich weniger komisch erleben.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "information_warfare",
+      "bluffing",
+      "voting",
+      "betrayal",
+      "alliance_conflict",
+      "negotiation_pressure"
+    ],
+    "description": "Der Konflikt wird über Information, Glaubwürdigkeit und kollektive Entscheidungen ausgetragen. Spieler beschuldigen einander öffentlich, verteidigen Rollenbehauptungen und versuchen, Mehrheiten für oder gegen Hinrichtungen zu bilden. Persönliche Angriffe sind nicht mechanisch erforderlich, können aber bei ungeeigneter Gesprächskultur aus dem sozialen Druck entstehen.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie alterniert zwischen kurzen, strukturierten Nachtphasen und offenen Tagesphasen mit parallelen Gesprächen, Nominierungen und Abstimmungen. Der Rhythmus kann sehr lebendig sein, hängt aber davon ab, dass der Storyteller Diskussionen fokussiert, Regelfragen sicher beantwortet und die experimentellen Interaktionen zügig auflöst.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Während der Tagesgespräche gibt es kaum echte Untätigkeit, weil Informationen gesammelt, Personen beobachtet und Argumente vorbereitet werden. Nachts warten die meisten Spieler, doch diese Abschnitte sind bei routinierter Leitung kompakt. Komplexe Sonderfälle oder ausufernde Debatten können den Fluss merklich bremsen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundschleife aus Gespräch, Nominierung, Abstimmung und Nacht ist zugänglich; Meisterschaft entsteht aus sozialer Kalibrierung, probabilistischem Denken und Kenntnis der möglichen Rolleninteraktionen. Diese experimentelle Sammlung erhöht besonders die Anforderungen an Skriptbau und Storyteller-Regelsicherheit.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Informationen vorsichtig ausgetauscht, Rollenbehauptungen vorbereitet und soziale Vertrauenslinien aufgebaut. Wegen der modularen Charakterauswahl kann schon die Frage, welche Rollen überhaupt plausibel sind, die Gespräche prägen.",
+    "midgame": "Todesfälle, Abstimmungsverläufe und neue Fähigkeitsergebnisse verdichten oder zerstören bestehende Weltmodelle. Private Bündnisse treffen zunehmend auf öffentliche Anschuldigungen, und das böse Team muss seine Bluffs konsistent halten.",
+    "endgame": "Wenige verbleibende Hinrichtungen und zugespitzte Rollenbehauptungen machen einzelne Stimmen besonders wichtig. Die abschließende Entscheidung kann klimaktisch sein, wobei ungewöhnliche experimentelle Siegbedingungen oder Interaktionen je nach Skript auch überraschende Enden erzeugen können.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "variable",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "very_high",
+    "strategic_variety": "very_high",
+    "group_variability": "very_high",
+    "description": "Unterschiedliche Charakterkombinationen verändern Informationswege, Bluffmöglichkeiten und Siegbedingungen; zusätzlich sorgen Rollenverteilung, Spielerentscheidungen und Gruppenkultur für stark abweichende Partien. Die Variabilität ist zugleich kuratiert: Ein schlecht abgestimmtes Skript kann zwar neuartig, aber deduktiv unklar oder unausgewogen wirken."
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Extrem hohe Abhängigkeit von Gesprächskultur und Beteiligung",
+      "why_it_may_bother_some_players": "Zurückhaltende, aggressive oder ungleich engagierte Gruppen können Informationsfluss und soziale Fairness stark verzerren.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Einfluss rhetorisch starker Persönlichkeiten",
+      "why_it_may_bother_some_players": "Selbstbewusste Sprecher können Debatten und Abstimmungen prägen, auch wenn ihre Schlussfolgerungen mechanisch nicht besser begründet sind.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "high_social_pressure",
+      "aspect": "Öffentliche Anschuldigungen und Verteidigungen",
+      "why_it_may_bother_some_players": "Wer ungern lügt, im Mittelpunkt steht oder unter Verdacht argumentiert, kann die zentrale Dynamik als belastend erleben.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Komplexe Wechselwirkungen experimenteller Charaktere",
+      "why_it_may_bother_some_players": "Ungewöhnliche Fähigkeiten können seltene Sonderfälle und schwer intuitiv erfassbare Zustände erzeugen, die präzise Storyteller-Entscheidungen verlangen.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Abhängigkeit von der Qualität des zusammengestellten Skripts",
+      "why_it_may_bother_some_players": "Da die Sammlung kein einzelnes festes Erlebnis vorgibt, können unpassende Rollenkombinationen Deduktionspfade verwässern oder eine Seite unbeabsichtigt begünstigen.",
+      "severity": "major",
+      "depends_on_preference": false
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Mehrdeutige und potenziell falsche Informationen",
+      "why_it_may_bother_some_players": "Spieler, die Deduktion als eindeutiges Logikrätsel erwarten, können die Mischung aus Lüge, Fehlinformation und sozialer Einschätzung als zu wenig beweisbar empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Nicht eigenständig spielbare Erweiterung",
+      "why_it_may_bother_some_players": "Die Sammlung setzt das Grundsystem, einen vorbereiteten Storyteller und geeignete Skripte voraus; sie bietet für sich allein keine vollständige Partie.",
+      "severity": "major",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "soziale Deduktion mögen, bei der Gespräche wichtiger als formale Einzelzüge sind",
+      "gerne mehrere widersprüchliche Weltmodelle gleichzeitig prüfen",
+      "Freude an Bluff, Rollenbehauptungen und psychologischer Einschätzung haben",
+      "auch nach dem eigenen Tod weiter diskutieren und Einfluss nehmen möchten",
+      "variable Charakterkombinationen und ungewöhnliche Regelinteraktionen erkunden wollen",
+      "einen erfahrenen Storyteller und eine engagierte, respektvolle Gesprächsgruppe haben",
+      "emergente Geschichten aus Fehlverdächtigungen, Enthüllungen und knappen Abstimmungen mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "ein eigenständig spielbares, fertig kuratiertes Szenario erwarten",
+      "ungern lügen, öffentlich argumentieren oder andere Personen beschuldigen",
+      "Deduktion nur dann mögen, wenn Informationen zuverlässig und logisch eindeutig sind",
+      "stark gruppenabhängige Spiele vermeiden",
+      "komplexe Sonderfälle und Regelauslegungen störend finden",
+      "eine ruhige, weitgehend solitäre Optimierungsaufgabe bevorzugen",
+      "sich von dominanten Stimmen oder sozialem Druck schnell aus dem Spiel gedrängt fühlen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "social",
+      "bluff_heavy",
+      "deduction_focused",
+      "table_talk_heavy",
+      "group_dependent",
+      "highly_variable",
+      "story_generating",
+      "reactive",
+      "dramatic",
+      "high_agency"
+    ],
+    "similar_experience_tags": [
+      "social_deduction",
+      "information_driven_bluffing",
+      "team_based_hidden_roles",
+      "storyteller_moderated_deduction",
+      "modular_role_interaction"
+    ],
+    "primary_experience_family": "Soziale Deduktion mit geheimen Rollen",
+    "secondary_experience_families": [
+      "Teamorientiertes Bluffspiel",
+      "Storyteller-moderiertes Informationsspiel",
+      "Modularer Charakterbaukasten"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "The Carousel ist eine nicht eigenständig spielbare Sammlung experimenteller Charaktere für Blood on the Clocktower. Ein Storyteller kombiniert Rollen zu Skripten; in der Partie tauschen Spieler privat und öffentlich Informationen aus, beanspruchen Rollen, prüfen Widersprüche, nominieren Verdächtige und stimmen über Hinrichtungen ab. Das gute Team versucht, aus teils unzuverlässigen Hinweisen ein konsistentes Weltbild zu bilden, während das böse Team blufft und den Informationsfluss manipuliert. Das Erlebnis ist extrem interaktiv, kommunikativ, unsicher und gruppenabhängig, mit wenig klassischer Downtime und hoher emotionaler Spannung. Langfristige Pläne sind möglich, doch neue Aussagen und Todesfälle verlangen ständige Anpassung. Die Sammlung passt besonders zu erfahrenen Gruppen, die komplexe Rollenwechselwirkungen, soziale Deduktion und emergente Geschichten mögen; Skriptqualität und Storyteller-Regelsicherheit sind entscheidend.",
+    "preference_match_signals": [
+      "mag soziale Deduktion",
+      "mag intensive Kommunikation",
+      "mag Bluff und psychologische Einschätzung",
+      "mag hohe Spielerinteraktion",
+      "mag taktische Neubewertung",
+      "mag emergente Geschichten",
+      "mag stark variable Rolleninteraktionen",
+      "mag moderierte Gruppenspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen sozialen Druck",
+      "mag keine unzuverlässigen Informationen",
+      "mag keine gruppenabhängigen Spiele",
+      "mag keine komplexen Sonderfälle",
+      "möchte ein eigenständig spielbares Produkt",
+      "bevorzugt eindeutige Logikrätsel",
+      "mag keine öffentlichen Anschuldigungen"
+    ],
+    "comparison_keywords": [
+      "social_deduction",
+      "hidden_roles",
+      "bluffing",
+      "high_interaction",
+      "table_talk",
+      "storyteller",
+      "experimental_characters",
+      "modular_scripts",
+      "information_warfare",
+      "voting",
+      "group_dependent",
+      "emergent_narrative",
+      "reactive",
+      "team_conflict"
+    ],
+    "embedding_text": "Blood on the Clocktower: The Carousel – Experimental Character Collection ist eine modulare Erweiterung und kein eigenständiges Spiel. Sie stellt experimentelle Charaktere bereit, die ein Storyteller zu eigenen Skripten kombiniert oder in andere Skripte integriert. Das eigentliche Erlebnis bleibt soziale Deduktion mit geheimen Teams: Spieler führen parallele private Gespräche, teilen oder verbergen Fähigkeitsergebnisse, beanspruchen Rollen, prüfen Aussagen auf Widersprüche, nominieren Verdächtige und stimmen über Hinrichtungen ab. Das gute Team konstruiert aus unvollständigen und möglicherweise falschen Informationen plausible Weltmodelle; das böse Team koordiniert Bluffs, streut selektive Wahrheiten und manipuliert Vertrauen. Die Interaktion, Kommunikation und Unsicherheit sind extrem hoch. Planung betrifft vor allem Rollenbluffs, Offenlegungszeitpunkte und den sparsamen Einsatz von Stimmen, wird aber ständig durch neue Aussagen, Todesfälle und Fähigkeitsergebnisse überholt. Zufall prägt Rollenverteilung und einzelne Ausgangslagen, während soziale Entscheidungen und Deduktion den Verlauf stärker bestimmen. Das Dorf- und Dämonenthema unterstützt Paranoia, nächtliche Ereignisse und öffentliche Hinrichtungen, obwohl komplexe experimentelle Fähigkeiten gelegentlich mechanisch-abstrakt wirken. Typische Emotionen sind Verdacht, Druck, Cleverness, Überraschung, Triumph und Frustration; Humor entsteht aus dreisten Bluffs und spektakulären Fehlanalysen. Tote bleiben beteiligt, wodurch klassische Downtime gering bleibt. Zentrale Reibungspunkte sind sozialer Druck, dominante Stimmen, komplexe Sonderfälle und die starke Abhängigkeit von Storyteller-Kompetenz sowie Skriptqualität. Geeignet ist die Sammlung für erfahrene, kommunikative Gruppen, die variable Rolleninteraktionen und emergente Geschichten suchen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die Sammlung ist modular; konkrete Interaktion, Zufallseinfluss, Dramaturgie und Balance variieren erheblich mit dem verwendeten Skript.",
+      "Die genaue Zusammensetzung und endgültige Regelfassung der unter diesem BGG-Eintrag gebündelten experimentellen Charaktere kann sich gegenüber früheren Einzelveröffentlichungen oder Testfassungen unterscheiden.",
+      "Ohne ein festes offizielles Skript lassen sich charakterbezogene Sondermechanismen nicht sinnvoll als einheitliches Spielerlebnis bewerten."
+    ]
+  }
+}

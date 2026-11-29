@@ -1,0 +1,373 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Ponzi Scheme",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Die Spieler bauen betrügerische Firmenimperien auf, indem sie neue Finanzierungsverträge abschließen, deren immer höhere Rückzahlungen später fällig werden. Gleichzeitig kaufen sie einander Branchenanteile über verdeckte Geldangebote ab und versuchen, liquide zu bleiben, bis jemand unter seinen Verpflichtungen zusammenbricht. Das Spiel fühlt sich wie eine angespannte Mischung aus Cashflow-Puzzle, Bluff und kollektivem Tanz am Abgrund an.",
+    "core_hook": "Man finanziert heutige Gewinne mit immer gefährlicheren künftigen Schulden und versucht über verdeckte Übernahmeangebote herauszufinden, wer noch zahlungsfähig ist.",
+    "player_mindset": "Welche Verpflichtungen werden bald fällig, wie beschaffe ich rechtzeitig Bargeld, und verrät das Verhalten meiner Konkurrenten, dass sie noch liquide sind oder bereits kurz vor dem Zusammenbruch stehen?",
+    "one_paragraph_summary": "Ponzi Scheme ist ein interaktives Wirtschaftsspiel über künstliches Wachstum und unvermeidlich eskalierende Zahlungsverpflichtungen. Neue Verträge liefern sofort Bargeld, erzeugen aber wiederkehrende Schulden, sodass jede kurzfristige Rettung die spätere Krise verschärft. Branchenanteile bringen Punkte und werden durch private Übernahmeangebote zwischen Spielern verschoben: Der Empfänger muss entweder das angebotene Geld nehmen und einen Anteil abgeben oder denselben Betrag zurückzahlen und einen Anteil des Bieters übernehmen. Daraus entstehen Bluff, psychologische Einschätzung und gezielter Liquiditätsdruck. Die Partie endet, sobald jemand nicht zahlen kann; deshalb gewinnt nicht zwingend das größte Imperium, sondern der wertvollste noch zahlungsfähige Betrug."
+  },
+  "core_experience": {
+    "what_you_do": "Man nimmt Finanzierungsverträge an, erhält dafür sofort Bargeld und legt die damit verbundenen wiederkehrenden Zahlungen auf eine rotierende Zeitleiste. Mit dem Geld erwirbt man Branchenanteile und macht anderen Spielern verdeckte Übernahmeangebote. Dabei muss man den eigenen Cashflow so steuern, dass fällige Verpflichtungen bezahlt werden können, während man die Zahlungsfähigkeit der Konkurrenz aus deren Angeboten, Käufen und sichtbaren Verpflichtungen abschätzt.",
+    "central_appeal": [
+      {
+        "type": "risk_management",
+        "label": "Eskalierende Schulden beherrschen",
+        "explanation": "Jede neue Geldquelle löst ein akutes Problem, vergrößert aber die späteren Verpflichtungen. Der Reiz liegt darin, den Zusammenbruch länger und profitabler hinauszuzögern als die Konkurrenz."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Liquidität aus Verhalten lesen",
+        "explanation": "Bargeldbestände bleiben verborgen. Angebote, Ablehnungen und auffällige Zurückhaltung werden deshalb zu Signalen, aus denen man finanzielle Stärke oder Verzweiflung ableitet."
+      },
+      {
+        "type": "interaction",
+        "label": "Zweiseitige Übernahmeangebote",
+        "explanation": "Ein privates Geldangebot zwingt den Empfänger zu einer unangenehmen Wahl: Anteil verkaufen oder denselben Betrag aufbringen und stattdessen einen Anteil des Bieters übernehmen."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Moment für Wachstum und Druck finden",
+        "explanation": "Verträge, Käufe und aggressive Angebote müssen zur eigenen Fälligkeitsstruktur und zur vermuteten Liquiditätslage der Gegner passen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die rotierende Schuldenscheibe macht zukünftige Zahlungen sichtbar, ohne den genauen Zusammenbruchszeitpunkt vollständig berechenbar zu machen.",
+      "Verdeckte Bargeldbestände verwandeln ein ökonomisches Optimierungsproblem in ein Spiel psychologischer Einschätzung.",
+      "Übernahmeangebote sind keine einfachen Käufe: Der Empfänger kann die Transaktion umkehren, wenn er den gebotenen Betrag selbst bezahlt.",
+      "Alle wissen, dass das Gesamtsystem nicht dauerhaft tragfähig ist; entscheidend ist, wer beim ersten Bankrott noch das wertvollste Portfolio besitzt.",
+      "Das Thema des Schneeballsystems wird nicht nur erzählt, sondern durch die immer schneller drückenden Rückzahlungen mechanisch erzeugt."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 9,
+    "confrontation": 6,
+    "planning": 7,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 4,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 4,
+    "parallel_play": 4,
+    "humor": 5,
+    "emotional_intensity": 8,
+    "thematic_integration": 9,
+    "narrative_emergence": 7,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die eigene Lage wird nicht nur durch Verträge bestimmt. Übernahmeangebote verschieben Anteile und Bargeld direkt zwischen Spielern, während die drohende Insolvenz eines Gegners das Ende für alle auslösen kann.",
+    "tension": "Die Spannung steigt mit jeder Rotation der Schuldenscheibe. Sichtbar näher rückende Zahlungen, verborgenes Bargeld und die Möglichkeit eines plötzlichen Bankrotts erzeugen dauerhaften Druck.",
+    "confrontation": "Konflikt entsteht vor allem durch aggressive Übernahmeangebote und gezielten Liquiditätsdruck. Es gibt keine Zerstörung im klassischen Sinn, doch ein passend bemessenes Angebot kann einen Gegner zu einer schmerzhaften Zahlung oder zum Verlust eines wichtigen Anteils zwingen.",
+    "planning_vs_reacting": "Die eigene Fälligkeitsstruktur verlangt mehrere Runden Vorausplanung. Neue Verträge, verfügbare Branchenanteile, gegnerische Angebote und unerwartete Zahlungen erzwingen zugleich häufig kurzfristige Anpassungen.",
+    "uncertainty_and_luck": "Die genaue Liquidität der Mitspieler ist verborgen, und variable Vertrags- sowie Marktauslagen verändern die Optionen. Zufall strukturiert die Lage, entscheidet sie aber selten allein; Einschätzung, Timing und Risikobereitschaft bleiben wichtiger.",
+    "communication": "Formale Verhandlungen sind nicht der Kern, doch Angebote, Reaktionen, Kommentare und bewusstes Pokerface tragen viel zur Atmosphäre bei. Auch eine schweigsame Runde funktioniert, verliert aber einen Teil der sozialen Spannung.",
+    "downtime_and_parallel_play": "Während andere handeln, kann man eigene Fälligkeiten prüfen und deren Finanzverhalten beobachten. Übernahmeentscheidungen können Nachdenken erfordern, sodass einzelne Züge stocken, die fremden Aktionen bleiben jedoch meist relevant.",
+    "humor": "Komik entsteht aus der absurden Normalität, mit der alle immer neue Schulden aufnehmen, sowie aus übertrieben selbstbewussten Angeboten kurz vor dem eigenen Kollaps. Sie ist eher schwarzhumorig und gruppenabhängig.",
+    "emotional_intensity": "Hohe Gebote, knappe Zahlungen und der jederzeit mögliche Zusammenbruch erzeugen Nervosität, Erleichterung und Schadenfreude. Ein Bankrott kann die Partie plötzlich und für die betroffene Person hart beenden.",
+    "theme": "Sofortiges Kapital gegen eskalierende spätere Verpflichtungen bildet die Logik eines Schneeballsystems direkt ab. Auch das Verbergen der Liquidität und die Fassade erfolgreichen Wachstums passen eng zum Thema.",
+    "player_agency": "Spieler bestimmen selbst, wie aggressiv sie sich verschulden, welche Branchen sie verfolgen und wie sie Angebote bemessen. Verdeckte Informationen und wechselnde Auslagen begrenzen perfekte Kontrolle, ohne Entscheidungen zu entwerten.",
+    "mistakes_and_recovery": "Zu viele frühe Verpflichtungen oder ein schlecht kalkuliertes Angebot können eine kaum reparierbare Liquiditätskrise auslösen. Neue Finanzierung kann Zeit kaufen, verschärft aber meist das spätere Problem; eine echte Erholung ist daher schwierig, während ein gegnerischer Kollaps dennoch überraschend früh retten kann."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "negotiation",
+      "bluffing",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure",
+      "economic_pressure"
+    ],
+    "description": "Die zentrale Interaktion liegt in privaten Übernahmeangeboten. Der Bieter wählt einen Geldbetrag; der Empfänger muss entweder das Geld annehmen und einen passenden Branchenanteil abgeben oder den Betrag zurückzahlen und einen Anteil des Bieters übernehmen. Dadurch ist jedes Angebot zugleich Kaufversuch, Liquiditätstest und möglicher Bluff. Zusätzlich konkurrieren alle um verfügbare Verträge und Branchenpositionen, und der erste Bankrott beendet die gemeinsame Wachstumsphase.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "risk_management",
+      "psychological_reading",
+      "timing",
+      "resource_management",
+      "opportunism",
+      "tempo_management",
+      "information_management",
+      "threat_assessment"
+    ],
+    "description": "Entscheidungen verbinden Cashflow-Planung mit unvollständiger Information. Man muss abschätzen, welche neuen Verpflichtungen noch tragbar sind, wie viel Bargeld als Reserve verborgen bleiben sollte, welche Branchenanteile den zusätzlichen Druck rechtfertigen und welcher Angebotsbetrag den Gegner stärker belastet als einen selbst.",
+    "interesting_dilemmas": "Mehr Bargeld bedeutet kurzfristige Sicherheit und Kaufkraft, doch jeder neue Vertrag macht spätere Zahlungen gefährlicher. Ein hohes Übernahmeangebot kann einen wertvollen Anteil erzwingen, bindet aber eigenes Geld oder erlaubt dem Gegner, die Transaktion gegen einen selbst zu wenden. Wer zu vorsichtig bleibt, überlebt womöglich länger, besitzt beim Spielende aber zu wenig Wert.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler in der Fälligkeitsplanung wirken kumulativ. Eine unnötige Verpflichtung oder ein zu teures Angebot kann mehrere Runden später den Bankrott auslösen, und zusätzliche Schulden verschieben das Problem oft nur.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die eigenen Zahlungsverpflichtungen sind weitgehend sichtbar, die Bargeldreserven und Belastungsgrenzen der Gegner jedoch nicht. Variable verfügbare Verträge und Branchenanteile verändern die Chancen, während gegnerische Angebote jederzeit zusätzliche Liquiditätsentscheidungen erzwingen können.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Betrügerische Finanzimperien wachsen durch neue Einlagen, mit denen ältere Verpflichtungen bedient werden, bis das erste System kollabiert.",
+    "integration_level": "integrated",
+    "description": "Die Mechanismen bilden die zentrale Logik eines Ponzi-Systems unmittelbar ab: Neue Finanzierung erzeugt den Anschein von Wachstum, dient aber zunehmend dazu, alte Zahlungen zu bedienen. Verdecktes Bargeld erlaubt die Fassade von Stärke, während Übernahmeangebote Konkurrenten auf ihre tatsächliche Liquidität prüfen. Der unvermeidliche Kollaps ist kein aufgesetztes Ereignis, sondern folgt aus der Schuldenstruktur.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "high"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "analytical",
+      "competitive",
+      "opportunistic",
+      "social",
+      "dramatic",
+      "political"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Verträge andere aufnehmen, welche Zahlungen näher rücken und wie bereitwillig sie Geld ausgeben. Besonders aufschlussreich sind Reaktionen auf Übernahmeangebote, weil Annahme, Gegenkauf und Zögern Hinweise auf verborgene Reserven geben. Gleichzeitig kann man die eigene Fälligkeitsfolge und mögliche Rettungswege vorberechnen.",
+    "communication_style": [
+      "table_talk",
+      "persuasion",
+      "bluffing",
+      "social_reading"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "high"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "anxiety",
+      "anticipation",
+      "uncertainty"
+    ],
+    "secondary": [
+      "cleverness",
+      "relief",
+      "schadenfreude",
+      "regret",
+      "greed",
+      "surprise"
+    ],
+    "description": "Die Partie lebt vom Gefühl, dass alle sichtbar wachsen und zugleich heimlich dem Ruin entgegengehen. Ein erfolgreich bemessenes Angebot vermittelt Cleverness; eine gerade noch bezahlte Verpflichtung bringt Erleichterung. Fehlkalkulationen erzeugen echtes Bedauern, und der plötzliche Zusammenbruch eines scheinbar starken Konkurrenten sorgt häufig für Überraschung und schwarze Komik."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "system_generated",
+      "absurd_situations",
+      "player_interaction",
+      "table_talk",
+      "bluffing",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Der Humor ist trocken und zynisch: Alle präsentieren Wachstum, obwohl sie wissen, dass ihre Unternehmen nur durch neue Schulden überleben. Besonders komisch können selbstbewusste Bluffs, dreiste Angebote und ein unmittelbar darauf folgender Bankrott wirken.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "resource_denial",
+      "stealing",
+      "positional_pressure",
+      "racing",
+      "negotiation_pressure",
+      "economic_pressure",
+      "bluffing"
+    ],
+    "description": "Konflikt wird überwiegend wirtschaftlich ausgetragen. Spieler versuchen, Branchenanteile zu übernehmen, Konkurrenten zu ungünstigen Zahlungen zu zwingen und deren vermutete Liquidität auszunutzen. Die Angriffe sind gezielt und persönlich spürbar, aber nicht als beliebige Schadenskarten gestaltet.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie beginnt mit überschaubaren Verpflichtungen und wird zunehmend dichter, weil mehr Zahlungen auf der Zeitleiste liegen und die Bargeldreserven schwerer einzuschätzen sind. Die Grundstruktur ist klar, doch Übernahmeangebote können den Rhythmus durch intensive Abwägungen unterbrechen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Die meisten fremden Aktionen liefern relevante Informationen, sodass Beobachtung sinnvoll bleibt. Längere Pausen entstehen vor allem, wenn jemand mehrere Fälligkeiten kalkuliert oder ein hohes Übernahmeangebot sorgfältig bewertet; bei grübellastigen Gruppen kann dies merklich werden.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die zentralen Abläufe sind leichter zu verstehen als ihre Konsequenzen. Meisterschaft entsteht durch Cashflow-Timing, das Lesen verborgener Reserven und die Wahl von Angebotsbeträgen, nicht durch das Erinnern vieler Sonderregeln.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn wird Kapital aufgebaut, erste Branchen werden besetzt und die Grundlage der späteren Zahlungsverpflichtungen gelegt. Die Lage wirkt noch kontrollierbar, doch frühe Verträge bestimmen bereits den künftigen Druck.",
+    "midgame": "Die Schuldenscheibe füllt sich, Übernahmeangebote werden bedeutender und sichtbare Verpflichtungen beginnen, die vermutete Liquidität der Spieler zu verraten. Wachstum und Überleben geraten zunehmend in Konflikt.",
+    "endgame": "Gegen Ende können mehrere Spieler gleichzeitig nur noch knapp zahlungsfähig sein. Jede neue Verpflichtung, jedes hohe Angebot und jede Rotation kann den ersten Bankrott auslösen, wodurch das Ende oft plötzlich, aber thematisch folgerichtig eintritt.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "very_high",
+    "description": "Die größte Abwechslung entsteht weniger aus umfangreichem Content als aus den Spielern. Unterschiedliche Risikobereitschaft, Angebotsstile, Bluffs und Zusammenbruchszeitpunkte verändern den Verlauf stark. Variable Vertrags- und Branchenangebote unterstützen dies, während das grundlegende Dilemma aus Wachstum und Liquidität konstant bleibt."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Kumulativer Schaden durch frühe Fehlkalkulationen",
+      "why_it_may_bother_some_players": "Zu viele oder ungünstig getaktete Verpflichtungen können erst später ihre volle Wirkung zeigen und dann kaum noch reparierbar sein.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Bargeldbestände",
+      "why_it_may_bother_some_players": "Wer vollständige Berechenbarkeit bevorzugt, kann es frustrierend finden, dass die Belastungsgrenze der Gegner nur aus indirekten Signalen erschlossen werden kann.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Komplexe Bewertung hoher Übernahmeangebote",
+      "why_it_may_bother_some_players": "Die Wahl zwischen Verkauf und Gegenkauf verlangt zugleich Portfolio-, Liquiditäts- und Gegneranalyse und kann bei vorsichtigen Spielern den Spielfluss bremsen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Partieende beim ersten Bankrott",
+      "why_it_may_bother_some_players": "Der Zusammenbruch kann früher eintreten als erwartet und beendet die Entwicklung aller anderen Imperien unmittelbar.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezielte Angebote kurz vor dem Zusammenbruch",
+      "why_it_may_bother_some_players": "Ein Spieler in prekärer Lage kann durch die Wahl seines Angebotsziels und -betrags beeinflussen, wer Anteile oder Liquidität gewinnt, auch wenn dies durch Eigeninteresse begrenzt bleibt.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von Risikostil und Lesbarkeit der Gruppe",
+      "why_it_may_bother_some_players": "Sehr zurückhaltende oder extrem unberechenbare Gruppen können die psychologische Feinabstimmung der Angebote abschwächen und den Verlauf stärker schwanken lassen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "Cashflow-Puzzles mögen, bei denen kurzfristige Lösungen langfristige Probleme erzeugen",
+      "gerne aus Verhalten und verdeckten Informationen auf die Lage anderer schließen",
+      "wirtschaftliche Konfrontation und gezielte Angebote spannender finden als direkte Angriffe",
+      "bereit sind, kalkulierte Risiken einzugehen und Pläne unter Druck anzupassen",
+      "Spiele mit eskalierender Spannung und einem möglichen plötzlichen Ende mögen",
+      "Freude an schwarzem Humor und thematisch folgerichtigen Zusammenbrüchen haben"
+    ],
+    "less_suitable_for_players_who": [
+      "ihren langfristigen Plan ohne direkte Eingriffe anderer verfolgen möchten",
+      "verdeckte Geldbestände und psychologische Einschätzung als unfair empfinden",
+      "schwerwiegende Folgen früher Fehlentscheidungen vermeiden möchten",
+      "ein sanft auslaufendes und vollständig vorhersehbares Spielende bevorzugen",
+      "wirtschaftliche Rechnerei und wiederkehrende Zahlungsverpflichtungen ermüdend finden",
+      "bei persönlichen Übernahmeangeboten oder gezieltem Liquiditätsdruck ungern im Fokus stehen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "strategic",
+      "tactical",
+      "reactive",
+      "opportunistic",
+      "high_agency",
+      "thematic",
+      "story_generating",
+      "unforgiving",
+      "group_dependent",
+      "economic_pressure",
+      "bluff_heavy"
+    ],
+    "similar_experience_tags": [
+      "interactive_economic_game",
+      "cashflow_risk_management",
+      "psychological_bidding",
+      "hidden_liquidity_game",
+      "escalating_debt_game"
+    ],
+    "primary_experience_family": "Interaktives Wirtschaftsspiel mit Cashflow- und Insolvenzmanagement",
+    "secondary_experience_families": [
+      "Psychologisches Bluff- und Einschätzungsspiel",
+      "Taktisches Risikomanagement",
+      "Wirtschaftliche Konfrontation"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ponzi Scheme ist ein interaktives Wirtschaftsspiel, in dem sofortiges Kapital durch Verträge erkauft wird, die immer neue spätere Zahlungen erzeugen. Spieler erwerben Branchenanteile und machen einander verdeckte Übernahmeangebote: Der Empfänger verkauft entweder einen Anteil für den gebotenen Betrag oder zahlt denselben Betrag zurück und übernimmt selbst einen Anteil des Bieters. Dadurch werden Angebote zu Kaufversuch, Bluff und Liquiditätstest zugleich. Die eigene Fälligkeitsstruktur ist planbar, doch verborgenes Bargeld, variable Auslagen und gegnerische Eingriffe verlangen ständige Anpassung. Die Spannung eskaliert bis zum ersten Bankrott, der die Partie beendet. Besonders passend ist das Spiel für Gruppen, die wirtschaftlichen Druck, psychologische Einschätzung, kalkuliertes Risiko und schwarzen Humor mögen; weniger passend für Menschen, die vollständige Berechenbarkeit oder verzeihende Fehlerfolgen bevorzugen.",
+    "preference_match_signals": [
+      "mag hohe wirtschaftliche Interaktion",
+      "mag Cashflow- und Risikomanagement",
+      "mag psychologische Einschätzung",
+      "mag Bluff mit spielmechanischen Konsequenzen",
+      "mag taktische Anpassung",
+      "mag eskalierende Spannung",
+      "mag stark integrierte Wirtschaftsthemen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine verdeckten Geldbestände",
+      "mag keine wirtschaftliche Konfrontation",
+      "möchte Fehler leicht korrigieren können",
+      "bevorzugt vollständig planbare Spielverläufe",
+      "mag kein plötzliches Partieende",
+      "mag keine gruppenabhängige Dynamik"
+    ],
+    "comparison_keywords": [
+      "economic_game",
+      "cashflow",
+      "debt_spiral",
+      "hidden_money",
+      "bluffing",
+      "psychological_reading",
+      "hostile_takeover",
+      "high_interaction",
+      "risk_management",
+      "economic_pressure",
+      "escalating_tension",
+      "bankruptcy",
+      "thematic",
+      "unforgiving"
+    ],
+    "embedding_text": "Ponzi Scheme ist ein hoch interaktives Wirtschaftsspiel über künstliches Wachstum, verborgene Liquidität und den unvermeidlichen Kollaps eines schuldenfinanzierten Systems. Spieler nehmen Verträge an, erhalten sofort Bargeld und laden dafür wiederkehrende Zahlungsverpflichtungen auf eine rotierende Zeitleiste. Das Geld dient zum Erwerb wertvoller Branchenanteile und für private Übernahmeangebote an Konkurrenten. Ein Empfänger muss entweder den angebotenen Betrag nehmen und einen Anteil abgeben oder denselben Betrag zurückzahlen und einen Anteil des Bieters übernehmen. Dadurch ist jedes Angebot zugleich Kaufversuch, Bluff, Liquiditätstest und möglicher Angriff auf den Cashflow. Die eigenen Fälligkeiten erlauben langfristige Planung, doch verdeckte Bargeldbestände, wechselnde Auslagen und gegnerische Angebote erzwingen taktische Anpassung. Zufall schafft variable Rahmenbedingungen, während Timing, Risikomanagement und psychologische Einschätzung den größeren Einfluss haben. Die Atmosphäre ist analytisch, angespannt und schwarzhumorig: Alle stellen Erfolg dar, obwohl jede neue Finanzierung die spätere Krise verschärft. Fremde Züge bleiben relevant, weil Ausgaben, Vertragswahl und Reaktionen Hinweise auf die Zahlungsfähigkeit geben. Fehler können sich über mehrere Runden aufschaukeln und sind schwer zu reparieren; neue Schulden kaufen meist nur Zeit. Das Ende beim ersten Bankrott ist dramatisch, kann aber überraschend abrupt wirken. Geeignet ist das Spiel für Menschen, die wirtschaftliche Konfrontation, versteckte Informationen, kalkuliertes Risiko und eskalierende Spannung mögen. Weniger passend ist es für Spieler, die solitäre Optimierung, vollständige Berechenbarkeit oder verzeihende Fehlerfolgen bevorzugen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Bedeutung von Tischgesprächen und schwarzem Humor hängt stark von der jeweiligen Gruppe ab.",
+      "Kingmaking- und Bash-the-Leader-Tendenzen variieren mit Erfahrung, Risikostil und der Fähigkeit der Gruppe, verborgene Liquidität einzuschätzen."
+    ]
+  }
+}

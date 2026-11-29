@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Formosa Tea",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In Formosa Tea betreibt man eine taiwanische Teeplantage: Arbeiter werden auf Felder und in eine Fabrik geschickt, um Teeblätter anzubauen, zu ernten, zu verarbeiten und schliesslich zu verkaufen. Der Kern liegt in einer verzahnten Produktionskette, deren Ertrag von Timing, Verarbeitung und der wechselnden Nachfrage abhängt. Das Spiel fühlt sich überwiegend ruhig, planungsorientiert und optimierend an, verlangt wegen knapper Aktionsmöglichkeiten und veränderlicher Bedingungen aber regelmässige Anpassungen.",
+    "core_hook": "Die Qualität und der Wert des Tees entstehen nicht durch eine einzelne Aktion, sondern durch das sorgfältige Abstimmen von Anbau, Ernte, Verarbeitung und Nachfrage innerhalb einer thematisch nachvollziehbaren Produktionskette.",
+    "player_mindset": "Welche Teesorte kann ich mit meinen begrenzten Arbeitern rechtzeitig und in passender Qualität herstellen, bevor Konkurrenz, Wetter oder Nachfrage meinen Plan weniger attraktiv machen?",
+    "one_paragraph_summary": "Formosa Tea ist ein wirtschaftlich geprägtes Worker-Placement- und Produktionsspiel, in dem die einzelnen Schritte der Teeherstellung eng ineinandergreifen. Man plant mehrere Aktionen voraus, muss dabei aber auf gemeinsam genutzte Felder, wechselnde Bedingungen und die Verkaufschancen verschiedener Teesorten reagieren. Die Interaktion bleibt meist indirekt: Andere nehmen attraktive Möglichkeiten, beeinflussen das Timing und konkurrieren um Nachfrage, greifen den eigenen Betrieb jedoch nicht direkt an. Der Reiz entsteht aus effizienter Logistik, dem richtigen Verarbeitungszeitpunkt und der Befriedigung, aus einer zunächst trägen Produktionskette hochwertigen Tee hervorzubringen."
+  },
+  "core_experience": {
+    "what_you_do": "Man setzt Arbeiter ein, entwickelt die eigene Plantage, erntet Teeblätter und führt sie durch mehrere Verarbeitungsschritte. Dabei koordiniert man verfügbare Arbeitskräfte, Produktionskapazitäten, Teesorten, Qualitätsentwicklung und Verkaufsgelegenheiten. Da nicht jeder Schritt jederzeit gleich sinnvoll ist, muss man vorausplanen und zugleich auf veränderte Wetter- und Marktbedingungen reagieren.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Mehrstufige Produktionsplanung",
+        "explanation": "Erfolgreicher Tee verlangt eine Folge aufeinander abgestimmter Aktionen. Wer Ernte, Verarbeitung und Verkauf nicht früh genug zusammendenkt, verliert Zeit oder produziert am Markt vorbei."
+      },
+      {
+        "type": "optimization",
+        "label": "Effiziente Nutzung knapper Arbeit",
+        "explanation": "Arbeiter und Aktionsgelegenheiten sind begrenzt, sodass jeder Einsatz mehrere spätere Schritte vorbereiten sollte. Der Reiz liegt darin, Leerlauf zu vermeiden und aus einer kleinen Zahl von Aktionen möglichst viel Wert zu gewinnen."
+      },
+      {
+        "type": "resource_management",
+        "label": "Steuerung einer Teeproduktion",
+        "explanation": "Blätter, Verarbeitungskapazitäten und fertige Tees müssen im richtigen Verhältnis aufgebaut werden. Engpässe an einer Stelle können die gesamte Produktionskette verzögern."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an Wetter und Nachfrage",
+        "explanation": "Veränderliche Bedingungen machen nicht jede geplante Teesorte gleich attraktiv. Gute Partien verlangen, einen langfristigen Aufbau beizubehalten, ohne unflexibel an einem überholten Produktionsplan festzuhalten."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Teeherstellung wird als zusammenhängender Prozess behandelt, nicht als abstrakter Tausch von Rohstoffen gegen Punkte.",
+      "Unterschiedliche Teesorten verlangen verschiedene Produktionswege und fördern dadurch spezialisierte, aber nicht völlig starre Strategien.",
+      "Zeitpunkt und Reihenfolge der Verarbeitung sind ebenso wichtig wie die Menge der geernteten Blätter.",
+      "Die Konkurrenz wirkt vor allem über knappe Einsatzmöglichkeiten und Verkaufschancen, nicht über direkte Angriffe.",
+      "Das Thema vermittelt wirtschaftliche Abläufe und historische Teeproduktion, ohne das Spiel in eine erzählerische Simulation zu verwandeln."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 8,
+    "tactical_adaptation": 6,
+    "uncertainty": 5,
+    "luck_influence": 3,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 4,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 8,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 6,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Betriebe bleiben weitgehend getrennt, doch Arbeiterplatzierung, gemeinsam relevante Angebote und Nachfrage erzeugen Konkurrenz. Fremde Entscheidungen können das eigene Timing verschlechtern, ohne bereits produzierte Güter direkt zu zerstören.",
+    "tension": "Druck entsteht aus der Frage, ob eine geplante Produktionsfolge rechtzeitig abgeschlossen wird und ob der fertige Tee noch zu den attraktiven Verkaufsbedingungen passt. Knappheit und Rundenbegrenzung verstärken diesen Zeitdruck.",
+    "confrontation": "Konflikt ist überwiegend indirekt. Man kann anderen günstige Aktions- oder Marktgelegenheiten nehmen, greift ihre Plantagen aber nicht unmittelbar an.",
+    "planning_vs_reacting": "Mehrere Produktionsschritte müssen vorausgedacht werden, weshalb langfristige Planung klar dominiert. Wetter, Nachfrage und gegnerische Platzierungen verlangen dennoch taktische Umwege oder einen Wechsel der Prioritäten.",
+    "uncertainty_and_luck": "Variable Bedingungen und die Entscheidungen der Konkurrenz verhindern vollständige Berechenbarkeit. Zufall verändert vor allem die relative Attraktivität von Plänen; er ersetzt selten die Notwendigkeit effizienter Entscheidungen.",
+    "communication": "Verbale Absprachen sind mechanisch kaum erforderlich. Gespräche drehen sich eher um Beobachtungen, Thema oder beiläufige Kommentare als um Verhandlung und Überzeugung.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man die eigene Produktionsfolge vorberechnen, muss aber relevante Platzierungen beobachten. Bei gründlichen Optimierern können einzelne Züge länger dauern, weil mehrere Folgewirkungen zu prüfen sind.",
+    "humor": "Das System zielt nicht auf Komik. Humor entsteht höchstens beiläufig durch Tischgespräche oder misslungene Produktionspläne.",
+    "emotional_intensity": "Die Emotionen bleiben meist kontrolliert und analytisch. Befriedigung über eine sauber abgeschlossene Produktionskette und Ärger über verpasste Zeitfenster sind typischer als dramatische Wendungen.",
+    "theme": "Anbau, Ernte, Verarbeitung und Verkauf bilden eine nachvollziehbare Teeproduktion ab. Die mechanischen Unterschiede der Teesorten und Verarbeitungsschritte tragen das Thema deutlich, auch wenn das Erlebnis wirtschaftlich-abstrakt bleibt.",
+    "player_agency": "Der Erfolg hängt stark von Priorisierung, Aufbau und Timing ab. Variable Bedingungen setzen Rahmen und Anreize, lassen aber meist mehrere sinnvolle Reaktionen zu.",
+    "mistakes_and_recovery": "Fehler in der Reihenfolge oder ein fehlender Produktionsschritt können mehrere spätere Aktionen entwerten. Eine Umstellung ist möglich, kostet jedoch Effizienz; grosse Rückstände lassen sich nur begrenzt aufholen."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "shared_board_pressure"
+    ],
+    "description": "Die wichtigste Interaktion entsteht durch Konkurrenz um Aktionsgelegenheiten und günstiges Timing. Man beobachtet, welche Produktionsschritte andere vorbereiten und welche Nachfrage sie wahrscheinlich bedienen wollen, um Blockaden oder überfüllte Absatzwege zu vermeiden. Da der eigene Produktionsbereich geschützt bleibt, ist die Wirkung spürbar, aber selten aggressiv.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "optimization",
+      "resource_management",
+      "action_efficiency",
+      "timing",
+      "prioritization",
+      "tactical_adaptation",
+      "logistics"
+    ],
+    "description": "Die Entscheidungen drehen sich um die Reihenfolge einer mehrstufigen Produktion: Welche Blätter werden wann geerntet, welche Teesorte wird angestrebt, welche Verarbeitung muss vorbereitet werden und wann lohnt sich der Verkauf? Einzelne Aktionen sind leicht verständlich, ihre zeitlichen und wirtschaftlichen Folgewirkungen jedoch eng miteinander verknüpft.",
+    "interesting_dilemmas": "Man wägt Spezialisierung gegen Flexibilität, frühe Sicherung wichtiger Aktionen gegen unmittelbare Erträge sowie hohe Qualität gegen rechtzeitigen Absatz ab. Häufig ist eine suboptimale Aktion jetzt besser als ein theoretisch perfekter Schritt, der später blockiert oder durch veränderte Nachfrage entwertet wird.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein falsch getakteter Arbeiter oder eine unvollständig vorbereitete Verarbeitung kann nicht nur eine Aktion, sondern eine ganze Produktionsfolge verzögern. Fehler sind selten sofort vernichtend, verursachen aber Opportunitätskosten, die sich über mehrere Runden fortsetzen.",
+    "long_term_vs_tactical": "mostly_long_term",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "random_events",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die eigene Produktionslogik ist grundsätzlich planbar, doch Wetter- und Nachfragebedingungen sowie konkurrierende Arbeiterplatzierungen verändern den Wert einzelner Wege. Die Unsicherheit fordert Anpassung, ohne das Spiel in ein stark glücksabhängiges Erlebnis zu verwandeln.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Betrieb einer taiwanischen Teeplantage während der Entwicklung der Formosa-Teeindustrie, mit Anbau, Ernte, Verarbeitung und Verkauf verschiedener Teesorten.",
+    "integration_level": "integrated",
+    "description": "Die zentralen Mechanismen folgen dem Weg des Tees vom Feld durch die Verarbeitung bis zum Absatz. Unterschiedliche Produktionsanforderungen und Qualitätsüberlegungen machen die Teesorten spielerisch relevant. Das Thema erklärt daher viele Entscheidungen unmittelbar, auch wenn Punkteoptimierung und Aktionsökonomie deutlich sichtbar bleiben.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "methodical",
+      "competitive",
+      "contemplative"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Aktionsmöglichkeiten besetzt werden, prüft die Produktionspläne der Konkurrenz und rechnet die nächsten eigenen Schritte durch. Da gegnerische Züge den verfügbaren Weg verändern können, ist Vorausplanung sinnvoll, aber nicht immer endgültig.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "anticipation",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "frustration",
+      "regret",
+      "confidence",
+      "cleverness"
+    ],
+    "description": "Das Spiel erzeugt vor allem ruhige Befriedigung, wenn mehrere vorbereitete Schritte ineinandergreifen und hochwertiger Tee zum passenden Zeitpunkt verkauft wird. Druck und Frustration entstehen durch blockierte Aktionen, knappe Zeit und Produktionsketten, denen genau ein notwendiger Schritt fehlt."
+  },
+  "humor": {
+    "importance": "none",
+    "sources": [
+      "none"
+    ],
+    "description": "Humor ist weder mechanischer Schwerpunkt noch ein regelmässiges Ergebnis des Themas. Gelegentliche komische Momente hängen fast vollständig von den Mitspielern ab.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "blocking",
+      "resource_denial",
+      "racing",
+      "economic_pressure"
+    ],
+    "description": "Konflikt zeigt sich als Konkurrenz um knappe Aktionen und attraktive Absatzmöglichkeiten. Man kann gegnerische Pläne verzögern oder ihnen zuvorkommen, aber keine fertigen Produkte zerstören und kaum gezielt langfristigen Schaden anrichten.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie entwickelt sich von vorbereitenden Aufbauaktionen zu zunehmend verzahnten Produktions- und Verkaufszügen. Sobald die Abläufe verstanden sind, entsteht ein methodischer Rhythmus; komplexe Ketten und die Prüfung mehrerer Alternativen können ihn jedoch bremsen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Die meisten fremden Züge bleiben relevant, weil besetzte Aktionsmöglichkeiten und Marktentscheidungen den eigenen Plan beeinflussen. Dennoch kann Wartezeit entstehen, wenn jemand eine lange Produktionsfolge durchrechnet; parallele Planung hilft nur, solange sich die Lage nicht entscheidend verändert.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundaktionen sind thematisch nachvollziehbar, doch gutes Spiel verlangt ein Verständnis dafür, wie Arbeiter, Zeitfenster, Verarbeitung und Absatz über mehrere Züge zusammenwirken. Die Herausforderung liegt stärker in der Beherrschung der Zusammenhänge als in einzelnen komplizierten Regeln.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Produktionsgrundlagen gelegt, Arbeiter positioniert und erste Spezialisierungen vorbereitet. Die Erträge sind noch begrenzt, und frühe Entscheidungen bestimmen, welche Produktionswege später effizient erreichbar sind.",
+    "midgame": "Die Produktionsketten greifen ineinander, Konkurrenz um passende Aktionen wird deutlicher und erste grössere Verkäufe zeigen, welche Strategien funktionieren. Anpassungen an Wetter und Nachfrage werden wichtiger.",
+    "endgame": "Zum Schluss dominiert die Frage, welche begonnenen Produktionsketten noch abgeschlossen und welche Tees rechtzeitig verkauft werden können. Effizienz weicht teilweise einem Rennen um letzte wertvolle Aktionen und Absatzgelegenheiten.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Teesorten, variable Bedingungen und konkurrierende Prioritäten erlauben mehrere Produktionsschwerpunkte. Die grundlegende Schleife aus Anbau, Verarbeitung und Verkauf bleibt konstant, doch Timing, Spezialisierung und Marktanpassung erzeugen genügend strategische Abweichung für wiederholte Partien."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Verzweigte Produktionsfolgen",
+      "why_it_may_bother_some_players": "Da eine Platzierung mehrere spätere Schritte beeinflusst, können gründliche Spieler lange über Reihenfolge, Timing und Alternativen nachdenken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler wirken über mehrere Produktionsschritte fort",
+      "why_it_may_bother_some_players": "Eine schlecht vorbereitete Ernte oder Verarbeitung kostet oft nicht nur den aktuellen Zug, sondern verzögert auch spätere Verkäufe und lässt sich nur mit Effizienzverlust korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Überwiegend indirekte Konkurrenz",
+      "why_it_may_bother_some_players": "Wer intensive Verhandlungen, Angriffe oder starke Eingriffe in gegnerische Betriebe erwartet, kann die Interaktion trotz Blockaden als zu zurückhaltend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Produktionsaufbau vor grösseren Erträgen",
+      "why_it_may_bother_some_players": "Die ersten Schritte dienen vor allem der Vorbereitung, sodass die befriedigenden Produktionsketten und Verkäufe erst nach einer Anlaufphase sichtbar werden.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effizienzvorsprünge sind schwer einzuholen",
+      "why_it_may_bother_some_players": "Wer früh mehrere Aktionen verliert oder eine unpassende Produktionsrichtung verfolgt, erhält nur begrenzte systemische Hilfe beim Aufholen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrstufige Produktionsketten planen und optimieren",
+      "thematisch nachvollziehbare Wirtschaftssysteme mögen",
+      "Freude daran haben, knappe Arbeiter und Aktionen möglichst effizient einzusetzen",
+      "langfristige Planung mit gelegentlicher taktischer Anpassung verbinden möchten",
+      "indirekte Konkurrenz und Blockieren spannender finden als direkte Angriffe",
+      "Befriedigung aus sauberem Timing und dem Abschluss vorbereiteter Abläufe ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Konfrontation oder intensive Verhandlungen erwarten",
+      "Produktionslogistik und Effizienzrechnung als trocken empfinden",
+      "Fehler ohne längerfristige Folgen korrigieren können möchten",
+      "ungern mehrere Züge vorausplanen",
+      "bei fremden Optimierungszügen möglichst gar nicht warten möchten",
+      "ein stark erzählerisches oder emotional dramatisches Thema suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "methodical",
+      "optimization_heavy",
+      "thematic",
+      "controlled",
+      "high_agency",
+      "reactive",
+      "quiet",
+      "engine_builder",
+      "analytical"
+    ],
+    "similar_experience_tags": [
+      "thematic_production_euro",
+      "worker_placement_optimization",
+      "multi_step_resource_conversion",
+      "indirect_competition_euro",
+      "economic_engine_builder"
+    ],
+    "primary_experience_family": "Thematisches Produktions- und Optimierungsspiel",
+    "secondary_experience_families": [
+      "Worker Placement",
+      "Engine Building",
+      "Wirtschaftsspiel",
+      "Ressourcenmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Formosa Tea ist ein planungsbetontes Produktionsspiel über den Betrieb einer taiwanischen Teeplantage. Arbeiter werden eingesetzt, um Blätter anzubauen und zu ernten, verschiedene Teesorten über mehrere Schritte zu verarbeiten und sie passend zur Nachfrage zu verkaufen. Der Kernreiz liegt in der effizienten Abstimmung dieser Kette: Ein fehlender oder falsch getakteter Schritt kann spätere Erträge verzögern. Interaktion entsteht hauptsächlich durch Konkurrenz um Aktionsmöglichkeiten und Absatzchancen; direkte Angriffe und Verhandlungen spielen kaum eine Rolle. Wetter, Markt und gegnerische Platzierungen verlangen Anpassung, während die eigenen Entscheidungen den Erfolg stärker bestimmen als Zufall. Das Spiel wirkt ruhig, analytisch und thematisch schlüssig. Es passt besonders zu Spielern, die langfristige Produktionsplanung, Ressourcenlogistik und indirekte Konkurrenz mögen, weniger zu Gruppen, die dramatischen Konflikt oder schnelle, folgenlose Entscheidungen suchen.",
+    "preference_match_signals": [
+      "mag mehrstufige Produktionsketten",
+      "mag strategische Planung",
+      "mag Optimierung und Ressourcenmanagement",
+      "mag thematisch integrierte Wirtschaftsspiele",
+      "mag indirekte Konkurrenz",
+      "mag hohe Entscheidungskontrolle",
+      "mag taktische Anpassung innerhalb langfristiger Pläne"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine längerfristigen Folgen von Fehlern",
+      "sucht direkte Konfrontation",
+      "mag keine Effizienzrechnung",
+      "möchte sehr geringe Denkpausen",
+      "sucht intensive Verhandlungen",
+      "sucht stark emergente Geschichten"
+    ],
+    "comparison_keywords": [
+      "tea_production",
+      "worker_placement",
+      "production_chain",
+      "resource_conversion",
+      "engine_building",
+      "optimization",
+      "indirect_interaction",
+      "market_timing",
+      "strategic_planning",
+      "thematic_euro",
+      "high_agency",
+      "low_confrontation"
+    ],
+    "embedding_text": "Formosa Tea vermittelt den Betrieb einer taiwanischen Teeplantage als planungsintensives Produktions- und Wirtschaftssystem. Spieler setzen Arbeiter ein, bauen ihre Produktionsmöglichkeiten aus, ernten Teeblätter und führen sie durch aufeinander aufbauende Verarbeitungsschritte, bevor verschiedene Teesorten verkauft werden. Die zentralen Entscheidungen betreffen Reihenfolge, Timing, Spezialisierung und Aktionsökonomie: Welche Sorte ist unter den aktuellen Bedingungen attraktiv, welcher Verarbeitungsschritt muss früh vorbereitet werden und wann sollte man eine knappe Gelegenheit sichern, statt den unmittelbar effizientesten Zug zu wählen? Die Interaktion ist mittelstark und überwiegend indirekt. Konkurrenz um Einsatzfelder, Ressourcen und Absatzchancen kann Pläne verzögern, doch direkte Angriffe, Verhandlungen und Take-that fehlen weitgehend. Langfristige Planung dominiert, wird aber durch Wetter, Nachfrage und gegnerische Platzierungen taktisch gestört. Zufall schafft Variabilität und Anpassungsdruck, während das Kontrollgefühl hoch bleibt. Die Atmosphäre ist ruhig, analytisch, methodisch und kompetitiv; Kommunikation ist kaum notwendig. Thema und Mechanik sind eng verbunden, weil Anbau, Ernte, Verarbeitung, Qualität und Verkauf als nachvollziehbare Produktionskette funktionieren. Typische Emotionen sind Befriedigung über sauber verzahnte Abläufe, Erwartungsdruck vor wichtigen Verkäufen und Frustration über blockierte oder unvollständige Ketten. Mögliche Reibungspunkte sind Denkpausen, ein langsamer Aufbau, spürbare Folgen früher Fehler und begrenzte Aufholmöglichkeiten. Das Spiel passt zu Vorlieben für thematische Eurogames, Produktionslogistik, Optimierung und kontrollierte indirekte Konkurrenz."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Stärke einzelner Markt- und Blockierungseffekte kann je nach Besetzung und Regelauslegung unterschiedlich wahrgenommen werden.",
+      "Downtime und Analyseparalyse hängen deutlich von der Vertrautheit der Gruppe mit den Produktionsketten ab.",
+      "Die Bewertung der thematischen Integration kann variieren, da manche Spieler die Produktionsschritte als anschauliche Simulation und andere sie primär als Eurogame-Optimierung erleben."
+    ]
+  }
+}

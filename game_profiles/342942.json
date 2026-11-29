@@ -1,0 +1,379 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Arche Nova",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man entwickelt einen modernen Zoo, baut Gehege, gewinnt Tiere und Sponsoren für sich und unterstützt Artenschutzprojekte. Der zentrale Reiz liegt in einem Aktionskartensystem, bei dem die Stärke einer Aktion davon abhängt, wie lange sie nicht genutzt wurde, sowie in der Suche nach wirkungsvollen Kartenkombinationen. Das Spielgefühl ist überwiegend konzentriert, optimierungsorientiert und langfristig planend, wird durch eine wechselnde Kartenauslage und knappe gemeinsame Angebote aber regelmäßig zu taktischer Anpassung gezwungen.",
+    "core_hook": "Jede genutzte Aktionskarte fällt auf die schwächste Position zurück, sodass man nicht nur die richtige Aktion, sondern auch ihren idealen Zeitpunkt und ihre benötigte Stärke planen muss.",
+    "player_mindset": "Wie takte ich meine fünf Aktionen, erfülle Voraussetzungen effizient und forme aus den verfügbaren Karten einen Zoo, dessen Attraktion, Einkommen und Artenschutz sich gegenseitig verstärken?",
+    "one_paragraph_summary": "Arche Nova verbindet Zooentwicklung, Kartenkombinationen und räumlichen Ausbau mit einem ungewöhnlich verzahnten Aktionssystem. Man plant mehrere Züge voraus, muss diese Pläne jedoch an die offene Kartenauslage, knappe Verbandsaktionen, Bonusfelder und die Fortschritte der Konkurrenz anpassen. Direkte Angriffe sind selten; Interaktion entsteht vor allem durch Wettrennen, das Wegnehmen begehrter Karten und gemeinsamer Ziele sowie gelegentliche negative Karteneffekte. Die große Kartenvielfalt erzeugt unterschiedliche Entwicklungspfade, bringt aber auch Zugglück, Symbolfülle und ein beträchtliches Risiko langer Denkpausen mit sich."
+  },
+  "core_experience": {
+    "what_you_do": "Man legt einen Zoo auf einem persönlichen Plan an, platziert Gehege, spielt Tier- und Sponsorenkarten, baut Partnerschaften mit Kontinenten und Universitäten auf und unterstützt Artenschutzprojekte. Dafür steuert man fünf Aktionskarten, deren Position ihre aktuelle Stärke bestimmt: Nach der Nutzung rutscht eine Aktion nach links, während die übrigen stärker werden. Fortlaufend gilt es, Geld, Platz, Symbole, Ruf, Kartenreichweite und Verbandsarbeiter so zu koordinieren, dass Kartenanforderungen erfüllt und Attraktions- sowie Artenschutzfortschritte effizient miteinander verbunden werden.",
+    "central_appeal": [
+      {
+        "type": "strategic_planning",
+        "label": "Verzahnte Aktionsplanung",
+        "explanation": "Die Stärke jeder Aktion verändert sich nach jeder Nutzung. Dadurch plant man nicht nur, was man tun möchte, sondern auch, in welcher Reihenfolge Aktionen stark genug werden und wann ein schwächerer Einsatz trotzdem sinnvoll ist."
+      },
+      {
+        "type": "combo_building",
+        "label": "Synergien aus Karten und Symbolen",
+        "explanation": "Tiere, Sponsoren, Universitäten, Partnerzoos und Artenschutzprojekte belohnen passende Symbole und Voraussetzungen. Befriedigend ist vor allem, aus einer zunächst zufälligen Kartenauswahl eine funktionierende Kombination zu formen."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrschichtige Zoooptimierung",
+        "explanation": "Platz, Geld, Gehege, Ruf, Karten, Arbeiter und zwei Fortschrittsleisten greifen eng ineinander. Gute Züge lösen häufig mehrere Probleme zugleich oder bereiten eine Kette späterer Vorteile vor."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit wechselnden Karten",
+        "explanation": "Die enorme Kartenauswahl eröffnet viele Wege, garantiert aber selten die gewünschte Karte. Erfolgreiches Spiel verlangt, verfügbare Chancen zu erkennen und einen Plan umzubauen, statt starr auf eine bestimmte Kombination zu warten."
+      },
+      {
+        "type": "racing",
+        "label": "Wettrennen auf zwei Leisten",
+        "explanation": "Attraktion und Artenschutz bewegen sich aus entgegengesetzten Richtungen aufeinander zu. Das nahende Zusammentreffen bestimmt das Spielende und erzeugt ein Rennen, dessen Tempo die Spieler selbst beeinflussen."
+      }
+    ],
+    "distinctive_traits": [
+      "Das Aktionskartensystem macht die Reihenfolge der eigenen Züge zu einem fortlaufenden Optimierungspuzzle: Eine dringend benötigte Aktion ist oft noch zu schwach, während weiteres Warten eine Gelegenheit kosten kann.",
+      "Attraktion und Artenschutz sind getrennte Fortschrittsachsen, deren Marker sich entgegenlaufen; dadurch zählt nicht bloß die Summe vieler Punkte, sondern die Balance zwischen kommerziellem Erfolg und Naturschutz.",
+      "Die große, einzigartige Kartenauswahl erzeugt weniger fest vorgegebene Strategien als situativ entstehende Synergien, kann aber auch dazu führen, dass passende Karten ungleich verteilt erscheinen.",
+      "Der persönliche Zooplan verbindet Kartenplanung mit einem zugänglichen räumlichen Puzzle, bei dem Gehegegrößen, Baukosten, Sonderfelder und verbleibende Flächen berücksichtigt werden.",
+      "Interaktion ist meist indirekt, aber zeitkritisch: Karten, Artenschutzprojekte, Bonusplätze und Verbandsoptionen können verschwinden, bevor der eigene Aktionsrhythmus sie erreichbar macht."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 6,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die meiste Arbeit findet im eigenen Zoo statt, doch die offene Kartenauslage, gemeinsame Artenschutzprojekte, begrenzte Bonusfelder, Verbandsaktionen und das variable Spieltempo verlangen Aufmerksamkeit für die Konkurrenz. Direkte negative Effekte existieren, sind aber nicht der Normalzustand.",
+    "tension": "Spannung entsteht aus knappen Aktionsfenstern, Geldengpässen, dem Wettlauf um Karten und Projekte sowie dem schwer exakt vorhersehbaren Spielende. Besonders spät kann ein gegnerischer Fortschritt die Zahl der verbleibenden Züge drastisch verkürzen.",
+    "confrontation": "Konkurrenz wird überwiegend durch Wegnehmen, Besetzen und Tempo ausgeübt. Einzelne Tierkarten können andere Zoos direkt beeinträchtigen, doch das Spiel ist nicht primär auf Angriffe oder Zerstörung ausgerichtet.",
+    "planning_vs_reacting": "Langfristige Planung ist wichtig, weil Voraussetzungen, Aktionsstärken und räumlicher Ausbau vorbereitet werden müssen. Gleichzeitig verhindern die wechselnde Auslage, Kartenziehen und gegnerische Zugriffe einen vollständig skriptbaren Plan; starke Spieler verbinden eine grobe Entwicklungsrichtung mit opportunistischer Anpassung.",
+    "uncertainty_and_luck": "Zufall kommt vor allem durch Kartenhand, Nachziehen, die offene Auslage und teilweise Bonus- oder Endwertungskarten ins Spiel. Er bestimmt nicht allein den Ausgang, kann aber die Verfügbarkeit passender Symbole und Kombinationen deutlich beeinflussen; Rufreichweite, Kartenaktionen und flexible Planung schaffen Gegenmittel.",
+    "communication": "Verbale Kommunikation ist für die Mechanik kaum erforderlich. Gespräche drehen sich meist um Regelfragen, Kartenwirkungen oder beiläufige Kommentare, nicht um Verhandlung, Bluff oder koordinierte Entscheidungen.",
+    "downtime_and_parallel_play": "Viele eigene Optionen lassen sich während fremder Züge prüfen, doch Kartenkäufe, Auslagenänderungen und Fortschritte der anderen können vorbereitete Pläne entwerten. Komplexe Kombinationszüge und die große Zahl möglicher Karten führen besonders bei gründlichen Spielern zu spürbaren Denkpausen.",
+    "humor": "Das System zielt kaum auf Komik. Gelegentliche Lacher entstehen eher aus ungewöhnlichen Tierkombinationen, missglückten Plänen oder Tischkommentaren und sind stark gruppenabhängig.",
+    "emotional_intensity": "Das Spiel erzeugt vor allem konzentrierte Anspannung, Befriedigung über effiziente Ketten und Frustration über verpasste Karten oder falsch getaktete Aktionen. Große dramatische Konfrontationen sind seltener als stille, aber bedeutsame Optimierungserfolge.",
+    "theme": "Gehegegrößen, Tieranforderungen, Kontinentsymbole, Universitäten, Partnerzoos und Artenschutzprojekte geben den Mechanismen einen nachvollziehbaren zoologischen Rahmen. Manche Effekte bleiben jedoch abstrakte Symbol- und Effizienzbausteine, sodass das Spiel eher einen plausiblen Zooentwicklungsprozess als eine starke Simulation oder Geschichte vermittelt.",
+    "player_agency": "Die Reihenfolge der Aktionen, Kartenwahl, räumliche Planung und Schwerpunktsetzung bieten viel Kontrolle. Zufällige Karten begrenzen die Auswahl konkreter Strategien, doch meist bestehen mehrere produktive Alternativen, sofern man bereit ist, den ursprünglichen Plan anzupassen.",
+    "mistakes_and_recovery": "Schlecht platzierte Gebäude, ineffiziente Aktionsfolgen oder Investitionen in unerfüllte Karten können lange nachwirken. Aufholen ist durch starke Kombinationen und Artenschutzsprünge möglich, aber ein effizienter Vorsprung verstärkt häufig Einkommen, Ruf und Zugriffsmöglichkeiten."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "resource_competition",
+      "blocking",
+      "racing",
+      "indirect_competition",
+      "take_that",
+      "shared_board_pressure"
+    ],
+    "description": "Die Spieler greifen selten tief in fremde Zoos ein, konkurrieren aber um eine gemeinsame Kartenauslage, Artenschutzprojekte, Verbandsplätze und Boni. Wer eine Karte nimmt, ein Projekt früh unterstützt oder das Spielende beschleunigt, verändert die Optionen der anderen. Einige Karten enthalten direkte negative Effekte, deren Häufigkeit und Schärfe von den gezogenen Karten und den verwendeten Regeln abhängt. Insgesamt ist die Konkurrenz relevant, bleibt aber deutlich weniger konfrontativ als der umfangreiche Aufbau im eigenen Bereich.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "resource_management",
+      "combo_building",
+      "timing",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization"
+    ],
+    "description": "Der Entscheidungsraum verbindet Aktionsreihenfolge, Kartenmanagement, Ressourcenökonomie und räumlichen Ausbau. Man wägt ab, ob eine Aktion sofort schwach genutzt oder für einen stärkeren Effekt aufgeschoben wird, welche Karten realistisch erfüllbar sind und wann Attraktion zugunsten von Artenschutz oder Infrastruktur zurückstehen sollte. Da fast jede Entwicklung mehrere Voraussetzungen berührt, sind Entscheidungen selten isoliert.",
+    "interesting_dilemmas": "Typisch ist der Konflikt zwischen kurzfristigem Einkommen und langfristiger Infrastruktur, zwischen einer attraktiven Karte und den Kosten ihrer Voraussetzungen sowie zwischen dem Aufbau einer großen Kombination und dem rechtzeitigen Fortschritt auf den Wertungsleisten. Auch das Aufwerten der Aktionskarten zwingt zur Priorisierung: Nicht alle Teile des Systems können gleich früh ihre volle Leistungsfähigkeit erreichen.",
+    "mistake_impact": "high",
+    "mistake_description": "Fehler in der Aktionsreihenfolge kosten Tempo, während ungünstige Gebäudeplatzierung dauerhaft Fläche blockieren kann. Teure Karten ohne realistischen Weg zu ihren Voraussetzungen binden Handkarten und Planung. Einzelne Fehler sind selten sofort vernichtend, mehrere ineffiziente Zyklen führen jedoch zu einem schwer aufzuholenden Rückstand.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_market",
+      "variable_setup",
+      "shared_supply",
+      "player_order"
+    ],
+    "description": "Die größte Unsicherheit liegt darin, welche Karten verfügbar werden und ob eine begehrte Karte oder ein Projekt bis zum eigenen Zugriff bestehen bleibt. Variable Zoopläne, Projekte und Endwertungskarten verändern Prioritäten. Der Aktionsmechanismus selbst ist deterministisch, doch die Kombination aus Kartenfluss und gegnerischem Tempo verhindert eine vollständig sichere Langfristplanung.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "strategic_disruption"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Aufbau und Betrieb eines modernen Zoos mit Tierhaltung, Forschung, internationalen Partnerschaften und Artenschutz",
+    "integration_level": "supported",
+    "description": "Viele Anforderungen sind thematisch lesbar: Tiere benötigen passende Gehege, bestimmte Arten verlangen Symbole oder Partnerschaften, Universitäten fördern Forschung und Artenschutzprojekte belohnen passende Tierbestände. Attraktion finanziert den Betrieb, während Artenschutz eine eigene Erfolgsachse bildet. Dennoch werden Tiere häufig als Bündel aus Symbolen, Voraussetzungen und Effekten optimiert; individuelle Zoogeschichten und ökologische Zusammenhänge bleiben gegenüber dem Eurogame-Puzzle zweitrangig.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "strategic",
+      "tactical",
+      "competitive",
+      "methodical",
+      "opportunistic",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten aus der Auslage verschwinden, welche Artenschutzprojekte erreichbar werden und wie nahe andere dem Spielende kommen. Gleichzeitig kann man die eigene Aktionsfolge, Bauflächen und Kartenanforderungen vorberechnen. Da fremde Züge relevante Informationen verändern können, ist vollständiges Vorausplanen nicht immer möglich.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "surprise",
+      "confidence"
+    ],
+    "description": "Die stärksten positiven Momente entstehen, wenn eine vorbereitete Aktionsfolge mehrere Boni auslöst, ein anspruchsvolles Tier passend in den Zoo kommt oder ein Artenschutzprojekt genau im richtigen Moment erfüllt wird. Druck entsteht durch Geldmangel, knappe Karten und das nahende Spielende. Frustration richtet sich eher gegen verpasste Gelegenheiten, Kartenglück oder eigene Ineffizienz als gegen direkte Angriffe."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "unexpected_outcomes",
+      "theme"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Kuriose Tierzusammenstellungen, überraschende Kartenfolgen oder Kommentare über den eigenen Zoo können amüsant sein, werden aber nicht systematisch erzeugt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "blocking",
+      "racing",
+      "take_that",
+      "economic_pressure"
+    ],
+    "description": "Konflikt äußert sich hauptsächlich als Konkurrenz um Karten, Projekte, Boni und Zeit. Das Wegnehmen einer Schlüsselkarte kann erheblich sein, ohne den gegnerischen Zoo direkt zu beschädigen. Einige Tierfähigkeiten erzeugen klassische negative Effekte, doch sie treten unregelmäßig auf und bilden nicht den Kern des Systems.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die ersten Züge bauen Infrastruktur und Aktionsmöglichkeiten auf; später werden Züge zunehmend verkettet und ertragreich. Das Zurückfallen genutzter Aktionskarten erzeugt einen klaren persönlichen Rhythmus, der jedoch durch Kartenwechsel, Pausen und umfangreiche Berechnungen unterbrochen werden kann. Erfahrene Spieler führen Standardaktionen zügig aus, während komplexe Karten- und Bonusketten den Ablauf verlangsamen.",
+    "turn_structure_feeling": "mixed",
+    "downtime_description": "Während fremder Züge ist sinnvolle Planung möglich, und die gemeinsame Auslage verdient Beobachtung. Trotzdem können einzelne Züge lange dauern, wenn mehrere Kartenoptionen, Voraussetzungen, Platzierungen und Folgeboni geprüft werden. Bei stark grübelnden Gruppen steigt die wahrgenommene Wartezeit deutlich, zumal man außerhalb des eigenen Zuges nur selten aktiv eingreift.",
+    "analysis_paralysis": "likely",
+    "rules_vs_mastery": "Die Grundstruktur aus fünf Aktionen ist klar, doch Meisterschaft verlangt ein gutes Verständnis ihrer Taktung, der Symbolökonomie, der Kartenwahrscheinlichkeiten und des richtigen Tempos auf beiden Fortschrittsleisten. Die Vielzahl individueller Karteneffekte erzeugt zudem Regeldetails und Wechselwirkungen, die erst mit Erfahrung flüssig werden.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Aktionskarten aufgewertet, Einkommen und Ruf vorbereitet, erste Gehege gebaut und eine strategische Richtung aus Startkarten, Zooplan und Projekten abgeleitet. Die Möglichkeiten sind bereits zahlreich, die Züge aber noch vergleichsweise klein.",
+    "midgame": "Der Zoo entwickelt eine erkennbare Symbol- und Kartenstruktur. Einkommen steigt, stärkere Tiere werden spielbar und die Konkurrenz um Artenschutzprojekte sowie Auslagenkarten nimmt zu. Hier entscheidet sich oft, ob frühe Investitionen tatsächlich ineinandergreifen.",
+    "endgame": "Sobald sich Attraktions- und Artenschutzmarker nähern, wird Tempo zentral. Spieler rechnen mögliche Fortschrittssprünge, Endwertungen und verbleibende Züge gegeneinander ab. Das Ende kann überraschend ausgelöst werden und belohnt vorbereitete Schlusskombinationen, lässt langsamere Pläne aber mitunter unvollendet.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "variable",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "very_high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Eine sehr große Zahl individueller Karten, variable Zoopläne, wechselnde Artenschutzprojekte und unterschiedliche Endwertungen sorgen für neue Kombinationen. Die fünf Kernaktionen und der grundlegende Entwicklungsbogen bleiben konstant, doch verfügbare Symbole und Synergien verschieben die effizienten Wege. Wiederholte Partien belohnen Systemkenntnis, ohne eine einzelne feste Eröffnung für jede Ausgangslage nahezulegen."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Großer, stark verzahnter Entscheidungsraum",
+      "why_it_may_bother_some_players": "Aktionsstärke, Kartenanforderungen, räumliche Platzierung, Ressourcen und Folgeboni müssen oft gleichzeitig geprüft werden. Gründliche Spieler können dadurch lange Züge verursachen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "downtime",
+      "aspect": "Wenig aktive Beteiligung während komplexer fremder Züge",
+      "why_it_may_bother_some_players": "Obwohl Vorausplanung möglich ist, gibt es außerhalb des eigenen Zuges kaum Reaktionen. Lange Kombinationszüge anderer können sich daher passiv anfühlen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von einer sehr großen Kartenauswahl",
+      "why_it_may_bother_some_players": "Passende Symbole oder Synergien erscheinen nicht immer rechtzeitig, während andere Spieler zufällig sehr gut abgestimmte Karten erhalten können. Flexible Spielweise mildert dies, beseitigt den Eindruck ungleicher Chancen aber nicht immer.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Schwerpunkt auf dem eigenen Zoo",
+      "why_it_may_bother_some_players": "Wer laufende Verhandlungen, direkte Manöver oder häufige Eingriffe in fremde Pläne erwartet, kann die überwiegend indirekte Konkurrenz als zu solitär empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Ineffizienz",
+      "why_it_may_bother_some_players": "Ungünstige Gebäudeplatzierung, falsch priorisierte Aufwertungen oder mehrere schlecht getaktete Aktionen können über lange Zeit nachwirken und sind nur begrenzt zu korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Von Spielern ausgelöstes, schwer exakt planbares Spielende",
+      "why_it_may_bother_some_players": "Ein großer Fortschrittssprung kann die Partie früher beenden als erwartet, sodass vorbereitete Karten oder Entwicklungspläne ungenutzt bleiben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "rules_exceptions",
+      "aspect": "Viele individuelle Kartentexte und Symbolinteraktionen",
+      "why_it_may_bother_some_players": "Die Kernaktionen sind systematisch, doch zahlreiche Kartenfähigkeiten, Voraussetzungen und Timingfragen erhöhen den Nachschlage- und Interpretationsbedarf.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrere Ressourcen- und Fortschrittssysteme gleichzeitig optimieren",
+      "Freude an Kartenkombinationen haben, ohne eine bestimmte Kombination garantiert zu bekommen",
+      "langfristige Planung mit häufiger taktischer Anpassung verbinden möchten",
+      "ein anspruchsvolles persönliches Aufbaupuzzle mit indirekter Konkurrenz mögen",
+      "gerne Aktionsreihenfolgen und Timing über mehrere Züge hinweg durchdenken",
+      "hohe Karten- und Ausgangsvariabilität schätzen",
+      "ein thematisch nachvollziehbares Eurogame stärker mögen als eine erzählerische Zoosimulation"
+    ],
+    "less_suitable_for_players_who": [
+      "häufige direkte Angriffe, Verhandlungen oder intensive Tischkommunikation erwarten",
+      "lange Denkpausen und komplexe Kombinationszüge anderer möglichst vermeiden möchten",
+      "starkes Kartenziehen oder ungleich verfügbare Synergien als unfair empfinden",
+      "Fehlentscheidungen leicht und kurzfristig korrigieren können möchten",
+      "ein stark narratives oder immersives Tierpark-Erlebnis suchen",
+      "bei großer Symbolfülle und vielen individuellen Kartentexten schnell den Überblick verlieren",
+      "einen vollständig planbaren Aufbau ohne überraschend ausgelöstes Spielende bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "strategic",
+      "tactical",
+      "optimization_heavy",
+      "combo_driven",
+      "methodical",
+      "opportunistic",
+      "reactive",
+      "high_agency",
+      "highly_variable",
+      "puzzle_like",
+      "multiplayer_solitaire",
+      "thematic"
+    ],
+    "similar_experience_tags": [
+      "efficiency_engine_builder",
+      "card_driven_optimization",
+      "action_timing_puzzle",
+      "indirect_competition_euro",
+      "tableau_and_spatial_builder"
+    ],
+    "primary_experience_family": "Kartengetriebenes Optimierungs- und Aufbauspiel",
+    "secondary_experience_families": [
+      "Aktionsauswahl mit Stärke-Timing",
+      "Tableau- und Kombinationsspiel",
+      "Räumliches Zooentwicklungspuzzle",
+      "Indirektes Wettrennen"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Arche Nova ist ein umfangreiches, kartengetriebenes Aufbau- und Optimierungsspiel über die Entwicklung eines modernen Zoos. Man baut Gehege, spielt Tiere und Sponsoren, knüpft Partnerschaften und unterstützt Artenschutzprojekte. Sein Kern ist eine Reihe aus fünf Aktionskarten: Je weiter rechts eine Aktion liegt, desto stärker ist sie; nach ihrer Nutzung fällt sie zurück. Dadurch werden Reihenfolge und Timing zum dauerhaften Planungspuzzle. Die Interaktion ist mittelstark und überwiegend indirekt, vor allem durch Konkurrenz um Karten, Projekte, Boni und das Spieltempo. Eine große Kartenauswahl erzwingt taktische Anpassung und erhöht die Variabilität, bringt aber spürbares Zugglück mit sich. Das Spiel wirkt konzentriert, methodisch und befriedigend, kann jedoch lange Denkpausen erzeugen. Es passt besonders zu Spielern, die verzahnte Systeme, flexible Kombinationsplanung und persönliche Aufbaupuzzles mögen.",
+    "preference_match_signals": [
+      "mag verzahnte Optimierung",
+      "mag strategische Planung und taktische Anpassung",
+      "mag Kartenkombinationen",
+      "mag persönliche Aufbauspuzzles",
+      "mag indirekte Konkurrenz",
+      "mag hohe Variabilität",
+      "mag anspruchsvolles Aktions-Timing"
+    ],
+    "preference_mismatch_signals": [
+      "möchte wenig Downtime",
+      "mag keinen relevanten Kartenzufall",
+      "sucht starke direkte Interaktion",
+      "mag keine hohe Symbol- und Textdichte",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starkes narratives Eintauchen"
+    ],
+    "comparison_keywords": [
+      "zoo_building",
+      "card_driven",
+      "action_timing",
+      "optimization",
+      "combo_building",
+      "spatial_building",
+      "indirect_competition",
+      "variable_market",
+      "high_agency",
+      "tactical_adaptation",
+      "multiplayer_solitaire",
+      "analysis_paralysis",
+      "conservation_race"
+    ],
+    "embedding_text": "Arche Nova ist ein kartengetriebenes Eurogame über den Aufbau eines modernen Zoos. Spieler platzieren Gehege auf einem persönlichen Plan, spielen Tiere und Sponsoren, sammeln Kontinent- und Forschungssymbole, bauen Partnerschaften auf und erfüllen gemeinsame Artenschutzprojekte. Das prägende System sind fünf Aktionskarten, deren Position ihre Stärke bestimmt. Nach der Nutzung fällt eine Aktion auf die schwächste Position zurück, weshalb Reihenfolge, Timing und das bewusste Warten auf höhere Aktionsstärke zentral sind. Entscheidungen verbinden Geld, Platz, Ruf, Kartenreichweite, Verbandsarbeiter, Voraussetzungen und zwei gegenläufige Fortschrittsleisten für Attraktion und Artenschutz. Das Spiel belohnt langfristige Vorbereitung, verlangt wegen wechselnder Kartenauslage und großer Kartendecks aber starke taktische Anpassung. Interaktion entsteht hauptsächlich indirekt durch das Wegnehmen von Karten, Konkurrenz um Projekte und Boni sowie das Beschleunigen des Spielendes; direkte negative Karteneffekte sind vorhanden, aber nicht dominant. Das Spielgefühl ist analytisch, methodisch, opportunistisch und überwiegend ruhig. Zufall beeinflusst verfügbare Synergien merklich, während flexible Planung und mehrere Zugriffswege ein hohes Kontrollgefühl erhalten. Thematisch passen Gehege, Tieranforderungen, Partnerschaften und Artenschutz plausibel zusammen, doch das Erlebnis bleibt stärker Optimierungspuzzle als Zoogeschichte. Typische Emotionen sind Befriedigung über effiziente Ketten, Druck durch knappe Aktionsfenster und Frustration über verpasste Karten. Reibungspunkte sind Analyseparalyse, Downtime, Symbolfülle, langfristig wirksame Fehler und ein mitunter überraschendes Ende. Besonders passend ist es für Spieler, die komplexe Kartenkombinationen, persönliche Aufbauflächen und indirekte Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke direkter negativer Karteneffekte hängt von Kartenziehung, Gruppe und verwendeter Regelwerksfassung ab.",
+      "Downtime und Analyseparalyse variieren stark mit Erfahrung, Planungstempo und Neigung der Gruppe zum vollständigen Durchrechnen."
+    ]
+  }
+}

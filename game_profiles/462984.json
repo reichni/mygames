@@ -1,0 +1,318 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Happy Double: No Risk No Run!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Ein leichtes Rennspiel, in dem man Risiken eingeht, um schneller voranzukommen, und dabei den möglichen Gewinn gegen einen Rückschlag abwägt. Der Reiz liegt weniger in langfristiger Planung als in kurzen Wahrscheinlichkeitsentscheidungen, wechselnden Rennpositionen und dem gemeinsamen Mitfiebern. Die Partie wirkt flott, zugänglich und bewusst glücksbetont.",
+    "core_hook": "Wer schneller laufen will, muss mehr riskieren und akzeptieren, dass ein ambitionierter Zug auch in einem Rückschlag enden kann.",
+    "player_mindset": "Wie viel Risiko brauche ich jetzt, um im Rennen zu bleiben, und wann sollte ich einen sicheren Fortschritt einem möglichen Sprung nach vorn vorziehen?",
+    "one_paragraph_summary": "Happy Double: No Risk No Run! verbindet ein einfaches Wettrennen mit Push-your-Luck-Entscheidungen. Die aktuelle Position und die Fortschritte der Konkurrenz bestimmen, ob ein vorsichtiger Zug genügt oder ein riskanter Versuch nötig erscheint. Zufall sorgt für wechselnde Rennlagen, Überraschungen und Schadenfreude, während die strategische Tiefe begrenzt bleibt. Das Spiel passt vor allem zu Gruppen, die kurze, leicht verständliche Risikoduelle mögen und Ergebnisse nicht vollständig kontrollieren müssen."
+  },
+  "core_experience": {
+    "what_you_do": "Man versucht, in einem Wettrennen möglichst schnell voranzukommen, und entscheidet dabei wiederholt, ob man sich mit einem sicheren beziehungsweise bereits erreichten Ergebnis begnügt oder für zusätzlichen Fortschritt weiter ins Risiko geht. Die Positionen der anderen liefern den wichtigsten Kontext: Ein Rückstand lädt zu mutigeren Versuchen ein, während eine Führung eher abgesichert werden kann.",
+    "central_appeal": [
+      {
+        "type": "push_your_luck",
+        "label": "Risiko gegen Fortschritt",
+        "explanation": "Der zentrale Moment ist die Entscheidung, ob der mögliche zusätzliche Rennfortschritt einen drohenden Fehlschlag rechtfertigt."
+      },
+      {
+        "type": "racing",
+        "label": "Unmittelbares Wettrennen",
+        "explanation": "Fortschritt und Rückstand sind direkt sichtbar, sodass jede Risikoentscheidung durch die aktuelle Rennlage an Bedeutung gewinnt."
+      },
+      {
+        "type": "probability_management",
+        "label": "Einfache Chancenabwägung",
+        "explanation": "Man schätzt überschaubare Risiken ein, ohne eine langfristige Strategie oder komplexe Kombinationen verwalten zu müssen."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Rennposition macht aus einer einfachen Glücksentscheidung eine situative Frage: Führende können absichern, Zurückliegende müssen eher eskalieren.",
+      "Spannung entsteht unmittelbar aus dem nächsten Versuch und nicht aus einem langfristig aufgebauten Plan.",
+      "Die Konkurrenz wirkt vor allem als Tempodruck; direkte Angriffe oder Verhandlungen stehen nicht im Mittelpunkt.",
+      "Erfolg und Scheitern sind für alle leicht nachvollziehbar, wodurch auch fremde Züge als kleine Spannungsszenen funktionieren."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 2,
+    "tactical_adaptation": 6,
+    "uncertainty": 8,
+    "luck_influence": 8,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 5,
+    "emotional_intensity": 6,
+    "thematic_integration": 4,
+    "narrative_emergence": 3,
+    "player_agency": 5,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 7
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler greifen einander nicht primär direkt an, beeinflussen aber über ihre Rennpositionen, wie viel Risiko die Konkurrenz eingehen muss. Das Beobachten fremder Fortschritte ist wichtiger als das Verwalten eines eigenen, abgeschlossenen Spielbereichs.",
+    "tension": "Jeder riskante Versuch kann zusätzlichen Fortschritt oder einen Rückschlag bringen. Sichtbare Abstände und die Nähe zum Ziel verstärken diese Spannung besonders gegen Ende.",
+    "confrontation": "Die Gegnerschaft ist als Rennen klar spürbar, bleibt aber überwiegend indirekt. Der Druck entsteht durch Tempo und Position statt durch Zerstörung oder gezielte Angriffe.",
+    "planning_vs_reacting": "Langfristige Planung spielt nur eine geringe Rolle. Entscheidungen richten sich vor allem nach der aktuellen Rennlage, dem unmittelbar verfügbaren Risiko und den jüngsten Ergebnissen.",
+    "uncertainty_and_luck": "Zufall ist ein tragendes Element und kann einzelne Züge sowie den Ausgang deutlich prägen. Die Spieler kontrollieren vor allem, wie stark sie sich dieser Varianz aussetzen, nicht aber das konkrete Ergebnis.",
+    "communication": "Verbale Abstimmung ist nicht erforderlich. Typisch sind kurze Kommentare, Anfeuern, Warnungen und Reaktionen auf besonders glückliche oder misslungene Versuche.",
+    "downtime_and_parallel_play": "Die Züge sind grundsätzlich kurz und fremde Risikoversuche lassen sich leicht mitverfolgen. Parallel geplant wird wenig, doch die geringe Entscheidungslast hält die Wartezeit niedrig.",
+    "humor": "Komik entsteht vor allem durch übermütige Entscheidungen, unerwartete Fehlschläge und Schadenfreude. Wie stark dies trägt, hängt von der Reaktionsfreude der Gruppe ab.",
+    "emotional_intensity": "Hoffnung, Nervosität, Erleichterung und Frust wechseln in kurzen Abständen. Die Emotionen sind unmittelbar, aber meist nicht das Ergebnis langfristiger Investitionen.",
+    "theme": "Das Lauf- beziehungsweise Rennmotiv erklärt Fortschritt, Tempo und Zielsetzung verständlich. Die eigentliche Risikoauflösung bleibt jedoch eher ein abstraktes Push-your-Luck-System als eine ausgeprägte Simulation.",
+    "player_agency": "Man entscheidet selbst, wann und wie stark man Risiken eingeht, wodurch sich Erfolge und Fehlschläge teilweise selbstverschuldet anfühlen. Der hohe Zufall begrenzt dennoch die Kontrolle über den tatsächlichen Rennverlauf.",
+    "mistakes_and_recovery": "Zu viel Risiko kann eine gute Position kosten, doch die wechselhafte Rennstruktur lässt Rückstände häufig wieder schrumpfen. Fehlentscheidungen sind spürbar, bestimmen die gesamte Partie aber nicht zwangsläufig."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Die Interaktion besteht hauptsächlich darin, dass alle dieselbe Ziellinie ansteuern und sichtbare Fortschritte den Risikobedarf der anderen verändern. Ein erfolgreicher Lauf erhöht den Druck auf die Konkurrenz, ohne deren Position zwingend direkt zu beschädigen. Die Spieler beobachten einander deshalb regelmäßig, verfügen aber nur begrenzt über gezielte Eingriffe.",
+    "multiplayer_solitaire_tendency": "medium",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "risk_management",
+      "probability_assessment",
+      "tactical_adaptation",
+      "timing",
+      "tempo_management"
+    ],
+    "description": "Der Entscheidungsraum ist bewusst eng und konzentriert sich auf die Frage, ob weiterer Fortschritt das zusätzliche Risiko wert ist. Rennabstände, Zielnähe und die eigene Bereitschaft zu einem Rückschlag bestimmen, wie aggressiv man vorgeht.",
+    "interesting_dilemmas": "Eine sichere, aber kleine Verbesserung kann zu langsam sein, während ein weiterer Versuch die Chance auf einen entscheidenden Sprung ebenso wie auf einen schmerzhaften Fehlschlag eröffnet. Besonders interessant wird dies, wenn die Konkurrenz bereits vorgelegt hat und Vorsicht faktisch einem Tempoverlust gleichkommt.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Unnötig aggressives Weiterspielen kann erreichten Fortschritt entwerten; übermäßige Vorsicht kann dagegen dazu führen, dass andere uneinholbar wirken. Wegen der hohen Varianz ist im Nachhinein nicht jeder Fehlschlag eindeutig eine schlechte Entscheidung.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "dice",
+      "opponent_actions"
+    ],
+    "description": "Die unmittelbaren Ergebnisse der Risikoauflösung sind zufällig, und auch die Risikobereitschaft der Konkurrenz lässt den weiteren Rennverlauf offen. Dadurch sind selbst klare Zwischenstände nicht vollständig verlässlich.",
+    "luck_function": [
+      "calculated_risk",
+      "dramatic_swings",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "comeback_support",
+      "replay_variability"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Ein leichtes, riskantes Wettrennen, bei dem mutigere Läufe schnelleren Fortschritt versprechen.",
+    "integration_level": "supported",
+    "description": "Das Rennen liefert einen klaren Rahmen für Tempo, Rückstand und Zielnähe. Die Mechanik vermittelt das Gefühl, für höhere Geschwindigkeit mehr zu wagen, bleibt in ihrer Auflösung aber überwiegend abstrakt.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "playful",
+      "tense",
+      "competitive",
+      "energetic",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, ob die Konkurrenz ihren Lauf absichert oder weiter riskiert, reagiert auf Erfolge und Fehlschläge und passt die eigene Risikobereitschaft an den neuen Abstand an. Komplexe Vorausplanung ist dabei kaum nötig.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "anticipation",
+      "excitement",
+      "relief"
+    ],
+    "secondary": [
+      "frustration",
+      "schadenfreude",
+      "hope",
+      "regret",
+      "surprise"
+    ],
+    "description": "Die emotionale Kurve besteht aus kurzen Zyklen von Abwägen, Hoffen und Auflösen. Ein gelungener riskanter Lauf erzeugt Triumph oder Erleichterung; ein unnötiger Fehlschlag führt eher zu selbstironischem Bedauern und Schadenfreude als zu langfristigem strategischem Frust."
+  },
+  "humor": {
+    "importance": "medium",
+    "sources": [
+      "unexpected_outcomes",
+      "schadenfreude",
+      "player_interaction",
+      "system_generated"
+    ],
+    "description": "Humor entsteht, wenn jemand trotz guter Ausgangslage überzieht oder ein unwahrscheinlicher Lauf gelingt. Das System liefert passende Anlässe, doch die Gruppe entscheidet, ob daraus lebhafte Komik oder nur eine nüchterne Zufallsauflösung wird.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Der Konflikt ist ein offener Tempowettbewerb. Andere Spieler setzen durch ihren Fortschritt unter Druck, doch gezielte Angriffe, Zerstörung und harte Take-that-Effekte prägen das Erlebnis nicht.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Die Partie bewegt sich in kurzen, leicht lesbaren Zügen voran. Jeder Zug baut eine kleine Spannungskurve aus Risikoentscheidung und sofortiger Auflösung auf; längere strategische Denkpausen sind selten.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit bleibt meist gering, weil Entscheidungen überschaubar sind und die Ergebnisse fremder Züge den Rennstand sichtbar verändern. Bei sehr nüchternem Spiel kann das Zuschauen repetitiv wirken, normalerweise hält das Mitfiebern jedoch beteiligt.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die Grundentscheidungen sind schnell verständlich. Erfahrung verbessert vor allem das Gefühl dafür, wann die Rennlage ein höheres Risiko rechtfertigt; eine tiefe strategische Meisterschaft steht nicht im Zentrum.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind die Abstände klein, sodass Risiken eher aus persönlicher Risikofreude als aus zwingendem Aufholdruck entstehen.",
+    "midgame": "Unterschiedliche Fortschritte bilden sich heraus. Führende wägen Absicherung ab, während Zurückliegende häufiger zu aggressiveren Versuchen gedrängt werden.",
+    "endgame": "Die Nähe zur Ziellinie macht jeden Erfolg unmittelbar bedrohlich und kann riskante Antworten erzwingen. Zufallsschwankungen können die Reihenfolge noch spät verändern.",
+    "tension_curve": "escalating",
+    "comeback_potential": "high",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Wiederholungen leben vor allem von wechselnden Zufallsverläufen, Rennständen und der Risikobereitschaft der Beteiligten. Die grundlegende Entscheidungsschleife bleibt ähnlich, sodass die Variabilität eher dramatisch als strategisch ist."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Hoher Einfluss der Risikoauflösung",
+      "why_it_may_bother_some_players": "Gute Einschätzungen garantieren keinen Erfolg, und einzelne glückliche oder unglückliche Ergebnisse können den Rennstand deutlich verändern.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Eng fokussierte Entscheidungsschleife",
+      "why_it_may_bother_some_players": "Wer vielfältige Aktionsmöglichkeiten oder langfristige Strategien erwartet, kann das wiederholte Abwägen von Sicherheit und Risiko als zu gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte Kontrolle über konkrete Ergebnisse",
+      "why_it_may_bother_some_players": "Die Spieler steuern ihre Risikobereitschaft, nicht aber zuverlässig den daraus entstehenden Fortschritt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Mitfiebern trägt einen Teil der Unterhaltung",
+      "why_it_may_bother_some_players": "In einer stillen, rein ergebnisorientierten Runde können die kurzen Zufallsmomente weniger unterhaltsam und stärker mechanisch wirken.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze Push-your-Luck-Entscheidungen und sofortige Auflösungen mögen",
+      "bei fremden Risikoversuchen gern mitfiebern",
+      "ein leicht verständliches Wettrennen mit wechselnden Positionen suchen",
+      "Zufall als Quelle von Spannung und Comebacks akzeptieren",
+      "taktisch auf den aktuellen Rennstand reagieren statt langfristige Pläne ausarbeiten möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "den Ausgang überwiegend durch langfristige Strategie kontrollieren möchten",
+      "starke Zufallsschwankungen als unfair empfinden",
+      "einen breiten, kombinatorisch anspruchsvollen Entscheidungsraum erwarten",
+      "wiederholte Risikoabwägungen schnell als monoton erleben",
+      "vor allem direkte Angriffe, Verhandlungen oder komplexe Spielerinteraktion suchen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "push_your_luck",
+      "race_like",
+      "tactical",
+      "reactive",
+      "swingy",
+      "playful",
+      "low_downtime",
+      "comeback_friendly",
+      "high_uncertainty"
+    ],
+    "similar_experience_tags": [
+      "chaotic_push_your_luck",
+      "tactical_race",
+      "probability_driven_race",
+      "light_risk_management"
+    ],
+    "primary_experience_family": "Push-your-luck racing game",
+    "secondary_experience_families": [
+      "Light probability game",
+      "Tactical family race"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Happy Double: No Risk No Run! ist ein leichtes Push-your-Luck-Wettrennen. Die Spieler versuchen voranzukommen und entscheiden wiederholt, ob sie ein Ergebnis sichern oder für zusätzlichen Fortschritt einen weiteren Fehlschlag riskieren. Interaktion entsteht hauptsächlich durch sichtbare Rennpositionen: Wer zurückliegt, wird zu aggressiveren Versuchen gedrängt, während eine Führung vorsichtiger verwaltet werden kann. Die Partie fühlt sich flott, wechselhaft und unmittelbar spannend an; langfristige Planung und direkte Angriffe spielen nur eine geringe Rolle. Zufall beeinflusst den Ausgang deutlich, doch die Wahl des Risikoniveaus vermittelt ein mittleres Maß an Kontrolle. Fremde Züge bleiben durch Mitfiebern und veränderte Abstände relevant. Das Spiel passt zu Gruppen, die einfache Wahrscheinlichkeitsentscheidungen, überraschende Wendungen und Comebacks mögen, weniger zu Spielern, die strategische Tiefe oder hohe Ergebnisplanbarkeit suchen.",
+    "preference_match_signals": [
+      "mag Push-your-Luck",
+      "mag taktische Wettrennen",
+      "mag kurze Risikoentscheidungen",
+      "mag überraschende Wendungen",
+      "mag geringe Downtime",
+      "akzeptiert hohen Zufallseinfluss",
+      "mag Comeback-Chancen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen starken Zufall",
+      "sucht langfristige strategische Planung",
+      "möchte hohe Ergebniskontrolle",
+      "sucht komplexe Entscheidungsketten",
+      "mag keine repetitive Kernschleife",
+      "sucht direkte Konfrontation"
+    ],
+    "comparison_keywords": [
+      "push_your_luck",
+      "racing",
+      "risk_management",
+      "probability",
+      "tactical",
+      "swingy",
+      "high_uncertainty",
+      "low_downtime",
+      "comeback",
+      "indirect_interaction"
+    ],
+    "embedding_text": "Happy Double: No Risk No Run! bietet ein leichtes, zufallsbetontes Wettrennen mit Push-your-Luck als zentraler Entscheidung. Spieler versuchen, möglichst schnell voranzukommen, und wägen wiederholt ab, ob sie einen erreichten Fortschritt akzeptieren oder für einen größeren Sprung einen Fehlschlag riskieren. Die Entscheidungen sind taktisch und unmittelbar; langfristige Planung, Engine-Aufbau oder komplexe Kombinationen spielen kaum eine Rolle. Interaktion entsteht vor allem indirekt durch sichtbare Rennpositionen. Erfolgreiche Läufe erhöhen den Tempodruck, Rückstände fördern aggressivere Risiken, und eine Führung kann vorsichtiger abgesichert werden. Direkte Angriffe, Verhandlungen und Take-that stehen nicht im Mittelpunkt. Zufall beeinflusst einzelne Züge und den Ausgang deutlich, während die Spieler hauptsächlich kontrollieren, wie stark sie sich dieser Varianz aussetzen. Dadurch entstehen Spannung, Hoffnung, Erleichterung, Frust, Überraschung und gelegentliche Schadenfreude. Fremde Züge sind leicht zu verfolgen und können als kleine Spannungsszenen unterhalten, weshalb die wahrgenommene Downtime gering bleibt. Das Rennmotiv unterstützt die Mechanik verständlich, erzeugt aber nur ein schwaches Rollen- oder Erzählgefühl. Reibungspunkte sind die enge, potenziell repetitive Entscheidungsschleife und die begrenzte Ergebniskontrolle. Das Spiel passt zu Spielern, die schnelle Risikoabwägungen, wechselnde Rennstände, Comebacks und glücksabhängige Dramatik mögen, nicht zu Gruppen, die strategische Tiefe, hohe Planbarkeit oder vielfältige Aktionsräume erwarten."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Für den sehr neuen beziehungsweise wenig dokumentierten Titel lagen keine verlässlich überprüfbaren Detailregeln vor.",
+      "Die genaue Form der Zufallsauflösung und mögliche zusätzliche Interaktionseffekte konnten nicht sicher bestätigt werden.",
+      "Die Einschätzungen zu Dramaturgie, Comeback-Potenzial und Wiederspielvariabilität beruhen daher teilweise auf der erkennbaren Push-your-Luck-Rennstruktur und sollten nach Prüfung des offiziellen Regelwerks validiert werden."
+    ]
+  }
+}

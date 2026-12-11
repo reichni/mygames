@@ -1,0 +1,331 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "EXIT: The Game – Advent Calendar: The Hidden Level",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Dieser EXIT-Adventskalender zerlegt ein zusammenhängendes Escape-Room-Abenteuer in tägliche Rätsel, bei denen Hinweise kombiniert, Codes ermittelt und neue Fächer geöffnet werden. Der Reiz liegt weniger in Konkurrenz als im gemeinsamen Entschlüsseln und in der Vorfreude auf den nächsten Abschnitt. Das Erlebnis ist fokussiert, kooperativ und episodisch, mit gelegentlichen Aha-Momenten und Frustspitzen.",
+    "core_hook": "Ein fortlaufendes EXIT-Rätselabenteuer wird in 24 kurze Tagesetappen aufgeteilt, sodass jede gelöste Aufgabe zugleich den Zugang zum nächsten Kapitel freigibt.",
+    "player_mindset": "Welche Details gehören zusammen, welche Annahme übersehen wir, und wie lässt sich aus den verfügbaren Hinweisen der nächste eindeutige Code ableiten?",
+    "one_paragraph_summary": "The Hidden Level verbindet die typische EXIT-Struktur aus Beobachten, Kombinieren und Codeknacken mit dem Rhythmus eines Adventskalenders. Man untersucht das jeweils zugängliche Material, diskutiert mögliche Zusammenhänge und prüft eine gemeinsame Lösung, bevor die Geschichte am nächsten Tag fortgesetzt wird. Die Entscheidungen sind überwiegend deduktiv statt strategisch; Spannung entsteht aus dem Rätselwiderstand, der fortlaufenden Handlung und der Frage, ob der entscheidende Perspektivwechsel gelingt. Kooperation und Kommunikation sind zentral, während Zufall und Konkurrenz kaum eine Rolle spielen. Das Format eignet sich besonders für Gruppen, die ein tägliches gemeinsames Ritual und handgemachte Escape-Rätsel mögen, ist aber weitgehend einmalig und kann bei ungleich verteiltem Rätseltalent zu Dominanz einzelner Personen führen."
+  },
+  "core_experience": {
+    "what_you_do": "Man öffnet den vorgesehenen Tagesabschnitt, untersucht Texte, Bilder und physisches Rätselmaterial, tauscht Beobachtungen aus und kombiniert Hinweise zu einer Lösung. Ein ermittelter Code führt zum nächsten Abschnitt der fortlaufenden Geschichte; bei Bedarf helfen gestufte Hinweise weiter.",
+    "central_appeal": [
+      {
+        "type": "puzzle_solving",
+        "label": "Abwechslungsreiche Escape-Rätsel",
+        "explanation": "Der Kern besteht darin, versteckte Muster, visuelle Details und ungewöhnliche Verknüpfungen zu erkennen, bis aus scheinbar unverbundenem Material eine eindeutige Lösung entsteht."
+      },
+      {
+        "type": "cooperation",
+        "label": "Gemeinsames Entschlüsseln",
+        "explanation": "Beobachtungen und Einfälle werden offen geteilt; unterschiedliche Blickwinkel können den entscheidenden Durchbruch liefern."
+      },
+      {
+        "type": "deduction",
+        "label": "Schrittweise Herleitung",
+        "explanation": "Die meisten Aufgaben verlangen, relevante Informationen von Ablenkungen zu trennen und daraus einen konkreten Code oder nächsten Handlungsschritt abzuleiten."
+      },
+      {
+        "type": "storytelling",
+        "label": "Episodische Fortsetzung",
+        "explanation": "Jede gelöste Tagesaufgabe setzt das Abenteuer fort und erzeugt Neugier auf den nächsten Abschnitt."
+      }
+    ],
+    "distinctive_traits": [
+      "Die Kampagne ist in 24 klar abgegrenzte Rätselportionen gegliedert und erzeugt dadurch ein tägliches Ritual statt einer einzigen langen Escape-Sitzung.",
+      "Das Öffnen neuer Kalenderfächer verbindet den Fortschritt der Geschichte unmittelbar mit dem Lösen der Rätsel.",
+      "Die Aufgaben nutzen neben Text- und Bildinformationen auch die physische Beschaffenheit des Kalenders als Teil des Denkraums.",
+      "Gestufte Hilfen erlauben es, Blockaden aufzulösen, ohne sofort die vollständige Lösung offenzulegen.",
+      "Das Erlebnis ist auf Entdeckung ausgelegt und verliert nach Kenntnis der Lösungen fast seinen gesamten Rätselwert."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 0,
+    "planning": 2,
+    "tactical_adaptation": 5,
+    "uncertainty": 6,
+    "luck_influence": 1,
+    "communication": 8,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 6,
+    "replay_variability": 1,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 2,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Interaktion ist vollständig kooperativ: Spieler teilen Beobachtungen, prüfen Deutungen und bauen auf den Ideen anderer auf. Es gibt keine gegnerische Einflussnahme, doch die gemeinsame Lösungsfindung prägt das Erlebnis stark.",
+    "tension": "Spannung entsteht durch hartnäckige Rätsel, die Erwartung des nächsten geöffneten Fachs und die fortlaufende Geschichte. Der tägliche Zuschnitt begrenzt den Druck gegenüber einem Escape-Spiel mit laufender Echtzeituhr.",
+    "confrontation": "Das System sieht keinen Wettbewerb, keine Angriffe und keine gegensätzlichen Ziele vor. Reibung kann höchstens sozial entstehen, wenn unterschiedliche Lösungsansätze aufeinandertreffen.",
+    "planning_vs_reacting": "Langfristige Planung spielt kaum eine Rolle. Man reagiert auf das Material des aktuellen Tages, verwirft falsche Hypothesen und sucht nach einem neuen Blickwinkel, wenn ein Ansatz nicht trägt.",
+    "uncertainty_and_luck": "Unsicherheit betrifft die Bedeutung von Hinweisen und die gesuchte Lösung, nicht zufällige Ergebnisse. Erfolg hängt fast vollständig von Beobachtung, Schlussfolgerung und gegebenenfalls der Nutzung des Hilfesystems ab.",
+    "communication": "Verbaler Austausch ist in einer Gruppe zentral: Details werden vorgelesen, Fundstücke beschrieben und Hypothesen gemeinsam getestet. Allein gespielt entfällt diese soziale Ebene, während das Rätselsystem funktionsfähig bleibt.",
+    "downtime_and_parallel_play": "Meist können alle gleichzeitig Material betrachten oder über mögliche Zusammenhänge nachdenken. Wartezeit entsteht vor allem dann, wenn eine Person das Material an sich zieht oder einen langen Gedankengang allein verfolgt.",
+    "humor": "Humor ist kein tragendes Systemmerkmal. Leichte oder überraschende Momente können aus der Geschichte, ungewöhnlichen Rätselideen und gemeinsamen Fehlinterpretationen entstehen.",
+    "emotional_intensity": "Aha-Momente erzeugen deutliche Befriedigung und gemeinsames Erfolgserleben; längere Blockaden können entsprechend frustrieren. Die episodische Struktur verteilt diese Ausschläge auf viele kurze Sitzungen.",
+    "theme": "Die Handlung rahmt nicht nur die Aufgaben, sondern motiviert das Öffnen neuer Bereiche und die Untersuchung des Materials. Dennoch bleiben manche Rätsel zwangsläufig als konstruierte Denksportaufgaben erkennbar.",
+    "player_agency": "Die Gruppe entscheidet selbst, welche Hinweise sie verfolgt und wann sie Hilfe nutzt. Der Lösungsweg ist jedoch weitgehend vorgegeben, und jede Episode zielt auf eine festgelegte Antwort.",
+    "mistakes_and_recovery": "Falsche Hypothesen kosten hauptsächlich Zeit und können Verwirrung erzeugen, richten aber selten dauerhaften Schaden an. Gestufte Hinweise ermöglichen eine zuverlässige Erholung von Denkblockaden."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange"
+    ],
+    "description": "Die Spieler arbeiten an einem gemeinsamen Informationsproblem. Interaktion entsteht durch das Zusammenführen verteilter Beobachtungen, das Erklären eigener Gedankengänge und das gegenseitige Korrigieren falscher Annahmen, nicht durch Konkurrenz oder Verhandlung.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "deduction",
+      "information_management",
+      "creative_thinking",
+      "cooperation",
+      "prioritization"
+    ],
+    "description": "Der Entscheidungsraum besteht darin, Material systematisch zu untersuchen, relevante Details auszuwählen, mögliche Regeln oder Codes zu formulieren und Hypothesen zu testen. Entscheidungen betreffen außerdem den Zeitpunkt, zu dem die Gruppe einen Hinweis verwendet, statt weiter selbst zu suchen.",
+    "interesting_dilemmas": "Das wichtigste Dilemma ist metaspielerisch: weiter an einer unsicheren Idee arbeiten oder einen gestuften Hinweis nehmen und damit einen Teil des eigenen Entdeckungserlebnisses aufgeben. Innerhalb der Rätsel konkurrieren häufig mehrere plausible Deutungen um Aufmerksamkeit.",
+    "mistake_impact": "low",
+    "mistake_description": "Fehlinterpretationen führen meist zu verlorener Zeit oder gedanklichen Sackgassen. Solange Material nicht vorschnell oder entgegen klarer Anweisung verändert wird, lassen sich Fehler gewöhnlich ohne langfristige Folgen korrigieren.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "hidden_information"
+    ],
+    "description": "Die Ungewissheit ist kuratiert: Noch verschlossene Abschnitte verbergen den Fortgang, und im aktuellen Material ist zunächst unklar, welche Details relevant sind und wie sie zusammengehören. Zufällige Eingaben spielen praktisch keine Rolle.",
+    "luck_function": [
+      "minimal_or_none"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein verborgenes digitales beziehungsweise spielartiges Level wird als fortlaufendes Escape-Abenteuer erkundet, wobei jeder Kalendertag einen weiteren Abschnitt der Handlung und ein neues Rätsel freigibt.",
+    "integration_level": "integrated",
+    "description": "Kalenderstruktur, räumliches Entdecken und erzählerischer Fortschritt greifen ineinander: Eine Lösung ist nicht nur eine abstrakte Wertung, sondern öffnet den nächsten Teil des Abenteuers. Einzelne Aufgaben können dennoch stärker wie konstruierte Rätsel als wie natürliche Handlungen innerhalb der Geschichte wirken.",
+    "role_feeling": "strong",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "collaborative",
+      "focused",
+      "puzzle_like",
+      "conversational",
+      "immersive"
+    ],
+    "what_happens_between_turns": "Es gibt keine eigentlichen Einzelzüge. Alle können gleichzeitig suchen, zuhören, Hypothesen entwickeln und die Beiträge der anderen prüfen; die Aktivität wird nur durch den begrenzten Zugang zum physischen Material gebremst.",
+    "communication_style": [
+      "cooperation",
+      "information_sharing",
+      "strategic_discussion"
+    ],
+    "group_dependence": "high",
+    "dominant_personality_risk": "high",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "curiosity",
+      "cleverness",
+      "satisfaction",
+      "anticipation"
+    ],
+    "secondary": [
+      "frustration",
+      "surprise",
+      "relief",
+      "accomplishment",
+      "camaraderie"
+    ],
+    "description": "Das typische Wechselspiel führt von neugieriger Untersuchung über Unsicherheit und gelegentliche Frustration zum plötzlichen Aha-Moment. Das tägliche Ende ergänzt dieses Muster um Vorfreude auf die Fortsetzung, während gemeinsam gefundene Lösungen ein ruhiges Gefühl kollektiver Leistung erzeugen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "social_misreads",
+      "theme"
+    ],
+    "description": "Komik entsteht eher beiläufig durch falsche Theorien, überraschende Auflösungen oder leichte erzählerische Momente. Sie ist nicht der Hauptzweck der Rätsel.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "none",
+    "forms": [
+      "none"
+    ],
+    "description": "Das Spiel ist vollständig kooperativ und enthält keine mechanischen Konflikte zwischen den Beteiligten.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Jede Episode beginnt mit dem Entdecken neuen Materials, geht in eine offene Such- und Kombinationsphase über und endet mit der Prüfung eines Codes sowie einem kurzen erzählerischen Fortschritt. Der Ablauf kann sehr flüssig sein, wird bei einem übersehenen Detail aber abrupt zur gemeinsamen Grübelschleife.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da ohne feste Züge gemeinsam gerätselt wird, ist formale Wartezeit gering. Wahrgenommene Passivität kann entstehen, wenn nur eine Person das Material lesen kann oder ein besonders schneller Rätsler die Lösung vorwegnimmt.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Bedienlogik ist schnell verstanden; die Herausforderung liegt nicht in Regelbeherrschung, sondern darin, die wechselnde Rätselsprache zu erkennen und eingefahrene Annahmen rechtzeitig aufzugeben.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Abschnitte etablieren die Prämisse, die Handhabung des Kalenders und die Erwartung, dass auch unscheinbare Details relevant sein können.",
+    "midgame": "Die tägliche Routine wird vertraut, während neue Rätselarten und erzählerische Enthüllungen die Neugier erhalten. Einzelne schwierige Aufgaben können den Rhythmus stärker bremsen als andere.",
+    "endgame": "Die letzten Etappen bündeln den aufgebauten Fortschritt und führen auf die Auflösung des verborgenen Levels hin; die Wirkung hängt davon ab, wie stark die Gruppe der Geschichte gegenüber den Einzelrätseln gefolgt ist.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "very_low"
+  },
+  "replayability": {
+    "content_variability": "very_low",
+    "systemic_variability": "very_low",
+    "strategic_variety": "very_low",
+    "group_variability": "medium",
+    "description": "Die 24 Aufgaben und ihre Lösungen sind fest vorgegeben. Eine andere Gruppe kann anders diskutieren oder an anderen Stellen hängen bleiben, doch nach Kenntnis der Lösungen fehlt derselben Person der zentrale Entdeckungsreiz; das Erlebnis ist daher primär für einen einmaligen Durchlauf gedacht."
+  },
+  "friction_points": [
+    {
+      "type": "repetitive_play",
+      "aspect": "Nahezu keine Wiederholbarkeit nach dem Lösen",
+      "why_it_may_bother_some_players": "Wer Spiele mehrfach erkunden oder strategisch vertiefen möchte, erhält nach Kenntnis der festen Lösungen kaum ein neues Erlebnis.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "dominant_player_problem",
+      "aspect": "Schnelle Rätsler können Entdeckungen vorwegnehmen",
+      "why_it_may_bother_some_players": "Wenn eine Person Beobachtungen sofort ausspricht oder das Material kontrolliert, erleben andere den entscheidenden Aha-Moment nur passiv.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "puzzle_dominance",
+      "aspect": "Feste Rätsellösungen statt offener Entscheidungen",
+      "why_it_may_bother_some_players": "Spieler, die strategische Freiheit, mehrere tragfähige Wege oder systemische Wechselwirkungen suchen, können die lineare Suche nach der vorgesehenen Antwort als eng empfinden.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erzwungene episodische Taktung",
+      "why_it_may_bother_some_players": "Der Adventskalender lebt von einer Aufgabe pro Tag; Gruppen, die längere Sitzungen oder frei gewählte Pausen bevorzugen, können den Rhythmus als künstliche Begrenzung erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Ungleichmäßige Rätselschwierigkeit",
+      "why_it_may_bother_some_players": "Wie bei kuratierten Rätselserien können einzelne Aufgaben für eine Gruppe sofort durchschaubar sein, während andere ohne Hinweis kaum zugänglich wirken.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne gemeinsam visuelle und sprachliche Hinweise untersuchen und laut über Zusammenhänge nachdenken",
+      "Aha-Momente und feste Logikrätsel stärker schätzen als strategische Konkurrenz",
+      "ein fortlaufendes tägliches Rätselritual mit erzählerischer Rahmung mögen",
+      "bereit sind, ungewöhnliche Perspektiven auszuprobieren und falsche Hypothesen zu verwerfen",
+      "kooperative Erlebnisse ohne Zeitdruck und ohne direkte Konfrontation bevorzugen",
+      "mit einem im Wesentlichen einmaligen Erlebnis zufrieden sind"
+    ],
+    "less_suitable_for_players_who": [
+      "hohe Wiederholbarkeit oder langfristige strategische Entwicklung erwarten",
+      "offene Systeme mit mehreren gleichwertigen Lösungswegen bevorzugen",
+      "bei Denkblockaden oder schwer nachvollziehbaren Rätselsprüngen schnell frustriert sind",
+      "lieber konkurrieren, verhandeln oder direkte Konflikte austragen",
+      "nicht über viele kurze Etappen hinweg an einer fortlaufenden Erfahrung teilnehmen möchten",
+      "ungern erleben, dass stärkere Rätsler den gemeinsamen Lösungsprozess dominieren"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "puzzle_like",
+      "deduction_focused",
+      "thematic",
+      "focused",
+      "low_downtime",
+      "group_dependent",
+      "episodic",
+      "one_shot",
+      "story_driven"
+    ],
+    "similar_experience_tags": [
+      "cooperative_puzzle",
+      "escape_room_puzzle",
+      "episodic_deduction",
+      "story_driven_puzzle",
+      "advent_calendar_campaign"
+    ],
+    "primary_experience_family": "Kooperatives Escape-Rätsel",
+    "secondary_experience_families": [
+      "Episodisches Deduktionsspiel",
+      "Narrativ gerahmte Rätselkampagne",
+      "Adventskalender-Erlebnis"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "The Hidden Level ist ein kooperatives EXIT-Abenteuer, das eine fortlaufende Geschichte in 24 tägliche Rätselportionen zerlegt. Die Gruppe untersucht Texte, Bilder und physisches Kalendermaterial, teilt Beobachtungen, entwickelt Hypothesen und leitet einen Code ab, der den nächsten Abschnitt freigibt. Der Kernreiz sind kuratierte Aha-Momente und die Vorfreude auf die nächste Episode, nicht strategische Planung oder Wettbewerb. Zufall spielt praktisch keine Rolle; Unsicherheit entsteht aus verborgenen Zusammenhängen und noch verschlossenen Inhalten. Kommunikation ist in Gruppen wichtig, feste Züge und damit formale Wartezeiten gibt es kaum. Das Erlebnis passt zu Menschen, die Escape-Rätsel, gemeinsames Denken und ein tägliches Ritual mögen. Weniger passend ist es für Spieler, die hohe Wiederholbarkeit, offene Lösungswege oder direkte Konkurrenz suchen.",
+    "preference_match_signals": [
+      "mag kooperative Rätsel",
+      "mag Deduktion und Aha-Momente",
+      "mag episodische Geschichten",
+      "mag gemeinsames lautes Denken",
+      "mag Spiele mit wenig Zufall",
+      "mag Erlebnisse ohne direkte Konfrontation",
+      "mag kurze tägliche Spielabschnitte"
+    ],
+    "preference_mismatch_signals": [
+      "möchte hohe Wiederholbarkeit",
+      "mag keine festen Rätsellösungen",
+      "möchte strategische Langzeitplanung",
+      "mag keine gruppenabhängige Lösungsfindung",
+      "möchte direkte Konkurrenz",
+      "mag keine episodische Taktung",
+      "möchte mehrere offene Lösungswege"
+    ],
+    "comparison_keywords": [
+      "cooperative",
+      "escape_room",
+      "puzzle_solving",
+      "deduction",
+      "episodic",
+      "advent_calendar",
+      "story_driven",
+      "low_luck",
+      "communication",
+      "one_shot",
+      "hidden_clues",
+      "physical_puzzles"
+    ],
+    "embedding_text": "EXIT: The Game – Advent Calendar: The Hidden Level ist ein kooperatives Escape-Rätselerlebnis, das eine zusammenhängende Handlung in 24 kurze Tagesepisoden aufteilt. In jedem Abschnitt untersucht man neu zugängliche Texte, Bilder und physisches Kalendermaterial, sucht relevante Details, kombiniert Hinweise und leitet einen Code ab, der den nächsten Teil des Abenteuers freigibt. Die zentralen Entscheidungen betreffen die Auswahl plausibler Deutungen, das Testen von Hypothesen und die Frage, wann ein gestufter Hinweis genutzt werden soll. Es gibt keine Konkurrenz und praktisch keinen Zufall. Unsicherheit entsteht durch verborgene Informationen, mehrdeutige Details und die zunächst unbekannte Logik eines Rätsels. In Gruppen prägen Informationsaustausch und gemeinsames lautes Denken das Erlebnis; ohne feste Züge können alle gleichzeitig beobachten und überlegen. Spannung entsteht aus Denkblockaden, Aha-Momenten, erzählerischer Neugier und der täglichen Erwartung des nächsten Fachs, nicht aus Zeitdruck oder Angriffen. Das Thema ist eng mit dem Öffnen und Erkunden des Kalenders verbunden, auch wenn einzelne Aufgaben als konstruierte Denksportaufgaben erkennbar bleiben. Typische Emotionen sind Neugier, Frustration, Überraschung, Erleichterung und gemeinsames Erfolgserleben. Reibungspunkte sind die feste lineare Lösung, nahezu fehlende Wiederholbarkeit, schwankend empfundene Rätselschwierigkeit und das Risiko, dass ein schneller Rätsler die Gruppe dominiert. Besonders passend ist das Spiel für Menschen, die kooperative Escape-Aufgaben, episodische Geschichten, wenig Zufall und ein tägliches gemeinsames Ritual mögen."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Für diesen spezifischen Titel liegen nur begrenzt belastbare Detailinformationen zu einzelnen Rätseltypen und zur genauen Handlung vor; die Analyse stützt sich daher teilweise auf die etablierte Struktur der EXIT-Adventskalender.",
+      "Die wahrgenommene Schwierigkeit und die Stärke der erzählerischen Einbindung können je nach Rätselerfahrung und Gruppe deutlich variieren.",
+      "Die endgültige dramaturgische Wirkung des Endes ist ohne breit dokumentierte Erfahrungsberichte nur eingeschränkt beurteilbar."
+    ]
+  }
+}

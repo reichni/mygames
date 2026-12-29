@@ -1,0 +1,124 @@
+{
+  "id": 153773,
+  "name": "Carcassonne: Schafe & Hirten",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2014,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-6",
+  "bestPlayersRaw": "2-4",
+  "minPlaytime": 40,
+  "maxPlaytime": 40,
+  "complexity": 1.87,
+  "rating": 7.35,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag taktische Plättchenplatzierung",
+    "mag kontrolliertes Push-your-Luck",
+    "mag räumliche Mehrheitskonflikte",
+    "mag flexible Anpassung an Zufall",
+    "mag gemeinsame Spielpläne mit Positionsdruck",
+    "mag modulare Erweiterungen",
+    "mag kurze dramatische Risikomomente"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen abrupten Verlust angesammelter Punkte",
+    "mag keine verschärften Mehrheitskonflikte",
+    "möchte möglichst wenig Zufallseinfluss",
+    "mag keine zusätzlichen Wertungsdetails",
+    "erwartet von Erweiterungen grundlegende Systemveränderungen"
+  ],
+  "comparison_keywords": [
+    "tile_laying",
+    "push_your_luck",
+    "shepherds",
+    "spatial",
+    "majority",
+    "hills",
+    "vineyards",
+    "shared_board",
+    "tactical",
+    "reactive",
+    "risk_management",
+    "positional_pressure"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um Hirten, die auf Wiesen Schafherden vergrößern und rechtzeitig werten wollen, bevor ein Wolf den Ertrag zunichtemacht. Weinberge steigern den Wert benachbarter Klöster, während Hügel Gleichstände bei Gebietswertungen zugunsten der höher stehenden Figur entscheiden. Das vertraute Legespiel wird dadurch risikofreudiger, taktisch schärfer und bei Wiesen sowie Mehrheiten etwas konfrontativer.",
+    "core_hook": "Hirten verwandeln Wiesen in ein Push-your-Luck-Spiel, bei dem jede Vergrößerung der Herde mehr Punkte verspricht, aber ein gezogener Wolf den gesamten noch nicht gesicherten Ertrag vernichtet.",
+    "player_mindset": "Wie lange lasse ich meine Herde wachsen, wann sichere ich ihre Punkte, und wie nutze ich Hügel, Weinberge und neue Plättchen, ohne meine üblichen Mehrheiten und Bauprojekte aus den Augen zu verlieren?"
+  },
+  "compact_summary": "Schafe & Hirten erweitert Carcassonne um drei miteinander lose verbundene Module. Hirten werden auf Wiesen eingesetzt und bauen durch verdeckte Ziehungen Herden auf; nach jedem erfolgreichen Wachstum muss man zwischen weiterem Risiko und sofortiger Wertung wählen, während ein Wolf die gesamte ungesicherte Herde vernichtet. Hügel verschärfen Mehrheitskonflikte, weil eine dort stehende Figur Gleichstände gewinnt. Weinberge erhöhen den Wert benachbarter Klöster und schaffen neue lokale Platzierungsanreize. Das Erlebnis bleibt ein taktisches, interaktives Legespiel mit hoher Bedeutung der gemeinsamen Landschaft, erhält aber mehr Spannung, Zufall und kleine dramatische Ausschläge. Es passt zu Spielern, die flexible räumliche Entscheidungen, kontrolliertes Push-your-Luck und schärfere Positionskämpfe mögen, weniger zu Gruppen, die abrupten Punktverlust oder zusätzliche Wertungsdetails vermeiden möchten.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "das vertraute Carcassonne-Grundsystem um kurze Push-your-Luck-Entscheidungen ergänzen möchten",
+      "gerne zwischen sicherem Ertrag und freiwillig eingegangenem Verlustrisiko abwägen",
+      "räumliche Mehrheitskonflikte beobachten und taktische Positionsvorteile nutzen",
+      "auf zufällig entstehende Landschaften flexibel reagieren statt einen festen Plan abzuarbeiten",
+      "kleine dramatische Höhepunkte und gelegentliche Schadenfreude am Tisch mögen",
+      "modulare Erweiterungen bevorzugen, die den Grundablauf erhalten"
+    ],
+    "less_suitable_for_players_who": [
+      "den vollständigen Verlust angesammelter Punkte durch einen einzelnen Zufallszug stark frustrierend finden",
+      "Carcassonne möglichst friedlich und ohne verschärfte Gleichstandsregeln spielen möchten",
+      "zusätzliche Wertungsdetails bei Hügeln und Weinbergen vermeiden wollen",
+      "von einer Erweiterung eine grundlegende strategische Transformation statt punktueller Module erwarten",
+      "Push-your-Luck-Entscheidungen als wenig interessant oder zu glücksabhängig empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Vollständiger Verlust einer ungesicherten Herde",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein Wolf kann den gesamten bis dahin aufgebauten Herdenwert vernichten. Obwohl das erneute Ziehen freiwillig ist, kann sich der Verlust im Vergleich zu den schrittweisen Wertungen des Grundspiels abrupt anfühlen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Überzogenes Risiko beim Hirten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer den richtigen Zeitpunkt zum Sichern verpasst, verliert nicht nur Punkte, sondern hat die eingesetzte Figur zeitweise ohne Ertrag gebunden."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Hügel entscheiden Gleichstände allein",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein zuvor geteilter Mehrheitskonflikt kann durch die erhöhte Figur eindeutig zugunsten eines Spielers ausgehen, was defensive oder friedliche Gruppen als schärfer als das Grundspiel empfinden können."
+    },
+    {
+      "type": "fiddliness",
+      "aspect": "Zusätzliche Wertungsdetails",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Hügel müssen bei Gleichständen und Weinberge bei Klosterwertungen berücksichtigt werden. Das ist überschaubar, erhöht aber die Zahl kleiner Ausnahmen und Prüfungen."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedlicher Nutzen der Module",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Nicht jede Partie bietet allen Spielern gleich attraktive Hirten-, Hügel- oder Weinberggelegenheiten, da deren Nutzen stark von zufällig gezogenen Plättchen und der entstehenden Landschaft abhängt."
+    }
+  ]
+}

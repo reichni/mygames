@@ -1,0 +1,120 @@
+{
+  "id": 1465,
+  "name": "Wizard Deluxe",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1984,
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 45,
+  "maxPlaytime": 45,
+  "complexity": 1.7,
+  "rating": 7.01,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 7,
+    "thematic_integration": 2,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag taktische Stichspiele",
+    "mag hohe indirekte Spielerinteraktion",
+    "mag Wahrscheinlichkeitsabschätzung",
+    "mag Informationsverfolgung",
+    "mag präzise Zielerfüllung",
+    "mag geringe Downtime",
+    "mag wechselnde Ziele zwischen Gewinnen und Verlieren"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen relevanten Kartenzufall",
+    "mag keine harten Strafen für knapp verfehlte Ziele",
+    "sucht starke thematische Immersion",
+    "mag keine verdeckte Information",
+    "möchte langfristigen Aufbau statt taktischer Runden",
+    "mag keine Stichspiele"
+  ],
+  "comparison_keywords": [
+    "trick_taking",
+    "exact_bidding",
+    "prediction",
+    "high_interaction",
+    "tactical",
+    "card_counting",
+    "hidden_information",
+    "variable_trump",
+    "special_cards",
+    "low_downtime",
+    "precision_scoring",
+    "reactive"
+  ],
+  "short_profile": {
+    "elevator_description": "Wizard ist ein Stichspiel, in dem man vor jeder Runde exakt vorhersagt, wie viele Stiche man erzielen wird. Mit wachsender Kartenhand steigen Informationsmenge und Planungsraum, während Trumpfwechsel sowie Zauberer und Narren sichere Hierarchien gezielt durchbrechen. Der Reiz liegt nicht im Sammeln möglichst vieler Stiche, sondern darin, die eigene Ansage trotz gegnerischer Eingriffe punktgenau zu erfüllen.",
+    "core_hook": "Jeder zusätzliche oder fehlende Stich kann die eigene Prognose ruinieren, sodass Gewinnen und absichtliches Verlieren von Stichen gleichermassen wichtig sind.",
+    "player_mindset": "Welche Karten ergeben realistische Stiche, wann setze ich meine Extreme ein, und wie verhindere ich sowohl zu wenige als auch zu viele Erfolge?"
+  },
+  "compact_summary": "Wizard ist ein kompetitives Stichspiel, bei dem vor jeder Runde die exakte Zahl eigener Stiche angesagt wird. Entscheidend ist daher nicht maximale Kartenstärke, sondern die Fähigkeit, genau genug zu gewinnen und danach weitere Stiche zu vermeiden. Wechselnder Trumpf, Bedienpflicht sowie Zauberer und Narren erzeugen taktische Brüche und verlangen laufende Anpassung. Die Interaktion ist hoch: Ansagen legen Ziele offen, und jede ausgespielte Karte kann einem Gegner einen benötigten Stich nehmen oder einen unerwünschten aufzwingen. Zufällige Hände beeinflussen einzelne Runden deutlich, während Kartenlesen, Timing und Prognose über die Partie viel Kontrolle vermitteln. Das Spiel passt zu Menschen, die klassische Stichlogik, Wahrscheinlichkeitsabschätzung und knappe Zielerfüllung mögen; weniger zu Gruppen, die starke Thematik, vollständige Planbarkeit oder milde Fehlerfolgen suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "klassische Stichspiele mögen, aber ein individuelles Prognoseziel statt bloss möglichst vieler Stiche suchen",
+      "gerne Kartenverteilungen, Ansagen und gegnerische Absichten beobachten",
+      "Freude an taktischer Anpassung und präzisem Timing haben",
+      "Spannung aus knappen, punktgenauen Zielen mögen",
+      "mit moderatem Kartenglück umgehen können und Können über mehrere Runden wirksam sehen möchten",
+      "auch das absichtliche Verlieren eines Stichs als interessante Aufgabe empfinden"
+    ],
+    "less_suitable_for_players_who": [
+      "verdeckte Karteninformation und wechselnde Handstärke als unfair empfinden",
+      "eine starke thematische Einbettung oder fortlaufende Geschichte erwarten",
+      "harte Punktestrafen für knapp verfehlte Ziele frustrierend finden",
+      "Stichspielkonventionen und das fortlaufende Merken ausgespielter Karten nicht mögen",
+      "möglichst solitär planen möchten, ohne dass andere ihre Ziele gezielt stören",
+      "vor allem langfristigen Aufbau statt wiederholter taktischer Einzelrunden suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Ungleich starke Kartenhände und volatile kurze Runden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Einzelne Hände können sehr leicht oder kaum zuverlässig einzuschätzen sein; besonders in kleinen Runden haben wenige Karten und Sonderkarten überproportionalen Einfluss."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Deutliche Strafe für eine um einen Stich verfehlte Ansage",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein kleiner Prognose- oder Timingfehler kann den Bonus der gesamten Runde kosten und gegenüber einer exakten Ansage eine grosse Punktelücke erzeugen."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Begrenzte Berechenbarkeit gegnerischer Karten",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Auch sorgfältiges Kartenlesen kann nicht vollständig verhindern, dass eine unbekannte Sonderkarte oder ungewöhnliche Farbverteilung den Plan durchkreuzt."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend dekorative Fantasy-Rahmung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer eine ausgeprägte Rollenidentität oder erzählerische Entwicklung erwartet, findet hauptsächlich ein abstraktes Stich- und Prognosesystem."
+    }
+  ]
+}

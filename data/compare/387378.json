@@ -1,0 +1,126 @@
+{
+  "id": 387378,
+  "name": "MLEM - Die Astrokatzen",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2024,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 30,
+  "maxPlaytime": 60,
+  "complexity": 1.75,
+  "rating": 7.14,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 3,
+    "tactical_adaptation": 7,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 4,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 6,
+    "player_agency": 5,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag Push-your-Luck",
+    "mag Würfelspannung",
+    "mag taktische Anpassung",
+    "mag gemeinsames Mitfiebern",
+    "mag kurze Risikodilemmata",
+    "mag leichte soziale Interaktion",
+    "mag emergente Missgeschicke"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "möchte hohe langfristige Planbarkeit",
+    "möchte vollständige Kontrolle über eigene Ergebnisse",
+    "sucht strategische Tiefe und komplexe Kombinationen",
+    "mag keine wiederkehrenden Spielabläufe",
+    "mag keine abrupten Rückschläge"
+  ],
+  "comparison_keywords": [
+    "push_your_luck",
+    "dice",
+    "shared_risk",
+    "individual_exit",
+    "tactical",
+    "swingy",
+    "low_downtime",
+    "probability_management",
+    "racing",
+    "communal_tension",
+    "light_interaction",
+    "cat_theme"
+  ],
+  "short_profile": {
+    "elevator_description": "Alle schicken ihre Katzen gemeinsam in einer Rakete ins All, während ein wechselnder Kommandant würfelt und passende Würfel für den weiteren Flug einsetzt. Nach jeder Etappe entscheidet jede Person, ob ihre Katze auf einem Himmelskörper aussteigt oder für höhere Belohnungen und ein wachsendes Absturzrisiko an Bord bleibt. Der Reiz liegt im gemeinsamen Mitfiebern, im Einschätzen von Wahrscheinlichkeiten und in der oft komischen Schadenfreude, wenn eine überambitionierte Mission scheitert.",
+    "core_hook": "Alle sitzen in derselben riskanten Rakete, doch jede Person entscheidet selbst, wann ihre Katze aussteigt und ihre Punkte sichert.",
+    "player_mindset": "Wie wahrscheinlich erreicht die Rakete noch ein lohnenderes Ziel, wann sollte ich meine Katze retten, und wie nutze ich ihre Fähigkeit am besten?"
+  },
+  "compact_summary": "MLEM – Die Astrokatzen ist ein leichtes Push-your-Luck-Spiel, in dem mehrere Katzen dieselbe Rakete besteigen. Der wechselnde Kommandant würfelt und setzt passende Würfel ein, um weiter ins All vorzudringen; jede Person entscheidet selbst, wann ihre Katze aussteigt und Punkte sichert. Weiter entfernte Ziele sind attraktiver, doch der schrumpfende Würfelpool macht einen gemeinsamen Absturz zunehmend wahrscheinlich. Die Interaktion ist mittelstark und überwiegend indirekt: Alle an Bord teilen Würfe und Risiken, konkurrieren aber um Ziele und Wertungen. Katzenfähigkeiten schaffen taktische Anpassung, während langfristige Planung und vollständige Kontrolle begrenzt bleiben. Das Spiel fühlt sich gespannt, verspielt und oft komisch an, mit wenig wahrgenommener Wartezeit. Es passt besonders zu Gruppen, die Würfeldrama, kalkulierbares Risiko, gemeinsames Mitfiebern und deutliche Glücksschwankungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Push-your-Luck-Entscheidungen mit klar sichtbarer steigender Gefahr mögen",
+      "gemeinsam über Würfelwürfe jubeln und stöhnen möchten",
+      "leichte Wahrscheinlichkeitsabwägung statt langfristiger Strategie bevorzugen",
+      "auch bei Konkurrenz zeitweise ein gemeinsames Schicksal reizvoll finden",
+      "taktische Katzenfähigkeiten in einem zugänglichen Grundsystem mögen",
+      "mit deutlichen Glücksschwankungen und gelegentlicher Schadenfreude entspannt umgehen"
+    ],
+    "less_suitable_for_players_who": [
+      "Ergebnisse möglichst vollständig durch langfristige Planung kontrollieren möchten",
+      "starke Würfelschwankungen als unfair empfinden",
+      "außerhalb der aktiven Rolle jederzeit gleich viel Entscheidungsmacht erwarten",
+      "eine tiefgreifende strategische Entwicklung oder komplexe Kombinationen suchen",
+      "wiederholte Push-your-Luck-Abläufe schnell als gleichförmig erleben",
+      "abrupt gescheiterte Missionen eher frustrierend als unterhaltsam finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Würfel können ganze Missionen abrupt beenden",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Auch eine vernünftige Risikoeinschätzung schützt nicht vor einem einzelnen unpassenden Wurf, wodurch Ergebnis und Punktabstände stark schwanken können."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Passagiere kontrollieren die Flugführung nur begrenzt",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer nicht Kommandant ist, entscheidet hauptsächlich über Fähigkeit und Ausstieg, während eine andere Person die Würfel für die gemeinsame Rakete auswählt."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Wiederkehrender Missionsablauf",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Der Kernzyklus aus Würfeln, Einsetzen und Aussteigen verändert sich nur durch Fähigkeiten, Ziele und Ergebnisse; wer starke mechanische Entwicklung erwartet, kann ihn als gleichförmig empfinden."
+    },
+    {
+      "type": "other",
+      "aspect": "Ungleich verteilte Entscheidungsmacht",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Die Kommandantenrolle bietet mehr taktische Kontrolle als das Mitfliegen, obwohl alle Katzen dieselben Konsequenzen tragen."
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Missionen und Partieende können antiklimaktisch ausfallen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Ein schlechter Wurf kann einen erwarteten Höhepunkt sofort beenden, sodass die Schlussphase je nach Verlauf eher komisch als befriedigend wirkt."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": 198740,
+  "name": "Lovecraft Letter",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2017,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 5,
+  "maxPlaytime": 15,
+  "complexity": 1.43,
+  "rating": 7.21,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 5,
+    "group_dependency": 6,
+    "downtime": 3,
+    "parallel_play": 2,
+    "humor": 6,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 5,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag Bluff und soziale Deduktion",
+    "mag taktische Anpassung",
+    "mag Push-your-Luck",
+    "mag kurze konfrontative Runden",
+    "mag thematisch begründete Risikomechanismen",
+    "akzeptiert Spielereliminierung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "mag keine direkte Konfrontation",
+    "möchte langfristig planen",
+    "mag keine Spielereliminierung",
+    "möchte vollständige Kontrolle",
+    "mag keine Memory-Elemente"
+  ],
+  "comparison_keywords": [
+    "social_deduction",
+    "bluffing",
+    "high_interaction",
+    "take_that",
+    "player_elimination",
+    "push_your_luck",
+    "hidden_information",
+    "tactical",
+    "swingy",
+    "low_downtime",
+    "cosmic_horror",
+    "sanity_checks"
+  ],
+  "short_profile": {
+    "elevator_description": "Man zieht jeweils eine Karte, spielt eine von zwei Handkarten aus und versucht, die übrigen Personen durch Deduktion, riskante Effekte oder direkte Treffer aus der Runde zu drängen. Die bekannte Minimalstruktur von Love Letter wird durch Wahnsinnskarten erweitert, die mächtige Möglichkeiten eröffnen, zugleich aber das eigene Ausscheiden provozieren können. Das Ergebnis ist ein schnelles, konfrontatives Bluff- und Deduktionsspiel mit deutlichen Glücksschwankungen und schwarzhumorigen Wendungen.",
+    "core_hook": "Mächtige Wahnsinnseffekte verführen zum Risiko, doch jede weitere Wahnsinnskarte erhöht die Gefahr, beim nächsten Zug an der eigenen geistigen Instabilität zu scheitern.",
+    "player_mindset": "Welche Karten könnten die anderen halten, wem kann ich mit meiner knappen Information trauen, und lohnt sich ein stärkerer Wahnsinnseffekt trotz des wachsenden Risikos, selbst auszuscheiden?"
+  },
+  "compact_summary": "Lovecraft Letter ist ein kompaktes Bluff-, Deduktions- und Angriffsspiel, in dem man eine Karte zieht, eine von zwei Handkarten ausspielt und gegnerische Hände zu enttarnen oder zu eliminieren versucht. Sichtbare Ablagen, Karteneffekte und Verhalten liefern Hinweise, doch Ziehglück und verborgene Informationen halten die Lage unsicher. Wahnsinnskarten sind der besondere Kern: Sie ermöglichen stärkere Effekte, erhöhen aber durch spätere Stabilitätsprüfungen das Risiko eines abrupten Selbstausscheidens. Das Spiel ist sehr interaktiv, taktisch, persönlich und emotional spitz; langfristige Planung spielt kaum eine Rolle. Kurze Züge begrenzen Wartezeit, obwohl früh Eliminierte bis zum Rundenende zuschauen. Es passt zu Gruppen, die direkte Angriffe, Bluff, Schadenfreude und kalkulierte Risiken mögen und deutliche Glücksschwankungen akzeptieren.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Spiele mit sehr hoher direkter Interaktion mögen",
+      "aus wenigen Hinweisen Wahrscheinlichkeiten und gegnerische Handkarten ableiten möchten",
+      "Bluff, Anschuldigungen und spielerische Schadenfreude am Tisch genießen",
+      "Push-your-Luck-Entscheidungen mit der Möglichkeit eines abrupten Scheiterns reizvoll finden",
+      "kurze Runden bevorzugen, in denen Fehler und Glückstreffer sofortige Folgen haben",
+      "thematisch begründete Regelvarianten gegenüber rein dekorativem Horror schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien und den Aufbau eines eigenen Spielbereichs suchen",
+      "direkte Angriffe oder Spielereliminierung frustrierend finden",
+      "starke Ergebnisschwankungen durch Kartenziehen und Prüfungen vermeiden möchten",
+      "vollständige Kontrolle und verlässlich planbare Züge erwarten",
+      "sich ungern Karteninformationen merken oder andere Personen bluffend lesen",
+      "mit kosmischem Horror und Wahnsinn als Thema wenig anfangen können"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "luck_swings",
+      "aspect": "Abrupte Ausfälle durch Ziehglück und Stabilitätsprüfungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine Runde kann trotz guter Deduktion durch einen glücklichen Blindtreffer oder eine misslungene Prüfung enden. Wer kurze, dramatische Varianz nicht mag, kann dies als willkürlich empfinden."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Persönliche Angriffe und direkte Eliminierung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Viele Effekte wählen eine konkrete Person als Ziel und können sie sofort aus der Runde entfernen. Konfliktscheue Gruppen könnten die Angriffe als unangenehm statt spielerisch empfinden."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Warten nach früher Eliminierung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer früh ausscheidet, trifft bis zum Rundenende keine Entscheidungen mehr. Die Runden sind zwar kurz, vollständige Spielereliminierung bleibt aber Bestandteil des Erlebnisses."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Nutzen sichtbarer und kurzzeitig bekannter Informationen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer Ablagen, frühere Aussagen und aufgedeckte Hände schlecht behält, verliert einen Teil der deduktiven Kontrolle und ist stärker auf Vermutungen angewiesen."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst enge Grundschleife",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Jeder Zug folgt derselben sehr knappen Struktur, und viele Karteneffekte kehren häufig wieder. Wer breite strategische Entwicklung erwartet, kann die Wiederholung trotz wechselnder Situationen als begrenzt empfinden."
+    }
+  ]
+}

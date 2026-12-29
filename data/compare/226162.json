@@ -1,0 +1,124 @@
+{
+  "id": 226162,
+  "name": "Frantic Troublemaker Add-On",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2017,
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "recommendedPlayersRaw": "3-8",
+  "bestPlayersRaw": "4-6",
+  "minPlaytime": 5,
+  "maxPlaytime": 45,
+  "complexity": 1.0,
+  "rating": 7.71,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 7,
+    "confrontation": 8,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 9,
+    "luck_influence": 8,
+    "communication": 5,
+    "group_dependency": 8,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 8,
+    "emotional_intensity": 8,
+    "thematic_integration": 1,
+    "narrative_emergence": 5,
+    "player_agency": 5,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 8
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag Take-that-Effekte",
+    "mag starke Wendungen",
+    "mag Schadenfreude und lebhafte Tischreaktionen",
+    "mag kurze Züge",
+    "mag chaotische Kartenspiele"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen starken Zufall",
+    "mag keine direkte Konfrontation",
+    "möchte langfristig planen",
+    "mag kein Bash-the-Leader",
+    "möchte hohe Kontrolle über den eigenen Fortschritt",
+    "mag keine gruppenabhängige Schadenfreude"
+  ],
+  "comparison_keywords": [
+    "take_that",
+    "high_interaction",
+    "card_shedding",
+    "tactical",
+    "reactive",
+    "chaotic",
+    "swingy",
+    "bash_the_leader",
+    "low_downtime",
+    "group_dependent",
+    "humorous",
+    "comeback_friendly"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Frantic um zusätzliche Karten, die das ohnehin konfrontative Ablegen stärker mit Störungen, überraschenden Effekten und gezielter Schadenfreude anreichern. Man versucht weiterhin, die eigene Hand loszuwerden, muss aber häufiger auf Eingriffe der anderen und neue Karteneffekte reagieren. Das Ergebnis ist chaotisch, laut und stärker auf gemeinsame Unterhaltung als auf verlässliche Planung ausgerichtet.",
+    "core_hook": "Das Add-on verschärft Frantics Kernidee, dass nahezu jeder Fortschritt durch eine unerwartete Gemeinheit oder Regelverdrehung wieder ins Wanken geraten kann.",
+    "player_mindset": "Wie werde ich meine Karten schnell los, wen kann ich im richtigen Moment behindern und wie halte ich genug Flexibilität für den nächsten überraschenden Effekt?"
+  },
+  "compact_summary": "Frantic Troublemaker Add-On erweitert das Grundspiel um weitere störende und überraschende Karteneffekte. Die Kernaktivität bleibt das schnelle Ablegen der eigenen Hand, doch Timing, Zielwahl und spontane Reaktion werden wichtiger, weil Gegner und neue Effekte Fortschritt abrupt umkehren können. Die Interaktion ist sehr hoch und überwiegend konfrontativ: Führende Spieler werden gezielt gebremst, starke Karten provozieren Vergeltung und Schadenfreude. Langfristige Planung spielt eine geringe Rolle; Kartenglück, verdeckte Hände und wechselnde Bedingungen erzeugen hohe Unsicherheit und gute Aufholmöglichkeiten. Züge bleiben meist kurz, während Tischgespräche und emotionale Reaktionen einen großen Teil der Unterhaltung ausmachen. Das Add-on passt zu konfliktfesten Gruppen, die chaotische Wendungen und spielerische Gemeinheiten mögen, weniger zu Spielern mit hohem Kontrollbedürfnis.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Gemeinheiten und spielerische Schadenfreude als Teil des gemeinsamen Vergnügens mögen",
+      "lieber spontan auf wechselnde Kartenlagen reagieren als langfristige Pläne ausarbeiten",
+      "starke Wendungen und unsichere Endphasen unterhaltsam finden",
+      "kurze, leicht erfassbare Entscheidungen mit hoher sozialer Wirkung mögen",
+      "Frantics chaotischen und konfrontativen Charakter gezielt verstärken möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst viel Kontrolle über den eigenen Fortschritt behalten möchten",
+      "gezielte Angriffe oder wiederholtes Bremsen führender Spieler frustrierend finden",
+      "ein strategisch tiefes Handmanagementspiel erwarten",
+      "starke Zufallsschwankungen als unfair empfinden",
+      "in ihrer Gruppe Konflikte und Schadenfreude nur ungern spielerisch austragen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "take_that",
+      "aspect": "Gezielte und wiederholte Störaktionen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer persönliche Zielwahl oder das Zerstören eines unmittelbar bevorstehenden Erfolgs unangenehm findet, kann die zusätzlichen Effekte als frustrierend erleben."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Starke Wendungen durch Karten und Effekte",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Gute Entscheidungen können durch einen passenden gegnerischen Effekt oder einen glücklichen Zug deutlich relativiert werden."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Fokus auf Spieler mit wenigen Handkarten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer sichtbar vorne liegt, kann wiederholt von mehreren Seiten gebremst werden, was den Abschluss hinauszögert und sich unfair anfühlen kann."
+    },
+    {
+      "type": "group_dependency",
+      "aspect": "Humor setzt konfliktfeste Mitspieler voraus",
+      "severity": "major",
+      "why_it_may_bother_some_players": "In Gruppen, die Schadenfreude und direkte Angriffe nicht gemeinsam tragen, kann die beabsichtigte Komik in gereizte Stimmung umschlagen."
+    },
+    {
+      "type": "low_control",
+      "aspect": "Begrenzte langfristige Steuerbarkeit",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Erweiterung belohnt Improvisation, bietet aber wenig Sicherheit, dass ein sorgfältig vorbereiteter Zug tatsächlich Bestand hat."
+    }
+  ]
+}

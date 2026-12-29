@@ -1,0 +1,120 @@
+{
+  "id": 12942,
+  "name": "No thanks!",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2004,
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "recommendedPlayersRaw": "3-7",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.13,
+  "rating": 7.08,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 4,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 5,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 4,
+    "emotional_intensity": 6,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 2,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag hohe indirekte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag Risikomanagement",
+    "mag kurze Entscheidungen mit wenig Downtime",
+    "mag unvollständige Information",
+    "mag das Lesen gegnerischer Interessen",
+    "mag abstrakte Kartenspiele"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen relevanten Kartenzufall",
+    "möchte langfristige Aufbauplanung",
+    "mag keine konfrontative Schadenfreude",
+    "möchte vielfältige Aktionsmöglichkeiten",
+    "bevorzugt stark integrierte Themen",
+    "mag keine verdeckten Ressourcenstände"
+  ],
+  "comparison_keywords": [
+    "high_interaction",
+    "tactical",
+    "risk_management",
+    "push_your_luck",
+    "timing",
+    "hidden_resources",
+    "set_sequences",
+    "shared_offer",
+    "low_downtime",
+    "abstract",
+    "opponent_reading",
+    "resource_pressure"
+  ],
+  "short_profile": {
+    "elevator_description": "Reihum entscheidet man, ob man eine offen ausliegende Zahlenkarte nimmt oder einen knappen Chip bezahlt, um sie weiterzureichen. Karten bringen grundsätzlich Minuspunkte, doch bei zusammenhängenden Zahlenfolgen zählt nur die niedrigste Karte; dadurch können zunächst unerwünschte Karten später wertvoll werden. Das Spiel fühlt sich wie eine schnelle, zugängliche Mischung aus Risikokalkulation, Timing und gegenseitigem Unter-Druck-Setzen an.",
+    "core_hook": "Jede abgelehnte Karte wird durch zusätzliche Chips attraktiver, während niemand genau weiß, wer sie am Ende wirklich nehmen muss.",
+    "player_mindset": "Wie lange kann ich diese Karte weiterreichen, bevor meine Chips ausgehen, und für wen am Tisch ist sie gefährlich oder überraschend nützlich?"
+  },
+  "compact_summary": "No Thanks! kreist um eine einzige Entscheidung: eine offene Zahlenkarte nehmen oder einen knappen Chip bezahlen, um sie weiterzureichen. Karten sind Minuspunkte, doch in zusammenhängenden Reihen zählt nur die niedrigste Zahl; außerdem erhält der Nehmende alle auf der Karte gesammelten Chips. Dadurch werden Timing, Chipökonomie und das Lesen fremder Auslagen wichtiger als die schlichte Kartenhöhe. Die Interaktion ist hoch, aber überwiegend indirekt: Man verteuert Problemkarten, nimmt anderen günstige Anschlüsse weg und schätzt verdeckte Chipreserven. Zufällige Kartenreihenfolge und ungesehen entfernte Zahlen verhindern sichere Planung, während die kurzen Züge kaum Wartezeit erzeugen. Das Spiel passt besonders zu Spielern, die taktische Risikokalkulation, leichte Schadenfreude und elegante Entscheidungen unter unvollständiger Information mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "knappe, wiederkehrende Entscheidungen mit mehreren taktischen Ebenen mögen",
+      "gerne sichtbare Interessen und vermutete Ressourcen der Mitspieler beobachten",
+      "Freude an Risikomanagement und dem richtigen Zeitpunkt zum Nachgeben haben",
+      "leichte indirekte Konfrontation und Schadenfreude am Tisch mögen",
+      "mit unvollständiger Information und unsicheren Wahrscheinlichkeiten kalkulieren möchten",
+      "schnelle Abläufe mit sehr wenig Wartezeit bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Strategien mit vielen unterschiedlichen Aktionsmöglichkeiten suchen",
+      "zufällig fehlende Schlüsselzahlen als unfair empfinden",
+      "keine Freude daran haben, anderen unangenehme Entscheidungen zuzuschieben",
+      "vollständig berechenbare Ressourcenstände bevorzugen",
+      "abstrakte Zahlenspiele ohne ausgeprägtes Thema wenig ansprechend finden",
+      "wiederkehrende binäre Entscheidungen schnell als monoton erleben"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Entscheidende Anschlusszahlen können fehlen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine vernünftig aufgebaute Kartenfolge kann teuer bleiben, weil die benötigte Zahl ungesehen aus dem Spiel entfernt wurde oder zu spät erscheint."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Verdeckte Chipvorräte erschweren exakte Kalkulation",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer vollständige Berechenbarkeit bevorzugt, kann es als störend empfinden, dass die Zahlungsfähigkeit der anderen nur geschätzt oder erinnert werden kann."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Schlechtes Chipmanagement kann die Wahlfreiheit abrupt beenden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Einige unnötige Ablehnungen können dazu führen, dass man später eine sehr ungünstige Karte zwingend nehmen muss."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Ständig wiederkehrende binäre Entscheidung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Spieler, die vielfältige Aktionsarten oder langfristige Aufbaupfade suchen, können den engen Entscheidungsrahmen trotz seiner taktischen Tiefe als repetitiv empfinden."
+    }
+  ]
+}

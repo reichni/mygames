@@ -1,0 +1,132 @@
+{
+  "id": 21385,
+  "name": "Carcassonne: Türme & Gauner",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2006,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 60,
+  "maxPlaytime": 60,
+  "complexity": 2.16,
+  "rating": 6.61,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 4,
+    "group_dependency": 7,
+    "downtime": 3,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 5,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag räumliche Bedrohungen",
+    "mag gezielte Angriffe",
+    "mag politisches Tischgespräch",
+    "mag opportunistisches Timing",
+    "mag sichtbare Abschreckung"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "mag kein Take-that",
+    "möchte langfristige Pläne ungestört verfolgen",
+    "mag keine gruppenabhängigen Vergeltungsdynamiken",
+    "lehnt Bash-the-Leader ab",
+    "mag keine harten Figurenverluste"
+  ],
+  "comparison_keywords": [
+    "tile_laying",
+    "tower_range",
+    "meeple_capture",
+    "high_interaction",
+    "direct_conflict",
+    "spatial",
+    "tactical",
+    "take_that",
+    "ransom",
+    "retaliation",
+    "positional_pressure",
+    "group_dependent"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Carcassonne um Türme, die schrittweise wachsen und gegnerische Gefolgsleute in zunehmender Entfernung gefangen nehmen können. Dadurch wird das vertraute Legen und Besetzen der Landschaft deutlich konfrontativer: Figuren sind nicht mehr nur durch Mehrheiten bedroht, sondern können aktiv vom Plan entfernt und später ausgetauscht oder freigekauft werden. Das Spielgefühl wird taktischer, aggressiver und stärker von gegenseitiger Abschreckung geprägt.",
+    "core_hook": "Wachsende Türme verwandeln die friedliche Landschaft in ein Netz aus Gefahrenzonen, in denen Gefolgsleute gefangen genommen und als Verhandlungsmasse eingesetzt werden.",
+    "player_mindset": "Wo kann ich einen Turm so ausbauen, dass ich eine wertvolle gegnerische Figur erreiche, ohne meinen eigenen Gefolgsleuten eine ebenso gefährliche Angriffsfläche zu bieten?"
+  },
+  "compact_summary": "Türme & Gauner macht Carcassonne durch wachsende Türme deutlich direkter. Beim Ausbau eines Turms kann eine gegnerische Figur innerhalb seiner horizontalen oder vertikalen Reichweite gefangen werden; Gefangene werden später ausgetauscht oder gegen Punkte zurückgekauft. Dadurch beobachtet man ständig Sichtlinien, wertvolle gegnerische Projekte und mögliche Vergeltung. Die Erweiterung bleibt vom zufälligen Plättchenzug geprägt, bietet bei Angriffsziel, Timing und Sicherung eines Turms aber hohe taktische Kontrolle. Das Spielgefühl ist angespannt, opportunistisch und gruppenabhängig, mit mehr Schadenfreude, Frust und politischem Tischgespräch als im Grundspiel. Es passt besonders zu Spielern, die räumliche Drohungen und direkte Eingriffe mögen, weniger zu Gruppen, die Carcassonne als friedliches Aufbauspiel bevorzugen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Carcassonne bewusst direkter und konfrontativer erleben möchten",
+      "gerne ständig beobachten, welche gegnerischen Figuren räumlich verwundbar sind",
+      "Freude an taktischem Timing, Abschreckung und Vergeltungsdrohungen haben",
+      "gezielte Eingriffe in gegnerische Pläne als spannenden Teil des Spiels mögen",
+      "mit sichtbaren Gefahrenzonen und orthogonalen Reichweiten gerne räumlich planen",
+      "gruppenabhängige Verhandlungen über Austausch und Rückkauf interessant finden"
+    ],
+    "less_suitable_for_players_who": [
+      "Carcassonne vor allem als ruhiges, indirektes Legespiel schätzen",
+      "das Entfernen eigener Figuren aus laufenden Projekten stark frustrierend finden",
+      "Take-that und persönliche Vergeltungsdynamiken vermeiden möchten",
+      "möglichst ungestört langfristige Landschaftsprojekte verfolgen wollen",
+      "Bash-the-Leader- oder Kingmaking-Situationen grundsätzlich ablehnen",
+      "zusätzliche Reichweitenprüfungen auf einem wachsenden Spielplan lästig finden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Gezieltes Entfernen gegnerischer Gefolgsleute",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine Figur aus einem lange aufgebauten oder punkteträchtigen Projekt zu verlieren, kann deutlich persönlicher und härter wirken als die indirekte Konkurrenz des Grundspiels."
+    },
+    {
+      "type": "take_that",
+      "aspect": "Angriffe können primär dem Schaden eines Gegners dienen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Nicht jede Gefangennahme verbessert die eigene Position im gleichen Maß; Spieler, die destruktive Züge ablehnen, können solche Entscheidungen als unnötig aggressiv empfinden."
+    },
+    {
+      "type": "bash_the_leader",
+      "aspect": "Sichtbare Führung lädt zu koordinierten Angriffen ein",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Da wertvolle Figuren und große Projekte offen erkennbar sind, können mehrere Spieler ihre Turmangriffe auf denselben führenden Gegner konzentrieren."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Zielwahl kann den Ausgang zwischen anderen Spielern beeinflussen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein Spieler ohne eigene realistische Siegchance kann durch die Gefangennahme einer Schlüsselfigur bestimmen, welcher Konkurrent eine entscheidende Wertung erhält."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Exponierte Figuren bleiben über längere Zeit verwundbar",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine übersehene Turmlinie kann nicht nur Punkte kosten, sondern auch den knappen Figurenvorrat reduzieren und weitere Optionen einschränken."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Bedrohungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Bei mehreren hohen Türmen müssen zahlreiche horizontale und vertikale Linien sowie der relative Wert möglicher Gefangener geprüft werden."
+    }
+  ]
+}

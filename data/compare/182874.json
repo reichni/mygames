@@ -1,0 +1,133 @@
+{
+  "id": 182874,
+  "name": "Grand Austria Hotel",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2015,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-3",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 60,
+  "maxPlaytime": 120,
+  "complexity": 3.19,
+  "rating": 7.96,
+  "experience_profile": {
+    "interaction": 5,
+    "tension": 7,
+    "confrontation": 3,
+    "planning": 8,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 7,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag anspruchsvolle Ressourcenoptimierung",
+    "mag Engine- und Combo-Aufbau",
+    "mag langfristige Planung mit taktischer Anpassung",
+    "mag indirekte Konkurrenz um gemeinsame Angebote",
+    "mag hohe Entscheidungsdichte",
+    "mag variable Aktionsstärken durch Würfel",
+    "mag belohnende Kettenzüge"
+  ],
+  "preference_mismatch_signals": [
+    "möchte sehr wenig Downtime",
+    "mag keine komplexen Optimierungszüge",
+    "mag keinen Zufall bei Aktionsmöglichkeiten",
+    "möchte starke direkte Interaktion",
+    "möchte Fehler leicht korrigieren können",
+    "sucht starkes narratives Eintauchen"
+  ],
+  "comparison_keywords": [
+    "dice_action_selection",
+    "optimization",
+    "engine_building",
+    "combo_building",
+    "resource_management",
+    "indirect_interaction",
+    "shared_action_pool",
+    "tactical_adaptation",
+    "long_term_planning",
+    "card_synergies",
+    "high_downtime",
+    "high_agency",
+    "variable_setup"
+  ],
+  "short_profile": {
+    "elevator_description": "Man betreibt ein Wiener Hotel, lockt Gäste ins Café, erfüllt ihre Speisewünsche und bringt sie anschließend in passend vorbereiteten Zimmern unter. Würfel bestimmen, welche Aktionsarten in einer Runde besonders ergiebig sind, während Personal, Gäste und Zimmer zu einer punkteträchtigen Hotelmaschine verzahnt werden. Das Spiel fühlt sich planungsintensiv und belohnend an, verlangt aber regelmäßig taktische Kurskorrekturen.",
+    "core_hook": "Ein gemeinsamer Würfelpool macht dieselbe Aktion umso stärker, je häufiger ihr Wert gewürfelt wurde, doch jeder Zugriff schwächt sie für alle Nachfolgenden.",
+    "player_mindset": "Wie verknüpfe ich verfügbare Würfelaktionen, Gästewünsche, Zimmerfarben und Personalfähigkeiten so, dass mein Hotel effizient läuft, ohne an Geld, Platz oder Zugreihenfolge zu scheitern?"
+  },
+  "compact_summary": "Grand Austria Hotel ist ein verzahntes Optimierungs-Eurogame, in dem Gäste aufgenommen, mit passenden Speisen versorgt und in vorbereiteten Zimmern untergebracht werden. Ein gemeinsamer Würfelpool bestimmt die Stärke der verfügbaren Aktionen; jede Auswahl schwächt die entsprechende Aktion für nachfolgende Spieler. Der Kernreiz liegt in effizienten Ketten aus Gästebelohnungen, Personal, Zimmergruppen und Zusatzaktionen. Das eigene Hotel bildet ein anspruchsvolles, weitgehend geschütztes Puzzle, während Interaktion vor allem über Würfel, Gäste, Ziele und Kaiserleiste entsteht. Langfristiger Aufbau ist wichtig, muss aber regelmäßig an Würfelergebnisse und fremde Entscheidungen angepasst werden. Zufall beeinflusst die Möglichkeiten, lässt durch flexible Nutzung und Modifikationen jedoch viel Handlungskontrolle. Das Spiel passt besonders zu Menschen, die dichte Ressourcenplanung, Kombos und taktische Optimierung mögen; lange Denk- und Wartezeiten sowie schwer korrigierbare Fehlplanungen können stören.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne mehrere Ressourcen- und Bonussysteme zu effizienten Ketten verbinden",
+      "langfristige Aufbaupläne mit taktischer Anpassung an ein wechselndes Angebot kombinieren möchten",
+      "Freude an anspruchsvoller Aktionsoptimierung und knappen wirtschaftlichen Entscheidungen haben",
+      "indirekte Konkurrenz um gemeinsame Aktionen mögen, ohne direkte Angriffe zu benötigen",
+      "es befriedigend finden, aus einem zunächst engen System eine leistungsfähige Engine zu entwickeln",
+      "bereit sind, Karten- und Zimmerkombinationen gründlich vorauszudenken"
+    ],
+    "less_suitable_for_players_who": [
+      "während fremder Züge möglichst wenig warten möchten",
+      "direkte Verhandlung, Konflikt oder intensive soziale Interaktion als Kern erwarten",
+      "Zufall bei der Verfügbarkeit und Stärke von Aktionen grundsätzlich ablehnen",
+      "Fehlentscheidungen schnell und großzügig korrigieren können möchten",
+      "übersichtliche Züge mit wenigen Abhängigkeiten bevorzugen",
+      "ein stark erzählerisches oder immersives Hotelerlebnis suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "downtime",
+      "aspect": "Lange Abstände und ausgedehnte Kombinationszüge",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Die Zugreihenfolge und mehrstufige Bonusaktionen können dazu führen, dass einzelne Spieler lange warten, während zuverlässiges Vorausplanen nur eingeschränkt möglich ist."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele voneinander abhängige Optimierungsoptionen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Würfelstärke, Geldkosten, Gäste, Zimmer und Kartenboni müssen häufig gemeinsam durchgerechnet werden, was bei gründlichen Spielern den Spielfluss stark bremsen kann."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Blockierende Gäste und langfristige Ressourcenengpässe",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein unpassender Gast oder fehlendes Geld kann mehrere spätere Aktionen erzwingen und den eigenen Cafébereich lange blockieren."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Kumulierende Vorteile effizienter Engines",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Früh aufgebaute Synergien erzeugen wiederholt bessere Züge, während ein strukturell zurückliegendes Hotel nur begrenzte Aufholhilfen erhält."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Schwankende Stärke der Würfelaktionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein langfristiger Plan kann ineffizient werden, wenn die benötigten Werte selten fallen oder vor dem eigenen Zug stark ausgedünnt werden."
+    },
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Großer Anteil des Puzzles im eigenen Hotel",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Trotz Konkurrenz um gemeinsame Angebote finden die komplexesten Entscheidungen ohne direkte Eingriffe in fremde Hotels statt."
+    }
+  ]
+}

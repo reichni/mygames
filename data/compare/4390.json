@@ -1,0 +1,126 @@
+{
+  "id": 4390,
+  "name": "Carcassonne: Jäger und Sammler",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2002,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "2-5",
+  "bestPlayersRaw": "2-3",
+  "minPlaytime": 35,
+  "maxPlaytime": 40,
+  "complexity": 1.92,
+  "rating": 7.13,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 2,
+    "emotional_intensity": 5,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag räumliche Legespiele",
+    "mag taktische Anpassung",
+    "mag indirekte Spielerinteraktion",
+    "mag Mehrheitskonkurrenz",
+    "mag knappe Ressourcenverwaltung",
+    "mag gemeinsame Spielflächen",
+    "mag zugängliche Systeme mit taktischer Tiefe"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen zufälligen Plättchenzug",
+    "mag kein räumliches Blockieren",
+    "möchte langfristige Pläne zuverlässig ausführen",
+    "erwartet starke narrative Immersion",
+    "mag keine schwer einschätzbaren Endwertungen",
+    "möchte intensive Kommunikation oder Verhandlung"
+  ],
+  "comparison_keywords": [
+    "tile_laying",
+    "spatial",
+    "majority_competition",
+    "shared_map",
+    "blocking",
+    "tactical",
+    "opportunistic",
+    "meeple_management",
+    "indirect_conflict",
+    "random_draw",
+    "area_connection",
+    "endgame_scoring"
+  ],
+  "short_profile": {
+    "elevator_description": "Man legt Landschaftsplättchen an eine gemeinsam wachsende Steinzeitwelt und setzt Figuren auf Wälder, Flüsse, Wiesen oder besondere Orte, um Mehrheiten und Wertungen zu sichern. Der Reiz liegt im räumlichen Opportunismus: Jedes gezogene Plättchen eröffnet Chancen, kann fremde Gebiete verbinden oder blockieren und zwingt zur Abwägung zwischen sofortigen Punkten und langfristiger Präsenz. Die Partie wirkt zugänglich und ruhig, bleibt durch die gemeinsame Landschaft aber aufmerksam, taktisch und unterschwellig konfrontativ.",
+    "core_hook": "Die gemeinsame Landschaft macht jedes zufällig gezogene Plättchen zugleich zum Bauwerkzeug, Wertungshebel und möglichen Eingriff in die Pläne der anderen.",
+    "player_mindset": "Wo passt mein aktuelles Plättchen am profitabelsten, welche Figur kann ich dafür entbehren, und kann ich dabei eine fremde Mehrheit angreifen oder ein wichtiges Gebiet schwer vollendbar machen?"
+  },
+  "compact_summary": "Carcassonne: Jäger und Sammler ist ein taktisches Legespiel, in dem alle gemeinsam eine Landschaft aus Wäldern, Flüssen und Wiesen bauen. Das gezogene Plättchen wird so platziert, dass eigene Gebiete wachsen oder abgeschlossen, Figuren effizient eingesetzt und gegnerische Mehrheiten angegriffen oder blockiert werden. Die Interaktion ist hoch, aber überwiegend indirekt: Verbindungen, räumlicher Druck und Konkurrenz um wertvolle Endwertungsgebiete ersetzen offene Angriffe. Zufällige Plättchen sorgen für Unsicherheit und verlangen Anpassung, während die vielen Platzierungsoptionen ein deutliches Gefühl von Kontrolle erhalten. Die Atmosphäre ist konzentriert, opportunistisch und moderat konfrontativ; Kommunikation spielt kaum eine Rolle. Besonders passend ist es für Spieler, die räumliche Taktik, knappe Figurenökonomie und eine gemeinsame, ständig relevante Spielfläche mögen, ohne eine starke Erzählung oder Verhandlungen zu benötigen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus einem zufälligen Angebot räumlich effiziente und taktisch flexible Züge entwickeln",
+      "eine gemeinsame Spielfläche mögen, auf der fast jede Platzierung die Optionen anderer verändert",
+      "indirekte Konfrontation durch Mehrheiten, Verbindungen und Blockaden schätzen",
+      "knappe Figurenressourcen zwischen sicheren Kurzzeitpunkten und riskanten Langzeitprojekten abwägen möchten",
+      "zugängliche Regeln mit wachsender taktischer Tiefe bevorzugen",
+      "sichtbare Landschaftsentwicklung und befriedigende räumliche Abschlüsse mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "einen langfristigen Plan ohne zufällige Einschränkungen zuverlässig ausführen möchten",
+      "es frustrierend finden, wenn andere sich in eigene Projekte einklinken oder deren Abschluss erschweren",
+      "verdeckte Punktpotenziale und schwer einschätzbare Endwertungen vermeiden möchten",
+      "bei Legespielen jede mögliche Position vollständig analysieren müssen und dadurch zu langen Zügen neigen",
+      "starke Rollenverkörperung oder eine fortlaufende Geschichte erwarten",
+      "direkte Verhandlungen, ausgeprägte Kommunikation oder spektakuläre Konflikte als Kern des Spiels suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Zufälliger Plättchenzug",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein dringend benötigter Anschluss kann ausbleiben, während ein anderer Spieler zufällig genau die passende Form erhält. Gute Entscheidungen mildern dies, beseitigen die ungleiche Chancenverteilung aber nicht vollständig."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristig gebundene Figuren",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine unvorsichtig eingesetzte Figur kann in einem schwer vollendbaren Gebiet feststecken und die eigenen Optionen über viele Züge einschränken."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Platzierungsoptionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Mit wachsender Landschaft kann die Suche nach allen legalen und taktisch besten Positionen den ansonsten schnellen Rhythmus bremsen."
+    },
+    {
+      "type": "opaque_scoring",
+      "aspect": "Schwer überschaubare Endwertungen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Der endgültige Wert großer Wiesen und Flusssysteme ist während der Partie nicht immer intuitiv zu vergleichen, sodass die tatsächliche Führung schwer erkennbar sein kann."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Gezielte Eingriffe in umkämpfte Gebiete",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Späte Platzierungen können entscheiden, welcher von zwei Konkurrenten eine wichtige Mehrheit erhält, selbst wenn der platzierende Spieler davon nur begrenzt profitiert."
+    }
+  ]
+}

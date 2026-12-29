@@ -1,0 +1,119 @@
+{
+  "id": 291453,
+  "name": "Scout",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2019,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.4,
+  "rating": 7.77,
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag interaktives Handmanagement",
+    "mag Timingentscheidungen",
+    "mag kurze, bedeutungsvolle Züge",
+    "mag indirekte Konkurrenz",
+    "mag räumliche Kartenpuzzles",
+    "mag hohe Entscheidungsfreiheit unter Einschränkungen"
+  ],
+  "preference_mismatch_signals": [
+    "möchte Karten frei sortieren können",
+    "mag keine verborgenen gegnerischen Möglichkeiten",
+    "sucht starke thematische Immersion",
+    "mag keine plötzlichen Rundenenden",
+    "möchte langfristige Pläne ungestört ausführen",
+    "stört sich an Sitzreihenfolgeeffekten"
+  ],
+  "comparison_keywords": [
+    "climbing",
+    "shedding",
+    "hand_management",
+    "fixed_hand_order",
+    "tactical",
+    "high_interaction",
+    "timing",
+    "indirect_competition",
+    "racing",
+    "low_downtime",
+    "high_agency",
+    "abstract"
+  ],
+  "short_profile": {
+    "elevator_description": "In SCOUT spielt man aus einer unveränderlich angeordneten Kartenhand einzelne Karten oder gleichwertige Folgen und Sets aus, um die aktuelle Auslage zu übertreffen. Stattdessen kann man eine Karte aus der gegnerischen Auslage aufnehmen und passend in die eigene Hand einfügen, wodurch sich neue Kombinationen eröffnen. Das Spiel fühlt sich wie ein konzentriertes, taktisches Klettern an, bei dem Timing, Handumbau und das Lesen der gegnerischen Möglichkeiten eng zusammenhängen.",
+    "core_hook": "Weil die Kartenhand weder sortiert noch umgeordnet werden darf, wird das gezielte Aufnehmen und Einfügen gegnerischer Karten zum eigentlichen Werkzeug für den Aufbau stärkerer Kombinationen.",
+    "player_mindset": "Welche Kombination kann ich jetzt entbehren, wo füge ich eine aufgenommene Karte ein, und wann muss ich eine starke Auslage schlagen, bevor jemand anderes sie zerlegt oder die Runde beendet?"
+  },
+  "compact_summary": "SCOUT ist ein taktisches Climbing- und Shedding-Spiel, in dem die Kartenhand nicht umsortiert werden darf. Man überbietet eine zentrale Auslage mit stärkeren Sets oder Folgen oder nimmt eine ihrer Randkarten auf und fügt sie gezielt in die eigene Hand ein. Der Kernreiz liegt darin, aus einer starren Reihenfolge durch Orientierung, Teilung und Einfügen immer bessere Kombinationen zu formen. Die Interaktion ist hoch, aber meist indirekt: Jede Auslage wird zur Hürde und zugleich zur Ressource für alle anderen. Zufall prägt die Ausgangshand, während die Entscheidungen viel Kontrolle bieten. Das Spiel ist schnell, angespannt und stark taktisch; langfristige Pläne bleiben möglich, müssen aber laufend an fremde Züge angepasst werden. Es passt besonders zu Spielern, die kompaktes Handmanagement, Timing und aufmerksame Gegnerbeobachtung mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "ungewöhnliches Handmanagement und räumliche Kartenpuzzles mögen",
+      "gerne taktisch auf wechselnde Auslagen reagieren",
+      "knappe Timingentscheidungen zwischen Vorbereitung und sofortigem Tempo schätzen",
+      "andere Hände und das drohende Rundenende aufmerksam beobachten",
+      "Interaktion über gemeinsame Karten und Renncharakter statt direkte Angriffe bevorzugen",
+      "aus wenigen Regeln langfristig zu meisternde Entscheidungsmuster gewinnen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "ihre Karten jederzeit frei sortieren und einen stabilen Langzeitplan verfolgen möchten",
+      "verdeckte gegnerische Kombinationen und plötzliche Rundenenden als unfair empfinden",
+      "ein stark thematisches oder erzählerisches Kartenspiel suchen",
+      "indirekte Vorteile durch Sitzreihenfolge und fremde Scout-Entscheidungen störend finden",
+      "bei jeder Entscheidung vollständige Berechenbarkeit erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen einer schlechten Einfügeposition",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Eine einmal eingefügte Karte kann nicht mehr verschoben werden; ein räumlicher Fehlgriff kann deshalb mehrere spätere Kombinationen blockieren."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Schwer kalkulierbare gegnerische Kombinationen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Trotz sichtbarer Handgrößen kann eine unerwartet lange Folge die Runde beenden, bevor ein eigener Aufbau genutzt wird."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Spürbarer Einfluss von Sitzreihenfolge und Vorlagen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein Scout kann die Auslage so verändern, dass die nächste Person besonders leicht überbietet; solche indirekten Hilfen sind nicht immer vollständig kontrollierbar."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Spielerlebnis",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer Rollenverkörperung oder eine mechanisch erzählte Zirkusgeschichte erwartet, findet vor allem ein Zahlen- und Handordnungspuzzle."
+    }
+  ]
+}

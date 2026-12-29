@@ -1,0 +1,126 @@
+{
+  "id": 220,
+  "name": "High Society (EN)",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1995,
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 15,
+  "maxPlaytime": 30,
+  "complexity": 1.48,
+  "rating": 7.2,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 5,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 3,
+    "group_dependency": 6,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag hochinteraktive Auktionen",
+    "mag psychologisches Lesen der Mitspieler",
+    "mag taktische Anpassung",
+    "mag knappes Ressourcenmanagement",
+    "mag kalkuliertes Risiko",
+    "mag geringe Downtime",
+    "mag einfache Regeln mit hoher Entscheidungstiefe"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine abrupten Spielenden",
+    "mag keinen Einfluss zufälliger Kartenreihenfolgen",
+    "möchte frühe Fehler leicht korrigieren können",
+    "mag keine wirtschaftliche Konfrontation",
+    "bevorzugt langfristig stabile Aufbaupläne",
+    "mag keine Gebotsmechanismen"
+  ],
+  "comparison_keywords": [
+    "auction",
+    "high_interaction",
+    "psychological_bidding",
+    "risk_management",
+    "money_management",
+    "open_information",
+    "variable_ending",
+    "economic_pressure",
+    "low_downtime",
+    "tactical",
+    "hand_management",
+    "high_agency"
+  ],
+  "short_profile": {
+    "elevator_description": "In High Society bietet man mit einem begrenzten, nicht wechselbaren Geldvorrat auf Statussymbole und versucht, Skandale möglichst günstig abzuwehren. Der Reiz liegt weniger im Wert einzelner Karten als darin, Zahlungsbereitschaft, Restvermögen und Nervosität der anderen einzuschätzen. Die Partie fühlt sich elegant, angespannt und zunehmend riskant an, weil ihr Ende unvorhersehbar näher rückt und die ärmste Person unabhängig von ihrem Prestige verliert.",
+    "core_hook": "Man muss mehr Prestige als die Konkurrenz ersteigern, darf dabei aber keinesfalls mit dem geringsten Restvermögen enden.",
+    "player_mindset": "Wie viel kann ich jetzt ausgeben, ohne am unvorhersehbaren Ende als ärmste Person aus der Wertung zu fallen, und wer lässt sich zu einem überteuerten Gebot drängen?"
+  },
+  "compact_summary": "High Society ist ein hochinteraktives Auktionsspiel, in dem Luxus- und Prestigekarten mit einem festen Vorrat unteilbarer Geldkarten ersteigert werden. Positive Karten belohnen das höchste Gebot; bei negativen Karten zahlen die Aussteigenden, während die letzte verbleibende Person den Nachteil nimmt. Zentral ist der Ausschluss der Person mit dem geringsten Restvermögen: Prestige zählt nur, wenn man sich nicht finanziell ruiniert hat. Deshalb beobachtet man ständig Geldstand, Stückelung und Kartenbestand der Konkurrenz. Die offene Information ermöglicht kalkuliertes Spiel, während zufällige Kartenreihenfolge und ein unvorhersehbares Ende taktische Anpassung verlangen. Das Erlebnis ist angespannt, schnell und psychologisch, mit wenig Downtime und ohne notwendige Verhandlung. Es passt besonders zu Spielern, die relative Werte, Gebotsduelle und riskante Abwägungen mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Auktionen mögen, bei denen der Wert einer Karte vollständig von der aktuellen Gruppe abhängt",
+      "gerne Restvermögen, Stückelungen und Zahlungsbereitschaft der Konkurrenz beobachten",
+      "knappe Entscheidungen zwischen sofortigem Gewinn und langfristiger Sicherheit schätzen",
+      "mit einem unvorhersehbaren Partieende und kalkuliertem Risiko umgehen können",
+      "direkte wirtschaftliche Interaktion ohne zerstörerische Angriffe mögen",
+      "einfache Handlungsregeln mit psychologischer Tiefe bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "möglichst ungestört einen eigenen Aufbauplan verfolgen möchten",
+      "frühe Fehlentscheidungen leicht korrigieren können wollen",
+      "ein zufällig ausgelöstes, potenziell abruptes Ende ablehnen",
+      "Gebotsduelle und das Lesen gegnerischer Schmerzgrenzen nicht mögen",
+      "vollständig berechenbare Kartenfolgen und langfristige Planung bevorzugen",
+      "wirtschaftlichen Druck als unangenehm konfrontativ empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen früher Überzahlungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ausgegebenes Geld und verlorene Stückelungsflexibilität lassen sich kaum reparieren; ein schlecht eingeschätztes frühes Gebot kann die späteren Optionen stark einschränken."
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Unvorhersehbarer Partieabschluss",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Partie kann enden, bevor zurückgehaltenes Geld oder eine geplante Aufholjagd eingesetzt werden kann. Wer einen klar planbaren Schluss bevorzugt, kann dies als unbefriedigend empfinden."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Einfluss der Kartenreihenfolge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Frühe Multiplikatoren, Halbierungen oder eine ungewöhnlich schnelle Folge von Endauslösern können den Wert vorheriger Entscheidungen deutlich verändern."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Psychologischer und wirtschaftlicher Gebotsdruck",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Das Spiel belohnt es, gegnerische Bedürfnisse auszunutzen und andere zu Überzahlungen oder unangenehmen Ausstiegen zu drängen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Begrenzte Erholung nach schlechtem Geldmanagement",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer zu viel Geld oder wichtige kleine Scheine verbraucht hat, kann zwar noch auf Fehler der Konkurrenz hoffen, besitzt aber nur wenige direkte Wege zur Wiederherstellung seiner Flexibilität."
+    }
+  ]
+}

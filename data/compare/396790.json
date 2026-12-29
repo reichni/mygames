@@ -1,0 +1,134 @@
+{
+  "id": 396790,
+  "name": "Nukleum",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "3",
+  "minPlaytime": 60,
+  "maxPlaytime": 150,
+  "complexity": 4.19,
+  "rating": 8.11,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 2,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 6,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 9,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag langfristige strategische Planung",
+    "mag komplexe Optimierung",
+    "mag räumlichen Netzwerkaufbau",
+    "mag hohe Spielerautonomie",
+    "mag indirekte Interaktion auf einer gemeinsamen Karte",
+    "mag Engine Building mit wirtschaftlichen Abhängigkeiten",
+    "mag variable asymmetrische Entwicklung"
+  ],
+  "preference_mismatch_signals": [
+    "möchte wenig Downtime",
+    "mag keine hohe Entscheidungsdichte",
+    "möchte Fehler leicht korrigieren können",
+    "sucht starke narrative Erlebnisse",
+    "bevorzugt einfache und intuitive Aktionsfolgen",
+    "sucht Verhandlung oder direkte Angriffe"
+  ],
+  "comparison_keywords": [
+    "economic_network",
+    "action_tiles",
+    "shared_infrastructure",
+    "high_interaction_euro",
+    "engine_building",
+    "spatial_planning",
+    "optimization",
+    "asymmetry",
+    "high_agency",
+    "low_luck",
+    "resource_conversion",
+    "electrification",
+    "analysis_paralysis",
+    "strategic_timing"
+  ],
+  "short_profile": {
+    "elevator_description": "In einem industriellen Sachsen baut man ein Netz aus Eisenbahnen und Stromleitungen auf, errichtet Gebäude, entwickelt Technologien und versorgt Städte mit Energie. Multifunktionale Aktionsplättchen dienen entweder als persönliche Aktionspaare oder werden dauerhaft als Gleise auf die gemeinsame Karte gelegt. Der Reiz liegt in eng verzahnten Effizienzentscheidungen, langfristiger Infrastrukturplanung und opportunistischer Nutzung fremder Netze.",
+    "core_hook": "Jedes Aktionsplättchen ist zugleich ein flexibles Aktionspaar und ein potenzielles Gleisstück, sodass kurzfristige Effizienz ständig gegen dauerhaften Netzwerkaufbau abgewogen wird.",
+    "player_mindset": "Welche Aktionskombination bringt meinen Plan voran, welches Plättchen kann ich dauerhaft ins Netz investieren, und wie nutze ich die gemeinsame Infrastruktur, ohne der Konkurrenz zu viel zu schenken?"
+  },
+  "compact_summary": "Nukleum ist ein dicht verzahntes Wirtschafts- und Netzwerkspiel, in dem Aktionsplättchen entweder zwei Aktionen auslösen oder dauerhaft als Gleise auf der gemeinsamen Karte verbaut werden. Spieler errichten Gebäude, fördern Brennstoffe, erzeugen Strom, entwickeln Technologien und elektrifizieren ihre Industrie. Der Kernreiz liegt in langfristigen Aktionsketten, räumlicher Planung und schwierigen Opportunitätskosten. Die Interaktion ist hoch für ein Eurogame, aber überwiegend indirekt: Bauplätze, Verbindungen und Ziele sind umkämpft, während fremde Infrastruktur gegen Kosten mitgenutzt werden kann. Zufall spielt eine geringe Rolle; Unsicherheit entsteht vor allem durch gegnerische Entscheidungen und variable Ausgangslagen. Das Spiel fühlt sich analytisch, kontrolliert und zunehmend angespannt an. Es passt besonders zu Spielern, die komplexe Optimierung, hohe Eigenverantwortung und gemeinsame Karten mögen, verlangt aber Geduld mit Denkpausen und bestraft ineffiziente frühe Entscheidungen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Wirtschaftsplanung mit taktischer Anpassung verbinden",
+      "Freude an multifunktionalen Aktionssystemen und schwierigen Opportunitätskosten haben",
+      "gemeinsame Karten mögen, auf denen Konkurrenz ohne direkte Zerstörung entsteht",
+      "gerne Produktionsketten, Einkommen und Aktionsfolgen effizient verzahnen",
+      "bereit sind, gegnerische Infrastruktur und Zielsetzungen aufmerksam zu beobachten",
+      "asymmetrische Entwicklungspfade und variable strategische Ausgangslagen schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "kurze, intuitive Entscheidungen ohne umfangreiche Vorausberechnung bevorzugen",
+      "während fremder Züge möglichst wenig warten möchten",
+      "Fehlentscheidungen schnell und ohne langfristige Folgen korrigieren wollen",
+      "starke thematische Erzählungen oder ausgeprägtes Rollenspiel erwarten",
+      "direkte Verhandlungen, Bluff oder emotionalen Konflikt als Hauptquelle der Interaktion suchen",
+      "komplexe Abhängigkeiten und mehrstufige Produktionsplanung als anstrengend empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Sehr verzweigter Entscheidungsraum",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Fast jede Aktion berührt mehrere Systeme, und die Folgen eines Plättcheneinsatzes reichen oft weit voraus. Gründliche Spieler können dadurch erheblich länger über einzelne Züge nachdenken."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Lange Denkphasen einzelner Spieler",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl Beobachtung wichtig ist, kann man während komplexer Optimierungszüge anderer nur begrenzt aktiv eingreifen. In langsam spielenden Gruppen steigt die wahrgenommene Wartezeit deutlich."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Langfristige Folgen früher Infrastruktur- und Entwicklungsentscheidungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Schlecht platzierte Verbindungen oder eine unpassende Spezialisierung binden Ressourcen dauerhaft und können später nur teuer kompensiert werden."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Vorsprünge in Einkommen und Infrastruktur verstärken spätere Effizienz",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer früh Tempo verliert, verfügt oft auch später über weniger flexible Aktionsketten und wirtschaftliche Mittel. Es gibt nur begrenzte systemische Hilfe für deutlich Zurückliegende."
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Viele Voraussetzungen und wirtschaftliche Abhängigkeiten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Netzreichweite, Besitz, Energieketten, Einkommen, Technologien und Zielbedingungen müssen gleichzeitig im Blick behalten werden. Das kann sich administrativ und kognitiv dicht anfühlen."
+    },
+    {
+      "type": "abrupt_end",
+      "aspect": "Ende kann vorbereitete Pläne abschneiden",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Da mehrere Spieler das Spielende vorantreiben, kann eine geplante letzte Produktions- oder Wertungskette nicht mehr rechtzeitig zum Abschluss kommen."
+    }
+  ]
+}

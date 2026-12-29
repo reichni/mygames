@@ -1,0 +1,118 @@
+{
+  "id": 397228,
+  "name": "Piazza",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 15,
+  "maxPlaytime": 30,
+  "complexity": 1.45,
+  "rating": 6.49,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 3,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag räumliche Mustererkennung",
+    "mag taktische Anpassung",
+    "mag indirekte Spielerinteraktion",
+    "mag gemeinsame Spielfelder",
+    "mag abstrakte Optimierung",
+    "mag überschaubaren Zufall",
+    "mag aufmerksames Beobachten fremder Züge"
+  ],
+  "preference_mismatch_signals": [
+    "sucht starke thematische Immersion",
+    "mag keine räumlichen Optimierungspuzzles",
+    "möchte vollständig langfristig planen",
+    "sucht direkte Konfrontation",
+    "sucht Verhandlung oder intensive Kommunikation",
+    "mag keine zufällig eingeschränkte Auswahl"
+  ],
+  "comparison_keywords": [
+    "tile_laying",
+    "spatial",
+    "pattern_building",
+    "shared_board",
+    "indirect_competition",
+    "blocking",
+    "tactical",
+    "optimization",
+    "reactive",
+    "abstract",
+    "high_agency",
+    "low_communication"
+  ],
+  "short_profile": {
+    "elevator_description": "Piazza ist ein abstraktes Legespiel, in dem ein gemeinsames Muster aus farbigen Plättchen entsteht und passende Konstellationen gewertet werden. Der Reiz liegt darin, mit jedem Zug die eigene Wertung vorzubereiten, ohne den anderen allzu ergiebige Vorlagen zu liefern. Die Partie wirkt ruhig und zugänglich, verlangt aber genaue Beobachtung des gemeinsam veränderten Spielfelds.",
+    "core_hook": "Jedes gelegte Plättchen verändert zugleich die eigenen Wertungsmöglichkeiten und die Vorlagen, die alle anderen nutzen können.",
+    "player_mindset": "Welche Platzierung bringt mir jetzt Punkte, eröffnet spätere Anschlüsse und hilft den anderen möglichst wenig?"
+  },
+  "compact_summary": "Piazza ist ein abstraktes Legespiel um eine gemeinsam wachsende Auslage. Spieler platzieren farbige Plättchen, bilden wertvolle Konstellationen und entscheiden zwischen sofortigem Ertrag, vorbereiteten Anschlüssen und defensivem Besetzen wichtiger Positionen. Die Interaktion ist mittelstark und überwiegend indirekt: Fast jeder Zug verändert die Optionen aller, ohne persönliche Bereiche anzugreifen. Das Spiel fühlt sich ruhig, fokussiert und taktisch an. Mehrzügige Planung ist möglich, bleibt aber wegen fremder Platzierungen und wechselnder Plättchenverfügbarkeit unsicher; flexible Mustererkennung ist wichtiger als ein starrer Langzeitplan. Zufall sorgt für Variation, während die Platzierungsentscheidungen ein deutliches Kontrollgefühl erhalten. Besonders passend ist es für Spieler, die räumliche Optimierung, gemeinsame Spielfelder und beobachtungsintensive Konkurrenz mögen, aber weder starke Erzählung noch Verhandlung benötigen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Muster und effiziente Anschlüsse erkennen",
+      "indirekte Konkurrenz auf einer gemeinsam veränderten Auslage mögen",
+      "kurze taktische Entscheidungen mit gelegentlicher Vorausplanung verbinden möchten",
+      "während fremder Züge aufmerksam beobachten, wie sich ihre Optionen verändern",
+      "abstrakte Spiele mit überschaubarem Zufall und spürbarer eigener Kontrolle schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine stark erzählerische oder rollenbasierte Umsetzung des Themas erwarten",
+      "möglichst ungestört an einem persönlichen Tableau bauen möchten",
+      "jede zufällige Einschränkung der verfügbaren Optionen ablehnen",
+      "bei Legespielen keine räumlichen Varianten vergleichen möchten",
+      "direkte Angriffe, Verhandlungen oder intensive soziale Dynamik als Hauptreiz suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielerlebnis",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer aus dem Piazza-Thema konkrete städtebauliche Entscheidungen oder eine erzählerische Entwicklung erwartet, findet vor allem ein Farb- und Musterpuzzle."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Optionen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Mit zunehmender Auslage können gründliche Spieler viele ähnliche Platzierungen vergleichen und dadurch den ansonsten flüssigen Ablauf bremsen."
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von verfügbaren Plättchen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Nicht jede gewünschte Fortsetzung steht rechtzeitig zur Verfügung, sodass vorbereitete Muster durch die Verfügbarkeit ausgebremst werden können."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Fokus auf Musterwertung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer starke strategische Rollenwechsel oder eine ausgeprägte Dramaturgie sucht, kann die wiederkehrende Abwägung ähnlicher Platzierungsfragen als gleichförmig empfinden."
+    }
+  ]
+}

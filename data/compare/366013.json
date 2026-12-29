@@ -1,0 +1,129 @@
+{
+  "id": 366013,
+  "name": "Heat - Pedal to the Metal",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "1-6",
+  "bestPlayersRaw": "5-6",
+  "minPlaytime": 30,
+  "maxPlaytime": 60,
+  "complexity": 2.2,
+  "rating": 7.99,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 8,
+    "confrontation": 3,
+    "planning": 6,
+    "tactical_adaptation": 8,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 8,
+    "humor": 3,
+    "emotional_intensity": 7,
+    "thematic_integration": 8,
+    "narrative_emergence": 6,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 4,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 7
+  },
+  "preference_match_signals": [
+    "mag taktisches Handmanagement",
+    "mag kalkuliertes Risiko",
+    "mag Rennspiele mit Positionsdruck",
+    "mag gleichzeitige Planung",
+    "mag geringe Downtime",
+    "mag thematisch integrierte Mechanismen",
+    "mag variable Strecken und Module",
+    "mag hohe Entscheidungsautonomie"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen Kartenzieh-Zufall",
+    "mag keine Aufholmechanismen",
+    "sucht direkte Konfrontation",
+    "sucht eine detaillierte Rennsimulation",
+    "mag keine nachwirkenden Ressourcenfehler",
+    "bevorzugt vollständig deterministische Planung"
+  ],
+  "comparison_keywords": [
+    "tactical_racing",
+    "hand_management",
+    "heat_management",
+    "simultaneous_selection",
+    "positional_interaction",
+    "slipstream",
+    "calculated_risk",
+    "low_downtime",
+    "high_agency",
+    "deck_cycling",
+    "corner_management",
+    "comeback_mechanisms",
+    "modular_variability"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem Rennspiel steuert man sein Auto über Handmanagement, wählt verdeckt Karten für die Geschwindigkeit und versucht, Kurven möglichst schnell zu durchfahren, ohne die Kontrolle zu verlieren. Der zentrale Reiz liegt darin, Hitze als zugleich belastende und taktisch nutzbare Ressource zu verwalten. Das Spielgefühl ist flott, zugänglich und spannungsreich, mit häufigen Positionswechseln und kalkulierten Risiken.",
+    "core_hook": "Geschwindigkeit entsteht durch Kartenmanagement, während jede aggressive Beschleunigung Hitze in das eigene Deck bringt und damit spätere Züge erschwert.",
+    "player_mindset": "Wie schnell kann ich diese Kurve nehmen, welche Karten brauche ich danach, und wann lohnt es sich, Hitze für einen entscheidenden Tempogewinn zu riskieren?"
+  },
+  "compact_summary": "Heat: Pedal to the Metal ist ein taktisches Rennspiel, in dem Geschwindigkeit durch gleichzeitig gewählte Handkarten entsteht. Man steuert Gang, Tempo und Motortemperatur, bereitet Kurven vor und nutzt Windschatten sowie die Position anderer Fahrzeuge. Hitze ist der Kern des Systems: Sie ermöglicht starke Manöver, wandert danach aber als unbrauchbare Karte ins eigene Deck und erschwert spätere Hände. Die Interaktion ist deutlich, jedoch überwiegend indirekt und positional statt aggressiv. Das bekannte, kleine Deck erlaubt Planung, während Kartenziehen und verdeckte gegnerische Entscheidungen regelmäßige Anpassung verlangen. Der Ablauf ist flott und spannungsreich, besonders vor Kurven und im Schlusssprint. Es passt zu Spielern, die Handmanagement, kalkuliertes Risiko, geringe Downtime und thematisch nachvollziehbare Entscheidungen mögen, aber keine detaillierte Rennsimulation benötigen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Handmanagement mögen, bei dem ausgespielte Karten die Möglichkeiten späterer Züge verändern",
+      "gerne kalkulierte Risiken eingehen und eine belastende Ressource bewusst für Tempo einsetzen",
+      "taktische Rennen mit häufigen Positionswechseln und einem sichtbaren Spannungsbogen mögen",
+      "gleichzeitige Planung und geringe Wartezeiten schätzen",
+      "eine starke thematische Wirkung ohne detaillierte Simulation suchen",
+      "gerne zwischen sicherer Linienwahl und aggressivem Schlusssprint abwägen",
+      "variable Strecken und modulare Zusatzregeln für wiederholte Partien mögen"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig deterministische Rennen ohne Kartenziehen bevorzugen",
+      "direkte Angriffe, Blockaden oder harte Konfrontation als Kern eines Rennspiels erwarten",
+      "Aufholmechanismen grundsätzlich als unfair empfinden",
+      "ungern Wahrscheinlichkeiten aus einem kleinen, zirkulierenden Deck einschätzen",
+      "nach einem frühen Fehler keine mehrere Züge anhaltenden Folgen akzeptieren möchten",
+      "ein technisch detailliertes Motorsport-Simulationsspiel suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der gezogenen Kartenhand",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl das eigene Deck bekannt ist, können ungünstige Kartenkombinationen genau vor einer wichtigen Kurve oder im Schlusssprint die gewünschten Geschwindigkeiten verhindern."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Nachwirkende Folgen schlechten Hitzemanagements",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer zu früh zu viel Hitze ausgibt oder sie nicht rechtzeitig abkühlt, kann mehrere Runden lang mit eingeschränkten Händen kämpfen."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Berechnung vieler Kartenkombinationen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Grübler können trotz gleichzeitiger Auswahl den Rhythmus bremsen, indem sie zahlreiche Summen, Kurvenfolgen und mögliche gegnerische Geschwindigkeiten vergleichen."
+    },
+    {
+      "type": "bookkeeping",
+      "aspect": "Zusätzliche Verwaltung durch optionale Module",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wetter, Streckeneffekte, Verbesserungen und Meisterschaftsregeln erhöhen die Abwechslung, verlangen aber mehr Prüfungen und Verwaltung als das schlanke Grundrennen."
+    },
+    {
+      "type": "other",
+      "aspect": "Aufholmechanismen relativieren herausgefahrene Vorsprünge",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer ein Rennen als möglichst unverfälschten Leistungstest erwartet, kann Windschatten und Aufholhilfe als künstliche Verdichtung des Feldes empfinden."
+    }
+  ]
+}

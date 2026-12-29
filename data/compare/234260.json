@@ -1,0 +1,120 @@
+{
+  "id": 234260,
+  "name": "Schnitzeljagd",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2023,
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 15,
+  "maxPlaytime": 20,
+  "complexity": 1.1,
+  "rating": 6.82,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 3,
+    "tactical_adaptation": 8,
+    "uncertainty": 8,
+    "luck_influence": 2,
+    "communication": 4,
+    "group_dependency": 8,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 5,
+    "emotional_intensity": 7,
+    "thematic_integration": 6,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag sehr direkte Spielerinteraktion",
+    "mag Bluff und psychologisches Lesen",
+    "mag verdeckte Simultanwahl",
+    "mag taktische Anpassung",
+    "mag kurze Entscheidungszyklen",
+    "mag geringe Downtime",
+    "mag gruppengetriebene Spieltiefe"
+  ],
+  "preference_mismatch_signals": [
+    "möchte langfristige strategische Entwicklung",
+    "mag keine direkte Konfrontation",
+    "möchte vollständig offene Informationen",
+    "mag keine stark gruppenabhängigen Spiele",
+    "empfindet psychologische Prognosen als Raten",
+    "benötigt hohe inhaltliche Variabilität"
+  ],
+  "comparison_keywords": [
+    "bluffing",
+    "deduction",
+    "psychological_reading",
+    "simultaneous_choice",
+    "hidden_information",
+    "high_interaction",
+    "direct_conflict",
+    "pattern_breaking",
+    "low_downtime",
+    "group_dependent",
+    "tactical",
+    "food_chain"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem kompakten Bluff- und Deduktionsspiel wählen alle verdeckt ein Tier und versuchen anschließend, ihre Beute zu fangen, ohne selbst gefressen zu werden. Weil erfolgreiche Jäger weitermachen dürfen, ausgeschiedene Tiere aber Informationen hinterlassen, verdichtet sich jede Runde zu einem psychologischen Katz-und-Maus-Spiel. Das Erlebnis ist schnell, konfrontativ und stark davon geprägt, wie gut man die Gewohnheiten der anderen liest.",
+    "core_hook": "Eine einfache Nahrungskette wird durch verdeckte Simultanwahl und schrittweise Enthüllung zu einem Kreislauf aus Jagen, Ausweichen und psychologischem Lesen.",
+    "player_mindset": "Welches Tier wählen die anderen vermutlich, wer jagt wen, und kann ich aus bisherigen Entscheidungen ein Muster ableiten, ohne selbst berechenbar zu werden?"
+  },
+  "compact_summary": "Schnitzeljagd ist ein fokussiertes Bluff- und Deduktionsspiel um eine Nahrungskette. Alle wählen verdeckt und gleichzeitig ein Tier, versuchen passende Beute zu erwischen und vermeiden, selbst gefressen zu werden. Der kleine formale Entscheidungsraum gewinnt Tiefe durch frühere Wahlen, sichtbare Informationen und mehrstufige Erwartungen: Wiederholt jemand ein erfolgreiches Muster, weicht er aus oder rechnet er bereits mit dem Gegenlesen? Die Interaktion ist sehr hoch, die Konfrontation direkt, aber kurzlebig. Externer Zufall spielt kaum eine Rolle; Unsicherheit entsteht aus menschlichen Entscheidungen. Der Ablauf ist schnell und nahezu ohne Downtime, während Spannung vor allem beim Enthüllen entsteht. Besonders passend ist es für Gruppen, die psychologisches Lesen, Musterbrüche, Schadenfreude und kompakte Mindgames mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne aus wiederholten Entscheidungen Verhaltensmuster ihrer Mitspieler ableiten",
+      "verdeckte Simultanwahl und psychologische Doppelbluffs mögen",
+      "direkte, aber kurzlebige Konfrontation unterhaltsam finden",
+      "ein schnelles Spiel mit kaum Wartezeit und gemeinsamer Enthüllung suchen",
+      "Freude daran haben, die eigene Strategie bewusst unberechenbar zu halten",
+      "Spiele mögen, deren Tiefe stärker aus der Gruppe als aus umfangreichen Systemen entsteht"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Aufbaupläne, Ressourcenketten oder strategische Entwicklung erwarten",
+      "Entscheidungen möglichst vollständig aus offenen Informationen berechnen möchten",
+      "psychologisches Lesen als bloßes Raten empfinden",
+      "direktes Ausscheiden aus einer laufenden Runde frustrierend finden",
+      "viel inhaltliche oder mechanische Abwechslung statt einer fokussierten Kernidee benötigen",
+      "nur ungern Ziel gegnerischer Angriffe und Schadenfreude werden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Starke Abhängigkeit von der Lesbarkeit und Spielfreude der Gruppe",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Der Kernreiz wächst mit Spielern, die Muster entwickeln, bluffen und aufeinander reagieren. Sehr zufällige oder völlig unbeteiligte Entscheidungen können die Deduktion entwerten."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen auf unvollständiger sozialer Information",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Auch eine gut begründete Prognose kann an einem unerwarteten Musterbruch scheitern. Wer eindeutige Berechenbarkeit erwartet, kann Ergebnisse als willkürlich empfinden."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Bewusst kleiner formaler Entscheidungsraum",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Rollen und Abläufe wiederholen sich; Abwechslung entsteht primär aus den Menschen am Tisch und nicht aus wachsendem Inhalt oder wechselnden Systemen."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Direktes Fressen und Ausscheiden innerhalb einer Runde",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Fehlentscheidungen werden öffentlich sichtbar und unmittelbar von anderen Spielern ausgenutzt, was konfliktaverse Personen trotz der kurzen Dauer unangenehm finden können."
+    }
+  ]
+}

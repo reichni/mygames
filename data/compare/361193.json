@@ -1,0 +1,132 @@
+{
+  "id": 361193,
+  "name": "Root: Unterwelt-Heuerlinge",
+  "gameType": "Expansion",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2022,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "2-4",
+  "bestPlayersRaw": "3-4",
+  "minPlaytime": 60,
+  "maxPlaytime": 90,
+  "complexity": 3.14,
+  "rating": 8.3,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 8,
+    "planning": 7,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 3,
+    "emotional_intensity": 8,
+    "thematic_integration": 8,
+    "narrative_emergence": 8,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 7,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag asymmetrische Konflikte",
+    "mag räumliche Positionierung",
+    "mag wechselnde Machtverhältnisse",
+    "mag politische Tischdynamik",
+    "mag hohe Variabilität"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Konfrontation",
+    "möchte wenige Sonderregeln",
+    "mag kein Kingmaking-Potenzial",
+    "bevorzugt ungestörte Langzeitplanung",
+    "mag keine gruppenabhängige Balance",
+    "möchte geringe Analyseparalyse"
+  ],
+  "comparison_keywords": [
+    "hirelings",
+    "temporary_control",
+    "asymmetric_conflict",
+    "area_control",
+    "positional_pressure",
+    "high_interaction",
+    "political",
+    "tactical",
+    "reactive",
+    "shared_map",
+    "variable_loyalty",
+    "emergent_story"
+  ],
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Root um drei Heuerlingsgruppen, die thematisch an die Fraktionen der Unterwelt-Erweiterung angelehnt sind und zeitweise kontrolliert werden können. Ihre Präsenz verändert Bewegungswege, Kämpfe und die Kontrolle wichtiger Lichtungen, ohne eine neue Hauptfraktion einzuführen. Das Grundspielgefühl bleibt konfrontativ und politisch, erhält aber zusätzliche taktische Werkzeuge und wechselnde Machtverhältnisse.",
+    "core_hook": "Zeitweise kontrollierte Nebenfraktionen bringen zusätzliche Figuren und Sonderfähigkeiten auf die Karte, bevor ihre Loyalität zu einem anderen Spieler wechseln kann.",
+    "player_mindset": "Wie nutze ich die aktuell verfügbaren Heuerlinge für Position, Tempo oder Störung, bevor ihre Kontrolle wechselt und dieselben Möglichkeiten gegen mich eingesetzt werden?"
+  },
+  "compact_summary": "Root: Unterwelt-Heuerlinge ergänzt Root um drei zeitweise kontrollierte Nebenfraktionen, die Motive der Unterwelt-Fraktionen aufgreifen. Spieler werben diese Gruppen an und nutzen ihre Figuren oder Sonderfähigkeiten, um Bewegung, Kampf und Kontrolle wichtiger Lichtungen zu beeinflussen. Der Kernreiz liegt in der befristeten Loyalität: Eine Gruppe soll jetzt möglichst viel bewirken, darf aber nicht so günstig stehen, dass ihr nächster Kontrolleur übermäßig profitiert. Das Paket erhöht Interaktion, räumliche Dichte und taktischen Anpassungsdruck, ohne eine neue Hauptfraktion einzuführen. Zufall entsteht weiterhin vor allem durch Karten und Kämpfe des Grundsystems; wichtiger sind gegnerische Entscheidungen und wechselnde Machtverhältnisse. Es passt zu Root-Gruppen, die direkte Karteninteraktion, politische Wendungen und zusätzliche asymmetrische Kombinationen mögen, verlangt aber mehr Regelüberblick und kann Analyseparalyse sowie Kingmaking verstärken.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "Root-Partien mit zusätzlichen taktischen Akteuren auf der gemeinsamen Karte verdichten möchten",
+      "gerne ständig beobachten, wie gegnerische Bewegungen und Kontrollwechsel den eigenen Plan verändern",
+      "wechselnde Allianzen und zeitlich begrenzte Machtmittel interessant finden",
+      "Freude an asymmetrischen Wechselwirkungen und ungewöhnlichen Fraktionskombinationen haben",
+      "direkte Gebietskonkurrenz, Blockaden und opportunistische Angriffe mögen",
+      "Heuerlinge besonders zur Belebung dünner besetzter Partien einsetzen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "Root möglichst ohne zusätzliche Sonderregeln und Ausnahmen spielen möchten",
+      "direkte Eingriffe in Bewegung und Kartenposition frustrierend finden",
+      "eine dauerhaft kontrollierte, langfristig planbare Zusatzfraktion erwarten",
+      "politische Machtverschiebungen oder Kingmaking-Potenzial vermeiden möchten",
+      "möglichst kurze, klar abgegrenzte Entscheidungszüge bevorzugen",
+      "das allgemeine Heuerlingssystem nicht besitzen oder nicht verwenden möchten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "rules_exceptions",
+      "aspect": "Zusätzliche Sonderregeln auf einer bereits asymmetrischen Karte",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Jede Gruppe verändert bestimmte Bewegungs-, Kontroll- oder Kampfsituationen. Wer bereits mit den Fraktionsausnahmen von Root ausgelastet ist, kann die zusätzliche Regelschicht als störend empfinden."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr taktische Optionen und Folgewirkungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Neben dem eigenen Fraktionszug müssen die aktuelle Heuerlingsnutzung, ihre Position nach dem Zug und mögliche spätere Kontrolle durch Rivalen bedacht werden."
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Politische Wirkung der Kontrolle und Übergabe",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Nutzung oder spätere Verfügbarkeit einer Gruppe kann im Endspiel einzelne Rivalen unterschiedlich stark begünstigen und dadurch Entscheidungen ausgeschiedener oder zurückliegender Spieler besonders einflussreich machen."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Stärke hängt von Fraktions- und Kartenkombinationen ab",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die räumlichen und kämpferischen Fähigkeiten der Gruppen sind nicht für jede Hauptfraktion und jede Lage gleich wertvoll. Gruppen, die symmetrische oder exakt kalkulierbare Ausgangsbedingungen erwarten, können diese Unterschiede als störend erleben."
+    },
+    {
+      "type": "high_confrontation",
+      "aspect": "Zusätzlicher Druck auf Wege und Lichtungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die Heuerlinge verdichten die Karte und schaffen weitere Möglichkeiten, Pläne zu blockieren oder militärisch zu stören."
+    },
+    {
+      "type": "other",
+      "aspect": "Kein eigenständiges Modul ohne das allgemeine Heuerlingssystem",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Das Paket liefert zusätzliche Gruppen, setzt für ihre reguläre Verwendung aber die Heuerlingsregeln und benötigten Basiselemente aus einem kompatiblen Root-Produkt voraus."
+    }
+  ]
+}

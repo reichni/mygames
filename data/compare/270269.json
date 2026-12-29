@@ -1,0 +1,126 @@
+{
+  "id": 270269,
+  "name": "Ninja Academy",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2019,
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "recommendedPlayersRaw": "3-5",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.0,
+  "rating": 6.77,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 4,
+    "planning": 1,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 6,
+    "group_dependency": 8,
+    "downtime": 4,
+    "parallel_play": 2,
+    "humor": 8,
+    "emotional_intensity": 7,
+    "thematic_integration": 3,
+    "narrative_emergence": 5,
+    "player_agency": 6,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 3,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag Geschicklichkeitsspiele",
+    "mag kurze wechselnde Herausforderungen",
+    "mag humorvolle Gruppenmomente",
+    "mag direkten folgenarmen Wettbewerb",
+    "mag Zuschauen und Mitfiebern",
+    "mag taktische Improvisation",
+    "mag Wetten auf Mitspieler"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine motorischen Prüfungen",
+    "möchte langfristig planen",
+    "mag keine gruppenabhängigen Spiele",
+    "möchte nicht öffentlich scheitern",
+    "möchte während fremder Aktionen wenig warten",
+    "bevorzugt hohe Ergebniskontrolle",
+    "sucht starke thematische Immersion"
+  ],
+  "comparison_keywords": [
+    "dexterity",
+    "minigames",
+    "social",
+    "betting",
+    "spectator_involvement",
+    "humor",
+    "physical_variance",
+    "tactical",
+    "direct_competition",
+    "group_dependent",
+    "low_planning",
+    "party_game"
+  ],
+  "short_profile": {
+    "elevator_description": "Ninja Academy ist eine Folge kurzer Geschicklichkeits-, Schätz- und Bluffprüfungen, in denen man Ninjafiguren wirft, stapelt, schnippt oder möglichst unauffällig manipuliert. Die Aufgaben wechseln schnell und beziehen meist nur einen Teil der Gruppe aktiv ein, während die übrigen auf den Ausgang wetten. Der Reiz liegt weniger in langfristiger Strategie als in überraschenden Kunststücken, spektakulärem Scheitern und der Schadenfreude am Tisch.",
+    "core_hook": "Wer gerade nicht selbst zur Ninja-Prüfung antritt, bleibt durch eine Wette auf den erwarteten Sieger am Ausgang beteiligt.",
+    "player_mindset": "Wie löse ich diese ungewöhnliche Geschicklichkeitsaufgabe unter Druck, und wem traue ich bei der nächsten Prüfung den Erfolg zu?"
+  },
+  "compact_summary": "Ninja Academy ist eine Sammlung kurzer Ninja-Prüfungen, bei denen Figuren geworfen, geschnippt, gestapelt, balanciert oder in einzelnen Aufgaben bluffend eingesetzt werden. Meist treten nur ausgewählte Personen aktiv an; die übrigen wetten auf den erwarteten Sieger und verfolgen die Ausführung. Dadurch entsteht hohe soziale Beteiligung, obwohl mechanische Eingriffe in fremde Versuche begrenzt sind. Das Spielgefühl ist lebhaft, albern und von kurzen Spannungsspitzen geprägt. Langfristige Planung fehlt fast vollständig: Entscheidend sind spontane Anpassung, räumliches Einschätzen, motorische Kontrolle und gelegentliche Menschenkenntnis. Physische Varianz kann Ergebnisse deutlich beeinflussen. Besonders passend ist es für Gruppen, die sichtbares Scheitern, Schadenfreude und wechselnde Geschicklichkeitsaufgaben mögen; weniger passend für kontrollorientierte Strategiefans oder Personen, die ungern vor anderen auftreten.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, wechselnde Geschicklichkeitsaufgaben statt langfristiger Strategie mögen",
+      "gerne bei den Versuchen anderer mitfiebern und auf deren Erfolg wetten",
+      "über sichtbares Scheitern und unerwartete physische Ergebnisse lachen können",
+      "direkten, aber folgenarmen Wettbewerb bevorzugen",
+      "sich auf unterschiedliche motorische und soziale Herausforderungen spontan einstellen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "langfristige Pläne, Aufbau und strategische Entwicklung erwarten",
+      "Geschicklichkeit als Grundlage für Sieg oder Niederlage nicht mögen",
+      "beim Spielen ungern beobachtet werden oder öffentlich scheitern",
+      "während fremder Aktionen nicht zuschauen möchten",
+      "hohe Kontrolle und reproduzierbare Ergebnisse bevorzugen",
+      "eine stark mit den Mechanismen verwobene Themenwelt suchen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "group_dependency",
+      "aspect": "Abhängigkeit von einer spielfreudigen, schadenfrohen Gruppe",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wenn die Gruppe Versuche still verfolgt oder sichtbares Scheitern unangenehm findet, verlieren Wetten, Kommentare und viele komische Momente deutlich an Wirkung."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Nicht alle sind bei jeder Prüfung aktiv",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer Zuschauen und Wetten nicht als Beteiligung empfindet, wartet regelmäßig auf die nächste eigene Aufgabe."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Physische Varianz kann gute Ansätze zunichtemachen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Kleine Abweichungen, Abpraller oder instabile Stapel können Ergebnisse stark verändern und sich für kontrollorientierte Personen willkürlich anfühlen."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiedliche motorische Fähigkeiten und Übung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Erfahrene oder besonders geschickte Personen können bei bekannten Prüfungen klare Vorteile haben, während manche körperlichen Aufgaben einzelnen Personen grundsätzlich weniger liegen."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Begrenzte Überraschung nach häufiger Wiederholung",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Obwohl die Prüfungen vielfältig sind, werden ihre Lösungen und typischen Schwierigkeiten mit der Zeit bekannt; strategische Entwicklung ersetzt diesen Neuheitseffekt kaum."
+    }
+  ]
+}

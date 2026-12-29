@@ -1,0 +1,120 @@
+{
+  "id": 192291,
+  "name": "Sushi Go Party!",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2016,
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "recommendedPlayersRaw": "3-8",
+  "bestPlayersRaw": "4-5",
+  "minPlaytime": 20,
+  "maxPlaytime": 20,
+  "complexity": 1.33,
+  "rating": 7.37,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 3,
+    "planning": 4,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 4,
+    "emotional_intensity": 4,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 4,
+    "comeback_potential": 6
+  },
+  "preference_match_signals": [
+    "mag simultanes Kartendrafting",
+    "mag taktische Anpassung",
+    "mag Set-Sammeln und kompakte Optimierung",
+    "mag indirekte Spielerinteraktion",
+    "möchte wenig Downtime",
+    "mag variable Wertungsbedingungen",
+    "bevorzugt leichte statt aggressive Konkurrenz"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen Zufall bei Kartenangeboten",
+    "sucht tiefe langfristige Planung",
+    "möchte starke thematische Immersion",
+    "sucht direkte Konfrontation oder Verhandlung",
+    "mag keine wiederholten Drafting-Abläufe",
+    "möchte vollständige Information"
+  ],
+  "comparison_keywords": [
+    "card_drafting",
+    "simultaneous",
+    "set_collection",
+    "indirect_competition",
+    "tactical",
+    "low_downtime",
+    "open_tableau",
+    "variable_setup",
+    "hand_management",
+    "light_optimization",
+    "majority_competition",
+    "family_weight"
+  ],
+  "short_profile": {
+    "elevator_description": "Alle wählen gleichzeitig eine Karte aus ihrer Hand und reichen den Rest weiter, um punkteträchtige Sushi-Kombinationen zu sammeln. Der Reiz liegt darin, den eigenen Plan mit den sichtbaren Auslagen und den Kartenströmen am Tisch abzugleichen: Was kommt vermutlich zurück, und was sollte man den anderen besser wegnehmen? Das Ergebnis ist ein flottes, zugängliches Drafting-Spiel mit leichter Konkurrenz, kleinen Ärgernissen und häufigen Richtungswechseln.",
+    "core_hook": "Ein variabel zusammengestelltes Menü verändert von Partie zu Partie, welche Kartenkombinationen wertvoll sind und worauf man beim Weiterreichen achten muss.",
+    "player_mindset": "Welche Karte bringt mir jetzt Punkte, welche Kombination kann ich noch vollenden, und welche wertvolle Karte darf ich nicht an die Konkurrenz weiterreichen?"
+  },
+  "compact_summary": "Sushi Go Party! ist ein simultanes Kartendrafting-Spiel, in dem alle eine Karte wählen, den Rest der Hand weiterreichen und aus offenen Auslagen punkteträchtige Sets, Mehrheiten und Kombinationen bilden. Der Kernreiz liegt im Abwägen zwischen sicheren Punkten, riskanten Set-Plänen und dem Wegnehmen begehrter Karten. Interaktion entsteht indirekt durch gemeinsam zirkulierende Hände und gut sichtbare gegnerische Ziele; direkte Angriffe fehlen weitgehend. Das Spiel fühlt sich flott, verspielt und taktisch an, mit sehr wenig Wartezeit. Kartenverteilung und verborgene Hände schaffen moderate Unsicherheit, während Beobachtung und flexible Entscheidungen viel Kontrolle erhalten. Das variable Menü verändert Wertungslogiken und erhöht die Abwechslung. Es passt besonders zu Spielern, die zugängliche Optimierung, simultanes Spielen und leichte Konkurrenz mögen, aber weniger zu Gruppen, die tiefe Langzeitplanung, starke Immersion oder intensive Verhandlung suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, simultane Entscheidungen und sehr wenig Wartezeit mögen",
+      "gerne Kartenströme lesen und ihre Pläne taktisch anpassen",
+      "Set-Sammeln und kompakte Optimierungsaufgaben reizvoll finden",
+      "indirekte Konkurrenz bevorzugen, bei der die eigene Auslage nicht zerstört wird",
+      "ein zugängliches Drafting-Spiel mit variabel kombinierbaren Wertungsregeln suchen",
+      "Freude an kleinen Risikoabwägungen zwischen sicheren Punkten und unvollständigen Kombinationen haben"
+    ],
+    "less_suitable_for_players_who": [
+      "eine tiefgreifende langfristige Strategie mit weitreichender Vorausplanung suchen",
+      "Zufall bei Kartenverteilung und unbekannten Händen möglichst vermeiden möchten",
+      "starke thematische Immersion oder emergente Geschichten erwarten",
+      "direkte Angriffe, Verhandlungen oder intensive soziale Interaktion als Kernreiz benötigen",
+      "den wiederholten Ablauf aus Wählen, Aufdecken und Weiterreichen schnell monoton finden",
+      "bei Kartenspielen vollständige Kontrolle über das eigene Angebot wünschen"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleich attraktive Kartenangebote",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die anfängliche Verteilung und der Kartenstrom können dazu führen, dass manche Spieler früh bessere Kombinationsmöglichkeiten erhalten als andere, obwohl flexible Entscheidungen den Effekt begrenzen."
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Teilweise unbekannter Kartenstrom",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer vollständige Berechenbarkeit bevorzugt, kann es frustrierend finden, dass benötigte Karten in unbekannten Händen liegen oder durch simultane Picks unerwartet verschwinden."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Stets gleicher Drafting-Rhythmus",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Trotz wechselnder Menüs besteht fast jede Aktion aus Karte wählen, aufdecken und Hand weitergeben; Spieler mit Wunsch nach stark wechselnden Aktionsformen können dies als gleichförmig empfinden."
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Merken bereits gesehener Hände",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer besonders kompetitiv spielen möchte, profitiert davon, Kartenhäufigkeiten und zuvor weitergereichte Hände im Kopf zu behalten, was den ansonsten lockeren Charakter analytischer machen kann."
+    }
+  ]
+}

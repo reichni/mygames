@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Radlands",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem direkten Kartenduell schützt man drei eigene Lager, spielt Personen davor aus und setzt eine äußerst knappe gemeinsame Ressource für Angriffe, Fähigkeiten und neue Karten ein. Der zentrale Reiz liegt darin, mit wenigen Wasserpunkten eine wirkungsvolle Aktionsfolge zu bauen und zugleich die gegnerischen Drohungen rechtzeitig zu entschärfen. Die Partie fühlt sich konfrontativ, taktisch und häufig wie ein wechselndes Ringen um Initiative an.",
+    "core_hook": "Dieselben wenigen Wasserpunkte treiben nahezu jede Aktion an, sodass jeder Zug zwischen Aufbau, Kartennachschub, Verteidigung und unmittelbarer Zerstörung abwägen muss.",
+    "player_mindset": "Welche gegnerische Bedrohung muss ich jetzt beantworten, welche kann ich noch dulden, und wie erzeuge ich mit meinem knappen Wasser die stärkste Aktionskette?",
+    "one_paragraph_summary": "Radlands ist ein fokussiertes Kartenduell, in dem beide Seiten drei Lager verteidigen und versuchen, alle gegnerischen Lager zu zerstören. Personen dienen als Schutzschicht, Angreifer oder Fähigkeitsträger; Ereignisse kündigen verzögert starke Effekte an und erzeugen sichtbare Fristen. Weil Wasser zugleich Karten, Fähigkeiten, Angriffe und Nachschub bezahlt, sind selbst kurze Züge von harten Prioritätsentscheidungen geprägt. Zufälliger Kartennachschub und variable Lager verlangen Improvisation, doch offene Informationen, flexible Kartennutzung und gutes Timing geben den Entscheidungen erhebliches Gewicht."
+  },
+  "core_experience": {
+    "what_you_do": "Man verwaltet eine kleine Auslage aus drei Lagern und davorliegenden Personen, gibt Wasser für Karten und Fähigkeiten aus, beschädigt oder zerstört gegnerische Ziele und setzt Ereignisse mit verzögerter Wirkung in Gang. Karten können nicht nur ausgespielt, sondern auch für ihren Punk-Effekt abgeworfen werden, wodurch jede Hand zugleich Optionen, Ressourcen und taktische Notfallwerkzeuge enthält.",
+    "central_appeal": [
+      {
+        "type": "resource_management",
+        "label": "Extrem knappe Aktionsökonomie",
+        "explanation": "Fast alles konkurriert um dieselben wenigen Wasserpunkte. Eine starke Fähigkeit zu aktivieren bedeutet oft, auf Kartennachschub, Verteidigung oder einen Angriff zu verzichten."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Ständiges Beantworten konkreter Bedrohungen",
+        "explanation": "Neue Personen, beschädigte Lager und heranrückende Ereignisse verändern kurzfristig, was dringend ist. Langfristige Pläne bleiben wichtig, müssen aber regelmäßig zugunsten unmittelbarer Schadensbegrenzung angepasst werden."
+      },
+      {
+        "type": "combo_building",
+        "label": "Kompakte Aktionsketten",
+        "explanation": "Lagerfähigkeiten, Personen, Punk-Effekte und Ereignisse lassen sich zu effizienten Sequenzen verbinden. Befriedigend ist weniger eine große dauerhafte Engine als ein Zug, der aus sehr wenig Wasser mehrere Vorteile erzeugt."
+      },
+      {
+        "type": "direct_conflict",
+        "label": "Gezielte Zerstörung der gegnerischen Auslage",
+        "explanation": "Man greift nicht abstrakte Siegpunkte an, sondern konkrete Personen und Lager. Jede erfolgreiche Zerstörung verändert die verfügbaren Fähigkeiten und die Schutzstruktur des Gegners."
+      },
+      {
+        "type": "timing",
+        "label": "Initiative und verzögerte Effekte",
+        "explanation": "Ereignisse kündigen ihre Wirkung an, während beschädigte Karten oft ein enges Reaktionsfenster schaffen. Der richtige Zeitpunkt für Angriff, Reparatur oder Gegenmaßnahme entscheidet viele Schlagabtausche."
+      }
+    ],
+    "distinctive_traits": [
+      "Die gemeinsame Wasserökonomie macht Aufbau, Angriff, Fähigkeiten und Kartennachschub unmittelbar miteinander vergleichbar und erzeugt in fast jedem Zug schmerzhafte Opportunitätskosten.",
+      "Jede Handkarte besitzt neben ihrer normalen Verwendung einen Punk-Effekt beim Abwerfen, sodass unpassende Karten selten völlig nutzlos sind und taktische Flexibilität erhalten bleibt.",
+      "Personen schützen jeweils ein Lager und bilden dadurch klar lesbare Verteidigungslinien, die gezielt aufgebrochen werden müssen.",
+      "Ereignisse bewegen sich sichtbar auf ihre Auslösung zu und erzeugen angekündigte Drohungen statt bloßer Überraschungsangriffe.",
+      "Die zufällig kombinierten Lager geben jeder Seite von Beginn an ein anderes taktisches Werkzeugset, ohne feste Fraktionen oder umfangreiche Deckkonstruktion zu verlangen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Nahezu jede relevante Aktion richtet sich gegen die gegnerische Auslage oder reagiert auf sie. Zielwahl, Schutzreihenfolge, Ereignisse und die Frage, welche Fähigkeit zuerst ausgeschaltet werden muss, machen die gegnerische Position zum Mittelpunkt der eigenen Entscheidungen.",
+    "tension": "Beschädigte Lager stehen oft kurz vor der Zerstörung, Personen können Schutzlinien verlieren und sichtbare Ereignisse setzen Fristen. Da Wasser knapp ist, kann man selten alle Probleme gleichzeitig lösen.",
+    "confrontation": "Das Spielziel besteht in der vollständigen Zerstörung der drei gegnerischen Lager. Angriffe, Schaden, Zerstörung und das Ausschalten wichtiger Personen sind keine Nebenwirkung, sondern der Kern des Duells.",
+    "planning_vs_reacting": "Die Lagerkombination und Synergien in der Auslage erlauben mittelfristige Pläne, doch Kartenziehen, gegnerische Züge und akute Schäden erzwingen häufig taktische Kurswechsel. Erfolgreiches Spiel verbindet einen groben Aufbauplan mit konsequenter Priorisierung der aktuellen Bedrohung.",
+    "uncertainty_and_luck": "Die gemeinsame Nachziehquelle und die zufällige Lagerauswahl erzeugen Varianz; besonders der Zeitpunkt passender Antworten kann wichtig sein. Offene Auslagen, bekannte Ereignisse und die alternative Nutzung jeder Karte als Punk-Effekt begrenzen jedoch den Kontrollverlust.",
+    "communication": "Verbale Kommunikation ist spielmechanisch kaum erforderlich. Das Duell lebt von der sichtbaren Brettlage und dem Lesen gegnerischer Prioritäten, nicht von Verhandlung oder Informationsaustausch.",
+    "downtime_and_parallel_play": "Die Züge sind meist kompakt, und gegnerische Aktionen betreffen die eigene Auslage unmittelbar. Parallel ausgeführt wird wenig, doch Beobachtung bleibt wichtig, sodass sich die Wartezeit gewöhnlich gering anfühlt.",
+    "humor": "Das System zielt eher auf Druck und taktische Befriedigung als auf Komik. Gelegentliche Schadenfreude oder überraschende Wendungen können Lachen auslösen, sind aber nicht identitätsstiftend.",
+    "emotional_intensity": "Das Retten eines beschädigten Lagers, das rechtzeitige Ausschalten einer Schlüsselfigur oder eine effiziente Aktionskette erzeugen deutliche Erleichterung und Triumph. Umgekehrt können zerstörte Synergien und unpassender Nachschub frustrieren.",
+    "theme": "Die postapokalyptische Lagerverteidigung wird durch knappe Wasserressourcen, schützende Personen, zerstörbare Lager und angekündigte Überfälle nachvollziehbar getragen. Viele Effekte bleiben dennoch funktional-abstrakte Kartenspielaktionen, weshalb das Thema nicht vollständig simulationistisch wirkt.",
+    "player_agency": "Knappe Ressourcen, flexible Punk-Effekte und zahlreiche Ziel- und Timingentscheidungen geben den Spielern viel Einfluss. Kartennachschub kann Optionen begrenzen, entscheidet die Partie aber meist nicht ohne das Zusammenspiel vorheriger Entscheidungen.",
+    "mistakes_and_recovery": "Verschwendetes Wasser, falsche Zielprioritäten oder ein ungeschütztes beschädigtes Lager können sofort und dauerhaft bestraft werden. Erholung ist durch starke Karten, Ereignisse und Gegenangriffe möglich, wird aber schwieriger, sobald mehrere Lagerfähigkeiten verloren sind."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "blocking",
+      "resource_denial",
+      "racing",
+      "indirect_competition",
+      "positional_pressure"
+    ],
+    "description": "Beide Seiten greifen fortlaufend Personen und Lager an, entfernen gegnerische Fähigkeiten und zwingen einander zu Reparaturen oder defensiven Ausgaben. Selbst der eigene Aufbau ist interaktiv, weil jede ausgespielte Person eine konkrete Schutzlinie oder neue Bedrohung schafft, auf die der Gegner reagieren muss.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "resource_management",
+      "combo_building",
+      "timing",
+      "hand_management",
+      "action_efficiency",
+      "tempo_management",
+      "prioritization",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen kreisen um die effizienteste Verwendung weniger Wasserpunkte: Karte ausspielen, Fähigkeit aktivieren, nachziehen, ein Ereignis vorbereiten oder eine unmittelbare Bedrohung beseitigen. Hinzu kommen Zielwahl, Reihenfolge von Effekten und die Frage, ob eine Karte für ihren dauerhaften Nutzen oder ihren sofortigen Punk-Effekt verwendet wird.",
+    "interesting_dilemmas": "Oft muss man zwischen einem effizienten eigenen Aufbau und einer teuren, aber notwendigen Antwort wählen. Ebenso zentral ist die Frage, ob man eine starke Karte behält, ausspielt oder für einen sofortigen Effekt opfert, und ob man erst die schützende Person entfernt oder bereits Druck auf ein anderes Lager ausübt.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein schlechter Wassereinsatz kann einen ganzen Zug kosten, während falsche Zielprioritäten gegnerische Synergien bestehen lassen oder ein Lager unrettbar machen. Da zerstörte Lager samt Fähigkeit dauerhaft verloren sind, können einzelne Fehler die weitere Aktionsökonomie deutlich verschlechtern.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Die aktuelle Auslage ist weitgehend offen, doch unbekannte Handkarten und der nächste Nachschub verhindern vollständige Berechenbarkeit. Variable Lagerkombinationen verändern die Ausgangsbedingungen, während gegnerische Zielwahl und Aktionsreihenfolge die taktische Lage laufend verschieben.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Rivalisierende postapokalyptische Gruppen verteidigen ihre Lager und kämpfen mit Wasser, Personen und Überfällen um das Überleben.",
+    "integration_level": "supported",
+    "description": "Wasser als universell knappe Ressource, Personen als Schutz vor Angriffen und die schrittweise Zerstörung von Lagern vermitteln einen plausiblen Überlebenskampf. Ereignisse wirken wie angekündigte Überfälle oder Katastrophen. Die konkrete Abwicklung bleibt jedoch die eines straffen taktischen Kartenspiels, in dem zahlreiche Effekte primär durch ihre Funktion verständlich sind.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "medium"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "tense",
+      "confrontational",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche eigene Karte beschädigt oder bedroht wird, welche gegnerische Fähigkeit nun offensteht und wie viel Wasser die andere Seite bereits ausgegeben hat. Da gegnerische Aktionen die eigene Prioritätenliste direkt verändern, ist Vorausplanung möglich, aber stets vorläufig.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "pressure",
+      "cleverness",
+      "satisfaction",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "relief",
+      "triumph",
+      "frustration",
+      "regret",
+      "surprise"
+    ],
+    "description": "Die emotionale Kurve entsteht aus bedrohten Lagern, knappen Antworten und dem Gefühl, mit einer präzisen Reihenfolge mehr aus dem eigenen Wasser herauszuholen als der Gegner. Erfolgreiche Gegenangriffe fühlen sich clever und befreiend an; der Verlust einer aufgebauten Schlüsselfigur oder eines Lagers kann dagegen scharf und endgültig wirken."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens beiläufig durch einen überraschenden Gegenschlag oder die Schadenfreude über eine vereitelte Kombination. Weder Regeln noch Thema bauen regelmäßig auf Komik.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "direct_attack",
+      "resource_denial",
+      "blocking",
+      "destruction",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Der Konflikt ist offen und zielgerichtet: Personen werden beschädigt oder zerstört, um Lager freizulegen, und Lager werden dauerhaft aus dem Spiel genommen. Das Ausschalten gegnerischer Fähigkeiten ist zugleich Angriff auf deren Aktionsmöglichkeiten und nicht bloß Fortschritt auf einer separaten Siegpunktleiste.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft als enger Wechsel aus Bedrohung und Antwort. Züge bestehen häufig aus wenigen, aber miteinander verzahnten Aktionen; längere Ketten entstehen, wenn Fähigkeiten und Punk-Effekte effizient kombiniert werden. Der Spielfluss bleibt meist zügig, kann bei komplexen Auslagen jedoch durch das Durchrechnen mehrerer Reihenfolgen stocken.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Es gibt keine ausgeprägten simultanen Phasen, doch die kompakte Zugstruktur und die unmittelbare Relevanz gegnerischer Aktionen halten die Wartezeit niedrig. Nur bei vielen möglichen Kombinationen oder sorgfältigem Durchrechnen kann ein Zug merklich länger dauern.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist klar, doch gutes Spiel verlangt präzise Zielpriorisierung, Kenntnis möglicher Karteneffekte, effiziente Aktionsreihenfolgen und ein Gefühl dafür, wann Aufbau zugunsten von Tempo aufgegeben werden muss.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die zufällig erhaltenen Lager definieren erste Synergien und Prioritäten. Anfangs wird häufig eine Schutzstruktur aufgebaut, doch aggressive Karten oder frühe Ereignisse können sofort Druck erzeugen.",
+    "midgame": "Mit mehreren Personen und aktiven Lagerfähigkeiten wächst die Zahl möglicher Kombinationen. Gleichzeitig entstehen beschädigte Ziele und sichtbare Ereignisfristen, sodass Aufbau und Krisenreaktion eng ineinandergreifen.",
+    "endgame": "Nach dem Verlust erster Lager werden die verbleibenden Fähigkeiten und Schutzplätze knapper. Angriffe konzentrieren sich auf wenige entscheidende Ziele, und ein effizienter Zug kann die Partie abrupt beenden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Unterschiedliche Lagerkombinationen, die große gemeinsame Nachziehquelle und wechselnde Kartenreihenfolgen erzeugen regelmäßig neue taktische Konstellationen. Die Grundaufgabe bleibt konstant, doch verfügbare Synergien, Bedrohungen und optimale Prioritäten ändern sich deutlich. Mit wachsender Kartenkenntnis gewinnt zudem das Antizipieren möglicher Antworten an Tiefe."
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Permanente Angriffe auf die eigene Auslage",
+      "why_it_may_bother_some_players": "Aufgebaute Personen und Lagerfähigkeiten werden gezielt beschädigt oder dauerhaft entfernt; wer den Verlust eigener Strukturen persönlich oder frustrierend erlebt, findet wenig Schutz vor dieser Dynamik.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Situativ ungleicher Kartennachschub",
+      "why_it_may_bother_some_players": "Die gemeinsame Nachziehquelle kann einer Seite im entscheidenden Moment passendere Angriffe oder Antworten liefern. Flexible Punk-Effekte mildern dies, beseitigen die Varianz aber nicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen schlechter Priorisierung",
+      "why_it_may_bother_some_players": "Ein ungeschütztes beschädigtes Lager oder ineffizient ausgegebenes Wasser kann einen kaum rückgängig zu machenden Nachteil erzeugen, besonders wenn dadurch eine wichtige Lagerfähigkeit verloren geht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele Reihenfolgen trotz kleiner Auslage",
+      "why_it_may_bother_some_players": "Karten, Lagerfähigkeiten, Punk-Effekte und Ziele können zahlreiche Aktionsfolgen eröffnen. Optimierungsorientierte Spieler können deshalb länger rechnen, als die kompakte Präsentation erwarten lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Variable Stärke situativer Lager- und Kartenkombinationen",
+      "why_it_may_bother_some_players": "Einzelne Kombinationen können in einer konkreten Partie deutlich effizienter oder leichter nutzbar wirken als andere, auch wenn taktische Antworten und Kartennachschub das Gesamtbild relativieren.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Kartenduelle mögen, in denen gegnerische Karten gezielt beschädigt und zerstört werden",
+      "Freude daran haben, aus sehr wenigen Ressourcen effiziente Aktionsketten zu bilden",
+      "taktische Anpassung und Bedrohungspriorisierung stärker schätzen als einen ungestörten Langzeitplan",
+      "offene Brettlagen gerne genau lesen und gegnerische Antworten antizipieren",
+      "variable Kartenkombinationen und asymmetrische Ausgangswerkzeuge ohne vorab konstruiertes Deck mögen",
+      "knappe, konfrontative Spiele mit wenig Leerlauf bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "den eigenen Spielbereich möglichst ungestört aufbauen möchten",
+      "das gezielte Zerstören eigener Karten und Fähigkeiten frustrierend finden",
+      "Kartenziehen als Einflussfaktor in einem kompetitiven Duell vermeiden möchten",
+      "vor allem langfristige, verlässlich ausführbare Strategien statt taktischer Reaktion suchen",
+      "bei vielen möglichen Aktionsreihenfolgen zum langen Durchrechnen neigen",
+      "ein kommunikatives, kooperatives oder erzählerisch stark ausgearbeitetes Erlebnis erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "confrontational",
+      "reactive",
+      "combo_driven",
+      "high_agency",
+      "low_downtime",
+      "highly_variable",
+      "unforgiving",
+      "thematic",
+      "optimization_heavy"
+    ],
+    "similar_experience_tags": [
+      "tactical_card_duel",
+      "resource_tight_conflict",
+      "tableau_destruction_duel",
+      "combo_driven_skirmish",
+      "reactive_base_defense"
+    ],
+    "primary_experience_family": "Taktisches konfrontatives Kartenduell",
+    "secondary_experience_families": [
+      "Ressourcenknappe Tableau-Optimierung",
+      "Combo-orientiertes Lagergefecht",
+      "Reaktive Basisverteidigung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Radlands ist ein direktes Kartenduell um drei eigene Lager. Personen schützen Lager und liefern Fähigkeiten, während Angriffe, Ereignisse und Karteneffekte die gegnerische Auslage beschädigen oder zerstören. Fast jede Aktion kostet dieselbe äußerst knappe Ressource Wasser; dadurch konkurrieren Aufbau, Kartennachschub, Verteidigung und Offensive ständig miteinander. Karten können alternativ für sofortige Punk-Effekte abgeworfen werden, was schlechte Hände abfedert und taktische Aktionsketten ermöglicht. Die Interaktion ist sehr hoch und offen konfrontativ, die Kommunikation dagegen unwichtig. Variable Lager und zufälliger Kartennachschub erzeugen Unsicherheit, doch sichtbare Positionen und flexible Kartennutzung sorgen für hohe Handlungsfreiheit. Das Spiel passt besonders zu Spielern, die kurze Reaktionsfenster, präzise Ressourcenoptimierung, direkte Zerstörung und wechselnde Kombinationen mögen; friedlicher Aufbau und vollständig planbare Langzeitstrategien stehen nicht im Vordergrund.",
+    "preference_match_signals": [
+      "mag direkte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag knappe Ressourcenentscheidungen",
+      "mag Combo- und Timing-Optimierung",
+      "mag konfrontative Kartenduelle",
+      "mag variable Ausgangslagen",
+      "mag wenig Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine direkte Zerstörung eigener Karten",
+      "möchte ungestört eine Engine aufbauen",
+      "mag keinen zufälligen Kartennachschub",
+      "bevorzugt langfristig stabile Pläne",
+      "möchte kommunikative oder kooperative Spiele",
+      "mag keine harten Folgen einzelner Fehler"
+    ],
+    "comparison_keywords": [
+      "card_duel",
+      "high_interaction",
+      "direct_conflict",
+      "resource_management",
+      "tactical",
+      "reactive",
+      "combo_building",
+      "tableau_destruction",
+      "base_defense",
+      "variable_setup",
+      "low_downtime",
+      "high_agency"
+    ],
+    "embedding_text": "Radlands ist ein fokussiertes, hochinteraktives Kartenduell, in dem beide Seiten drei Lager verteidigen und alle gegnerischen Lager zerstören wollen. Personen werden vor Lagern platziert, schützen diese vor Angriffen und stellen zusätzliche Fähigkeiten bereit. Die zentrale Entscheidungsebene ist Wasser: Dieselben wenigen Ressourcen bezahlen Karten, Fähigkeiten, Angriffe und neuen Kartennachschub. Dadurch muss jeder Zug zwischen Aufbau, Verteidigung, unmittelbarer Zerstörung und späterem Nutzen priorisieren. Handkarten können alternativ für Punk-Effekte abgeworfen werden, sodass auch situativ unpassende Karten taktische Optionen liefern und kompakte Kombinationen ermöglichen. Ereignisse kündigen starke Wirkungen verzögert an und schaffen sichtbare Fristen, auf die der Gegner reagieren kann. Das Spielgefühl ist angespannt, konfrontativ, analytisch und stark reaktiv. Mittelfristige Synergien aus Lagern und Personen sind relevant, werden aber regelmäßig durch Schäden, gegnerische Zielwahl und zufälligen Kartennachschub gestört. Der Zufall erzeugt Varianz und kann passende Antworten ungleich verteilen, während offene Auslagen, flexible Kartennutzung und präzises Timing ein hohes Maß an Kontrolle erhalten. Kommunikation spielt kaum eine Rolle; während gegnerischer Züge beobachtet man Zielwahl, Wasserverbrauch und neue Bedrohungen. Das postapokalyptische Thema wird durch Wasserknappheit, Schutzlinien und zerstörbare Lager unterstützt, bleibt aber ein straffes Kartenspielsystem. Typische Emotionen sind Druck, taktische Befriedigung, Erleichterung und Frustration über verlorene Synergien. Passend für Spieler, die direkte Duelle, Ressourcenknappheit, Kombos und wenig Leerlauf mögen; weniger passend für friedlichen Aufbau, geringe Zufallsvarianz oder eine Abneigung gegen dauerhafte Zerstörung."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke einzelner Lagerkombinationen und der Einfluss des Kartennachschubs können je nach Erfahrung und konkreter Auslage unterschiedlich bewertet werden.",
+      "Analyseparalyse hängt deutlich davon ab, wie konsequent die Beteiligten mögliche Aktionsreihenfolgen durchrechnen."
+    ]
+  }
+}

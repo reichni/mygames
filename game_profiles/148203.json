@@ -1,0 +1,342 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Dutch Blitz",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Alle spielen gleichzeitig und versuchen, ihre Karten möglichst schnell auf gemeinsame, aufsteigend sortierte Stapel in der Tischmitte abzulegen. Dafür müssen die eigenen offenen Kartenstapel laufend umgebaut und passende Karten unter Zeitdruck erkannt werden. Der Reiz liegt weniger in langfristiger Strategie als in Tempo, Mustererkennung und dem hektischen Wettlauf um dieselben Ablagemöglichkeiten.",
+    "core_hook": "Ein gemeinsamer Echtzeit-Kartenraum macht jede passende Karte zu einem Sekundenbruchteil-Rennen, während man zugleich das eigene Kartenlayout entwirren muss.",
+    "player_mindset": "Welche meiner sichtbaren Karten kann ich sofort spielen oder freilegen, bevor jemand anderes die benötigte Ablagemöglichkeit nutzt?",
+    "one_paragraph_summary": "Dutch Blitz ist ein simultanes Echtzeit-Kartenspiel, in dem alle ihre persönlichen Kartenbereiche verwalten und Karten auf gemeinsame Farbstapel spielen. Man sortiert Karten in den eigenen Reihen absteigend und farblich wechselnd, blättert durch einen Nachziehstapel und versucht vor allem, den eigenen Blitz-Stapel abzubauen. Weil niemand auf Züge wartet, entstehen hohe Aufmerksamkeit, körperliches Tempo und unmittelbare Konkurrenz um passende Spielgelegenheiten. Zufall bestimmt die Ausgangslage und Kartenreihenfolge deutlich, doch schnelle Wahrnehmung, beidhändige Organisation und das Erkennen kurzer Kartenketten prägen den Erfolg ebenfalls stark."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt gleichzeitig Karten aus mehreren persönlichen Auslagen und einem durchlaufenden Nachziehstapel. Karten werden entweder auf gemeinsame, nach Farbe aufsteigende Mittelstapel gelegt oder innerhalb der eigenen Auslage absteigend und mit wechselndem Kartentyp umsortiert, um verdeckte Karten und insbesondere den Blitz-Stapel freizulegen. Eine Runde endet, sobald jemand diesen Stapel vollständig abgebaut hat.",
+    "central_appeal": [
+      {
+        "type": "racing",
+        "label": "Simultaner Kartenwettlauf",
+        "explanation": "Passende Karten werden ohne Zugreihenfolge gespielt; Geschwindigkeit entscheidet häufig darüber, wer eine gemeinsame Ablagemöglichkeit zuerst nutzt."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Permanente Echtzeit-Anpassung",
+        "explanation": "Jede neu gespielte Karte verändert sofort, welche Anschlusskarten möglich sind, sodass man den Blick ständig zwischen eigener Auslage und Tischmitte wechseln lässt."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Visuelle Sortieraufgabe",
+        "explanation": "Der eigene Kartenbereich muss unter Zeitdruck gelesen und umgebaut werden, damit blockierte Karten zugänglich werden und kurze Spielketten entstehen."
+      },
+      {
+        "type": "hand_management",
+        "label": "Mehrere Kartenquellen koordinieren",
+        "explanation": "Man muss gleichzeitig Blitz-Stapel, offene Reihen und den zyklisch durchgesehenen Nachziehstapel im Blick behalten."
+      }
+    ],
+    "distinctive_traits": [
+      "Es gibt praktisch keine Zugpausen: Alle suchen, sortieren und spielen gleichzeitig.",
+      "Die gemeinsamen Mittelstapel sind offene Infrastruktur und umkämpfte Gelegenheit zugleich; fremde Karten können den eigenen nächsten Spielzug ermöglichen oder zeitlich vereiteln.",
+      "Der persönliche Blitz-Stapel erzeugt ein klares Rundenziel, während zusätzliche ausgespielte Karten die Wertung verbessern.",
+      "Die Herausforderung verbindet visuelle Mustererkennung mit physischer Ausführung und bleibt dadurch bewusst hektischer als ein rein gedankliches Sortierpuzzle.",
+      "Fehlerhafte oder strittig gleichzeitig gespielte Karten können den Spielfluss kurz unterbrechen und verlangen eine regelkonforme, aufmerksame Gruppe."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 6,
+    "downtime": 0,
+    "parallel_play": 10,
+    "humor": 4,
+    "emotional_intensity": 8,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 5
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle greifen auf dieselben Mittelstapel zu. Andere können eine benötigte Karte vor einem spielen, aber auch genau die Anschlusskarte liefern, auf die man wartet; die Interaktion ist deshalb konstant, obwohl direkte Angriffe fehlen.",
+    "tension": "Zeitdruck, das sichtbare Rennen um den Blitz-Stapel und knappe Konflikte um dieselbe Ablage erzeugen fast durchgehend Spannung.",
+    "confrontation": "Die Konkurrenz ist unmittelbar und körperlich spürbar, bleibt aber überwiegend ein Wettrennen. Karten werden nicht gezielt zerstört oder gestohlen.",
+    "planning_vs_reacting": "Kurze Kartenfolgen und Umbauten lassen sich vorausdenken, doch der gemeinsame Zustand ändert sich zu schnell für belastbare Langzeitpläne. Schnelles Reagieren dominiert.",
+    "uncertainty_and_luck": "Die zufällige Kartenverteilung kann Auslagen flüssig oder blockiert machen. Zusätzlich ist kaum vorhersehbar, welche Karten andere im nächsten Moment auf die gemeinsamen Stapel legen.",
+    "communication": "Verbale Abstimmung ist spielmechanisch kaum nötig. Kommunikation besteht meist aus Ausrufen, dem Klären strittiger Ablagen und spontanen Reaktionen auf das Geschehen.",
+    "downtime_and_parallel_play": "Formale Wartezeit existiert nicht, weil alle ständig gleichzeitig handeln. Selbst kurze persönliche Blockaden verlangen Beobachtung der Mittelstapel und das Durchsehen des eigenen Nachziehstapels.",
+    "humor": "Komik entsteht vor allem aus hektischen Fehlgriffen, übersehenen Karten und emotionalen Ausrufen. Sie ist eher ein Produkt der Gruppe und des Tempos als des Themas.",
+    "emotional_intensity": "Knapp verpasste Ablagen, plötzlich mögliche Kartenketten und das Ausrufen des Rundenendes erzeugen starke, schnelle Reaktionen.",
+    "theme": "Die niederländisch-pennsylvanische Gestaltung gibt dem Spiel Wiedererkennungswert, erklärt aber weder Entscheidungen noch Ablagelogik wesentlich.",
+    "player_agency": "Geschwindigkeit, Aufmerksamkeit und effizientes Umsortieren beeinflussen das Ergebnis deutlich. Ungünstige Kartenfolgen können die verfügbaren Optionen jedoch merklich einschränken.",
+    "mistakes_and_recovery": "Übersehene Karten und ineffiziente Umbauten kosten unmittelbar Tempo. Da sich die gemeinsame Auslage schnell verändert und Runden relativ dynamisch verlaufen, ist ein einzelner Fehler meist nicht endgültig, wiederholte Verzögerungen summieren sich aber."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "racing",
+      "indirect_competition",
+      "shared_board_pressure",
+      "positional_pressure"
+    ],
+    "description": "Die Spieler verändern fortlaufend dieselben aufsteigenden Mittelstapel. Dadurch beeinflusst fast jede ausgespielte Karte die Optionen aller anderen: Sie kann einen Anschluss öffnen, eine Gelegenheit vorwegnehmen oder einen Spieler zwingen, auf eine andere Kartenquelle auszuweichen. Die Konkurrenz ist hoch, aber überwiegend indirekt und nicht destruktiv.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "hand_management",
+      "tempo_management",
+      "prioritization",
+      "opportunism"
+    ],
+    "description": "Entscheidungen sind klein, häufig und zeitkritisch: Welche spielbare Karte hat Vorrang, welcher Umbau legt wichtige Karten frei, und lohnt es sich, den Nachziehstapel weiterzublättern statt die eigene Auslage zu ordnen? Die Qualität einer Entscheidung hängt ebenso von ihrer Geschwindigkeit wie von ihrer logischen Richtigkeit ab.",
+    "interesting_dilemmas": "Man wägt ab, ob man sofort leicht erreichbare Karten für Punkte spielt, gezielt den Blitz-Stapel abbaut oder zunächst die eigene Auslage umbaut. Zudem kann eine Karte in der eigenen Reihe nützlich sein, obwohl sie auch direkt auf einen Mittelstapel passen würde.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein übersehener Anschluss oder ein schlechter Umbau kann mehrere Karten blockieren und wertvolle Sekunden kosten. Regelwidrige Ablagen müssen korrigiert werden und stören den Rhythmus, doch einzelne Fehler entscheiden nicht zwangsläufig die gesamte Partie.",
+    "long_term_vs_tactical": "strongly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "opponent_actions",
+      "variable_setup",
+      "shared_supply"
+    ],
+    "description": "Die Reihenfolge der eigenen Karten bestimmt, welche Kombinationen und Blockaden entstehen. Gleichzeitig verändern die simultanen Aktionen der anderen die gemeinsamen Stapel schneller, als man sie vollständig vorausberechnen kann.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Eine stilisierte Pennsylvania-Dutch-Kartenwelt mit farblich und symbolisch unterscheidbaren Kartenfamilien.",
+    "integration_level": "decorative",
+    "description": "Die Gestaltung strukturiert die Karten visuell, doch das eigentliche Erlebnis ist ein abstrakter Sortier- und Geschwindigkeitswettlauf. Es entsteht kaum das Gefühl, eine thematische Rolle auszuüben.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "energetic",
+      "competitive",
+      "chaotic",
+      "focused",
+      "playful"
+    ],
+    "what_happens_between_turns": "Es gibt keine getrennten Züge. Alle durchsuchen, sortieren und spielen gleichzeitig, beobachten die gemeinsamen Stapel und reagieren unmittelbar auf jede neue Karte.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "excitement",
+      "pressure",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "frustration",
+      "surprise",
+      "triumph",
+      "regret",
+      "laughter"
+    ],
+    "description": "Das Spiel erzeugt vor allem konzentrierte Hektik: Freude über eine schnell erkannte Kartenkette steht neben Frust über blockierte Auslagen oder eine knapp weggeschnappte Gelegenheit. Das Rundenende kann abrupt in Triumph und erleichtertes Durchatmen umschlagen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "table_talk",
+      "unexpected_outcomes",
+      "social_misreads"
+    ],
+    "description": "Humor entsteht meist aus der Überforderung des Echtzeitgeschehens, aus gleichzeitig gegriffenen Karten und aus lautstarken Reaktionen. Das Regelsystem selbst zielt nicht primär auf Komik.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "racing",
+      "positional_pressure"
+    ],
+    "description": "Konflikt entsteht durch den Wettlauf um gemeinsame Ablagepositionen und das schnellere Leeren des eigenen Blitz-Stapels. Gezielte Angriffe fehlen; dennoch kann es sich konfrontativ anfühlen, wenn mehrere Hände dieselbe Gelegenheit beanspruchen.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Runden laufen als nahezu ununterbrochener Strom aus Suchen, Umsortieren und Ablegen. Der Rhythmus kann für einzelne Spieler kurz stocken, wenn keine sichtbare Karte passt, während das Gesamtspiel weiterläuft.",
+    "turn_structure_feeling": "very_fluid",
+    "downtime_description": "Es gibt keine Wartezeit auf fremde Züge. Persönliche Leerlaufmomente entstehen nur durch blockierte Karten oder Orientierungssuche und werden meist mit dem Durchsehen des Nachziehstapels oder Beobachten der Mitte gefüllt.",
+    "analysis_paralysis": "unlikely",
+    "rules_vs_mastery": "Die grundlegenden Ablageregeln sind überschaubar; Meisterschaft entsteht durch Blickführung, Kartenorganisation, Regelautomatisierung und schnelles Erkennen mehrstufiger Anschlussmöglichkeiten.",
+    "interruptions": "occasional"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn wird die eigene Auslage rasch gelesen, während die ersten gemeinsamen Stapel entstehen. Frühe passende Karten können sofort Tempo aufbauen.",
+    "midgame": "Die Tischmitte füllt sich mit mehreren aufsteigenden Stapeln, wodurch mehr Anschlüsse möglich werden, aber auch die visuelle Belastung steigt. Kartenketten und Blockaden wechseln schnell.",
+    "endgame": "Sobald ein Blitz-Stapel sichtbar schrumpft, steigt der Druck. Das Ende tritt unmittelbar ein, wenn jemand die letzte Karte dieses Stapels loswird, was für andere mitten in einer geplanten Folge geschehen kann.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "low"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "low",
+    "group_variability": "high",
+    "description": "Das Kartensystem und die Ziele bleiben konstant, doch zufällige Kartenfolgen und das unterschiedliche Tempo der Gruppe erzeugen wechselnde Blockaden und Anschlussketten. Die Varianz liegt stärker im Echtzeitverlauf und in den Fähigkeiten der Beteiligten als in verschiedenen Strategien oder Inhalten."
+  },
+  "friction_points": [
+    {
+      "type": "high_social_pressure",
+      "aspect": "Permanenter Echtzeitdruck",
+      "why_it_may_bother_some_players": "Wer unter Beobachtung oder Zeitdruck schlecht sortiert, kann sich dauerhaft gehetzt statt angeregt fühlen.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiede in Wahrnehmungs- und Ausführungsgeschwindigkeit",
+      "why_it_may_bother_some_players": "Deutlich schnellere Spieler können wiederholt dominieren, weil das System Geschick und Tempo nicht automatisch ausgleicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Ungleich flüssige Kartenfolgen",
+      "why_it_may_bother_some_players": "Manche Auslagen bieten schnelle Ketten, während andere trotz guter Aufmerksamkeit länger blockiert bleiben können.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernaufgabe über mehrere Runden",
+      "why_it_may_bother_some_players": "Wer strategische Entwicklung oder stark wechselnde Ziele erwartet, kann das wiederholte Sortieren und Ablegen als gleichförmig empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Hektische physische Konkurrenz an gemeinsamen Stapeln",
+      "why_it_may_bother_some_players": "Gleichzeitige Zugriffe können zu strittigen Ablagen, versehentlich verschobenen Karten oder unangenehmem Gedränge führen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "simultane Spiele ohne formale Wartezeit mögen",
+      "unter Zeitdruck schnell Muster und Zahlenfolgen erkennen",
+      "Freude an hektischen, körperlich ausgeführten Kartenrennen haben",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "direkte Konkurrenz mögen, ohne gezielte Angriffe oder Zerstörung zu benötigen",
+      "wiederholbare Geschicklichkeitsaufgaben gern durch Übung meistern"
+    ],
+    "less_suitable_for_players_who": [
+      "in Ruhe planen und jeden Zug sorgfältig abwägen möchten",
+      "Echtzeitdruck oder hektische Tischsituationen belastend finden",
+      "starke Unterschiede in Reaktionsgeschwindigkeit als unfair empfinden",
+      "vor allem strategische Vielfalt und langfristige Entwicklung suchen",
+      "zufällige Kartenblockaden nur schwer akzeptieren",
+      "eine mechanisch stark eingebundene Geschichte oder Rolle erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "simultaneous",
+      "race_like",
+      "reactive",
+      "tactical",
+      "energetic",
+      "low_downtime",
+      "highly_interactive",
+      "high_social_pressure",
+      "abstract",
+      "group_dependent"
+    ],
+    "similar_experience_tags": [
+      "simultaneous_card_race",
+      "real_time_sorting_game",
+      "shared_pile_race",
+      "pattern_recognition_challenge",
+      "tactical_speed_game"
+    ],
+    "primary_experience_family": "Simultanes Echtzeit-Kartenrennen",
+    "secondary_experience_families": [
+      "Mustererkennungs- und Sortierspiel",
+      "Taktisches Ablagespiel",
+      "Geschwindigkeitsbasiertes Familienspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Dutch Blitz ist ein simultanes Echtzeit-Kartenspiel, in dem alle ihre persönlichen Auslagen umbauen und Karten auf gemeinsame, farbweise aufsteigende Mittelstapel legen. Das Hauptziel ist, den eigenen Blitz-Stapel schneller als die Konkurrenz abzubauen. Der Kernreiz liegt in visueller Mustererkennung, schneller Kartenorganisation und dem Rennen um kurzfristig verfügbare Ablagemöglichkeiten. Interaktion entsteht ständig über die gemeinsamen Stapel: Fremde Karten öffnen Anschlüsse oder nehmen sie zeitlich vorweg, ohne dass gezielte Angriffe stattfinden. Langfristige Planung spielt eine geringe Rolle; taktische Reaktion, Tempo und Aufmerksamkeit dominieren. Zufällige Kartenfolgen beeinflussen, wie flüssig die eigene Auslage funktioniert. Das Spiel passt besonders zu Gruppen, die hektische Konkurrenz, paralleles Handeln und praktisch keine Downtime mögen, weniger zu Menschen, die Ruhe, strategische Tiefe oder ausgeglichene Reaktionsanforderungen suchen.",
+    "preference_match_signals": [
+      "mag simultanes Spielen",
+      "mag Echtzeitdruck",
+      "mag taktische Anpassung",
+      "mag Mustererkennung",
+      "mag kompetitive Kartenrennen",
+      "möchte praktisch keine Downtime",
+      "mag kurze, häufige Entscheidungen"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen Zeitdruck",
+      "möchte langfristig planen",
+      "mag keine hektische physische Interaktion",
+      "möchte geringe Zufallsabhängigkeit",
+      "sucht starke thematische Einbettung",
+      "mag keine geschwindigkeitsabhängigen Leistungsunterschiede"
+    ],
+    "comparison_keywords": [
+      "real_time",
+      "simultaneous",
+      "card_race",
+      "pattern_recognition",
+      "shared_piles",
+      "tactical",
+      "reactive",
+      "high_interaction",
+      "low_downtime",
+      "speed",
+      "sorting",
+      "abstract"
+    ],
+    "embedding_text": "Dutch Blitz ist ein simultanes Echtzeit-Kartenrennen. Alle verwalten mehrere persönliche Kartenquellen, bauen ihre offenen Reihen nach festen Sortierregeln um und legen passende Karten auf gemeinsame, farbweise aufsteigende Stapel. Entscheidend ist, den eigenen Blitz-Stapel freizuspielen und vollständig abzubauen, während zusätzliche ausgespielte Karten ebenfalls nützlich sind. Die zentralen Entscheidungen sind kurzfristig: sofort eine verfügbare Karte spielen, zunächst eine blockierende Reihe umbauen oder den eigenen Nachziehstapel weiter durchsuchen. Da alle gleichzeitig handeln, verändern fremde Karten den gemeinsamen Zustand fortlaufend. Sie können benötigte Anschlüsse öffnen oder eine Gelegenheit vorwegnehmen; Interaktion ist daher hoch, obwohl es keine gezielten Angriffe gibt. Das Spiel fühlt sich hektisch, fokussiert, kompetitiv und körperlich unmittelbar an. Langfristige Planung ist begrenzt, taktische Anpassung und visuelle Mustererkennung dominieren. Zufällige Kartenreihenfolgen beeinflussen Blockaden und mögliche Ketten merklich, während Aufmerksamkeit, Organisation und Ausführungsgeschwindigkeit viel Kontrolle zurückgeben. Kommunikation ist nicht erforderlich und besteht meist aus Ausrufen oder dem Klären strittiger Ablagen. Das Thema bleibt dekorativ; erinnerungswürdig sind eher knappe Rennen und Fehlgriffe als Geschichten. Praktisch fehlende Downtime ist eine Stärke für Echtzeitfans. Reibung entsteht durch Zeitdruck, unterschiedliche Reaktionsgeschwindigkeit, gelegentlich günstige oder ungünstige Kartenfolgen und physisches Gedränge an gemeinsamen Stapeln. Passend ist es für Spieler, die paralleles Handeln, schnelle Sortieraufgaben und unmittelbare Konkurrenz mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die Eingabe nennt neben dem BGG-Titel Dutch Blitz einen abweichenden Sammlungstitel; die Analyse folgt der angegebenen BGG-ID 148203 und dem englischen BGG-Titel Dutch Blitz."
+    ]
+  }
+}

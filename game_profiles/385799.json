@@ -1,0 +1,345 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Scram!",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem kooperativen Kartenspiel versucht jedes Team, seine verdeckte Auslage durch Karten mit möglichst niedrigen Werten zu verbessern. Man kennt anfangs nur einen Teil der eigenen Karten und muss durch Ziehen, Tauschen und Karteneffekte gemeinsam einschätzen, wann die eigene Seite vermutlich gut genug ist. Der Reiz liegt in knapper Informationsweitergabe, Gedächtnisarbeit und dem riskanten Entschluss, die Runde zu beenden.",
+    "core_hook": "Zwei Partner verwalten getrennte, teilweise unbekannte Kartenauslagen und müssen mit begrenzter Kommunikation gemeinsam den richtigen Moment zum Beenden der Runde erkennen.",
+    "player_mindset": "Welche Werte liegen vermutlich noch verdeckt, was weiss mein Partner darüber, und ist unser gemeinsamer Kartenwert bereits niedrig genug, um die Runde zu beenden?",
+    "one_paragraph_summary": "Scram! verbindet das Grundgefühl eines Golf-artigen Kartenspiels mit Teamkooperation und eingeschränkter Information. Die eigenen Möglichkeiten sind leicht verständlich, doch gute Entscheidungen hängen davon ab, bekannte Kartenpositionen im Gedächtnis zu behalten, die Aktionen des Partners zu deuten und zufällige Kartenziehungen sinnvoll zu verwerten. Direkte Kommunikation ist begrenzt, sodass Kooperation eher über sichtbare Spielzüge und ein gemeinsames Verständnis der Lage entsteht. Das Ergebnis bleibt deutlich vom Kartenglück geprägt, wird aber durch Timing, Erinnerung und den gezielten Einsatz von Effekten beeinflusst."
+  },
+  "core_experience": {
+    "what_you_do": "Man zieht Karten aus einem verdeckten Stapel oder nimmt eine offene Karte, ersetzt damit Karten in der eigenen Auslage und nutzt gegebenenfalls deren Effekte, um Informationen zu gewinnen oder die gemeinsame Lage zu verbessern. Dabei merkt man sich aufgedeckte beziehungsweise eingesehene Werte, beobachtet die Entscheidungen des Partners und wägt ab, wann das Team die Runde beenden sollte.",
+    "central_appeal": [
+      {
+        "type": "cooperation",
+        "label": "Kooperation mit geteiltem Wissen",
+        "explanation": "Die Partner verfolgen ein gemeinsames Ergebnis, verfügen aber nicht jederzeit über dieselben Informationen. Dadurch muss man hilfreiche Spielzüge erkennen und auf die Entscheidungen des anderen vertrauen."
+      },
+      {
+        "type": "information_management",
+        "label": "Verdeckte Karten im Gedächtnis behalten",
+        "explanation": "Ein wesentlicher Teil der Kontrolle entsteht daraus, bekannte Kartenwerte und ihre Positionen nicht zu vergessen und neue Informationen richtig einzuordnen."
+      },
+      {
+        "type": "risk_management",
+        "label": "Den richtigen Ausstiegsmoment wählen",
+        "explanation": "Das Team muss entscheiden, ob seine unbekannten Restkarten noch zu riskant sind oder ob der vermutete Gesamtwert bereits einen Abschluss rechtfertigt."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Mit wechselnden Kartenangeboten arbeiten",
+        "explanation": "Da die verfügbaren Karten zufällig erscheinen, geht es weniger um einen festen Langzeitplan als um das bestmögliche Verwerten der aktuellen Gelegenheit."
+      }
+    ],
+    "distinctive_traits": [
+      "Das vertraute Ziel, eine Kartenauslage auf niedrige Werte zu trimmen, wird als Teamaufgabe mit ungleich verteiltem Wissen inszeniert.",
+      "Kooperation entsteht vor allem durch beobachtbare Aktionen und Schlussfolgerungen statt durch vollständig offene Beratung.",
+      "Das Rundenende ist selbst eine gemeinsame Risikoentscheidung und nicht nur eine automatisch eintretende Abrechnung.",
+      "Gedächtnisfehler verändern die Qualität einer Entscheidung unmittelbar, weil verdeckte Karten leicht falsch eingeschätzt werden."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 4,
+    "tactical_adaptation": 7,
+    "uncertainty": 8,
+    "luck_influence": 7,
+    "communication": 4,
+    "group_dependency": 6,
+    "downtime": 2,
+    "parallel_play": 3,
+    "humor": 3,
+    "emotional_intensity": 5,
+    "thematic_integration": 3,
+    "narrative_emergence": 2,
+    "player_agency": 6,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Partner beeinflussen dasselbe Teamergebnis und müssen ihre Entscheidungen aufeinander abstimmen; zugleich bleibt der unmittelbare Zugriff auf die Auslage des anderen begrenzt. Zwischen den Teams besteht vor allem ein Rennen um den besseren Rundenwert.",
+    "tension": "Spannung entsteht aus unbekannten Kartenwerten, dem wechselnden Kartenangebot und der Frage, ob das Team bereits sicher genug zum Beenden der Runde steht.",
+    "confrontation": "Die Konkurrenz ist klar, aber überwiegend indirekt. Im Vordergrund stehen die Optimierung der eigenen Teamlage und das rechtzeitige Beenden, nicht Angriffe oder Zerstörung.",
+    "planning_vs_reacting": "Ein grober Plan für problematische Kartenpositionen ist möglich, doch neue Ziehungen und Effekte bestimmen häufig den nächsten sinnvollen Schritt. Taktische Anpassung überwiegt langfristige Planung.",
+    "uncertainty_and_luck": "Verdeckte Auslagen, unbekannte gegnerische Werte und zufällige Kartenziehungen sorgen für hohe Unsicherheit. Erinnerung, Wahrscheinlichkeitsgefühl und Timing mildern den Zufall, beseitigen ihn aber nicht.",
+    "communication": "Die Kooperation lebt von begrenzter beziehungsweise indirekter Informationsweitergabe. Spielzüge dienen als Signale, ohne dass das Team sämtliche Kartenwerte frei offenlegen und gemeinsam durchrechnen kann.",
+    "downtime_and_parallel_play": "Züge sind meist kurz, und die Aktionen des Partners sind für die eigene Einschätzung relevant. Viel lässt sich wegen des wechselnden Kartenangebots nicht vollständig vorausplanen, dennoch bleibt die Wartezeit gering.",
+    "humor": "Komik entsteht gelegentlich durch vergessene Kartenwerte, missverstandene Absichten oder eine überraschend schlechte Aufdeckung. Humor ist jedoch kein tragender Systemzweck.",
+    "emotional_intensity": "Das Aufdecken unbekannter Karten und ein knappes Rundenende erzeugen Vorfreude, Erleichterung oder Frust, bleiben aber meist im Rahmen eines leichten Kartenspiels.",
+    "theme": "Das Vertreiben unerwünschter Tiere liefert eine verständliche Rahmung für das Ersetzen von Karten, prägt die Entscheidungen jedoch nur schwach. Das Spielgefühl bleibt überwiegend abstrakt-kartenmechanisch.",
+    "player_agency": "Spieler treffen regelmäßig relevante Entscheidungen über Kartenwahl, Austausch, Effekte und Rundenende. Welche Optionen überhaupt verfügbar werden und welche Werte verdeckt liegen, begrenzt die Kontrolle deutlich.",
+    "mistakes_and_recovery": "Ein vergessener Wert oder ein schlecht getimter Abschluss kann eine Runde kosten, ist aber normalerweise kein dauerhafter Ausschluss aus dem Wettbewerb. Zufällige gute Ziehungen und weitere Runden ermöglichen Erholung."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "cooperation",
+      "information_exchange",
+      "racing",
+      "indirect_competition",
+      "shared_incentives"
+    ],
+    "description": "Innerhalb eines Teams ist jede Kartenverbesserung Teil eines gemeinsamen Ergebnisses. Weil Wissen nicht vollständig geteilt werden kann, beobachtet man genau, welche Position der Partner verändert, welche offene Karte er ignoriert und wann er Abschlussbereitschaft signalisiert. Die gegnerische Seite wird eher als unbekannter Vergleichsmaßstab und Zeitdruck wahrgenommen als als Ziel direkter Eingriffe.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "medium"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "risk_management",
+      "probability_assessment",
+      "timing",
+      "hand_management",
+      "information_management",
+      "prioritization",
+      "cooperation"
+    ],
+    "description": "Die Entscheidungen sind lokal und gut überschaubar: Welche verfügbare Karte verbessert wahrscheinlich die Auslage, welche unbekannte Position sollte ersetzt oder geprüft werden, und ist ein Effekt wertvoller als der reine Kartenwert? Die Schwierigkeit liegt weniger in vielen Optionen als in unvollständigem Wissen.",
+    "interesting_dilemmas": "Eine sichere kleine Verbesserung kann attraktiver sein als das riskante Aufdecken einer unbekannten Karte; zugleich kann zu vorsichtiges Spielen dem anderen Team Zeit geben. Besonders wichtig ist die Abwägung, ob man noch auf bessere Karten wartet oder mit dem vermuteten aktuellen Wert die Runde beendet.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Fehlerhafte Erinnerung, das Ersetzen einer bereits guten verdeckten Karte oder ein verfrühter Abschluss können den Rundenwert deutlich verschlechtern. Die Folgen sind spürbar, aber meist auf die aktuelle Wertung begrenzt.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "common",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_market",
+      "shared_supply"
+    ],
+    "description": "Man kennt nur Teile der eigenen Teamlage und noch weniger von der gegnerischen. Zusätzlich bestimmt der Kartenstapel, welche Verbesserungen und Effekte verfügbar werden. Bereits gewonnene Informationen können durch Gedächtnisfehler praktisch wieder verloren gehen.",
+    "luck_function": [
+      "calculated_risk",
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "dramatic_swings"
+    ],
+    "control_feeling": "medium",
+    "predictability": "low"
+  },
+  "theme": {
+    "theme": "Unerwünschte Tiere aus dem eigenen Lager beziehungsweise Umfeld vertreiben",
+    "integration_level": "decorative",
+    "description": "Das Austauschen hoher Karten lässt sich als Vertreiben lästiger Tiere lesen, doch Werte, Gedächtnis und Karteneffekte tragen das Erlebnis stärker als die erzählte Situation. Die Entscheidungen würden mit einer anderen leichten Rahmung weitgehend gleich funktionieren.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "focused",
+      "tactical",
+      "collaborative",
+      "competitive",
+      "playful",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karten gezogen oder ersetzt werden, aktualisiert sein Gedächtnis über bekannte Positionen und versucht, aus den Entscheidungen des Partners dessen Informationsstand und Absicht abzuleiten. Die kurzen Züge halten die Beteiligung meist aufrecht.",
+    "communication_style": [
+      "restricted_communication",
+      "information_sharing",
+      "social_reading"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "tension",
+      "uncertainty",
+      "satisfaction",
+      "relief"
+    ],
+    "secondary": [
+      "surprise",
+      "frustration",
+      "cleverness",
+      "regret",
+      "camaraderie"
+    ],
+    "description": "Die stärksten Momente entstehen beim Aufdecken einer lange unbekannten Karte oder bei der Entscheidung, die Runde zu beenden. Gute stille Abstimmung fühlt sich befriedigend an; ein vergessener Wert oder eine unerwartet hohe Karte erzeugt eher kurzen Frust als anhaltende Härte."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "social_misreads",
+      "player_interaction"
+    ],
+    "description": "Lachen entsteht vor allem, wenn Partner einander falsch verstehen, eine vermeintlich bekannte Karte vergessen wurde oder die Schlussaufdeckung die gemeinsame Einschätzung widerlegt. Das System liefert solche Momente, baut aber nicht gezielt auf Komik.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "racing"
+    ],
+    "description": "Die Teams konkurrieren um niedrigere Werte und darum, den günstigen Abschlusszeitpunkt zu erwischen. Direkte Angriffe, Zerstörung und ausgeprägtes Take-that stehen nicht im Zentrum.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "none"
+  },
+  "flow": {
+    "description": "Der Ablauf ist zügig und wiederholt einen klaren Rhythmus aus Ziehen, Bewerten und Ersetzen. Kurze taktische Entscheidungen wechseln mit kleinen Informationsmomenten; erst vor einem möglichen Rundenende wird häufiger länger abgewogen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Die einzelnen Züge bieten nur wenige Optionen und sind meist schnell erledigt. Da Partneraktionen Informationen liefern und die offene Kartenlage verändern, lohnt sich Aufmerksamkeit auch außerhalb des eigenen Zuges.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht zugänglich; bessere Ergebnisse entstehen vor allem durch zuverlässiges Erinnern, das Lesen des Partners, Wahrscheinlichkeitsgefühl und diszipliniertes Timing.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden erste Karteninformationen gesammelt und offensichtlich ungünstige Werte ersetzt. Die Lage ist noch diffus, weil große Teile der Auslagen unbekannt bleiben.",
+    "midgame": "Bekannte Positionen und Karteneffekte verdichten das Bild. Teams verbessern ihre Auslagen, beobachten das Tempo der Gegenseite und beginnen abzuschätzen, wie nah ein Abschluss sein könnte.",
+    "endgame": "Die zentrale Frage wird, ob weitere Züge noch genügend Nutzen versprechen oder nur das Risiko erhöhen, dass die Gegenseite zuerst beendet. Die abschließende Aufdeckung kann die gemeinsame Einschätzung bestätigen oder deutlich widerlegen.",
+    "tension_curve": "gradual",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "low",
+    "group_variability": "medium",
+    "description": "Andere Kartenfolgen, verdeckte Ausgangslagen und Partnerentscheidungen verändern die taktischen Probleme jeder Runde. Die grundlegende Strategie bleibt jedoch stabil: hohe Werte loswerden, Informationen behalten und den Abschluss richtig timen. Abwechslung entsteht daher stärker aus Unsicherheit und Teamabstimmung als aus grundverschiedenen strategischen Wegen."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Deutlicher Einfluss der Kartenziehung",
+      "why_it_may_bother_some_players": "Ein Team kann passendere Werte oder nützlichere Effekte erhalten, obwohl beide Seiten ihre begrenzten Informationen ähnlich gut verwalten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "memory_burden",
+      "aspect": "Bekannte Kartenwerte müssen im Gedächtnis bleiben",
+      "why_it_may_bother_some_players": "Wer Gedächtnisaufgaben nicht mag oder Positionen leicht verwechselt, kann Entscheidungen weniger auf Strategie als auf Erinnerungslücken zurückführen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Unvollständiges Wissen innerhalb des eigenen Teams",
+      "why_it_may_bother_some_players": "Die eingeschränkte Abstimmung kann frustrieren, wenn man kooperative Spiele bevorzugt, in denen alle Informationen offen diskutiert werden dürfen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstanter Rhythmus aus Ziehen und Ersetzen",
+      "why_it_may_bother_some_players": "Die taktischen Situationen wechseln, doch die grundlegende Tätigkeit und das Optimierungsziel bleiben über die Runden ähnlich.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Leichte thematische Rahmung",
+      "why_it_may_bother_some_players": "Wer aus Mechanismen eine glaubhafte Rolle oder fortlaufende Geschichte erwartet, findet hier vor allem ein abstraktes Karten- und Gedächtnisspiel.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "leichte kooperative Kartenspiele mit einem konkurrierenden Team mögen",
+      "gerne Kartenpositionen und bereits gesehene Werte im Gedächtnis behalten",
+      "mit unvollständiger Information taktisch improvisieren",
+      "Freude an indirekter Abstimmung und dem Deuten von Partneraktionen haben",
+      "Risikoentscheidungen über den richtigen Zeitpunkt zum Beenden einer Runde mögen",
+      "Zufall als Quelle wechselnder taktischer Probleme akzeptieren"
+    ],
+    "less_suitable_for_players_who": [
+      "in kooperativen Spielen alle Informationen frei besprechen möchten",
+      "Gedächtnisleistung nicht als spielerische Herausforderung mögen",
+      "starken Einfluss zufälliger Kartenziehungen vermeiden möchten",
+      "langfristige strategische Entwicklung und viele unterschiedliche Wege erwarten",
+      "ein stark thematisches oder erzählerisches Erlebnis suchen",
+      "direkte Konfrontation zwischen den konkurrierenden Seiten bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "cooperative",
+      "tactical",
+      "reactive",
+      "highly_interactive",
+      "low_downtime",
+      "controlled_communication",
+      "memory_focused",
+      "push_your_luck",
+      "group_dependent",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "team_based_card_optimization",
+      "limited_communication_cooperation",
+      "memory_driven_risk_management",
+      "tactical_team_race",
+      "hidden_information_card_game"
+    ],
+    "primary_experience_family": "Kooperatives Team-Kartenspiel mit verdeckter Information",
+    "secondary_experience_families": [
+      "Gedächtnis- und Informationsmanagementspiel",
+      "Taktisches Risikomanagement",
+      "Golf-artiges Kartenoptimierungsspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Scram! ist ein teamorientiertes Kartenspiel, in dem die Partner ihre getrennten, teilweise verdeckten Auslagen auf einen möglichst niedrigen Gesamtwert bringen. Man zieht oder übernimmt Karten, ersetzt ungünstige Positionen, nutzt Effekte und merkt sich bereits bekannte Werte. Der Kernreiz liegt in der Kooperation unter unvollständiger Information: Partneraktionen müssen beobachtet und gedeutet werden, weil nicht alles frei kommuniziert werden kann. Die Konkurrenz zwischen den Teams bleibt überwiegend indirekt und wirkt als Rennen um den besseren Abschlusszeitpunkt. Kartenziehung und unbekannte Werte erzeugen deutliche Unsicherheit, während Erinnerung, taktische Auswahl und Risikoeinschätzung begrenzte Kontrolle geben. Das Spiel passt zu Gruppen, die kurze, reaktive Entscheidungen, Gedächtnisarbeit und stille Teamabstimmung mögen, weniger zu Spielern, die vollständige Planbarkeit, offene Kooperation oder starke thematische Immersion suchen.",
+    "preference_match_signals": [
+      "mag kooperative Teamspiele",
+      "mag taktische Anpassung",
+      "mag verdeckte Information",
+      "mag Gedächtnisaufgaben",
+      "mag begrenzte Kommunikation",
+      "mag Risiko beim richtigen Abschlusszeitpunkt",
+      "mag kurze Züge und geringe Downtime"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen deutlichen Kartenzufall",
+      "mag keine Gedächtnisaufgaben",
+      "möchte in Kooperationen alle Informationen offen teilen",
+      "sucht langfristige strategische Entwicklung",
+      "sucht starke thematische Immersion",
+      "mag keine wiederkehrende Ziehen-und-Ersetzen-Struktur"
+    ],
+    "comparison_keywords": [
+      "team_cooperation",
+      "hidden_information",
+      "memory",
+      "card_replacement",
+      "risk_management",
+      "limited_communication",
+      "tactical",
+      "reactive",
+      "indirect_competition",
+      "low_downtime",
+      "push_your_luck",
+      "round_end_timing"
+    ],
+    "embedding_text": "Scram! ist ein kooperatives Team-Kartenspiel mit konkurrierenden Seiten, verdeckten Auslagen und dem Ziel, den gemeinsamen Kartenwert möglichst niedrig zu halten. Spieler ziehen Karten, übernehmen offene Angebote, ersetzen Karten in ihrer eigenen Auslage und verwenden Effekte, um Werte zu verbessern oder zusätzliche Informationen zu erhalten. Ein großer Teil der Entscheidungstiefe entsteht durch das Erinnern bereits gesehener Karten und durch die Frage, welche unbekannte Position das größte Risiko darstellt. Partner teilen dasselbe Ergebnis, besitzen aber nicht vollständig dasselbe Wissen und können Informationen nicht beliebig offen austauschen. Deshalb werden Spielzüge zu Signalen: Man beobachtet, welche Karte der Partner ersetzt, welche Gelegenheit er auslässt und ob sein Verhalten auf einen baldigen Abschluss hindeutet. Die gegnerische Seite erzeugt vor allem Zeitdruck und indirekte Konkurrenz statt direkter Angriffe. Planung bleibt kurzfristig, weil Kartenziehung und offene Angebote die verfügbaren Optionen laufend verändern. Zufall hat spürbaren Einfluss, wird jedoch durch Gedächtnis, Wahrscheinlichkeitsabschätzung, taktische Kartenwahl und gutes Timing gemildert. Spannung entsteht beim Abwägen, ob das Team weiter verbessern oder die Runde mit noch unbekannten Karten beenden soll; die Schlussaufdeckung bringt häufig Erleichterung, Überraschung oder kurzen Frust. Die thematische Rahmung ist leicht und das Erlebnis überwiegend abstrakt. Passend ist das Spiel für Gruppen, die schnelle Züge, begrenzte Kommunikation, Gedächtnisarbeit und gemeinsames Risikomanagement mögen. Weniger passend ist es bei Abneigung gegen Kartenglück, Erinnerung als Leistungsfaktor, eingeschränkte Abstimmung oder einen wiederkehrenden Ziehen-und-Ersetzen-Rhythmus."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Einzelne Karteneffekte und die genaue Reichweite erlaubter Teamkommunikation können je nach Regelauslegung präzisere Detailbewertungen verändern.",
+      "Die Stärke der indirekten Konkurrenz und des Abschlussdrucks kann mit der konkreten Besetzung variieren."
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": 148203,
+  "name": "Air Land & Sea Spies Lies & Supplies (EN)",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 1960,
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "3-4, 5+",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 1,
+  "maxPlaytime": 15,
+  "complexity": 1.26,
+  "rating": 6.81,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 8,
+    "confrontation": 4,
+    "planning": 3,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 6,
+    "communication": 2,
+    "group_dependency": 6,
+    "downtime": 0,
+    "parallel_play": 10,
+    "humor": 4,
+    "emotional_intensity": 8,
+    "thematic_integration": 1,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 1,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag simultanes Spielen",
+    "mag Echtzeitdruck",
+    "mag taktische Anpassung",
+    "mag Mustererkennung",
+    "mag kompetitive Kartenrennen",
+    "möchte praktisch keine Downtime",
+    "mag kurze, häufige Entscheidungen"
+  ],
+  "preference_mismatch_signals": [
+    "mag keinen Zeitdruck",
+    "möchte langfristig planen",
+    "mag keine hektische physische Interaktion",
+    "möchte geringe Zufallsabhängigkeit",
+    "sucht starke thematische Einbettung",
+    "mag keine geschwindigkeitsabhängigen Leistungsunterschiede"
+  ],
+  "comparison_keywords": [
+    "real_time",
+    "simultaneous",
+    "card_race",
+    "pattern_recognition",
+    "shared_piles",
+    "tactical",
+    "reactive",
+    "high_interaction",
+    "low_downtime",
+    "speed",
+    "sorting",
+    "abstract"
+  ],
+  "short_profile": {
+    "elevator_description": "Alle spielen gleichzeitig und versuchen, ihre Karten möglichst schnell auf gemeinsame, aufsteigend sortierte Stapel in der Tischmitte abzulegen. Dafür müssen die eigenen offenen Kartenstapel laufend umgebaut und passende Karten unter Zeitdruck erkannt werden. Der Reiz liegt weniger in langfristiger Strategie als in Tempo, Mustererkennung und dem hektischen Wettlauf um dieselben Ablagemöglichkeiten.",
+    "core_hook": "Ein gemeinsamer Echtzeit-Kartenraum macht jede passende Karte zu einem Sekundenbruchteil-Rennen, während man zugleich das eigene Kartenlayout entwirren muss.",
+    "player_mindset": "Welche meiner sichtbaren Karten kann ich sofort spielen oder freilegen, bevor jemand anderes die benötigte Ablagemöglichkeit nutzt?"
+  },
+  "compact_summary": "Dutch Blitz ist ein simultanes Echtzeit-Kartenspiel, in dem alle ihre persönlichen Auslagen umbauen und Karten auf gemeinsame, farbweise aufsteigende Mittelstapel legen. Das Hauptziel ist, den eigenen Blitz-Stapel schneller als die Konkurrenz abzubauen. Der Kernreiz liegt in visueller Mustererkennung, schneller Kartenorganisation und dem Rennen um kurzfristig verfügbare Ablagemöglichkeiten. Interaktion entsteht ständig über die gemeinsamen Stapel: Fremde Karten öffnen Anschlüsse oder nehmen sie zeitlich vorweg, ohne dass gezielte Angriffe stattfinden. Langfristige Planung spielt eine geringe Rolle; taktische Reaktion, Tempo und Aufmerksamkeit dominieren. Zufällige Kartenfolgen beeinflussen, wie flüssig die eigene Auslage funktioniert. Das Spiel passt besonders zu Gruppen, die hektische Konkurrenz, paralleles Handeln und praktisch keine Downtime mögen, weniger zu Menschen, die Ruhe, strategische Tiefe oder ausgeglichene Reaktionsanforderungen suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "simultane Spiele ohne formale Wartezeit mögen",
+      "unter Zeitdruck schnell Muster und Zahlenfolgen erkennen",
+      "Freude an hektischen, körperlich ausgeführten Kartenrennen haben",
+      "kurze taktische Entscheidungen langfristiger Planung vorziehen",
+      "direkte Konkurrenz mögen, ohne gezielte Angriffe oder Zerstörung zu benötigen",
+      "wiederholbare Geschicklichkeitsaufgaben gern durch Übung meistern"
+    ],
+    "less_suitable_for_players_who": [
+      "in Ruhe planen und jeden Zug sorgfältig abwägen möchten",
+      "Echtzeitdruck oder hektische Tischsituationen belastend finden",
+      "starke Unterschiede in Reaktionsgeschwindigkeit als unfair empfinden",
+      "vor allem strategische Vielfalt und langfristige Entwicklung suchen",
+      "zufällige Kartenblockaden nur schwer akzeptieren",
+      "eine mechanisch stark eingebundene Geschichte oder Rolle erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "high_social_pressure",
+      "aspect": "Permanenter Echtzeitdruck",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer unter Beobachtung oder Zeitdruck schlecht sortiert, kann sich dauerhaft gehetzt statt angeregt fühlen."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Unterschiede in Wahrnehmungs- und Ausführungsgeschwindigkeit",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Deutlich schnellere Spieler können wiederholt dominieren, weil das System Geschick und Tempo nicht automatisch ausgleicht."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Ungleich flüssige Kartenfolgen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Manche Auslagen bieten schnelle Ketten, während andere trotz guter Aufmerksamkeit länger blockiert bleiben können."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konstante Kernaufgabe über mehrere Runden",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer strategische Entwicklung oder stark wechselnde Ziele erwartet, kann das wiederholte Sortieren und Ablegen als gleichförmig empfinden."
+    },
+    {
+      "type": "other",
+      "aspect": "Hektische physische Konkurrenz an gemeinsamen Stapeln",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Gleichzeitige Zugriffe können zu strittigen Ablagen, versehentlich verschobenen Karten oder unangenehmem Gedränge führen."
+    }
+  ]
+}

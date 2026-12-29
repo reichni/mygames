@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Botswana",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Man spielt Tierkarten aus und nimmt jeweils eine Tierfigur an sich; der zuletzt ausgespielte Kartenwert jeder Tierart bestimmt am Ende den Wert aller entsprechenden Figuren. Dadurch verändert fast jeder Zug zugleich den eigenen Besitz und die Bewertung ganzer Sammlungen. Das Ergebnis ist ein schnelles, zugängliches Kartenspiel voller Timing, opportunistischer Wertmanipulation und gegenseitiger Beobachtung.",
+    "core_hook": "Wer eine Tierfigur nimmt, investiert in eine Art, deren endgültigen Wert alle Spieler bis zum Rundenende durch ihre Karten verändern können.",
+    "player_mindset": "Welche Tierart sollte ich jetzt sammeln, welchen Wert möchte ich festschreiben oder überschreiben, und welche Karten halten die anderen vermutlich noch zurück?",
+    "one_paragraph_summary": "Botswana verbindet einfaches Kartenausspielen mit einem gemeinsamen, ständig veränderlichen Wertungssystem. In jedem Zug legt man eine Karte und nimmt eine verfügbare Tierfigur; der sichtbare Wert einer Tierart kann später jedoch von jedem Spieler überschrieben werden. Deshalb sind Figurenwahl, Kartenmanagement und Timing eng miteinander verzahnt. Die Partie wirkt leicht und flott, bietet aber eine überraschend scharfe Mischung aus Spekulation, indirektem Konflikt und psychologischem Lesen. Zufall prägt die Handkarten, doch die entscheidende Unsicherheit entsteht daraus, wer welche Werte besitzt und wann sie gespielt werden."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt reihum genau eine Tierkarte aus und nimmt anschließend eine noch verfügbare Tierfigur. Die zuletzt ausgespielte Karte jeder Tierart zeigt deren aktuellen und schließlich endgültigen Wert an. Man versucht daher, wertvolle Figuren zu sammeln, eigene Bestände aufzuwerten, gegnerische Mehrheiten abzuwerten und entscheidende Karten bis zum richtigen Moment zurückzuhalten.",
+    "central_appeal": [
+      {
+        "type": "timing",
+        "label": "Werte im richtigen Moment verändern",
+        "explanation": "Eine starke Karte kann eine eigene Sammlung aufwerten, während eine späte niedrige Karte den Wert einer von Gegnern gehorteten Tierart zerstört. Entscheidend ist nicht nur der Kartenwert, sondern wann er sichtbar wird."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Verdeckte Kartenbestände einschätzen",
+        "explanation": "Aus gespielten Karten, genommenen Figuren und dem Zögern der anderen versucht man abzuleiten, welche Schlusswerte noch möglich sind und wer eine Tierart schützen oder entwerten kann."
+      },
+      {
+        "type": "hand_management",
+        "label": "Begrenzte Einflusskarten verwalten",
+        "explanation": "Jede Karte ist zugleich eine Pflichtaktion und ein einmaliger Eingriff in den Marktwert einer Tierart. Gute Karten zu früh zu spielen kann ebenso problematisch sein wie sie zu lange zurückzuhalten."
+      },
+      {
+        "type": "opportunism",
+        "label": "Auf gemeinsame Wertverschiebungen reagieren",
+        "explanation": "Da alle Spieler dieselben Tierwerte beeinflussen, können sich attraktive Sammelziele schnell ändern. Erfolgreiches Spiel verlangt, günstige Figuren zu nehmen, ohne sich zu offensichtlich auf eine Art festzulegen."
+      }
+    ],
+    "distinctive_traits": [
+      "Der Wert einer gesammelten Figur ist nicht auf ihr selbst festgelegt, sondern wird bis zum Rundenende durch die zuletzt gespielte Karte ihrer Art bestimmt.",
+      "Jeder Zug koppelt eine öffentliche Wertänderung an die private Entscheidung, welche Figur man in die eigene Sammlung nimmt.",
+      "Niedrige Karten sind keine bloß schlechten Karten, sondern können als gezielte Abwertung gegnerischer Bestände besonders wirkungsvoll sein.",
+      "Die Regeln sind sehr knapp, doch die verdeckte Kartenverteilung erzeugt Bluff, Schlussfolgerungen und riskantes Timing ohne formale Ansagen.",
+      "Die Interessen an einer Tierart können geteilt sein, sodass eine Auf- oder Abwertung oft mehreren Spielern zugleich hilft oder schadet."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 8,
+    "tension": 7,
+    "confrontation": 5,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 2,
+    "group_dependency": 5,
+    "downtime": 2,
+    "parallel_play": 5,
+    "humor": 3,
+    "emotional_intensity": 6,
+    "thematic_integration": 2,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 3,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Alle greifen auf denselben Figurenvorrat zu und verändern dieselben Tierwerte. Eine Karte kann den eigenen Bestand aufwerten, gegnerische Sammlungen entwerten oder eine Figur attraktiv machen, die anschließend jemand anderes nimmt.",
+    "tension": "Die Spannung steigt, wenn Figuren knapp werden und unklar bleibt, ob ein günstiger Tierwert Bestand hat. Besonders späte Karten können die Wertung einer ganzen Art deutlich verändern.",
+    "confrontation": "Konflikt entsteht überwiegend indirekt durch Wegnehmen und Abwerten. Es gibt keine Angriffe auf bereits gesammelte Figuren, doch gezielte Wertsenkungen können sich persönlich und schadenfroh anfühlen.",
+    "planning_vs_reacting": "Die eigene Hand erlaubt eine grobe Planung, etwa bestimmte Werte zurückzuhalten oder passende Figuren zu sammeln. Da andere Spieler Figuren nehmen und Werte überschreiben, muss dieser Plan jedoch laufend angepasst werden.",
+    "uncertainty_and_luck": "Die Kartenverteilung bestimmt, welche Tierarten und Werte man selbst kontrollieren kann. Der Einfluss des Zufalls wird durch offene Informationen, Kartenbeobachtung und flexible Figurenwahl gemildert, bleibt aber für die eigenen Möglichkeiten relevant.",
+    "communication": "Verbale Kommunikation ist nicht erforderlich. Kommentare, Drohungen und gespielte Empörung können die Atmosphäre beleben, haben aber keine formale Funktion.",
+    "downtime_and_parallel_play": "Die Züge sind kurz, und fremde Aktionen sind unmittelbar relevant. Man kann die eigene Auswahl vorplanen, muss sie nach jeder ausgespielten Karte oder genommenen Figur aber erneut prüfen.",
+    "humor": "Komik entsteht gelegentlich durch überraschende Abwertungen, offensichtliche Gier oder Schadenfreude. Sie ist eher ein Nebenprodukt der Gruppe als ein tragender Bestandteil des Systems.",
+    "emotional_intensity": "Das Spiel erzeugt kleine Triumphe und Ärgernisse, wenn ein Wert im richtigen oder falschen Moment kippt. Die kurzen, klaren Eingriffe halten diese Emotionen meist leicht statt dramatisch.",
+    "theme": "Tierarten und Figuren machen Bestände anschaulich, erklären aber kaum, warum ausgespielte Zahlen ihren Wert verändern. Das Erlebnis ist im Kern abstrakte Spekulation und Set-Wertung.",
+    "player_agency": "Die Wahl von Karte und Figur ist fast immer bedeutsam, und geschicktes Timing beeinflusst das Ergebnis klar. Die zufällige Hand und die Eingriffe der anderen verhindern jedoch vollständige Kontrolle.",
+    "mistakes_and_recovery": "Wer eine Schlüsselkarte zu früh spielt oder sich zu sichtbar auf eine Tierart konzentriert, kann erheblich verlieren. Da Werte bis spät kippen und mehrere Arten gesammelt werden können, bleiben taktische Erholungen häufig möglich."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "resource_competition",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion ist systemisch eng, obwohl niemand fremde Figuren direkt entfernt. Alle konkurrieren um einen schrumpfenden Vorrat und manipulieren gemeinsame Werte, sodass fast jede Aktion die Attraktivität fremder Sammlungen verändert. Besonders wichtig ist, nicht nur die sichtbaren Werte, sondern auch die Bestände und vermuteten Restkarten der Gegner zu beachten.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "hand_management",
+      "timing",
+      "tactical_adaptation",
+      "opportunism",
+      "information_management",
+      "threat_assessment",
+      "prioritization"
+    ],
+    "description": "Jeder Zug stellt zwei gekoppelte Fragen: Welche Karte soll jetzt den sichtbaren Wert einer Tierart bestimmen, und welche Figur ist unter den aktuellen sowie erwarteten Schlusswerten am attraktivsten? Dabei muss man eigene Interessen verschleiern, gegnerische Bestände berücksichtigen und abschätzen, welche Werte noch überschrieben werden können.",
+    "interesting_dilemmas": "Hohe Karten machen eine Tierart wertvoll, können aber Gegnern signalisieren, diese Figuren zu nehmen; niedrige Karten wirken unattraktiv, sind jedoch starke späte Waffen gegen große gegnerische Bestände. Ebenso kann man eine aktuell wertvolle Figur nehmen oder eine noch billige Art sichern, deren Wert man selbst später erhöhen könnte.",
+    "mistake_impact": "moderate",
+    "mistake_description": "Ein schlecht getimter Kartenwert kann Gegnern eine wertvolle Figur eröffnen oder die eigene spätere Einflussmöglichkeit verbrauchen. Fehler wirken meist über eine einzelne Tierart, können bei großen Beständen aber die gesamte Runde entscheiden.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "shared_supply"
+    ],
+    "description": "Man kennt die eigene Hand und die bereits gespielten Karten, aber nicht die genaue Verteilung der übrigen Werte. Dadurch bleibt unsicher, ob ein Tierwert stabil ist, wer ihn noch verändern kann und welche Figur als Nächstes verschwindet. Mit fortschreitender Runde werden Schlussfolgerungen belastbarer.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Sammeln afrikanischer Wildtiere beziehungsweise Tierherden, deren Arten am Rundenende unterschiedlich bewertet werden",
+    "integration_level": "decorative",
+    "description": "Die Tierarten geben den Farben und Figuren eine leicht lesbare Identität, doch das zentrale Überschreiben von Werten bildet keine besonders konkrete Handlung oder wirtschaftliche Logik ab. Das Thema unterstützt Übersicht und Charme, während die Entscheidungen weitgehend abstrakt bleiben.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tactical",
+      "focused",
+      "competitive",
+      "opportunistic",
+      "playful"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Karte gespielt und welche Figur genommen wird, aktualisiert die vermuteten Interessen der anderen und prüft, ob der eigene geplante Zug noch sinnvoll ist. Weil jede Aktion kurz und öffentlich relevant ist, bleibt man meist aufmerksam.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "medium",
+    "dominant_personality_risk": "low",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "anticipation",
+      "cleverness",
+      "tension",
+      "satisfaction",
+      "regret"
+    ],
+    "secondary": [
+      "surprise",
+      "schadenfreude",
+      "frustration",
+      "greed",
+      "rivalry"
+    ],
+    "description": "Typisch ist die Erwartung, ob ein scheinbar guter Tierwert bis zum Ende hält. Ein spät gesetzter Wert kann sich clever und befriedigend anfühlen, während eine unerwartete Abwertung sofortiges Bedauern oder Schadenfreude auslöst. Die Emotionen sind deutlich, aber meist kurz und spielerisch."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes",
+      "table_talk"
+    ],
+    "description": "Das System produziert gelegentlich komische Momente, wenn eine begehrte Tierart plötzlich fast wertlos wird oder jemand seine Interessen allzu deutlich offenbart. Ohne lebhafte Tischreaktionen bleibt das Spiel jedoch eher trocken-taktisch.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "resource_denial",
+      "racing",
+      "economic_pressure",
+      "positional_pressure"
+    ],
+    "description": "Konflikt entsteht durch das Wegnehmen begrenzter Figuren und die Manipulation ihrer gemeinsamen Werte. Eine niedrige Karte kann gezielt eine Tierart treffen, von der ein Gegner viele Figuren besitzt, hilft oder schadet aber stets allen Beteiligten mit demselben Bestand. Der Konflikt ist scharf, bleibt jedoch indirekt.",
+    "kingmaking_potential": "medium",
+    "bash_the_leader_potential": "medium",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Zugstruktur ist äußerst direkt: Karte spielen, Figur nehmen, weiter. Die taktische Bewertung kann kurz innehalten, wenn mehrere Tierwerte und mögliche Restkarten gegeneinander abgewogen werden, doch das Spiel bleibt normalerweise zügig und gut lesbar.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil Züge nur aus zwei knappen Entscheidungen bestehen. Zudem verändern fremde Züge die eigene Lage unmittelbar, sodass Beobachtung sinnvoller ist als vollständiges Vorausplanen.",
+    "analysis_paralysis": "occasional",
+    "rules_vs_mastery": "Die Grundstruktur ist sofort verständlich; Können zeigt sich vor allem im Kartenzählen, im Lesen gegnerischer Interessen und im Timing von Auf- und Abwertungen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn sind viele Figuren verfügbar und die sichtbaren Werte noch wenig belastbar. Man sondiert die eigene Hand, verteilt Interessen und versucht, sich nicht zu früh festzulegen.",
+    "midgame": "Bestände und Absichten werden deutlicher, während einzelne Tierarten knapp werden. Wertänderungen erhalten mehr Gewicht, weil bereits mehrere Figuren davon betroffen sind.",
+    "endgame": "Die letzten Karten können Schlusswerte festschreiben oder überraschend kippen. Kartenzählen, Resthand-Einschätzung und die Reihenfolge der letzten Figurenwahlen erzeugen den stärksten Druck.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "high",
+    "strategic_variety": "medium",
+    "group_variability": "high",
+    "description": "Das Material und die Aktionsstruktur bleiben konstant, doch Kartenverteilung, Reihenfolge der Wertänderungen, Figurenwahl und gegnerische Interessen erzeugen wechselnde Situationen. Unterschiedliche Gruppen spielen verschieden aggressiv, transparent oder spekulativ, was das Timing und die Lesbarkeit stark verändert."
+  },
+  "friction_points": [
+    {
+      "type": "randomness",
+      "aspect": "Ungleiche Einflussmöglichkeiten durch die Kartenhand",
+      "why_it_may_bother_some_players": "Die eigene Hand bestimmt, welche Tierarten und Schlusswerte man überhaupt kontrollieren kann. Wer vollständige strategische Symmetrie erwartet, kann diese Verteilung als einschränkend empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Werte können bis spät unerwartet überschrieben werden",
+      "why_it_may_bother_some_players": "Eine scheinbar sichere Sammlung kann durch eine zurückgehaltene Karte stark an Wert verlieren. Spieler, die offene und langfristig verlässliche Kalkulation bevorzugen, können dies als schwer kontrollierbar erleben.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstrakte Wertmanipulation",
+      "why_it_may_bother_some_players": "Die Tierkulisse erklärt die zentralen Entscheidungen kaum und erzeugt wenig Rollen- oder Geschichtengefühl.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "kingmaking",
+      "aspect": "Späte Wertänderungen können den Ausgang zwischen anderen Spielern verschieben",
+      "why_it_may_bother_some_players": "Wer selbst kaum noch gewinnen kann, besitzt möglicherweise noch Karten, die eine stark umkämpfte Tierart auf- oder abwerten und damit andere unterschiedlich treffen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Kartenzählen und Kenntnis der Werteverteilung werden mit Erfahrung wichtiger",
+      "why_it_may_bother_some_players": "Erfahrene Spieler können aus den gespielten Karten deutlich besser ableiten, welche Schlusswerte noch möglich sind, wodurch Neulinge ihre Risiken leichter falsch einschätzen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kurze, hochgradig interaktive Kartenspiele mit wenigen Regeln mögen",
+      "gerne beobachten, welche Interessen andere durch ihre Züge verraten",
+      "Freude an Timing, Kartenzählen und taktischer Anpassung haben",
+      "indirekten Konflikt durch Wertmanipulation und Ressourcenknappheit mögen",
+      "mit verdeckter Information und riskanten Schlusswerten umgehen können",
+      "abstrakte Systeme schätzen, deren Tiefe aus gemeinsamen Anreizen entsteht"
+    ],
+    "less_suitable_for_players_who": [
+      "einen langfristigen Plan ohne starke Eingriffe anderer verfolgen möchten",
+      "zufällig verteilte Einflussmöglichkeiten als unfair empfinden",
+      "späte Abwertungen der eigenen Sammlung besonders frustrierend finden",
+      "ein stark thematisches oder erzählerisches Erlebnis suchen",
+      "keine Freude an Kartenzählen oder dem Einschätzen verdeckter Restkarten haben",
+      "indirekte Kingmaking-Situationen grundsätzlich vermeiden möchten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "opportunistic",
+      "reactive",
+      "high_agency",
+      "low_downtime",
+      "controlled",
+      "abstract",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "shared_value_manipulation",
+      "tactical_set_collection",
+      "interactive_hand_management",
+      "speculative_card_game",
+      "indirect_conflict_game"
+    ],
+    "primary_experience_family": "Interaktives taktisches Kartenspiel mit gemeinsamer Wertmanipulation",
+    "secondary_experience_families": [
+      "Handmanagement",
+      "Set Collection",
+      "Spekulationsspiel",
+      "Indirektes Konfliktspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Botswana ist ein knappes, interaktives Kartenspiel, in dem man eine Tierkarte ausspielt und anschließend eine Tierfigur nimmt. Der zuletzt gespielte Kartenwert jeder Art bestimmt den Wert aller entsprechenden Figuren, sodass jeder Zug zugleich sammelt und einen gemeinsamen Marktwert verändert. Der Kernreiz liegt im Timing: hohe Werte können eigene Bestände stärken, niedrige Werte gegnerische Sammlungen entwerten. Man beobachtet Figurenbestände, zählt gespielte Karten und schätzt verdeckte Restwerte ein. Die zufällige Hand begrenzt den eigenen Einfluss, doch flexible Figurenwahl und taktische Anpassung sorgen für spürbare Kontrolle. Das Spiel ist flott, abstrakt, opportunistisch und indirekt konfrontativ; es passt besonders zu Spielern, die gemeinsame Anreize, Kartenzählen und überraschende Wertverschiebungen mögen.",
+    "preference_match_signals": [
+      "mag hohe indirekte Spielerinteraktion",
+      "mag taktische Anpassung",
+      "mag Timing und Handmanagement",
+      "mag Kartenzählen und verdeckte Information",
+      "mag gemeinsame Wertmanipulation",
+      "mag kurze Züge und geringe Downtime",
+      "mag abstrakte Spekulationsspiele"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen relevanten Einfluss der Kartenverteilung",
+      "möchte langfristig stabile Werte",
+      "mag keine gezielte Abwertung eigener Bestände",
+      "sucht starke thematische Einbettung",
+      "möchte Kingmaking-Potenzial vermeiden",
+      "mag keine psychologische Einschätzung verdeckter Karten"
+    ],
+    "comparison_keywords": [
+      "shared_value_manipulation",
+      "high_interaction",
+      "hand_management",
+      "timing",
+      "set_collection",
+      "hidden_information",
+      "card_counting",
+      "indirect_conflict",
+      "tactical",
+      "opportunistic",
+      "low_downtime",
+      "abstract",
+      "speculation"
+    ],
+    "embedding_text": "Botswana ist ein taktisches Kartenspiel über gemeinschaftlich veränderliche Werte. In jedem Zug spielt man eine Karte einer Tierart und nimmt eine verfügbare Tierfigur. Der zuletzt ausgespielte Zahlenwert einer Art bestimmt am Rundenende den Wert jeder gesammelten Figur dieser Art. Dadurch ist jede Aktion doppeldeutig: Eine hohe Karte kann den eigenen Bestand aufwerten, macht dieselbe Art aber auch für andere attraktiv; eine niedrige Karte kann gegnerische Sammlungen entwerten, trifft jedoch alle Besitzer dieser Art. Die zentralen Entscheidungen betreffen Handmanagement, Timing, Figurenwahl, Kartenzählen und das Lesen gegnerischer Interessen. Interaktion entsteht ständig durch den gemeinsamen Figurenvorrat und die gemeinsam manipulierten Werte, bleibt aber überwiegend indirekt. Die verdeckte Kartenverteilung erzeugt Unsicherheit darüber, welche Schlusswerte noch möglich sind. Zufall beeinflusst die eigenen Werkzeuge merklich, während flexible Sammelentscheidungen und genaue Beobachtung viel Handlungsspielraum lassen. Züge sind kurz, fremde Aktionen relevant und die Downtime gering. Die Spannung steigt, wenn Figuren knapp werden und zurückgehaltene Karten ganze Bestände auf- oder abwerten können. Das Tiermotiv erleichtert die Übersicht, bleibt mechanisch jedoch weitgehend dekorativ. Typische Emotionen sind Erwartung, cleveres Triumphgefühl, Bedauern, Frustration und Schadenfreude. Reibung entsteht für Spieler, die stabile Planung, geringe Zufallsabhängigkeit oder starke thematische Immersion bevorzugen; passend ist das Spiel für Freunde abstrakter, opportunistischer und hoch interaktiver Kartenspiele."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Schärfe von Kingmaking und gezielter Abwertung hängt deutlich von Gruppengröße, Erfahrungsstand und Spielstil ab.",
+      "Humor und lebhafte Tischkommunikation entstehen überwiegend aus der jeweiligen Gruppe und nicht zwingend aus dem Regelsystem."
+    ]
+  }
+}

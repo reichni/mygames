@@ -13,20 +13,104 @@
   "minPlaytime": 20,
   "maxPlaytime": 45,
   "complexity": 1.0,
-  "rating": 7.47,
-  "experience_profile": null,
-  "preference_match_signals": [],
-  "preference_mismatch_signals": [],
-  "comparison_keywords": [],
+  "rating": 7.45,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 3,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag räumliche Optimierung",
+    "mag abstrakte Strategiespiele",
+    "mag indirekte Interaktion",
+    "mag taktische Anpassung",
+    "mag hohe Entscheidungskontrolle",
+    "mag ruhiges analytisches Spielen"
+  ],
+  "preference_mismatch_signals": [
+    "sucht starke thematische Immersion",
+    "sucht emergente Geschichten",
+    "mag keine dauerhaften Platzierungsfehler",
+    "sucht Verhandlung oder Bluff",
+    "mag keine räumlichen Puzzles"
+  ],
+  "comparison_keywords": [
+    "abstract",
+    "spatial",
+    "pattern_building",
+    "shared_board",
+    "positional_pressure",
+    "blocking",
+    "optimization",
+    "tactical",
+    "high_agency",
+    "low_luck",
+    "quiet",
+    "puzzle_like"
+  ],
   "short_profile": {
-    "elevator_description": null,
-    "core_hook": null,
-    "player_mindset": null
+    "elevator_description": "Enso ist ein abstraktes Legespiel, in dem aus wenigen, klaren Platzierungsregeln ein gemeinsames räumliches Geflecht entsteht. Man sucht nach Zügen, die den eigenen Aufbau voranbringen, ohne den Mitspielern zu günstige Anschlüsse oder Wertungsmöglichkeiten zu eröffnen. Das Spielgefühl ist ruhig und konzentriert, kann durch die Konkurrenz um passende Positionen aber merklich taktisch werden.",
+    "core_hook": "Jede Platzierung verändert zugleich das eigene Muster und die räumlichen Möglichkeiten aller anderen.",
+    "player_mindset": "Welche Platzierung verbessert meine eigene Position, hält künftige Optionen offen und gibt den anderen möglichst wenig verwertbare Vorlagen?"
   },
-  "compact_summary": null,
+  "compact_summary": "Enso ist ein reduziertes abstraktes Legespiel über räumliche Muster, Anschlüsse und effiziente Positionierung auf einem gemeinsam veränderten Spielfeld. Jeder Zug soll den eigenen Aufbau verbessern, künftige Optionen offenhalten und möglichst wenig für die anderen vorbereiten. Die Interaktion ist deutlich, aber überwiegend indirekt: Spieler konkurrieren um Positionen, blockieren Wege und verändern den Wert benachbarter Bereiche, ohne dass direkte Angriffe oder Verhandlungen im Mittelpunkt stehen. Das Spiel wirkt ruhig, analytisch und puzzleartig. Grobe Planung lohnt sich, doch gegnerische Platzierungen erzwingen regelmässig taktische Anpassung. Zufall hat gegenüber räumlichem Urteilsvermögen und Timing nur begrenzten Einfluss. Passend ist Enso für Spieler, die abstrakte Geometrie, hohe Entscheidungskontrolle und elegante Mehrzweckzüge mögen; weniger passend für Gruppen, die starke Themen, Geschichten oder lebhafte Kommunikation suchen.",
   "fit_profile": {
-    "best_for_players_who": [],
-    "less_suitable_for_players_who": []
+    "best_for_players_who": [
+      "gerne räumliche Muster und mehrdeutige Anschlussmöglichkeiten analysieren",
+      "ruhige, abstrakte Spiele mit einem gemeinsamen und ständig veränderten Spielfeld mögen",
+      "taktische Anpassung mit einer groben längerfristigen Planung verbinden möchten",
+      "indirekte Blockaden und Positionskonkurrenz interessanter finden als direkte Angriffe",
+      "Befriedigung aus eleganten, mehrfach effizienten Zügen ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke Geschichte oder ausgeprägte Rollenidentifikation erwarten",
+      "räumliche Optimierungsaufgaben als trocken empfinden",
+      "dauerhafte Folgen einzelner Platzierungsfehler frustrierend finden",
+      "starke soziale Kommunikation, Verhandlung oder Bluff suchen",
+      "bei fremden Denkpausen schnell das Interesse verlieren"
+    ]
   },
-  "friction_points": []
+  "friction_points": [
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Spielerlebnis",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die ästhetische Rahmung erzeugt kaum Rollen, Handlung oder erzählerische Entwicklung; wer thematische Motivation benötigt, kann die Entscheidungen als trocken empfinden."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Beziehungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Mit zunehmender Verdichtung können mehrere ähnlich plausible Platzierungen gründliche Spieler zu langen Vergleichen verleiten."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen ungünstiger Platzierungen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein schlecht gewählter Ort kann spätere Anschlüsse dauerhaft schwächen und lässt sich meist nicht einfach korrigieren."
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konzentrierter, gleichförmiger Aktionskern",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer starke Phasenwechsel oder viele unterschiedliche Aktionsarten erwartet, kann die wiederkehrende räumliche Optimierung als monoton wahrnehmen."
+    }
+  ]
 }

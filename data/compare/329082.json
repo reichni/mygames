@@ -1,0 +1,126 @@
+{
+  "id": 329082,
+  "name": "Radlands - Deluxe-Edition",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2021,
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "recommendedPlayersRaw": "2",
+  "bestPlayersRaw": "2",
+  "minPlaytime": 20,
+  "maxPlaytime": 40,
+  "complexity": 2.27,
+  "rating": 7.72,
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 9,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 6,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 2,
+    "emotional_intensity": 7,
+    "thematic_integration": 7,
+    "narrative_emergence": 4,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 5
+  },
+  "preference_match_signals": [
+    "mag direkte Spielerinteraktion",
+    "mag taktische Anpassung",
+    "mag knappe Ressourcenentscheidungen",
+    "mag Combo- und Timing-Optimierung",
+    "mag konfrontative Kartenduelle",
+    "mag variable Ausgangslagen",
+    "mag wenig Downtime"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine direkte Zerstörung eigener Karten",
+    "möchte ungestört eine Engine aufbauen",
+    "mag keinen zufälligen Kartennachschub",
+    "bevorzugt langfristig stabile Pläne",
+    "möchte kommunikative oder kooperative Spiele",
+    "mag keine harten Folgen einzelner Fehler"
+  ],
+  "comparison_keywords": [
+    "card_duel",
+    "high_interaction",
+    "direct_conflict",
+    "resource_management",
+    "tactical",
+    "reactive",
+    "combo_building",
+    "tableau_destruction",
+    "base_defense",
+    "variable_setup",
+    "low_downtime",
+    "high_agency"
+  ],
+  "short_profile": {
+    "elevator_description": "In diesem direkten Kartenduell schützt man drei eigene Lager, spielt Personen davor aus und setzt eine äußerst knappe gemeinsame Ressource für Angriffe, Fähigkeiten und neue Karten ein. Der zentrale Reiz liegt darin, mit wenigen Wasserpunkten eine wirkungsvolle Aktionsfolge zu bauen und zugleich die gegnerischen Drohungen rechtzeitig zu entschärfen. Die Partie fühlt sich konfrontativ, taktisch und häufig wie ein wechselndes Ringen um Initiative an.",
+    "core_hook": "Dieselben wenigen Wasserpunkte treiben nahezu jede Aktion an, sodass jeder Zug zwischen Aufbau, Kartennachschub, Verteidigung und unmittelbarer Zerstörung abwägen muss.",
+    "player_mindset": "Welche gegnerische Bedrohung muss ich jetzt beantworten, welche kann ich noch dulden, und wie erzeuge ich mit meinem knappen Wasser die stärkste Aktionskette?"
+  },
+  "compact_summary": "Radlands ist ein direktes Kartenduell um drei eigene Lager. Personen schützen Lager und liefern Fähigkeiten, während Angriffe, Ereignisse und Karteneffekte die gegnerische Auslage beschädigen oder zerstören. Fast jede Aktion kostet dieselbe äußerst knappe Ressource Wasser; dadurch konkurrieren Aufbau, Kartennachschub, Verteidigung und Offensive ständig miteinander. Karten können alternativ für sofortige Punk-Effekte abgeworfen werden, was schlechte Hände abfedert und taktische Aktionsketten ermöglicht. Die Interaktion ist sehr hoch und offen konfrontativ, die Kommunikation dagegen unwichtig. Variable Lager und zufälliger Kartennachschub erzeugen Unsicherheit, doch sichtbare Positionen und flexible Kartennutzung sorgen für hohe Handlungsfreiheit. Das Spiel passt besonders zu Spielern, die kurze Reaktionsfenster, präzise Ressourcenoptimierung, direkte Zerstörung und wechselnde Kombinationen mögen; friedlicher Aufbau und vollständig planbare Langzeitstrategien stehen nicht im Vordergrund.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "direkte Kartenduelle mögen, in denen gegnerische Karten gezielt beschädigt und zerstört werden",
+      "Freude daran haben, aus sehr wenigen Ressourcen effiziente Aktionsketten zu bilden",
+      "taktische Anpassung und Bedrohungspriorisierung stärker schätzen als einen ungestörten Langzeitplan",
+      "offene Brettlagen gerne genau lesen und gegnerische Antworten antizipieren",
+      "variable Kartenkombinationen und asymmetrische Ausgangswerkzeuge ohne vorab konstruiertes Deck mögen",
+      "knappe, konfrontative Spiele mit wenig Leerlauf bevorzugen"
+    ],
+    "less_suitable_for_players_who": [
+      "den eigenen Spielbereich möglichst ungestört aufbauen möchten",
+      "das gezielte Zerstören eigener Karten und Fähigkeiten frustrierend finden",
+      "Kartenziehen als Einflussfaktor in einem kompetitiven Duell vermeiden möchten",
+      "vor allem langfristige, verlässlich ausführbare Strategien statt taktischer Reaktion suchen",
+      "bei vielen möglichen Aktionsreihenfolgen zum langen Durchrechnen neigen",
+      "ein kommunikatives, kooperatives oder erzählerisch stark ausgearbeitetes Erlebnis erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "high_confrontation",
+      "aspect": "Permanente Angriffe auf die eigene Auslage",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Aufgebaute Personen und Lagerfähigkeiten werden gezielt beschädigt oder dauerhaft entfernt; wer den Verlust eigener Strukturen persönlich oder frustrierend erlebt, findet wenig Schutz vor dieser Dynamik."
+    },
+    {
+      "type": "luck_swings",
+      "aspect": "Situativ ungleicher Kartennachschub",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Die gemeinsame Nachziehquelle kann einer Seite im entscheidenden Moment passendere Angriffe oder Antworten liefern. Flexible Punk-Effekte mildern dies, beseitigen die Varianz aber nicht."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen schlechter Priorisierung",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein ungeschütztes beschädigtes Lager oder ineffizient ausgegebenes Wasser kann einen kaum rückgängig zu machenden Nachteil erzeugen, besonders wenn dadurch eine wichtige Lagerfähigkeit verloren geht."
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele Reihenfolgen trotz kleiner Auslage",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Karten, Lagerfähigkeiten, Punk-Effekte und Ziele können zahlreiche Aktionsfolgen eröffnen. Optimierungsorientierte Spieler können deshalb länger rechnen, als die kompakte Präsentation erwarten lässt."
+    },
+    {
+      "type": "balance_dependency",
+      "aspect": "Variable Stärke situativer Lager- und Kartenkombinationen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Einzelne Kombinationen können in einer konkreten Partie deutlich effizienter oder leichter nutzbar wirken als andere, auch wenn taktische Antworten und Kartennachschub das Gesamtbild relativieren."
+    }
+  ]
+}

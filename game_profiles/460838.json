@@ -1,0 +1,317 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Enso",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Enso ist ein abstraktes Legespiel, in dem aus wenigen, klaren Platzierungsregeln ein gemeinsames räumliches Geflecht entsteht. Man sucht nach Zügen, die den eigenen Aufbau voranbringen, ohne den Mitspielern zu günstige Anschlüsse oder Wertungsmöglichkeiten zu eröffnen. Das Spielgefühl ist ruhig und konzentriert, kann durch die Konkurrenz um passende Positionen aber merklich taktisch werden.",
+    "core_hook": "Jede Platzierung verändert zugleich das eigene Muster und die räumlichen Möglichkeiten aller anderen.",
+    "player_mindset": "Welche Platzierung verbessert meine eigene Position, hält künftige Optionen offen und gibt den anderen möglichst wenig verwertbare Vorlagen?",
+    "one_paragraph_summary": "Enso konzentriert sich auf räumliche Muster, effiziente Platzierung und das Lesen eines gemeinsam veränderten Spielfelds. Langfristige Absichten sind möglich, bleiben aber von verfügbaren Elementen und gegnerischen Eingriffen abhängig, sodass lokale Taktik meist wichtiger ist als ein starrer Gesamtplan. Die Interaktion entsteht vor allem indirekt durch Konkurrenz um Raum, Anschlüsse und günstige Gelegenheiten; Kommunikation oder erzählerische Entwicklung spielen kaum eine Rolle. Dadurch wirkt die Partie eher kontemplativ und analytisch als emotional oder konfrontativ."
+  },
+  "core_experience": {
+    "what_you_do": "Man platziert Spielelemente in einem gemeinsamen räumlichen System, bildet oder vervollständigt relevante Muster und wägt unmittelbaren Ertrag gegen künftige Anschlussmöglichkeiten ab. Dabei beobachtet man, welche Positionen die anderen benötigen und wie jede neue Platzierung den Wert benachbarter Bereiche verändert.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Räumliche Muster erkennen",
+        "explanation": "Der Kern liegt darin, Formen, Nachbarschaften und Anschlussmöglichkeiten auf dem gemeinsamen Spielfeld zu lesen und mit einer Platzierung mehrere räumliche Ziele zugleich zu bedienen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf ein wandelndes Spielfeld reagieren",
+        "explanation": "Da fremde Züge attraktive Positionen besetzen oder neue Gelegenheiten schaffen, muss man den eigenen Plan fortlaufend an die aktuelle Auslage anpassen."
+      },
+      {
+        "type": "optimization",
+        "label": "Platzierungen effizient nutzen",
+        "explanation": "Interessant sind Züge, die nicht nur sofort nützen, sondern zugleich flexible Folgeoptionen vorbereiten und den Gegnern wenig Hilfe bieten."
+      }
+    ],
+    "distinctive_traits": [
+      "Das gemeinsame Spielfeld macht selbst friedlich wirkende Platzierungen für alle relevant.",
+      "Die geringe thematische Ablenkung lenkt die Aufmerksamkeit fast vollständig auf Geometrie, Timing und Opportunitätskosten.",
+      "Lokale Musterentscheidungen können mehrere spätere Anschlussmöglichkeiten gleichzeitig öffnen oder verschliessen.",
+      "Die Interaktion bleibt überwiegend positional und indirekt, obwohl die Züge der anderen den eigenen Entscheidungsraum laufend verändern."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 5,
+    "confrontation": 3,
+    "planning": 6,
+    "tactical_adaptation": 7,
+    "uncertainty": 4,
+    "luck_influence": 3,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 3,
+    "parallel_play": 4,
+    "humor": 1,
+    "emotional_intensity": 3,
+    "thematic_integration": 2,
+    "narrative_emergence": 1,
+    "player_agency": 8,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Spieler greifen einander nicht primär direkt an, verändern aber dasselbe räumliche System. Besetzte Positionen, geschaffene Anschlüsse und verweigerte Gelegenheiten beeinflussen die Qualität späterer Züge deutlich.",
+    "tension": "Spannung entsteht durch knapper werdende attraktive Positionen und die Frage, ob eine vorbereitete Möglichkeit bis zum nächsten eigenen Zug bestehen bleibt.",
+    "confrontation": "Behinderung ist möglich und mitunter sinnvoll, bleibt jedoch meist eine Folge räumlicher Konkurrenz statt eines ausdrücklich aggressiven Angriffs.",
+    "planning_vs_reacting": "Mehrzügige Vorhaben werden belohnt, doch das gemeinsame Spielfeld macht starre Pläne anfällig. Erfolgreiches Spiel verbindet eine grobe räumliche Absicht mit der Bereitschaft, neu entstandene Chancen sofort zu nutzen.",
+    "uncertainty_and_luck": "Der Verlauf ist vor allem wegen gegnerischer Entscheidungen und gegebenenfalls wechselnder Verfügbarkeit nicht vollständig berechenbar. Zufall kann Optionen beeinflussen, dominiert aber nicht die Bedeutung guter Platzierung.",
+    "communication": "Verbale Absprachen sind für das System nicht erforderlich. Die wesentliche Kommunikation erfolgt implizit über Platzierungen und erkennbare räumliche Absichten.",
+    "downtime_and_parallel_play": "Während fremder Züge kann man mögliche Anschlüsse prüfen, muss den endgültigen Plan aber häufig nach jeder Veränderung neu bewerten. Dadurch bleibt man beteiligt, auch wenn nicht alles sinnvoll im Voraus festgelegt werden kann.",
+    "humor": "Das System erzeugt kaum gezielt Komik; Lachen entsteht eher beiläufig aus der Gruppe als aus Regeln oder Thema.",
+    "emotional_intensity": "Die Partie erzeugt eher stille Zufriedenheit, Konzentration und gelegentlichen Ärger über verlorene Positionen als starke dramatische Ausschläge.",
+    "theme": "Die Enso-Ästhetik unterstützt Ruhe, Reduktion und visuelle Geschlossenheit, das eigentliche Spiel bleibt jedoch weitgehend abstrakt.",
+    "player_agency": "Ergebnisse werden überwiegend durch räumliche Bewertung, Timing und die Qualität der eigenen Platzierungen bestimmt. Einschränkungen durch Mitspieler verlangen Anpassung, nehmen den Entscheidungen aber nicht ihr Gewicht.",
+    "mistakes_and_recovery": "Ungünstige Platzierungen können dauerhaft Raum oder Anschlussoptionen kosten und sind oft nicht rückgängig zu machen. Eine einzelne Fehleinschätzung entscheidet nicht zwingend alles, doch mehrere ineffiziente Züge lassen sich nur begrenzt kompensieren."
+  },
+  "interaction": {
+    "overall_level": "medium",
+    "forms": [
+      "blocking",
+      "indirect_competition",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion läuft hauptsächlich über das gemeinsame Spielfeld. Man kann wertvolle Positionen zuerst nutzen, gegnerische Anschlusswege unattraktiv machen oder eine Platzierung so wählen, dass sie den eigenen Aufbau stärkt, ohne fremde Muster unnötig zu fördern. Wer nur auf den eigenen Bereich schaut, übersieht häufig die Opportunitätskosten seines Zuges.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "tactical_adaptation",
+      "optimization",
+      "timing",
+      "prioritization",
+      "opportunism",
+      "threat_assessment"
+    ],
+    "description": "Die Entscheidungen drehen sich um Position, Nachbarschaft, flexible Anschlussmöglichkeiten und den richtigen Zeitpunkt, eine attraktive Stelle zu beanspruchen. Häufig konkurrieren ein sofort effizienter Zug, eine langfristig offene Struktur und eine defensive Platzierung miteinander.",
+    "interesting_dilemmas": "Soll man eine sichere Wertungsmöglichkeit sofort nutzen, eine stärkere Kombination vorbereiten oder zuerst eine Position besetzen, die sonst einem Gegner zufällt? Besonders reizvoll sind Züge, die mehrere eigene Optionen offenhalten, ohne zugleich eine offensichtliche Vorlage zu liefern.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein räumlicher Fehler kann nicht nur unmittelbaren Ertrag kosten, sondern auch spätere Wege blockieren oder den anderen eine günstige Anschlussstelle überlassen. Weil Platzierungen bestehen bleiben, wirken Fehlentscheidungen häufig über mehrere Züge nach.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "shared_supply",
+      "variable_setup"
+    ],
+    "description": "Die wichtigste Unsicherheit besteht darin, wie die anderen das gemeinsame Spielfeld verändern und welche attraktiven Positionen bis zum eigenen Zug erhalten bleiben. Variierende Ausgangslagen oder verfügbare Elemente können zusätzliche taktische Unterschiede erzeugen.",
+    "luck_function": [
+      "tactical_variability",
+      "replay_variability",
+      "forced_adaptation"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Die reduzierte Ästhetik des Enso, eines kreisförmigen Pinselzeichens aus der Zen-Tradition, rahmt ein abstraktes Spiel über Form, Balance und räumliche Geschlossenheit.",
+    "integration_level": "decorative",
+    "description": "Die visuelle Idee passt zur ruhigen, konzentrierten Musterbildung, bildet aber keine konkrete Handlung oder Rolle mechanisch ab. Das Thema prägt vor allem Atmosphäre und Formensprache.",
+    "role_feeling": "very_weak",
+    "emergent_storytelling": "none"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "tactical",
+      "contemplative",
+      "puzzle_like"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Positionen besetzt werden, prüft neue Anschlussmöglichkeiten und bewertet, ob der bisher geplante Zug noch sinnvoll ist. Fremde Züge sind relevant, verlangen aber normalerweise keine verbale oder regeltechnische Reaktion.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Befriedigend sind elegante Platzierungen, die mehrere räumliche Zwecke zugleich erfüllen. Spannung und Frust entstehen, wenn eine vorbereitete Stelle knapp vorher verschwindet oder ein eigener Zug unbeabsichtigt eine bessere Gelegenheit für andere schafft."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Gelegentliche Komik entsteht höchstens durch Kommentare zu besonders unglücklichen Blockaden oder übersehenen Möglichkeiten.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "medium",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "resource_denial"
+    ],
+    "description": "Konflikt zeigt sich als Wettbewerb um Raum und günstige Anschlüsse. Defensive Züge können den anderen Möglichkeiten nehmen, doch das Spielgefühl bleibt eher kühl und positional als aggressiv.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Zugstruktur ist grundsätzlich klar und zügig, während die wachsende Auslage zunehmend mehr räumliche Beziehungen zur Prüfung anbietet. Der Spielfluss bleibt meist ruhig, kann bei ähnlich attraktiven Optionen aber ins Grübeln geraten.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit bleibt meist überschaubar, weil gegnerische Platzierungen für die eigene Planung relevant sind. Bei gründlichen Spielern kann die Suche nach dem geometrisch besten Zug dennoch längere Denkpausen erzeugen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundlogik ist leichter zu erfassen als ihre räumlichen Folgen. Meisterschaft zeigt sich weniger im Erinnern von Regeln als im frühzeitigen Erkennen mehrzügiger Anschlussketten und gegnerischer Bedürfnisse.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden flexible Strukturen angelegt und erste räumliche Schwerpunkte sichtbar. Viele Positionen sind noch offen, sodass langfristige Absichten vergleichsweise gut vorbereitet werden können.",
+    "midgame": "Das gemeinsame Muster verdichtet sich, attraktive Anschlüsse werden umkämpfter und taktische Umwege gewinnen an Bedeutung. Fremde Platzierungen verändern die Bewertung lokaler Bereiche zunehmend.",
+    "endgame": "Gegen Ende werden offene Möglichkeiten knapper und vorbereitete Strukturen zahlen sich aus oder erweisen sich als Sackgassen. Die Schlusszüge sind häufig stärker von konkreter Effizienz und verweigerten Gelegenheiten geprägt.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "low",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Die Abwechslung entsteht weniger aus umfangreichem wechselndem Inhalt als aus den räumlichen Folgen früher Platzierungen. Unterschiedliche Spielstile verändern, wie offensiv blockiert, wie lange vorbereitet und wie stark auf flexible Muster gesetzt wird."
+  },
+  "friction_points": [
+    {
+      "type": "weak_theme",
+      "aspect": "Weitgehend abstraktes Spielerlebnis",
+      "why_it_may_bother_some_players": "Die ästhetische Rahmung erzeugt kaum Rollen, Handlung oder erzählerische Entwicklung; wer thematische Motivation benötigt, kann die Entscheidungen als trocken empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Wachsende Zahl räumlicher Beziehungen",
+      "why_it_may_bother_some_players": "Mit zunehmender Verdichtung können mehrere ähnlich plausible Platzierungen gründliche Spieler zu langen Vergleichen verleiten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte Folgen ungünstiger Platzierungen",
+      "why_it_may_bother_some_players": "Ein schlecht gewählter Ort kann spätere Anschlüsse dauerhaft schwächen und lässt sich meist nicht einfach korrigieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "repetitive_play",
+      "aspect": "Konzentrierter, gleichförmiger Aktionskern",
+      "why_it_may_bother_some_players": "Wer starke Phasenwechsel oder viele unterschiedliche Aktionsarten erwartet, kann die wiederkehrende räumliche Optimierung als monoton wahrnehmen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne räumliche Muster und mehrdeutige Anschlussmöglichkeiten analysieren",
+      "ruhige, abstrakte Spiele mit einem gemeinsamen und ständig veränderten Spielfeld mögen",
+      "taktische Anpassung mit einer groben längerfristigen Planung verbinden möchten",
+      "indirekte Blockaden und Positionskonkurrenz interessanter finden als direkte Angriffe",
+      "Befriedigung aus eleganten, mehrfach effizienten Zügen ziehen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke Geschichte oder ausgeprägte Rollenidentifikation erwarten",
+      "räumliche Optimierungsaufgaben als trocken empfinden",
+      "dauerhafte Folgen einzelner Platzierungsfehler frustrierend finden",
+      "starke soziale Kommunikation, Verhandlung oder Bluff suchen",
+      "bei fremden Denkpausen schnell das Interesse verlieren"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "abstract",
+      "spatial",
+      "tactical",
+      "analytical",
+      "methodical",
+      "reactive",
+      "controlled",
+      "puzzle_like",
+      "high_agency",
+      "quiet"
+    ],
+    "similar_experience_tags": [
+      "spatial_optimization",
+      "shared_board_abstract",
+      "tactical_pattern_building",
+      "positional_competition"
+    ],
+    "primary_experience_family": "Räumliches abstraktes Optimierungsspiel",
+    "secondary_experience_families": [
+      "Taktisches Legespiel",
+      "Positionaler Wettbewerb",
+      "Musterbildung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Enso ist ein reduziertes abstraktes Legespiel über räumliche Muster, Anschlüsse und effiziente Positionierung auf einem gemeinsam veränderten Spielfeld. Jeder Zug soll den eigenen Aufbau verbessern, künftige Optionen offenhalten und möglichst wenig für die anderen vorbereiten. Die Interaktion ist deutlich, aber überwiegend indirekt: Spieler konkurrieren um Positionen, blockieren Wege und verändern den Wert benachbarter Bereiche, ohne dass direkte Angriffe oder Verhandlungen im Mittelpunkt stehen. Das Spiel wirkt ruhig, analytisch und puzzleartig. Grobe Planung lohnt sich, doch gegnerische Platzierungen erzwingen regelmässig taktische Anpassung. Zufall hat gegenüber räumlichem Urteilsvermögen und Timing nur begrenzten Einfluss. Passend ist Enso für Spieler, die abstrakte Geometrie, hohe Entscheidungskontrolle und elegante Mehrzweckzüge mögen; weniger passend für Gruppen, die starke Themen, Geschichten oder lebhafte Kommunikation suchen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag abstrakte Strategiespiele",
+      "mag indirekte Interaktion",
+      "mag taktische Anpassung",
+      "mag hohe Entscheidungskontrolle",
+      "mag ruhiges analytisches Spielen"
+    ],
+    "preference_mismatch_signals": [
+      "sucht starke thematische Immersion",
+      "sucht emergente Geschichten",
+      "mag keine dauerhaften Platzierungsfehler",
+      "sucht Verhandlung oder Bluff",
+      "mag keine räumlichen Puzzles"
+    ],
+    "comparison_keywords": [
+      "abstract",
+      "spatial",
+      "pattern_building",
+      "shared_board",
+      "positional_pressure",
+      "blocking",
+      "optimization",
+      "tactical",
+      "high_agency",
+      "low_luck",
+      "quiet",
+      "puzzle_like"
+    ],
+    "embedding_text": "Enso bietet ein ruhiges, abstraktes Spielerlebnis, das sich auf räumliche Muster, Anschlüsse und effiziente Platzierungen in einem gemeinsamen System konzentriert. Spieler versuchen, mit jedem Zug den eigenen Aufbau zu verbessern, mehrere künftige Optionen offenzuhalten und zugleich zu vermeiden, den anderen günstige Vorlagen zu liefern. Die wichtigsten Entscheidungen betreffen Position, Timing, lokale Effizienz und die Abwägung zwischen sofortigem Nutzen, langfristiger Flexibilität und defensivem Blockieren. Interaktion entsteht vor allem durch gemeinsam genutzten Raum: Fremde Züge besetzen attraktive Stellen, verändern Nachbarschaften und können vorbereitete Wege öffnen oder schliessen. Das macht genaue Gegnerbeobachtung wichtig, ohne das Spiel stark konfrontativ oder kommunikativ werden zu lassen. Grobe Planung ist möglich, doch die wechselnde Brettlage verlangt häufig taktische Anpassung. Zufall beeinflusst das Erlebnis weniger als räumliches Urteilsvermögen und Timing; entsprechend hoch ist das Gefühl eigener Kontrolle. Die Atmosphäre ist konzentriert, methodisch und puzzleartig. Befriedigung entsteht durch elegante Mehrzweckzüge, während verlorene Positionen und dauerhaft ungünstige Platzierungen Frust oder Reue auslösen können. Die Enso-Rahmung unterstützt die reduzierte, kontemplative Ästhetik, erzeugt aber kaum Rolle oder Geschichte. Mögliche Reibungspunkte sind Grübelneigung, die langfristigen Folgen räumlicher Fehler und ein für thematisch orientierte Spieler trockener, wiederkehrender Aktionskern. Besonders passend ist das Spiel für Freunde abstrakter Geometrie, indirekter Konkurrenz und kontrollierter taktischer Optimierung."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Zur BGG-ID 460838 liegen nur begrenzt verlässlich bestätigte Detailinformationen zum konkreten Regelablauf vor.",
+      "Die genaue Form der Wertung, der Materialverfügbarkeit und möglicher Zufallselemente konnte nicht sicher verifiziert werden.",
+      "Skalen zu Interaktion, Wiederspielvariabilität, Fehlerhärte und Dramaturgie beruhen daher teilweise auf einer vorsichtigen Einordnung des bekannten abstrakten Platzierungscharakters."
+    ]
+  }
+}

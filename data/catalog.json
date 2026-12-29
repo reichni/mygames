@@ -3095,7 +3095,7 @@
     },
     {
       "id": 148203,
-      "name": "Air Land & Sea Spies Lies & Supplies (EN)",
+      "name": "Dutch Blitz (EN)",
       "gameType": "Base Game",
       "gameplayTypes": [
         "Competitive"
@@ -10794,6 +10794,76 @@
       ]
     },
     {
+      "id": 358981,
+      "name": "Air Land & Sea Spies Lies & Supplies (EN)",
+      "gameType": "Base Game",
+      "gameplayTypes": [
+        "Competitive"
+      ],
+      "year": 2022,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "recommendedPlayersRaw": "2",
+      "bestPlayersRaw": "2",
+      "minPlaytime": 15,
+      "maxPlaytime": 30,
+      "complexity": 1.78,
+      "rating": 7.72,
+      "experience_profile": {
+        "interaction": 9,
+        "tension": 8,
+        "confrontation": 7,
+        "planning": 6,
+        "tactical_adaptation": 9,
+        "uncertainty": 7,
+        "luck_influence": 5,
+        "communication": 1,
+        "group_dependency": 3,
+        "downtime": 1,
+        "parallel_play": 3,
+        "humor": 1,
+        "emotional_intensity": 7,
+        "thematic_integration": 5,
+        "narrative_emergence": 3,
+        "player_agency": 8,
+        "replay_variability": 7,
+        "analysis_paralysis_risk": 5,
+        "punishment_for_mistakes": 7,
+        "comeback_potential": 6
+      },
+      "preference_match_signals": [
+        "mag hochinteraktive Kartenduelle",
+        "mag taktische Anpassung",
+        "mag Handmanagement mit Mehrfachnutzung",
+        "mag verdeckte Informationen und begrenzten Bluff",
+        "mag Risiko- und Rückzugsentscheidungen",
+        "mag kurze Züge und wenig Downtime",
+        "mag direkte Mehrheitenkonflikte"
+      ],
+      "preference_mismatch_signals": [
+        "mag keinen Einfluss zufälliger Kartenhände",
+        "mag keine direkte Konfrontation",
+        "bevorzugt vollständig offene Information",
+        "mag keine hart bestraften Timingfehler",
+        "sucht starke narrative Immersion",
+        "möchte langfristige Planung ohne häufige Anpassung"
+      ],
+      "comparison_keywords": [
+        "tactical_card_duel",
+        "high_interaction",
+        "three_front_conflict",
+        "majority_control",
+        "hand_management",
+        "hidden_information",
+        "retreat",
+        "risk_management",
+        "bluffing",
+        "reactive",
+        "low_downtime",
+        "high_agency"
+      ]
+    },
+    {
       "id": 359609,
       "name": "Arkham Horror: The Card Game Revised Edition",
       "gameType": "Base Game",
@@ -11146,6 +11216,76 @@
         "tempo",
         "low_luck",
         "low_downtime"
+      ]
+    },
+    {
+      "id": 364405,
+      "name": "Carcassonne - Big Box",
+      "gameType": "Base Game",
+      "gameplayTypes": [
+        "Competitive"
+      ],
+      "year": 2021,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "recommendedPlayersRaw": "2-6",
+      "bestPlayersRaw": "2-4",
+      "minPlaytime": 35,
+      "maxPlaytime": 35,
+      "complexity": 1.96,
+      "rating": 8.22,
+      "experience_profile": {
+        "interaction": 7,
+        "tension": 6,
+        "confrontation": 5,
+        "planning": 5,
+        "tactical_adaptation": 8,
+        "uncertainty": 7,
+        "luck_influence": 6,
+        "communication": 2,
+        "group_dependency": 4,
+        "downtime": 3,
+        "parallel_play": 4,
+        "humor": 2,
+        "emotional_intensity": 5,
+        "thematic_integration": 5,
+        "narrative_emergence": 4,
+        "player_agency": 7,
+        "replay_variability": 8,
+        "analysis_paralysis_risk": 5,
+        "punishment_for_mistakes": 6,
+        "comeback_potential": 5
+      },
+      "preference_match_signals": [
+        "mag räumliche Taktik",
+        "mag indirekte Spielerinteraktion",
+        "mag taktische Anpassung",
+        "mag Mehrheitskonkurrenz",
+        "mag knappe Figurenressourcen",
+        "mag modulare Erweiterungen",
+        "mag gemeinsam entstehende Karten"
+      ],
+      "preference_mismatch_signals": [
+        "mag keinen zufälligen Plättchenzug",
+        "mag keine Blockaden oder Mehrheitsübernahmen",
+        "möchte vollständig langfristig planen",
+        "mag keine räumliche Analyse",
+        "möchte ein stark erzählerisches Thema",
+        "mag keine zusätzlichen Sonderregeln durch Erweiterungen"
+      ],
+      "comparison_keywords": [
+        "tile_laying",
+        "spatial",
+        "shared_map",
+        "majority_competition",
+        "blocking",
+        "tactical",
+        "reactive",
+        "meeple_management",
+        "indirect_conflict",
+        "modular_expansions",
+        "variable_setup",
+        "high_agency"
       ]
     },
     {
@@ -16042,80 +16182,6 @@
         "low_downtime",
         "table_talk",
         "unexpected_matches"
-      ]
-    },
-    {
-      "id": 449904,
-      "name": "Blood on the Clocktower: The Carousel – Sammlung experimenteller Charaktere",
-      "gameType": "Expansion",
-      "gameplayTypes": [
-        "Semi-Cooperative"
-      ],
-      "year": 2025,
-      "minPlayers": 6,
-      "maxPlayers": 21,
-      "recommendedPlayersRaw": "5, 8-16",
-      "bestPlayersRaw": "9, 11-13",
-      "minPlaytime": 30,
-      "maxPlaytime": 120,
-      "complexity": 3.5,
-      "rating": 9.63,
-      "experience_profile": {
-        "interaction": 10,
-        "tension": 9,
-        "confrontation": 8,
-        "planning": 5,
-        "tactical_adaptation": 9,
-        "uncertainty": 10,
-        "luck_influence": 4,
-        "communication": 10,
-        "group_dependency": 10,
-        "downtime": 2,
-        "parallel_play": 8,
-        "humor": 6,
-        "emotional_intensity": 9,
-        "thematic_integration": 7,
-        "narrative_emergence": 9,
-        "player_agency": 8,
-        "replay_variability": 10,
-        "analysis_paralysis_risk": 6,
-        "punishment_for_mistakes": 7,
-        "comeback_potential": 7
-      },
-      "preference_match_signals": [
-        "mag soziale Deduktion",
-        "mag intensive Kommunikation",
-        "mag Bluff und psychologische Einschätzung",
-        "mag hohe Spielerinteraktion",
-        "mag taktische Neubewertung",
-        "mag emergente Geschichten",
-        "mag stark variable Rolleninteraktionen",
-        "mag moderierte Gruppenspiele"
-      ],
-      "preference_mismatch_signals": [
-        "mag keinen sozialen Druck",
-        "mag keine unzuverlässigen Informationen",
-        "mag keine gruppenabhängigen Spiele",
-        "mag keine komplexen Sonderfälle",
-        "möchte ein eigenständig spielbares Produkt",
-        "bevorzugt eindeutige Logikrätsel",
-        "mag keine öffentlichen Anschuldigungen"
-      ],
-      "comparison_keywords": [
-        "social_deduction",
-        "hidden_roles",
-        "bluffing",
-        "high_interaction",
-        "table_talk",
-        "storyteller",
-        "experimental_characters",
-        "modular_scripts",
-        "information_warfare",
-        "voting",
-        "group_dependent",
-        "emergent_narrative",
-        "reactive",
-        "team_conflict"
       ]
     },
     {

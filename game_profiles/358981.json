@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Air, Land, & Sea: Spies, Lies, & Supplies",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "In diesem eigenständigen taktischen Kartenduell spielt man Einheiten in drei Kriegsschauplätze und versucht, die Mehrheit in mindestens zwei davon zu sichern. Kartenfähigkeiten, verdeckte Karten und das gezielte Umdrehen bereits gespielter Einheiten verändern fortlaufend die Kräfteverhältnisse. Der besondere Reiz liegt darin, mit einer kleinen Hand möglichst viel Druck aufzubauen und eine aussichtslose Schlacht rechtzeitig aufzugeben, statt dem Gegner volle Punkte zu überlassen.",
+    "core_hook": "Der freiwillige Rückzug macht das Erkennen einer verlorenen Schlacht ebenso wichtig wie das optimale Ausspielen der eigenen Karten.",
+    "player_mindset": "Welche zwei Schauplätze kann ich mit meiner Hand realistisch gewinnen, welche gegnerischen Fähigkeiten muss ich einkalkulieren, und ist ein früher Rückzug günstiger als weiteres Kämpfen?",
+    "one_paragraph_summary": "Air, Land, & Sea: Spies, Lies, & Supplies ist ein konzentriertes Kartenduell über Mehrheiten, Timing und Informationsmanagement. Jede Karte kann offen für Stärke und Fähigkeit oder verdeckt als flexible, aber schwache Einheit eingesetzt werden; zahlreiche Effekte verschieben, drehen oder manipulieren Karten und damit die Bewertung aller drei Schauplätze. Weil nur zwei Schauplätze gewonnen werden müssen, gehören bewusste Aufgabe, Täuschung und das Umlenken knapper Ressourcen zum Kern. Der Zufall der Kartenhand setzt den taktischen Rahmen, doch Handmanagement, Reihenfolge und der Zeitpunkt des Rückzugs geben den Spielern erhebliche Kontrolle."
+  },
+  "core_experience": {
+    "what_you_do": "Man spielt abwechselnd Karten in die drei Schauplätze Luft, Land und See, nutzt ihre taktischen Fähigkeiten und vergleicht am Ende die Gesamtstärke. Offene Karten liefern ihre volle Stärke und ihren Effekt, während verdeckte Karten schwächer, aber flexibler und informationsärmer sind. Während der Schlacht entscheidet man fortlaufend, ob man weiter um zwei Schauplätze kämpft oder sich zurückzieht, um die Punktausbeute des Gegners zu begrenzen.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Dynamische Schauplatzkontrolle",
+        "explanation": "Kartenfähigkeiten können Einheiten verschieben, umdrehen oder anderweitig neu bewerten, sodass sich vermeintlich sichere Mehrheiten schnell verändern und jeder Zug eine Neubewertung verlangt."
+      },
+      {
+        "type": "hand_management",
+        "label": "Mehrfach nutzbare Karten",
+        "explanation": "Jede Karte ist zugleich starke spezialisierte Einheit oder schwache flexible verdeckte Einheit; diese Entscheidung verbindet Positionierung, Informationskontrolle und Ressourcenökonomie."
+      },
+      {
+        "type": "risk_management",
+        "label": "Rückzug als strategische Ressource",
+        "explanation": "Wer eine schlechte Schlacht früh erkennt und aufgibt, begrenzt den gegnerischen Ertrag. Dadurch zählt nicht nur das Gewinnen einzelner Gefechte, sondern auch die Bewertung der gesamten Punktelage."
+      },
+      {
+        "type": "psychological_reading",
+        "label": "Lesen verdeckter Absichten",
+        "explanation": "Verdeckte Karten und zurückgehaltene Handkarten erzeugen Bluffpotenzial: Man versucht abzuschätzen, ob ein Schauplatz wirklich schwach ist oder nur für einen späteren Effekt vorbereitet wird."
+      }
+    ],
+    "distinctive_traits": [
+      "Nur zwei von drei Schauplätzen müssen gewonnen werden, wodurch das bewusste Preisgeben eines Bereichs oft effizienter ist als gleichmässige Stärke.",
+      "Der Rückzugsmechanismus verwandelt eine mutmasslich verlorene Schlacht in eine relevante Entscheidung über Schadensbegrenzung und Informationspreisgabe.",
+      "Verdecktes Ausspielen erlaubt jede Karte an jedem Schauplatz, opfert dafür aber Stärke und Fähigkeit und verbirgt zugleich die Kartenidentität.",
+      "Die kleine Kartenhand erzeugt ein enges taktisches Puzzle, dessen Zustand durch gegnerische Effekte dennoch ständig kippen kann.",
+      "Das Spiel ist eigenständig, lässt sich aber mit Air, Land & Sea kombinieren, wodurch sich die taktische Kartenlandschaft verändern kann."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 9,
+    "tension": 8,
+    "confrontation": 7,
+    "planning": 6,
+    "tactical_adaptation": 9,
+    "uncertainty": 7,
+    "luck_influence": 5,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 1,
+    "parallel_play": 3,
+    "humor": 1,
+    "emotional_intensity": 7,
+    "thematic_integration": 5,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 7,
+    "comeback_potential": 6
+  },
+  "experience_profile_explanations": {
+    "interaction": "Fast jede Karte verändert einen direkt umkämpften Schauplatz oder beeinflusst die Bewertung gegnerischer Karten. Die eigenen Entscheidungen sind ohne genaue Beobachtung der gegnerischen Auslage, Handreste und möglichen Effekte kaum sinnvoll.",
+    "tension": "Die knappe Hand, verdeckte Informationen und die jederzeit mögliche Rückzugsentscheidung erzeugen anhaltenden Druck. Besonders angespannt ist die Frage, ob ein weiterer Zug die Lage rettet oder dem Gegner nur mehr Punkte ermöglicht.",
+    "confrontation": "Das Spiel ist ein unmittelbares Nullsummenduell um drei gemeinsame Mehrheiten. Die Konfrontation erfolgt überwiegend durch Positionierung und Kartenmanipulation statt durch persönliche Verhandlung oder freie Angriffe.",
+    "planning_vs_reacting": "Die Anfangshand legt mögliche Kombinationen und bevorzugte Schauplätze nahe, sodass eine grobe Planung wichtig ist. Gegenzüge und manipulative Fähigkeiten erzwingen jedoch häufig kurzfristige Anpassungen; starres Durchspielen eines Plans ist selten erfolgreich.",
+    "uncertainty_and_luck": "Die zufällig erhaltene Hand beeinflusst die verfügbaren Optionen deutlich, entscheidet eine Schlacht aber nicht allein. Verdeckte Karten, unbekannte Restkarten und die Reihenfolge gegnerischer Züge sind ebenso wichtige Unsicherheitsquellen; gutes Timing und Rückzug mildern schlechte Ausgangslagen.",
+    "communication": "Verbale Kommunikation ist mechanisch praktisch bedeutungslos. Das psychologische Spiel entsteht durch Kartenwahl, Tempo und verdeckte Einsätze, nicht durch Verhandlung oder Tischgespräche.",
+    "downtime_and_parallel_play": "Die Züge bestehen meist aus einer einzelnen Kartenaktion und folgen schnell aufeinander. Vorausplanung ist nur begrenzt parallel möglich, weil jeder gegnerische Zug die Mehrheiten oder Kartenfunktionen verändern kann, doch gerade deshalb bleibt man ständig aufmerksam.",
+    "humor": "Das System zielt auf taktische Spannung statt Komik. Gelegentliche Schadenfreude über einen überraschenden Konter ist möglich, aber nicht identitätsstiftend.",
+    "emotional_intensity": "Knappe Mehrheiten, überraschende Wendungen und die Entscheidung zwischen Durchhalten und Rückzug erzeugen Druck, Erleichterung und gelegentlich scharfes Bedauern. Die Intensität bleibt konzentriert und kompetitiv statt laut oder chaotisch.",
+    "theme": "Die drei Kriegsschauplätze, taktischen Manöver und der Rückzug passen nachvollziehbar zum militärischen Thema. Das Erlebnis bleibt jedoch stark abstrakt: Kartenstärken und Effekte stehen stärker im Vordergrund als eine glaubhafte Kriegserzählung.",
+    "player_agency": "Trotz zufälliger Hand bestimmen Einsatzort, offene oder verdeckte Verwendung, Effektabfolge und Rückzugszeitpunkt den Verlauf stark. Selbst eine ungünstige Hand bietet meist Entscheidungen zur Täuschung und Schadensbegrenzung.",
+    "mistakes_and_recovery": "Eine zu früh offengelegte Schlüsselkarte, ein falsch bewerteter Schauplatz oder ein verspäteter Rückzug kann eine Schlacht deutlich verteuern. Über die Gesamtpartie erlaubt die Wertung jedoch Erholung, besonders wenn man Niederlagen früh begrenzt."
+  },
+  "interaction": {
+    "overall_level": "very_high",
+    "forms": [
+      "direct_conflict",
+      "majority_competition",
+      "blocking",
+      "indirect_competition",
+      "positional_pressure",
+      "racing"
+    ],
+    "description": "Beide Seiten kämpfen auf denselben drei Schauplätzen um unmittelbar vergleichbare Stärke. Kartenfähigkeiten greifen in die gemeinsame Auslage ein, verändern Positionen oder Zustände und können gegnerische Pläne entwerten. Selbst ein Zug ohne direkten Angriff setzt den Gegner unter Druck, weil nur zwei Mehrheiten zum Sieg der Schlacht nötig sind.",
+    "multiplayer_solitaire_tendency": "none",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "hand_management",
+      "timing",
+      "risk_management",
+      "threat_assessment",
+      "prioritization",
+      "tempo_management",
+      "information_management",
+      "psychological_reading"
+    ],
+    "description": "Der Entscheidungsraum ist klein, aber dicht: Welche Karte wird wann gespielt, an welchem Schauplatz, offen oder verdeckt, und welche Fähigkeit soll dadurch ausgelöst oder vorbereitet werden? Gleichzeitig muss man entscheiden, welche zwei Schauplätze tatsächlich erreichbar sind und wie viele Informationen und Ressourcen man noch investieren will.",
+    "interesting_dilemmas": "Eine starke Karte offen auszuspielen bringt sofort Macht und ihren Effekt, verrät aber Informationen und bindet sie an einen passenden Schauplatz. Verdeckt bleibt sie flexibel und kann täuschen, verliert jedoch Stärke und Fähigkeit. Ebenso zentral ist die Frage, ob man einen umkämpften Schauplatz verstärkt, einen anderen überraschend kippt oder die gesamte Schlacht aufgibt, bevor sie zu teuer wird.",
+    "mistake_impact": "high",
+    "mistake_description": "Da die Hand klein ist und Karten nur begrenzt ersetzt werden können, sind ineffiziente Einsätze schwer rückgängig zu machen. Besonders ein verspäteter Rückzug kann aus einer kontrollierten kleinen Niederlage einen vollen Punktverlust machen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "very_high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "hidden_information",
+      "opponent_actions",
+      "variable_setup"
+    ],
+    "description": "Die eigene zufällige Hand ist bekannt, die gegnerische jedoch nur über gespielte Karten und verbleibende Möglichkeiten erschliessbar. Verdeckt gespielte Karten verschleiern Identität und potenzielle Effekte. Da die Kartenzusammenstellung einer Schlacht variiert, muss man mit unvollständigem Wissen kalkulieren, ohne dass das Spiel völlig unkontrollierbar wird.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein abstrakt dargestellter militärischer Konflikt um die Vorherrschaft in Luft, Land und See, ergänzt um Spionage, Täuschung und Versorgung.",
+    "integration_level": "supported",
+    "description": "Mehrheiten an drei Fronten, taktische Manöver und der freiwillige Rückzug bilden militärische Priorisierung plausibel ab. Die konkreten Effekte tragen passende Namen und Funktionen, doch das Spielgefühl bleibt das eines präzisen Kartenpuzzles; Einheiten und Schlachten entwickeln nur begrenzt eine eigenständige Geschichte.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "tense",
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "opportunistic"
+    ],
+    "what_happens_between_turns": "Man prüft nach jedem gegnerischen Zug die neuen Mehrheiten, versucht verdeckte Karten und verbleibende Fähigkeiten einzugrenzen und bewertet neu, ob zwei Schauplätze noch erreichbar sind. Weil Züge kurz sind und direkt aufeinander reagieren, gibt es kaum passive Phasen.",
+    "communication_style": [
+      "minimal",
+      "social_reading"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "pressure",
+      "anticipation",
+      "rivalry"
+    ],
+    "secondary": [
+      "satisfaction",
+      "relief",
+      "regret",
+      "surprise",
+      "triumph"
+    ],
+    "description": "Das Duell erzeugt vor allem konzentrierte Spannung: Ein cleverer Effekt oder eine richtig gelesene verdeckte Karte fühlt sich befriedigend an, während ein zu spätes Aufgeben deutliches Bedauern auslösen kann. Überraschungen sind meist taktisch nachvollziehbar und weniger das Ergebnis grosser Zufallsschwankungen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor entsteht höchstens beiläufig, wenn ein sicher geglaubter Schauplatz durch einen Konter kippt oder ein Bluff auffliegt. Das System selbst ist nüchtern und kompetitiv.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "central",
+    "forms": [
+      "majority_fighting",
+      "positional_pressure",
+      "blocking",
+      "racing",
+      "direct_attack"
+    ],
+    "description": "Der gesamte Kern besteht aus dem direkten Kampf um zwei von drei Schauplätzen. Konflikt zeigt sich durch Überbieten, das Manipulieren von Karten und das Erzwingen schwieriger Ressourcenentscheidungen; er ist scharf, aber regelgebunden und ohne Verhandlung.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "medium"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in schnellen, abwechselnden Einzelaktionen. Jeder Zug verändert ein überschaubares Tableau, kann aber durch Kartenfähigkeiten mehrere taktische Folgen haben. Der Rhythmus ist meist flüssig, wird jedoch bei kritischen Rückzugs- oder Kombinationsentscheidungen gelegentlich durch längeres Nachdenken gebremst.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Wartezeit ist gering, weil ein Zug normalerweise nur aus dem Spielen einer Karte und dem Abwickeln ihres Effekts besteht. Zudem ist der gegnerische Zug unmittelbar relevant und muss beobachtet werden; nur stark grübelnde Spieler können den Rhythmus merklich verlangsamen.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die Grundstruktur ist leicht zu erfassen, doch die Beherrschung liegt im Wissen um Karteninteraktionen, mögliche Resthände, Tempo und den mathematisch wie psychologisch richtigen Rückzugszeitpunkt.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Die ersten Karten markieren Prioritäten, ohne die eigene Hand vollständig offenzulegen. Frühe verdeckte Einsätze und flexible Positionierung können den Gegner über die tatsächlich angestrebten Schauplätze im Unklaren lassen.",
+    "midgame": "Mit wachsender Auslage werden Kombinationen und Mehrheiten konkreter. Nun kippen Fähigkeiten Schauplätze, und beide Seiten müssen entscheiden, ob sie Ressourcen umverteilen oder einen Bereich preisgeben.",
+    "endgame": "Die letzten Handkarten verengen die Möglichkeiten und machen die Rückzugsfrage akut. Eine Schlacht endet entweder mit einer klaren oder knappen Mehrheit in zwei Schauplätzen oder bewusst vorzeitig, sobald eine Seite den erwarteten Punktverlust begrenzen will.",
+    "tension_curve": "escalating",
+    "comeback_potential": "medium",
+    "ending_feeling": "climactic",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "medium",
+    "description": "Die Kartenauswahl ist kompakt, doch wechselnde Hände, Kartenreihenfolgen, offene oder verdeckte Nutzung und zahlreiche Effektkombinationen erzeugen unterschiedliche taktische Lagen. Mit wachsender Erfahrung verschiebt sich der Reiz vom Entdecken der Karten zum Lesen des Gegners und zum präziseren Rückzugsmanagement. Die optionale Kombination mit dem ursprünglichen Air, Land & Sea erweitert die Variabilität zusätzlich, ist aber für das eigenständige Spiel nicht erforderlich."
+  },
+  "friction_points": [
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Fehler bei Timing und Rückzug werden deutlich bestraft",
+      "why_it_may_bother_some_players": "Eine einzige schlecht platzierte Schlüsselkarte oder ein zu später Rückzug kann eine ganze Schlacht und mehrere Punkte kosten, obwohl die Partie bis dahin ausgeglichen wirkte.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "hidden_information",
+      "aspect": "Entscheidungen beruhen auf unvollständigem Wissen",
+      "why_it_may_bother_some_players": "Wer taktische Spiele nur bei vollständig sichtbarer Information mag, kann verdeckte Karten und unbekannte gegnerische Handoptionen als schwer kalkulierbar empfinden.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Ungleich starke oder unterschiedlich gut kombinierbare Hände",
+      "why_it_may_bother_some_players": "Die zufällige Kartenverteilung kann einer Seite passendere Synergien oder leichter nutzbare Optionen geben. Rückzug und Mehrschlachtenwertung mildern dies, beseitigen es aber nicht.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Hohe taktische Dichte trotz kleiner Auslage",
+      "why_it_may_bother_some_players": "Viele mögliche Effektfolgen und die Bewertung des optimalen Rückzugszeitpunkts können bei gründlichen Spielern längere Denkpausen auslösen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Militärisches Thema bleibt überwiegend funktional",
+      "why_it_may_bother_some_players": "Wer eine erzählerische Kriegssimulation oder starkes Rollenempfinden erwartet, findet vor allem ein abstraktes Mehrheiten- und Handmanagementduell.",
+      "severity": "minor",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "kompakte Duelle mit nahezu permanenter gegenseitiger Beeinflussung mögen",
+      "gerne aus einer kleinen Kartenhand taktische Kombinationen und flexible Alternativen entwickeln",
+      "verdeckte Informationen lesen und mit begrenztem Bluffpotenzial arbeiten möchten",
+      "Spiele schätzen, in denen rechtzeitiges Aufgeben eine zentrale strategische Fähigkeit ist",
+      "kurze Züge, hohe Entscheidungsdichte und wenig passive Wartezeit bevorzugen",
+      "mit zufällig gesetzten taktischen Rahmenbedingungen umgehen und schlechte Lagen durch Schadensbegrenzung managen möchten"
+    ],
+    "less_suitable_for_players_who": [
+      "vollständig deterministische Duelle mit offener Information bevorzugen",
+      "direkte Konkurrenz um gemeinsame Mehrheiten als unangenehm empfinden",
+      "Fehler ohne langfristige Folgen korrigieren können möchten",
+      "vor allem erzählerische Immersion oder ausgeprägtes Rollenempfinden suchen",
+      "ungern gegnerische Kartenmöglichkeiten lernen und Wahrscheinlichkeiten abschätzen",
+      "ein entspanntes Spiel ohne Druck zur rechtzeitigen Aufgabe bevorzugen"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "highly_interactive",
+      "tactical",
+      "reactive",
+      "confrontational",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "unforgiving",
+      "serious",
+      "race_like"
+    ],
+    "similar_experience_tags": [
+      "tactical_card_duel",
+      "three_front_majority_conflict",
+      "hidden_information_duel",
+      "retreat_driven_risk_management",
+      "high_interaction_card_game"
+    ],
+    "primary_experience_family": "Taktisches Mehrheiten-Kartenduell",
+    "secondary_experience_families": [
+      "Handmanagement",
+      "Informationsmanagement",
+      "Risiko- und Rückzugsmanagement"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Air, Land, & Sea: Spies, Lies, & Supplies ist ein hochinteraktives Kartenduell um Mehrheiten in drei Kriegsschauplätzen. Man spielt eine kleine Hand offen für Stärke und Fähigkeit oder verdeckt für Flexibilität und Täuschung und versucht, zwei Schauplätze zu kontrollieren. Kartenmanipulation und unbekannte gegnerische Optionen verlangen ständige taktische Neubewertung. Der prägende Kniff ist der freiwillige Rückzug: Wer eine verlorene Schlacht früh erkennt, begrenzt die gegnerische Punktzahl, während zu langes Durchhalten teuer wird. Zufällige Hände schaffen unterschiedliche Ausgangslagen, doch Timing, Handmanagement, Bluff und Schadensbegrenzung sorgen für hohe Entscheidungswirksamkeit. Das Spiel fühlt sich konzentriert, angespannt und konfrontativ an, hat kurze Züge und kaum Downtime. Es passt besonders zu Spielern, die kompakte, reaktive Duelle mit verdeckter Information und bestrafbaren Fehlern mögen.",
+    "preference_match_signals": [
+      "mag hochinteraktive Kartenduelle",
+      "mag taktische Anpassung",
+      "mag Handmanagement mit Mehrfachnutzung",
+      "mag verdeckte Informationen und begrenzten Bluff",
+      "mag Risiko- und Rückzugsentscheidungen",
+      "mag kurze Züge und wenig Downtime",
+      "mag direkte Mehrheitenkonflikte"
+    ],
+    "preference_mismatch_signals": [
+      "mag keinen Einfluss zufälliger Kartenhände",
+      "mag keine direkte Konfrontation",
+      "bevorzugt vollständig offene Information",
+      "mag keine hart bestraften Timingfehler",
+      "sucht starke narrative Immersion",
+      "möchte langfristige Planung ohne häufige Anpassung"
+    ],
+    "comparison_keywords": [
+      "tactical_card_duel",
+      "high_interaction",
+      "three_front_conflict",
+      "majority_control",
+      "hand_management",
+      "hidden_information",
+      "retreat",
+      "risk_management",
+      "bluffing",
+      "reactive",
+      "low_downtime",
+      "high_agency"
+    ],
+    "embedding_text": "Air, Land, & Sea: Spies, Lies, & Supplies ist ein konzentriertes taktisches Kartenduell, in dem beide Seiten um Mehrheiten in den drei Schauplätzen Luft, Land und See kämpfen. Gewonnen wird eine Schlacht durch Kontrolle von mindestens zwei Bereichen. Karten können offen mit voller Stärke und Fähigkeit oder verdeckt als schwächere, flexible Einheit gespielt werden. Dadurch verbindet jeder Einsatz Handmanagement, Positionierung und Informationskontrolle. Kartenfähigkeiten manipulieren die Auslage, drehen oder verschieben Einheiten und lassen vermeintlich sichere Mehrheiten kippen. Die Interaktion ist sehr hoch, die Kommunikation dagegen nahezu bedeutungslos; man liest den Gegner über seine Karten, Prioritäten und verbleibenden Optionen. Der zentrale Spannungsmotor ist der freiwillige Rückzug. Wer eine schlechte Lage früh erkennt, begrenzt die gegnerische Punktzahl, während weiteres Kämpfen eine Wende ermöglichen oder die Niederlage verteuern kann. Zufällige Hände und verdeckte Karten erzeugen Unsicherheit, doch Timing, Effektabfolge, Bluff und Schadensbegrenzung vermitteln hohe Kontrolle. Das Spiel ist überwiegend taktisch und reaktiv, erlaubt aber eine grobe Planung anhand der Anfangshand. Kurze Züge und die unmittelbare Relevanz jeder gegnerischen Aktion halten die Downtime niedrig. Das militärische Thema unterstützt die Drei-Fronten-Struktur und den Rückzug, bleibt jedoch eher funktionale Rahmung als Erzählung. Typische Emotionen sind Spannung, cleveres Triumphgefühl, Erleichterung und Bedauern über verspätete Aufgabe. Reibung entsteht durch bestrafbare Fehler, ungleiche Kartenhände und die Notwendigkeit, mit unvollständiger Information zu entscheiden. Besonders passend ist es für Spieler, die kompakte, konfrontative Duelle mit hoher taktischer Dichte mögen."
+  },
+  "confidence": {
+    "overall": "high",
+    "sources_consistency": "high",
+    "uncertain_aspects": [
+      "Die wahrgenommene Stärke einzelner Karten und die Bedeutung ungleicher Hände können mit Erfahrung und bei Kombination mit dem ursprünglichen Air, Land & Sea variieren.",
+      "Analyseparalyse hängt stark davon ab, wie gründlich die Beteiligten mögliche Karten und Effektketten durchrechnen."
+    ]
+  }
+}

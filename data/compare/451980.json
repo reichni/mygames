@@ -1,0 +1,116 @@
+{
+  "id": 451980,
+  "name": "Amarok",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2026,
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "recommendedPlayersRaw": "3-6",
+  "bestPlayersRaw": "4-6",
+  "minPlaytime": 15,
+  "maxPlaytime": 15,
+  "complexity": 1.18,
+  "rating": 7.13,
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "preference_match_signals": [
+    "mag taktische Anpassung",
+    "mag direkte Positionskonkurrenz",
+    "mag gegnerische Züge vorausdenken",
+    "mag Timing- und Tempoentscheidungen",
+    "mag geringe Downtime",
+    "mag abstrakte Duelle",
+    "mag hohe Entscheidungskontrolle"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine konfrontative Konkurrenz",
+    "möchte Fehler leicht korrigieren können",
+    "sucht starke narrative Immersion",
+    "mag keine Berechnung gegnerischer Antworten",
+    "sucht Verhandlung oder viel Tischgespräch"
+  ],
+  "comparison_keywords": [
+    "tactical",
+    "abstract_duel",
+    "positional_pressure",
+    "blocking",
+    "timing",
+    "tempo",
+    "reactive",
+    "high_interaction",
+    "low_downtime",
+    "spatial_reasoning",
+    "controlled_uncertainty"
+  ],
+  "short_profile": {
+    "elevator_description": "Amarok ist ein abstrakt geprägtes Duell, in dem Karten beziehungsweise Plättchen taktisch eingesetzt werden, um die eigene Position zu verbessern und die Möglichkeiten des Gegenübers einzuengen. Der Reiz liegt weniger in langfristigem Aufbau als im Lesen der aktuellen Lage, im richtigen Timing und in unmittelbaren Gegenreaktionen. Die Partie wirkt konzentriert, konfrontativ und vergleichsweise knapp.",
+    "core_hook": "Jeder Zug verändert nicht nur die eigene Position, sondern zugleich den taktischen Spielraum des Gegenübers.",
+    "player_mindset": "Welche Option eröffnet mir dieser Zug, welche Antwort ermögliche ich damit meinem Gegenüber, und wann muss ich von meinem ursprünglichen Plan abweichen?"
+  },
+  "compact_summary": "Amarok ist ein fokussiertes, abstrakt geprägtes Konkurrenzspiel, in dem Karten oder Plättchen so eingesetzt werden, dass eigene Wertungs- und Positionschancen entstehen und gegnerische Möglichkeiten eingeschränkt werden. Der Kernreiz liegt im Lesen der aktuellen Stellung, im Timing und im Vorausdenken der wahrscheinlich besten Antwort. Die Interaktion ist hoch, aber überwiegend positional: Blockieren, Rennen und das Entziehen günstiger Optionen sind wichtiger als Verhandlung oder chaotisches Take-that. Mehrzügige Planung ist möglich, muss jedoch laufend an gegnerische Züge und variable Verfügbarkeit angepasst werden. Das Spiel wirkt konzentriert, kontrolliert und zunehmend angespannt. Es passt besonders zu Spielern, die taktische Duelle, geringe Wartezeit und spürbare Konsequenzen ihrer Entscheidungen mögen; weniger zu Gruppen, die starke Erzählung, lebhafte Kommunikation oder grosszügige Fehlerkorrektur suchen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne die wahrscheinlich beste Antwort des Gegenübers mitdenken",
+      "taktische Positionsspiele mit klarer Konkurrenz mögen",
+      "Freude an Timing, Tempo und dem Verengen gegnerischer Optionen haben",
+      "kurze Züge mit hoher Entscheidungsdichte bevorzugen",
+      "ein thematisch gerahmtes, im Kern aber abstraktes Duell schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke Geschichte oder ausgeprägte Rollenidentifikation erwarten",
+      "Fehler ohne längerfristige Folgen korrigieren können möchten",
+      "soziale Verhandlung, Bluff oder lebhafte Tischkommunikation suchen",
+      "hauptsächlich eine ungestörte eigene Engine aufbauen möchten",
+      "das Berechnen gegnerischer Antwortzüge als anstrengend empfinden"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Berechnung mehrerer Antwortketten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Wer jede taktische Fortsetzung vollständig prüfen möchte, kann den ansonsten knappen Spielfluss merklich verlangsamen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Spürbare Folgen übersehener taktischer Antworten",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein einzelner ungenauer Zug kann dem Gegenüber einen Positions- oder Tempovorteil geben, der sich nur schwer neutralisieren lässt."
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Wer aus dem Amarok-Thema eine starke Rollenidentifikation oder erzählerische Entwicklung erwartet, dürfte die Entscheidungen vor allem als abstrakte Optimierung wahrnehmen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Vorteile können sich im Endspiel verfestigen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Präzises Gegenspiel kann verhindern, dass ein früher Rückstand durch einen einzelnen spektakulären Zug ausgeglichen wird."
+    }
+  ]
+}

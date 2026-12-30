@@ -1,0 +1,333 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Der Kartograph & Die Kartographin: Ferne Expeditionen",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Erweiterung ergänzt Der Kartograph beziehungsweise Die Kartographin um drei neue Landkarten mit jeweils eigenen räumlichen Sonderregeln und Wertungsbedingungen. Weiterhin zeichnet man gemeinsam aufgedeckte Landschaftsformen in das eigene Raster, muss nun aber etwa Inseln erschließen, durch ein unterirdisches Reich navigieren oder Gebiete um einen gewaltigen Baum anordnen. Das vertraute, ruhige Optimierungspuzzle wird dadurch variabler, anspruchsvoller und stärker von der gewählten Karte geprägt.",
+    "core_hook": "Drei geografisch sehr unterschiedliche Karten verändern nicht das Grundsystem, sondern die räumliche Bedeutung jeder eingezeichneten Form.",
+    "player_mindset": "Wie nutze ich die Sonderregel dieser Karte, ohne kommende Wertungen, knappen Platz und mögliche Monsterformen aus den Augen zu verlieren?",
+    "one_paragraph_summary": "Ferne Expeditionen ist eine modulare Kartenerweiterung für das Kartographen-System und kein eigenständiges Spiel. Die drei Karten Nebblis, Affril und Unterstadt geben dem bekannten Flip-and-Write-Puzzle jeweils einen anderen räumlichen Schwerpunkt: Verbindungen zwischen Inseln, die Nutzung eines zentralen Baums und die Orientierung in einem unterirdischen Gelände. Weil alle dieselben Erkundungskarten verarbeiten, entstehen Vergleich und gelegentliche Konkurrenz, doch der Hauptteil des Spiels bleibt die Optimierung des eigenen Plans. Die Erweiterung erhöht vor allem die Kartenvielfalt und zwingt erfahrene Spieler, vertraute Landschaftsformen neu zu bewerten; Interaktion, Kommunikation und Zufallseinfluss bleiben weitgehend vom Grundspiel bestimmt."
+  },
+  "core_experience": {
+    "what_you_do": "Man verwendet eine der drei neuen Karten anstelle der Karte des Grundspiels, deckt wie gewohnt Erkundungskarten auf und zeichnet die angebotenen Landschaftsformen in das eigene Raster. Dabei verbindet man auf Nebblis Inseln über besondere Routen, plant in Affril um einen zentralen Baum und nutzt in der Unterstadt die dortigen Geländestrukturen. Die kartenspezifischen Regeln werden mit den üblichen Wertungskarten und Gefahren des Grundsystems verzahnt.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Neue räumliche Zwänge",
+        "explanation": "Jede Karte verändert, welche Flächen, Verbindungen und Positionen wertvoll sind, sodass bekannte Formen anders eingeordnet werden müssen."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrschichtige Flächenoptimierung",
+        "explanation": "Kartenspezifische Ziele konkurrieren mit den normalen Wertungen um denselben begrenzten Raum."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Anpassung an wechselnde Formen",
+        "explanation": "Die aufgedeckten Erkundungen bleiben nicht planbar; die Sondergeografie verlangt flexible Lösungen statt eines starren Bauplans."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Varianten für ein vertrautes Puzzle",
+        "explanation": "Die Erweiterung richtet sich besonders an Spieler, die das Grundsystem kennen und neue räumliche Aufgaben suchen, ohne ein neues Regelgerüst zu lernen."
+      }
+    ],
+    "distinctive_traits": [
+      "Drei eigenständige Kartenmodule setzen unterschiedliche räumliche Schwerpunkte, statt lediglich Hindernisse neu zu verteilen.",
+      "Nebblis zerlegt die Spielfläche in Inseln und macht Verbindungen zwischen getrennten Bereichen zu einem zentralen Planungsproblem.",
+      "Affril richtet die Flächenplanung auf einen dominanten Baum im Zentrum der Karte aus.",
+      "Die Unterstadt überträgt das Zeichnen auf ein unterirdisches Gelände mit eigener Orientierung und Nutzung des Kartenraums.",
+      "Die Module bleiben mit dem Wertungs- und Erkundungssystem der Grundspiele kombinierbar und verändern dadurch vor allem die Bewertung bekannter Entscheidungen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 3,
+    "tension": 6,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 6,
+    "luck_influence": 4,
+    "communication": 2,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 9,
+    "humor": 2,
+    "emotional_intensity": 4,
+    "thematic_integration": 6,
+    "narrative_emergence": 3,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Erweiterung verändert die grundsätzlich geringe Interaktion des Kartographen-Systems kaum. Alle reagieren auf dieselben Erkundungen und vergleichen Ergebnisse; direkte Eingriffe entstehen hauptsächlich über die Monsterregeln des verwendeten Grundspiels.",
+    "tension": "Spannung entsteht aus dem schrumpfenden Kartenraum, konkurrierenden Wertungsanforderungen und der Frage, ob passende Formen rechtzeitig erscheinen. Die Sonderregeln erhöhen den Druck, weil bestimmte Positionen oder Verbindungen früh vorbereitet werden müssen.",
+    "confrontation": "Die neuen Karten sind keine Konfliktmodule. Konfrontation bleibt auf die bereits vorhandene Platzierung gegnerischer Monsterformen und den Punktevergleich beschränkt.",
+    "planning_vs_reacting": "Die Karten belohnen langfristige Raumplanung, doch die Reihenfolge der Erkundungen erzwingt laufende Anpassung. Gute Züge erfüllen möglichst zugleich eine aktuelle Wertung, eine spätere Wertung und die Sonderanforderung der Karte.",
+    "uncertainty_and_luck": "Kartenziehen bestimmt, welche Formen und Landschaftstypen verfügbar werden. Da meist mehrere Platzierungen möglich sind und alle dieselben Informationen erhalten, erzeugt der Zufall eher taktische Varianz als unkontrollierbare Ergebniswechsel.",
+    "communication": "Verbaler Austausch ist für das Spiel nicht erforderlich. Gespräche drehen sich typischerweise um überraschende Formen, Monsterplatzierungen oder den Vergleich der entstehenden Karten.",
+    "downtime_and_parallel_play": "Fast alle zeichnen gleichzeitig und können unmittelbar nach dem Aufdecken planen. Nur bei Monsterplatzierungen oder Regelfragen wird die Parallelität kurz unterbrochen.",
+    "humor": "Humor ist kein tragendes Element. Er kann durch besonders unangenehme Monsterformen, misslungene Pläne oder Kommentare am Tisch entstehen und ist überwiegend gruppenabhängig.",
+    "emotional_intensity": "Das Erlebnis bleibt meist konzentriert und ruhig. Kleine Spitzen entstehen, wenn eine dringend benötigte Form erscheint, eine Verbindung gelingt oder ein Monster einen wertvollen Bereich beschädigt.",
+    "theme": "Inseln, Baumlandschaft und Unterstadt werden durch die Geometrie und Sonderregeln nachvollziehbar vermittelt. Das Thema strukturiert das Puzzle stärker als auf einer neutralen Karte, bleibt aber abstrakter als eine erzählerische Expedition.",
+    "player_agency": "Trotz gemeinsamer Kartenauslage entscheidet jeder selbst über Ausrichtung, Position und langfristige Nutzung der Formen. Die Karten bieten viele Möglichkeiten, ungünstige Ziehungen abzufedern, ohne vollständige Kontrolle zu gewähren.",
+    "mistakes_and_recovery": "Schlecht gesetzte Formen können Verbindungen blockieren oder wertvolle Flächen dauerhaft entwerten. Spätere Ziehungen erlauben gelegentliche Reparaturen, doch das nicht radierbare Raster macht frühe räumliche Fehler spürbar."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "indirect_competition",
+      "take_that"
+    ],
+    "description": "Die Erweiterung ist überwiegend ein paralleles Zeichenpuzzle. Man verarbeitet dieselben Vorgaben und vergleicht die Effizienz der Lösungen, beeinflusst fremde Karten aber nur über bereits im Grundsystem vorhandene Monsterplatzierungen. Die drei neuen Karten fügen keine wesentliche Verhandlungs-, Blockierungs- oder Mehrheitenebene hinzu.",
+    "multiplayer_solitaire_tendency": "high",
+    "opponent_observation_importance": "low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "optimization",
+      "long_term_planning",
+      "tactical_adaptation",
+      "prioritization",
+      "risk_management"
+    ],
+    "description": "Entscheidend sind Position und Ausrichtung jeder Form sowie die Frage, welche Landschaftsart man wählt, wenn eine Wahl besteht. Die Sonderregeln schaffen zusätzliche räumliche Prioritäten: Verbindungen müssen vorbereitet, zentrale Strukturen berücksichtigt und knappe Bereiche für spätere Formen offengehalten werden.",
+    "interesting_dilemmas": "Eine Platzierung kann sofort viele Punkte vorbereiten, zugleich aber eine wichtige Route versperren oder den Raum für spätere große Formen zerstören. Häufig muss man zwischen kartenspezifischem Nutzen, aktueller Wertung, zukünftiger Wertung und Schadensbegrenzung bei Monstern abwägen.",
+    "mistake_impact": "high",
+    "mistake_description": "Da eingezeichnete Flächen dauerhaft sind, können frühe Engstellen und falsch reservierte Räume mehrere spätere Entscheidungen verschlechtern. Einzelne Fehler entscheiden nicht zwingend die Partie, summieren sich aber deutlich.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "opponent_actions"
+    ],
+    "description": "Die Reihenfolge der Erkundungskarten und die Kombination der Wertungskarten bestimmen, welche Formen wann relevant werden. Die gewählte Expeditionskarte ist bekannt und planbar; Unsicherheit entsteht vor allem daraus, ob die benötigten Landschaften und Geometrien rechtzeitig auftauchen. Gegnerische Entscheidungen sind fast nur bei Monsterplatzierungen ungewiss.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Kartografische Expeditionen zu Inseln, einer vom Weltenbaum geprägten Region und einer unterirdischen Stadt",
+    "integration_level": "supported",
+    "description": "Die drei Schauplätze sind nicht nur anders illustriert, sondern geben dem Raster jeweils eine passende räumliche Logik. Inselverbindungen, die Ausrichtung auf den Baum und die Struktur der Unterstadt beeinflussen reale Entscheidungen. Dennoch bleibt das Erlebnis primär ein geometrisches Optimierungspuzzle und keine ausgeprägte Reiseerzählung.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "competitive"
+    ],
+    "what_happens_between_turns": "Formale Einzelzüge treten kaum hervor: Nach dem Aufdecken denken und zeichnen alle weitgehend gleichzeitig. Man prüft die eigene Karte, vergleicht mögliche Ausrichtungen und wartet höchstens kurz auf langsamere Entscheidungen oder eine Monsterplatzierung.",
+    "communication_style": [
+      "minimal",
+      "table_talk"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "pressure"
+    ],
+    "secondary": [
+      "frustration",
+      "relief",
+      "regret",
+      "accomplishment"
+    ],
+    "description": "Befriedigung entsteht vor allem durch passgenaue Formen, geschlossene Lücken und Platzierungen, die mehrere Ziele zugleich bedienen. Frust und Reue bleiben meist lokal: Eine unpassende Form oder ein blockierter Korridor kann den Plan sichtbar beschädigen, ohne das ruhige Grundgefühl vollständig zu verdrängen."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "player_interaction",
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Die Erweiterung zielt nicht auf Komik. Gelegentlich sorgen ungünstige Monster, grotesk ineffiziente Karten oder Kommentare über misslungene Expeditionen für Lachen.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "take_that"
+    ],
+    "description": "Die Expeditionskarten selbst erzeugen keinen neuen direkten Konflikt. Der wichtigste aggressive Moment bleibt die aus dem Grundspiel bekannte Möglichkeit, eine Monsterform auf einer fremden Karte möglichst störend einzuzeichnen.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "low",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Ablauf bleibt schlank: Karte aufdecken, Optionen prüfen, Form einzeichnen und zur nächsten Erkundung übergehen. Die Sonderregeln erhöhen die Denkarbeit pro Platzierung, ohne den Grundrhythmus wesentlich zu verändern.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Durch simultanes Planen und Zeichnen ist die Wartezeit sehr gering. Verzögerungen entstehen vor allem, wenn jemand mehrere räumlich ähnlich starke Optionen gründlich vergleicht oder eine neue Kartenregel nachschlägt.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die zusätzlichen Regeln pro Karte sind überschaubar; die eigentliche Herausforderung liegt darin, ihre räumlichen Folgen zusammen mit wechselnden Wertungen zu beherrschen.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist viel Raum vorhanden, doch die Sondergeografie verlangt bereits Entscheidungen darüber, welche Bereiche verbunden, freigehalten oder um zentrale Elemente herum entwickelt werden sollen.",
+    "midgame": "Die Karte verdichtet sich, Wertungsziele überlagern sich und früh angelegte Strukturen zeigen, ob sie flexibel genug waren. Monster und unpassende Formen erzeugen lokale Krisen.",
+    "endgame": "Die letzten Erkundungen werden zu einem engen Restflächenpuzzle. Kleine Lücken, unvollständige Verbindungen und letzte Wertungschancen machen jede passende Form wertvoll.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "high"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Die drei Karten liefern deutlich unterschiedliche räumliche Aufgaben und lassen sich mit wechselnden Wertungskarten sowie weiterem kompatiblem Material kombinieren. Kartenreihenfolge und Monster sorgen zusätzlich für wechselnde Detailprobleme. Da Kommunikation und Gegnerverhalten wenig prägend sind, stammt die Varianz stärker aus System und Modulkombination als aus der Gruppe."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Weitgehend paralleles Optimieren",
+      "why_it_may_bother_some_players": "Wer von einer Erweiterung mehr direkte Konkurrenz oder neue Eingriffe in fremde Karten erwartet, erhält vor allem zusätzliche Solopuzzles auf gemeinsamem Karteninput.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhafte räumliche Fehlentscheidungen",
+      "why_it_may_bother_some_players": "Eine früh blockierte Verbindung oder schlecht genutzte Schlüsselposition lässt sich auf dem nicht radierbaren Raster oft nur begrenzt reparieren.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Mehr überlagerte Platzierungsziele",
+      "why_it_may_bother_some_players": "Die Kombination aus Sonderregel, mehreren Wertungen und Restflächen kann bei gründlichen Spielern die eigentlich schnellen Zeichenphasen verlängern.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der Reihenfolge der Erkundungen",
+      "why_it_may_bother_some_players": "Ein vorbereiteter Bereich kann unvollendet bleiben, wenn passende Formen oder Landschaftstypen zu spät oder gar nicht erscheinen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Nur als Zusatz zum Grundsystem nutzbar",
+      "why_it_may_bother_some_players": "Die Erweiterung bietet neue Karten und Sonderregeln, aber kein eigenständiges Spielerlebnis; ihr Wert hängt stark davon ab, ob man das Grundspiel häufig genug spielen möchte.",
+      "severity": "major",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "das räumliche Flip-and-Write-Puzzle des Grundspiels mögen und neue Kartenlogiken suchen",
+      "gerne mehrere Wertungsziele auf engem Raum miteinander verzahnen",
+      "langfristige Flächenplanung mit taktischer Anpassung an Kartenziehungen verbinden",
+      "simultanes, ruhiges Spielen mit sehr wenig Wartezeit bevorzugen",
+      "Freude daran haben, bekannte Formen unter veränderten geografischen Bedingungen neu zu bewerten"
+    ],
+    "less_suitable_for_players_who": [
+      "von Erweiterungen vor allem neue direkte Spielerinteraktion erwarten",
+      "ein eigenständig spielbares Produkt suchen",
+      "dauerhafte Zeichenfehler und schwer reparierbare Raumprobleme frustrierend finden",
+      "Zufall bei der Verfügbarkeit benötigter Formen vermeiden möchten",
+      "mit dem weitgehend solitären Optimierungscharakter des Grundspiels bereits wenig anfangen können"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "multiplayer_solitaire",
+      "high_agency",
+      "methodical",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "spatial_flip_and_write",
+      "parallel_optimization_puzzle",
+      "map_based_efficiency_puzzle",
+      "variable_scenario_puzzle"
+    ],
+    "primary_experience_family": "Räumliches Flip-and-Write-Optimierungspuzzle",
+    "secondary_experience_families": [
+      "Modulare Kartenerweiterung",
+      "Simultanes Mehrziel-Puzzle",
+      "Taktische Flächenplanung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Ferne Expeditionen ist eine nicht eigenständig spielbare Kartenerweiterung für Der Kartograph und Die Kartographin. Drei neue Landkarten verändern die räumliche Logik des bekannten Flip-and-Write-Systems: Auf Nebblis werden Inselbereiche verbunden, Affril richtet die Planung auf einen zentralen Baum aus, und die Unterstadt bietet ein unterirdisch geprägtes Raster. Man zeichnet weiterhin gemeinsam aufgedeckte Landschaftsformen ein und versucht, kartenspezifische Anforderungen mit wechselnden Wertungen und möglichem Monsterschaden zu verbinden. Das Erlebnis ist ruhig, analytisch, stark parallel und nur gering interaktiv. Langfristige Raumplanung trifft auf taktische Anpassung an die Kartenreihenfolge; Zufall erzeugt Varianz, während die vielen Platzierungsoptionen ein hohes Kontrollgefühl erhalten. Geeignet ist die Erweiterung vor allem für Fans des Grundsystems, die neue, anspruchsvollere Geometrien statt zusätzlicher sozialer oder konfrontativer Mechanismen suchen.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag Flip-and-Write-Spiele",
+      "mag taktische Anpassung",
+      "mag langfristige Flächenplanung",
+      "mag paralleles Spielen",
+      "mag geringe Downtime",
+      "mag modulare Kartenvarianten"
+    ],
+    "preference_mismatch_signals": [
+      "sucht ein eigenständiges Spiel",
+      "mag keine weitgehend solitäre Optimierung",
+      "möchte starke direkte Interaktion",
+      "mag keine dauerhaften Platzierungsfehler",
+      "möchte keinen Zufall bei verfügbaren Formen"
+    ],
+    "comparison_keywords": [
+      "flip_and_write",
+      "spatial_puzzle",
+      "map_expansion",
+      "parallel_play",
+      "low_interaction",
+      "optimization",
+      "variable_maps",
+      "tactical_adaptation",
+      "low_downtime",
+      "shared_card_input",
+      "route_connection",
+      "high_agency"
+    ],
+    "embedding_text": "Ferne Expeditionen erweitert das Kartographen-System um drei neue Landkarten, die das bekannte Einzeichnen gemeinsam aufgedeckter Landschaftsformen räumlich neu ausrichten. Nebblis teilt den Raum in Inseln und betont Verbindungen zwischen getrennten Bereichen; Affril organisiert die Planung um einen zentralen Baum; die Unterstadt nutzt eine eigene unterirdische Kartenstruktur. Jede Platzierung muss deshalb nicht nur aktuelle und spätere Wertungen bedienen, sondern auch die Sonderlogik der gewählten Karte berücksichtigen. Das erzeugt ein ruhiges, konzentriertes Optimierungspuzzle mit langfristiger Flächenplanung und häufiger taktischer Anpassung an die Reihenfolge der Erkundungskarten. Die Interaktion bleibt gering: Alle verarbeiten denselben Karteninput parallel, während direkte Eingriffe hauptsächlich über die bereits aus dem Grundspiel bekannten Monsterformen erfolgen. Kommunikation ist optional, Downtime sehr niedrig und das Kontrollgefühl trotz Kartenziehens hoch, weil Position und Ausrichtung meist mehrere sinnvolle Lösungen erlauben. Spannung entsteht durch knapper werdenden Raum, gefährdete Verbindungen und die Hoffnung auf passende Restformen. Gelungene Mehrfachwertungen erzeugen Befriedigung; dauerhaft blockierte Schlüsselstellen können Frust und Reue auslösen. Die Schauplätze prägen die Mechanik nachvollziehbar, bleiben jedoch stärker geometrisches Thema als erzählerische Expedition. Die Erweiterung passt zu Spielern, die das Grundsystem mögen, neue Kartenpuzzles, variable Szenarien und simultanes Spielen suchen. Weniger passend ist sie für Gruppen, die starke Interaktion, Verhandlungen oder ein eigenständiges Spiel erwarten."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die genaue Ausgestaltung einzelner Sonderregeln der drei Karten ist in öffentlich verfügbaren Kurzbeschreibungen unterschiedlich detailliert dokumentiert.",
+      "Die Bewertung von Interaktion, Zufall und Monsterkonflikt setzt die Verwendung mit dem jeweiligen Grundspiel voraus und kann je nach gewähltem Kartographen-Grundsystem leicht variieren."
+    ]
+  }
+}

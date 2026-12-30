@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Der Kartograph & Die Kartographin: Unbekannte Lande",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Diese Kartensammlung erweitert Der Kartograph beziehungsweise Die Kartographin um mehrere Landkarten mit jeweils eigenen räumlichen Sonderregeln. Man zeichnet weiterhin aufgedeckte Landschaftsformen in ein Raster und versucht, wechselnde Wertungsziele effizient zu erfüllen, muss seine Planung nun aber an besondere Geländeformen und kartenspezifische Zwänge anpassen. Das Erlebnis bleibt ruhig und puzzleartig, wird jedoch variabler und verlangt häufiger nach ungewohnten räumlichen Lösungen.",
+    "core_hook": "Jede enthaltene Karte verändert durch eine eigene topografische Regel, welche Flächen wertvoll, erreichbar oder riskant sind, ohne das vertraute Flip-and-Write-Grundsystem zu ersetzen.",
+    "player_mindset": "Wie nutze ich die Besonderheit dieser Karte, ohne meine Flexibilität für kommende Formen und spätere Wertungen zu verlieren?",
+    "one_paragraph_summary": "Unbekannte Lande ist kein eigenständiges Spiel, sondern eine Sammlung zusätzlicher Karten für Der Kartograph und Die Kartographin. Der Kern bleibt das simultane Einzeichnen gemeinsamer Erkundungskarten: Landschaftstyp, Form und Position müssen so gewählt werden, dass aktuelle und spätere Wertungen zusammenpassen. Die neuen Karten legen darüber jeweils ein eigenes räumliches Problem, wodurch bekannte Entscheidungen anders gewichtet werden. Die direkte Interaktion bleibt gering; relevant sind vor allem gemeinsam aufgedeckte Informationen und, je nach verwendetem Grundspiel, die bekannten Monster beziehungsweise Hinterhalte. Der Reiz liegt in der erneuten Erkundung eines vertrauten Systems, nicht in einer grundlegenden mechanischen Neuerfindung."
+  },
+  "core_experience": {
+    "what_you_do": "Man deckt gemeinsam Erkundungskarten auf und trägt die vorgegebenen Landschaftsformen simultan auf einer gewählten Karte ein. Dabei verbindet man Flächen, umschliesst Hindernisse, hält passende Räume für spätere Formen frei und richtet die entstehende Landschaft auf saisonale Wertungsziele sowie die Sonderregel der jeweiligen Karte aus. Für die Nutzung werden ein kompatibles Grundspiel und dessen Karten benötigt.",
+    "central_appeal": [
+      {
+        "type": "spatial_reasoning",
+        "label": "Kartenspezifische Raumplanung",
+        "explanation": "Die besonderen Geländeelemente jeder Karte verändern, wo Formen sinnvoll platziert werden und welche Bereiche früh erschlossen oder bewusst freigehalten werden sollten."
+      },
+      {
+        "type": "optimization",
+        "label": "Mehrere Wertungen gleichzeitig bedienen",
+        "explanation": "Eine gute Eintragung löst nicht nur das aktuelle Problem, sondern schafft Anschlüsse und Flächen für spätere Wertungsbedingungen."
+      },
+      {
+        "type": "tactical_adaptation",
+        "label": "Improvisation mit aufgedeckten Formen",
+        "explanation": "Da die nächste Erkundungskarte unbekannt ist, muss man langfristige Absichten fortlaufend an tatsächlich verfügbare Landschaften und Formen anpassen."
+      },
+      {
+        "type": "puzzle_solving",
+        "label": "Vertrautes System unter neuen Bedingungen",
+        "explanation": "Die Sammlung gewinnt ihren Reiz daraus, dass jede Karte das bekannte Zeichenpuzzle mit einem anderen räumlichen Schwerpunkt versieht."
+      }
+    ],
+    "distinctive_traits": [
+      "Mehrere Kartenvarianten bündeln unterschiedliche räumliche Sonderregeln in einer Erweiterungssammlung.",
+      "Die neuen Herausforderungen entstehen überwiegend auf dem eigenen Blatt und verändern die Geometrie des Puzzles stärker als die soziale Dynamik.",
+      "Alle arbeiten mit derselben Kartenfolge, erzeugen daraus aber deutlich unterschiedliche Landschaften und Lösungswege.",
+      "Die Sammlung ist modular: Eine Kartenvariante kann einzeln in das vertraute Grundsystem eingesetzt werden.",
+      "Der Mehrwert liegt vor allem in neuen Planungsbedingungen und nicht in zusätzlichen Verhandlungs-, Konflikt- oder Kommunikationsmechanismen."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 2,
+    "tension": 5,
+    "confrontation": 2,
+    "planning": 7,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 2,
+    "downtime": 1,
+    "parallel_play": 10,
+    "humor": 1,
+    "emotional_intensity": 4,
+    "thematic_integration": 5,
+    "narrative_emergence": 2,
+    "player_agency": 8,
+    "replay_variability": 8,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 5,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Kartenfolge ist gemeinsam, doch fast alle Entscheidungen werden unabhängig auf dem eigenen Blatt getroffen. Interaktion entsteht nur indirekt durch den Vergleich der Ergebnisse und gegebenenfalls durch Monster- oder Hinterhaltseffekte des verwendeten Grundspiels.",
+    "tension": "Spannung entsteht aus knapper werdendem Raum, noch offenen Wertungen und der Frage, ob passende Formen rechtzeitig erscheinen. Kartenspezifische Hindernisse können diesen räumlichen Druck verstärken.",
+    "confrontation": "Direkte Gegnerschaft ist kein Schwerpunkt der Sammlung. Falls das verwendete Grundspiel das Einzeichnen gegnerischer Monster vorsieht, gibt es kurze störende Eingriffe, doch die neuen Karten selbst machen das Erlebnis nicht wesentlich konfrontativer.",
+    "planning_vs_reacting": "Man plant über mehrere Jahreszeiten hinweg, muss aber jede neue Form taktisch einpassen. Die Sonderregeln der Karten fördern langfristige Leitlinien, während die zufällige Kartenfolge starre Pläne unzuverlässig macht.",
+    "uncertainty_and_luck": "Die Reihenfolge der Erkundungs- und Wertungskarten bestimmt, welche Formen und Ziele wann relevant werden. Alle erhalten grundsätzlich dieselben Vorgaben, sodass Zufall eher Anpassungsdruck erzeugt als individuelle Glücksvorteile.",
+    "communication": "Verbaler Austausch ist für das System nicht erforderlich. Gespräche bestehen typischerweise aus Kommentaren zu schwierigen Formen, eigenen Fehlplanungen oder dem Vergleich der Karten.",
+    "downtime_and_parallel_play": "Nach dem Aufdecken zeichnen alle gleichzeitig. Wartezeit entsteht fast nur, wenn einzelne Personen ihre Platzierung deutlich länger prüfen als die übrigen.",
+    "humor": "Das System zielt nicht auf Komik. Gelegentliche Lacher entstehen eher aus unförmigen Landschaften, misslungenen Plänen oder unangenehm platzierten Monstern.",
+    "emotional_intensity": "Das Grundgefühl ist konzentriert und ruhig, mit punktueller Anspannung bei engem Raum oder besonders passenden beziehungsweise unpassenden Aufdeckungen. Ärger bleibt meist auf das eigene Puzzle begrenzt.",
+    "theme": "Die Karten vermitteln unterschiedliche Landschaften und topografische Herausforderungen, und das Einzeichnen unterstützt das Gefühl des Kartierens. Dennoch bleiben Wertungsoptimierung und Rastergeometrie deutlich sichtbar.",
+    "player_agency": "Innerhalb derselben zufälligen Vorgaben bestehen viele relevante Entscheidungen über Form, Ausrichtung, Landschaftstyp und Position. Die Sonderregeln erweitern die Konsequenzen dieser Entscheidungen, ohne die Kontrolle grundsätzlich zu entziehen.",
+    "mistakes_and_recovery": "Ungünstige frühe Eintragungen können Flächen dauerhaft zerschneiden oder spätere Wertungen erschweren, weil Gezeichnetes nicht korrigiert wird. Taktische Umwege bleiben möglich, doch ein verbautes Gebiet lässt sich selten vollständig reparieren."
+  },
+  "interaction": {
+    "overall_level": "low",
+    "forms": [
+      "indirect_competition",
+      "take_that"
+    ],
+    "description": "Die Sammlung bewahrt den weitgehend solitären Puzzlecharakter des Grundsystems. Alle reagieren auf dieselben aufgedeckten Karten, greifen aber kaum in die Planungen anderer ein. Take-that kann über Monster oder Hinterhalte auftreten, hängt jedoch vom kombinierten Grundspiel und dessen Karten ab und ist nicht der eigentliche Schwerpunkt dieser Kartensammlung.",
+    "multiplayer_solitaire_tendency": "very_high",
+    "opponent_observation_importance": "very_low"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "spatial_reasoning",
+      "long_term_planning",
+      "tactical_adaptation",
+      "optimization",
+      "risk_management",
+      "prioritization"
+    ],
+    "description": "Die zentralen Entscheidungen betreffen die Position und Ausrichtung von Formen, die Wahl eines Landschaftstyps, das Freihalten geeigneter Restflächen und die Nutzung der jeweiligen Kartensonderregel. Gute Züge verbinden unmittelbare Punkte mit einer brauchbaren Geometrie für spätere Jahreszeiten.",
+    "interesting_dilemmas": "Soll man eine Form für die aktuelle Wertung optimal platzieren oder einen weniger punkteträchtigen Ort wählen, der spätere Ziele und die Kartenbesonderheit besser unterstützt? Ebenso muss man abwägen, ob man schwierige Rand- und Hindernisbereiche früh schliesst oder flexible Freiflächen für unbekannte Formen bewahrt.",
+    "mistake_impact": "high",
+    "mistake_description": "Ein einzelner schlechter Eintrag entscheidet selten sofort die gesamte Partie, kann aber dauerhaft unbrauchbare Lücken erzeugen oder mehrere spätere Wertungen schwächen. Weil Eintragungen nicht rückgängig gemacht werden, summieren sich geometrische Fehler.",
+    "long_term_vs_tactical": "balanced",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "card_draw",
+      "variable_setup",
+      "random_events"
+    ],
+    "description": "Unbekannt sind vor allem Reihenfolge und Zeitpunkt der Erkundungskarten sowie die Kombination beziehungsweise Anordnung der Wertungsziele. Die gewählte Karte ist bekannt und erlaubt strategische Vorbereitung, doch die konkrete Formfolge erzwingt laufende Anpassung.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "replay_variability",
+      "forced_adaptation",
+      "calculated_risk"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Kartierung unbekannter Landschaften mit jeweils besonderen geografischen Bedingungen",
+    "integration_level": "supported",
+    "description": "Das Zeichnen von Wäldern, Dörfern, Feldern und Gewässern auf unterschiedlich strukturierten Karten vermittelt nachvollziehbar das Erschliessen fremder Regionen. Die Sonderregeln geben den Karten eine eigene geografische Identität, bleiben spielerisch jedoch vor allem räumliche Optimierungsaufgaben.",
+    "role_feeling": "moderate",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "calm",
+      "analytical",
+      "focused",
+      "puzzle_like",
+      "contemplative",
+      "methodical"
+    ],
+    "what_happens_between_turns": "Klassische fremde Züge gibt es kaum: Nach jeder Aufdeckung prüfen und zeichnen alle gleichzeitig. Wer früher fertig ist, wartet kurz oder betrachtet die eigene Karte, ohne die Entscheidungen anderer sinnvoll beeinflussen zu können.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "low"
+  },
+  "emotions": {
+    "primary": [
+      "satisfaction",
+      "cleverness",
+      "anticipation",
+      "accomplishment"
+    ],
+    "secondary": [
+      "tension",
+      "frustration",
+      "regret",
+      "relief"
+    ],
+    "description": "Befriedigung entsteht, wenn eine Form mehrere Ziele zugleich erfüllt oder eine schwierige Kartenbesonderheit elegant genutzt wird. Spannung und gelegentlicher Frust kommen von unpassenden Aufdeckungen, verbauten Restflächen und der Erkenntnis, dass eine frühere Eintragung spätere Möglichkeiten eingeschränkt hat."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "unexpected_outcomes",
+      "player_interaction"
+    ],
+    "description": "Humor ist beiläufig und entsteht hauptsächlich durch Kommentare zu misslungenen Karten, seltsamen Formen oder störenden Monstern. Die Kartensammlung selbst baut keine regelmässigen Pointen auf.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "low",
+    "forms": [
+      "take_that"
+    ],
+    "description": "Die neuen Karten konzentrieren sich auf individuelle Raumplanung. Konflikt kann aus den Monster- oder Hinterhaltsregeln des verwendeten Grundspiels stammen, bei denen andere eine unangenehme Form platzieren, bleibt aber kurz und lokal statt strategisch dauerhaft.",
+    "kingmaking_potential": "low",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Der Ablauf wechselt in einem gleichmässigen Rhythmus zwischen Aufdecken, kurzer Prüfung und simultanem Zeichnen. Die Sonderregeln erhöhen die Denkarbeit, ohne die vertraute Struktur grundsätzlich zu unterbrechen.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Da alle gleichzeitig entscheiden, ist die Wartezeit normalerweise sehr gering. Nur stark unterschiedliche Grübelgeschwindigkeiten können dazu führen, dass schnellere Personen regelmässig auf die letzte Eintragung warten.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die kartenspezifischen Regeln sind jeweils nur eine zusätzliche Ebene; die eigentliche Tiefe entsteht daraus, ihre räumlichen Folgen über mehrere Wertungen hinweg zu beherrschen. Voraussetzung ist allerdings die Kenntnis eines kompatiblen Grundspiels.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn ist die Karte offen und flexibel. Man legt räumliche Leitlinien fest, erschliesst besondere Kartenelemente und versucht, sich noch nicht zu früh auf enge Restformen festzulegen.",
+    "midgame": "Wertungsziele überlagern sich zunehmend, freie Flächen werden unhandlicher und frühere Entscheidungen zeigen ihre Folgekosten. Die Sonderregel der Karte wird nun oft zum entscheidenden Optimierungsfaktor.",
+    "endgame": "Die letzten Eintragungen sind stärker von Schadensbegrenzung und dem Füllen schwieriger Lücken geprägt. Abschliessende Wertungen können noch Verschiebungen erzeugen, das Ergebnis beruht aber meist sichtbar auf der über die gesamte Partie aufgebauten Karte.",
+    "tension_curve": "gradual",
+    "comeback_potential": "low",
+    "ending_feeling": "procedural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "high",
+    "systemic_variability": "high",
+    "strategic_variety": "high",
+    "group_variability": "low",
+    "description": "Die Sammlung erhöht die Wiederspielbarkeit vor allem durch mehrere Karten mit unterschiedlichen Sonderregeln. Wechselnde Wertungsziele und Kartenreihenfolgen kombinieren sich mit diesen Topografien zu neuen räumlichen Problemen. Die Mitspieler verändern das Erlebnis dagegen nur wenig, weil die meisten Entscheidungen unabhängig getroffen werden."
+  },
+  "friction_points": [
+    {
+      "type": "multiplayer_solitaire",
+      "aspect": "Sehr geringe gegenseitige Einflussnahme",
+      "why_it_may_bother_some_players": "Wer die Pläne anderer beobachten, blockieren oder politisch beeinflussen möchte, findet auch auf den neuen Karten überwiegend ein paralleles Einzelpuzzle.",
+      "severity": "major",
+      "depends_on_preference": true
+    },
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele räumliche Folgewirkungen pro Eintragung",
+      "why_it_may_bother_some_players": "Die Kombination aus mehreren Wertungen, unbekannten Folgeformen und Kartensonderregel kann zum langen Prüfen ähnlicher Platzierungen verleiten.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Dauerhaft verbaute Flächen",
+      "why_it_may_bother_some_players": "Eine ungeschickte Form kann unbrauchbare Lücken hinterlassen, die sich später nicht korrigieren lassen und mehrere Wertungen beeinträchtigen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "randomness",
+      "aspect": "Abhängigkeit von der Reihenfolge der Erkundungskarten",
+      "why_it_may_bother_some_players": "Ein langfristiger Plan kann an spät oder gar nicht erscheinenden Landschaften und Formen scheitern, obwohl alle dieselbe Kartenfolge erhalten.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "other",
+      "aspect": "Erweiterung statt eigenständigem Spiel",
+      "why_it_may_bother_some_players": "Die Kartenblätter sind nur zusammen mit einem kompatiblen Grundspiel und dessen Karten sinnvoll nutzbar; die Sammlung liefert bewusst vor allem neue räumliche Szenarien.",
+      "severity": "major",
+      "depends_on_preference": false
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "räumliche Flip-and-Write-Puzzles mit simultanen Entscheidungen mögen",
+      "das vertraute Kartographen-System durch neue geografische Zwänge variieren möchten",
+      "gerne aktuelle Punkte gegen langfristig brauchbare Flächen abwägen",
+      "taktische Anpassung an zufällig aufgedeckte Formen schätzen",
+      "ruhige Partien mit sehr wenig Wartezeit bevorzugen",
+      "Freude daran haben, dieselben Vorgaben auf unterschiedliche Weise zu lösen"
+    ],
+    "less_suitable_for_players_who": [
+      "starke direkte Interaktion oder fortlaufende Konfrontation erwarten",
+      "eine eigenständig spielbare Erweiterung suchen",
+      "ungern auf einem persönlichen Blatt optimieren",
+      "dauerhafte Folgen früher räumlicher Fehler frustrierend finden",
+      "möglichst vollständige Planbarkeit ohne zufällige Kartenreihenfolge wünschen",
+      "neue Mechanismen statt neuer Kartenvarianten erwarten"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "puzzle_like",
+      "spatial",
+      "optimization_heavy",
+      "strategic",
+      "tactical",
+      "reactive",
+      "simultaneous",
+      "low_downtime",
+      "multiplayer_solitaire",
+      "methodical",
+      "high_agency",
+      "highly_variable"
+    ],
+    "similar_experience_tags": [
+      "spatial_flip_and_write",
+      "simultaneous_optimization_puzzle",
+      "low_interaction_mapping_game",
+      "variable_map_puzzle",
+      "tactical_spatial_planning"
+    ],
+    "primary_experience_family": "Räumliches Flip-and-Write-Optimierungspuzzle",
+    "secondary_experience_families": [
+      "Simultanes Multiplayer-Solitaire",
+      "Modulare Kartenherausforderung",
+      "Taktische Landschaftsplanung"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Unbekannte Lande ist eine nicht eigenständig spielbare Kartensammlung für Der Kartograph und Die Kartographin. Alle zeichnen weiterhin simultan aufgedeckte Landschaftsformen in ein persönliches Raster und optimieren ihre Karte für wechselnde Wertungsziele. Jede enthaltene Landkarte ergänzt eine eigene topografische Sonderregel, wodurch bekannte Platzierungsentscheidungen neu gewichtet werden: Man muss besondere Bereiche erschliessen, Hindernisse berücksichtigen und zugleich flexible Restflächen bewahren. Das Erlebnis ist ruhig, analytisch, räumlich und fast vollständig parallel. Zufall entsteht durch die gemeinsame Kartenreihenfolge; er fordert Improvisation, trifft aber grundsätzlich alle mit denselben Vorgaben. Direkte Interaktion bleibt gering und stammt gegebenenfalls aus Monster- oder Hinterhaltseffekten des Grundspiels. Die Sammlung passt besonders zu Spielern, die das etablierte Kartographen-Puzzle mit variableren Karten und neuen räumlichen Zwängen weiter erkunden möchten.",
+    "preference_match_signals": [
+      "mag räumliche Optimierung",
+      "mag Flip-and-Write-Spiele",
+      "mag simultanes Spielen",
+      "mag taktische Anpassung",
+      "mag geringe Downtime",
+      "mag variable Kartenbedingungen",
+      "mag weitgehend unabhängige Einzelpuzzles"
+    ],
+    "preference_mismatch_signals": [
+      "möchte starke direkte Interaktion",
+      "mag kein Multiplayer-Solitaire",
+      "möchte keine zufällige Kartenreihenfolge",
+      "mag keine dauerhaft verbauten Flächen",
+      "sucht ein eigenständiges Spiel",
+      "erwartet grundlegend neue Mechanismen"
+    ],
+    "comparison_keywords": [
+      "flip_and_write",
+      "spatial_puzzle",
+      "map_drawing",
+      "simultaneous",
+      "low_interaction",
+      "optimization",
+      "tactical_adaptation",
+      "variable_maps",
+      "shared_card_draw",
+      "low_downtime",
+      "multiplayer_solitaire",
+      "expansion_collection"
+    ],
+    "embedding_text": "Der Kartograph & Die Kartographin: Unbekannte Lande ist eine Sammlung zusätzlicher Landkarten für das nicht enthaltene Grundsystem. Die Spieler zeichnen simultan gemeinsam aufgedeckte Landschaftsformen in persönliche Raster und versuchen, wechselnde Wertungsziele effizient miteinander zu verbinden. Jede Karte besitzt eine eigene topografische Besonderheit, die Positionierung, Flächenbildung und Prioritäten verändert. Der Kernreiz liegt im räumlichen Optimieren unter Unsicherheit: Eine Eintragung soll sofort Punkte vorbereiten, die Sonderregel der Karte nutzen und zugleich passende Restflächen für unbekannte spätere Formen offenhalten. Langfristige Planung und taktische Improvisation sind ähnlich wichtig. Die zufällige Reihenfolge der Erkundungs- und Wertungskarten erzeugt Anpassungsdruck, betrifft aber grundsätzlich alle mit denselben Informationen. Das Kontrollgefühl bleibt hoch, weil Formausrichtung, Landschaftstyp und Position meist mehrere sinnvolle Optionen bieten. Interaktion und Kommunikation sind gering; alle lösen weitgehend parallel ihr eigenes Puzzle, abgesehen von möglichen Monster- oder Hinterhaltseffekten des kombinierten Grundspiels. Dadurch ist die Wartezeit niedrig, während Grübler einzelne Aufdeckungen verzögern können. Das Thema des Kartierens wird durch das Zeichnen und die unterschiedlichen Landschaftsbedingungen unterstützt, bleibt aber als abstrakte Rasteroptimierung erkennbar. Typische Emotionen sind Befriedigung über elegante Mehrfachwertungen, Anspannung bei knappem Raum und Bedauern über dauerhaft verbaute Lücken. Geeignet ist die Sammlung für Fans räumlicher Flip-and-Write-Puzzles, die mehr Kartenvarianz suchen; weniger passend für Gruppen, die starke Interaktion oder ein eigenständiges Spiel erwarten."
+  },
+  "confidence": {
+    "overall": "medium",
+    "sources_consistency": "medium",
+    "uncertain_aspects": [
+      "Die Sammlung bündelt mehrere zuvor separat veröffentlichte Karten; einzelne Sonderregeln unterscheiden sich deutlich, weshalb das Profil ihre gemeinsame Wirkung statt jeder Karte im Detail beschreibt.",
+      "Ausmass und Form direkter Interaktion hängen davon ab, ob die Sammlung mit Der Kartograph oder Die Kartographin sowie mit welchen zusätzlichen Kartenmodulen kombiniert wird.",
+      "Lokalisierte Benennungen einzelner Karten und Sonderregeln können je nach deutscher Ausgabe abweichen."
+    ]
+  }
+}

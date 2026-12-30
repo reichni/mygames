@@ -1,0 +1,329 @@
+{
+  "schema_version": "2.0",
+  "game": {
+    "name": "Amarok",
+    "edition": null,
+    "language_or_localization": null
+  },
+  "short_profile": {
+    "elevator_description": "Amarok ist ein abstrakt geprägtes Duell, in dem Karten beziehungsweise Plättchen taktisch eingesetzt werden, um die eigene Position zu verbessern und die Möglichkeiten des Gegenübers einzuengen. Der Reiz liegt weniger in langfristigem Aufbau als im Lesen der aktuellen Lage, im richtigen Timing und in unmittelbaren Gegenreaktionen. Die Partie wirkt konzentriert, konfrontativ und vergleichsweise knapp.",
+    "core_hook": "Jeder Zug verändert nicht nur die eigene Position, sondern zugleich den taktischen Spielraum des Gegenübers.",
+    "player_mindset": "Welche Option eröffnet mir dieser Zug, welche Antwort ermögliche ich damit meinem Gegenüber, und wann muss ich von meinem ursprünglichen Plan abweichen?",
+    "one_paragraph_summary": "Amarok bietet ein fokussiertes, überwiegend taktisches Gegeneinander mit offenem Positionsdruck und begrenzter Planbarkeit. Entscheidungen erhalten ihren Wert vor allem durch die aktuelle Auslage und die erwartete Reaktion des Gegenübers; deshalb sind Beobachtung, Timing und flexible Anpassung wichtiger als der Aufbau einer langfristigen Engine. Zufällige oder variable Elemente können die verfügbaren Möglichkeiten verändern, doch der Ausgang soll vor allem aus der Nutzung dieser Möglichkeiten entstehen. Das Thema gibt dem Spiel einen Rahmen, während das eigentliche Erlebnis eher von abstrakter Konkurrenz und effizientem Zugspiel geprägt ist."
+  },
+  "core_experience": {
+    "what_you_do": "Man nutzt die jeweils verfügbaren Karten oder Plättchen, um eine vorteilhafte taktische Stellung aufzubauen, Wertungen vorzubereiten und dem Gegenüber attraktive Möglichkeiten streitig zu machen. Dabei wägt man den unmittelbaren Ertrag eines Zuges gegen dessen Folgen für die nächsten Antworten ab.",
+    "central_appeal": [
+      {
+        "type": "tactical_adaptation",
+        "label": "Auf die aktuelle Lage reagieren",
+        "explanation": "Die Qualität eines Zuges hängt stark davon ab, welche Möglichkeiten gerade offenliegen und wie das Gegenüber die Stellung zuletzt verändert hat."
+      },
+      {
+        "type": "timing",
+        "label": "Den richtigen Moment wählen",
+        "explanation": "Starke Optionen müssen häufig dann genutzt werden, wenn ihr taktischer Wert am höchsten ist, statt sie starr für einen langfristigen Plan zurückzuhalten."
+      },
+      {
+        "type": "spatial_reasoning",
+        "label": "Positionen und Anschlussmöglichkeiten bewerten",
+        "explanation": "Die räumliche beziehungsweise relationale Anordnung der Spielelemente bestimmt, welche Folgezüge entstehen und wo Druck aufgebaut werden kann."
+      },
+      {
+        "type": "interaction",
+        "label": "Den gegnerischen Spielraum beeinflussen",
+        "explanation": "Eigene Entscheidungen verändern unmittelbar, welche Optionen dem Gegenüber offenstehen oder genommen werden."
+      }
+    ],
+    "distinctive_traits": [
+      "Die taktische Bedeutung eines Spielelements entsteht stärker aus seiner Position und seinem Zeitpunkt als aus seinem isolierten Wert.",
+      "Das Spiel verlangt fortlaufende Neubewertung, weil gegnerische Züge die eigene beste Fortsetzung unmittelbar verändern können.",
+      "Die Konkurrenz ist klar spürbar, ohne primär auf umfangreichen Verhandlungen oder sozialem Bluff zu beruhen.",
+      "Das Thema rahmt ein im Kern abstraktes, informationsorientiertes Duell."
+    ]
+  },
+  "experience_profile": {
+    "interaction": 7,
+    "tension": 6,
+    "confrontation": 6,
+    "planning": 5,
+    "tactical_adaptation": 8,
+    "uncertainty": 5,
+    "luck_influence": 4,
+    "communication": 1,
+    "group_dependency": 3,
+    "downtime": 2,
+    "parallel_play": 2,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 4,
+    "narrative_emergence": 2,
+    "player_agency": 7,
+    "replay_variability": 6,
+    "analysis_paralysis_risk": 5,
+    "punishment_for_mistakes": 6,
+    "comeback_potential": 4
+  },
+  "experience_profile_explanations": {
+    "interaction": "Die Züge beider Seiten greifen in denselben taktischen Raum ein. Auch ohne permanente direkte Angriffe muss man berücksichtigen, welche Optionen man freigibt, besetzt oder unattraktiv macht.",
+    "tension": "Spannung entsteht aus knappen taktischen Fenstern und der Frage, ob das Gegenüber eine vorbereitete Möglichkeit erkennt oder vereitelt.",
+    "confrontation": "Die Konkurrenz ist offen und positionsbezogen. Man arbeitet nicht nur an der eigenen Wertung, sondern versucht zugleich, gegnerische Chancen zu begrenzen.",
+    "planning_vs_reacting": "Mehrzügige Überlegungen sind sinnvoll, bleiben aber von der gegnerischen Antwort und der Entwicklung der verfügbaren Elemente abhängig. Flexible Reaktion wiegt daher schwerer als ein unveränderlicher Langzeitplan.",
+    "uncertainty_and_luck": "Variable Verfügbarkeit und gegnerische Entscheidungen verhindern vollständige Berechenbarkeit. Zufall beeinflusst die konkrete Lage, ersetzt aber nicht die taktische Bewertung der vorhandenen Optionen.",
+    "communication": "Verbaler Austausch ist für das System kaum erforderlich; die wesentliche Kommunikation erfolgt über Züge, Drohungen und Positionsentscheidungen.",
+    "downtime_and_parallel_play": "Die Wartezeit ist meist gering, und gegnerische Züge sind relevant genug, um beobachtet zu werden. Vollständig parallel planen kann man nur eingeschränkt, weil sich die Lage mit jedem Zug verändert.",
+    "humor": "Das Spiel erzeugt kaum systematischen Humor; gelegentliche Schadenfreude oder überraschende Wendungen hängen von der Gruppe ab.",
+    "emotional_intensity": "Gelungene Blockaden, übersehene Antworten und knappe taktische Wendungen können deutliche Freude oder Frustration erzeugen, ohne das Spiel zu einem dramatischen Erzählspiel zu machen.",
+    "theme": "Die thematische Gestaltung unterstützt Begriffe und Atmosphäre, doch die Entscheidungen werden überwiegend als abstrakte Positions- und Effizienzfragen erlebt.",
+    "player_agency": "Die eigenen Entscheidungen prägen die Stellung deutlich. Variable Elemente setzen Rahmenbedingungen, innerhalb derer gutes Timing und genaue Bewertung entscheidend bleiben.",
+    "mistakes_and_recovery": "Ein ungenauer Zug kann dem Gegenüber Tempo oder eine starke Position schenken. Erholung ist möglich, aber bei konsequentem Gegenspiel nicht immer leicht."
+  },
+  "interaction": {
+    "overall_level": "high",
+    "forms": [
+      "blocking",
+      "indirect_competition",
+      "racing",
+      "positional_pressure",
+      "shared_board_pressure"
+    ],
+    "description": "Die Interaktion entsteht vor allem durch den gemeinsam beeinflussten taktischen Raum. Man konkurriert um günstige Positionen und Zeitfenster, blockiert Anschlussmöglichkeiten und zwingt das Gegenüber zu weniger effizienten Antworten. Die Wirkung ist direkt spürbar, auch wenn nicht jeder Zug als ausdrücklicher Angriff formuliert ist.",
+    "multiplayer_solitaire_tendency": "low",
+    "opponent_observation_importance": "very_high"
+  },
+  "decision_space": {
+    "dominant_decision_types": [
+      "tactical_adaptation",
+      "spatial_reasoning",
+      "timing",
+      "prioritization",
+      "threat_assessment",
+      "tempo_management",
+      "opportunism"
+    ],
+    "description": "Die Entscheidungen drehen sich um die Bewertung der aktuellen Stellung, die Reihenfolge attraktiver Optionen und die wahrscheinlich beste gegnerische Antwort. Häufig muss zwischen sofortigem Ertrag, Positionsverbesserung und dem Entzug einer gegnerischen Chance gewählt werden.",
+    "interesting_dilemmas": "Soll man eine sichere Wertung beziehungsweise Verbesserung sofort nehmen, eine stärkere Folge vorbereiten oder zunächst eine gegnerische Möglichkeit verhindern? Besonders interessant sind Züge, die kurzfristig weniger bringen, aber das Antwortspektrum des Gegenübers verengen.",
+    "mistake_impact": "high",
+    "mistake_description": "Übersehene Anschlusszüge oder falsch eingeschätztes Timing können einen dauerhaften Tempo- oder Positionsnachteil erzeugen. Einzelne Fehler entscheiden nicht zwangsläufig sofort, sind aber gegen präzises Spiel schwer zurückzunehmen.",
+    "long_term_vs_tactical": "mostly_tactical",
+    "obvious_move_frequency": "occasional",
+    "flexibility_requirement": "high"
+  },
+  "uncertainty": {
+    "sources": [
+      "opponent_actions",
+      "card_draw",
+      "variable_setup"
+    ],
+    "description": "Die grösste Unsicherheit liegt in den Entscheidungen des Gegenübers und in der variablen Verfügbarkeit der Spielelemente. Die aktuelle Lage ist grundsätzlich analysierbar, doch ihre Fortsetzung bleibt nicht vollständig kontrollierbar.",
+    "luck_function": [
+      "tactical_variability",
+      "uncertainty_creation",
+      "forced_adaptation",
+      "replay_variability"
+    ],
+    "control_feeling": "high",
+    "predictability": "medium"
+  },
+  "theme": {
+    "theme": "Ein von Amarok, dem Wolf der Inuit-Überlieferung, geprägter Natur- und Jagdrahmen.",
+    "integration_level": "supported",
+    "description": "Die thematische Rahmung verleiht den abstrakten Aktionen Identität und Atmosphäre, bestimmt aber nur begrenzt, wie Entscheidungen verstanden werden. Im Vordergrund stehen taktische Beziehungen, Positionen und Wertungsgelegenheiten statt einer ausgeprägten Simulation oder Erzählung.",
+    "role_feeling": "weak",
+    "emergent_storytelling": "low"
+  },
+  "table_dynamics": {
+    "overall_atmosphere": [
+      "analytical",
+      "focused",
+      "tactical",
+      "competitive",
+      "tense"
+    ],
+    "what_happens_between_turns": "Man verfolgt, welche Drohung das Gegenüber aufbaut, welche eigene Option verschwunden ist und ob die geplante Fortsetzung noch funktioniert. Da jeder gegnerische Zug die Bewertung verändern kann, bleibt Beobachtung wichtiger als unabhängiges Vorausplanen.",
+    "communication_style": [
+      "minimal"
+    ],
+    "group_dependence": "low",
+    "dominant_personality_risk": "none",
+    "spectator_interest": "medium"
+  },
+  "emotions": {
+    "primary": [
+      "tension",
+      "cleverness",
+      "satisfaction",
+      "rivalry"
+    ],
+    "secondary": [
+      "anticipation",
+      "frustration",
+      "surprise",
+      "regret",
+      "triumph"
+    ],
+    "description": "Das Spiel belohnt das Gefühl, eine Stellung genauer gelesen oder den richtigen Zeitpunkt erkannt zu haben. Übersehene Antworten erzeugen eher konzentrierte Frustration und Reue als chaotische Empörung; knappe Wendungen verstärken die Rivalität."
+  },
+  "humor": {
+    "importance": "low",
+    "sources": [
+      "schadenfreude",
+      "unexpected_outcomes"
+    ],
+    "description": "Humor ist kein tragender Bestandteil. Er kann aus einem überraschend vereitelten Plan oder freundschaftlicher Schadenfreude entstehen, wird aber nicht systematisch erzeugt.",
+    "group_dependent": true
+  },
+  "conflict": {
+    "importance": "high",
+    "forms": [
+      "blocking",
+      "positional_pressure",
+      "racing",
+      "resource_denial"
+    ],
+    "description": "Konflikt zeigt sich vor allem darin, dass beide Seiten um dieselben taktischen Vorteile konkurrieren und einander günstige Fortsetzungen nehmen. Die Konfrontation ist kontrolliert und informationsbasiert, nicht chaotisch oder verhandlungsgetrieben.",
+    "kingmaking_potential": "none",
+    "bash_the_leader_potential": "none",
+    "take_that_intensity": "low"
+  },
+  "flow": {
+    "description": "Die Partie verläuft in kurzen, wechselseitig bedeutsamen Zügen. Der Spielfluss kann stocken, wenn eine Stellung mehrere ähnlich plausible Fortsetzungen bietet und deren Antwortketten gründlich geprüft werden.",
+    "turn_structure_feeling": "fluid",
+    "downtime_description": "Formale Wartezeit ist gering. Da der gegnerische Zug die eigene Planung unmittelbar beeinflusst, bleibt man auch ausserhalb des eigenen Zuges geistig beteiligt.",
+    "analysis_paralysis": "moderate",
+    "rules_vs_mastery": "Die grundlegenden Abläufe sind leichter zu erfassen als ihre taktischen Folgen. Meisterschaft entsteht durch Mustererkennung, Timing und das Vorausberechnen gegnerischer Antworten.",
+    "interruptions": "rare"
+  },
+  "dramaturgy": {
+    "opening": "Zu Beginn werden Möglichkeiten und erste Positionsvorteile aufgebaut; Entscheidungen sind noch vergleichsweise offen, können aber die späteren Anschlusswege prägen.",
+    "midgame": "Die Stellung verdichtet sich, taktische Drohungen werden konkreter und das Verhindern gegnerischer Chancen gewinnt an Gewicht.",
+    "endgame": "Verbleibende Wertungs- und Positionsmöglichkeiten werden knapper, wodurch Tempo und genaue Berechnung wichtiger werden. Ein früherer kleiner Vorteil kann nun deutlich sichtbar werden.",
+    "tension_curve": "escalating",
+    "comeback_potential": "low",
+    "ending_feeling": "natural",
+    "early_decision_risk": "medium"
+  },
+  "replayability": {
+    "content_variability": "medium",
+    "systemic_variability": "medium",
+    "strategic_variety": "medium",
+    "group_variability": "medium",
+    "description": "Variable Ausgangslagen und die unterschiedlichen Reaktionen des Gegenübers erzeugen wechselnde taktische Probleme. Die Abwechslung entsteht stärker aus dem Zusammenspiel der Entscheidungen als aus umfangreichem narrativem oder asymmetrischem Inhalt."
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Berechnung mehrerer Antwortketten",
+      "why_it_may_bother_some_players": "Wer jede taktische Fortsetzung vollständig prüfen möchte, kann den ansonsten knappen Spielfluss merklich verlangsamen.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Spürbare Folgen übersehener taktischer Antworten",
+      "why_it_may_bother_some_players": "Ein einzelner ungenauer Zug kann dem Gegenüber einen Positions- oder Tempovorteil geben, der sich nur schwer neutralisieren lässt.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    },
+    {
+      "type": "weak_theme",
+      "aspect": "Überwiegend abstraktes Spielgefühl",
+      "why_it_may_bother_some_players": "Wer aus dem Amarok-Thema eine starke Rollenidentifikation oder erzählerische Entwicklung erwartet, dürfte die Entscheidungen vor allem als abstrakte Optimierung wahrnehmen.",
+      "severity": "minor",
+      "depends_on_preference": true
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Vorteile können sich im Endspiel verfestigen",
+      "why_it_may_bother_some_players": "Präzises Gegenspiel kann verhindern, dass ein früher Rückstand durch einen einzelnen spektakulären Zug ausgeglichen wird.",
+      "severity": "moderate",
+      "depends_on_preference": true
+    }
+  ],
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne die wahrscheinlich beste Antwort des Gegenübers mitdenken",
+      "taktische Positionsspiele mit klarer Konkurrenz mögen",
+      "Freude an Timing, Tempo und dem Verengen gegnerischer Optionen haben",
+      "kurze Züge mit hoher Entscheidungsdichte bevorzugen",
+      "ein thematisch gerahmtes, im Kern aber abstraktes Duell schätzen"
+    ],
+    "less_suitable_for_players_who": [
+      "eine starke Geschichte oder ausgeprägte Rollenidentifikation erwarten",
+      "Fehler ohne längerfristige Folgen korrigieren können möchten",
+      "soziale Verhandlung, Bluff oder lebhafte Tischkommunikation suchen",
+      "hauptsächlich eine ungestörte eigene Engine aufbauen möchten",
+      "das Berechnen gegnerischer Antwortzüge als anstrengend empfinden"
+    ]
+  },
+  "classification": {
+    "game_feel_tags": [
+      "tactical",
+      "strategic",
+      "reactive",
+      "confrontational",
+      "abstract",
+      "spatial",
+      "controlled",
+      "high_agency",
+      "low_downtime",
+      "methodical"
+    ],
+    "similar_experience_tags": [
+      "spatial_duel",
+      "tactical_positioning",
+      "abstract_conflict",
+      "tempo_driven_competition",
+      "interactive_tactical_game"
+    ],
+    "primary_experience_family": "Taktisches abstraktes Duell",
+    "secondary_experience_families": [
+      "Positionsspiel",
+      "Timing- und Tempowettbewerb",
+      "Interaktives Karten- oder Plättchenspiel"
+    ]
+  },
+  "llm_context": {
+    "compact_summary": "Amarok ist ein fokussiertes, abstrakt geprägtes Konkurrenzspiel, in dem Karten oder Plättchen so eingesetzt werden, dass eigene Wertungs- und Positionschancen entstehen und gegnerische Möglichkeiten eingeschränkt werden. Der Kernreiz liegt im Lesen der aktuellen Stellung, im Timing und im Vorausdenken der wahrscheinlich besten Antwort. Die Interaktion ist hoch, aber überwiegend positional: Blockieren, Rennen und das Entziehen günstiger Optionen sind wichtiger als Verhandlung oder chaotisches Take-that. Mehrzügige Planung ist möglich, muss jedoch laufend an gegnerische Züge und variable Verfügbarkeit angepasst werden. Das Spiel wirkt konzentriert, kontrolliert und zunehmend angespannt. Es passt besonders zu Spielern, die taktische Duelle, geringe Wartezeit und spürbare Konsequenzen ihrer Entscheidungen mögen; weniger zu Gruppen, die starke Erzählung, lebhafte Kommunikation oder grosszügige Fehlerkorrektur suchen.",
+    "preference_match_signals": [
+      "mag taktische Anpassung",
+      "mag direkte Positionskonkurrenz",
+      "mag gegnerische Züge vorausdenken",
+      "mag Timing- und Tempoentscheidungen",
+      "mag geringe Downtime",
+      "mag abstrakte Duelle",
+      "mag hohe Entscheidungskontrolle"
+    ],
+    "preference_mismatch_signals": [
+      "mag keine konfrontative Konkurrenz",
+      "möchte Fehler leicht korrigieren können",
+      "sucht starke narrative Immersion",
+      "mag keine Berechnung gegnerischer Antworten",
+      "sucht Verhandlung oder viel Tischgespräch"
+    ],
+    "comparison_keywords": [
+      "tactical",
+      "abstract_duel",
+      "positional_pressure",
+      "blocking",
+      "timing",
+      "tempo",
+      "reactive",
+      "high_interaction",
+      "low_downtime",
+      "spatial_reasoning",
+      "controlled_uncertainty"
+    ],
+    "embedding_text": "Amarok ist ein taktisch ausgerichtetes, abstrakt geprägtes Konkurrenzspiel, bei dem Karten oder Plättchen genutzt werden, um günstige Positionen und Wertungsgelegenheiten zu schaffen und zugleich den Spielraum des Gegenübers zu begrenzen. Die zentralen Entscheidungen betreffen Timing, Tempo, räumliche beziehungsweise relationale Anschlussmöglichkeiten und die Frage, ob ein unmittelbarer Ertrag wichtiger ist als das Blockieren einer gegnerischen Chance. Interaktion entsteht durch einen gemeinsam beeinflussten taktischen Raum: Züge verändern die verfügbaren Optionen beider Seiten, weshalb Beobachtung und das Vorausdenken gegnerischer Antworten wesentlich sind. Langfristige Planung ist möglich, bleibt aber fragil; taktische Anpassung dominiert, sobald das Gegenüber die Stellung verändert. Variable Verfügbarkeit erzeugt Unsicherheit und Abwechslung, während die eigenen Entscheidungen dennoch ein deutliches Kontrollgefühl vermitteln. Die Atmosphäre ist konzentriert, analytisch, kompetitiv und zunehmend angespannt. Kommunikation spielt kaum eine Rolle, und die Wartezeit bleibt gering, weil gegnerische Züge unmittelbar relevant sind. Das Amarok- und Naturthema unterstützt die Präsentation, doch das eigentliche Erleben bleibt eher abstrakt als erzählerisch. Typische Emotionen sind Spannung, Befriedigung über präzises Spiel, Rivalität und Reue nach übersehenen Antworten. Mögliche Reibungspunkte sind Analyseparalyse, spürbare Fehlerfolgen, begrenzte Aufholmöglichkeiten und eine schwache Rollenidentifikation. Das Spiel passt zu Spielern, die taktische Duelle, Positionsdruck, Timing und hohe Entscheidungsdichte mögen."
+  },
+  "confidence": {
+    "overall": "low",
+    "sources_consistency": "low",
+    "uncertain_aspects": [
+      "Die öffentlich eindeutig zuordenbaren Detailinformationen zur BGG-ID 451980 sind begrenzt; konkrete Mechanismen und Abläufe konnten nicht mit einem offiziellen Regelwerk verifiziert werden.",
+      "Die genaue Form der Karten- oder Plättchennutzung, der Wertung und der räumlichen Interaktion ist unsicher.",
+      "Die Einschätzungen zu Zufall, Wiederspielvariabilität, Fehlerhärte und Aufholpotenzial sind daher vorläufig.",
+      "Die thematische Einordnung über Amarok als Wolf der Inuit-Überlieferung ist plausibel, ihre konkrete Umsetzung im Spiel jedoch nicht zuverlässig belegt."
+    ]
+  }
+}

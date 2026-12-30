@@ -1,0 +1,127 @@
+{
+  "id": 434367,
+  "name": "Nippon Zaibatsu",
+  "gameType": "Base Game",
+  "gameplayTypes": [
+    "Competitive"
+  ],
+  "year": 2026,
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "recommendedPlayersRaw": "1-4",
+  "bestPlayersRaw": "4",
+  "minPlaytime": 60,
+  "maxPlaytime": 120,
+  "complexity": 3.62,
+  "rating": 8.47,
+  "experience_profile": {
+    "interaction": 6,
+    "tension": 7,
+    "confrontation": 4,
+    "planning": 9,
+    "tactical_adaptation": 7,
+    "uncertainty": 5,
+    "luck_influence": 2,
+    "communication": 2,
+    "group_dependency": 4,
+    "downtime": 5,
+    "parallel_play": 5,
+    "humor": 1,
+    "emotional_intensity": 5,
+    "thematic_integration": 7,
+    "narrative_emergence": 3,
+    "player_agency": 9,
+    "replay_variability": 7,
+    "analysis_paralysis_risk": 8,
+    "punishment_for_mistakes": 8,
+    "comeback_potential": 3
+  },
+  "preference_match_signals": [
+    "mag langfristige strategische Planung",
+    "mag anspruchsvolle Wirtschaftsoptimierung",
+    "mag geringe Zufallsabhängigkeit",
+    "mag indirekte Spielerinteraktion",
+    "mag Ressourcenmanagement mit Opportunitätskosten",
+    "mag Engine Building",
+    "mag taktische Anpassung innerhalb eines langfristigen Plans"
+  ],
+  "preference_mismatch_signals": [
+    "mag keine hart nachwirkenden Fehler",
+    "möchte hohes Comeback-Potenzial",
+    "möchte wenig Analyseparalyse",
+    "sucht starke narrative Wendungen",
+    "mag direkte Konfrontation oder Verhandlung",
+    "bevorzugt leichte und intuitive Entscheidungen"
+  ],
+  "comparison_keywords": [
+    "economic_game",
+    "zaibatsu",
+    "engine_building",
+    "resource_management",
+    "long_term_planning",
+    "optimization",
+    "indirect_interaction",
+    "economic_pressure",
+    "low_luck",
+    "high_agency",
+    "unforgiving",
+    "timing",
+    "industrialization"
+  ],
+  "short_profile": {
+    "elevator_description": "In Nippon: Zaibatsu entwickelt man einen japanischen Industriekonzern, baut Produktionsketten auf und konkurriert um wirtschaftlichen Einfluss. Im Zentrum stehen verzahnte Entscheidungen über Ressourcen, Investitionen, Produktion und Timing, deren Wert sich durch die Pläne der Konkurrenz verändert. Das Spielgefühl ist konzentriert, strategisch und wirtschaftlich angespannt.",
+    "core_hook": "Der Aufbau eines Industriekonglomerats verbindet langfristige Spezialisierung mit einem umkämpften Wirtschaftssystem, in dem Timing und die Positionen der Konkurrenz den Wert jeder Investition mitbestimmen.",
+    "player_mindset": "Welche Investition stärkt meine langfristige Wirtschaftsstruktur, ohne dass ich dabei ein knappes Zeitfenster, eine umkämpfte Position oder die nächsten Schritte der Konkurrenz übersehe?"
+  },
+  "compact_summary": "Nippon: Zaibatsu ist ein strategisches Wirtschaftsspiel über den Aufbau eines japanischen Industriekonglomerats. Spieler koordinieren Ressourcen, Produktion, Investitionen und wirtschaftlichen Einfluss, wobei frühe Entscheidungen die späteren effizienten Wege stark prägen. Der Kernreiz liegt in langfristiger Optimierung unter Konkurrenzdruck: Andere Konzerne nehmen Chancen vorweg, verändern die Attraktivität einzelner Bereiche und erzwingen Anpassungen, ohne dass direkte Angriffe dominieren. Das Spiel fühlt sich konzentriert, methodisch und zunehmend angespannt an. Zufall hat wenig Einfluss; Unsicherheit entsteht vor allem durch gegnerische Entscheidungen und knappe gemeinsame Möglichkeiten. Fehler können lange nachwirken, und effiziente Strukturen sind schwer einzuholen. Es passt besonders zu Spielern, die anspruchsvolle Wirtschaftsplanung, hohe Entscheidungskontrolle und indirekte Interaktion mögen.",
+  "fit_profile": {
+    "best_for_players_who": [
+      "gerne langfristige Wirtschaftsstrukturen planen und mehrere Entwicklungsschritte miteinander verzahnen",
+      "Freude an knappen Ressourcen und klaren Opportunitätskosten haben",
+      "indirekte Konkurrenz und wirtschaftlichen Positionskampf direkten Angriffen vorziehen",
+      "bereit sind, gegnerische Entwicklungen ständig zu beobachten und den eigenen Plan anzupassen",
+      "anspruchsvolle Optimierung mit geringer Zufallsabhängigkeit mögen",
+      "es befriedigend finden, wenn eine sorgfältig aufgebaute Produktions- und Investitionsstruktur zunehmend effizient arbeitet"
+    ],
+    "less_suitable_for_players_who": [
+      "frühe Fehlentscheidungen schnell und vollständig korrigieren möchten",
+      "starke Zufallsereignisse oder erzählerische Wendungen als Spannungsquelle erwarten",
+      "kurze, intuitive Züge ohne langfristige Berechnung bevorzugen",
+      "direkte Angriffe, Verhandlungen oder lebhafte soziale Interaktion als Kern eines Wirtschaftsspiels suchen",
+      "bei fremden Denkpausen schnell das Interesse verlieren",
+      "ein stark persönliches oder charaktergetriebenes Thema erwarten"
+    ]
+  },
+  "friction_points": [
+    {
+      "type": "analysis_paralysis",
+      "aspect": "Viele langfristig verknüpfte Optionen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Wer jede Investition über mehrere Folgeschritte optimieren möchte, kann lange Entscheidungsphasen verursachen und den Spielfluss bremsen."
+    },
+    {
+      "type": "harsh_mistakes",
+      "aspect": "Frühe Investitionen haben lange Nachwirkungen",
+      "severity": "major",
+      "why_it_may_bother_some_players": "Eine unpassende Entwicklungsrichtung oder schlecht getimte Ausgabe kann den Konzern über einen großen Teil der Partie schwächen."
+    },
+    {
+      "type": "low_comeback_potential",
+      "aspect": "Effiziente Wirtschaftsstrukturen erzeugen kumulative Vorteile",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Ein deutlicher Effizienz- oder Tempovorsprung lässt sich spät nur schwer ausgleichen, auch wenn weiterhin sinnvolle Entscheidungen möglich bleiben."
+    },
+    {
+      "type": "downtime",
+      "aspect": "Komplexe Zugabwägungen können Wartezeit erzeugen",
+      "severity": "moderate",
+      "why_it_may_bother_some_players": "Obwohl Beobachtung und Vorausplanung relevant bleiben, können gründliche Berechnungen einzelner Spieler zu merklichen Pausen führen."
+    },
+    {
+      "type": "slow_start",
+      "aspect": "Der Konzern muss zunächst strukturelle Grundlagen schaffen",
+      "severity": "minor",
+      "why_it_may_bother_some_players": "Spieler, die sofort starke Kombinationen oder dramatische Konflikte erwarten, können die frühe Aufbauphase als nüchtern empfinden."
+    }
+  ]
+}
